@@ -1,0 +1,22 @@
+"""Embed canonical JSON and runtime in the standalone HTML; no network or source cache."""
+import json
+from pathlib import Path
+import re
+
+ROOT=Path(__file__).resolve().parents[1]
+
+def main():
+    bundle=json.loads((ROOT/'data/kanji.json').read_text(encoding='utf-8'))
+    path=ROOT/'Kanji_N5-N1_Workspace.html'
+    html=path.read_text(encoding='utf-8')
+    block='<script type="application/json" id="kanjiDataset">'+json.dumps(bundle,ensure_ascii=False,separators=(',',':')).replace('<','\\u003c')+'</script>'
+    if 'id="kanjiDataset"' in html:
+        html=re.sub(r'<script type="application/json" id="kanjiDataset">.*?</script>',lambda _:block,html,flags=re.S)
+    else:
+        html=html.replace('<script>\n\'use strict\';',block+'\n<script>\n\'use strict\';')
+    runtime=(ROOT/'scripts/workspace.js').read_text(encoding='utf-8').rstrip()
+    html=re.sub(r"<script>\s*'use strict';.*?</script>",lambda _:'<script>\n'+runtime+'\n</script>',html,flags=re.S)
+    path.write_text(html,encoding='utf-8')
+    print('Packaged canonical data and runtime into standalone HTML.')
+
+if __name__=='__main__':main()
