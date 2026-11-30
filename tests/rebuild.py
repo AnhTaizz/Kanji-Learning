@@ -29,7 +29,7 @@ def main():
             if ok:assert result.returncode==0,result.stderr
             else:assert result.returncode!=0,'Invalid input unexpectedly accepted'
         run('build_data.py')
-        for name in ['data/kanji.json','data/coverage.json','Kanji_N5-N1_Workspace.html']:
+        for name in ['data/kanji.json','data/coverage.json','data/classification-coverage.json','Kanji_N5-N1_Workspace.html']:
             assert (target/name).read_bytes()==(ROOT/name).read_bytes(), 'Fresh rebuild differs: '+name
         run('package_html.py')
         assert (target/'Kanji_N5-N1_Workspace.html').read_bytes()==(ROOT/'Kanji_N5-N1_Workspace.html').read_bytes()
@@ -38,8 +38,11 @@ def main():
         curated=json.loads(curated_path.read_text(encoding='utf-8'))
         fixture={'topics':['fixture-topic'],'families':['fixture-family'],'components':[{'nodeId':'fixture-node','occurrence':0,'position':'test','sourceId':'fixture-source'}],'structure':'fixture-structure','mnemonicVi':'Ghi nhớ thử nghiệm','relations':[{'type':'HAS_COMPONENT','targetId':'fixture-node','sourceId':'fixture-source'}]}
         curated['records'].setdefault('木',{}).update(copy.deepcopy(fixture))
+        curated['records']['木']['classificationEvidence']={'topics':[{'groupId':'fixture-topic','sourceIds':['fixture-source'],'locator':'test','reasonVi':'Fixture only'}]}
         curated['componentNodes'].append({'id':'fixture-node','character':'木','sourceId':'fixture-source'})
         curated['classificationGroups'].append({'id':'fixture-topic','dimension':'topic','nameVi':'Nhóm kiểm thử','parentId':None,'sourceId':'fixture-source'})
+        curated['classificationGroups'].append({'id':'fixture-family','dimension':'family','nameVi':'Họ chữ kiểm thử','parentId':None,'sourceId':'fixture-source'})
+        curated['classificationGroups'].append({'id':'fixture-structure','dimension':'structure','nameVi':'Cấu trúc kiểm thử','parentId':None,'sourceId':'fixture-source'})
         curated['sources']['fixture-source']={'url':'test-fixture','version':'test','license':'test','attribution':'synthetic test only'}
         curated_path.write_text(json.dumps(curated,ensure_ascii=False),encoding='utf-8')
         run('build_data.py');run('build_data.py')

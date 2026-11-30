@@ -1,0 +1,3 @@
+# Preserve bytes of the Unicode table checked by SHA-256 on every platform.
+/data/upstream/CJKRadicals.txt -text
+*.zip binary

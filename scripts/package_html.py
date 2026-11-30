@@ -5,6 +5,9 @@ import re
 
 ROOT=Path(__file__).resolve().parents[1]
 
+def runtime_source(root=ROOT):
+    return (root/'scripts/classification.js').read_text(encoding='utf-8').rstrip()+'\n'+(root/'scripts/workspace.js').read_text(encoding='utf-8').rstrip()
+
 def main():
     bundle=json.loads((ROOT/'data/kanji.json').read_text(encoding='utf-8'))
     path=ROOT/'Kanji_N5-N1_Workspace.html'
@@ -14,7 +17,7 @@ def main():
         html=re.sub(r'<script type="application/json" id="kanjiDataset">.*?</script>',lambda _:block,html,flags=re.S)
     else:
         html=html.replace('<script>\n\'use strict\';',block+'\n<script>\n\'use strict\';')
-    runtime=(ROOT/'scripts/workspace.js').read_text(encoding='utf-8').rstrip()
+    runtime=runtime_source()
     html=re.sub(r"<script>\s*'use strict';.*?</script>",lambda _:'<script>\n'+runtime+'\n</script>',html,flags=re.S)
     path.write_text(html,encoding='utf-8')
     print('Packaged canonical data and runtime into standalone HTML.')

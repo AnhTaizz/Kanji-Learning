@@ -1,0 +1,98 @@
+{
+  "browser": "158.0.8127.38",
+  "results": [
+    {
+      "name": "Default N5 and compact JLPT mode preserved",
+      "status": "PASS"
+    },
+    {
+      "name": "N5 + nature and exact facet counts",
+      "status": "PASS"
+    },
+    {
+      "name": "Selection survives a compatible group change",
+      "status": "PASS"
+    },
+    {
+      "name": "Cross-dimension filters compose and clear independently",
+      "status": "PASS"
+    },
+    {
+      "name": "Reset clears all filters and restores 2383 unique cards",
+      "status": "PASS"
+    },
+    {
+      "name": "Wood radical combined with N5–N3 level checkboxes",
+      "status": "PASS"
+    },
+    {
+      "name": "N5 + new + stroke range one to five",
+      "status": "PASS"
+    },
+    {
+      "name": "Status changes update filtered results immediately",
+      "status": "PASS"
+    },
+    {
+      "name": "Live group progress and clickable membership tags",
+      "status": "PASS"
+    },
+    {
+      "name": "Unclassified topic state and empty detail state",
+      "status": "PASS"
+    },
+    {
+      "name": "Source grade and unclassified structure filters",
+      "status": "PASS"
+    },
+    {
+      "name": "Unknown frequency has a visible explicit group",
+      "status": "PASS"
+    },
+    {
+      "name": "Incompatible topic/radical filters show empty results",
+      "status": "PASS"
+    },
+    {
+      "name": "Radical aliases share one group and are searchable",
+      "status": "PASS"
+    },
+    {
+      "name": "Desktop classification uses three columns without overflow",
+      "status": "PASS"
+    },
+    {
+      "name": "Dark mode classification layout",
+      "status": "PASS"
+    },
+    {
+      "name": "Tablet grouping layout remains usable",
+      "status": "PASS"
+    },
+    {
+      "name": "Mobile grouping, active filters and details without horizontal overflow",
+      "status": "PASS"
+    },
+    {
+      "name": "Refresh preserves notes and progress; knowledge stays separate",
+      "status": "PASS"
+    },
+    {
+      "name": "Offline credits include the complete Unicode permission notice",
+      "status": "PASS"
+    },
+    {
+      "name": "Offline cold start, console errors and runtime requests",
+      "status": "PASS"
+    }
+  ],
+  "summary": {
+    "pass": 21,
+    "fail": 0
+  },
+  "notRun": [
+    "Firefox/WebKit",
+    "Native fullscreen",
+    "Independent linguistic review"
+  ]
+}

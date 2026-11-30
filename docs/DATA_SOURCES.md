@@ -2,6 +2,8 @@
 
 Cập nhật hardening: các snapshot gốc đã được commit trong `data/upstream/sources.zip`, hash từng file/archive ở manifest. Build mặc định không dùng endpoint hằng ngày và không cần `.work`; phần mô tả giới hạn tải lại snapshot bên dưới là kết quả audit Phase 1 ban đầu. N5 có lớp tự rà soát `data/n5-review.json`, không thẩm định độc lập; tham khảo giáo trình/lộ trình và giới hạn truy cập ghi tại [PHASE_1_HARDENING](PHASE_1_HARDENING.md).
 
+Cập nhật Phase 2: thêm [Unicode CJKRadicals 17.0.0](https://www.unicode.org/Public/17.0.0/ucd/CJKRadicals.txt), lưu nguyên byte ở `data/upstream/CJKRadicals.txt`, SHA-256 trong metadata `unicode-radicals`, [Unicode License V3](licenses/Unicode-license.txt). Notice bản quyền/quyền sử dụng đầy đủ được nhúng trong metadata và mục ghi công của HTML để đi cùng file offline. Chỉ dùng ánh xạ số/symbol/ký tự bộ thủ, không nhập định nghĩa Unihan hay suy quan hệ biểu âm. Âm và số nét bộ tra đúng glyph trong snapshot KANJIDIC2; các mục không khớp được báo thiếu. Nghĩa Việt ngắn 66 bộ là bản dịch dự án, chưa thẩm định độc lập. Ba dạng 氵/忄/亻 được nguồn KANJIDIC2 ghi cùng số bộ 85/61/9 và gắn locator; không tạo phân rã chữ Kanji từ các mục này. Chủ đề của 88 chữ là lớp biên soạn từ nghĩa Nhật đã ghi nguồn, không phải phân loại có sẵn của KANJIDIC2. KanjiVG/IDS chưa được nhập.
+
 Đối chiếu ngày 2026-11-30. Chỉ các nguồn trong mục “Đã đóng gói” được đưa vào HTML. Coverage là số đo trên snapshot thực tế, không suy từ tuyên bố của nguồn. Bản ghi chuẩn tách dữ liệu tiếng Nhật, âm Hán Việt, bản dịch do dự án biên soạn và tham khảo HSK.
 
 ## Đã đóng gói

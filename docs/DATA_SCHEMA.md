@@ -2,6 +2,14 @@
 
 Bổ sung hardening: `meaningNotes` chứa commonVi/extendedVi/rareVi, lý do, nguồn, bản dịch cũ và cờ self-review; `hanVietNotes` đánh dấu âm nguồn chưa xếp hạng/cần đối chiếu. `learningPath` tách cấp nguồn khỏi thứ tự học đề xuất. Xem [hardening](PHASE_1_HARDENING.md). Dữ liệu nhập và lớp curated có file riêng, được áp dụng sau chuẩn hóa; không sửa trực tiếp canonical để bổ sung kiến thức.
 
+Bổ sung Phase 2: `classificationGroups` có 32 nhóm topic (20 gốc + 12 con) và tám loại structure; mỗi nhóm `{id, dimension, nameVi, parentId, sourceId}`. `topics` là mảng ID, `structure` là ID nullable. `classificationEvidence.topics` có `{groupId, sourceIds, locator, reasonVi}` cho mọi gán chủ đề; build từ chối thiếu evidence, group reference sai, ID trùng hoặc cây có chu trình. Các trường component/family/phonetic/semantic tiếp tục hỗ trợ overlay, chưa có dữ liệu thật.
+
+`radicals` chứa 214 bản ghi `{id, number, character, standardCharacter, radicalSymbol, hanViet, hanVietAlternatives, meaningVi, meaningEn, strokeCount, variants, sources, missingFields, validationStatus}`. Ký tự chuẩn/symbol từ Unicode 17 CJKRadicals; glyph theo nguồn Nhật được giữ riêng khi có. Âm Hán Việt và số nét chỉ nhập khi khớp glyph KANJIDIC2. `variants` hiện chỉ có 氵/忄/亻, có locator KANJIDIC2 cho cùng số bộ; không chia thành nhóm mới. Đếm chữ trong bộ dựa trên `record.radical.number`, không dựa vào việc glyph biến thể trông giống nhau. Các bộ thiếu metadata không bị ẩn khỏi 214 nhóm.
+
+`scripts/classification.js` dựng các nhóm JLPT, radical, strokes, frequency, grade và status từ dữ liệu hiện có. ID động: `jlpt:N5`, `radical-75`, `strokes:4`, `frequency:100|500|1000|rest|unknown`, `grade:<mã>`, `status:new|learning|mastered`. Các nhóm thiếu `topic:unclassified` và `structure:unclassified` được dựng lúc chạy, không gán thành dữ liệu thật. Lớp mã 8/9/10 không phải lớp tiểu học 8/9/10; nhãn UI phân biệt trung học/chữ dùng trong tên.
+
+API nội bộ: `window.KanjiLearning.classification` cung cấp `query(filters)`, `groupsForKanji(character)`, `kanjiInGroup(id)`, `statistics(id, filters)`, `sameRadical(character)`, `sharedTopics(character)`, `componentsOf(character, recursive)`, `kanjiContainingComponent(nodeId, recursive)`. `query` kết hợp AND giữa các chiều và OR giữa các cấp trong `levels`. Mảng levels rỗng là mọi cấp. Các hàm trả tham chiếu tới cùng canonical records, không nhân bản bản ghi. Index nhóm có membership ancestor đã khử trùng; reverse components giữ node/occurrence, không tự tạo cạnh. Status được lấy bằng callback tiến độ hiện tại, không nằm trong knowledge bundle. `getFilters()` cung cấp trạng thái bộ lọc UI để kiểm tra/tái sử dụng.
+
 `data/kanji.json` và `#kanjiDataset` trong HTML chứa cùng một object: `schemaVersion`, `sources`, `classificationGroups`, `componentNodes`, `referenceRadicals`, `records`. Build đồng bộ hai bản; test phát hiện bản nhúng lỗi thời. Runtime đọc JSON nhúng, không fetch dữ liệu.
 
 | Trường bản ghi | Kiểu / ý nghĩa |
@@ -16,7 +24,7 @@ Bổ sung hardening: `meaningNotes` chứa commonVi/extendedVi/rareVi, lý do, n
 | `strokeCount`, `frequency`, `grade` | Số nét nguyên dương; hạng tần suất và lớp tiểu học Nhật có thể null. Frequency giữ từ OpenJLPT |
 | `radical` | `{id: radical-N, number: 1..214, character}`; bộ thủ từ điển, khác với cấu tạo |
 | `components`, `structure` | Mảng occurrence cấu tạo và cấu trúc không gian nullable. Hiện rỗng/null vì chưa có nguồn Nhật được thẩm định |
-| `topics`, `families` | Mảng ID nhiều nhóm cho một chữ; không nhân bản chữ. Hiện rỗng |
+| `topics`, `families` | Mảng ID nhiều nhóm cho một chữ; không nhân bản chữ. Topics đã có biên soạn Phase 2; families chưa có dữ liệu |
 | `mnemonicVi` | Nullable; liên tưởng sư phạm, không phải từ nguyên. Hiện chưa có bản đã thẩm định cho tiếng Nhật |
 | `vocabulary` | `{text, reading, meaningVi, sourceId}`; hiện chỉ có text từ OpenJLPT, các trường bổ sung null |
 | `similarCharacters`, `variants`, `relations` | Mảng có nguồn; hiện rỗng. Không tự ghép dạng giản/phồn/Nhật bằng hình dáng |

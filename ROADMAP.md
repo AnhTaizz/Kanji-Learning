@@ -1,12 +1,12 @@
 # Roadmap
 
-Chỉ Phase 0 và Phase 1 thuộc phạm vi thay đổi hiện tại. Mỗi phase tiếp theo cần dữ liệu có nguồn, tiêu chí kiểm chứng và kiểm thử hồi quy tiến độ.
+Phase 0–1 và hardening đã triển khai. Phase 2 thêm taxonomy và workspace phân loại; các phase sau cần dữ liệu có nguồn, tiêu chí kiểm chứng và kiểm thử hồi quy tiến độ.
 
 | Phase | Nội dung | Trạng thái |
 | --- | --- | --- |
 | 0 | Project Foundation | Audit, tài liệu, schema, build và kiểm thử đã triển khai |
 | 1 | Vietnamese-first Data | Đủ trường cho 84 N5; bản dịch chờ thẩm định độc lập; N4–N1 chưa đủ nghĩa Việt |
-| 2 | Multidimensional Classification | Chưa triển khai |
+| 2 | Multidimensional Classification | Đã có 20 chủ đề gốc, nhóm con, 214 nhóm bộ thủ và bộ lọc kết hợp; cấu trúc chưa có nguồn nên chưa gán |
 | 3 | Kanji Knowledge Graph & Recursive Decomposition | Chưa triển khai |
 | 4 | Radical Explorer, Kanji Families & Component Search | Chưa triển khai |
 | 5 | Similar Kanji Comparison & Hán Việt Bridge | Chưa triển khai |
@@ -16,4 +16,4 @@ Chỉ Phase 0 và Phase 1 thuộc phạm vi thay đổi hiện tại. Mỗi phas
 | 9 | Personalized Learning Path | Chưa triển khai |
 | 10 | Offline Packaging & Final Polish | Chưa hoàn thiện toàn diện; dữ liệu Phase 1 đã được nhúng offline |
 
-Phase 2 nên bắt đầu với nhóm chủ đề có nhãn tiếng Việt và liên kết nhiều-nhiều bằng ID; dùng sẵn bộ thủ, số nét, tần suất và trạng thái riêng của người học. Thử nghiệm trên N5 sau khi thẩm định nghĩa Việt. Mỗi chữ chỉ có một bản ghi. Chỉ bật lọc cấu tạo, họ chữ và chữ dễ nhầm sau khi có nguồn phân rã/phân loại phù hợp. Không suy ra chủ đề hoặc quan hệ biểu âm chỉ từ việc hai chữ trông giống nhau.
+Phase 3 nên tái sử dụng index nhóm, component và reverse-component đã có API nội bộ. Nhập phân rã dạng Nhật có nguồn và giấy phép, lưu từng occurrence/vị trí/bằng chứng, kiểm tra chu trình trước khi mở graph. Không suy ra vai trò biểu âm/biểu nghĩa từ việc hai chữ trông giống nhau. Chưa có cạnh component thật trong Phase 2; nghĩa Việt và chủ đề vẫn là biên soạn của dự án, chờ thẩm định độc lập.

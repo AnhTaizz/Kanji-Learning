@@ -2,7 +2,7 @@
 import copy
 import json
 
-RECORD_FIELDS={'topics','families','components','structure','mnemonicVi','relations','variants','similarCharacters','learningPath','meaningNotes','hanVietNotes','phoneticComponents','semanticComponents','sources'}
+RECORD_FIELDS={'topics','families','components','structure','mnemonicVi','relations','variants','similarCharacters','learningPath','meaningNotes','hanVietNotes','phoneticComponents','semanticComponents','classificationEvidence','sources'}
 
 def apply_curated(bundle,curated):
     if curated.get('version')!=1:

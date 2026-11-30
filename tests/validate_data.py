@@ -11,6 +11,8 @@ import sys
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'scripts'))
 from source_snapshot import load_snapshot
+from package_html import runtime_source
+from classification_data import validate_classification,classification_coverage
 
 def validate(bundle):
     assert bundle['schemaVersion']==1
@@ -63,11 +65,13 @@ def validate(bundle):
 def main():
     bundle=json.loads((ROOT/'data/kanji.json').read_text(encoding='utf-8'))
     rows=validate(bundle)
+    validate_classification(bundle)
+    assert classification_coverage(bundle)==json.loads((ROOT/'data/classification-coverage.json').read_text(encoding='utf-8')), 'Classification coverage stale'
     html=(ROOT/'Kanji_N5-N1_Workspace.html').read_text(encoding='utf-8')
     embedded=re.search(r'<script type="application/json" id="kanjiDataset">(.*?)</script>',html,re.S).group(1)
     assert json.loads(embedded)==bundle, 'HTML bundle is stale'
     runtime=re.search(r"<script>\s*('use strict';.*?)</script>",html,re.S).group(1)
-    assert runtime.strip()==(ROOT/'scripts/workspace.js').read_text(encoding='utf-8').strip(), 'HTML runtime is stale'
+    assert runtime.strip()==runtime_source(ROOT).strip(), 'HTML runtime is stale'
     assert 'fetch(' not in runtime, 'Runtime must not fetch dictionary data'
     coverage=json.loads((ROOT/'data/coverage.json').read_text(encoding='utf-8'))
     for level,reported in coverage['after'].items():
