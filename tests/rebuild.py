@@ -1,0 +1,69 @@
+"""Run rebuild in a fresh checkout-shaped directory with sockets disabled."""
+import copy
+import hashlib
+import json
+from pathlib import Path
+import os
+import shutil
+import subprocess
+import sys
+import tempfile
+
+ROOT=Path(__file__).resolve().parents[1]
+sys.path.insert(0,str(ROOT/'scripts'))
+from curation import apply_curated
+from source_snapshot import load_snapshot,write_snapshot,load_archive
+
+def main():
+    (ROOT/'.work').mkdir(exist_ok=True)
+    with tempfile.TemporaryDirectory(prefix='rebuild-',dir=ROOT/'.work') as temporary:
+        target=Path(temporary).resolve()
+        assert target.parent==(ROOT/'.work').resolve(), 'Cleanup must remain inside workspace cache'
+        for directory in ['data','scripts']:
+            shutil.copytree(ROOT/directory,target/directory,ignore=shutil.ignore_patterns('__pycache__'))
+        shutil.copy2(ROOT/'Kanji_N5-N1_Workspace.html',target/'Kanji_N5-N1_Workspace.html')
+        (target/'sitecustomize.py').write_text('import socket\ndef denied(*a,**k):\n raise RuntimeError("Network forbidden in fresh rebuild test")\nclass OfflineSocket(socket.socket):\n connect=denied\n connect_ex=denied\nsocket.socket=OfflineSocket\nsocket.create_connection=denied\n',encoding='utf-8')
+        env={**os.environ,'PYTHONPATH':str(target),'PYTHONIOENCODING':'utf-8'}
+        def run(script,*args,ok=True):
+            result=subprocess.run([sys.executable,str(target/'scripts'/script),*args],cwd=target,env=env,capture_output=True,text=True,encoding='utf-8')
+            if ok:assert result.returncode==0,result.stderr
+            else:assert result.returncode!=0,'Invalid input unexpectedly accepted'
+        run('build_data.py')
+        for name in ['data/kanji.json','data/coverage.json','Kanji_N5-N1_Workspace.html']:
+            assert (target/name).read_bytes()==(ROOT/name).read_bytes(), 'Fresh rebuild differs: '+name
+        run('package_html.py')
+        assert (target/'Kanji_N5-N1_Workspace.html').read_bytes()==(ROOT/'Kanji_N5-N1_Workspace.html').read_bytes()
+        # Synthetic future additions exist only in this isolated fixture, never production data.
+        curated_path=target/'data/curated.json'
+        curated=json.loads(curated_path.read_text(encoding='utf-8'))
+        fixture={'topics':['fixture-topic'],'families':['fixture-family'],'components':[{'nodeId':'fixture-node','occurrence':0,'position':'test','sourceId':'fixture-source'}],'structure':'fixture-structure','mnemonicVi':'Ghi nhớ thử nghiệm','relations':[{'type':'HAS_COMPONENT','targetId':'fixture-node','sourceId':'fixture-source'}]}
+        curated['records'].setdefault('木',{}).update(copy.deepcopy(fixture))
+        curated['componentNodes'].append({'id':'fixture-node','character':'木','sourceId':'fixture-source'})
+        curated['classificationGroups'].append({'id':'fixture-topic','dimension':'topic','nameVi':'Nhóm kiểm thử','parentId':None,'sourceId':'fixture-source'})
+        curated['sources']['fixture-source']={'url':'test-fixture','version':'test','license':'test','attribution':'synthetic test only'}
+        curated_path.write_text(json.dumps(curated,ensure_ascii=False),encoding='utf-8')
+        run('build_data.py');run('build_data.py')
+        produced=json.loads((target/'data/kanji.json').read_text(encoding='utf-8'))
+        row=next(r for r in produced['records'] if r['character']=='木')
+        assert all(row[k]==v for k,v in fixture.items())
+        assert produced['classificationGroups']==curated['classificationGroups']
+        # Unknown curation keys/characters fail before output writes; no silently discarded edits.
+        before=(target/'data/kanji.json').read_bytes()
+        curated['records']['木']['unsupportedFutureField']='must not disappear'
+        curated_path.write_text(json.dumps(curated),encoding='utf-8');run('build_data.py',ok=False)
+        assert (target/'data/kanji.json').read_bytes()==before
+        # Verified extraction/promotion is tested on the temporary repo, without network.
+        run('download_sources.py','--destination',str(target/'cache'))
+        manifest,contents=load_snapshot(target)
+        candidate=target/'candidate'
+        write_snapshot(candidate,contents,{s['name']:{k:v for k,v in s.items() if k not in {'name','sha256'}} for s in manifest['files']})
+        run('download_sources.py','--promote',str(candidate),ok=False)
+        run('download_sources.py','--promote',str(candidate),'--reason','Synthetic promotion regression')
+        history=json.loads((target/'data/upstream/update-history.json').read_text(encoding='utf-8'))
+        assert history[-1]['reason']=='Synthetic promotion regression'
+        assert curated_path.read_text(encoding='utf-8')==json.dumps(curated)
+        (candidate/'sources.zip').write_bytes(b'corrupt')
+        run('download_sources.py','--promote',str(candidate),'--reason','Reject corrupt archive',ok=False)
+    print('PASS: fresh rebuild and packaging without network/cache; deterministic output; curation survives repeated normalization; unsupported fields rejected; snapshot extraction/promotion/history/hash protection.')
+
+if __name__=='__main__':main()

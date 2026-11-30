@@ -6,13 +6,14 @@ const path=require('node:path');
 const {pathToFileURL}=require('node:url');
 const {execFileSync}=require('node:child_process');
 const assert=require('node:assert/strict');
-const root=path.resolve(__dirname,'..'),evidence=path.join(root,'docs/evidence');
+const root=path.resolve(__dirname,'..'),evidence=process.env.KANJI_EVIDENCE||path.join(root,'docs/evidence');
 const url=pathToFileURL(path.join(root,'Kanji_N5-N1_Workspace.html')).href;
 const STORE='kanji-n5n1-workspace-v1';
 const results=[];
 async function check(name,run){try{await run();results.push({name,status:'PASS'});console.log('PASS '+name)}catch(error){results.push({name,status:'FAIL',error:error.message});console.log('FAIL '+name+': '+error.message)}}
 (async()=>{
  await fs.mkdir(evidence,{recursive:true});
+ execFileSync(process.env.KANJI_PYTHON||'python',['scripts/download_sources.py'],{cwd:root});
  const browser=await chromium.launch({headless:true,executablePath:process.env.KANJI_BROWSER||'C:/Program Files/Google/Chrome/Application/chrome.exe'});
  const browserVersion=browser.version();
  const context=await browser.newContext({viewport:{width:1440,height:1000},offline:true});
@@ -49,6 +50,8 @@ async function check(name,run){try{await run();results.push({name,status:'PASS'}
  await check('N4 missing Vietnamese meaning shown explicitly',async()=>{await page.click('[data-level="N4"]');assert((await page.locator('.tile small').first().textContent()).includes('Thiếu nghĩa Việt'));assert((await page.locator('.meaning-vi').textContent()).includes('Chưa có nghĩa'));await page.click('[data-level="N5"]')});
  await check('Responsive mobile has no page horizontal overflow',async()=>{await page.setViewportSize({width:390,height:844});assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));await page.screenshot({path:path.join(evidence,'after-mobile.png'),fullPage:true});await page.setViewportSize({width:1440,height:1000})});
  await check('Browser JavaScript console and page errors',async()=>{assert.deepEqual(errors,[]);assert.deepEqual(requests,[])});
+ await check('N5 self-review separates specialized senses and retains source glosses',async()=>{await search('分','分');await page.click('.tile[data-char="分"]');assert((await page.locator('.meaning-vi').textContent()).includes('chia'));const notes=await page.evaluate(()=>dataset.records.find(r=>r.character==='分').meaningNotes);assert.deepEqual(notes.commonVi,['Phần','Phút','Chia','Hiểu']);assert(notes.rareVi.some(s=>s.includes('shaku')));assert.equal(notes.independentReview,false);assert(notes.previousTranslation.meaningVi.includes('shaku'));assert(await page.locator('.meaning-extensions').isVisible());await page.click('#clearSearch')});
+ await check('Learning proposals do not change source JLPT levels',async()=>{const values=await page.evaluate(()=>Object.fromEntries(dataset.records.filter(r=>'目耳手足丈貼誰'.includes(r.character)).map(r=>[r.character,[r.jlptLevel,r.learningPath.suggestedStage]])));assert.deepEqual(values['耳'],['N3','foundation']);assert.deepEqual(values['丈'],['N5','after-foundation'])});
  await context.close();
  await check('Automatic legacy N5 migration retains original storage',async()=>{const c=await browser.newContext({offline:true});await c.addInitScript(({key})=>{if(!sessionStorage.seeded){localStorage.setItem('kanji-n5-tai-v1',JSON.stringify({known:['日','木']}));localStorage.setItem(key,JSON.stringify({version:1,custom:'keep',progress:{'月':{status:'learning',note:'ghi chú'}}}));sessionStorage.seeded='1'}},{key:STORE});const p=await c.newPage();await p.goto(url);const values=await p.evaluate(key=>({current:JSON.parse(localStorage.getItem(key)),old:JSON.parse(localStorage.getItem('kanji-n5-tai-v1'))}),STORE);assert.equal(values.current.progress['日'].status,'mastered');assert.equal(values.current.progress['月'].note,'ghi chú');assert.equal(values.current.custom,'keep');assert.deepEqual(values.old.known,['日','木']);await c.close()});
  await check('Corrupt stored JSON is preserved until explicit recovery import',async()=>{const c=await browser.newContext({offline:true});await c.addInitScript(key=>localStorage.setItem(key,'{broken original'),STORE);const p=await c.newPage();await p.goto(url);assert(await p.locator('#storageWarning').isVisible());await p.fill('#personalNote','temporary');assert.equal(await p.evaluate(key=>localStorage.getItem(key),STORE),'{broken original');await p.locator('#importFile').setInputFiles({name:'recovery.json',mimeType:'application/json',buffer:Buffer.from('{"version":1,"progress":{"日":{"status":"mastered"}}}')});await p.waitForFunction(()=>document.getElementById('toast').textContent.startsWith('Đã nhập'));const backups=await p.evaluate(()=>Object.keys(localStorage).filter(k=>k.includes(':recovery:')).map(k=>localStorage.getItem(k)));assert.deepEqual(backups,['{broken original']);await c.close()});

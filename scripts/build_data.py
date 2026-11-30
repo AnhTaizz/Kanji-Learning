@@ -7,23 +7,27 @@ from pathlib import Path
 import unicodedata
 import xml.etree.ElementTree as ET
 from package_html import main as package_html
+from source_snapshot import load_snapshot
+from curation import apply_curated, load_curated
 
 ROOT = Path(__file__).resolve().parents[1]
 CACHE = ROOT / '.work'
 LEVELS = ['N5', 'N4', 'N3', 'N2', 'N1']
-KANJIDIC_SHA = '243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce'
-OPEN_PIN = '0d1d3410bec90bd4098a7c72de820543cb4f707c'
-HSK_PIN = '49e5d28ce44ae737bcfc8c1de8f1b26cfdf6dbbd'
+SNAPSHOT = {}
 
 def read(name):
-    return json.loads((CACHE / name).read_text(encoding='utf-8'))
+    return json.loads(SNAPSHOT[name].decode('utf-8'))
 
 def main():
-    xml = gzip.decompress((CACHE / 'kanjidic2.xml.gz').read_bytes())
-    assert hashlib.sha256(xml).hexdigest() == KANJIDIC_SHA, 'Unexpected daily KANJIDIC2 snapshot; review and update the pin explicitly.'
+    global SNAPSHOT
+    manifest,SNAPSHOT=load_snapshot(ROOT)
+    versions={f['sourceId']:f['version'] for f in manifest['files']}
+    xml = gzip.decompress(SNAPSHOT['kanjidic2.xml.gz'])
+    kanjidic_sha=hashlib.sha256(xml).hexdigest()
     kd = ET.fromstring(xml)
     dictionary = {x.findtext('literal'): x for x in kd.findall('character')}
     translations = {r['character']: r for r in csv.DictReader((ROOT / 'data/n5-vi.tsv').open(encoding='utf-8'), delimiter='\t')}
+    review=json.loads((ROOT/'data/n5-review.json').read_text(encoding='utf-8'))
     hsk = {x['hanzi']: x for x in read('hsk-characters.json')}
     baseline = [dict(x, level=l) for l in LEVELS for x in read('openjlpt-' + l.lower() + '.json')]
     before, records, duplicate_levels = {}, {}, []
@@ -89,17 +93,28 @@ def main():
         }
     assert set(translations) == {k for k, v in records.items() if v['jlptLevel'] == 'N5'}
     source_manifest = {
-        'openjlpt': {'url':'https://github.com/evanclan/OpenJLPT', 'version': OPEN_PIN, 'license':'CC-BY-SA-4.0', 'attribution':'OpenJLPT contributors; Jonathan Waller JLPT lists; EDRDG JMdict/KANJIDIC2; see docs/licenses/OpenJLPT-NOTICE.md'},
-        'kanjidic2': {'url':'https://www.edrdg.org/kanjidic/kanjidic2.xml.gz', 'version':kd.findtext('header/database_version'), 'date':kd.findtext('header/date_of_creation'), 'sha256Xml':KANJIDIC_SHA, 'license':'CC-BY-SA-4.0', 'attribution':'James William BREEN and the Electronic Dictionary Research and Development Group'},
-        'hsk-reference': {'url':'https://github.com/binhbuithithanh/hanzi-sino-vietnamese', 'version':HSK_PIN, 'license':'CC-BY-4.0', 'attribution':'binhbuithithanh/hanzi-sino-vietnamese contributors', 'use':'legacy supplementary reference only; exact character match'},
+        'openjlpt': {'url':'https://github.com/evanclan/OpenJLPT', 'version': versions['openjlpt'], 'license':'CC-BY-SA-4.0', 'attribution':'OpenJLPT contributors; Jonathan Waller JLPT lists; EDRDG JMdict/KANJIDIC2; see docs/licenses/OpenJLPT-NOTICE.md'},
+        'kanjidic2': {'url':'https://www.edrdg.org/kanjidic/kanjidic2.xml.gz', 'version':kd.findtext('header/database_version'), 'date':kd.findtext('header/date_of_creation'), 'sha256Xml':kanjidic_sha, 'license':'CC-BY-SA-4.0', 'attribution':'James William BREEN and the Electronic Dictionary Research and Development Group'},
+        'hsk-reference': {'url':'https://github.com/binhbuithithanh/hanzi-sino-vietnamese', 'version':versions['hsk-reference'], 'license':'CC-BY-4.0', 'attribution':'binhbuithithanh/hanzi-sino-vietnamese contributors', 'use':'legacy supplementary reference only; exact character match'},
         'n5-editorial-vi': {'url':'data/n5-vi.tsv', 'version':'phase-1-v1', 'license':'CC-BY-SA-4.0', 'attribution':'Kanji-Learning project translations of Japanese senses from OpenJLPT/KANJIDIC2; independent Vietnamese review pending'},
     }
     bundle = {'schemaVersion':1, 'sources':source_manifest, 'classificationGroups':[], 'componentNodes':[], 'referenceRadicalsSourceId':'hsk-reference', 'referenceRadicals':read('hsk-radicals.json'), 'records':list(records.values())}
+    bundle['sources']['n5-self-review']={'url':'data/n5-review.json','version':'hardening-v1','license':'CC-BY-SA-4.0','attribution':'Kanji-Learning agent self-review; not independent linguistic validation'}
+    bundle['sources']['kanjipedia-reference']={'url':'https://www.kanjipedia.jp/kanji/0006175200','version':'consulted-2026-11-30','license':'reference-only-no-dataset-copied','attribution':'日本漢字能力検定協会 漢字ペディア; consulted for 分; no definitions redistributed'}
+    assert set(review['records'])==set(translations), 'Review must cover exactly the source N5 list'
+    for ch,notes in review['records'].items():
+        row=records[ch]
+        row['meaningNotes']={**notes,'reviewType':review['reviewType'],'independentReview':False}
+        row['meaningVi']=notes['commonVi']+notes['extendedVi']+notes['rareVi']
+        row['hanVietNotes']=notes['hanVietNotes']
+        row['sources'].append({'sourceId':'n5-self-review','locator':ch,'fields':['meaningVi','meaningNotes','hanVietNotes']})
+    bundle=apply_curated(bundle,load_curated(ROOT))
+    records={row['character']:row for row in bundle['records']}
     after = {}
     for l in LEVELS:
         a = [r for r in records.values() if r['jlptLevel'] == l]
         after[l] = {'total':len(a), **{f:sum(bool(r[f]) for r in a) for f in ['hanViet','meaningVi','shortMeaningVi','radical','strokeCount','components','mnemonicVi','vocabulary']}, 'readings':sum(bool(r['onyomi'] or r['kunyomi']) for r in a), 'missingRequired':sum(bool(r['validationStatus']['missingFields']) for r in a), 'independentlyReviewedVi':0}
-    report = {'baselineCommit':'8682eabf7eed476729a0de04ef2f78ab5c98ef13', 'baselineNote':'Computed by replaying baseline exact-match joins against the pinned upstream snapshots, not a historical browser cache. Baseline Vietnamese meanings/components/mnemonics are HSK Chinese references, not validated Japanese knowledge.', 'before':before, 'after':after, 'duplicatesAcrossLevels':duplicate_levels, 'missingRequired':{r['character']:r['validationStatus']['missingFields'] for r in records.values() if r['validationStatus']['missingFields']}, 'noOnReading':[r['character'] for r in records.values() if not r['onyomi']], 'noKunReading':[r['character'] for r in records.values() if not r['kunyomi']], 'sourceHashes':{p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted(CACHE.glob('*.json')) if p.name.startswith(('openjlpt-','hsk-'))}}
+    report = {'baselineCommit':'8682eabf7eed476729a0de04ef2f78ab5c98ef13', 'baselineNote':'Computed by replaying baseline exact-match joins against the pinned upstream snapshots, not a historical browser cache. Baseline Vietnamese meanings/components/mnemonics are HSK Chinese references, not validated Japanese knowledge.', 'before':before, 'after':after, 'duplicatesAcrossLevels':duplicate_levels, 'missingRequired':{r['character']:r['validationStatus']['missingFields'] for r in records.values() if r['validationStatus']['missingFields']}, 'noOnReading':[r['character'] for r in records.values() if not r['onyomi']], 'noKunReading':[r['character'] for r in records.values() if not r['kunyomi']], 'sourceHashes':{name:hashlib.sha256(content).hexdigest() for name,content in sorted(SNAPSHOT.items()) if name.endswith('.json')}}
     (ROOT/'data/kanji.json').write_text(json.dumps(bundle, ensure_ascii=False, separators=(',',':'))+'\n', encoding='utf-8')
     (ROOT/'data/coverage.json').write_text(json.dumps(report, ensure_ascii=False, indent=2)+'\n', encoding='utf-8')
     package_html()

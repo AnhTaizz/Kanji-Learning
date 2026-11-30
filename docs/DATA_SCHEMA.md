@@ -1,5 +1,7 @@
 # Schema dữ liệu — version 1
 
+Bổ sung hardening: `meaningNotes` chứa commonVi/extendedVi/rareVi, lý do, nguồn, bản dịch cũ và cờ self-review; `hanVietNotes` đánh dấu âm nguồn chưa xếp hạng/cần đối chiếu. `learningPath` tách cấp nguồn khỏi thứ tự học đề xuất. Xem [hardening](PHASE_1_HARDENING.md). Dữ liệu nhập và lớp curated có file riêng, được áp dụng sau chuẩn hóa; không sửa trực tiếp canonical để bổ sung kiến thức.
+
 `data/kanji.json` và `#kanjiDataset` trong HTML chứa cùng một object: `schemaVersion`, `sources`, `classificationGroups`, `componentNodes`, `referenceRadicals`, `records`. Build đồng bộ hai bản; test phát hiện bản nhúng lỗi thời. Runtime đọc JSON nhúng, không fetch dữ liệu.
 
 | Trường bản ghi | Kiểu / ý nghĩa |

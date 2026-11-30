@@ -1,5 +1,7 @@
 # Nguồn dữ liệu và điều kiện sử dụng
 
+Cập nhật hardening: các snapshot gốc đã được commit trong `data/upstream/sources.zip`, hash từng file/archive ở manifest. Build mặc định không dùng endpoint hằng ngày và không cần `.work`; phần mô tả giới hạn tải lại snapshot bên dưới là kết quả audit Phase 1 ban đầu. N5 có lớp tự rà soát `data/n5-review.json`, không thẩm định độc lập; tham khảo giáo trình/lộ trình và giới hạn truy cập ghi tại [PHASE_1_HARDENING](PHASE_1_HARDENING.md).
+
 Đối chiếu ngày 2026-11-30. Chỉ các nguồn trong mục “Đã đóng gói” được đưa vào HTML. Coverage là số đo trên snapshot thực tế, không suy từ tuyên bố của nguồn. Bản ghi chuẩn tách dữ liệu tiếng Nhật, âm Hán Việt, bản dịch do dự án biên soạn và tham khảo HSK.
 
 ## Đã đóng gói

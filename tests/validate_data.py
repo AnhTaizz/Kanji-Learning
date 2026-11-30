@@ -6,8 +6,11 @@ from pathlib import Path
 import re
 import unicodedata
 import xml.etree.ElementTree as ET
+import sys
 
 ROOT=Path(__file__).resolve().parents[1]
+sys.path.insert(0,str(ROOT/'scripts'))
+from source_snapshot import load_snapshot
 
 def validate(bundle):
     assert bundle['schemaVersion']==1
@@ -76,9 +79,9 @@ def main():
         assert reported['missingRequired']==sum(bool(r['validationStatus']['missingFields']) for r in current)
     assert coverage['missingRequired']=={r['character']:r['validationStatus']['missingFields'] for r in rows if r['validationStatus']['missingFields']}
     assert len(rows)==2383 and not coverage['duplicatesAcrossLevels']
-    source_file=ROOT/'.work/kanjidic2.xml.gz'
-    if source_file.exists():
-        xml=gzip.decompress(source_file.read_bytes())
+    _,archived=load_snapshot(ROOT)
+    if archived:
+        xml=gzip.decompress(archived['kanjidic2.xml.gz'])
         assert hashlib.sha256(xml).hexdigest()==bundle['sources']['kanjidic2']['sha256Xml']
         dictionary={x.findtext('literal'):x for x in ET.fromstring(xml).findall('character')}
         for r in rows:

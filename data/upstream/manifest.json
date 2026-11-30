@@ -1,0 +1,62 @@
+{
+  "formatVersion": 1,
+  "archiveSha256": "44060432947823373e9da93ab7c68436722d49e5fc8d10eb1e5aa64ee8d301d8",
+  "files": [
+    {
+      "sourceId": "hsk-reference",
+      "version": "49e5d28ce44ae737bcfc8c1de8f1b26cfdf6dbbd",
+      "url": "https://raw.githubusercontent.com/binhbuithithanh/hanzi-sino-vietnamese/49e5d28ce44ae737bcfc8c1de8f1b26cfdf6dbbd/data/characters.json",
+      "name": "hsk-characters.json",
+      "sha256": "7beaccedeb83d8ed9b8b0d0aa697016fa7faf9de3ed7b79c6bffc25ddcb78ef4"
+    },
+    {
+      "sourceId": "hsk-reference",
+      "version": "49e5d28ce44ae737bcfc8c1de8f1b26cfdf6dbbd",
+      "url": "https://raw.githubusercontent.com/binhbuithithanh/hanzi-sino-vietnamese/49e5d28ce44ae737bcfc8c1de8f1b26cfdf6dbbd/data/radicals.json",
+      "name": "hsk-radicals.json",
+      "sha256": "ec2e88679a8cb261f0ecf4f14de8820a2f98d09f25f7626676dad3f008e48870"
+    },
+    {
+      "sourceId": "kanjidic2",
+      "version": "2026-334",
+      "url": "https://www.edrdg.org/kanjidic/kanjidic2.xml.gz",
+      "name": "kanjidic2.xml.gz",
+      "sha256": "f6fedeb29c5dee8897ad6ede300dcb3bdc8959ee3893486e9eb1de5c25e525a6"
+    },
+    {
+      "sourceId": "openjlpt",
+      "version": "0d1d3410bec90bd4098a7c72de820543cb4f707c",
+      "url": "https://raw.githubusercontent.com/evanclan/OpenJLPT/0d1d3410bec90bd4098a7c72de820543cb4f707c/data/json/kanji/n1.json",
+      "name": "openjlpt-n1.json",
+      "sha256": "1814dd4fd4b363854fb861f091c2ca408bac01c96dddb6e9b3a5e2566069a79e"
+    },
+    {
+      "sourceId": "openjlpt",
+      "version": "0d1d3410bec90bd4098a7c72de820543cb4f707c",
+      "url": "https://raw.githubusercontent.com/evanclan/OpenJLPT/0d1d3410bec90bd4098a7c72de820543cb4f707c/data/json/kanji/n2.json",
+      "name": "openjlpt-n2.json",
+      "sha256": "2e3bd6f9a26d8794aad2dd770b094836bc6c478950202d631e5fb9233e26cc85"
+    },
+    {
+      "sourceId": "openjlpt",
+      "version": "0d1d3410bec90bd4098a7c72de820543cb4f707c",
+      "url": "https://raw.githubusercontent.com/evanclan/OpenJLPT/0d1d3410bec90bd4098a7c72de820543cb4f707c/data/json/kanji/n3.json",
+      "name": "openjlpt-n3.json",
+      "sha256": "c81669777f0ea37f848105babf8177ab36e968900307e5118b57e4156ed05fef"
+    },
+    {
+      "sourceId": "openjlpt",
+      "version": "0d1d3410bec90bd4098a7c72de820543cb4f707c",
+      "url": "https://raw.githubusercontent.com/evanclan/OpenJLPT/0d1d3410bec90bd4098a7c72de820543cb4f707c/data/json/kanji/n4.json",
+      "name": "openjlpt-n4.json",
+      "sha256": "a034d51bea0ee6c9ee1cc48b1cc83d9602641b9f5d38d99a55f5136f447a58d8"
+    },
+    {
+      "sourceId": "openjlpt",
+      "version": "0d1d3410bec90bd4098a7c72de820543cb4f707c",
+      "url": "https://raw.githubusercontent.com/evanclan/OpenJLPT/0d1d3410bec90bd4098a7c72de820543cb4f707c/data/json/kanji/n5.json",
+      "name": "openjlpt-n5.json",
+      "sha256": "c81458831e5e2e807ce0bb81a5af971d493ac8a9243701005eb57fe353990fce"
+    }
+  ]
+}
