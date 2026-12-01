@@ -2,6 +2,8 @@
 
 Phase 8 không dùng số lượng thẻ để thay cho chất lượng nội dung. Những khoảng trống của Phase 7 vẫn được giữ trong coverage và hàng chờ duyệt.
 
+Phase 9 giữ nguyên toàn bộ số liệu dưới đây. Lộ trình/cá nhân hóa không đóng bất kỳ mục thẩm định ngôn ngữ hoặc handwriting nào. Thực hiện sau Phase 9, trước final release theo thứ tự: (1) sửa lỗi N5/N4 ảnh hưởng đáp án và linked sentence targets; (2) từng batch nghĩa N2/N1 và sense Việt có locator/restrictions, giữ bản trước; (3) đối chiếu reading unresolved với nguồn, giữ nguyên từ khi chưa đủ căn cứ; (4) người duyệt Nhật–Việt thực tế và tập handwriting thật có protocol/provenance riêng. Mỗi batch chạy coverage/source/build/regression, cập nhật card signature và báo rõ lịch nội dung cũ; không tạo review giả để chuyển lịch sang nội dung mới. Chỉ đóng phạm vi được người duyệt thực tế xác nhận.
+
 | Ưu tiên | Công việc | Baseline còn thiếu | Điều kiện đóng |
 |---|---|---:|---|
 | P1 | Nghĩa Việt N2 / N1 theo batch | 298 / 1.265 chữ | Input curation, source locator/version, self-review và coverage; sau đó đưa vào pool nghĩa |

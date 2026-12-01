@@ -13,7 +13,7 @@ Phase 0–1 và hardening đã triển khai. Phase 2 thêm taxonomy và workspac
 | 6 | Full-screen Learning Workspace | Đã có shell thống nhất, detail tabs, Focus, cuộn riêng, panel resize/collapse, mobile list/detail và state theo workspace |
 | 7 | Contextual Vocabulary, Readings & Example Sentences | Đã có 820 nghĩa Việt canonical, lexical JMdict chọn lọc, Reading Map/câu/Reading Mode; N2/N1 và nhiều sense còn thiếu, thẩm định độc lập pending |
 | 8 | Kanji Builder, Practice & Spaced Repetition | Đã có eligibility/practice, FSRS-6, phiên ôn, Builder và luyện nét tự đánh giá; storage hữu hạn và quality backlog giữ rõ |
-| 9 | Personalized Learning Path | Chưa triển khai |
+| 9 | Personalized Learning Path | Đã có mô hình 8 kỹ năng, kế hoạch giải thích được, bản đồ cục bộ, điểm yếu/analytics và archive có kiểm chứng; storage/browser/review giới hạn được ghi rõ |
 | 10 | Offline Packaging & Final Polish | Chưa hoàn thiện toàn diện; dữ liệu Phase 1 đã được nhúng offline |
 
 Phase 3 giữ riêng ngữ cảnh SVG, không thay subtree bằng phân rã đứng riêng của ký tự. Nhãn phon chỉ là metadata chưa thẩm định; không tạo cạnh biểu âm/biểu nghĩa hoặc từ nguyên.
@@ -34,4 +34,6 @@ Phase 7 đã thêm [kiến thức Việt/từ vựng/câu và Reading Mode](docs
 
 Phase 8 đã triển khai [practice/Builder/SRS](docs/PHASE_8_PRACTICE_SRS.md), giữ progress envelope cũ và thêm namespace versioned. Thẻ nghĩa, Hán Việt, từ, reading, cloze, confusion, Builder và viết có eligibility riêng; 3 MiB sau mã hóa là ngưỡng chặn an toàn, không phải history vô hạn. [Quality track Phase 7.1](docs/KNOWLEDGE_QUALITY_BACKLOG.md) vẫn cần hoàn thiện.
 
-Đề xuất Phase 9: lộ trình cá nhân dựa trên từng kỹ năng và quality gates, giải thích được lý do gợi ý, giữ tự nhớ/trắc nghiệm/viết tự đánh giá riêng. Nghiên cứu lưu trữ/archive history có backup và consent rõ trước khi vượt giới hạn; không tự xóa, tối ưu FSRS hoặc suy năng lực từ interval/Top-1 khi chưa có bằng chứng. Phase 8 chưa xây Knowledge Map hoặc learning-path algorithm mới.
+Phase 9 đã triển khai [lộ trình cá nhân](docs/PHASE_9_PERSONALIZED_LEARNING.md), giữ due FSRS và canonical knowledge. localStorage + archive/checkpoint được chọn sau probe IndexedDB/file://; compact cần read-back verification và xác nhận, không prune. Giới hạn 3 MiB/card states, bộ archive bên ngoài, một tab ghi và phạm vi lịch sử được giữ rõ. Simulation là kiểm thử phần mềm, không chứng minh hiệu quả học.
+
+Trước final release: thực hiện Phase 7.1 theo [kế hoạch](docs/KNOWLEDGE_QUALITY_BACKLOG.md), thẩm định Nhật–Việt độc lập, bổ sung linked sentence targets, đánh giá handwriting thật và browser/accessibility thực tế. Phase 10 mới là đề xuất polish/compatibility/recovery lớn hơn; chưa triển khai, không deploy trong Phase 9.
