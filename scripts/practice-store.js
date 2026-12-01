@@ -53,7 +53,7 @@
   const chosen=(a===undefined||right.events.length>left.events.length?right:left);return validate({...left,...right,settings:{...left.settings,...right.settings},events:combined,cards,session:chosen.session});
  }
  function effective(s){const active=[];for(const e of s.events)if(e.kind==='review')active.push(e);else active.pop();return active}
- function analytics(events){const modes=['recall','multiple-choice','self','builder','writing'],empty=()=>({reviews:0,correct:0,measured:0,selfRemembered:0}),byMode=Object.fromEntries(modes.map(m=>[m,empty()])),byType={};
+ function analytics(events){const modes=['recall','multiple-choice','self','builder','writing'],empty=()=>({reviews:0,correct:0,measured:0,selfRemembered:0}),byMode=Object.fromEntries(modes.map(m=>[m,empty()])),byType=Object.create(null);
   for(const e of events){const type=e.cardId.split(':')[1]||'other';if(!byType[type])byType[type]={reviews:0,modes:Object.fromEntries(modes.map(m=>[m,empty()]))};byType[type].reviews++;
    for(const row of [byMode[e.mode],byType[type].modes[e.mode]]){row.reviews++;if(e.rating>=3)row.selfRemembered++;if(['recall','multiple-choice','builder'].includes(e.mode)&&!e.helped&&['correct','incorrect'].includes(e.outcome)){row.measured++;if(e.outcome==='correct')row.correct++}}
   }return {byMode,byType};
