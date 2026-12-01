@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "baseline": "d5e9b793270507d883994af08104b0ae446d3343",
+  "n5Preservation": {
+    "count": 84,
+    "source": "data/n5-review.json",
+    "reviewStatus": "editorial-self-review-independent-pending",
+    "action": "preserved-without-overwriting-existing-meanings"
+  },
+  "batches": [
+    {
+      "id": "7b-n4",
+      "phase": "7B",
+      "level": "N4",
+      "path": "data/knowledge-batches/7b-n4.tsv",
+      "sha256": "30188bcebd427cb28d5d1cf5d1d98537ae87ba32eb853e2f0909f61e85388955",
+      "count": 169,
+      "reason": "Add selected useful Vietnamese paraphrases from exact Japanese KANJIDIC2 glosses; preserve prior values and mark independent review pending.",
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "id": "7c-n3-01",
+      "phase": "7C",
+      "level": "N3",
+      "path": "data/knowledge-batches/7c-n3-01.tsv",
+      "sha256": "343befd469c7768efceeaaea46adc54ebf19a6d47248447f2a81c9ad47033ccd",
+      "count": 129,
+      "reason": "Add selected useful Vietnamese paraphrases from exact Japanese KANJIDIC2 glosses; preserve prior values and mark independent review pending.",
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "id": "7c-n3-02",
+      "phase": "7C",
+      "level": "N3",
+      "path": "data/knowledge-batches/7c-n3-02.tsv",
+      "sha256": "a817fdb0806bf75ea63934aa44c9964e855b52a37bdddffdafbdefd95941162f",
+      "count": 129,
+      "reason": "Add selected useful Vietnamese paraphrases from exact Japanese KANJIDIC2 glosses; preserve prior values and mark independent review pending.",
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "id": "7c-n3-03",
+      "phase": "7C",
+      "level": "N3",
+      "path": "data/knowledge-batches/7c-n3-03.tsv",
+      "sha256": "e488494785268e3820a767535cfeba25f57d4f3e08d55d0bd12c256078c4dd26",
+      "count": 129,
+      "reason": "Add selected useful Vietnamese paraphrases from exact Japanese KANJIDIC2 glosses; preserve prior values and mark independent review pending.",
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "id": "7d-n2-01",
+      "phase": "7D",
+      "level": "N2",
+      "path": "data/knowledge-batches/7d-n2-01.tsv",
+      "sha256": "5e66c8868ac50aca31827949888ad01d54ecae9c45d1c40e0e2a794cba877bef",
+      "count": 50,
+      "reason": "Add selected useful Vietnamese paraphrases from exact Japanese KANJIDIC2 glosses; preserve prior values and mark independent review pending.",
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "id": "7d-n2-02",
+      "phase": "7D",
+      "level": "N2",
+      "path": "data/knowledge-batches/7d-n2-02.tsv",
+      "sha256": "57e4ce64d394f3bbe4ea266bb19a114d4f0a15cc5d060492d253c97050eb3bf2",
+      "count": 50,
+      "reason": "Add selected useful Vietnamese paraphrases from exact Japanese KANJIDIC2 glosses; preserve prior values and mark independent review pending.",
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "id": "7d-n1-01",
+      "phase": "7D",
+      "level": "N1",
+      "path": "data/knowledge-batches/7d-n1-01.tsv",
+      "sha256": "8f28b5f6f75ff22f5f4de0ab4735294ffd00638bad7cf5ec6b545c117764ebaf",
+      "count": 50,
+      "reason": "Add selected useful Vietnamese paraphrases from exact Japanese KANJIDIC2 glosses; preserve prior values and mark independent review pending.",
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "id": "7d-n1-02",
+      "phase": "7D",
+      "level": "N1",
+      "path": "data/knowledge-batches/7d-n1-02.tsv",
+      "sha256": "03e4d0e1ec60ab6512e98aabf72bfec92757e968c05b3bbb312bc005eaa14335",
+      "count": 30,
+      "reason": "Add selected useful Vietnamese paraphrases from exact Japanese KANJIDIC2 glosses; preserve prior values and mark independent review pending.",
+      "reviewStatus": "editorial-self-review-independent-pending"
+    }
+  ]
+}
