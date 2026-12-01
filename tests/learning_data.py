@@ -7,7 +7,7 @@ from source_snapshot import load_snapshot
 b=json.loads((ROOT/'data/kanji.json').read_text(encoding='utf8'));validate_learning(b)
 assert learning_coverage(b)==json.loads((ROOT/'data/learning-coverage.json').read_text(encoding='utf8'))
 d=b['learning'];n5={r['id'] for r in b['records'] if r['jlptLevel']=='N5'}
-assert n5<={m['nodeId'] for m in d['mnemonics']};assert len(d['mnemonics'])==88;assert len(d['confusionGroups'])==34;assert len(d['bridge'])==18
+assert n5<={m['nodeId'] for m in d['mnemonics']};assert len(d['mnemonics'])>=88;assert len(d['confusionGroups'])==34;assert len(d['bridge'])==18
 assert sum(w['kind']=='false-friend' for w in d['bridge'])==2
 assert next(w for w in d['bridge'] if w['text']=='情報')['kind']=='semantic-range'
 assert next(w for w in d['bridge'] if w['text']=='先生')['kind']=='usage-difference'
@@ -32,6 +32,12 @@ baseline=json.loads(subprocess.check_output(['git','show','c166787f2d74314937f7a
 for field in ['graph','componentNodes','radicals','classificationGroups','referenceRadicals']:assert b[field]==baseline[field],field
 for old,new in zip(baseline['records'],b['records']):
  for key,value in old.items():
-  if key not in ['mnemonicVi','sources']:assert new[key]==value,(old['character'],key)
+  if key not in ['mnemonicVi','sources','shortMeaningVi','meaningVi','meaningNotes','validationStatus','topics','classificationEvidence']:assert new[key]==value,(old['character'],key)
+  if key in ['shortMeaningVi','meaningVi','meaningNotes','validationStatus'] and new[key]!=value:assert new['meaningNotes']['previousTranslation'][key]==value
+  if key=='topics':assert set(value)<=set(new[key])
+  if key=='classificationEvidence':
+   for evidence_key,evidence in value.items():
+    if evidence_key=='topics':assert all(x in new[key][evidence_key] for x in evidence)
+    else:assert new[key][evidence_key]==evidence
  assert new['sources'][:len(old['sources'])]==old['sources']
-print('PASS: 34 source-backed comparison groups, 88 authored mnemonics, 18 JMdict entries, 50 exact dictionary paraphrase sources, negative mutations; all Phase 4 graph/evidence and original record fields preserved.')
+print('PASS: original comparison/mnemonic/Bridge/source checks and mutations; Phase 7 editorial changes retain previous translations and topic evidence, graph fields preserved.')

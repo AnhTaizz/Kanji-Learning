@@ -1,7 +1,7 @@
 const {chromium,firefox,webkit}=require('../.work/node_modules/playwright');
 const fs=require('node:fs/promises'),fsSync=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict'),{pathToFileURL}=require('node:url');
 const {menuAction,note,sidebar}=require('./ui.cjs');
-const dir='docs/evidence/phase6',url=pathToFileURL(path.resolve('Kanji_N5-N1_Workspace.html')).href,results=[],extraBrowsers=[];
+const dir=process.env.KANJI_EVIDENCE||'docs/evidence/phase6',url=pathToFileURL(path.resolve('Kanji_N5-N1_Workspace.html')).href,results=[],extraBrowsers=[];
 (async()=>{
  await fs.mkdir(dir,{recursive:true});const browser=await chromium.launch({executablePath:process.env.KANJI_BROWSER||'C:/Program Files/Google/Chrome/Application/chrome.exe'});
  const context=await browser.newContext({offline:true,viewport:{width:1366,height:768}}),page=await context.newPage(),errors=[],http=[];

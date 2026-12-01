@@ -30,7 +30,7 @@ def main():
             if ok:assert result.returncode==0,result.stderr
             else:assert result.returncode!=0,'Invalid input unexpectedly accepted'
         run('build_data.py')
-        for name in ['data/kanji.json','data/coverage.json','data/classification-coverage.json','data/graph-coverage.json','data/graph-issues.json','data/n5-decomposition-review.json','data/recognition-templates.json','data/learning-coverage.json','Kanji_N5-N1_Workspace.html']:
+        for name in ['data/kanji.json','data/coverage.json','data/classification-coverage.json','data/graph-coverage.json','data/graph-issues.json','data/n5-decomposition-review.json','data/recognition-templates.json','data/learning-coverage.json','data/knowledge-coverage.json','data/linguistic-review-queue.json','Kanji_N5-N1_Workspace.html']:
             assert (target/name).read_bytes()==(ROOT/name).read_bytes(), 'Fresh rebuild differs: '+name
         run('package_html.py')
         assert (target/'Kanji_N5-N1_Workspace.html').read_bytes()==(ROOT/'Kanji_N5-N1_Workspace.html').read_bytes()
@@ -48,6 +48,7 @@ def main():
         curated_path.write_text(json.dumps(curated,ensure_ascii=False),encoding='utf-8')
         learning_path=target/'data/learning-curated.json';learning=json.loads(learning_path.read_text(encoding='utf8'));learning['mnemonics'][0]['textVi']='Synthetic future mnemonic edit, isolated fixture';learning_path.write_text(json.dumps(learning),encoding='utf8')
         bridge_path=target/'data/bridge-curated.json';bridge=json.loads(bridge_path.read_text(encoding='utf8'));bridge['records'][0]['noteVi']='Synthetic future bridge editorial edit';bridge_path.write_text(json.dumps(bridge),encoding='utf8')
+        sentence_path=target/'data/sentences-curated.json';sentences=json.loads(sentence_path.read_text(encoding='utf8'));sentences['records'][0]['meaningVi']='Synthetic future translation, isolated fixture';sentence_path.write_text(json.dumps(sentences),encoding='utf8')
         run('build_data.py');run('build_data.py')
         produced=json.loads((target/'data/kanji.json').read_text(encoding='utf-8'))
         row=next(r for r in produced['records'] if r['character']=='木')
@@ -55,6 +56,8 @@ def main():
         assert produced['classificationGroups']==curated['classificationGroups']
         assert produced['learning']['mnemonics'][0]['textVi']==learning['mnemonics'][0]['textVi']
         assert produced['learning']['bridge'][0]['noteVi']==bridge['records'][0]['noteVi']
+        assert produced['lexicon']['sentences'][0]['meaningVi']==sentences['records'][0]['meaningVi']
+        assert json.loads(sentence_path.read_text(encoding='utf8'))==sentences
         assert json.loads(learning_path.read_text(encoding='utf8'))==learning and json.loads(bridge_path.read_text(encoding='utf8'))==bridge
         # Unknown curation keys/characters fail before output writes; no silently discarded edits.
         before=(target/'data/kanji.json').read_bytes()

@@ -1,0 +1,109 @@
+{
+  "browser": "158.0.8127.38",
+  "viewport": "1366x768",
+  "results": [
+    {
+      "file": ".work/phase6-baseline.html",
+      "bytes": 17103002,
+      "samples": [
+        {
+          "readyMs": 1287,
+          "startupHeap": 35964484,
+          "afterHeap": 36020368,
+          "lexical": null,
+          "errors": [],
+          "http": []
+        },
+        {
+          "readyMs": 1334,
+          "startupHeap": 35964508,
+          "afterHeap": 36020392,
+          "lexical": null,
+          "errors": [],
+          "http": []
+        },
+        {
+          "readyMs": 1552,
+          "startupHeap": 35963540,
+          "afterHeap": 36019424,
+          "lexical": null,
+          "errors": [],
+          "http": []
+        }
+      ]
+    },
+    {
+      "file": "Kanji_N5-N1_Workspace.html",
+      "bytes": 20584362,
+      "samples": [
+        {
+          "readyMs": 1098,
+          "startupHeap": 43378760,
+          "afterHeap": 45297136,
+          "lexical": {
+            "initializedAtStartup": false,
+            "firstTabMs": 149.39999997615814,
+            "index": {
+              "initialized": true,
+              "indexMs": 46.09999990463257
+            },
+            "searchMs": [
+              1.600000023841858,
+              0.5,
+              0.5,
+              0.2999999523162842,
+              0.3999999761581421
+            ]
+          },
+          "errors": [],
+          "http": []
+        },
+        {
+          "readyMs": 1406,
+          "startupHeap": 43378452,
+          "afterHeap": 45296716,
+          "lexical": {
+            "initializedAtStartup": false,
+            "firstTabMs": 108.90000009536743,
+            "index": {
+              "initialized": true,
+              "indexMs": 34.700000047683716
+            },
+            "searchMs": [
+              0.5999999046325684,
+              0.30000007152557373,
+              0.19999992847442627,
+              0.3999999761581421,
+              0.30000007152557373
+            ]
+          },
+          "errors": [],
+          "http": []
+        },
+        {
+          "readyMs": 1223,
+          "startupHeap": 43378056,
+          "afterHeap": 45296564,
+          "lexical": {
+            "initializedAtStartup": false,
+            "firstTabMs": 127.5,
+            "index": {
+              "initialized": true,
+              "indexMs": 31.5
+            },
+            "searchMs": [
+              1.5999999046325684,
+              0.7000000476837158,
+              0.5,
+              0.7000000476837158,
+              0.3999999761581421
+            ]
+          },
+          "errors": [],
+          "http": []
+        }
+      ]
+    }
+  ],
+  "note": "Three fresh offline contexts each; warm OS cache possible. JS/DOM operations exclude complete paint; heap after explicit GC is not peak RSS. Prototype comparison measures lossless packing alternatives, not handwriting accuracy."
+}
