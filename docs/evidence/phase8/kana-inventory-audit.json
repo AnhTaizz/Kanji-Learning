@@ -1,0 +1,88 @@
+{
+  "sourceVersion": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417",
+  "method": "All legal spelling-reading pairs of every matching entry in full JMdict_e archive at pinned SHA256; re_restr/re_nokanji/stagk/stagr respected. This is source concordance, not independent linguistic review.",
+  "spellings": {
+    "学校": {
+      "fullPinReadings": [
+        "がっこう"
+      ],
+      "selectedReadings": [
+        "がっこう"
+      ],
+      "completeAtPin": true
+    },
+    "学生": {
+      "fullPinReadings": [
+        "がくしょう",
+        "がくせい",
+        "がくそう"
+      ],
+      "selectedReadings": [
+        "がくせい"
+      ],
+      "completeAtPin": false
+    },
+    "先生": {
+      "fullPinReadings": [
+        "せんしょう",
+        "せんじょう",
+        "せんせい",
+        "ぜんじょう",
+        "シーサン"
+      ],
+      "selectedReadings": [
+        "せんせい"
+      ],
+      "completeAtPin": false
+    },
+    "電車": {
+      "fullPinReadings": [
+        "でんしゃ"
+      ],
+      "selectedReadings": [
+        "でんしゃ"
+      ],
+      "completeAtPin": true
+    },
+    "図書館": {
+      "fullPinReadings": [
+        "ずしょかん",
+        "としょかん"
+      ],
+      "selectedReadings": [
+        "ずしょかん",
+        "としょかん"
+      ],
+      "completeAtPin": true
+    },
+    "水曜日": {
+      "fullPinReadings": [
+        "すいようび"
+      ],
+      "selectedReadings": [
+        "すいようび"
+      ],
+      "completeAtPin": true
+    },
+    "木曜日": {
+      "fullPinReadings": [
+        "もくようび"
+      ],
+      "selectedReadings": [
+        "もくようび"
+      ],
+      "completeAtPin": true
+    },
+    "日本語": {
+      "fullPinReadings": [
+        "にっぽんご",
+        "にほんご"
+      ],
+      "selectedReadings": [
+        "にっぽんご",
+        "にほんご"
+      ],
+      "completeAtPin": true
+    }
+  }
+}

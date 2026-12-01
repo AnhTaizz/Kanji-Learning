@@ -1,0 +1,250 @@
+{
+  "version": 1,
+  "meaningChoices": [
+    {
+      "target": "木",
+      "distractors": [
+        "水",
+        "火",
+        "金"
+      ],
+      "rationaleVi": "Nhóm khái niệm cụ thể khác nhau trong các nghĩa thông dụng đang học; đã tự rà soát, không coi khác chuỗi là đủ chứng minh khác nghĩa.",
+      "sourceId": "kanjidic2",
+      "locator": "木",
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "target": "水",
+      "distractors": [
+        "木",
+        "火",
+        "金"
+      ],
+      "rationaleVi": "Nhóm khái niệm cụ thể khác nhau trong các nghĩa thông dụng đang học; đã tự rà soát, không coi khác chuỗi là đủ chứng minh khác nghĩa.",
+      "sourceId": "kanjidic2",
+      "locator": "水",
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "target": "火",
+      "distractors": [
+        "木",
+        "水",
+        "金"
+      ],
+      "rationaleVi": "Nhóm khái niệm cụ thể khác nhau trong các nghĩa thông dụng đang học; đã tự rà soát, không coi khác chuỗi là đủ chứng minh khác nghĩa.",
+      "sourceId": "kanjidic2",
+      "locator": "火",
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "target": "金",
+      "distractors": [
+        "木",
+        "水",
+        "火"
+      ],
+      "rationaleVi": "Nhóm khái niệm cụ thể khác nhau trong các nghĩa thông dụng đang học; đã tự rà soát, không coi khác chuỗi là đủ chứng minh khác nghĩa.",
+      "sourceId": "kanjidic2",
+      "locator": "金",
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "target": "山",
+      "distractors": [
+        "川",
+        "口",
+        "耳"
+      ],
+      "rationaleVi": "Nhóm khái niệm cụ thể khác nhau trong các nghĩa thông dụng đang học; đã tự rà soát, không coi khác chuỗi là đủ chứng minh khác nghĩa.",
+      "sourceId": "kanjidic2",
+      "locator": "山",
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "target": "川",
+      "distractors": [
+        "山",
+        "口",
+        "耳"
+      ],
+      "rationaleVi": "Nhóm khái niệm cụ thể khác nhau trong các nghĩa thông dụng đang học; đã tự rà soát, không coi khác chuỗi là đủ chứng minh khác nghĩa.",
+      "sourceId": "kanjidic2",
+      "locator": "川",
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "target": "口",
+      "distractors": [
+        "山",
+        "川",
+        "耳"
+      ],
+      "rationaleVi": "Nhóm khái niệm cụ thể khác nhau trong các nghĩa thông dụng đang học; đã tự rà soát, không coi khác chuỗi là đủ chứng minh khác nghĩa.",
+      "sourceId": "kanjidic2",
+      "locator": "口",
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "target": "耳",
+      "distractors": [
+        "山",
+        "川",
+        "口"
+      ],
+      "rationaleVi": "Nhóm khái niệm cụ thể khác nhau trong các nghĩa thông dụng đang học; đã tự rà soát, không coi khác chuỗi là đủ chứng minh khác nghĩa.",
+      "sourceId": "kanjidic2",
+      "locator": "耳",
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "target": "父",
+      "distractors": [
+        "母",
+        "犬",
+        "猫"
+      ],
+      "rationaleVi": "Nhóm khái niệm cụ thể khác nhau trong các nghĩa thông dụng đang học; đã tự rà soát, không coi khác chuỗi là đủ chứng minh khác nghĩa.",
+      "sourceId": "kanjidic2",
+      "locator": "父",
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "target": "母",
+      "distractors": [
+        "父",
+        "犬",
+        "猫"
+      ],
+      "rationaleVi": "Nhóm khái niệm cụ thể khác nhau trong các nghĩa thông dụng đang học; đã tự rà soát, không coi khác chuỗi là đủ chứng minh khác nghĩa.",
+      "sourceId": "kanjidic2",
+      "locator": "母",
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "target": "犬",
+      "distractors": [
+        "父",
+        "母",
+        "猫"
+      ],
+      "rationaleVi": "Nhóm khái niệm cụ thể khác nhau trong các nghĩa thông dụng đang học; đã tự rà soát, không coi khác chuỗi là đủ chứng minh khác nghĩa.",
+      "sourceId": "kanjidic2",
+      "locator": "犬",
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "target": "猫",
+      "distractors": [
+        "父",
+        "母",
+        "犬"
+      ],
+      "rationaleVi": "Nhóm khái niệm cụ thể khác nhau trong các nghĩa thông dụng đang học; đã tự rà soát, không coi khác chuỗi là đủ chứng minh khác nghĩa.",
+      "sourceId": "kanjidic2",
+      "locator": "猫",
+      "reviewStatus": "editorial-self-review-independent-pending"
+    }
+  ],
+  "kanaChoices": [
+    {
+      "spelling": "学校",
+      "acceptedReadings": [
+        "がっこう"
+      ],
+      "distractors": [
+        "がくせい",
+        "すいようび",
+        "ずしょかん"
+      ],
+      "sourceId": "jmdict-lexical",
+      "sourceVersion": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417",
+      "locator": "Full JMdict_e spelling scan: 学校",
+      "rationaleVi": "Đối chiếu mọi entry của spelling trong full archive đúng pin. Distractors là kana từ khác, không thuộc bất kỳ reading hợp lệ nào của spelling này trong pin.",
+      "reviewStatus": "source-concordant-editorial-self-review-independent-pending"
+    },
+    {
+      "spelling": "電車",
+      "acceptedReadings": [
+        "でんしゃ"
+      ],
+      "distractors": [
+        "がくせい",
+        "がっこう",
+        "すいようび"
+      ],
+      "sourceId": "jmdict-lexical",
+      "sourceVersion": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417",
+      "locator": "Full JMdict_e spelling scan: 電車",
+      "rationaleVi": "Đối chiếu mọi entry của spelling trong full archive đúng pin. Distractors là kana từ khác, không thuộc bất kỳ reading hợp lệ nào của spelling này trong pin.",
+      "reviewStatus": "source-concordant-editorial-self-review-independent-pending"
+    },
+    {
+      "spelling": "図書館",
+      "acceptedReadings": [
+        "ずしょかん",
+        "としょかん"
+      ],
+      "distractors": [
+        "がくせい",
+        "がっこう",
+        "すいようび"
+      ],
+      "sourceId": "jmdict-lexical",
+      "sourceVersion": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417",
+      "locator": "Full JMdict_e spelling scan: 図書館",
+      "rationaleVi": "Đối chiếu mọi entry của spelling trong full archive đúng pin. Distractors là kana từ khác, không thuộc bất kỳ reading hợp lệ nào của spelling này trong pin.",
+      "reviewStatus": "source-concordant-editorial-self-review-independent-pending"
+    },
+    {
+      "spelling": "水曜日",
+      "acceptedReadings": [
+        "すいようび"
+      ],
+      "distractors": [
+        "がくせい",
+        "がっこう",
+        "ずしょかん"
+      ],
+      "sourceId": "jmdict-lexical",
+      "sourceVersion": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417",
+      "locator": "Full JMdict_e spelling scan: 水曜日",
+      "rationaleVi": "Đối chiếu mọi entry của spelling trong full archive đúng pin. Distractors là kana từ khác, không thuộc bất kỳ reading hợp lệ nào của spelling này trong pin.",
+      "reviewStatus": "source-concordant-editorial-self-review-independent-pending"
+    },
+    {
+      "spelling": "木曜日",
+      "acceptedReadings": [
+        "もくようび"
+      ],
+      "distractors": [
+        "がくせい",
+        "がっこう",
+        "すいようび"
+      ],
+      "sourceId": "jmdict-lexical",
+      "sourceVersion": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417",
+      "locator": "Full JMdict_e spelling scan: 木曜日",
+      "rationaleVi": "Đối chiếu mọi entry của spelling trong full archive đúng pin. Distractors là kana từ khác, không thuộc bất kỳ reading hợp lệ nào của spelling này trong pin.",
+      "reviewStatus": "source-concordant-editorial-self-review-independent-pending"
+    },
+    {
+      "spelling": "日本語",
+      "acceptedReadings": [
+        "にっぽんご",
+        "にほんご"
+      ],
+      "distractors": [
+        "がくせい",
+        "がっこう",
+        "すいようび"
+      ],
+      "sourceId": "jmdict-lexical",
+      "sourceVersion": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417",
+      "locator": "Full JMdict_e spelling scan: 日本語",
+      "rationaleVi": "Đối chiếu mọi entry của spelling trong full archive đúng pin. Distractors là kana từ khác, không thuộc bất kỳ reading hợp lệ nào của spelling này trong pin.",
+      "reviewStatus": "source-concordant-editorial-self-review-independent-pending"
+    }
+  ],
+  "reviewStatus": "editorial-self-review-independent-pending"
+}
