@@ -10,7 +10,7 @@ Phase 0–1 và hardening đã triển khai. Phase 2 thêm taxonomy và workspac
 | 3 | Kanji Knowledge Graph & Recursive Decomposition | Đã có cây occurrence KanjiVG, truy ngược, graph/DNA và tô nét; giữ các giới hạn nguồn |
 | 4 | Component Explorer, Radical Explorer, Kanji Families & Handwriting Search | Đã có explorer/họ hình dạng, canvas, Top 10 và Lab; nhận diện thử nghiệm, benchmark chữ viết tay thật NOT RUN |
 | 5 | Similar Kanji, Vietnamese Mnemonics & Hán Việt Bridge | Đã có so sánh 2–4 glyph, 34 nhóm, 88 mẹo, mẹo cá nhân và 18 mục Bridge; biên soạn chờ thẩm định độc lập |
-| 6 | Full-screen Learning Workspace | Chưa triển khai thiết kế mới; giữ nút toàn màn hình cũ |
+| 6 | Full-screen Learning Workspace | Đã có shell thống nhất, detail tabs, Focus, cuộn riêng, panel resize/collapse, mobile list/detail và state theo workspace |
 | 7 | Contextual Vocabulary, Readings & Example Sentences | Chưa triển khai |
 | 8 | Kanji Builder, Practice & Spaced Repetition | Chưa triển khai SRS; giữ flashcard cơ bản |
 | 9 | Personalized Learning Path | Chưa triển khai |
@@ -28,4 +28,6 @@ Phase 4 đã triển khai (xem [báo cáo](docs/PHASE_4_COMPONENT_HANDWRITING.md
 
 Phase 5 đã triển khai [so sánh/mẹo nhớ/Bridge](docs/PHASE_5_COMPARISON_MNEMONICS.md). Các gợi ý thuật toán, nhóm biên soạn, chung thành phần/cách đọc và cặp cá nhân được giữ riêng; không có kết luận biểu âm/từ nguyên từ hình dạng. Recognition real handwriting vẫn NOT RUN.
 
-Phase 6 đề xuất: workspace tập trung cho phiên học với bố cục so sánh/ghi nhớ dễ chuyển, điều hướng và focus rõ trên mobile, tối ưu thao tác qua kiểm thử người dùng; giữ toàn bộ source context/tiến độ. Chưa thực hiện redesign Phase 6 trong nhiệm vụ Phase 5.
+Phase 6 đã triển khai [workspace thống nhất](docs/PHASE_6_UNIFIED_WORKSPACE.md); giữ source context/tiến độ và các engine Phase 0–5. Chưa triển khai SRS, thay thuật toán nhận diện hoặc các Phase 7–10.
+
+Đề xuất Phase 7: mở rộng từ vựng theo nguyên từ Nhật với nguồn/version/license và spelling/kana/sense restrictions rõ; thêm cách đọc, nghĩa Việt theo ngữ cảnh và câu ví dụ có quyền phân phối offline. Giữ riêng Hán Việt và cách đọc Nhật, kiểm tra concordance và tổ chức thẩm định Việt/Japanese độc lập. Chưa nhập các dữ liệu này trong Phase 6.
