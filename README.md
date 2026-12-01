@@ -2,7 +2,9 @@
 
 Công cụ học Kanji cá nhân dành cho người Việt, từ N5 đến N1. Học qua chữ, âm Hán Việt và nghĩa tiếng Nhật diễn giải bằng tiếng Việt; hướng tới học qua cấu tạo và mối quan hệ giữa các chữ.
 
-Mở trực tiếp **[Kanji_N5-N1_Workspace.html](Kanji_N5-N1_Workspace.html)** bằng Chrome hoặc Edge. Không cần cài runtime, chạy server hay kết nối Internet. Toàn bộ 2.383 bản ghi, dữ liệu nét/đồ thị, mẫu nhận diện, lớp học tập và mã ứng dụng nằm trong HTML (~17,10 MB). Các liên kết nguồn bên ngoài cần Internet.
+Mở trực tiếp **[Kanji_N5-N1_Workspace.html](Kanji_N5-N1_Workspace.html)** bằng Chrome hoặc Edge. Không cần cài runtime, chạy server hay kết nối Internet. Toàn bộ 2.383 bản ghi, dữ liệu nét/đồ thị, nhận diện, từ vựng/câu và mã ứng dụng nằm trong HTML (~20,58 MB). Các liên kết nguồn bên ngoài cần Internet.
+
+**Phase 7** bổ sung nghĩa Việt cho toàn bộ N4/N3 và batch 100 N2 + 80 N1; N5 giữ nguyên, tổng 820/2.383 có nghĩa Việt canonical. Tab **Hán Việt · Từ** có từ JMdict, kana/sense, nghĩa Việt khi đã biên soạn, Reading Map, lọc và phân trang. **Đọc câu** (phím `R`) cho tra từ, xem câu, bật/tắt furigana nguyên từ/bản dịch, nhấp Kanji để mở graph rồi quay lại đúng câu. Có 3.290 lexical entries chọn lọc và 176 câu nguyên tác dự án; bản Việt/câu/mapping đều tự rà soát, chưa thẩm định độc lập. 今日/大人/明日 giữ kana nguyên từ, không tự chia từng Kanji. Dán văn bản riêng chỉ tra ký tự, không tự dịch/token hóa hoặc gửi mạng. Xem [báo cáo Phase 7](docs/PHASE_7_KNOWLEDGE_ENRICHMENT.md), coverage và hàng chờ duyệt có thể xuất trong Reading Mode.
 
 - Chọn cấp, tìm chữ/Hán Việt có hoặc không dấu/nghĩa Việt/cách đọc. Tìm kiếm cũng bao gồm bộ thủ và nghĩa Anh trong nguồn.
 - Mỗi thẻ có chữ, âm Hán Việt, nghĩa Việt ngắn và trạng thái học. Dữ liệu còn thiếu được báo bằng tiếng Việt.
@@ -39,3 +41,5 @@ Dữ liệu chuẩn và bản dịch phái sinh dùng [CC BY-SA 4.0](docs/licens
 Kiểm thử Phase 5: `python tests/learning_data.py`, `node tests/similarity.cjs`, `node tests/personal-learning.cjs`, `node tests/comparison-browser.cjs`, `node tests/recognition-track-browser.cjs`. Đặt `KANJI_EVIDENCE=docs/evidence/phase5` khi chạy các regression cũ. `node tests/learning-performance.cjs` đo baseline HTML Phase 4 đã lưu ở `.work/phase4-baseline.html` và bản hiện tại, không cần mạng.
 
 Kiểm thử Phase 6: `node tests/phase6.cjs` chạy data/API/browser và ghi exit code từng suite vào `docs/evidence/phase6`; có thể dùng `--data`, `--api`, `--browser` riêng. Giữ 128 browser checks cũ và thêm 28 workspace checks; contrast token và fullscreen headful có báo cáo riêng. `node tests/workspace-performance.cjs --baseline` và không có cờ đo trước/sau bằng profile offline mới. Cần Playwright trong `.work/node_modules` và Chrome cho các công cụ phát triển này; không thêm phụ thuộc cho người học.
+
+Kiểm thử hiện tại Phase 7: `node tests/phase7.cjs` (hoặc `--data`, `--api`, `--browser`); giữ 156 browser checks/73 API và thêm lexical/source/reading/sentence checks. `node tests/knowledge-performance.cjs`, `python scripts/profile_knowledge.py` đo dung lượng/latency/heap; `python tests/knowledge_data.py` kiểm source restrictions, spans, preservation và review gaps. Inputs mới: manifest/batch TSV nghĩa, `vocabulary-curated.tsv`, `reading-curated.json`, `sentences-curated.json`; generated `kanji.json` không sửa trực tiếp. Không có SRS Phase 8.
