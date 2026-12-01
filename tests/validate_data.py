@@ -71,7 +71,8 @@ def main():
     assert classification_coverage(bundle)==json.loads((ROOT/'data/classification-coverage.json').read_text(encoding='utf-8')), 'Classification coverage stale'
     html=(ROOT/'Kanji_N5-N1_Workspace.html').read_text(encoding='utf-8')
     embedded=re.search(r'<script type="application/json" id="kanjiDataset">(.*?)</script>',html,re.S).group(1)
-    assert json.loads(embedded)==bundle, 'HTML bundle is stale'
+    from bundle_codec import decode
+    assert decode(json.loads(embedded))==bundle, 'HTML bundle is stale or runtime packing lost evidence'
     runtime=re.search(r"<script>\s*('use strict';.*?)</script>",html,re.S).group(1)
     assert runtime.strip()==runtime_source(ROOT).strip(), 'HTML runtime is stale'
     assert 'fetch(' not in runtime, 'Runtime must not fetch dictionary data'

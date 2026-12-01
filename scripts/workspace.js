@@ -201,13 +201,14 @@ function gradeFlash(status){
 function loadData(){
  try{
   const initStarted=performance.now();
-  dataset=JSON.parse($('kanjiDataset').textContent);allKanji=dataset.records;
+  const packed=JSON.parse($('kanjiDataset').textContent),decodedStarted=performance.now();
+  dataset=KanjiBundleCodec.decode(packed);allKanji=dataset.records;
   const parsedAt=performance.now();
   if(dataset.schemaVersion!==1||!allKanji.length)throw Error('Sai phiên bản dữ liệu.');
   classificationIndex=KanjiClassification.createIndex(dataset,statusOf);
   $('gradeFilter').innerHTML='<option value="">Tất cả lớp</option>'+[...classificationIndex.groups.values()].filter(g=>g.dimension==='grade').map(g=>`<option value="${esc(g.id)}">${esc(g.nameVi)}</option>`).join('');
   $('structureFilter').innerHTML='<option value="">Tất cả cấu trúc</option>'+[...classificationIndex.groups.values()].filter(g=>g.dimension==='structure').map(g=>`<option value="${esc(g.id)}">${esc(g.nameVi)}</option>`).join('');
-  window.KanjiLearning={classification:classificationIndex,graph:classificationIndex.graph,getFilters:classificationFilters,metrics:{dataParseMs:parsedAt-initStarted,indexMs:performance.now()-parsedAt}};
+  window.KanjiLearning={bundle:dataset,classification:classificationIndex,graph:classificationIndex.graph,getFilters:classificationFilters,metrics:{dataParseMs:parsedAt-initStarted,decodeMs:parsedAt-decodedStarted,indexMs:performance.now()-parsedAt}};
   selected=allKanji.find(k=>k.jlptLevel==='N5')||allKanji[0];refresh();
   const n5=allKanji.filter(k=>k.jlptLevel==='N5'),complete=n5.filter(k=>!k.validationStatus.missingFields.length).length;
   $('dataStatus').textContent=`Dữ liệu ngoại tuyến · N5: ${complete}/${n5.length} đủ trường · Bản dịch Việt chờ thẩm định`;

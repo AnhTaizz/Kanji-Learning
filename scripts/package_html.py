@@ -2,17 +2,18 @@
 import json
 from pathlib import Path
 import re
+from bundle_codec import encode
 
 ROOT=Path(__file__).resolve().parents[1]
 
 def runtime_source(root=ROOT):
-    return '\n'.join((root/'scripts'/name).read_text(encoding='utf-8').rstrip() for name in ['graph-engine.js','classification.js','workspace.js','graph-ui.js'])
+    return '\n'.join((root/'scripts'/name).read_text(encoding='utf-8').rstrip() for name in ['bundle-codec.js','graph-engine.js','classification.js','workspace.js','graph-ui.js'])
 
 def main():
     bundle=json.loads((ROOT/'data/kanji.json').read_text(encoding='utf-8'))
     path=ROOT/'Kanji_N5-N1_Workspace.html'
     html=path.read_text(encoding='utf-8')
-    block='<script type="application/json" id="kanjiDataset">'+json.dumps(bundle,ensure_ascii=False,separators=(',',':')).replace('<','\\u003c')+'</script>'
+    block='<script type="application/json" id="kanjiDataset">'+json.dumps(encode(bundle),ensure_ascii=False,separators=(',',':')).replace('<','\\u003c')+'</script>'
     if 'id="kanjiDataset"' in html:
         html=re.sub(r'<script type="application/json" id="kanjiDataset">.*?</script>',lambda _:block,html,flags=re.S)
     else:

@@ -82,7 +82,7 @@ window.KanjiGraphUI=(()=>{
  function drawDna(){
   const tree=engine.occurrenceTree(center,{maxDepth:12,maxNodes:100});$('graphDna').replaceChildren();if(!tree)return;
   function visit(o,depth){const li=document.createElement('li'),row=document.createElement('div');row.className='dna-row';const n=engine.findNode(o.nodeId),toggle=document.createElement('button');toggle.className='btn';toggle.dataset.dnaToggle=o.id;toggle.textContent=collapsed.has(o.id)?'+':'−';toggle.setAttribute('aria-label','Mở hoặc thu nhánh '+name(n));toggle.disabled=!o.children.length;toggle.addEventListener('click',()=>toggleBranch(o.id));row.appendChild(toggle);const button=document.createElement('button');button.className='btn';button.dataset.dnaOccurrence=o.id;button.textContent=`${name(n)} · ${hv(n)} · ${positionVi[o.position]||'Chưa rõ vị trí'}${o.partial?' · một phần':''}${o.split?' · nét không liên tục':''}${o.variant?' · biến thể':''}`;nodeEvents(button,o.id,o);row.appendChild(button);li.appendChild(row);visible.push({id:o.id,depth,occurrence:o,nodeId:o.nodeId});if(!collapsed.has(o.id)){const ul=document.createElement('ul');o.children.forEach(child=>ul.appendChild(visit(child,depth+1)));li.appendChild(ul)}return li}
-  const ul=document.createElement('ul');ul.appendChild(visit(tree,0));$('graphDna').appendChild(ul);
+  const ul=document.createElement('ul');ul.appendChild(visit(tree,0));$('graphDna').appendChild(ul);return tree.truncated;
  }
  function render(){
   if(!active)return;const started=performance.now(),c=context();visible=[];renderHistory();
@@ -95,7 +95,7 @@ window.KanjiGraphUI=(()=>{
   const independent=engine.resolve(c.node.physicalNodeId||c.node.id);$('graphStandalone').disabled=!independent?.glyph||independent.occurrence?.id===c.occurrence?.id;
   drawVector(c);showEvidence(c.occurrence);
   let total=0,truncated=false,relation='HAS_COMPONENT';
-  if(mode==='dna'){drawDna();total=visible.length}
+  if(mode==='dna'){truncated=Boolean(drawDna());total=visible.length}
   else if(mode==='decomposition'){const subgraph=engine.localSubgraph(center,{maxDepth:Number($('graphDepth').value),maxNodes:28,expanded,collapsed});visible=subgraph.nodes;total=visible.length;truncated=subgraph.truncated;drawGraph(visible,subgraph.edges)}
   else{
    const levels=$('graphUseLevels').checked?levelScope:[];let rows=[];

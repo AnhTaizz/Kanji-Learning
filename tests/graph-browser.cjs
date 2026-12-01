@@ -1,7 +1,7 @@
 const {chromium}=require('../.work/node_modules/playwright');
 const fs=require('node:fs/promises'),path=require('node:path'),assert=require('node:assert/strict');
 const {pathToFileURL}=require('node:url');
-const root=path.resolve(__dirname,'..'),folder=path.join(root,'docs/evidence/phase3'),url=pathToFileURL(path.join(root,'Kanji_N5-N1_Workspace.html')).href;
+const root=path.resolve(__dirname,'..'),folder=process.env.KANJI_EVIDENCE||path.join(root,'docs/evidence/phase3'),url=pathToFileURL(path.join(root,'Kanji_N5-N1_Workspace.html')).href;
 const results=[];
 (async()=>{
  await fs.mkdir(folder,{recursive:true});

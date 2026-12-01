@@ -21,7 +21,16 @@ const KanjiGraph=(()=>{
   for(const row of bundle.records){if(!radicalMembers.has(row.radical.id))radicalMembers.set(row.radical.id,[]);radicalMembers.get(row.radical.id).push(row)}
   function findNode(value){if(typeof value==='object')return value;return nodes.get(value)||byCharacter.get(value)||nodes.get(occurrences.get(value)?.nodeId)||null}
   function resolve(value){if(occurrences.has(value)){const occurrence=occurrences.get(value);return {node:findNode(occurrence.nodeId),occurrence,glyph:glyphs.get(occurrence.contextId)}}const node=findNode(value);if(!node)return null;const glyph=glyphs.get(node.contextId||standalone.get(node.id));const occurrence=node.occurrenceId?occurrences.get(node.occurrenceId):glyph?occurrences.get(glyph.rootOccurrenceId):null;return {node,occurrence,glyph}}
-  function occurrenceTree(value,{maxDepth=12,maxNodes=160}={}){const context=resolve(value);if(!context?.occurrence)return null;let count=0;function visit(o,depth){if(count>=maxNodes)return null;count++;return {...o,depth,truncated:depth>=maxDepth&&o.children.length>0,children:depth<maxDepth?o.children.map(id=>visit(occurrences.get(id),depth+1)).filter(Boolean):[]}}return visit(context.occurrence,0)}
+  function occurrenceTree(value,{maxDepth=12,maxNodes=160}={}){
+   const context=resolve(value);if(!context?.occurrence||maxNodes<1)return null;
+   let count=0;
+   function visit(o,depth){
+    count++;const children=[];let omittedChildren=0;
+    for(const id of o.children){if(depth>=maxDepth||count>=maxNodes){omittedChildren++;continue}children.push(visit(occurrences.get(id),depth+1))}
+    return {...o,depth,children,omittedChildren,truncated:omittedChildren>0||children.some(child=>child.truncated)};
+   }
+   return visit(context.occurrence,0);
+  }
   function componentsOf(value,recursive=false){const context=resolve(value);if(!context?.occurrence)return [];const output=[];function visit(parent,path){for(const [index,id] of parent.children.entries()){const o=occurrences.get(id);const item={...o,occurrence:index,path:[...path,index],position:o.position||'unspecified',evidenceLocator:o.evidenceLocator};output.push(item);if(recursive)visit(o,item.path)}}visit(context.occurrence,[]);return output}
   function lookup(value,{recursive=true,includePartial=false,levels=[],limit=Infinity}={}){const node=findNode(value);if(!node)return {rows:[],total:0,occurrences:[]};const key=node.physicalNodeId||node.id;const entries=(recursive?reverse:directReverse).get(key)||[];const accepted=entries.filter(e=>(includePartial||!e.partial)&&(!levels.length||levels.includes(canonical.get(e.kanjiId).jlptLevel)));const ids=new Set(accepted.map(e=>e.kanjiId));const rows=bundle.records.filter(r=>ids.has(r.id));return {rows:rows.slice(0,limit),total:rows.length,occurrences:accepted}}
   function sameRadical(value){let row=findNode(value);if(row?.physicalNodeId)row=findNode(row.physicalNodeId);return row?.radical?radicalMembers.get(row.radical.id)||[]:row?.number?radicalMembers.get(row.id)||[]:[]}
