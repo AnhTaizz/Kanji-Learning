@@ -1,5 +1,7 @@
 # Audit và chất lượng dữ liệu — Phase 0 & 1
 
+Báo cáo này giữ lịch sử audit Phase 0–1. Kết quả hiện tại về graph/cấu trúc nằm ở [Phase 3](PHASE_3_KNOWLEDGE_GRAPH.md); explorer, đóng gói lossless và nhận diện thử nghiệm nằm ở [Phase 4](PHASE_4_COMPONENT_HANDWRITING.md). Benchmark recognition tách template/synthetic và chữ viết tay thật NOT RUN, không thay thế thẩm định ngôn ngữ học.
+
 Audit baseline `8682eabf7eed476729a0de04ef2f78ab5c98ef13`, ngày 2026-11-30. Working tree ban đầu sạch; `main` và `origin/main` cùng baseline, đã fetch lại trước khi công bố branch. Thay đổi trên `feat/phase-01-vietnamese-data-foundation`, không merge main.
 
 ## Kết quả audit baseline

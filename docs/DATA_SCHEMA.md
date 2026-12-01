@@ -1,5 +1,13 @@
 # Schema dữ liệu — version 1
 
+Phase 4 giữ nguyên canonical JSON và identity Phase 3. HTML `#kanjiDataset` dùng envelope `object-tuples-v1`: bảng `shapes` chứa tên trường theo thứ tự, object được biểu diễn `[shapeId,...values]`, array là `[-1,...items]`. Strings/numbers/null giữ nguyên; codec dựng lại object an toàn, cả key `__proto__` là own property. Python và JS tests so sánh deep equality toàn bộ bundle; không xóa raw groups, legacy hoặc evidence. `KanjiLearning.bundle` là object đã giải mã.
+
+`data/recognition-templates.json` / `#recognitionDataset` là dữ liệu dẫn xuất riêng: sourceCommit, sourceId, algorithm, subdivisionsPerCubic=32, pointsPerStroke=12, quantization=255 và templates `{id,glyphId,character,strokeCount,componentEligible,points,sha256}`. `points` là base64 tọa độ 8-bit chuẩn hóa của từng nét, 24 byte/nét. Đây là xấp xỉ phục vụ xếp hạng, không phải thay đổi path/cây nguồn hay mẫu viết tay thật. Sampler chỉ chấp nhận các lệnh M/C/S đã kiểm tra trong snapshot; lệnh/transform mới làm build thất bại để được rà soát.
+
+`KanjiExplorerUI.engine` cung cấp `library`, `metadata`, `search`, `family`, `radical`. Search nhận criteria `{nodeId,minOccurrences,position}` và options AND/OR, recursive, includePartial, independentBranches, filters/allowedIds, limit. Evidence giữ occurrence nguồn; minimum count dùng các tập nét rời nhau để tránh wrapper/subset bị đếm đôi. Các nhãn lồng nhau được báo rõ; independentBranches tìm witness nét rời nhau. Họ hình dạng tính động, không ghi cạnh ngôn ngữ học vào `record.families`.
+
+`KanjiRecognitionSource.ready()` tạo index lazy từ mẫu đã đóng gói; `sampleGlyph()` là bộ lấy mẫu SVG native dùng đối chiếu benchmark phát triển. `KanjiRecognition.createEngine(...).rank(strokes,{mode,topK})` trả candidates có canonical/component ID, glyphId, khoảng cách và latency. Khoảng cách không phải xác suất. Component pool chỉ gồm glyph độc lập có reverse membership đầy đủ; fragment/context variant không giả làm mẫu chữ độc lập. Lab export schema riêng `{schemaVersion,algorithm,note,trials}`, chỉ trong bộ nhớ tab, không ghi vào knowledge hoặc tiến độ.
+
 Phase 3 thêm `graph` schemaVersion 1: các `glyphs` giữ rootNodeId, rootOccurrenceId, viewBox, strokes, groups nguyên gốc, occurrences và issues/quarantine. Node canonical vẫn dùng ID `kanji-...`; `componentNodes` bổ sung node ngoài JLPT, variant và fragment ngữ cảnh. Không sao chép canonical record vào graph. Node bộ thủ tái sử dụng `radicals`.
 
 Occurrence có ID thuộc glyph, parentId/contextId, nodeId/physicalNodeId, element, children (occurrence IDs), sourceGroupIds/sourcePaths, segments chứa attributes nguồn, position/positions, strokeIds, partial/variant/split/incompleteParts và evidenceLocator. Một phần ký tự hoặc dãy part chưa đủ dùng node fragment, không coi là ký tự hoàn chỉnh. Nhãn chưa rõ vẫn null/unspecified. Groups giữ hierarchy gốc cả khi nhiều segment được ghép thành một occurrence; phần không gán nhãn không được tự đặt tên Kanji.
@@ -20,7 +28,7 @@ Bổ sung Phase 2: `classificationGroups` có 32 nhóm topic (20 gốc + 12 con)
 
 API nội bộ: `window.KanjiLearning.classification` cung cấp `query(filters)`, `groupsForKanji(character)`, `kanjiInGroup(id)`, `statistics(id, filters)`, `sameRadical(character)`, `sharedTopics(character)`, `componentsOf(character, recursive)`, `kanjiContainingComponent(nodeId, recursive)`. `query` kết hợp AND giữa các chiều và OR giữa các cấp trong `levels`. Mảng levels rỗng là mọi cấp. Các hàm trả tham chiếu tới cùng canonical records, không nhân bản bản ghi. Index nhóm có membership ancestor đã khử trùng; reverse components giữ node/occurrence, không tự tạo cạnh. Status được lấy bằng callback tiến độ hiện tại, không nằm trong knowledge bundle. `getFilters()` cung cấp trạng thái bộ lọc UI để kiểm tra/tái sử dụng.
 
-`data/kanji.json` và `#kanjiDataset` trong HTML chứa cùng một object: `schemaVersion`, `sources`, `classificationGroups`, `componentNodes`, `radicals`, `referenceRadicals`, `records`, `graph`. Build đồng bộ hai bản; test phát hiện bản nhúng lỗi thời. Runtime đọc JSON nhúng, không fetch dữ liệu.
+`data/kanji.json` và object giải mã từ `#kanjiDataset` trong HTML chứa cùng dữ liệu: `schemaVersion`, `sources`, `classificationGroups`, `componentNodes`, `radicals`, `referenceRadicals`, `records`, `graph`. Build đồng bộ hai bản; test phát hiện bản nhúng lỗi thời. Runtime đọc/giải mã JSON nhúng, không fetch dữ liệu.
 
 | Trường bản ghi | Kiểu / ý nghĩa |
 | --- | --- |
