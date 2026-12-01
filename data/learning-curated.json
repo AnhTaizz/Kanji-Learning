@@ -2664,6 +2664,271 @@
       "evidenceLocator": "08db3.svg#glyph-08db3:root",
       "reviewStatus": "agent-editorial-independent-review-pending",
       "historicalEtymology": false
+    },
+    {
+      "id": "mnemonic:kanji-672A",
+      "nodeId": "kanji-672A",
+      "textVi": "Ngang trên ngắn: tưởng tượng chồi chưa vươn tới, nhớ nghĩa “chưa”.",
+      "componentIds": [
+        "kanji-6728"
+      ],
+      "kind": "authored-association",
+      "meaningLinkVi": "Chưa",
+      "sourceId": "learning-editorial",
+      "evidenceLocator": "0672a.svg#kvg:0672a",
+      "historicalEtymology": false,
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "id": "mnemonic:kanji-672B",
+      "nodeId": "kanji-672B",
+      "textVi": "Ngang trên dài như tán ở tận ngọn, nhớ điểm cuối và ngọn.",
+      "componentIds": [
+        "kanji-6728"
+      ],
+      "kind": "authored-association",
+      "meaningLinkVi": "Cuối, ngọn",
+      "sourceId": "learning-editorial",
+      "evidenceLocator": "0672b.svg#kvg:0672b",
+      "historicalEtymology": false,
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "id": "mnemonic:kanji-58EB",
+      "nodeId": "kanji-58EB",
+      "textVi": "Ngang trên dài như vai áo của người học, liên tưởng đến sĩ.",
+      "componentIds": [],
+      "kind": "authored-association",
+      "meaningLinkVi": "Người có học, võ sĩ",
+      "sourceId": "learning-editorial",
+      "evidenceLocator": "058eb.svg#kvg:058eb",
+      "historicalEtymology": false,
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "id": "mnemonic:kanji-4F53",
+      "nodeId": "kanji-4F53",
+      "textVi": "Một người giữ gìn thân mình; nối chữ này với cơ thể của chính bạn.",
+      "componentIds": [
+        "variant-glyph-04f53:o1",
+        "kanji-672C"
+      ],
+      "kind": "authored-association",
+      "meaningLinkVi": "Cơ thể, vật thể",
+      "sourceId": "learning-editorial",
+      "evidenceLocator": "04f53.svg#kvg:04f53",
+      "historicalEtymology": false,
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "id": "mnemonic:kanji-660E",
+      "nodeId": "kanji-660E",
+      "textVi": "Đặt ngày và trăng cạnh nhau trong trí tưởng tượng để nhớ sự sáng.",
+      "componentIds": [
+        "kanji-65E5",
+        "kanji-6708"
+      ],
+      "kind": "authored-association",
+      "meaningLinkVi": "Sáng, sáng sủa",
+      "sourceId": "learning-editorial",
+      "evidenceLocator": "0660e.svg#kvg:0660e",
+      "historicalEtymology": false,
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "id": "mnemonic:kanji-6797",
+      "nodeId": "kanji-6797",
+      "textVi": "Hai cây đứng cạnh nhau gợi một vùng cây nhỏ.",
+      "componentIds": [
+        "variant-glyph-06797:o1",
+        "kanji-6728"
+      ],
+      "kind": "authored-association",
+      "meaningLinkVi": "Rừng cây",
+      "sourceId": "learning-editorial",
+      "evidenceLocator": "06797.svg#kvg:06797",
+      "historicalEtymology": false,
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "id": "mnemonic:kanji-68EE",
+      "nodeId": "kanji-68EE",
+      "textVi": "Ba cây trong bố cục chữ gợi một khu rừng dày.",
+      "componentIds": [
+        "kanji-6728",
+        "kanji-6797"
+      ],
+      "kind": "authored-association",
+      "meaningLinkVi": "Rừng",
+      "sourceId": "learning-editorial",
+      "evidenceLocator": "068ee.svg#kvg:068ee",
+      "historicalEtymology": false,
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "id": "mnemonic:kanji-554F",
+      "nodeId": "kanji-554F",
+      "textVi": "Tưởng tượng một câu hỏi được nói lên ngay ở cửa.",
+      "componentIds": [
+        "kanji-9580",
+        "kanji-53E3"
+      ],
+      "kind": "authored-association",
+      "meaningLinkVi": "Hỏi, câu hỏi",
+      "sourceId": "learning-editorial",
+      "evidenceLocator": "0554f.svg#kvg:0554f",
+      "historicalEtymology": false,
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "id": "mnemonic:kanji-5F85",
+      "nodeId": "kanji-5F85",
+      "textVi": "Tưởng tượng dừng bước để chờ một người bạn.",
+      "componentIds": [
+        "component-5F73",
+        "kanji-5BFA"
+      ],
+      "kind": "authored-association",
+      "meaningLinkVi": "Chờ",
+      "sourceId": "learning-editorial",
+      "evidenceLocator": "05f85.svg#kvg:05f85",
+      "historicalEtymology": false,
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "id": "mnemonic:kanji-6301",
+      "nodeId": "kanji-6301",
+      "textVi": "Bàn tay đang giữ một đồ vật giúp nhớ nghĩa cầm, giữ.",
+      "componentIds": [
+        "variant-glyph-06301:o1",
+        "kanji-5BFA"
+      ],
+      "kind": "authored-association",
+      "meaningLinkVi": "Cầm, có",
+      "sourceId": "learning-editorial",
+      "evidenceLocator": "06301.svg#kvg:06301",
+      "historicalEtymology": false,
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "id": "mnemonic:kanji-7279",
+      "nodeId": "kanji-7279",
+      "textVi": "Gắn nhãn “đặc biệt” cho một con bò trong bức tranh tưởng tượng.",
+      "componentIds": [
+        "variant-glyph-07279:o1",
+        "kanji-5BFA"
+      ],
+      "kind": "authored-association",
+      "meaningLinkVi": "Đặc biệt",
+      "sourceId": "learning-editorial",
+      "evidenceLocator": "07279.svg#kvg:07279",
+      "historicalEtymology": false,
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "id": "mnemonic:kanji-6E05",
+      "nodeId": "kanji-6E05",
+      "textVi": "Tưởng tượng dòng nước trong, rồi gắn nghĩa trong sạch vào chữ.",
+      "componentIds": [
+        "variant-glyph-06e05:o1",
+        "kanji-9752"
+      ],
+      "kind": "authored-association",
+      "meaningLinkVi": null,
+      "sourceId": "learning-editorial",
+      "evidenceLocator": "06e05.svg#kvg:06e05",
+      "historicalEtymology": false,
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "id": "mnemonic:kanji-6674",
+      "nodeId": "kanji-6674",
+      "textVi": "Bầu trời có ánh ngày sáng rõ giúp nhớ trời quang.",
+      "componentIds": [
+        "kanji-65E5",
+        "kanji-9752"
+      ],
+      "kind": "authored-association",
+      "meaningLinkVi": "Trời quang",
+      "sourceId": "learning-editorial",
+      "evidenceLocator": "06674.svg#kvg:06674",
+      "historicalEtymology": false,
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "id": "mnemonic:kanji-60C5",
+      "nodeId": "kanji-60C5",
+      "textVi": "Gắn chữ với tấm lòng và cảm xúc của một nhân vật trong câu chuyện.",
+      "componentIds": [
+        "variant-glyph-060c5:o1",
+        "kanji-9752"
+      ],
+      "kind": "authored-association",
+      "meaningLinkVi": "Tình cảm, hoàn cảnh",
+      "sourceId": "learning-editorial",
+      "evidenceLocator": "060c5.svg#kvg:060c5",
+      "historicalEtymology": false,
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "id": "mnemonic:kanji-8B70",
+      "nodeId": "kanji-8B70",
+      "textVi": "Tưởng tượng nhiều lời nói trong một cuộc bàn bạc.",
+      "componentIds": [
+        "kanji-8A00",
+        "kanji-7FA9"
+      ],
+      "kind": "authored-association",
+      "meaningLinkVi": "Bàn bạc, thảo luận",
+      "sourceId": "learning-editorial",
+      "evidenceLocator": "08b70.svg#kvg:08b70",
+      "historicalEtymology": false,
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "id": "mnemonic:kanji-5354",
+      "nodeId": "kanji-5354",
+      "textVi": "Nhiều sức cùng góp vào một việc gợi nghĩa hợp tác.",
+      "componentIds": [
+        "kanji-5341",
+        "component-52A6"
+      ],
+      "kind": "authored-association",
+      "meaningLinkVi": "Hợp tác",
+      "sourceId": "learning-editorial",
+      "evidenceLocator": "05354.svg#kvg:05354",
+      "historicalEtymology": false,
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "id": "mnemonic:kanji-74B0",
+      "nodeId": "kanji-74B0",
+      "textVi": "Tưởng tượng một chiếc vòng khép kín, gắn với nghĩa vòng.",
+      "componentIds": [
+        "fragment-glyph-074b0:o1",
+        "component-7758"
+      ],
+      "kind": "authored-association",
+      "meaningLinkVi": "Vòng",
+      "sourceId": "learning-editorial",
+      "evidenceLocator": "074b0.svg#kvg:074b0",
+      "historicalEtymology": false,
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "id": "mnemonic:kanji-8B77",
+      "nodeId": "kanji-8B77",
+      "textVi": "Tưởng tượng một lời nhắc bảo vệ người mình quan tâm.",
+      "componentIds": [
+        "kanji-8A00",
+        "component-84A6"
+      ],
+      "kind": "authored-association",
+      "meaningLinkVi": "Bảo vệ",
+      "sourceId": "learning-editorial",
+      "evidenceLocator": "08b77.svg#kvg:08b77",
+      "historicalEtymology": false,
+      "reviewStatus": "editorial-self-review-independent-pending"
     }
   ],
   "nodeNotes": {
