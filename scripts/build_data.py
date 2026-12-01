@@ -112,6 +112,9 @@ def main():
         row['sources'].append({'sourceId':'n5-self-review','locator':ch,'fields':['meaningVi','meaningNotes','hanVietNotes']})
     bundle=import_kanjivg(bundle,ROOT,kd)
     bundle=apply_curated(bundle,load_curated(ROOT))
+    from learning_data import apply_learning
+    bundle=apply_learning(ROOT,bundle,kd)
+    from learning_data import learning_coverage
     validate_graph(bundle)
     validate_classification(bundle)
     records={row['character']:row for row in bundle['records']}
@@ -122,6 +125,7 @@ def main():
     report = {'baselineCommit':'8682eabf7eed476729a0de04ef2f78ab5c98ef13', 'baselineNote':'Computed by replaying baseline exact-match joins against the pinned upstream snapshots, not a historical browser cache. Baseline Vietnamese meanings/components/mnemonics are HSK Chinese references, not validated Japanese knowledge.', 'before':before, 'after':after, 'duplicatesAcrossLevels':duplicate_levels, 'missingRequired':{r['character']:r['validationStatus']['missingFields'] for r in records.values() if r['validationStatus']['missingFields']}, 'noOnReading':[r['character'] for r in records.values() if not r['onyomi']], 'noKunReading':[r['character'] for r in records.values() if not r['kunyomi']], 'sourceHashes':{name:hashlib.sha256(content).hexdigest() for name,content in sorted(SNAPSHOT.items()) if name.endswith('.json')}}
     (ROOT/'data/kanji.json').write_text(json.dumps(bundle, ensure_ascii=False, separators=(',',':'))+'\n', encoding='utf-8')
     (ROOT/'data/coverage.json').write_text(json.dumps(report, ensure_ascii=False, indent=2)+'\n', encoding='utf-8')
+    (ROOT/'data/learning-coverage.json').write_text(json.dumps(learning_coverage(bundle),ensure_ascii=False,indent=2)+'\n',encoding='utf8')
     (ROOT/'data/classification-coverage.json').write_text(json.dumps(classification_coverage(bundle),ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     (ROOT/'data/graph-coverage.json').write_text(json.dumps(graph_coverage(bundle),ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     (ROOT/'data/graph-issues.json').write_text(json.dumps([{'character':g['character'],'filename':g['filename'],'issues':g['issues']} for g in bundle['graph']['glyphs'] if g['issues']],ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
