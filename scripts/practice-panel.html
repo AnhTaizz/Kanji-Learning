@@ -3,12 +3,12 @@
  <p id="practiceNotice" role="status" aria-live="polite"></p>
  <div id="practiceDashboard">
   <div id="practiceStats" class="practice-stats"></div>
+  <div class="practice-actions"><button class="btn primary" id="practiceDue">Ôn thẻ đến hạn</button><button class="btn" id="practiceNew">Học thẻ mới</button><button class="btn" id="practiceResume" hidden>Tiếp tục phiên</button></div>
   <div class="practice-dashboard-grid">
    <section class="practice-box"><h3>Chọn phần muốn luyện</h3>
     <fieldset id="practiceLevels"><legend>Cấp nguồn của Kanji</legend><label><input type="checkbox" value="N5" checked>N5</label><label><input type="checkbox" value="N4">N4</label><label><input type="checkbox" value="N3">N3</label><label><input type="checkbox" value="N2">N2</label><label><input type="checkbox" value="N1">N1</label></fieldset><p class="hint">Chọn cả 5 cấp để bỏ giới hạn cấp, gồm cả dạng từ không có chữ trong bộ 2.383 Kanji. Không tự gán cấp JLPT cho từ.</p>
     <div class="practice-filters"><label>Dạng bài<select id="practiceType"></select></label><label>Chủ đề<select id="practiceTopic"><option value="">Mọi chủ đề</option></select></label><label>Bộ thủ<select id="practiceRadical"><option value="">Mọi bộ thủ</option></select></label><label>Họ chứa thành phần<input id="practiceFamily" placeholder="Ví dụ 木" lang="ja"></label></div>
     <label class="practice-check"><input type="checkbox" id="practiceLibraryScope">Giao với bộ lọc và tìm kiếm thư viện hiện tại</label><p class="hint" id="practiceScope"></p>
-    <div class="practice-actions"><button class="btn primary" id="practiceDue">Ôn thẻ đến hạn</button><button class="btn" id="practiceNew">Học thẻ mới</button><button class="btn" id="practiceResume" hidden>Tiếp tục phiên</button></div>
     <p class="hint">Thẻ đến hạn luôn đứng trước thẻ mới trong phạm vi chọn. Tối đa 200 thẻ mỗi phiên; thống kê vẫn tính toàn bộ thẻ quá hạn.</p>
    </section>
    <section class="practice-box"><h3>Nhịp học của bạn</h3><div class="practice-filters"><label>Thẻ mới / ngày<input id="practiceDailyLimit" type="number" min="0" max="200" value="10"></label><label>Mức ghi nhớ mục tiêu<select id="practiceRetention"><option value="0.8">80%</option><option value="0.85">85%</option><option value="0.9" selected>90%</option><option value="0.95">95%</option></select></label><label>Múi giờ ngày học<input id="practiceTimezone" aria-label="Múi giờ ngày học"></label></div><button class="btn" id="practiceSaveSettings">Lưu cấu hình</button><p class="hint">10 thẻ mới có thể thuộc ít hơn 10 Kanji. Múi giờ dùng cho giới hạn ngày; hạn ôn lưu theo thời điểm UTC.</p><div id="practiceUpcoming"></div></section>
