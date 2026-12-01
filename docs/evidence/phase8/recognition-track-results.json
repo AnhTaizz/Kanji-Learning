@@ -1,0 +1,37 @@
+{
+  "results": [
+    {
+      "name": "Recognition candidates open comparison and return with strokes and ranking preserved",
+      "status": "PASS"
+    },
+    {
+      "name": "Absent correct answer has an explicit failure path and a zero-rank labelled Lab trial",
+      "status": "PASS"
+    },
+    {
+      "name": "Explicit confusion recording persists as personal data, not a curated group",
+      "status": "PASS"
+    },
+    {
+      "name": "Personal pairs export and round-trip without duplicating counts; malformed input is atomic",
+      "status": "PASS"
+    },
+    {
+      "name": "Explorer can open comparison and reveal its preserved search on close",
+      "status": "PASS"
+    },
+    {
+      "name": "No runtime HTTP or page errors in recognition quality track",
+      "status": "PASS"
+    }
+  ],
+  "summary": {
+    "pass": 6,
+    "fail": 0
+  },
+  "realHandwriting": {
+    "status": "NOT RUN",
+    "samples": 0
+  },
+  "note": "Automated SVG replay tests UI integration only. No personal learner corpus was used."
+}

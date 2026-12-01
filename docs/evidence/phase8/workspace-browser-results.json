@@ -1,0 +1,143 @@
+{
+  "browser": "158.0.8127.38",
+  "results": [
+    {
+      "name": "Offline cold start exposes one application shell and independent Library/detail regions",
+      "status": "PASS"
+    },
+    {
+      "name": "Journey A: final N5, immediate adjacent summary, structure, note, status and next",
+      "status": "PASS"
+    },
+    {
+      "name": "Library filters, text results, selection, scroll and detail tab survive all workspaces",
+      "status": "PASS"
+    },
+    {
+      "name": "Journey B: 吾 in 語 keeps exact occurrence and history across Compare and Explorer",
+      "status": "PASS"
+    },
+    {
+      "name": "Graph zoom, expansion and occurrence survive suspend/resume",
+      "status": "PASS"
+    },
+    {
+      "name": "Graph expansion uses whole workarea and restores inspector",
+      "status": "PASS"
+    },
+    {
+      "name": "Explorer query, criteria, controls and results survive mode changes",
+      "status": "PASS"
+    },
+    {
+      "name": "Journey C: pointer strokes, Top 10, chosen candidate and return preserve canvas/ranking",
+      "status": "PASS"
+    },
+    {
+      "name": "Global text query and selected Library character survive handwriting open/close",
+      "status": "PASS"
+    },
+    {
+      "name": "Journey D: curated differences, mnemonic, graph and original comparison preserved",
+      "status": "PASS"
+    },
+    {
+      "name": "Comparison 4 glyphs stays side by side at desktop and can be removed accessibly",
+      "status": "PASS"
+    },
+    {
+      "name": "Focus shows components, mnemonic and note, hides/reveals answers and navigates",
+      "status": "PASS"
+    },
+    {
+      "name": "Focus and Graph shortcuts work without mutating filters",
+      "status": "PASS"
+    },
+    {
+      "name": "Keyboard and Japanese IME never navigate or change status while composing/typing",
+      "status": "PASS"
+    },
+    {
+      "name": "Detail navigation is named, keyboard operable and keeps selected tab after changing character",
+      "status": "PASS"
+    },
+    {
+      "name": "Sidebar collapse, separator keyboard/pointer resizing, reset and reload preferences",
+      "status": "PASS"
+    },
+    {
+      "name": "Shortcut native dialog traps focus, Escape returns focus, accessible names exist",
+      "status": "PASS"
+    },
+    {
+      "name": "Practice retains the existing flashcard deck, traps focus, reveals and grades",
+      "status": "PASS"
+    },
+    {
+      "name": "Journey F: notes + mnemonic + unknown metadata + progress export/reload/import round trip",
+      "status": "PASS"
+    },
+    {
+      "name": "Invalid import stays atomic after workspace navigation",
+      "status": "PASS"
+    },
+    {
+      "name": "Required desktop/tablet/mobile portrait/landscape sizes and light/dark have no page overflow",
+      "status": "PASS"
+    },
+    {
+      "name": "Journey E: mobile filter → text → detail → graph → Library → canvas → saved note",
+      "status": "PASS"
+    },
+    {
+      "name": "All Phase 0–5 tools remain reachable on mobile and 4-way comparison is one readable column",
+      "status": "PASS"
+    },
+    {
+      "name": "200% browser zoom via CDP fits a laptop without horizontal overflow",
+      "status": "PASS"
+    },
+    {
+      "name": "Reduced motion disables transitions and system focus outlines remain visible",
+      "status": "PASS"
+    },
+    {
+      "name": "Fullscreen unsupported/rejected paths explain browser fallback",
+      "status": "PASS"
+    },
+    {
+      "name": "ALL 2383 records remain available; last card opens immediate detail with no data truncation",
+      "status": "PASS"
+    },
+    {
+      "name": "No offline runtime HTTP, console or page errors throughout all journeys",
+      "status": "PASS"
+    }
+  ],
+  "summary": {
+    "pass": 28,
+    "fail": 0
+  },
+  "extraBrowsers": [
+    {
+      "name": "firefox",
+      "status": "NOT RUN",
+      "reason": "browserType.launch: Executable doesn't exist at C:\\Users\\nguye\\AppData\\Local\\ms-playwright\\firefox-1572\\firefox\\firefox.exe"
+    },
+    {
+      "name": "webkit",
+      "status": "NOT RUN",
+      "reason": "browserType.launch: Executable doesn't exist at C:\\Users\\nguye\\AppData\\Local\\ms-playwright\\webkit-2388\\Playwright.exe"
+    }
+  ],
+  "realHandwriting": {
+    "status": "NOT RUN",
+    "samples": 0
+  },
+  "notRun": [
+    "Physical stylus/touch hardware",
+    "Screen reader user study",
+    "Long-duration retention across browser upgrades"
+  ],
+  "note": "SVG replay exercises the existing recognition UI, not real handwriting accuracy. CDP emulates the 200% zoom viewport; native Ctrl+plus is tested separately when available."
+}

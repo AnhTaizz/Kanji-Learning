@@ -1,0 +1,143 @@
+{
+  "results": [
+    {
+      "name": "Offline cold start does not initialize practice/FSRS state or mutate old mastery",
+      "status": "PASS"
+    },
+    {
+      "name": "Today dashboard has eligible counts, scope controls and no global fallback for unchecked levels",
+      "status": "PASS"
+    },
+    {
+      "name": "Daily settings save and empty due queue does not silently start new cards",
+      "status": "PASS"
+    },
+    {
+      "name": "New study creates a 10-card session; reveal records no review and grades only one card",
+      "status": "PASS"
+    },
+    {
+      "name": "Undo after skip restores the prior question, retains events and avoids duplicate grading",
+      "status": "PASS"
+    },
+    {
+      "name": "Vietnamese synonyms outside exact answers are self-assessed rather than marked incorrect",
+      "status": "PASS"
+    },
+    {
+      "name": "Curated Vietnamese MC has four distinct choices with a source answer and explicit review labels",
+      "status": "PASS"
+    },
+    {
+      "name": "Han Viet keeps tones exact; accentless input self-assesses and old status stays separate",
+      "status": "PASS"
+    },
+    {
+      "name": "Reverse Han Viet accepts a non-first valid homophone",
+      "status": "PASS"
+    },
+    {
+      "name": "Kana input supports katakana and curated kana multiple-choice is available",
+      "status": "PASS"
+    },
+    {
+      "name": "Unselected valid-looking reading is never automatically failed for 学生",
+      "status": "PASS"
+    },
+    {
+      "name": "Per-character reading uses manually aligned context and retains source reading evidence",
+      "status": "PASS"
+    },
+    {
+      "name": "Vocabulary meaning answer is sense-specific; reverse direction uses self-assessment",
+      "status": "PASS"
+    },
+    {
+      "name": "Sentence cloze hides target furigana, preserves exact surface and labels editorial provenance",
+      "status": "PASS"
+    },
+    {
+      "name": "Context word choice does not reject another plausible word automatically",
+      "status": "PASS"
+    },
+    {
+      "name": "Confusion card shows actual focus strokes and opens comparison then returns",
+      "status": "PASS"
+    },
+    {
+      "name": "Builder preserves repeated tokens and keyboard placement; grading uses occurrence positions",
+      "status": "PASS"
+    },
+    {
+      "name": "Builder recall reset/undo/hint are touch-friendly and hint is recorded as assisted",
+      "status": "PASS"
+    },
+    {
+      "name": "Builder drag and drop targets source slots without reusing the same token",
+      "status": "PASS"
+    },
+    {
+      "name": "Stroke animation uses exact paths/transforms, first step, pause/replay and speed controls",
+      "status": "PASS"
+    },
+    {
+      "name": "Guided tracing records synthetic mouse Pointer Events, undo/reset and all guide modes",
+      "status": "PASS"
+    },
+    {
+      "name": "Free recall hides model and accessibility label, reveals glyph/count/experimental candidates",
+      "status": "PASS"
+    },
+    {
+      "name": "Input, assistance state and exact question survive graph/return and pause/reload/resume",
+      "status": "PASS"
+    },
+    {
+      "name": "Japanese IME Enter does not submit or change workspace",
+      "status": "PASS"
+    },
+    {
+      "name": "Export/import roundtrip is idempotent and old backup retains SRS/unknown records/notes",
+      "status": "PASS"
+    },
+    {
+      "name": "Malformed SRS import validates atomically without replacing progress or reviews",
+      "status": "PASS"
+    },
+    {
+      "name": "Storage quota during rating preserves history and current draft for backup/retry",
+      "status": "PASS"
+    },
+    {
+      "name": "A concurrent tab change prevents overwriting another stored progress envelope",
+      "status": "PASS"
+    },
+    {
+      "name": "Mobile/dark practice has no horizontal overflow and keeps accessible controls",
+      "status": "PASS"
+    },
+    {
+      "name": "Emulated touch traces without scrolling; pointer cancellation keeps no unfinished stroke",
+      "status": "PASS"
+    },
+    {
+      "name": "Malformed stored namespace remains byte-for-byte recoverable after reload",
+      "status": "PASS"
+    },
+    {
+      "name": "Unreadable progress storage blocks writes and import without overwriting inaccessible bytes",
+      "status": "PASS"
+    },
+    {
+      "name": "No runtime HTTP or console/page errors in all primary practice flows",
+      "status": "PASS"
+    }
+  ],
+  "summary": {
+    "pass": 33,
+    "fail": 0
+  },
+  "errors": [],
+  "http": [],
+  "note": "Fresh isolated synthetic progress; automated mouse/touch and source SVG integration are not real handwriting evaluation. Physical stylus/independent linguistic review NOT RUN."
+}

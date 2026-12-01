@@ -1,4 +1,4 @@
-const {spawnSync}=require('node:child_process'),fs=require('node:fs'),path=require('node:path'),dir=path.resolve('docs/evidence/phase7'),env={...process.env,KANJI_EVIDENCE:dir,PYTHONIOENCODING:'utf-8'},results=[];
+const {spawnSync}=require('node:child_process'),fs=require('node:fs'),path=require('node:path'),dir=path.resolve(process.env.KANJI_EVIDENCE||'docs/evidence/phase7'),env={...process.env,KANJI_EVIDENCE:dir,PYTHONIOENCODING:'utf-8'},results=[];
 fs.mkdirSync(dir,{recursive:true});
 const data=['validate_data.py','classification_data.py','graph_data.py','recognition_data.py','learning_data.py','workspace-source.py','knowledge_data.py','rebuild.py'];
 const api=['classification.cjs','graph.cjs','graph-hardening.cjs','bundle-codec.cjs','explorer.cjs','recognition.cjs','similarity.cjs','personal-learning.cjs','lexical.cjs'];

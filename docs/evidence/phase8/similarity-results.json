@@ -1,0 +1,32 @@
+{
+  "results": [
+    {
+      "name": "Source-based similarity is bounded and never suggests itself",
+      "status": "PASS"
+    },
+    {
+      "name": "Unknown node and requested bounds are explicit",
+      "status": "PASS"
+    },
+    {
+      "name": "Exact ties break by stable node ID rather than source order",
+      "status": "PASS"
+    },
+    {
+      "name": "Curated groups, shared components and same readings remain separate types",
+      "status": "PASS"
+    },
+    {
+      "name": "Cross-level and outside-JLPT comparison references resolve unchanged",
+      "status": "PASS"
+    },
+    {
+      "name": "Stroke focus only comes from authored source IDs, not a whole-glyph distance",
+      "status": "PASS"
+    }
+  ],
+  "summary": {
+    "pass": 6,
+    "fail": 0
+  }
+}

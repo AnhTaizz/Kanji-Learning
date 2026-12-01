@@ -1,0 +1,85 @@
+{
+  "results": [
+    {
+      "theme": "light",
+      "fg": "#202c3b",
+      "bg": "#fff",
+      "tokens": "ink/panel",
+      "ratio": 14.142924193073757,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "fg": "#526174",
+      "bg": "#fff",
+      "tokens": "muted/panel",
+      "ratio": 6.323708513479427,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "fg": "#245c7c",
+      "bg": "#fff",
+      "tokens": "accent/panel",
+      "ratio": 7.249080118228307,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "fg": "#14734d",
+      "bg": "#e7f5ed",
+      "tokens": "green/greenbg",
+      "ratio": 5.204953891325751,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "fg": "#8f5c0b",
+      "bg": "#fff4dc",
+      "tokens": "amber/amberbg",
+      "ratio": 5.191067419474894,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "fg": "#edf2f7",
+      "bg": "#1e2833",
+      "tokens": "ink/panel",
+      "ratio": 13.255969455493544,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "fg": "#b3c0cf",
+      "bg": "#1e2833",
+      "tokens": "muted/panel",
+      "ratio": 8.074939237300217,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "fg": "#9bd3ef",
+      "bg": "#1e2833",
+      "tokens": "accent/panel",
+      "ratio": 9.212654038334291,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "fg": "#79d6a8",
+      "bg": "#203d32",
+      "tokens": "green/greenbg",
+      "ratio": 6.759012163688115,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "fg": "#f1c46e",
+      "bg": "#46371e",
+      "tokens": "amber/amberbg",
+      "ratio": 7.044803968506926,
+      "status": "PASS"
+    }
+  ],
+  "scope": "Core normal-text color tokens, WCAG sRGB luminance formula; 4.5:1 threshold. Not a complete screen reader or WCAG conformance audit."
+}
