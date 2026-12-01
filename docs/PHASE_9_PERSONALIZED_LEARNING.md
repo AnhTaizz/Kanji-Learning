@@ -2,7 +2,7 @@
 
 Triển khai trên `feat/phase-09-personalized-learning` từ baseline Phase 8 `344daeace5087a02587c81da72f2b89b370f5d6b`, HTML 20.754.375 byte. Working tree ban đầu sạch. PR #1–#8 được kiểm tra mở/chưa merge, đúng stacked chain. Không sửa main, merge PR, deploy Vercel hoặc triển khai Phase 10.
 
-PR: **cập nhật sau khi push**.
+PR: [#9 — Phase 9: explainable learning paths, personal knowledge map and verified archives](https://github.com/AnhTaizz/Kanji-Learning/pull/9), stacked vào `feat/phase-08-practice-srs`; đã push, đang mở và chưa merge.
 
 Ứng dụng vẫn một HTML/CSS/Vanilla JS mở trực tiếp offline lần đầu. Không backend, runtime CDN, cloud database, framework hoặc LLM đề xuất. Canonical/editorial/lexical/graph/recognition/vendor giữ nguyên theo LF-normalized content; không thêm kiến thức, fake review, mastery hoặc lịch tự sinh. Pool vẫn **19.350 card đủ dữ liệu**, không phải toàn bộ card bắt buộc học. [Audit và quyết định](PHASE_9_AUDIT.md).
 
@@ -126,6 +126,7 @@ Phase 10 chỉ đề xuất: hoàn thành các quality gates 7.1 với reviewer 
 ## Commits
 
 ```text
+70817e6 — docs: report Phase 9 storage tradeoffs evidence performance and remaining quality gates
 fc5990e — test: verify personalized flows long history simulations and offline artifact
 ebc17da — fix: enforce first-SRS Kanji limits and expose bounded map evidence
 679966b — feat: integrate Today path map weaknesses analytics and verified backup controls
