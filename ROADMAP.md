@@ -12,7 +12,7 @@ Phase 0–1 và hardening đã triển khai. Phase 2 thêm taxonomy và workspac
 | 5 | Similar Kanji, Vietnamese Mnemonics & Hán Việt Bridge | Đã có so sánh 2–4 glyph, 34 nhóm, 88 mẹo, mẹo cá nhân và 18 mục Bridge; biên soạn chờ thẩm định độc lập |
 | 6 | Full-screen Learning Workspace | Đã có shell thống nhất, detail tabs, Focus, cuộn riêng, panel resize/collapse, mobile list/detail và state theo workspace |
 | 7 | Contextual Vocabulary, Readings & Example Sentences | Đã có 820 nghĩa Việt canonical, lexical JMdict chọn lọc, Reading Map/câu/Reading Mode; N2/N1 và nhiều sense còn thiếu, thẩm định độc lập pending |
-| 8 | Kanji Builder, Practice & Spaced Repetition | Chưa triển khai SRS; giữ flashcard cơ bản |
+| 8 | Kanji Builder, Practice & Spaced Repetition | Đã có eligibility/practice, FSRS-6, phiên ôn, Builder và luyện nét tự đánh giá; storage hữu hạn và quality backlog giữ rõ |
 | 9 | Personalized Learning Path | Chưa triển khai |
 | 10 | Offline Packaging & Final Polish | Chưa hoàn thiện toàn diện; dữ liệu Phase 1 đã được nhúng offline |
 
@@ -32,4 +32,6 @@ Phase 6 đã triển khai [workspace thống nhất](docs/PHASE_6_UNIFIED_WORKSP
 
 Phase 7 đã thêm [kiến thức Việt/từ vựng/câu và Reading Mode](docs/PHASE_7_KNOWLEDGE_ENRICHMENT.md), giữ restrictions/nguồn/review status và nguyên dữ liệu graph/recognition. Chưa coi coverage hiện có là dữ liệu được chuyên gia duyệt.
 
-Đề xuất Phase 8: dùng stable target IDs/API đã chuẩn bị để xây luyện tập và lịch SRS có migration progress riêng, kiểm thử export/import/recovery và khả năng giải thích lịch ôn. Loại thẻ theo Kanji/từ/kana/câu/nhầm lẫn/component cần điều kiện đủ dữ liệu, không ép từ unresolved vào câu hỏi phân bổ reading. Không thực hiện scheduler hoặc bài tập hoàn chỉnh trong Phase 7.
+Phase 8 đã triển khai [practice/Builder/SRS](docs/PHASE_8_PRACTICE_SRS.md), giữ progress envelope cũ và thêm namespace versioned. Thẻ nghĩa, Hán Việt, từ, reading, cloze, confusion, Builder và viết có eligibility riêng; 3 MiB sau mã hóa là ngưỡng chặn an toàn, không phải history vô hạn. [Quality track Phase 7.1](docs/KNOWLEDGE_QUALITY_BACKLOG.md) vẫn cần hoàn thiện.
+
+Đề xuất Phase 9: lộ trình cá nhân dựa trên từng kỹ năng và quality gates, giải thích được lý do gợi ý, giữ tự nhớ/trắc nghiệm/viết tự đánh giá riêng. Nghiên cứu lưu trữ/archive history có backup và consent rõ trước khi vượt giới hạn; không tự xóa, tối ưu FSRS hoặc suy năng lực từ interval/Top-1 khi chưa có bằng chứng. Phase 8 chưa xây Knowledge Map hoặc learning-path algorithm mới.
