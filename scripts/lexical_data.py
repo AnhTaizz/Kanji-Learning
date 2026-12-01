@@ -3,6 +3,18 @@ import copy,csv,hashlib,json,unicodedata,zipfile,xml.etree.ElementTree as ET
 
 def digest(raw):return hashlib.sha256(raw).hexdigest()
 def texts(element,path):return [e.text or '' for e in element.findall(path)]
+def editorial_words(root):
+    with (root/'data/vocabulary-curated.tsv').open(encoding='utf8') as f:
+        reader=csv.DictReader(f,delimiter='\t')
+        if reader.fieldnames!=['spelling','reading','sense','meaningVi']:raise ValueError('Unsupported vocabulary editorial columns')
+        rows=list(reader)
+    keys=set()
+    for row in rows:
+        if set(row)!={'spelling','reading','sense','meaningVi'} or not all(isinstance(v,str) and v.strip() for v in row.values()) or not row['sense'].isdigit() or int(row['sense'])<1:raise ValueError('Incomplete vocabulary editorial row')
+        key=(row['spelling'],row['reading'],row['sense'])
+        if key in keys:raise ValueError('Duplicate vocabulary editorial form/sense')
+        keys.add(key)
+    return rows
 def normalize_entry(element,version):
     entry_id=element.findtext('ent_seq');entry={'id':'lex-jmdict-'+entry_id,'entryId':entry_id,'spellings':[],'readings':[],'senses':[],'combinations':[],'sourceId':'jmdict-lexical','sourceVersion':version,'locator':'JMdict#'+entry_id,'reviewStatus':'source-concordant-editorial-review-pending'}
     for k in element.findall('k_ele'):entry['spellings'].append({'text':k.findtext('keb'),'labels':texts(k,'ke_inf'),'priority':texts(k,'ke_pri')})
@@ -52,11 +64,12 @@ def exact_anchor(combo,by_char):
 
 def import_lexicon(root,bundle):
     manifest,elements=load_lexical_snapshot(root);version=manifest['upstreamArchiveSha256'];entries=[normalize_entry(e,version) for e in elements];by_entry={e['entryId']:e for e in entries};by_char={r['character']:r for r in bundle['records']}
+    if version!=bundle['sources']['jmdict-bridge']['archiveSha256']:raise ValueError('Bridge and lexical source versions differ; exact sense linkage requires an explicit migration')
     bundle['sources']['jmdict-lexical']={**manifest,'version':version,'url':'https://www.edrdg.org/pub/Nihongo/JMdict_e.gz','license':'CC-BY-SA-4.0 Japanese/English components','licenseUrl':'https://www.edrdg.org/edrdg/licence.html','attribution':'James William BREEN and the Electronic Dictionary Research and Development Group; selected and normalized by Kanji-Learning'}
     selected=json.loads((root/'data/vocabulary-selection.json').read_text(encoding='utf8'))
-    if selected['version']!=1:raise ValueError('Unsupported lexical selection')
+    if set(selected)!={'version','strategy','entryReasons'} or selected['version']!=1 or set(selected['entryReasons'])!=set(by_entry):raise ValueError('Unsupported lexical selection or mismatched source entries')
     for e in entries:e['selectionReasons']=selected['entryReasons'][e['entryId']]
-    for row in csv.DictReader((root/'data/vocabulary-curated.tsv').open(encoding='utf8'),delimiter='\t'):
+    for row in editorial_words(root):
         options=[e for e in entries if any(c['spelling']==row['spelling'] and c['reading']==row['reading'] and any(s['index']==int(row['sense']) and s['id'] in c['senseIds'] for s in e['senses']) for c in e['combinations'])]
         if len(options)!=1:raise ValueError('Ambiguous/invalid editorial spelling-reading-sense: '+str(row))
         sense=next(s for s in options[0]['senses'] if s['index']==int(row['sense']))
@@ -83,6 +96,10 @@ def import_lexicon(root,bundle):
                 r=next((r for r in bundle['records'] if r['id']==a['kanjiId']),None)
                 if not r or a['dictionaryReading'] not in r['onyomi']+r['kunyomi'] or c['spelling'][a['characterIndex']]!=r['character']:raise ValueError('Unlisted/misplaced reading assignment')
                 if set(a)!={'kanjiId','characterIndex','dictionaryReading','surfaceReading','kind','method','reviewStatus'} or not a['surfaceReading'] or not a['method'] or not a['reviewStatus']:raise ValueError('Unsupported/incomplete reading assignment')
+            assigned={a['characterIndex']:a['surfaceReading'] for a in c['assignments']}
+            if len(assigned)!=len(c['assignments']):raise ValueError('Duplicate character reading assignment')
+            if all(i in assigned or 'ぁ'<=ch<='ゖ' or ch=='ー' for i,ch in enumerate(c['spelling'])) and assigned:
+                if ''.join(assigned.get(i,ch) for i,ch in enumerate(c['spelling']))!=hira(c['reading']):raise ValueError('Assigned surface readings do not reconstruct the exact whole-word kana')
     if used!=manual_keys:raise ValueError('Reading override not found in exact source forms: '+str(manual_keys-used))
     for bridge in bundle['learning']['bridge']:
         e=by_entry[bridge['entryId']];combo=next((c for c in e['combinations'] if c['spelling']==bridge['text'] and c['reading']==bridge['reading']),None)
@@ -102,6 +119,7 @@ def import_sentences(root,bundle):
         if set(item)!={'id','text','meaningVi','words','teachingNoteVi'}:raise ValueError('Unsupported sentence editorial fields')
         s=copy.deepcopy(item);s['kanjiIds']=list(dict.fromkeys(by_char[ch]['id'] for ch in s['text'] if ch in by_char));s['targets']=[]
         for target in s.pop('words'):
+            if set(target)!={'spelling','reading','sense'} or type(target['sense']) is not int or target['sense']<1:raise ValueError('Unsupported sentence target fields')
             candidates=[(e,c) for e in entries for c in e['combinations'] if c['spelling']==target['spelling'] and c['reading']==target['reading'] and any(x['index']==target['sense'] and x['id'] in c['senseIds'] for x in e['senses'])]
             if len(candidates)!=1:raise ValueError('Sentence lexical target ambiguous/missing: '+str(target))
             e,c=candidates[0];start=s['text'].find(target['spelling'])

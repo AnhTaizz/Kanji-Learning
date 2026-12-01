@@ -6,7 +6,7 @@ window.KanjiWorkspace=(()=>{
  let layout={...defaults},layoutOriginal=null,mode='library',previous='library',switching=false,libraryId=selected?.id;
  let detailTab='overview',focusHidden=false,mobileDetail=false,composing=false;
  const views=new Map(),trail=[],metrics={switches:[]};
- const scrollIds=['charList','detailScroll','librarySidebar','explorerPanel','componentLibrary','explorerResults','comparisonDialog','handwritingDialog','graphBody','graphDna','readingPanel'];
+ const scrollIds=['charList','detailScroll','librarySidebar','explorerPanel','componentLibrary','explorerResults','comparisonDialog','handwritingDialog','graphBody','graphDna','readingPanel','readingContent','lexicalInspector'];
  const validTab=value=>['overview','structure','related','mnemonic','bridge','notes','sources'].includes(value);
  const storedLayout=getStore(layoutKey);
  try{const saved=JSON.parse(storedLayout||'null');if(saved&&typeof saved==='object'&&!Array.isArray(saved)){

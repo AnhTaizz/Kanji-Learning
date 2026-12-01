@@ -3753,39 +3753,15 @@
       }
     },
     "料": {
-      "topics": [
-        "topic:food"
-      ],
+      "topics": [],
       "classificationEvidence": {
-        "topics": [
-          {
-            "groupId": "topic:food",
-            "sourceIds": [
-              "kanjidic2",
-              "phase7-editorial"
-            ],
-            "locator": "KANJIDIC2#料",
-            "reasonVi": "Gán theo nghĩa Nhật đã biên soạn: Nguyên liệu, phí. Chủ đề sư phạm tự rà soát, không suy từ bộ thủ/spelling."
-          }
-        ]
+        "topics": []
       }
     },
     "理": {
-      "topics": [
-        "topic:food"
-      ],
+      "topics": [],
       "classificationEvidence": {
-        "topics": [
-          {
-            "groupId": "topic:food",
-            "sourceIds": [
-              "kanjidic2",
-              "phase7-editorial"
-            ],
-            "locator": "KANJIDIC2#理",
-            "reasonVi": "Gán theo nghĩa Nhật đã biên soạn: Lẽ, lý lẽ. Chủ đề sư phạm tự rà soát, không suy từ bộ thủ/spelling."
-          }
-        ]
+        "topics": []
       }
     },
     "味": {

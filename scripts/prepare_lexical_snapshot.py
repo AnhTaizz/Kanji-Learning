@@ -1,7 +1,7 @@
 """Select a reproducible lexical development snapshot from the already accepted JMdict pin."""
 import csv,gzip,hashlib,io,json,zipfile,xml.etree.ElementTree as ET
 from pathlib import Path
-from lexical_data import normalize_entry,digest
+from lexical_data import normalize_entry,digest,editorial_words
 ROOT=Path(__file__).resolve().parents[1]
 
 def main():
@@ -12,7 +12,7 @@ def main():
     xml=gzip.decompress(raw)
     if digest(xml)!=pin['xmlSha256']:raise ValueError('JMdict XML hash mismatch')
     elements=ET.fromstring(xml).findall('entry');by_id={e.findtext('ent_seq'):e for e in elements};wanted={};review=[]
-    editorial=list(csv.DictReader((ROOT/'data/vocabulary-curated.tsv').open(encoding='utf8'),delimiter='\t'))
+    editorial=editorial_words(ROOT)
     normalized={};editorial_spellings={r['spelling'] for r in editorial};errors=[]
     for e in elements:
         # Normalize only entries relevant to explicit spelling requests initially.
