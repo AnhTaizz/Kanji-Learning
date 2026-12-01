@@ -2,6 +2,8 @@
 
 Báo cáo này giữ lịch sử audit Phase 0–1. Kết quả hiện tại về graph/cấu trúc nằm ở [Phase 3](PHASE_3_KNOWLEDGE_GRAPH.md); explorer, đóng gói lossless và nhận diện thử nghiệm nằm ở [Phase 4](PHASE_4_COMPONENT_HANDWRITING.md). Benchmark recognition tách template/synthetic và chữ viết tay thật NOT RUN, không thay thế thẩm định ngôn ngữ học.
 
+Phase 5 bổ sung [báo cáo so sánh/mnemonic/Bridge](PHASE_5_COMPARISON_MNEMONICS.md) và `data/learning-coverage.json`. Các diễn giải Việt ngắn trong lớp học tập không tự nâng canonical N4–N1 thành đủ nghĩa hoặc đã thẩm định độc lập.
+
 Audit baseline `8682eabf7eed476729a0de04ef2f78ab5c98ef13`, ngày 2026-11-30. Working tree ban đầu sạch; `main` và `origin/main` cùng baseline, đã fetch lại trước khi công bố branch. Thay đổi trên `feat/phase-01-vietnamese-data-foundation`, không merge main.
 
 ## Kết quả audit baseline

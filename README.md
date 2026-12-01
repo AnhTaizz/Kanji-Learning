@@ -2,7 +2,7 @@
 
 Công cụ học Kanji cá nhân dành cho người Việt, từ N5 đến N1. Học qua chữ, âm Hán Việt và nghĩa tiếng Nhật diễn giải bằng tiếng Việt; hướng tới học qua cấu tạo và mối quan hệ giữa các chữ.
 
-Mở trực tiếp **[Kanji_N5-N1_Workspace.html](Kanji_N5-N1_Workspace.html)** bằng Chrome hoặc Edge. Không cần cài runtime, chạy server hay kết nối Internet. Toàn bộ 2.383 bản ghi, dữ liệu nét/đồ thị, mẫu nhận diện dẫn xuất và mã ứng dụng nằm trong HTML (~16,94 MB). Các liên kết nguồn bên ngoài cần Internet.
+Mở trực tiếp **[Kanji_N5-N1_Workspace.html](Kanji_N5-N1_Workspace.html)** bằng Chrome hoặc Edge. Không cần cài runtime, chạy server hay kết nối Internet. Toàn bộ 2.383 bản ghi, dữ liệu nét/đồ thị, mẫu nhận diện, lớp học tập và mã ứng dụng nằm trong HTML (~17,06 MB). Các liên kết nguồn bên ngoài cần Internet.
 
 - Chọn cấp, tìm chữ/Hán Việt có hoặc không dấu/nghĩa Việt/cách đọc. Tìm kiếm cũng bao gồm bộ thủ và nghĩa Anh trong nguồn.
 - Mỗi thẻ có chữ, âm Hán Việt, nghĩa Việt ngắn và trạng thái học. Dữ liệu còn thiếu được báo bằng tiếng Việt.
@@ -22,6 +22,10 @@ Dùng thanh **Theo chủ đề / Theo bộ thủ / Theo số nét / Theo tần s
 
 Nút **✎ cạnh ô tìm kiếm** mở vùng viết trống: chuột/ngón tay/bút qua Pointer Events, bỏ nét/làm lại/xóa, rồi **Tìm ứng viên**. Có chế độ viết toàn chữ hoặc vẽ thành phần để đưa vào truy vấn cấu tạo; không tự chọn ứng viên đầu. Nhận diện **đang thử nghiệm, chưa kiểm chứng trên tập chữ viết tay thật**. Top 10 là xếp hạng khoảng cách, không phải xác suất. Recognition Lab cho phép tự gắn nhãn và xuất lượt đo riêng, không đổi tiến độ. Xem [báo cáo và hướng dẫn Phase 4](docs/PHASE_4_COMPONENT_HANDWRITING.md).
 
+**So sánh chữ** tại chi tiết, graph, thư viện thành phần hoặc ứng viên viết tay mở 2–4 glyph song song. Tự thêm chữ bằng ký tự/Hán Việt; chọn glyph gốc, thành phần chung hoặc nét đối chiếu có evidence. Gợi ý khoảng cách thuật toán được tách khỏi 34 nhóm biên soạn và cặp bạn tự ghi nhận. Ngữ cảnh occurrence từ graph được giữ, không tự thay bằng glyph độc lập.
+
+Tab **Mẹo ghi nhớ** có 88 liên tưởng dự án (đủ 84 N5 và 目/耳/手/足), luôn ghi rõ không phải từ nguyên. Mẹo cá nhân được lưu/xuất/nhập cùng tiến độ, có xóa và khôi phục bản trước. Tab **Liên hệ Hán Việt** có 18 mục tra nguyên từ JMdict, phân biệt kana/âm Hán Việt/nghĩa; các bẫy và phần chồng lấp được giải thích riêng. Trong Recognition Lab, có thể ghi cặp nhầm cá nhân hoặc nhãn đúng không có trong Top 10; không tự dùng các lượt này làm tập huấn luyện hay bằng chứng accuracy. Xem [báo cáo Phase 5](docs/PHASE_5_COMPARISON_MNEMONICS.md).
+
 Xem [roadmap](ROADMAP.md), [nguồn và giấy phép](docs/DATA_SOURCES.md), [schema](docs/DATA_SCHEMA.md), [audit, coverage và kiểm thử](docs/DATA_QUALITY.md).
 
 Phát triển bằng HTML/CSS/Vanilla JS. `data/kanji.json` là dữ liệu chuẩn; `scripts/workspace.js` là nguồn runtime. Chạy `python scripts/package_html.py` để đóng gói, hoặc `python scripts/build_data.py` để tái tạo dữ liệu từ snapshot nguồn đã commit; cả hai đều chạy offline trên clone mới. SHA-256 bảo vệ archive và từng file. `python scripts/download_sources.py` chỉ giải nén cache offline; tải bản cập nhật chỉ xảy ra khi dùng `--candidate <thư-mục-mới>`. Xem quy trình chấp nhận snapshot và bảo toàn dữ liệu tại [báo cáo hardening](docs/PHASE_1_HARDENING.md). Người học không cần các công cụ phát triển này.
@@ -29,3 +33,5 @@ Phát triển bằng HTML/CSS/Vanilla JS. `data/kanji.json` là dữ liệu chu�
 Kiểm tra: `python tests/validate_data.py`, `python tests/classification_data.py`, `python tests/graph_data.py`, `python tests/recognition_data.py`, `python tests/rebuild.py`; `node tests/classification.cjs`, `node tests/graph.cjs`, `node tests/graph-hardening.cjs`, `node tests/bundle-codec.cjs`, `node tests/explorer.cjs`, `node tests/recognition.cjs`. Kiểm thử trình duyệt: cài Playwright tạm như trước, rồi chạy `node tests/browser.cjs`, `node tests/classification-browser.cjs`, `node tests/graph-browser.cjs`, `node tests/explorer-browser.cjs`, `node tests/handwriting-browser.cjs`; dùng Chrome cài sẵn hoặc đặt `KANJI_BROWSER`. Đặt `KANJI_EVIDENCE=docs/evidence/phase4` cho regression cũ để giữ evidence các phase trước. `node tests/recognition-benchmark.cjs` đo riêng template/synthetic và ghi rõ chữ viết tay thật NOT RUN. Các bài test dùng profile tạm, không đụng dữ liệu người học.
 
 Dữ liệu chuẩn và bản dịch phái sinh dùng [CC BY-SA 4.0](docs/licenses/CC-BY-SA-4.0.txt). Có dữ liệu OpenJLPT, danh sách Jonathan Waller, JMdict/KANJIDIC2 của James William BREEN và EDRDG. Dữ liệu tham khảo HSK của binhbuithithanh/hanzi-sino-vietnamese dùng CC BY 4.0. Ghi công, thay đổi và giới hạn được nêu tại [DATA_SOURCES](docs/DATA_SOURCES.md); không ngụ ý tác giả nguồn bảo trợ dự án.
+
+Kiểm thử Phase 5: `python tests/learning_data.py`, `node tests/similarity.cjs`, `node tests/personal-learning.cjs`, `node tests/comparison-browser.cjs`, `node tests/recognition-track-browser.cjs`. Đặt `KANJI_EVIDENCE=docs/evidence/phase5` khi chạy các regression cũ. `node tests/learning-performance.cjs` đo baseline HTML Phase 4 đã lưu ở `.work/phase4-baseline.html` và bản hiện tại, không cần mạng.
