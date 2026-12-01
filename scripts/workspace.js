@@ -8,7 +8,7 @@ const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const norm=v=>String(v??'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d');
 const readHtml=a=>a?.length?a.map(esc).join('、'):'Không được liệt kê trong nguồn';
 let allKanji=[],selected=null,activeLevel='N5',statusFilter='all',searchQuery='',sortMode='freq';
-let progress=Object.create(null),savedEnvelope={},theme='light',storageOK=true,persistenceBlocked=false,originalStoredValue=null,lastStoredProgress=null;
+let progress=Object.create(null),savedEnvelope={},theme='light',storageOK=true,persistenceBlocked=false,originalStoredValue=null,lastStoredProgress=null,progressReadFailed=false;
 let flashDeck=[],flashIndex=0,flashRevealed=false,flashReturnFocus=null;
 let dataset=null;
 let classificationIndex=null,dimensionMode='jlpt',levelScope=['N5'];
@@ -16,12 +16,12 @@ let topicId=null,radicalNumber=null,strokeMin=null,strokeMax=null,frequencyFilte
 const DIMENSION_LABELS={jlpt:'Cấp JLPT',topic:'Chủ đề',radical:'Bộ thủ chính',strokes:'Số nét',frequency:'Tần suất'};
 function classificationFilters(){return {levels:levelScope,status:statusFilter,topicId,radicalNumber,strokeMin,strokeMax,frequencyId:frequencyFilter,gradeId:gradeFilter,structureId:structureFilter}}
 
-function getStore(key){try{return localStorage.getItem(key)}catch{storageOK=false;return null}}
+function getStore(key){try{const value=localStorage.getItem(key);if(key===STORE)progressReadFailed=false;return value}catch{storageOK=false;if(key===STORE)progressReadFailed=true;return null}}
 function setStore(key,value){try{localStorage.setItem(key,value);return true}catch{storageOK=false;return false}}
 function toast(message){$('toast').textContent=message;$('toast').classList.add('show');clearTimeout(toast.timer);toast.timer=setTimeout(()=>$('toast').classList.remove('show'),2600)}
 function storageMessage(){
  $('storageWarning').hidden=storageOK&&!persistenceBlocked;
- $('storageWarning').textContent=persistenceBlocked?'Dữ liệu lưu cũ không hợp lệ. Bản gốc được giữ nguyên; hãy xuất bản sao rồi nhập file hợp lệ để khôi phục.': 'Trình duyệt không cho lưu tiến độ. Hãy xuất tiến độ trước khi đóng trang.';
+ $('storageWarning').textContent=progressReadFailed?'Không đọc được tiến độ trong trình duyệt; ứng dụng giữ nguyên bản lưu và chặn ghi. Bản xuất từ tab chỉ chứa phần đã đọc được.':persistenceBlocked?'Dữ liệu lưu cũ không hợp lệ hoặc đã đổi ở cửa sổ khác. Bản gốc được giữ; xuất bản sao và tải lại hoặc nhập file hợp lệ để khôi phục.': 'Trình duyệt không cho lưu tiến độ. Hãy xuất tiến độ trước khi đóng trang.';
 }
 function parseProgress(obj){
  if(!obj||typeof obj!=='object'||Array.isArray(obj))throw Error('Sai cấu trúc tiến độ.');
@@ -59,7 +59,8 @@ function loadProgress(){
 }
 function saveProgress(){
  if(!persistenceBlocked){
-  if(getStore(STORE)!==lastStoredProgress){persistenceBlocked=true;originalStoredValue=getStore(STORE);toast('Tiến độ đã đổi ở cửa sổ khác. Hãy xuất bản trong tab này rồi tải lại để đối chiếu.');}
+  const stored=getStore(STORE);if(progressReadFailed){storageMessage();updateProgress();return;}
+  if(stored!==lastStoredProgress){persistenceBlocked=true;originalStoredValue=stored;toast('Tiến độ đã đổi ở cửa sổ khác. Hãy xuất bản trong tab này rồi tải lại để đối chiếu.');}
   else{const raw=JSON.stringify({...savedEnvelope,version:1,updatedAt:new Date().toISOString(),progress});if(setStore(STORE,raw)){lastStoredProgress=raw;storageOK=true;}}
  }
  storageMessage();updateProgress();
@@ -67,7 +68,8 @@ function saveProgress(){
 function savePractice(value){
  KanjiPracticeStore.validate(value);
  if(persistenceBlocked)throw Error('Tiến độ đang ở chế độ khôi phục; hãy xuất bản sao và nhập dữ liệu hợp lệ trước.');
- if(getStore(STORE)!==lastStoredProgress)throw Error('Tiến độ đã đổi ở tab khác; xuất bản trong tab này rồi tải lại.');
+ const stored=getStore(STORE);if(progressReadFailed)throw Error('Không đọc được bản lưu hiện tại; chưa ghi lượt ôn để bảo toàn dữ liệu.');
+ if(stored!==lastStoredProgress)throw Error('Tiến độ đã đổi ở tab khác; xuất bản trong tab này rồi tải lại.');
  const next={...savedEnvelope,version:1,progress,practice:value,updatedAt:new Date().toISOString()},raw=JSON.stringify(next);
  if(!setStore(STORE,raw)){storageMessage();throw Error('Không lưu được dữ liệu (quyền lưu hoặc quota). Lượt ôn chưa được ghi; hãy xuất backup.');}
  savedEnvelope=next;lastStoredProgress=raw;storageOK=true;storageMessage();
@@ -186,7 +188,7 @@ function renderClassification(){
 }
 function currentSearch(list){const query=norm(searchQuery.trim());return query?list.filter(k=>norm([k.character,k.jlptLevel,k.hanViet,...k.hanVietAlternatives,...k.meaningVi,k.shortMeaningVi,...k.meaningEn,...k.onyomi,...k.kunyomi,...k.nanori,k.radical.character,...k.vocabulary.map(w=>w.text)].join(' ')).includes(query)):list}
 function exportProgress(){
- const data={...savedEnvelope,app:'Kanji N5-N1 Workspace',version:1,exportedAt:new Date().toISOString(),progress,...(persistenceBlocked?{originalStoredValue}:{})};
+ const data={...savedEnvelope,app:'Kanji N5-N1 Workspace',version:1,exportedAt:new Date().toISOString(),progress,...(persistenceBlocked?{originalStoredValue}:{}),...(progressReadFailed?{storageReadFailed:true}:{})};
  const url=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'})),link=document.createElement('a');link.href=url;link.download='kanji-n5-n1-progress.json';link.click();setTimeout(()=>URL.revokeObjectURL(url),1000);toast('Đã xuất tiến độ.');
 }
 async function importProgress(file){
@@ -198,8 +200,9 @@ async function importProgress(file){
   const practice=(base.practice!==undefined||obj.practice!==undefined)?KanjiPracticeStore.merge(base.practice,obj.practice):undefined;
   const next={...base,...obj,version:1,...(practice!==undefined?{practice}:{}),...(pairs.length||obj.personalConfusions!==undefined?{personalConfusions:pairs}:{}),progress:merged,updatedAt:new Date().toISOString()};
   parseProgress(next);if(practice&&new TextEncoder().encode(JSON.stringify(practice)).length>KanjiPracticeStore.MAX_BYTES)throw Error('SRS vượt ngưỡng 3 MiB; chưa nhập.');
+  const stored=getStore(STORE);if(progressReadFailed)throw Error('Không đọc được bản lưu hiện tại; chưa nhập để tránh ghi đè dữ liệu chưa sao lưu.');
+  if(stored!==lastStoredProgress)throw Error('Tab khác đã đổi tiến độ; hãy tải lại sau khi xuất backup.');
   if(persistenceBlocked&&originalStoredValue!==null&&!setStore(STORE+':recovery:'+Date.now(),originalStoredValue))throw Error('Không thể sao lưu dữ liệu gốc.');
-  if(!persistenceBlocked&&getStore(STORE)!==lastStoredProgress)throw Error('Tab khác đã đổi tiến độ; hãy tải lại sau khi xuất backup.');
   const raw=JSON.stringify(next);if(!setStore(STORE,raw))throw Error('Không lưu được file nhập; dữ liệu trước vẫn được giữ.');
   savedEnvelope=next;progress=merged;lastStoredProgress=raw;storageOK=true;persistenceBlocked=false;storageMessage();refresh();window.KanjiPracticeUI?.refresh();toast('Đã nhập tiến độ; giữ ghi chú, dữ liệu khác và lịch sử ôn không trùng.');
  }catch(error){toast('Không nhập được: '+error.message)}
