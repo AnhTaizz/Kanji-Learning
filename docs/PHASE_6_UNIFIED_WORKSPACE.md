@@ -4,7 +4,7 @@
 
 Baseline `bf23c7b495502e36de67fa82d69b6372114cec39`. Working tree ban đầu sạch. Kiểm tra GitHub ngày 01/12/2026: PR #1–#5 đều mở; PR #5 vẫn ở baseline khi kiểm tra lại trước xuất bản. Nhánh `feat/phase-06-unified-workspace`, stacked vào `feat/phase-05-comparison-mnemonics`.
 
-PR: Sẽ bổ sung URL sau khi đẩy nhánh và tạo stacked PR.
+PR: [#6 — Unified offline learning workspace](https://github.com/AnhTaizz/Kanji-Learning/pull/6), base Phase 5. Chưa merge.
 
 ## Audit và thiết kế mới
 
@@ -117,6 +117,7 @@ Phase 7 đề xuất: từ vựng theo nguyên từ Nhật, kana/sense/usage và
 ## Commits
 
 ```text
+edc6229 — docs: report Phase 6 architecture journeys evidence and performance limits
 07ae35b — test: preserve Phase 0-5 regressions and verify unified offline journeys
 1678f2e — fix: retain invalid layout preferences before saving a replacement
 f95a96b — fix: expose sourced focus components and improve learning status contrast
