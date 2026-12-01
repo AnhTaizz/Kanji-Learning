@@ -116,7 +116,7 @@ window.KanjiGraphUI=(()=>{
    if(!rows.length){$('graphEmpty').classList.remove('hidden');$('graphEmpty').textContent='Không có chữ phù hợp với quan hệ và cấp đang chọn.'}
   }
   if(mode==='decomposition'||mode==='dna')$('graphSource').textContent='KanjiVG · Phân rã hình dạng';
-  $('graphCount').textContent=mode==='decomposition'||mode==='dna'?`${visible.length} nhóm trong ngữ cảnh${truncated?' · còn nhánh chưa mở':''}`:`${total} chữ liên quan · hiện tối đa 18 · ${relation==='HAS_RADICAL'?'cùng bộ từ điển':relation==='SHARED_COMPONENT'?'chung nhãn hình dạng':'chứa theo nhãn hình dạng'}`;
+  $('graphCount').textContent=mode==='decomposition'||mode==='dna'?`${visible.length} nhóm trong ngữ cảnh${truncated?(mode==='dna'?' · đã cắt bớt theo giới hạn 100 nhóm / 12 tầng; chọn nhóm để xem riêng':' · còn nhánh chưa mở'):''}`:`${total} chữ liên quan · hiện tối đa 18 · ${relation==='HAS_RADICAL'?'cùng bộ từ điển':relation==='SHARED_COMPONENT'?'chung nhãn hình dạng':'chứa theo nhãn hình dạng'}`;
   if(isComponent())renderComponentDetail();metrics.renders.push(performance.now()-started);
  }
  $('graphToggle').addEventListener('click',()=>active?close():open());$('graphClose').addEventListener('click',close);$('graphBack').addEventListener('click',()=>moveHistory(-1));$('graphForward').addEventListener('click',()=>moveHistory(1));$('graphHome').addEventListener('click',()=>{mode='decomposition';if(initial)navigate(initial)});

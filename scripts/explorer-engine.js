@@ -33,9 +33,14 @@ const KanjiExplorer=(()=>{
   }
   function distinct(occurrences){
    // Disjoint stroke sets prevent coextensive wrappers/nested subsets inflating minimum counts.
-   const sorted=occurrences.slice().sort((a,b)=>a.strokeIds.length-b.strokeIds.length||a.id.localeCompare(b.id)),used=new Set(),result=[];
-   for(const o of sorted){if(o.strokeIds.some(id=>used.has(id)))continue;o.strokeIds.forEach(id=>used.add(id));result.push(o)}
-   return result;
+   const sorted=occurrences.slice().sort((a,b)=>a.strokeIds.length-b.strokeIds.length||a.id.localeCompare(b.id));let best=[];
+   function choose(index,used,result){
+    if(result.length+sorted.length-index<=best.length)return;
+    if(index===sorted.length){best=result;return}
+    const o=sorted[index];if(!o.strokeIds.some(id=>used.has(id)))choose(index+1,new Set([...used,...o.strokeIds]),[...result,o]);
+    choose(index+1,used,result);
+   }
+   choose(0,new Set(),[]);return best;
   }
   function search(criteria,{operator='AND',recursive=true,includePartial=false,independentBranches=false,filters={},allowedIds=null,limit=200}={}){
    if(!['AND','OR'].includes(operator))throw Error('Invalid component operator');
@@ -47,7 +52,8 @@ const KanjiExplorer=(()=>{
     if(!allowed.has(row.id)||allowedIds&&!allowedIds.has(row.id))continue;
     const context=graph.resolve(row.id),root=context?.occurrence,all=entries.get(row.id)||[];
     const candidates=recursive?all:all.filter(o=>o.parentId===root?.id);
-    const evidence=selections.map(c=>({nodeId:c.node.id,minOccurrences:c.min,occurrences:distinct(candidates.filter(o=>matches(c.node,o)&&(includePartial||!o.partial&&!o.incompleteParts&&!o.selfElementSubset)&&(!c.position||o.positions.includes(c.position))))}));
+    const matchesForCriteria=selections.map(c=>candidates.filter(o=>matches(c.node,o)&&(includePartial||!o.partial&&!o.incompleteParts&&!o.selfElementSubset)&&(!c.position||o.positions.includes(c.position))));
+    const evidence=selections.map((c,i)=>({nodeId:c.node.id,minOccurrences:c.min,occurrences:distinct(matchesForCriteria[i])}));
     const accepted=evidence.map(e=>e.occurrences.length>=e.minOccurrences);
     if(operator==='AND'?!accepted.every(Boolean):!accepted.some(Boolean))continue;
     let nested=false,overlapping=false;
@@ -58,12 +64,13 @@ const KanjiExplorer=(()=>{
     }
     if(independentBranches&&operator==='AND'){
      // Backtracking finds one disjoint witness set, rather than rejecting rows with extra nested matches.
-     const groups=evidence.map(e=>({items:e.occurrences,need:e.minOccurrences}));
+     const groups=evidence.map((e,i)=>({items:matchesForCriteria[i],need:e.minOccurrences})),witness=[];
      function choose(groupIndex,used){if(groupIndex===groups.length)return true;const group=groups[groupIndex];
-      function pick(start,left,taken){if(!left)return choose(groupIndex+1,taken);for(let i=start;i<=group.items.length-left;i++){const o=group.items[i];if(o.strokeIds.some(id=>taken.has(id)))continue;if(pick(i+1,left-1,new Set([...taken,...o.strokeIds])))return true}return false}
-      return pick(0,group.need,used);
+      function pick(start,left,taken,chosen){if(!left){witness[groupIndex]=chosen;return choose(groupIndex+1,taken)}for(let i=start;i<=group.items.length-left;i++){const o=group.items[i];if(o.strokeIds.some(id=>taken.has(id)))continue;if(pick(i+1,left-1,new Set([...taken,...o.strokeIds]),[...chosen,o]))return true}return false}
+      return pick(0,group.need,used,[]);
      }
      if(!choose(0,new Set()))continue;
+     evidence.forEach((e,i)=>{e.availableIndependentCount=e.occurrences.length;e.occurrences=witness[i]});nested=false;overlapping=false;
     }
     rows.push({record:row,evidence,nested,overlapping,status:statusOf(row.character)});
    }

@@ -18,10 +18,14 @@ const KanjiRecognitionSource=(()=>{
  async function ready(onProgress=()=>{}){
   if(instance)return instance;if(pending)return pending;
   pending=(async()=>{
-   const started=performance.now(),graph=KanjiLearning.graph,templates=[],glyphs=[...graph.glyphs.values()];
-   for(let i=0;i<glyphs.length;i++){
-    const glyph=glyphs[i];templates.push({id:glyph.rootNodeId,glyphId:glyph.id,character:glyph.character,componentEligible:graph.lookup(glyph.rootNodeId).total>0,features:KanjiRecognition.prepare(sampleGlyph(glyph))});
-    if(i%32===0){metrics.progress=i/glyphs.length;onProgress(metrics.progress);await new Promise(resolve=>setTimeout(resolve,0))}
+   const started=performance.now(),templates=[],data=JSON.parse(document.getElementById('recognitionDataset').textContent);
+   if(data.schemaVersion!==1||data.sourceCommit!==KanjiLearning.bundle.sources.kanjivg.version)throw Error('Recognition source mismatch');
+   for(let i=0;i<data.templates.length;i++){
+    const t=data.templates[i],bytes=Uint8Array.from(atob(t.points),c=>c.charCodeAt(0)),lines=[];
+    if(bytes.length!==t.strokeCount*data.pointsPerStroke*2)throw Error('Invalid recognition template');
+    for(let line=0;line<t.strokeCount;line++){const points=[];for(let p=0;p<data.pointsPerStroke;p++){const at=(line*data.pointsPerStroke+p)*2;points.push([bytes[at]/255,bytes[at+1]/255])}lines.push(points)}
+    templates.push({id:t.id,glyphId:t.glyphId,character:t.character,componentEligible:t.componentEligible,features:KanjiRecognition.prepare(lines)});
+    if(i%128===0){metrics.progress=i/data.templates.length;onProgress(metrics.progress);await new Promise(resolve=>setTimeout(resolve,0))}
    }
    instance=KanjiRecognition.createEngine(templates);metrics.progress=1;metrics.initializationMs=performance.now()-started;onProgress(1);return instance;
   })().catch(error=>{pending=null;throw error});return pending;

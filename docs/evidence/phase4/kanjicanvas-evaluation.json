@@ -1,0 +1,338 @@
+{
+  "repository": "https://github.com/asdfjkl/kanjicanvas",
+  "commit": "a9214105f156def3b96930e5fcf10b7652b7a1f7",
+  "files": {
+    "README.md": {
+      "bytes": 4000,
+      "sha256": "d84cf7fcdbdf0267d63feaa080789a4653bb74be3bac7eedcd07acd08217fd8d"
+    },
+    "LICENSE.TXT": {
+      "bytes": 1169,
+      "sha256": "a3919ff4672e4b842ce3e612cdc721bc9385f232fb89e633d73b6f39b885822c"
+    },
+    "docs/resources/javascript/kanji-canvas.js": {
+      "bytes": 34161,
+      "sha256": "05cb3359ad61d7478f1d67046fbbb8455d9eff1f86a496fda3b8533bf3d555ca"
+    },
+    "docs/resources/javascript/kanji-canvas.min.js": {
+      "bytes": 16140,
+      "sha256": "710dd76b80129dbb19fd7ea20c60c6d7274cf24d008ce1124825a324e6442a4a"
+    },
+    "docs/resources/javascript/ref-patterns.js": {
+      "bytes": 6705472,
+      "sha256": "e1770a3f32ce18cc1c0eff67c539e663a3e2b0437172bde66abc3336aedf06c7"
+    }
+  },
+  "redistributed": false,
+  "licenseReview": "Code LICENSE.TXT grants MIT-like permission with a backlink condition. README describes creating ref patterns with jTegaki; no separate per-pattern authorship/rights clearance verified. Evaluation files stay in ignored .work only.",
+  "status": "Evaluated as alternative; no upstream code or pattern data imported into product.",
+  "evaluation": {
+    "patternCount": 2213,
+    "distinctCharacters": 2213,
+    "canonicalCoverage": 2177,
+    "canonicalTotal": 2383,
+    "groups": {
+      "source-svg-input": {
+        "samples": 15,
+        "top1": 0.6666666666666666,
+        "top5": 1,
+        "top10": 1,
+        "medianMs": 10.599999904632568,
+        "p95Ms": 32.199999928474426,
+        "errors": 0
+      },
+      "synthetic-reordered": {
+        "samples": 15,
+        "top1": 0.6666666666666666,
+        "top5": 1,
+        "top10": 1,
+        "medianMs": 7.900000095367432,
+        "p95Ms": 28.899999976158142,
+        "errors": 0
+      },
+      "synthetic-missing-stroke": {
+        "samples": 15,
+        "top1": 0.3333333333333333,
+        "top5": 0.6,
+        "top10": 0.6666666666666666,
+        "medianMs": 8.200000047683716,
+        "p95Ms": 33.299999952316284,
+        "errors": 0
+      }
+    },
+    "trials": [
+      {
+        "character": "日",
+        "kind": "source-svg-input",
+        "rank": 1,
+        "latencyMs": 16
+      },
+      {
+        "character": "日",
+        "kind": "synthetic-reordered",
+        "rank": 1,
+        "latencyMs": 4.399999976158142
+      },
+      {
+        "character": "日",
+        "kind": "synthetic-missing-stroke",
+        "rank": null,
+        "latencyMs": 2.3000000715255737
+      },
+      {
+        "character": "月",
+        "kind": "source-svg-input",
+        "rank": 1,
+        "latencyMs": 3.600000023841858
+      },
+      {
+        "character": "月",
+        "kind": "synthetic-reordered",
+        "rank": 1,
+        "latencyMs": 3.1999999284744263
+      },
+      {
+        "character": "月",
+        "kind": "synthetic-missing-stroke",
+        "rank": 6,
+        "latencyMs": 1.5
+      },
+      {
+        "character": "木",
+        "kind": "source-svg-input",
+        "rank": 1,
+        "latencyMs": 2.6999999284744263
+      },
+      {
+        "character": "木",
+        "kind": "synthetic-reordered",
+        "rank": 1,
+        "latencyMs": 3.100000023841858
+      },
+      {
+        "character": "木",
+        "kind": "synthetic-missing-stroke",
+        "rank": null,
+        "latencyMs": 3.200000047683716
+      },
+      {
+        "character": "森",
+        "kind": "source-svg-input",
+        "rank": 1,
+        "latencyMs": 32.199999928474426
+      },
+      {
+        "character": "森",
+        "kind": "synthetic-reordered",
+        "rank": 1,
+        "latencyMs": 25.600000023841858
+      },
+      {
+        "character": "森",
+        "kind": "synthetic-missing-stroke",
+        "rank": 1,
+        "latencyMs": 33.299999952316284
+      },
+      {
+        "character": "語",
+        "kind": "source-svg-input",
+        "rank": 4,
+        "latencyMs": 24.699999928474426
+      },
+      {
+        "character": "語",
+        "kind": "synthetic-reordered",
+        "rank": 4,
+        "latencyMs": 27.700000047683716
+      },
+      {
+        "character": "語",
+        "kind": "synthetic-missing-stroke",
+        "rank": 4,
+        "latencyMs": 27.299999952316284
+      },
+      {
+        "character": "言",
+        "kind": "source-svg-input",
+        "rank": 5,
+        "latencyMs": 10.599999904632568
+      },
+      {
+        "character": "言",
+        "kind": "synthetic-reordered",
+        "rank": 4,
+        "latencyMs": 10.700000047683716
+      },
+      {
+        "character": "言",
+        "kind": "synthetic-missing-stroke",
+        "rank": 1,
+        "latencyMs": 8.200000047683716
+      },
+      {
+        "character": "青",
+        "kind": "source-svg-input",
+        "rank": 1,
+        "latencyMs": 15.699999928474426
+      },
+      {
+        "character": "青",
+        "kind": "synthetic-reordered",
+        "rank": 1,
+        "latencyMs": 16.90000009536743
+      },
+      {
+        "character": "青",
+        "kind": "synthetic-missing-stroke",
+        "rank": 2,
+        "latencyMs": 11.699999928474426
+      },
+      {
+        "character": "寺",
+        "kind": "source-svg-input",
+        "rank": 1,
+        "latencyMs": 9.600000023841858
+      },
+      {
+        "character": "寺",
+        "kind": "synthetic-reordered",
+        "rank": 1,
+        "latencyMs": 7.800000071525574
+      },
+      {
+        "character": "寺",
+        "kind": "synthetic-missing-stroke",
+        "rank": 1,
+        "latencyMs": 4.899999976158142
+      },
+      {
+        "character": "明",
+        "kind": "source-svg-input",
+        "rank": 2,
+        "latencyMs": 16.600000023841858
+      },
+      {
+        "character": "明",
+        "kind": "synthetic-reordered",
+        "rank": 2,
+        "latencyMs": 16.799999952316284
+      },
+      {
+        "character": "明",
+        "kind": "synthetic-missing-stroke",
+        "rank": null,
+        "latencyMs": 12.5
+      },
+      {
+        "character": "口",
+        "kind": "source-svg-input",
+        "rank": 2,
+        "latencyMs": 2.8000000715255737
+      },
+      {
+        "character": "口",
+        "kind": "synthetic-reordered",
+        "rank": 2,
+        "latencyMs": 2.600000023841858
+      },
+      {
+        "character": "口",
+        "kind": "synthetic-missing-stroke",
+        "rank": 1,
+        "latencyMs": 1.100000023841858
+      },
+      {
+        "character": "未",
+        "kind": "source-svg-input",
+        "rank": 1,
+        "latencyMs": 8
+      },
+      {
+        "character": "未",
+        "kind": "synthetic-reordered",
+        "rank": 1,
+        "latencyMs": 6.5
+      },
+      {
+        "character": "未",
+        "kind": "synthetic-missing-stroke",
+        "rank": null,
+        "latencyMs": 3.8000000715255737
+      },
+      {
+        "character": "末",
+        "kind": "source-svg-input",
+        "rank": 1,
+        "latencyMs": 5.900000095367432
+      },
+      {
+        "character": "末",
+        "kind": "synthetic-reordered",
+        "rank": 1,
+        "latencyMs": 5.899999976158142
+      },
+      {
+        "character": "末",
+        "kind": "synthetic-missing-stroke",
+        "rank": null,
+        "latencyMs": 4
+      },
+      {
+        "character": "請",
+        "kind": "source-svg-input",
+        "rank": 2,
+        "latencyMs": 24.100000023841858
+      },
+      {
+        "character": "請",
+        "kind": "synthetic-reordered",
+        "rank": 2,
+        "latencyMs": 26.300000071525574
+      },
+      {
+        "character": "請",
+        "kind": "synthetic-missing-stroke",
+        "rank": 4,
+        "latencyMs": 27.699999928474426
+      },
+      {
+        "character": "精",
+        "kind": "source-svg-input",
+        "rank": 1,
+        "latencyMs": 26
+      },
+      {
+        "character": "精",
+        "kind": "synthetic-reordered",
+        "rank": 1,
+        "latencyMs": 28.899999976158142
+      },
+      {
+        "character": "精",
+        "kind": "synthetic-missing-stroke",
+        "rank": 1,
+        "latencyMs": 27.600000023841858
+      },
+      {
+        "character": "議",
+        "kind": "source-svg-input",
+        "rank": 1,
+        "latencyMs": 8.399999976158142
+      },
+      {
+        "character": "議",
+        "kind": "synthetic-reordered",
+        "rank": 1,
+        "latencyMs": 7.900000095367432
+      },
+      {
+        "character": "議",
+        "kind": "synthetic-missing-stroke",
+        "rank": 3,
+        "latencyMs": 13.699999928474426
+      }
+    ],
+    "notes": "Small preliminary alternative evaluation on source SVG / synthetic inputs, NOT real handwriting. No patterns or code redistributed. The datasets and sample set differ from the product benchmark; do not interpret as a general accuracy contest."
+  },
+  "browser": "158.0.8127.38"
+}

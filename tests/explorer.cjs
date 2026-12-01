@@ -20,4 +20,12 @@ check('Radical dictionary results are separate from actual shape membership',()=
 check('Dynamic families have source positions, remainder strokes and live progress',()=>{for(const center of ['青','寺','言','木']){const r=explorer.family(graph.findNode(center).id,{limit:Infinity});assert(r.total>0);assert.equal(r.progress.learning,r.total);assert(r.rows.every(m=>m.remaining.every(o=>o.remainingStrokeIds.length>0)))}assert(contains(explorer.family(graph.findNode('寺').id),'時'))});
 check('Existing level/stroke/status/frequency filters combine without mutating records',()=>{const r=explorer.search([c('木')],{filters:{levels:['N5'],strokeMax:10,status:'learning'}});assert(r.rows.length);assert(r.rows.every(m=>m.record.jlptLevel==='N5'&&m.record.strokeCount<=10));assert(!contains(explorer.search([c('木')],{filters:{status:'mastered'}}),'林'))});
 check('Empty, invalid, and impossible searches are explicit',()=>{assert.equal(explorer.search([]).total,0);assert.throws(()=>explorer.search([{nodeId:'absent'}]));assert.throws(()=>explorer.search([c('木',0)]));assert.throws(()=>explorer.search([c('木')],{operator:'XOR'}));assert.equal(explorer.library({query:'zzzz-no-source'}).total,0)});
+check('Overlapping shapes use maximum disjoint counts and an independent witness across criteria',()=>{
+ const record={id:'fixture-root',character:'fixture'},root={id:'root',children:['a1','a2','a3','b']};
+ const os=[['a1','a',['s1','s2']],['a2','a',['s1','s3']],['a3','a',['s2','s4']],['b','b',['s3','s4']]].map(([id,nodeId,strokeIds])=>({id,nodeId,physicalNodeId:nodeId,element:nodeId,strokeIds,parentId:'root',positions:[],children:[]}));
+ const nodes=new Map(['a','b'].map(id=>[id,{id}])),fixtureGraph={glyphs:new Map([['glyph',{rootNodeId:record.id,rootOccurrenceId:'root',occurrences:[root,...os]}]]),occurrences:new Map([root,...os].map(o=>[o.id,o])),findNode:id=>nodes.get(id),resolve:()=>({occurrence:root})};
+ const fixture=require('../scripts/explorer-engine.js').createEngine({records:[record],radicals:[]},fixtureGraph,{query:()=>[record]});
+ assert.equal(fixture.search([{nodeId:'a',minOccurrences:2}]).total,1);
+ const r=fixture.search([{nodeId:'a'},{nodeId:'b'}],{independentBranches:true});assert.equal(r.total,1);assert.equal(r.rows[0].evidence[0].occurrences[0].id,'a1');assert.equal(r.rows[0].overlapping,false);
+});
 const dir='docs/evidence/phase4';fs.mkdirSync(dir,{recursive:true});fs.writeFileSync(dir+'/explorer-results.json',JSON.stringify({results,summary:{pass:results.length,fail:0}},null,2)+'\n');

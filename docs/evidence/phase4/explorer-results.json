@@ -51,10 +51,14 @@
     {
       "name": "Empty, invalid, and impossible searches are explicit",
       "status": "PASS"
+    },
+    {
+      "name": "Overlapping shapes use maximum disjoint counts and an independent witness across criteria",
+      "status": "PASS"
     }
   ],
   "summary": {
-    "pass": 13,
+    "pass": 14,
     "fail": 0
   }
 }

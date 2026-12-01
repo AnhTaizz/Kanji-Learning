@@ -2,6 +2,8 @@
 from collections import Counter
 import gzip,json
 from pathlib import Path
+from package_html import runtime_source
+from bundle_codec import encode
 ROOT=Path(__file__).resolve().parents[1]
 def size(value):return len(json.dumps(value,ensure_ascii=False,separators=(',',':')).encode('utf8'))
 def profile():
@@ -31,11 +33,12 @@ def profile():
  # Independent sub-object punctuation can exceed the real member boundary punctuation;
  # residual is an exact reconciliation, not additional payload evidence.
  total=size(bundle);categories['containerPunctuationResidual']=total-sum(categories.values())
- runtime=sum((ROOT/'scripts'/name).stat().st_size for name in ['graph-engine.js','classification.js','workspace.js','graph-ui.js'])
- return {'canonicalJsonBytes':total,'exclusiveBytes':categories,'runtimeSourceBytes':runtime,'gzipCanonicalBytes':len(gzip.compress(json.dumps(bundle,ensure_ascii=False,separators=(',',':')).encode('utf8'),mtime=0)),
+ runtime=len(runtime_source(ROOT).encode('utf8'))
+ return {'canonicalJsonBytes':total,'exclusiveBytes':categories,'runtimeSourceBytes':runtime,'packedCanonicalBytes':size(encode(bundle)),'derivedRecognitionJSONBytes':(ROOT/'data/recognition-templates.json').stat().st_size,'gzipCanonicalBytes':len(gzip.compress(json.dumps(bundle,ensure_ascii=False,separators=(',',':')).encode('utf8'),mtime=0)),
  'overlappingDiagnostics':{'objectKeyBytesIncludingQuotes':sum((len(k.encode('utf8'))+2)*n for k,n in keys.items()),'repeatedLongStringBytes':sum(len(s.encode('utf8'))*(n-1) for s,n in strings.items() if n>1 and len(s)>18),'topRepeatedStrings':[{'value':s,'count':n} for s,n in strings.most_common(12)]},
  'note':'Categories sum exactly; diagnostics overlap categories and are not additive. Raw groups/segments/strokeIds/evidence retain different audit purposes.'}
 if __name__=='__main__':
  out=ROOT/'docs/evidence/phase4';out.mkdir(parents=True,exist_ok=True)
- (out/'data-profile.json').write_text(json.dumps(profile(),ensure_ascii=False,indent=2)+'\n',encoding='utf8')
- print(json.dumps(profile(),ensure_ascii=True,indent=2))
+ result=profile()
+ (out/'data-profile.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n',encoding='utf8')
+ print(json.dumps(result,ensure_ascii=True,indent=2))
