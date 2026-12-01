@@ -1,0 +1,118 @@
+{
+  "browser": "158.0.8127.38",
+  "results": [
+    {
+      "name": "Cold file startup is offline and indexes real glyphs",
+      "status": "PASS"
+    },
+    {
+      "name": "Library selection opens a bounded graph and synchronizes details",
+      "status": "PASS"
+    },
+    {
+      "name": "Expand and collapse a branch",
+      "status": "PASS"
+    },
+    {
+      "name": "Click canonical node outside N5 without changing the library filter",
+      "status": "PASS"
+    },
+    {
+      "name": "Back, forward and breadcrumb history",
+      "status": "PASS"
+    },
+    {
+      "name": "Keyboard node navigation and a component outside JLPT",
+      "status": "PASS"
+    },
+    {
+      "name": "Contextual subtree differs from explicit independent glyph",
+      "status": "PASS"
+    },
+    {
+      "name": "Reverse lookup navigates a component back to containing kanji",
+      "status": "PASS"
+    },
+    {
+      "name": "DNA preserves the source hierarchy and repeated component instances",
+      "status": "PASS"
+    },
+    {
+      "name": "Hover/focus highlights actual stroke IDs in the original glyph",
+      "status": "PASS"
+    },
+    {
+      "name": "Pan and zoom controls work with the local SVG",
+      "status": "PASS"
+    },
+    {
+      "name": "Related glyphs use explicit level scope and bounded display",
+      "status": "PASS"
+    },
+    {
+      "name": "Dictionary radical mode has a real radical node, separate relation and source",
+      "status": "PASS"
+    },
+    {
+      "name": "Missing standalone decomposition is distinct from a source leaf",
+      "status": "PASS"
+    },
+    {
+      "name": "Partial components are labeled as incomplete shapes",
+      "status": "PASS"
+    },
+    {
+      "name": "An empty reverse result is explained",
+      "status": "PASS"
+    },
+    {
+      "name": "Desktop graph layout, source colors and data badges",
+      "status": "PASS"
+    },
+    {
+      "name": "Dark mode graph",
+      "status": "PASS"
+    },
+    {
+      "name": "Tablet graph layout",
+      "status": "PASS"
+    },
+    {
+      "name": "Mobile graph layout",
+      "status": "PASS"
+    },
+    {
+      "name": "Graph navigation preserves library state, notes and status",
+      "status": "PASS"
+    },
+    {
+      "name": "Export/import still retains graph-edited progress",
+      "status": "PASS"
+    },
+    {
+      "name": "Graph closes by Escape and returns keyboard focus",
+      "status": "PASS"
+    },
+    {
+      "name": "Measured graph operations remain bounded",
+      "status": "PASS"
+    },
+    {
+      "name": "No console errors or runtime HTTP requests",
+      "status": "PASS"
+    },
+    {
+      "name": "Touch selects a component node",
+      "status": "PASS"
+    }
+  ],
+  "summary": {
+    "pass": 26,
+    "fail": 0
+  },
+  "notRun": [
+    "Firefox/WebKit",
+    "Physical pen hardware",
+    "Independent linguistic validation"
+  ]
+}

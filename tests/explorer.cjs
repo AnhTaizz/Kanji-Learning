@@ -28,4 +28,4 @@ check('Overlapping shapes use maximum disjoint counts and an independent witness
  assert.equal(fixture.search([{nodeId:'a',minOccurrences:2}]).total,1);
  const r=fixture.search([{nodeId:'a'},{nodeId:'b'}],{independentBranches:true});assert.equal(r.total,1);assert.equal(r.rows[0].evidence[0].occurrences[0].id,'a1');assert.equal(r.rows[0].overlapping,false);
 });
-const dir='docs/evidence/phase4';fs.mkdirSync(dir,{recursive:true});fs.writeFileSync(dir+'/explorer-results.json',JSON.stringify({results,summary:{pass:results.length,fail:0}},null,2)+'\n');
+const dir=process.env.KANJI_EVIDENCE||'docs/evidence/phase4';fs.mkdirSync(dir,{recursive:true});fs.writeFileSync(dir+'/explorer-results.json',JSON.stringify({results,summary:{pass:results.length,fail:0}},null,2)+'\n');

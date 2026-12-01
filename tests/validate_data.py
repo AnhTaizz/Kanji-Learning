@@ -68,6 +68,9 @@ def main():
     rows=validate(bundle)
     validate_classification(bundle)
     validate_graph(bundle)
+    from learning_data import validate_learning,learning_coverage
+    validate_learning(bundle)
+    assert learning_coverage(bundle)==json.loads((ROOT/'data/learning-coverage.json').read_text(encoding='utf8'))
     assert classification_coverage(bundle)==json.loads((ROOT/'data/classification-coverage.json').read_text(encoding='utf-8')), 'Classification coverage stale'
     html=(ROOT/'Kanji_N5-N1_Workspace.html').read_text(encoding='utf-8')
     embedded=re.search(r'<script type="application/json" id="kanjiDataset">(.*?)</script>',html,re.S).group(1)

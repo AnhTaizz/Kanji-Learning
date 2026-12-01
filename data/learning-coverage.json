@@ -1,0 +1,51 @@
+{
+  "levels": {
+    "N5": {
+      "total": 84,
+      "mnemonics": 84,
+      "bridgeNodes": 19,
+      "editorialVietnameseNotes": 0
+    },
+    "N4": {
+      "total": 169,
+      "mnemonics": 3,
+      "bridgeNodes": 8,
+      "editorialVietnameseNotes": 23
+    },
+    "N3": {
+      "total": 387,
+      "mnemonics": 1,
+      "bridgeNodes": 3,
+      "editorialVietnameseNotes": 13
+    },
+    "N2": {
+      "total": 398,
+      "mnemonics": 0,
+      "bridgeNodes": 0,
+      "editorialVietnameseNotes": 9
+    },
+    "N1": {
+      "total": 1345,
+      "mnemonics": 0,
+      "bridgeNodes": 0,
+      "editorialVietnameseNotes": 3
+    }
+  },
+  "confusionGroups": 34,
+  "mnemonics": 88,
+  "bridgeWords": 18,
+  "bridgeKinds": {
+    "bridge": 11,
+    "context-trap": 1,
+    "false-friend": 2,
+    "literal-reading-trap": 2,
+    "semantic-range": 1,
+    "usage-difference": 1
+  },
+  "vietnameseNodeNotes": 50,
+  "independentLinguisticReviews": 0,
+  "realHandwriting": {
+    "status": "NOT RUN",
+    "samples": 0
+  }
+}

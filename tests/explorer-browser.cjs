@@ -1,6 +1,6 @@
 const {chromium}=require('../.work/node_modules/playwright');
 const fs=require('node:fs/promises'),path=require('node:path'),assert=require('node:assert/strict'),{pathToFileURL}=require('node:url');
-const folder=path.resolve('docs/evidence/phase4'),results=[];
+const folder=path.resolve(process.env.KANJI_EVIDENCE||'docs/evidence/phase4'),results=[];
 (async()=>{
  await fs.mkdir(folder,{recursive:true});const browser=await chromium.launch({headless:true,executablePath:process.env.KANJI_BROWSER||'C:/Program Files/Google/Chrome/Application/chrome.exe'});
  const context=await browser.newContext({offline:true,viewport:{width:1440,height:1000}}),page=await context.newPage(),errors=[],requests=[];
