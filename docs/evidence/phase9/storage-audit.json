@@ -1,0 +1,146 @@
+{
+  "browser": "158.0.8127.38",
+  "results": [
+    {
+      "n": 100,
+      "seed": 1909,
+      "semanticBytes": 191908,
+      "packedBytes": 59444,
+      "compactBytes": 32463,
+      "generationMs": 998.8619999999992,
+      "validationMs": 30.879500000000007,
+      "exportMs": 4.844500000000153,
+      "packMs": 27.01299999999992,
+      "reloadMs": 18.44290000000001,
+      "importIdempotentMs": 28.95600000000013,
+      "archivePrepareMs": 75.13379999999961,
+      "verifyCompactMs": 53.179299999999785,
+      "restoreMs": 80.85280000000057,
+      "postCompactStartRevealRateMs": 236.40639999999985,
+      "fullEqual": true,
+      "packedEqual": true,
+      "overApplicationLimit": false,
+      "browser": {
+        "ls": {
+          "ms": 1.100000023841858,
+          "result": true
+        },
+        "compactLS": {
+          "ms": 0.5,
+          "result": true
+        },
+        "idb": {
+          "ms": 81.60000002384186,
+          "result": 100
+        },
+        "fileURL": true
+      }
+    },
+    {
+      "n": 1000,
+      "seed": 1909,
+      "semanticBytes": 1882299,
+      "packedBytes": 390813,
+      "compactBytes": 32842,
+      "generationMs": 229.61130000000048,
+      "validationMs": 130.77570000000014,
+      "exportMs": 24.150700000000143,
+      "packMs": 54.87369999999919,
+      "reloadMs": 111.41960000000017,
+      "importIdempotentMs": 278.14230000000043,
+      "archivePrepareMs": 487.0097999999998,
+      "verifyCompactMs": 675.7343000000001,
+      "restoreMs": 293.3141999999998,
+      "postCompactStartRevealRateMs": 55.41220000000067,
+      "fullEqual": true,
+      "packedEqual": true,
+      "overApplicationLimit": false,
+      "browser": {
+        "ls": {
+          "ms": 5.199999928474426,
+          "result": true
+        },
+        "compactLS": {
+          "ms": 0.6000000238418579,
+          "result": true
+        },
+        "idb": {
+          "ms": 161,
+          "result": 1000
+        },
+        "fileURL": true
+      }
+    },
+    {
+      "n": 5000,
+      "seed": 1909,
+      "semanticBytes": 9425020,
+      "packedBytes": 1861616,
+      "compactBytes": 32871,
+      "generationMs": 1029.8739999999998,
+      "validationMs": 1100.436599999999,
+      "exportMs": 265.95650000000023,
+      "packMs": 284.6752000000015,
+      "reloadMs": 1023.1530999999995,
+      "importIdempotentMs": 1813.238300000001,
+      "archivePrepareMs": 2041.094799999999,
+      "verifyCompactMs": 4883.314500000002,
+      "restoreMs": 1689.8500000000022,
+      "postCompactStartRevealRateMs": 67.50410000000193,
+      "fullEqual": true,
+      "packedEqual": true,
+      "overApplicationLimit": false,
+      "browser": {
+        "ls": {
+          "ms": 52.800000071525574,
+          "result": true
+        },
+        "compactLS": {
+          "ms": 0.5,
+          "result": true
+        },
+        "idb": {
+          "ms": 794.7999999523163,
+          "result": 5000
+        },
+        "fileURL": true
+      }
+    },
+    {
+      "n": 10000,
+      "seed": 1909,
+      "semanticBytes": 18872093,
+      "packedBytes": 3721199,
+      "compactBytes": 32828,
+      "generationMs": 2030.627199999999,
+      "validationMs": 1251.8451999999997,
+      "exportMs": 322.2582000000002,
+      "packMs": 342.92459999999846,
+      "reloadMs": 1618.365899999997,
+      "importIdempotentMs": 3860.9354999999996,
+      "archivePrepareMs": 4872.209200000001,
+      "verifyCompactMs": 10438.635800000004,
+      "restoreMs": 4811.221500000007,
+      "postCompactStartRevealRateMs": 240.08120000000054,
+      "fullEqual": true,
+      "packedEqual": true,
+      "overApplicationLimit": true,
+      "browser": {
+        "ls": {
+          "ms": 146.10000002384186,
+          "result": true
+        },
+        "compactLS": {
+          "ms": 0.5,
+          "result": true
+        },
+        "idb": {
+          "ms": 2393.6999999284744,
+          "result": 10000
+        },
+        "fileURL": true
+      }
+    }
+  ],
+  "note": "Synthetic seed 1909, 40 source cards; O(n) fixture setup. Full before/after retained; no real learner profile. Timings one sample, JS clocks, not capacity guarantees. Direct browser storage probes bypass app cap for evaluation only; production still blocks at 3 MiB."
+}

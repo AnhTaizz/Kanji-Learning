@@ -1,0 +1,42 @@
+{
+  "n": 50000,
+  "seed": 1909,
+  "note": "Initial all-at-once browser transport closed before 50000 result; rerun in separate process, collect/release copies and send IDB events in chunks of 1000. No learner profile.",
+  "validationMs": 5637.5581,
+  "exportMs": 808.0895999999993,
+  "semanticBytes": 94540644,
+  "packMs": 2956.8734000000004,
+  "packedBytes": 18987542,
+  "packedEqual": true,
+  "reloadMs": 9091.935400000002,
+  "importEqual": true,
+  "importMs": 22861.153,
+  "archivePrepareMs": 13770.656599999995,
+  "verifyCompactMs": 33648.0588,
+  "compactBytes": 33158,
+  "fullEqual": true,
+  "restoreMs": 19177.9914,
+  "browser": "158.0.8127.38",
+  "largeLS": {
+    "ms": 24.799999952316284,
+    "error": "QuotaExceededError"
+  },
+  "idb": {
+    "writeMs": 13250.400000214577,
+    "readMs": 22364.99999976158,
+    "allEqual": true,
+    "count": 50000
+  },
+  "reload": {
+    "count": 50000,
+    "file": true
+  },
+  "differentFile": {
+    "count": 50000,
+    "hasLargeLS": false
+  },
+  "compactLS": true,
+  "applicationThreshold": 3145728,
+  "firefox": "NOT RUN: no binary",
+  "webkit": "NOT RUN: no binary"
+}
