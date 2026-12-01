@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f3f5f8">
+<title>Kanji N5–N1 | Không gian học tiếng Việt</title>
+
+<style>
+{{STYLES}}
+</style>
+</head>
+<body>
+<div class="app">
+<div id="storageWarning" class="storage-warning" role="status" hidden="">
+</div>
+<header class="topbar">
+<div class="brand">
+<div class="logo">漢</div>
+<div>
+<h1>Không gian học Kanji</h1>
+<p id="subtitle">JLPT N5-N1 | 2,383 Kanji</p>
+</div>
+</div>
+<div class="search">
+<span class="glass">⌕</span>
+<input id="searchInput" aria-label="Tìm Kanji, Hán Việt hoặc nghĩa tiếng Việt" type="search" placeholder="Tìm Kanji / Hán Việt / nghĩa / cách đọc..." autocomplete="off">
+<button id="handwritingBtn" aria-label="Viết tay để tìm Kanji" title="Viết tay để tìm Kanji">✎</button>
+<button id="clearSearch" aria-label="Xóa tìm kiếm">×</button>
+</div>
+<details class="app-menu">
+<summary class="btn" aria-label="Tùy chọn ứng dụng">Tùy chọn</summary>
+<div class="menu-items">
+<div class="top-actions">
+<button class="btn optional" id="exportBtn">Xuất tiến độ</button>
+<button class="btn optional" id="importBtn">Nhập tiến độ</button>
+<button class="btn" id="themeBtn">Giao diện tối</button>
+<button class="btn" id="fullBtn">Toàn màn hình</button>
+<input type="file" id="importFile" accept="application/json,.json" class="hidden">
+<button class="btn" id="resetLayout">Khôi phục bố cục</button>
+<button class="btn" id="shortcutHelp">Phím tắt</button>
+</div>
+</div>
+</details>
+</header>
+<nav class="workspace-nav" aria-label="Không gian học">
+<button class="btn" id="sidebarToggle" aria-controls="librarySidebar" aria-expanded="true" title="Ẩn/hiện bộ lọc">Bộ lọc</button>
+<button class="btn" data-workspace="library" aria-pressed="true">Thư viện</button>
+<button class="btn" id="graphToggle" data-workspace="graph" aria-pressed="false">Đồ thị</button>
+<button class="btn" id="explorerToggle" data-workspace="explorer" aria-pressed="false">Cấu tạo</button>
+<button class="btn" data-workspace="handwriting" aria-pressed="false">Viết tay</button>
+<button class="btn" data-workspace="compare" aria-pressed="false">So sánh</button>
+<button class="btn" data-workspace="focus" aria-pressed="false">Tập trung</button>
+<button class="btn" data-workspace="practice" aria-pressed="false">Ôn tập</button>
+<button class="btn" id="workspaceReturn">← Quay lại</button>
+<button class="btn" id="expandWorkspace" aria-pressed="false">Mở rộng</button>
+</nav>
+<div class="app-body">
+<aside id="librarySidebar" class="library-sidebar" aria-label="Bộ lọc thư viện">
+<h2>Thư viện Kanji</h2>
+<nav class="levelbar" id="levelbar">
+<button class="level-btn all" data-level="ALL" aria-pressed="false">Tất cả cấp <small>2,383</small>
+</button>
+<button class="level-btn" data-level="N5" aria-pressed="true">N5 <small>84</small>
+</button>
+<button class="level-btn" data-level="N4" aria-pressed="false">N4 <small>169</small>
+</button>
+<button class="level-btn" data-level="N3" aria-pressed="false">N3 <small>387</small>
+</button>
+<button class="level-btn" data-level="N2" aria-pressed="false">N2 <small>398</small>
+</button>
+<button class="level-btn" data-level="N1" aria-pressed="false">N1 <small>1,345</small>
+</button>
+<div class="level-summary" id="levelSummary">Đang tải dữ liệu...</div>
+</nav>
+<section class="classification-bar" aria-label="Phân loại Kanji">
+<div class="segmented" id="dimensionModes">
+<button data-dimension="jlpt" aria-pressed="true">Theo cấp JLPT</button>
+<button data-dimension="topic" aria-pressed="false">Theo chủ đề</button>
+<button data-dimension="radical" aria-pressed="false">Theo bộ thủ</button>
+<button data-dimension="strokes" aria-pressed="false">Theo số nét</button>
+<button data-dimension="frequency" aria-pressed="false">Theo tần suất</button>
+</div>
+<button class="btn" id="resetFilters">Xóa bộ lọc</button>
+</section>
+<details class="combined-filters" id="combinedFilters">
+<summary>Kết hợp cấp học, khoảng nét, lớp học và cấu trúc</summary>
+<div class="combined-filter-grid">
+<fieldset id="levelScope">
+<legend>Cấp JLPT nguồn</legend>
+<label>
+<input type="checkbox" data-scope-level="N5" checked=""> N5</label>
+<label>
+<input type="checkbox" data-scope-level="N4"> N4</label>
+<label>
+<input type="checkbox" data-scope-level="N3"> N3</label>
+<label>
+<input type="checkbox" data-scope-level="N2"> N2</label>
+<label>
+<input type="checkbox" data-scope-level="N1"> N1</label>
+</fieldset>
+<fieldset>
+<legend>Khoảng số nét</legend>
+<label>Từ <input id="strokeMin" type="number" min="1" max="64" placeholder="1" aria-label="Số nét tối thiểu">
+</label>
+<label>đến <input id="strokeMax" type="number" min="1" max="64" placeholder="64" aria-label="Số nét tối đa">
+</label>
+</fieldset>
+<label>Lớp trong nguồn Nhật<select id="gradeFilter" aria-label="Lớp trong nguồn Nhật">
+<option value="">Tất cả lớp</option>
+</select>
+</label>
+<label>Cấu trúc chữ<select id="structureFilter" aria-label="Cấu trúc chữ">
+<option value="">Tất cả cấu trúc</option>
+</select>
+</label>
+</div>
+</details>
+<aside class="panel group-panel hidden" id="groupPanel" aria-label="Các nhóm phân loại">
+<div class="group-controls">
+<h2 id="groupHeading">Chủ đề</h2>
+<p class="hint">Số chữ khớp các bộ lọc khác · Đã thuộc / tổng số</p>
+<input id="groupSearch" type="search" aria-label="Tìm nhóm phân loại" placeholder="Tìm tên nhóm...">
+<button class="btn" id="clearGroup">Bỏ lọc chiều này</button>
+</div>
+<div id="groupList" class="group-list">
+</div>
+</aside>
+<div class="filter-row">
+<div class="segmented" id="statusFilters">
+<button data-filter="all" aria-pressed="true">Tất cả</button>
+<button data-filter="new" aria-pressed="false">Chưa học</button>
+<button data-filter="learning" aria-pressed="false">Đang học</button>
+<button data-filter="mastered" aria-pressed="false">Đã thuộc</button>
+</div>
+<select class="sort" id="sortSelect" aria-label="Sắp xếp Kanji">
+<option value="freq">Tần suất</option>
+<option value="strokes">Số nét</option>
+<option value="char">Ký tự</option>
+</select>
+</div>
+</aside>
+<div class="workarea" id="workarea">{{EXPLORER}}<button class="btn explorer-return hidden" id="explorerReturn">← Trở lại tra cứu cấu tạo</button>
+<main class="workspace" id="workspace">
+
+<aside class="panel library-panel">
+<div id="graphPanel" class="graph-panel hidden">
+<div class="graph-header">
+<strong>Đồ thị Kanji</strong><button class="btn" id="graphInspector">Chi tiết node</button>
+<button class="btn" id="comparisonGraphButton" data-compare-current="">So sánh chữ</button>
+<span id="graphSource" class="hint">KanjiVG · Phân rã hình dạng</span>
+<button class="btn hidden" id="comparisonReturn">← Trở lại so sánh</button>
+<button class="btn" id="graphClose">Về thư viện</button>
+</div>
+<div class="graph-history">
+<button class="btn" id="graphBack" aria-label="Lùi trong lịch sử">←</button>
+<button class="btn" id="graphForward" aria-label="Tiến trong lịch sử">→</button>
+<button class="btn" id="graphHome">Chữ ban đầu</button>
+<nav id="graphBreadcrumb" aria-label="Lịch sử khám phá">
+</nav>
+</div>
+<div class="segmented graph-modes" id="graphModes">
+<button data-graph-mode="decomposition" aria-pressed="true">Cấu tạo</button>
+<button data-graph-mode="reverse" aria-pressed="false">Truy ngược</button>
+<button data-graph-mode="related" aria-pressed="false">Chữ liên quan</button>
+<button data-graph-mode="dna" aria-pressed="false">Kanji DNA</button>
+</div>
+<div id="graphContext" class="graph-context" role="status">
+</div>
+<div class="graph-options">
+<label id="graphDepthLabel">Độ sâu <select id="graphDepth" aria-label="Độ sâu đồ thị">
+<option>1</option>
+<option selected="">2</option>
+<option>3</option>
+<option>4</option>
+</select>
+</label>
+<label id="graphRecursiveLabel" hidden="">
+<input id="graphRecursive" type="checkbox" checked=""> Gồm chứa gián tiếp</label>
+<label id="graphRelatedLabel" hidden="">Quan hệ <select id="graphRelatedKind" aria-label="Loại chữ liên quan">
+<option value="component">Chung nhãn cấu tạo</option>
+<option value="radical">Cùng bộ thủ từ điển</option>
+</select>
+</label>
+<label id="graphScopeLabel" hidden="">
+<input id="graphUseLevels" type="checkbox" checked=""> Thu hẹp theo cấp thư viện</label>
+<button class="btn" id="graphStandalone">Xem dạng độc lập</button>
+</div>
+<div class="graph-body">
+<section class="graph-vector-panel" aria-label="Nét chữ theo nguồn">
+<div id="graphVector">
+</div>
+<div id="graphLegend" class="graph-legend">
+</div>
+<p id="graphVectorNote" class="hint">
+</p>
+</section>
+<section class="graph-stage">
+<div class="graph-zoom">
+<button class="btn" id="graphZoomOut" aria-label="Thu nhỏ đồ thị">−</button>
+<button class="btn" id="graphZoomIn" aria-label="Phóng to đồ thị">+</button>
+<button class="btn" id="graphZoomReset">Căn lại</button>
+<span id="graphCount" class="hint">
+</span>
+</div>
+<svg id="graphSvg" xmlns="http://www.w3.org/2000/svg" role="group" aria-label="Đồ thị cấu tạo Kanji">
+</svg>
+<div id="graphDna" class="graph-dna hidden">
+</div>
+<p id="graphEmpty" class="empty-list hidden">
+</p>
+</section>
+</div>
+<details class="graph-evidence">
+<summary>Nguồn và bằng chứng đang xem</summary>
+<div id="graphEvidence">
+</div>
+</details>
+</div>
+<div class="side-controls">
+<div id="activeFilters" class="active-filters" aria-label="Bộ lọc đang dùng">
+</div>
+<div class="list-meta">
+<span id="resultCount" role="status" aria-live="polite">0 chữ</span>
+<span id="levelProgress">0 đã thuộc</span>
+</div>
+</div>
+<div class="char-list" id="charList" aria-label="Danh sách Kanji" tabindex="0">
+<div class="empty-list">Đang tải...</div>
+</div>
+</aside>
+<div id="panelResizer" tabindex="0" role="separator" aria-label="Độ rộng danh sách Kanji" aria-orientation="vertical" aria-valuemin="28" aria-valuemax="65" aria-valuenow="42">
+</div>
+<section class="panel detail-panel">
+<div class="detail-toolbar">
+<button class="btn" id="mobileList">← Danh sách</button>
+<span id="selectionLabel">Chữ đang học</span>
+<button class="btn" id="focusReveal" aria-pressed="false">Ẩn thông tin</button>
+<button class="btn" id="focusGraph">Đồ thị</button>
+<button class="btn" id="focusCompare">So sánh</button>
+</div>
+<nav id="detailTabs" class="detail-tabs" aria-label="Thông tin chữ">
+<button data-detail-tab="overview" aria-pressed="true">Tổng quan</button>
+<button data-detail-tab="structure" aria-pressed="false">Cấu tạo</button>
+<button data-detail-tab="related" aria-pressed="false">Liên quan</button>
+<button data-detail-tab="mnemonic" aria-pressed="false">Mẹo nhớ</button>
+<button data-detail-tab="bridge" aria-pressed="false">Hán Việt · Từ</button>
+<button data-detail-tab="notes" aria-pressed="false">Ghi chú</button>
+<button data-detail-tab="sources" aria-pressed="false">Nguồn</button>
+</nav>
+<div class="detail-scroll" id="detailScroll" tabindex="0">
+<div class="empty-list">Chọn một Kanji ở danh sách bên trái.</div>
+</div>
+<div class="detail-actions" id="detailActions">
+<button class="nav-btn" id="prevBtn" title="Chữ trước" aria-label="Chữ trước">‹</button>
+<div class="status-group">
+<button class="status-btn" data-status="new" aria-pressed="true">Chưa học</button>
+<button class="status-btn" data-status="learning" aria-pressed="false">Đang học</button>
+<button class="status-btn" data-status="mastered" aria-pressed="false">Đã thuộc</button>
+</div>
+<button class="nav-btn" id="nextBtn" title="Chữ tiếp theo" aria-label="Chữ tiếp theo">›</button>
+</div>
+</section>
+</main>{{HANDWRITING}}{{COMPARISON}}<section id="practicePanel" class="panel practice-panel" hidden="">
+<span class="eyebrow">ÔN TẬP THEO BỘ LỌC</span>
+<h2>Mỗi ngày, nhớ thêm một chữ.</h2>
+<p>Flashcard dùng các chữ trong bộ lọc thư viện hiện tại. Tự nhớ nghĩa và cách đọc, rồi đánh dấu mức độ nhớ.</p>
+<p id="practiceScope" role="status">
+</p>
+<button class="btn primary" id="flashBtn">Bắt đầu flashcard</button>
+<p class="hint">Đây là flashcard hiện có. Chưa áp dụng lịch SRS.</p>
+</section>
+</div>
+</div>
+
+
+
+
+
+
+
+
+
+<footer class="footer">
+<span id="dataStatus">Dữ liệu đóng gói ngoại tuyến</span>
+<span>
+<a href="https://github.com/evanclan/OpenJLPT" target="_blank" rel="noopener">OpenJLPT</a> · <a href="https://www.edrdg.org/kanjidic/kanjd2index.html" target="_blank" rel="noopener">KANJIDIC2 © EDRDG / J. W. Breen</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a> · <a href="#" id="creditsBtn">Ghi công dữ liệu</a>
+</span>
+</footer>
+</div>
+
+
+
+
+
+
+
+
+<div class="load-screen" id="loadScreen">
+<div class="load-card">
+<h2 id="loadTitle">Đang chuẩn bị không gian học Kanji</h2>
+<p id="loadDesc">Đang đọc dữ liệu có sẵn trong file HTML. Không cần Internet.</p>
+<div class="load-track">
+<div class="load-fill" id="loadFill">
+</div>
+</div>
+<div class="load-status" id="loadStatus">Đang đọc dữ liệu ngoại tuyến...</div>
+<div class="load-error" id="loadError">
+</div>
+<button class="btn primary hidden" id="retryBtn" style="margin-top:14px">Thử tải lại</button>
+</div>
+</div>
+<div class="modal" id="flashModal" role="dialog" aria-modal="true" aria-labelledby="flashTitle">
+<div class="modal-card">
+<div class="modal-head">
+<h2 id="flashTitle">Ôn tập Kanji</h2>
+<button class="close" id="closeFlash" aria-label="Đóng ôn tập">×</button>
+</div>
+<p id="flashMeta" style="color:var(--muted);font-size:11px;margin:7px 0 0">
+</p>
+<div class="flash-card">
+<div class="flash-glyph" id="flashGlyph">日</div>
+<div id="flashQuestion" style="font-size:12px;color:var(--muted);margin-top:5px">Hãy tự nhớ nghĩa và cách đọc.</div>
+<div class="flash-answer" id="flashAnswer">
+</div>
+</div>
+<button class="btn primary" id="revealBtn" style="width:100%">Hiện đáp án</button>
+<div class="flash-actions hidden" id="flashGrades" style="margin-top:9px">
+<button class="btn" data-grade="new">Chưa nhớ</button>
+<button class="btn" data-grade="learning">Cần ôn</button>
+<button class="btn primary" data-grade="mastered">Đã nhớ</button>
+</div>
+</div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite">
+</div>
+
+
+
+
+
+<dialog id="shortcutDialog" aria-labelledby="shortcutTitle">
+<h2 id="shortcutTitle">Phím tắt</h2>
+<dl>
+<dt>/</dt>
+<dd>Tìm kiếm toàn cục</dd>
+<dt>← / →</dt>
+<dd>Chữ trước / tiếp theo</dd>
+<dt>1–7</dt>
+<dd>Thư viện, Đồ thị, Cấu tạo, Viết tay, So sánh, Tập trung, Ôn tập</dd>
+<dt>F / C</dt>
+<dd>Tập trung / So sánh</dd>
+<dt>Space</dt>
+<dd>Đổi trạng thái; trong flashcard: hiện đáp án</dd>
+<dt>Escape</dt>
+<dd>Đóng dialog hoặc về vùng trước</dd>
+<dt>?</dt>
+<dd>Bảng phím tắt này</dd>
+</dl>
+<p>Không chạy phím tắt khi nhập liệu hoặc dùng IME tiếng Nhật.</p>
+<button class="btn" id="shortcutClose">Đóng</button>
+</dialog>{{KNOWLEDGE}}
+{{RECOGNITION}}
+<script>
+{{RUNTIME}}
+</script>
+</body>
+</html>

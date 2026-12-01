@@ -1,0 +1,138 @@
+'use strict';
+// Coordinates existing engines. Knowledge, progress, tab state and layout use separate stores.
+window.KanjiWorkspace=(()=>{
+ const modes=['library','graph','explorer','handwriting','compare','focus','practice'];
+ const layoutKey='kanji-workspace-layout-v1',defaults={collapsed:false,listWidth:42,graphWidth:60,expanded:false};
+ let layout={...defaults},mode='library',previous='library',switching=false,libraryId=selected?.id;
+ let detailTab='overview',focusHidden=false,mobileDetail=false,composing=false;
+ const views=new Map(),trail=[],metrics={switches:[]};
+ const scrollIds=['charList','detailScroll','librarySidebar','explorerPanel','componentLibrary','explorerResults','comparisonDialog','handwritingDialog'];
+ const validTab=value=>['overview','structure','related','mnemonic','bridge','notes','sources'].includes(value);
+ try{const saved=JSON.parse(getStore(layoutKey)||'null');if(saved&&typeof saved==='object'){
+  if(typeof saved.collapsed==='boolean')layout.collapsed=saved.collapsed;
+  if(Number.isFinite(saved.listWidth))layout.listWidth=Math.min(65,Math.max(28,saved.listWidth));
+  if(Number.isFinite(saved.graphWidth))layout.graphWidth=Math.min(65,Math.max(28,saved.graphWidth));
+  if(typeof saved.expanded==='boolean')layout.expanded=saved.expanded;
+ }}catch{/* Invalid preference remains recoverable; nothing is deleted. */}
+ function saveLayout(){setStore(layoutKey,JSON.stringify(layout))}
+ function applyLayout(){
+  const panelWidth=mode==='graph'?layout.graphWidth:layout.listWidth;
+  document.documentElement.style.setProperty('--list-width',panelWidth+'%');
+  document.querySelector('.app').classList.toggle('sidebar-collapsed',layout.collapsed);
+  document.querySelector('.app').classList.toggle('workspace-expanded',layout.expanded);
+  $('sidebarToggle').setAttribute('aria-expanded',String(matchMedia('(max-width:850px)').matches?document.querySelector('.app').classList.contains('mobile-filters-open'):!layout.collapsed));
+  $('expandWorkspace').setAttribute('aria-pressed',String(layout.expanded));
+  $('expandWorkspace').textContent=layout.expanded?'Thu về':'Mở rộng';
+  $('panelResizer').setAttribute('aria-valuenow',String(panelWidth));
+  $('panelResizer').setAttribute('aria-label',mode==='graph'?'Độ rộng đồ thị':'Độ rộng danh sách Kanji');
+ }
+ function capture(){
+  views.set(mode,{focus:document.activeElement,scroll:Object.fromEntries(scrollIds.map(id=>[id,$(id)?.scrollTop||0]))});
+  if(mode==='library'||mode==='focus')libraryId=selected?.id||libraryId;
+ }
+ function restore(name,{focus=true}={}){
+  const view=views.get(name);if(!view)return;
+  for(const [id,top] of Object.entries(view.scroll))if($(id))$(id).scrollTop=top;
+  if(focus&&view.focus?.isConnected&&view.focus.getClientRects().length)view.focus.focus({preventScroll:true});
+ }
+ function detail(){
+  const sections=[...$('detailScroll').querySelectorAll('[data-detail-section]')];
+  for(const el of sections)el.hidden=mode==='focus'?!['structure','mnemonic','notes'].includes(el.dataset.detailSection):el.dataset.detailSection!==detailTab;
+  document.querySelectorAll('[data-detail-tab]').forEach(b=>{b.setAttribute('aria-pressed',String(b.dataset.detailTab===detailTab));b.tabIndex=b.dataset.detailTab===detailTab?0:-1});
+  $('focusReveal').setAttribute('aria-pressed',String(focusHidden));$('focusReveal').textContent=focusHidden?'Hiện thông tin':'Ẩn thông tin';
+  document.querySelector('.detail-panel').classList.toggle('answers-hidden',mode==='focus'&&focusHidden);
+  const component=mode==='graph'&&KanjiGraphUI.isComponent(),node=component?KanjiLearning.graph.resolve(KanjiGraphUI.center)?.node:null;
+  $('selectionLabel').textContent=component?`${node?.character||'Nhóm nét'} · ngữ cảnh nguồn`:selected?`${selected.character} · ${STATUS_LABELS[statusOf(selected.character)]}`:'Inspector · ngữ cảnh nguồn';
+  document.querySelector('.detail-panel').classList.toggle('component-selection',component);
+ }
+ function tab(value){if(!validTab(value))return;detailTab=value;detail();$('detailScroll').scrollTop=0}
+ function go(next,{fromEngine=false,back=false,focus=true}={}){
+  if(!modes.includes(next)||switching)return;
+  if(next===mode){if(next==='library')showList();return}
+  const started=performance.now();capture();previous=mode;if(!back)trail.push(mode);mode=next;switching=true;
+  try{
+   document.querySelector('.app').dataset.workspace=mode;
+   document.querySelector('.app').classList.remove('explorer-open');
+   $('workspace').classList.toggle('graph-open',mode==='graph');
+   $('workspace').hidden=!['library','graph','focus'].includes(mode);
+   $('graphPanel').classList.toggle('hidden',mode!=='graph');
+   $('explorerPanel').classList.toggle('hidden',mode!=='explorer');
+   $('comparisonDialog').hidden=mode!=='compare';$('handwritingDialog').hidden=mode!=='handwriting';$('practicePanel').hidden=mode!=='practice';
+   for(const b of document.querySelectorAll('[data-workspace]'))b.setAttribute('aria-pressed',String(b.dataset.workspace===mode));
+   $('graphToggle').setAttribute('aria-pressed',String(mode==='graph'));$('explorerToggle').setAttribute('aria-pressed',String(mode==='explorer'));
+   if(mode==='library'||mode==='focus'){
+    const list=currentList();selected=list.find(k=>k.id===libraryId)||list[0]||null;libraryId=selected?.id||null;renderList();renderDetail();
+   }
+   if(!fromEngine){
+    if(mode==='graph')KanjiGraphUI.resume();
+    if(mode==='explorer')KanjiExplorerUI.open();
+    if(mode==='compare')KanjiLearningUI.resume();
+    if(mode==='handwriting')KanjiHandwritingUI.open($('handwritingMode').value,{preserveResult:true});
+   }
+   if(mode==='practice')$('practiceScope').textContent=`${currentList().length.toLocaleString('vi')} chữ trong bộ lọc · ${searchQuery?'Tìm: '+searchQuery:'Không có truy vấn văn bản'}`;
+   detail();applyLayout();restore(mode,{focus});
+   if(focus&&!views.has(mode)){
+    const target={library:'charList',graph:'graphHome',explorer:'componentQuery',handwriting:'handwritingCanvas',compare:'comparisonSearch',focus:'focusReveal',practice:'flashBtn'}[mode];$(target)?.focus({preventScroll:true});
+   }
+   metrics.switches.push({from:previous,to:mode,ms:performance.now()-started});
+  }finally{switching=false}
+ }
+ function back(){const target=trail.pop()||'library';go(target,{back:true})}
+ function showList(){mobileDetail=false;document.querySelector('.app').classList.remove('mobile-detail');$('charList').focus({preventScroll:true})}
+ function selectedChanged(){
+  if(mode==='library'||mode==='focus')libraryId=selected?.id;
+  mobileDetail=true;document.querySelector('.app').classList.add('mobile-detail');detail();
+ }
+ // A mobile graph keeps its inspector reachable as a deliberate view, without a stacked dialog.
+ $('graphInspector').addEventListener('click',()=>{document.querySelector('.app').classList.add('graph-inspector');$('mobileList').textContent='← Đồ thị';$('detailScroll').focus()});
+ $('mobileList').addEventListener('click',()=>{document.querySelector('.app').classList.remove('graph-inspector');$('mobileList').textContent='← Danh sách'});
+ document.querySelector('.workspace-nav').addEventListener('click',e=>{const b=e.target.closest('[data-workspace]');if(b)go(b.dataset.workspace)});
+ $('workspaceReturn').addEventListener('click',back);$('mobileList').addEventListener('click',()=>{if(mode!=='graph')showList()});
+ $('sidebarToggle').addEventListener('click',()=>{if(matchMedia('(max-width:850px)').matches)document.querySelector('.app').classList.toggle('mobile-filters-open');else layout.collapsed=!layout.collapsed;applyLayout();saveLayout()});
+ window.addEventListener('resize',applyLayout);
+ $('librarySidebar').addEventListener('click',e=>{if(e.target.closest('[data-level],[data-group]')&&matchMedia('(max-width:850px)').matches){document.querySelector('.app').classList.remove('mobile-filters-open');applyLayout()}});
+ $('expandWorkspace').addEventListener('click',()=>{layout.expanded=!layout.expanded;applyLayout();saveLayout()});
+ $('resetLayout').addEventListener('click',()=>{layout={...defaults};document.querySelector('.app').classList.remove('mobile-filters-open');applyLayout();saveLayout();toast('Đã khôi phục bố cục mặc định.')});
+ $('detailTabs').addEventListener('click',e=>{const b=e.target.closest('[data-detail-tab]');if(b)tab(b.dataset.detailTab)});
+ $('detailTabs').addEventListener('keydown',e=>{if(!['ArrowLeft','ArrowRight','Home','End'].includes(e.key))return;const buttons=[...$('detailTabs').querySelectorAll('button')],i=buttons.indexOf(document.activeElement);if(i<0)return;e.preventDefault();const next=e.key==='Home'?0:e.key==='End'?buttons.length-1:(i+(e.key==='ArrowRight'?1:-1)+buttons.length)%buttons.length;tab(buttons[next].dataset.detailTab);buttons[next].focus()});
+ $('focusReveal').addEventListener('click',()=>{focusHidden=!focusHidden;detail()});
+ $('focusGraph').addEventListener('click',()=>KanjiGraphUI.open(mode==='graph'?KanjiGraphUI.center:selected?.id));$('focusCompare').addEventListener('click',()=>KanjiLearningUI.open([mode==='graph'?KanjiGraphUI.center:selected?.id]));
+ // Search is global, but text criteria and the Library scroll remain separate from advanced tools.
+ $('searchInput').addEventListener('focus',()=>{if(mode!=='library')go('library',{focus:false});$('searchInput').focus({preventScroll:true})});
+ $('searchInput').addEventListener('input',()=>{if(mode!=='library')go('library',{focus:false})});
+ let resizing=false;
+ function width(value){layout[mode==='graph'?'graphWidth':'listWidth']=Math.round(Math.min(65,Math.max(28,value)));applyLayout()}
+ $('panelResizer').addEventListener('pointerdown',e=>{resizing=true;$('panelResizer').setPointerCapture(e.pointerId);e.preventDefault()});
+ $('panelResizer').addEventListener('pointermove',e=>{if(resizing){const r=$('workspace').getBoundingClientRect();width((e.clientX-r.left)/r.width*100)}});
+ for(const type of ['pointerup','pointercancel'])$('panelResizer').addEventListener(type,()=>{if(resizing){resizing=false;saveLayout()}});
+ $('panelResizer').addEventListener('keydown',e=>{if(['ArrowLeft','ArrowRight','Home','End'].includes(e.key)){e.preventDefault();width(e.key==='Home'?28:e.key==='End'?65:(mode==='graph'?layout.graphWidth:layout.listWidth)+(e.key==='ArrowLeft'?-2:2));saveLayout()}});
+ let helpFocus=null;
+ function help(){helpFocus=document.activeElement;$('shortcutDialog').showModal();$('shortcutClose').focus()}
+ function closeHelp(){$('shortcutDialog').close();helpFocus?.focus()}
+ $('shortcutHelp').addEventListener('click',help);$('shortcutClose').addEventListener('click',closeHelp);$('shortcutDialog').addEventListener('cancel',e=>{e.preventDefault();closeHelp()});
+ $('shortcutDialog').addEventListener('keydown',e=>{if(e.key==='Tab'){e.preventDefault();$('shortcutClose').focus()}});
+ document.addEventListener('compositionstart',()=>{composing=true});document.addEventListener('compositionend',()=>{composing=false});
+ document.addEventListener('keydown',e=>{
+  if(composing||e.isComposing||e.keyCode===229||e.ctrlKey||e.metaKey||e.altKey)return;
+  if(e.target.closest('input,textarea,select,[contenteditable]:not([contenteditable="false"])'))return;
+  if($('shortcutDialog').open)return;
+  if($('flashModal').classList.contains('open')){
+   if(e.code==='Space'&&!e.target.closest('button')){e.preventDefault();if(!flashRevealed)revealFlash()}
+   return;
+  }
+  if(e.key==='/'){e.preventDefault();$('searchInput').focus();return}
+  if(e.key==='?'){e.preventDefault();help();return}
+  if(e.key==='Escape'&&mode!=='library'){e.preventDefault();back();return}
+  if(e.target.closest('button,a,summary,[role=button],[role=separator]'))return;
+  const quick={f:'focus',c:'compare'};
+  if(/^[1-7]$/.test(e.key)){e.preventDefault();go(modes[Number(e.key)-1]);return}
+  if(quick[e.key.toLowerCase()]){e.preventDefault();go(quick[e.key.toLowerCase()]);return}
+  if(['library','focus'].includes(mode)&&['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();move(e.key==='ArrowLeft'?-1:1)}
+  else if(['library','focus'].includes(mode)&&e.code==='Space'&&selected){e.preventDefault();setStatus(selected.character,statusOf(selected.character)==='mastered'?'new':'mastered')}
+ },true);
+ // Keep the custom flashcard modal's background out of keyboard and accessibility navigation.
+ new MutationObserver(()=>{const open=$('flashModal').classList.contains('open');document.querySelector('.app').inert=open}).observe($('flashModal'),{attributes:true,attributeFilter:['class']});
+ $('flashModal').addEventListener('keydown',e=>{if(e.isComposing||composing)e.stopImmediatePropagation()});
+ document.querySelector('.app').dataset.workspace=mode;renderDetail();applyLayout();detail();
+ return {go,back,tab,detail,selectedChanged,showList,metrics,get mode(){return mode},get previous(){return previous},get state(){return {mode,libraryId,selectedCanonical:selected?.id||null,occurrence:KanjiGraphUI.center,libraryFilters:classificationFilters(),query:searchQuery,explorerCriteria:KanjiExplorerUI.criteria,graphHistory:KanjiGraphUI.getHistory(),comparison:KanjiLearningUI.ids,detailTab,focusHidden,mobileDetail,layout:{...layout},theme,strokes:KanjiHandwritingUI.strokes,recognition:KanjiHandwritingUI.result}}};
+})();
