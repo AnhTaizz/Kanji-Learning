@@ -66,7 +66,7 @@ function currentList(){
  const frequency=k=>k.frequency??999999;
  return list.sort(sortMode==='char'?(a,b)=>a.character.localeCompare(b.character,'ja'):sortMode==='strokes'?(a,b)=>a.strokeCount-b.strokeCount||frequency(a)-frequency(b):(a,b)=>frequency(a)-frequency(b));
 }
-function reconcileSelection(){const list=currentList();if(!list.some(k=>k===selected))selected=list[0]||null}
+function reconcileSelection(){if(window.KanjiGraphUI?.active)return;const list=currentList();if(!list.some(k=>k===selected))selected=list[0]||null}
 function updateProgress(){
  if(!allKanji.length)return;
  const mastered=allKanji.filter(k=>statusOf(k.character)==='mastered').length,learning=allKanji.filter(k=>statusOf(k.character)==='learning').length;
@@ -88,6 +88,7 @@ function renderList(){
  });$('charList').replaceChildren(grid);
 }
 function renderDetail(){
+ if(window.KanjiGraphUI?.active&&window.KanjiGraphUI.isComponent()){window.KanjiGraphUI.renderComponentDetail();return}
  $('detailActions').classList.toggle('hidden',!selected);
  if(!selected){$('detailScroll').innerHTML='<div class="empty-list">Chọn một Kanji trong danh sách.</div>';return}
  const k=selected,r=record(k.character),hsk=k.legacyReference.hsk;
@@ -101,7 +102,7 @@ function renderDetail(){
  <section class="section"><div class="section-head"><h3>Nhóm của chữ này</h3><span>Nhấp để lọc</span></div><div class="classification-tags">${groupTags}</div></section>
  <section class="section"><div class="section-head"><h3>Cách đọc tiếng Nhật</h3></div><div class="reading-grid"><div class="reading-card"><label>Âm On</label><div lang="ja">${readHtml(k.onyomi)}</div></div><div class="reading-card"><label>Âm Kun</label><div lang="ja">${readHtml(k.kunyomi)}</div></div><div class="reading-card"><label>Cách đọc tên riêng</label><div lang="ja">${readHtml(k.nanori)}</div></div></div><p class="hint">Dấu chấm phân cách okurigana; dấu gạch nối chỉ cách dùng tiền tố/hậu tố. Nguồn: KANJIDIC2.</p></section>
  <section class="section"><div class="section-head"><h3>Bộ thủ chính (Kangxi)</h3></div><div class="radical-row"><div class="radical-glyph" lang="ja">${esc(k.radical.character)}</div><div><strong>${esc(radicalMetadata?.hanViet||'Chưa có tên Hán Việt')} · Bộ số ${k.radical.number}</strong><small>${esc(radicalMetadata?.meaningVi||'Chưa có nghĩa Việt của bộ')} · ${radicalMetadata?.strokeCount??'Chưa rõ'} nét</small><small>${radicalMetadata?.variants.length?`Dạng cùng số bộ: ${esc(radicalMetadata.variants.map(v=>v.character).join(', '))}. `:''}Phân loại từ điển; khác với toàn bộ cấu tạo chữ.</small></div></div></section>
- <section class="section"><div class="section-head"><h3>Thành phần cấu tạo</h3></div><p class="hint">Chưa có phân rã được kiểm chứng cho chữ này.</p></section>
+ <section class="section"><div class="section-head"><h3>Thành phần cấu tạo</h3></div><p class="hint">${k.glyphId?'Có dữ liệu nhóm nét KanjiVG; phân rã hình dạng, không phải từ nguyên.':'Chưa có dữ liệu phân rã từ nguồn.'}</p><button class="btn" data-open-graph="${esc(k.id)}">Khám phá đồ thị và Kanji DNA</button></section>
  <section class="section"><div class="section-head"><h3>Mẹo ghi nhớ</h3></div><p class="hint">Chưa có mẹo nhớ tiếng Nhật được thẩm định. Bạn có thể viết liên tưởng của mình vào ghi chú.</p></section>
  <section class="section"><div class="section-head"><h3>Từ ghép tiếng Nhật</h3><span>${k.vocabulary.length} từ</span></div><div class="word-list">${words}</div><p class="hint">Danh sách tham khảo OpenJLPT; chưa bổ sung cách đọc và nghĩa Việt cho từng từ.</p></section>
  <section class="section"><div class="section-head"><h3>Ghi chú riêng</h3><span>Lưu trong trình duyệt</span></div><textarea class="note-box" id="personalNote" aria-label="Ghi chú riêng" placeholder="Ghi liên tưởng, ví dụ hoặc điểm dễ nhầm...">${esc(r.note||'')}</textarea></section>
@@ -111,7 +112,7 @@ function renderDetail(){
  $('personalNote').addEventListener('input',event=>{progress[k.character]={...record(k.character),note:event.target.value};saveProgress()});
  document.querySelectorAll('.status-btn').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.status===statusOf(k.character))));
 }
-function refresh(){reconcileSelection();renderList();renderDetail();renderClassification()}
+function refresh(){reconcileSelection();renderList();renderDetail();renderClassification();if(window.KanjiGraphUI?.active)window.KanjiGraphUI.render()}
 function selectChar(ch){selected=allKanji.find(k=>k.character===ch)||null;renderList();renderDetail();$('detailScroll').scrollTop=0}
 function setStatus(ch,status){if(!STATUSES.includes(status))return;progress[ch]={...record(ch),status};saveProgress();refresh();toast('Đã cập nhật trạng thái.')}
 function move(delta){const list=currentList();if(!list.length)return;const index=list.indexOf(selected);selectChar(list[(index+delta+list.length)%list.length].character)}
@@ -199,12 +200,14 @@ function gradeFlash(status){
 }
 function loadData(){
  try{
+  const initStarted=performance.now();
   dataset=JSON.parse($('kanjiDataset').textContent);allKanji=dataset.records;
+  const parsedAt=performance.now();
   if(dataset.schemaVersion!==1||!allKanji.length)throw Error('Sai phiên bản dữ liệu.');
   classificationIndex=KanjiClassification.createIndex(dataset,statusOf);
   $('gradeFilter').innerHTML='<option value="">Tất cả lớp</option>'+[...classificationIndex.groups.values()].filter(g=>g.dimension==='grade').map(g=>`<option value="${esc(g.id)}">${esc(g.nameVi)}</option>`).join('');
   $('structureFilter').innerHTML='<option value="">Tất cả cấu trúc</option>'+[...classificationIndex.groups.values()].filter(g=>g.dimension==='structure').map(g=>`<option value="${esc(g.id)}">${esc(g.nameVi)}</option>`).join('');
-  window.KanjiLearning={classification:classificationIndex,getFilters:classificationFilters};
+  window.KanjiLearning={classification:classificationIndex,graph:classificationIndex.graph,getFilters:classificationFilters,metrics:{dataParseMs:parsedAt-initStarted,indexMs:performance.now()-parsedAt}};
   selected=allKanji.find(k=>k.jlptLevel==='N5')||allKanji[0];refresh();
   const n5=allKanji.filter(k=>k.jlptLevel==='N5'),complete=n5.filter(k=>!k.validationStatus.missingFields.length).length;
   $('dataStatus').textContent=`Dữ liệu ngoại tuyến · N5: ${complete}/${n5.length} đủ trường · Bản dịch Việt chờ thẩm định`;
@@ -216,6 +219,7 @@ $('dimensionModes').addEventListener('click',event=>{const button=event.target.c
 $('groupSearch').addEventListener('input',renderClassification);
 $('groupList').addEventListener('click',event=>{const button=event.target.closest('[data-group]');if(button)applyGroup(button.dataset.group)});
 $('detailScroll').addEventListener('click',event=>{const button=event.target.closest('[data-group]');if(button)applyGroup(button.dataset.group)});
+$('detailScroll').addEventListener('click',event=>{const button=event.target.closest('[data-open-graph]');if(button)window.KanjiGraphUI?.open(button.dataset.openGraph)});
 $('clearGroup').addEventListener('click',()=>clearDimension(dimensionMode));
 $('resetFilters').addEventListener('click',resetFilters);
 $('activeFilters').addEventListener('click',event=>{const button=event.target.closest('[data-clear-dimension]');if(button)clearDimension(button.dataset.clearDimension)});
@@ -246,6 +250,7 @@ document.addEventListener('keydown',event=>{
   if(event.key==='Tab'){const buttons=[...$('flashModal').querySelectorAll('button')].filter(b=>b.getClientRects().length);const first=buttons[0],last=buttons.at(-1);if(event.shiftKey&&document.activeElement===first){event.preventDefault();last.focus()}else if(!event.shiftKey&&document.activeElement===last){event.preventDefault();first.focus()}}
   return;
  }
+ if(window.KanjiGraphUI?.active)return;
  if(['INPUT','TEXTAREA','SELECT','BUTTON','A','SUMMARY'].includes(document.activeElement?.tagName)||event.ctrlKey||event.altKey||event.metaKey)return;
  if(event.key==='/'){event.preventDefault();$('searchInput').focus()}
  else if(event.key==='ArrowLeft'){event.preventDefault();move(-1)}

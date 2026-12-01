@@ -6,7 +6,7 @@ import re
 ROOT=Path(__file__).resolve().parents[1]
 
 def runtime_source(root=ROOT):
-    return (root/'scripts/classification.js').read_text(encoding='utf-8').rstrip()+'\n'+(root/'scripts/workspace.js').read_text(encoding='utf-8').rstrip()
+    return '\n'.join((root/'scripts'/name).read_text(encoding='utf-8').rstrip() for name in ['graph-engine.js','classification.js','workspace.js','graph-ui.js'])
 
 def main():
     bundle=json.loads((ROOT/'data/kanji.json').read_text(encoding='utf-8'))

@@ -13,6 +13,7 @@ sys.path.insert(0,str(ROOT/'scripts'))
 from source_snapshot import load_snapshot
 from package_html import runtime_source
 from classification_data import validate_classification,classification_coverage
+from kanjivg_data import validate_graph
 
 def validate(bundle):
     assert bundle['schemaVersion']==1
@@ -66,6 +67,7 @@ def main():
     bundle=json.loads((ROOT/'data/kanji.json').read_text(encoding='utf-8'))
     rows=validate(bundle)
     validate_classification(bundle)
+    validate_graph(bundle)
     assert classification_coverage(bundle)==json.loads((ROOT/'data/classification-coverage.json').read_text(encoding='utf-8')), 'Classification coverage stale'
     html=(ROOT/'Kanji_N5-N1_Workspace.html').read_text(encoding='utf-8')
     embedded=re.search(r'<script type="application/json" id="kanjiDataset">(.*?)</script>',html,re.S).group(1)

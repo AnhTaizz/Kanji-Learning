@@ -14,7 +14,12 @@ def apply_curated(bundle,curated):
         if key in bundle['sources'] and bundle['sources'][key]!=value:raise ValueError('Source id conflict: '+key)
         bundle['sources'][key]=value
     for field in ['classificationGroups','componentNodes','radicals']:
-        if field in curated:bundle[field]=copy.deepcopy(curated[field])
+        if field in curated:
+            if field=='componentNodes':
+                existing={node['id'] for node in bundle[field]}
+                if any(node['id'] in existing for node in curated[field]):raise ValueError('Curated/imported component id conflict')
+                bundle[field].extend(copy.deepcopy(curated[field]))
+            else:bundle[field]=copy.deepcopy(curated[field])
     by_char={r['character']:r for r in bundle['records']}
     for ch,patch in curated.get('records',{}).items():
         if ch not in by_char:raise ValueError('Curated character missing from imported sources: '+ch)

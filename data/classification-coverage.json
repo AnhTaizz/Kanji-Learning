@@ -4,12 +4,12 @@
       "total": 84,
       "sourceJlpt": 84,
       "topic": 84,
-      "structure": 0,
+      "structure": 37,
       "radical": 84,
       "strokes": 84,
       "frequency": 84,
       "grade": 84,
-      "components": 0,
+      "components": 62,
       "families": 0,
       "similarCharacters": 0,
       "phoneticComponents": 0,
@@ -19,12 +19,12 @@
       "total": 169,
       "sourceJlpt": 169,
       "topic": 3,
-      "structure": 0,
+      "structure": 136,
       "radical": 169,
       "strokes": 169,
       "frequency": 168,
       "grade": 169,
-      "components": 0,
+      "components": 158,
       "families": 0,
       "similarCharacters": 0,
       "phoneticComponents": 0,
@@ -34,12 +34,12 @@
       "total": 387,
       "sourceJlpt": 387,
       "topic": 1,
-      "structure": 0,
+      "structure": 335,
       "radical": 387,
       "strokes": 387,
       "frequency": 382,
       "grade": 387,
-      "components": 0,
+      "components": 382,
       "families": 0,
       "similarCharacters": 0,
       "phoneticComponents": 0,
@@ -49,12 +49,12 @@
       "total": 398,
       "sourceJlpt": 398,
       "topic": 0,
-      "structure": 0,
+      "structure": 347,
       "radical": 398,
       "strokes": 398,
       "frequency": 386,
       "grade": 398,
-      "components": 0,
+      "components": 388,
       "families": 0,
       "similarCharacters": 0,
       "phoneticComponents": 0,
@@ -64,12 +64,12 @@
       "total": 1345,
       "sourceJlpt": 1345,
       "topic": 0,
-      "structure": 0,
+      "structure": 1229,
       "radical": 1345,
       "strokes": 1345,
       "frequency": 1183,
       "grade": 1345,
-      "components": 0,
+      "components": 1335,
       "families": 0,
       "similarCharacters": 0,
       "phoneticComponents": 0,
@@ -314,15 +314,15 @@
       "id": "structure:left-right",
       "nameVi": "Trái – phải",
       "dimension": "structure",
-      "direct": 0,
-      "inclusive": 0
+      "direct": 1296,
+      "inclusive": 1296
     },
     {
       "id": "structure:top-bottom",
       "nameVi": "Trên – dưới",
       "dimension": "structure",
-      "direct": 0,
-      "inclusive": 0
+      "direct": 631,
+      "inclusive": 631
     },
     {
       "id": "structure:left-middle-right",
@@ -335,8 +335,8 @@
       "id": "structure:top-middle-bottom",
       "nameVi": "Trên – giữa – dưới",
       "dimension": "structure",
-      "direct": 0,
-      "inclusive": 0
+      "direct": 2,
+      "inclusive": 2
     },
     {
       "id": "structure:enclosed",
@@ -349,8 +349,8 @@
       "id": "structure:part-enclosed",
       "nameVi": "Bao quanh một phần",
       "dimension": "structure",
-      "direct": 0,
-      "inclusive": 0
+      "direct": 155,
+      "inclusive": 155
     },
     {
       "id": "structure:special",
@@ -363,31 +363,31 @@
   "unclassified": {
     "N5": {
       "topic": 0,
-      "structure": 84,
+      "structure": 47,
       "frequency": 0,
       "grade": 0
     },
     "N4": {
       "topic": 166,
-      "structure": 169,
+      "structure": 33,
       "frequency": 1,
       "grade": 0
     },
     "N3": {
       "topic": 386,
-      "structure": 387,
+      "structure": 52,
       "frequency": 5,
       "grade": 0
     },
     "N2": {
       "topic": 398,
-      "structure": 398,
+      "structure": 51,
       "frequency": 12,
       "grade": 0
     },
     "N1": {
       "topic": 1345,
-      "structure": 1345,
+      "structure": 116,
       "frequency": 162,
       "grade": 0
     }
@@ -402,12 +402,8 @@
   "emptyGroups": [
     "topic:work",
     "structure:single",
-    "structure:left-right",
-    "structure:top-bottom",
     "structure:left-middle-right",
-    "structure:top-middle-bottom",
     "structure:enclosed",
-    "structure:part-enclosed",
     "structure:special"
   ]
 }

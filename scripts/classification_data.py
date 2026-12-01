@@ -34,7 +34,9 @@ def validate_classification(bundle):
     def visit(node_id,stack):
         if node_id in stack:raise ValueError('Component cycle')
         if node_id in visited:return
-        for part in by_node[node_id].get('components',[]):visit(part['nodeId'],stack|{node_id})
+        for part in by_node[node_id].get('components',[]):
+            # KanjiVG trees belong to glyph contexts, not to independent character definitions.
+            if not part.get('contextId'):visit(part['nodeId'],stack|{node_id})
         visited.add(node_id)
     for node_id in by_node:visit(node_id,set())
     radicals=bundle.get('radicals',[])

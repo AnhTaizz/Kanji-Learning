@@ -10,6 +10,7 @@ from package_html import main as package_html
 from source_snapshot import load_snapshot
 from curation import apply_curated, load_curated
 from classification_data import validate_classification, classification_coverage
+from kanjivg_data import import_kanjivg,validate_graph,graph_coverage
 
 ROOT = Path(__file__).resolve().parents[1]
 CACHE = ROOT / '.work'
@@ -109,7 +110,9 @@ def main():
         row['meaningVi']=notes['commonVi']+notes['extendedVi']+notes['rareVi']
         row['hanVietNotes']=notes['hanVietNotes']
         row['sources'].append({'sourceId':'n5-self-review','locator':ch,'fields':['meaningVi','meaningNotes','hanVietNotes']})
+    bundle=import_kanjivg(bundle,ROOT,kd)
     bundle=apply_curated(bundle,load_curated(ROOT))
+    validate_graph(bundle)
     validate_classification(bundle)
     records={row['character']:row for row in bundle['records']}
     after = {}
@@ -120,6 +123,15 @@ def main():
     (ROOT/'data/kanji.json').write_text(json.dumps(bundle, ensure_ascii=False, separators=(',',':'))+'\n', encoding='utf-8')
     (ROOT/'data/coverage.json').write_text(json.dumps(report, ensure_ascii=False, indent=2)+'\n', encoding='utf-8')
     (ROOT/'data/classification-coverage.json').write_text(json.dumps(classification_coverage(bundle),ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+    (ROOT/'data/graph-coverage.json').write_text(json.dumps(graph_coverage(bundle),ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+    (ROOT/'data/graph-issues.json').write_text(json.dumps([{'character':g['character'],'filename':g['filename'],'issues':g['issues']} for g in bundle['graph']['glyphs'] if g['issues']],ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+    by_character={g['character']:g for g in bundle['graph']['glyphs']}
+    n5_review=[]
+    for row in bundle['records']:
+        if row['jlptLevel']!='N5':continue
+        glyph=by_character.get(row['character'])
+        n5_review.append({'character':row['character'],'reviewType':'agent-source-tree-review-not-independent','sourceId':'kanjivg','locator':glyph['filename'] if glyph else None,'dictionaryStrokes':row['strokeCount'],'vectorStrokes':len(glyph['strokes']) if glyph else None,'structure':row['structure'],'directGroups':[{'element':o['element'],'position':o['position'],'partial':o['partial'],'split':o['split']} for o in glyph['occurrences'] if o['parentId']==glyph['rootOccurrenceId']] if glyph else [],'noteVi':'Đối chiếu nhóm trực tiếp và số nét; không tự thêm thành phần, không diễn giải hình dạng thành từ nguyên.'})
+    (ROOT/'data/n5-decomposition-review.json').write_text(json.dumps(n5_review,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     package_html()
     print(json.dumps({'before':before,'after':after,'duplicates':duplicate_levels}, ensure_ascii=False, indent=2))
 

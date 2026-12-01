@@ -4,6 +4,8 @@ const KanjiClassification=(()=>{
  const frequencyId=rank=>rank==null?'frequency:unknown':rank<=100?'frequency:100':rank<=500?'frequency:500':rank<=1000?'frequency:1000':'frequency:rest';
  const gradeLabel=grade=>grade==null?'Chưa có lớp trong nguồn':grade<=6?`Tiểu học lớp ${grade}`:grade===8?'Trung học (mã 8)':grade===9?'Chữ dùng trong tên (mã 9)':grade===10?'Biến thể dùng trong tên (mã 10)':`Mã lớp ${grade}`;
  function createIndex(bundle,getStatus=()=> 'new'){
+  const graphFactory=typeof KanjiGraph!=='undefined'?KanjiGraph:typeof require!=='undefined'?require('./graph-engine.js'):null;
+  const graphIndex=bundle.graph&&graphFactory?graphFactory.createEngine(bundle):null;
   const records=bundle.records,byCharacter=new Map(),byId=new Map(),groups=new Map(),members=new Map();
   function addGroup(group){if(groups.has(group.id))throw Error('Duplicate group: '+group.id);groups.set(group.id,group);members.set(group.id,new Set())}
   for(const row of records){if(byCharacter.has(row.character)||byId.has(row.id))throw Error('Duplicate canonical record');byCharacter.set(row.character,row);byId.set(row.id,row)}
@@ -47,17 +49,19 @@ const KanjiClassification=(()=>{
   const allNodes=new Map([...byId,...componentNodes]),reverseComponents=new Map();
   for(const node of allNodes.values())for(const part of node.components||[]){if(!allNodes.has(part.nodeId))throw Error('Unknown component: '+part.nodeId);if(!reverseComponents.has(part.nodeId))reverseComponents.set(part.nodeId,new Set());reverseComponents.get(part.nodeId).add(node.id)}
   function componentsOf(character,recursive=false){
+   if(graphIndex)return graphIndex.componentsOf(character,recursive);
    const root=byCharacter.get(character)||allNodes.get(character);if(!root)return [];
    const result=[];
    function visit(node,path,ancestors){if(ancestors.has(node.id))throw Error('Component cycle');const next=new Set([...ancestors,node.id]);for(const part of node.components||[]){const entry={...part,path:[...path,part.occurrence]};result.push(entry);if(recursive)visit(allNodes.get(part.nodeId),entry.path,next)}}
    visit(root,[],new Set());return result;
   }
   function kanjiContainingComponent(nodeId,recursive=false){
+   if(graphIndex)return graphIndex.kanjiContainingComponent(nodeId,recursive);
    const found=new Set(),queue=[nodeId],visited=new Set();
    while(queue.length){const id=queue.shift();if(visited.has(id))continue;visited.add(id);for(const parent of reverseComponents.get(id)||[]){if(byId.has(parent))found.add(parent);if(recursive)queue.push(parent)}}
    return records.filter(r=>found.has(r.id));
   }
-  return {groups,query,groupsForKanji,kanjiInGroup:groupMembers,statistics,componentsOf,kanjiContainingComponent,
+  return {groups,query,groupsForKanji,kanjiInGroup:groupMembers,statistics,componentsOf,kanjiContainingComponent,graph:graphIndex,
    sameRadical:character=>{const row=byCharacter.get(character);return row?groupMembers(row.radical.id):[]},
    sharedTopics:character=>{const ids=groupsForKanji(character).filter(g=>g.dimension==='topic'&&g.id!=='topic:unclassified').map(g=>g.id);return records.filter(r=>r.character!==character&&ids.some(id=>members.get(id).has(r.character)))}};
  }
