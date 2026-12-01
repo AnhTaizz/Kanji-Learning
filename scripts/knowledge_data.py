@@ -6,6 +6,13 @@ from lexical_data import import_lexicon
 
 FIELDS={'character','shortMeaningVi','commonVi','extendedVi','rareVi'}
 def apply_knowledge(root,bundle,kd):
+    completion=root/'data/completion-manifest.json'
+    if completion.exists():
+        cm=json.loads(completion.read_text(encoding='utf8'))
+        if set(cm)!={'version','baseline','reviewStatus','sources','inputs','counts','issues'} or cm['version']!=1 or cm['reviewStatus']!='editorial-self-review-independent-pending':raise ValueError('Unsupported completion manifest')
+        if set(cm['inputs'])!={'data/vocabulary-curated.tsv','data/reading-curated.json','data/sentences-curated.json','data/knowledge-completion-review.json'}:raise ValueError('Unsupported completion input')
+        for name,expected in cm['inputs'].items():
+            if hashlib.sha256((root/name).read_bytes().replace(b'\r\n',b'\n')).hexdigest()!=expected:raise ValueError('Completion curation checksum mismatch: '+name)
     manifest=json.loads((root/'data/knowledge-manifest.json').read_text(encoding='utf8'))
     if set(manifest)!={'version','baseline','n5Preservation','batches'} or manifest['version']!=1:raise ValueError('Unsupported knowledge manifest')
     records={r['character']:r for r in bundle['records']};dictionary={e.findtext('literal'):e for e in kd.findall('character')};seen=set();reports=[]
@@ -32,6 +39,16 @@ def apply_knowledge(root,bundle,kd):
             row['validationStatus']={**row['validationStatus'],'status':'source-backed-editorial-review-pending','meaningVi':'project-translation-review-pending','missingFields':[f for f in row['validationStatus']['missingFields'] if f not in ['meaningVi','shortMeaningVi']]}
             row['sources'].append({'sourceId':'phase7-editorial','locator':batch['path']+'#'+ch,'fields':['shortMeaningVi','meaningVi','meaningNotes','validationStatus.meaningVi']});changed.append(ch)
         reports.append({**batch,'characters':changed,'missingInLevel':[r['character'] for r in records.values() if r['jlptLevel']==batch['level'] and not r['meaningVi']]})
+    review_path=root/'data/knowledge-completion-review.json'
+    if review_path.exists():
+        review=json.loads(review_path.read_text(encoding='utf8'))
+        if set(review)!={'version','reviewStatus','references','issues'} or review['version']!=1 or review['reviewStatus']!='editorial-self-review-independent-pending':raise ValueError('Unsupported completion review')
+        for ref in review['references']:
+            if set(ref)!={'character','url','title','version','transformation','rights'} or ref['character'] not in records or not ref['url'].startswith('https://www.kanjipedia.jp/') or not all(ref.values()):raise ValueError('Invalid supplementary reference')
+            records[ref['character']]['meaningNotes'].setdefault('additionalEvidence',[]).append(copy.deepcopy(ref))
+        for issue in review['issues']:
+            if set(issue)!={'characters','status','noteVi'} or any(ch not in records for ch in issue['characters']):raise ValueError('Invalid completion issue')
+        bundle['sources']['knowledge-completion-review']={'version':hashlib.sha256(review_path.read_bytes().replace(b'\r\n',b'\n')).hexdigest(),'url':'data/knowledge-completion-review.json','license':'Project notes CC-BY-SA-4.0; linked reference text not redistributed','attribution':'Kanji-Learning editorial checks; supplementary bibliographic references to Kanji Pedia (Japan Kanji Aptitude Testing Foundation); independent review pending'}
     import_lexicon(root,bundle)
     report=coverage(bundle);report['batches']=reports;report['n5Preservation']=manifest['n5Preservation']
     (root/'data/knowledge-coverage.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf8')

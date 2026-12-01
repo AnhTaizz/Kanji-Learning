@@ -87,6 +87,166 @@
       "count": 30,
       "reason": "Add selected useful Vietnamese paraphrases from exact Japanese KANJIDIC2 glosses; preserve prior values and mark independent review pending.",
       "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "id": "7.1-n2-01",
+      "phase": "7.1",
+      "level": "N2",
+      "path": "data/knowledge-batches/7.1-n2-01.tsv",
+      "sha256": "be8e85bce86f8e93119b4ed6ce1431b6d1b1cb83fe4960271fc4f84bec9206a1",
+      "count": 100,
+      "reason": "Vietnamese learning-first paraphrases checked against the pinned KANJIDIC2 Japanese dictionary glosses. No HSK meanings/readings/graph inferred. Supplementary reference checks and remaining terminology issues recorded in knowledge-completion-review.json. Independent review pending.",
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "id": "7.1-n2-02",
+      "phase": "7.1",
+      "level": "N2",
+      "path": "data/knowledge-batches/7.1-n2-02.tsv",
+      "sha256": "42668136e34ea8844105f2a142f6754ed378d28386f4d87d436b36c5cbc80320",
+      "count": 100,
+      "reason": "Vietnamese learning-first paraphrases checked against the pinned KANJIDIC2 Japanese dictionary glosses. No HSK meanings/readings/graph inferred. Supplementary reference checks and remaining terminology issues recorded in knowledge-completion-review.json. Independent review pending.",
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "id": "7.1-n2-03",
+      "phase": "7.1",
+      "level": "N2",
+      "path": "data/knowledge-batches/7.1-n2-03.tsv",
+      "sha256": "2f90c0b734440c9078c489dfeae74be73e47226413d5ccf39cd7aee7cf5a7aa1",
+      "count": 98,
+      "reason": "Vietnamese learning-first paraphrases checked against the pinned KANJIDIC2 Japanese dictionary glosses. No HSK meanings/readings/graph inferred. Supplementary reference checks and remaining terminology issues recorded in knowledge-completion-review.json. Independent review pending.",
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "id": "7.1-n1-01",
+      "phase": "7.1",
+      "level": "N1",
+      "path": "data/knowledge-batches/7.1-n1-01.tsv",
+      "sha256": "a639b7a806fc7981e0a1be7966d99abd3f3a6e08024e3044feb646bf16297618",
+      "count": 100,
+      "reason": "Vietnamese learning-first paraphrases checked against the pinned KANJIDIC2 Japanese dictionary glosses. No HSK meanings/readings/graph inferred. Supplementary reference checks and remaining terminology issues recorded in knowledge-completion-review.json. Independent review pending.",
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "id": "7.1-n1-02",
+      "phase": "7.1",
+      "level": "N1",
+      "path": "data/knowledge-batches/7.1-n1-02.tsv",
+      "sha256": "0619d7a8ec04b0a314abd9f1f55d9dba1705063b55e98f15c5e3ed7be6d9ee19",
+      "count": 100,
+      "reason": "Vietnamese learning-first paraphrases checked against the pinned KANJIDIC2 Japanese dictionary glosses. No HSK meanings/readings/graph inferred. Supplementary reference checks and remaining terminology issues recorded in knowledge-completion-review.json. Independent review pending.",
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "id": "7.1-n1-03",
+      "phase": "7.1",
+      "level": "N1",
+      "path": "data/knowledge-batches/7.1-n1-03.tsv",
+      "sha256": "88c69f9febc2f5993693a87bbd5ae2f17854a8c484e90ae33a4e3428be76c86a",
+      "count": 100,
+      "reason": "Vietnamese learning-first paraphrases checked against the pinned KANJIDIC2 Japanese dictionary glosses. No HSK meanings/readings/graph inferred. Supplementary reference checks and remaining terminology issues recorded in knowledge-completion-review.json. Independent review pending.",
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "id": "7.1-n1-04",
+      "phase": "7.1",
+      "level": "N1",
+      "path": "data/knowledge-batches/7.1-n1-04.tsv",
+      "sha256": "1a7937e825c3a104ac0bd1d9f499b0b44356bbec0dca34172a3ad324136167fb",
+      "count": 100,
+      "reason": "Vietnamese learning-first paraphrases checked against the pinned KANJIDIC2 Japanese dictionary glosses. No HSK meanings/readings/graph inferred. Supplementary reference checks and remaining terminology issues recorded in knowledge-completion-review.json. Independent review pending.",
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "id": "7.1-n1-05",
+      "phase": "7.1",
+      "level": "N1",
+      "path": "data/knowledge-batches/7.1-n1-05.tsv",
+      "sha256": "5628d7779f91f2027ec49d6e377b5cc65ccf9ea8d051e172f6bde85889606e37",
+      "count": 100,
+      "reason": "Vietnamese learning-first paraphrases checked against the pinned KANJIDIC2 Japanese dictionary glosses. No HSK meanings/readings/graph inferred. Supplementary reference checks and remaining terminology issues recorded in knowledge-completion-review.json. Independent review pending.",
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "id": "7.1-n1-06",
+      "phase": "7.1",
+      "level": "N1",
+      "path": "data/knowledge-batches/7.1-n1-06.tsv",
+      "sha256": "1752271d56aecb29a1ff3d21bc094852a731d0da8882b6c620c7343e4e5a4511",
+      "count": 100,
+      "reason": "Vietnamese learning-first paraphrases checked against the pinned KANJIDIC2 Japanese dictionary glosses. No HSK meanings/readings/graph inferred. Supplementary reference checks and remaining terminology issues recorded in knowledge-completion-review.json. Independent review pending.",
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "id": "7.1-n1-07",
+      "phase": "7.1",
+      "level": "N1",
+      "path": "data/knowledge-batches/7.1-n1-07.tsv",
+      "sha256": "23101e95c57396a37a9369f11a47598511a5a4ea44ab9b32cfec5a4b4452e5c9",
+      "count": 100,
+      "reason": "Vietnamese learning-first paraphrases checked against the pinned KANJIDIC2 Japanese dictionary glosses. No HSK meanings/readings/graph inferred. Supplementary reference checks and remaining terminology issues recorded in knowledge-completion-review.json. Independent review pending.",
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "id": "7.1-n1-08",
+      "phase": "7.1",
+      "level": "N1",
+      "path": "data/knowledge-batches/7.1-n1-08.tsv",
+      "sha256": "86760424ca53b2f8e92e3a8e704cea26e7fb29dd3a4eb117a717f72697229f2a",
+      "count": 100,
+      "reason": "Vietnamese learning-first paraphrases checked against the pinned KANJIDIC2 Japanese dictionary glosses. No HSK meanings/readings/graph inferred. Supplementary reference checks and remaining terminology issues recorded in knowledge-completion-review.json. Independent review pending.",
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "id": "7.1-n1-09",
+      "phase": "7.1",
+      "level": "N1",
+      "path": "data/knowledge-batches/7.1-n1-09.tsv",
+      "sha256": "24ec8abc9e6e934c0acf1c0d5b7b239fe6c81c66bc9122d54e8d5d10cd631862",
+      "count": 100,
+      "reason": "Vietnamese learning-first paraphrases checked against the pinned KANJIDIC2 Japanese dictionary glosses. No HSK meanings/readings/graph inferred. Supplementary reference checks and remaining terminology issues recorded in knowledge-completion-review.json. Independent review pending.",
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "id": "7.1-n1-10",
+      "phase": "7.1",
+      "level": "N1",
+      "path": "data/knowledge-batches/7.1-n1-10.tsv",
+      "sha256": "5896c142f9d6e26e66f8fdfc24a73034f7bd028f697a80f9d20959400d728c24",
+      "count": 100,
+      "reason": "Vietnamese learning-first paraphrases checked against the pinned KANJIDIC2 Japanese dictionary glosses. No HSK meanings/readings/graph inferred. Supplementary reference checks and remaining terminology issues recorded in knowledge-completion-review.json. Independent review pending.",
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "id": "7.1-n1-11",
+      "phase": "7.1",
+      "level": "N1",
+      "path": "data/knowledge-batches/7.1-n1-11.tsv",
+      "sha256": "129147f0f444b25cba83ea5dc43e39ffea6aaf9e7ae9f80eacbe127cf89eb7c0",
+      "count": 100,
+      "reason": "Vietnamese learning-first paraphrases checked against the pinned KANJIDIC2 Japanese dictionary glosses. No HSK meanings/readings/graph inferred. Supplementary reference checks and remaining terminology issues recorded in knowledge-completion-review.json. Independent review pending.",
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "id": "7.1-n1-12",
+      "phase": "7.1",
+      "level": "N1",
+      "path": "data/knowledge-batches/7.1-n1-12.tsv",
+      "sha256": "6347f3c25e62886dd5f106431c8d2d7423f6843fde927fc6ddef76108865d146",
+      "count": 100,
+      "reason": "Vietnamese learning-first paraphrases checked against the pinned KANJIDIC2 Japanese dictionary glosses. No HSK meanings/readings/graph inferred. Supplementary reference checks and remaining terminology issues recorded in knowledge-completion-review.json. Independent review pending.",
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "id": "7.1-n1-13",
+      "phase": "7.1",
+      "level": "N1",
+      "path": "data/knowledge-batches/7.1-n1-13.tsv",
+      "sha256": "8461a322470c3373c15105630a5584dc979138e43f884447f36da92a8e74a7d9",
+      "count": 65,
+      "reason": "Vietnamese learning-first paraphrases checked against the pinned KANJIDIC2 Japanese dictionary glosses. No HSK meanings/readings/graph inferred. Supplementary reference checks and remaining terminology issues recorded in knowledge-completion-review.json. Independent review pending.",
+      "reviewStatus": "editorial-self-review-independent-pending"
     }
   ]
 }
