@@ -1,5 +1,5 @@
 """Source-backed editorial learning layer; kept distinct from dictionary facts and user data."""
-import copy,json,unicodedata
+import copy,json
 
 def validate_learning(bundle):
     data=bundle.get('learning')
@@ -37,9 +37,8 @@ def apply_learning(root,bundle,kd):
         ch=nodes[node_id]['character'];source=dictionary[ch]
         if note['sourceGlossesEn']!=[e.text for e in source.findall('reading_meaning/rmgroup/meaning') if 'm_lang' not in e.attrib]:raise ValueError('Vietnamese note source gloss mismatch')
     data['bridge']=[]
-    if (root/'data/bridge-curated.json').exists():
-        from bridge_data import import_bridge
-        import_bridge(root,bundle,data,dictionary)
+    from bridge_data import import_bridge
+    import_bridge(root,bundle,data,dictionary)
     bundle['learning']=data
     by_node={r['id']:r for r in bundle['records']}
     for m in data['mnemonics']:

@@ -1,0 +1,33 @@
+{
+  "sourceId": "jmdict-bridge",
+  "url": "https://www.edrdg.org/pub/Nihongo/JMdict_e.gz",
+  "archiveSha256": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417",
+  "xmlSha256": "8e1c2077467b19554cfeb6def63a7bebfca0e81fe831a13706c24fe062f03d20",
+  "subsetSha256": "f0045c307c4ccbb4ed4453d70389fa5eac5ca4ce477b1743997f9f042bfeeab9",
+  "archiveBytes": 10626434,
+  "sourceHeader": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!-- Rev 1.09\n        Added the g_type attribute\n-->\n<!-- Rev 1.08\n        Delete <info> and <example> elements. (The <example> element was\n        later restored.)\n-->\n<!-- Rev 1.07\n        Revised POS tags for the adjectives\n-->\n<!-- Rev 1.06\n        Dropped the \"*\" from the end of the entry element.\n        Dropped the g_lang attribute in favour of xml:lang\n        Dropped the <lang> element and replaced it with <lsource> at the\n        sense level.\n        Moved <dial> from the entry level to the sense level.\n        Changed \"info*\" to \"info?\".\n-->\n<!-- Rev 1.05\n        Changed the <gram> element name to <pos>\n        Added the g_gend attribute\n        moved the s_inf element\n-->\n<!-- Rev 1.04\n        Changes:\n        Rename the project  \"JMdict\" and add the g_lang attribute to the\n        <gloss> entity - 08 May 1999\n        Moved the <gram>, <field> and <misc> elements down to be in the\n        <sense> region, as suggested by Chris Czeyka. I have also tidied up\n        some of the \"*\" as he suggested.  - 27 May 2000\n        Added the re_nokanji element - Sep 2003.\n     -->\n<!DOCTYPE JMdict [\n<!ELEMENT JMdict (entry*)>\n<!--                                                                   -->\n<!ELEMENT entry (ent_seq, k_ele*, r_ele+, sense+)>\n        <!-- Entries consist of kanji elements, reading elements,\n        general information and sense elements. Each entry must have at\n        least one reading element and one sense element. Others are optional.\n        -->\n<!ELEMENT ent_seq (#PCDATA)>\n        <!-- A unique numeric sequence number for each entry\n        -->\n<!ELEMENT k_ele (keb, ke_inf*, ke_pri*)>\n        <!-- The kanji element, or in its absence, the reading element, is\n        the defining component of each entry.\n ",
+  "selectedEntries": 22,
+  "selection": [
+    "休日",
+    "先生",
+    "勉強",
+    "友人",
+    "大丈夫",
+    "学問",
+    "学校",
+    "学生",
+    "情報",
+    "手紙",
+    "新聞",
+    "日本",
+    "日本人",
+    "火事",
+    "火山",
+    "無理",
+    "読書",
+    "電車"
+  ],
+  "license": "CC-BY-SA-4.0 Japanese/English components",
+  "attribution": "James William BREEN and the Electronic Dictionary Research and Development Group (EDRDG)",
+  "transform": "Selected complete entries; entity labels expanded by XML parser; only Japanese/English source used. Project Vietnamese paraphrases are separate editorial additions."
+}

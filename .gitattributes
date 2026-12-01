@@ -2,3 +2,4 @@
 /data/upstream/CJKRadicals.txt -text
 *.zip binary
 /tests/fixtures/kanjivg/*.svg -text
+/data/upstream/bridge-jmdict.xml -text
