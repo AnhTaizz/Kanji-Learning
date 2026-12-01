@@ -13,7 +13,7 @@ const KanjiLearningEngine=(()=>{
   function focus(nodeId,groupId){return groups.get(groupId)?.differences.find(d=>d.nodeId===nodeId)||null}
   function bridges(value){const n=graph.findNode(value);return n?data.bridge.filter(b=>b.nodeIds.includes(n.id)):[]}
   function relations(a,b){const first=graph.findNode(a),second=graph.findNode(b);if(!first||!second)return null;const common=shared([first.id,second.id]);return {sharedComponents:common.get(first.id)||[],sameStructure:Boolean(first.structure&&first.structure===second.structure),sameOn:(first.onyomi||[]).filter(r=>(second.onyomi||[]).includes(r)),curatedGroups:curated(first.id).filter(g=>g.nodeIds.includes(second.id))}}
-  function suggest(recognizer,value,{limit=8}={}){const n=graph.findNode(value);if(!n)return [];return recognizer.similar(n.physicalNodeId||n.id,{topK:limit}).map(row=>({...row,...relations(n.id,row.id)}))}
+  function suggest(recognizer,value,{limit=8}={}){const n=graph.findNode(value),context=graph.resolve(value);if(!n||['fragment','variant'].includes(n.kind)||context?.occurrence&&context.occurrence.id!==context.glyph.rootOccurrenceId)return [];return recognizer.similar(n.id,{topK:limit}).map(row=>({...row,...relations(n.id,row.id)}))}
   return {node,curated,shared,focus,bridges,relations,suggest,groups,mnemonic:value=>mnemonics.get(graph.findNode(value)?.id)||null,data};
  }
  return {create};

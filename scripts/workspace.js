@@ -32,6 +32,7 @@ function parseProgress(obj){
   for(const [ch,value] of Object.entries(obj.progress)){
    if(!value||typeof value!=='object'||Array.isArray(value)||('status' in value&&!STATUSES.includes(value.status))||('note' in value&&typeof value.note!=='string'))throw Error('Trạng thái hoặc ghi chú không hợp lệ.');
    entries[ch]={...value};
+   validatePersonalFields(value);
   }
  }
  if(obj.known!==undefined){
@@ -39,6 +40,7 @@ function parseProgress(obj){
   obj.known.forEach(ch=>{if(!Object.hasOwn(entries,ch))entries[ch]={status:'mastered'}});
  }
  if(obj.progress===undefined&&obj.known===undefined)throw Error('File không chứa tiến độ.');
+ validatePersonalConfusions(obj.personalConfusions);
  return entries;
 }
 function loadProgress(){
@@ -103,7 +105,7 @@ function renderDetail(){
  <section class="section"><div class="section-head"><h3>Cách đọc tiếng Nhật</h3></div><div class="reading-grid"><div class="reading-card"><label>Âm On</label><div lang="ja">${readHtml(k.onyomi)}</div></div><div class="reading-card"><label>Âm Kun</label><div lang="ja">${readHtml(k.kunyomi)}</div></div><div class="reading-card"><label>Cách đọc tên riêng</label><div lang="ja">${readHtml(k.nanori)}</div></div></div><p class="hint">Dấu chấm phân cách okurigana; dấu gạch nối chỉ cách dùng tiền tố/hậu tố. Nguồn: KANJIDIC2.</p></section>
  <section class="section"><div class="section-head"><h3>Bộ thủ chính (Kangxi)</h3></div><div class="radical-row"><div class="radical-glyph" lang="ja">${esc(k.radical.character)}</div><div><strong>${esc(radicalMetadata?.hanViet||'Chưa có tên Hán Việt')} · Bộ số ${k.radical.number}</strong><small>${esc(radicalMetadata?.meaningVi||'Chưa có nghĩa Việt của bộ')} · ${radicalMetadata?.strokeCount??'Chưa rõ'} nét</small><small>${radicalMetadata?.variants.length?`Dạng cùng số bộ: ${esc(radicalMetadata.variants.map(v=>v.character).join(', '))}. `:''}Phân loại từ điển; khác với toàn bộ cấu tạo chữ.</small></div></div></section>
  <section class="section"><div class="section-head"><h3>Thành phần cấu tạo</h3></div><p class="hint">${k.glyphId?'Có dữ liệu nhóm nét KanjiVG; phân rã hình dạng, không phải từ nguyên.':'Chưa có dữ liệu phân rã từ nguồn.'}</p><button class="btn" data-open-graph="${esc(k.id)}">Khám phá đồ thị và Kanji DNA</button></section>
- <section class="section"><div class="section-head"><h3>Mẹo ghi nhớ</h3></div><p class="hint">Chưa có mẹo nhớ tiếng Nhật được thẩm định. Bạn có thể viết liên tưởng của mình vào ghi chú.</p></section>
+ <section class="section"><div class="section-head"><h3>So sánh và ghi nhớ</h3></div><div class="learning-chips"><button class="btn" data-compare-node="${esc(k.id)}">So sánh chữ</button><button class="btn" data-learning-open="${esc(k.id)}" data-learning-view="compare">Chữ dễ nhầm</button><button class="btn" data-learning-open="${esc(k.id)}" data-learning-view="bridge">Liên hệ Hán Việt</button></div><details><summary>Mẹo ghi nhớ</summary>${window.KanjiLearningUI?.mnemonicDetailHtml(k.id)||`<p>${esc(k.mnemonicVi||'Chưa có mẹo dự án cho chữ này.')}</p><p class="hint">Liên tưởng do dự án biên soạn, không phải từ nguyên; chưa thẩm định độc lập.</p>`}</details></section>
  <section class="section"><div class="section-head"><h3>Từ ghép tiếng Nhật</h3><span>${k.vocabulary.length} từ</span></div><div class="word-list">${words}</div><p class="hint">Danh sách tham khảo OpenJLPT; chưa bổ sung cách đọc và nghĩa Việt cho từng từ.</p></section>
  <section class="section"><div class="section-head"><h3>Ghi chú riêng</h3><span>Lưu trong trình duyệt</span></div><textarea class="note-box" id="personalNote" aria-label="Ghi chú riêng" placeholder="Ghi liên tưởng, ví dụ hoặc điểm dễ nhầm...">${esc(r.note||'')}</textarea></section>
  ${k.learningPath?`<section class="section"><div class="section-head"><h3>Gợi ý lộ trình học</h3></div><p>${esc(k.learningPath.reasonVi)}</p><p class="hint">Giữ cấp nguồn ${esc(k.jlptLevel)}; đây là đề xuất thứ tự học, không phải phân cấp JLPT mới.</p></section>`:''}
@@ -175,7 +177,8 @@ async function importProgress(file){
   if(persistenceBlocked){if(!setStore(STORE+':recovery:'+Date.now(),originalStoredValue))throw Error('Không thể sao lưu dữ liệu gốc.');persistenceBlocked=false}
   const merged=Object.assign(Object.create(null),progress);
   for(const [ch,value] of Object.entries(incoming))merged[ch]={...record(ch),...value};
-  progress=merged;saveProgress();refresh();toast('Đã nhập tiến độ; giữ lại ghi chú và các mục khác.');
+  const pairs=mergePersonalConfusions(getPersonalConfusions(),validatePersonalConfusions(obj.personalConfusions));
+  savedEnvelope={...savedEnvelope,...(pairs.length||obj.personalConfusions!==undefined?{personalConfusions:pairs}:{})};progress=merged;saveProgress();refresh();toast('Đã nhập tiến độ; giữ lại ghi chú và các mục khác.');
  }catch(error){toast('Không nhập được: '+error.message)}
 }
 function closeFlash(){const wasOpen=$('flashModal').classList.contains('open');$('flashModal').classList.remove('open');if(wasOpen)flashReturnFocus?.focus()}
@@ -251,7 +254,7 @@ document.addEventListener('keydown',event=>{
   if(event.key==='Tab'){const buttons=[...$('flashModal').querySelectorAll('button')].filter(b=>b.getClientRects().length);const first=buttons[0],last=buttons.at(-1);if(event.shiftKey&&document.activeElement===first){event.preventDefault();last.focus()}else if(!event.shiftKey&&document.activeElement===last){event.preventDefault();first.focus()}}
   return;
  }
- if(window.KanjiGraphUI?.active||window.KanjiExplorerUI?.active||window.KanjiHandwritingUI?.active)return;
+ if(window.KanjiGraphUI?.active||window.KanjiExplorerUI?.active||window.KanjiHandwritingUI?.active||window.KanjiLearningUI?.active)return;
  if(['INPUT','TEXTAREA','SELECT','BUTTON','A','SUMMARY'].includes(document.activeElement?.tagName)||event.ctrlKey||event.altKey||event.metaKey)return;
  if(event.key==='/'){event.preventDefault();$('searchInput').focus()}
  else if(event.key==='ArrowLeft'){event.preventDefault();move(-1)}
