@@ -1,0 +1,141 @@
+{
+  "browser": "Installed Google Chrome via Playwright, headless",
+  "browserVersion": "158.0.8127.38",
+  "target": "file:// standalone HTML",
+  "network": "Offline browser context; no HTTP requests from updated app",
+  "results": [
+    {
+      "name": "file:// cold start offline, all 84 N5 cards",
+      "status": "PASS"
+    },
+    {
+      "name": "Every N5 card has character, Han Viet, Vietnamese meaning and status",
+      "status": "PASS"
+    },
+    {
+      "name": "Switch N5 through N1 and all levels",
+      "status": "PASS"
+    },
+    {
+      "name": "Search by Kanji",
+      "status": "PASS"
+    },
+    {
+      "name": "Search Han Viet with accents",
+      "status": "PASS"
+    },
+    {
+      "name": "Search Han Viet without accents",
+      "status": "PASS"
+    },
+    {
+      "name": "Search uppercase Vietnamese D stroke",
+      "status": "PASS"
+    },
+    {
+      "name": "Search by Vietnamese meaning",
+      "status": "PASS"
+    },
+    {
+      "name": "Search Japanese reading with okurigana",
+      "status": "PASS"
+    },
+    {
+      "name": "Select details and source readings",
+      "status": "PASS"
+    },
+    {
+      "name": "Notes and statuses persist after refresh",
+      "status": "PASS"
+    },
+    {
+      "name": "Status filter keeps selection inside visible results",
+      "status": "PASS"
+    },
+    {
+      "name": "Sorting by strokes and by character",
+      "status": "PASS"
+    },
+    {
+      "name": "Export includes notes and progress version 1",
+      "status": "PASS"
+    },
+    {
+      "name": "Import merges current and unknown characters, preserves notes and metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "Legacy known import preserves existing notes",
+      "status": "PASS"
+    },
+    {
+      "name": "Export/import round trip restores all exported values",
+      "status": "PASS"
+    },
+    {
+      "name": "Invalid import is atomic and preserves previous progress",
+      "status": "PASS"
+    },
+    {
+      "name": "Flashcard respects current results, reveal and grade persist",
+      "status": "PASS"
+    },
+    {
+      "name": "Empty flashcard filter does not fall back to all kanji",
+      "status": "PASS"
+    },
+    {
+      "name": "Modal closes with Escape and returns focus",
+      "status": "PASS"
+    },
+    {
+      "name": "Dark and light themes persist",
+      "status": "PASS"
+    },
+    {
+      "name": "Missing Vietnamese meaning shown explicitly for an unprocessed batch",
+      "status": "PASS"
+    },
+    {
+      "name": "Responsive mobile has no page horizontal overflow",
+      "status": "PASS"
+    },
+    {
+      "name": "Browser JavaScript console and page errors",
+      "status": "PASS"
+    },
+    {
+      "name": "N5 self-review separates specialized senses and retains source glosses",
+      "status": "PASS"
+    },
+    {
+      "name": "Learning proposals do not change source JLPT levels",
+      "status": "PASS"
+    },
+    {
+      "name": "Automatic legacy N5 migration retains original storage",
+      "status": "PASS"
+    },
+    {
+      "name": "Corrupt stored JSON is preserved until explicit recovery import",
+      "status": "PASS"
+    },
+    {
+      "name": "Unavailable localStorage does not prevent offline learning",
+      "status": "PASS"
+    },
+    {
+      "name": "Baseline screenshot using pinned responses, isolated context",
+      "status": "PASS"
+    }
+  ],
+  "summary": {
+    "pass": 31,
+    "fail": 0
+  },
+  "notRun": [
+    "Firefox/WebKit (not installed/tested)",
+    "Manual long-duration retention across browser upgrades",
+    "Independent Vietnamese linguistic review"
+  ]
+}

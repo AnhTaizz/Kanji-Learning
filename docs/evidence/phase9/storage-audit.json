@@ -7,30 +7,30 @@
       "semanticBytes": 191908,
       "packedBytes": 59444,
       "compactBytes": 32463,
-      "generationMs": 998.8619999999992,
-      "validationMs": 30.879500000000007,
-      "exportMs": 4.844500000000153,
-      "packMs": 27.01299999999992,
-      "reloadMs": 18.44290000000001,
-      "importIdempotentMs": 28.95600000000013,
-      "archivePrepareMs": 75.13379999999961,
-      "verifyCompactMs": 53.179299999999785,
-      "restoreMs": 80.85280000000057,
-      "postCompactStartRevealRateMs": 236.40639999999985,
+      "generationMs": 268.0162999999998,
+      "validationMs": 4.707600000000184,
+      "exportMs": 0.8712000000000444,
+      "packMs": 2.8935999999998785,
+      "reloadMs": 4.576999999999771,
+      "importIdempotentMs": 12.23660000000018,
+      "archivePrepareMs": 13.669399999999769,
+      "verifyCompactMs": 23.111900000000333,
+      "restoreMs": 23.441399999999703,
+      "postCompactStartRevealRateMs": 113.88300000000027,
       "fullEqual": true,
       "packedEqual": true,
       "overApplicationLimit": false,
       "browser": {
         "ls": {
-          "ms": 1.100000023841858,
+          "ms": 0.6000000238418579,
           "result": true
         },
         "compactLS": {
-          "ms": 0.5,
+          "ms": 0.20000004768371582,
           "result": true
         },
         "idb": {
-          "ms": 81.60000002384186,
+          "ms": 13.799999952316284,
           "result": 100
         },
         "fileURL": true
@@ -42,30 +42,30 @@
       "semanticBytes": 1882299,
       "packedBytes": 390813,
       "compactBytes": 32842,
-      "generationMs": 229.61130000000048,
-      "validationMs": 130.77570000000014,
-      "exportMs": 24.150700000000143,
-      "packMs": 54.87369999999919,
-      "reloadMs": 111.41960000000017,
-      "importIdempotentMs": 278.14230000000043,
-      "archivePrepareMs": 487.0097999999998,
-      "verifyCompactMs": 675.7343000000001,
-      "restoreMs": 293.3141999999998,
-      "postCompactStartRevealRateMs": 55.41220000000067,
+      "generationMs": 281.0903000000003,
+      "validationMs": 119.66830000000027,
+      "exportMs": 16.069800000000214,
+      "packMs": 36.0625,
+      "reloadMs": 98.51899999999978,
+      "importIdempotentMs": 302.46789999999964,
+      "archivePrepareMs": 247.4743000000003,
+      "verifyCompactMs": 594.3217999999997,
+      "restoreMs": 291.7544000000007,
+      "postCompactStartRevealRateMs": 55.90090000000055,
       "fullEqual": true,
       "packedEqual": true,
       "overApplicationLimit": false,
       "browser": {
         "ls": {
-          "ms": 5.199999928474426,
+          "ms": 4.5,
           "result": true
         },
         "compactLS": {
-          "ms": 0.6000000238418579,
+          "ms": 0.5,
           "result": true
         },
         "idb": {
-          "ms": 161,
+          "ms": 127.5,
           "result": 1000
         },
         "fileURL": true
@@ -77,30 +77,30 @@
       "semanticBytes": 9425020,
       "packedBytes": 1861616,
       "compactBytes": 32871,
-      "generationMs": 1029.8739999999998,
-      "validationMs": 1100.436599999999,
-      "exportMs": 265.95650000000023,
-      "packMs": 284.6752000000015,
-      "reloadMs": 1023.1530999999995,
-      "importIdempotentMs": 1813.238300000001,
-      "archivePrepareMs": 2041.094799999999,
-      "verifyCompactMs": 4883.314500000002,
-      "restoreMs": 1689.8500000000022,
-      "postCompactStartRevealRateMs": 67.50410000000193,
+      "generationMs": 1004.4416000000001,
+      "validationMs": 563.5618000000004,
+      "exportMs": 201.65430000000015,
+      "packMs": 252.76479999999992,
+      "reloadMs": 554.1257000000005,
+      "importIdempotentMs": 1284.3114999999998,
+      "archivePrepareMs": 1170.543599999999,
+      "verifyCompactMs": 3271.1334000000006,
+      "restoreMs": 2311.0977000000003,
+      "postCompactStartRevealRateMs": 43.89520000000266,
       "fullEqual": true,
       "packedEqual": true,
       "overApplicationLimit": false,
       "browser": {
         "ls": {
-          "ms": 52.800000071525574,
+          "ms": 23.100000023841858,
           "result": true
         },
         "compactLS": {
-          "ms": 0.5,
+          "ms": 0.6000000238418579,
           "result": true
         },
         "idb": {
-          "ms": 794.7999999523163,
+          "ms": 591.8999999761581,
           "result": 5000
         },
         "fileURL": true
@@ -112,30 +112,30 @@
       "semanticBytes": 18872093,
       "packedBytes": 3721199,
       "compactBytes": 32828,
-      "generationMs": 2030.627199999999,
-      "validationMs": 1251.8451999999997,
-      "exportMs": 322.2582000000002,
-      "packMs": 342.92459999999846,
-      "reloadMs": 1618.365899999997,
-      "importIdempotentMs": 3860.9354999999996,
-      "archivePrepareMs": 4872.209200000001,
-      "verifyCompactMs": 10438.635800000004,
-      "restoreMs": 4811.221500000007,
-      "postCompactStartRevealRateMs": 240.08120000000054,
+      "generationMs": 2885.4064,
+      "validationMs": 1714.9494999999988,
+      "exportMs": 266.36039999999775,
+      "packMs": 481.14220000000205,
+      "reloadMs": 1476.6000999999997,
+      "importIdempotentMs": 4311.087800000001,
+      "archivePrepareMs": 3181.178799999998,
+      "verifyCompactMs": 8279.612400000002,
+      "restoreMs": 5116.545400000003,
+      "postCompactStartRevealRateMs": 44.83749999999418,
       "fullEqual": true,
       "packedEqual": true,
       "overApplicationLimit": true,
       "browser": {
         "ls": {
-          "ms": 146.10000002384186,
+          "ms": 58.5,
           "result": true
         },
         "compactLS": {
-          "ms": 0.5,
+          "ms": 0.2999999523162842,
           "result": true
         },
         "idb": {
-          "ms": 2393.6999999284744,
+          "ms": 1383.2000000476837,
           "result": 10000
         },
         "fileURL": true
