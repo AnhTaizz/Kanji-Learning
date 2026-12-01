@@ -1,0 +1,13 @@
+const assert=require('node:assert/strict'),recognition=require('../scripts/recognition-engine.js');
+const results=[],check=(name,fn)=>{fn();results.push({name,status:'PASS'});console.log('PASS '+name)};
+const cross=[[[10,50],[90,50]],[[50,10],[50,90]]],box=[[[10,10],[10,90]],[[10,10],[90,10],[90,90]],[[10,90],[90,90]]];
+const engine=recognition.createEngine([{id:'cross',character:'十',strokes:cross,componentEligible:true},{id:'box',character:'口',strokes:box,componentEligible:true},...Array.from({length:10},(_,i)=>({id:'extra'+i,character:'fixture',strokes:[[[i*3,0],[i*3+1,30]],[[0,i*2],[50,i*2+1]]],componentEligible:false}))]);
+check('Template checks rank the matching synthetic fixture first',()=>assert.equal(engine.rank(cross).candidates[0].id,'cross'));
+check('Translation and scale are normalized',()=>assert.equal(engine.rank(cross.map(s=>s.map(([x,y])=>[x*0.2+600,y*0.2-40]))).candidates[0].id,'cross'));
+check('Stroke permutation is handled by assignment, without sequence assumptions',()=>assert.equal(engine.rank(cross.slice().reverse()).candidates[0].id,'cross'));
+check('Missing and extra strokes produce ranked alternatives, not an assertion',()=>{assert(engine.rank(cross.slice(0,1)).candidates.length>=10);assert(engine.rank([...cross,[[10,10],[20,20]]]).candidates.length>=10)});
+check('Components have a separate eligible template pool',()=>{const r=engine.rank(box,{mode:'component'});assert.equal(r.poolSize,2);assert(r.candidates.every(c=>c.componentEligible))});
+check('Empty and degenerate input do not select a candidate',()=>{assert.deepEqual(engine.rank([]).candidates,[]);assert.deepEqual(engine.rank([[[1,1],[1,1]]]).candidates,[])});
+check('Incomplete, nonfinite and excessive input is rejected',()=>{for(const input of [[[[1,2]]],[[[1,2],[NaN,3]]],Array(65).fill(cross[0])])assert.throws(()=>engine.rank(input))});
+check('Assignment minimizes cost and similarity remains a distance',()=>{assert.equal(recognition.assignment([[4,1],[2,5]]),1.5);assert(engine.rank(cross).candidates.every(c=>Number.isFinite(c.distance)&&c.distance>=0));assert.equal(engine.coverage.total,12)});
+const fs=require('node:fs');fs.mkdirSync('docs/evidence/phase4',{recursive:true});fs.writeFileSync('docs/evidence/phase4/recognition-api-results.json',JSON.stringify({results,summary:{pass:results.length,fail:0},note:'Synthetic unit fixtures, not handwriting accuracy.'},null,2)+'\n');
