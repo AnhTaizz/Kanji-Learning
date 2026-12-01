@@ -23,11 +23,13 @@ window.KanjiGraphUI=(()=>{
  }
  function open(value=selected?.id){
   if(!engine){toast('Chưa đọc được dữ liệu đồ thị.');return}
+  window.KanjiWorkspace?.go('graph',{fromEngine:true});
   if(!active){librarySelection=selected;initial=value||null;history=[];historyIndex=-1;mode='decomposition'}
   active=true;$('graphPanel').classList.remove('hidden');$('workspace').classList.add('graph-open');$('graphToggle').setAttribute('aria-pressed','true');
   if(value)navigate(value);else{center=null;render()}
  }
- function close(){active=false;$('graphPanel').classList.add('hidden');$('workspace').classList.remove('graph-open');$('graphToggle').setAttribute('aria-pressed','false');const list=currentList();selected=list.includes(librarySelection)?librarySelection:list[0]||null;refresh();$('graphToggle').focus()}
+ function close(){active=false;$('graphPanel').classList.add('hidden');$('workspace').classList.remove('graph-open');$('graphToggle').setAttribute('aria-pressed','false');const list=currentList();selected=list.includes(librarySelection)?librarySelection:list[0]||null;refresh();window.KanjiWorkspace?.go('library');$('graphToggle').focus()}
+ function resume(){if(!center){open();return}active=true;const c=context();selected=c?.node.jlptLevel?c.node:null;renderDetail();render()}
  function moveHistory(delta){const next=historyIndex+delta;if(next<0||next>=history.length)return;historyIndex=next;navigate(history[next],{remember:false})}
  function showEvidence(occurrence){
   const c=context(),glyph=occurrence?engine.glyphs.get(occurrence.contextId):c?.glyph;
@@ -117,9 +119,9 @@ window.KanjiGraphUI=(()=>{
   }
   if(mode==='decomposition'||mode==='dna')$('graphSource').textContent='KanjiVG · Phân rã hình dạng';
   $('graphCount').textContent=mode==='decomposition'||mode==='dna'?`${visible.length} nhóm trong ngữ cảnh${truncated?(mode==='dna'?' · đã cắt bớt theo giới hạn 100 nhóm / 12 tầng; chọn nhóm để xem riêng':' · còn nhánh chưa mở'):''}`:`${total} chữ liên quan · hiện tối đa 18 · ${relation==='HAS_RADICAL'?'cùng bộ từ điển':relation==='SHARED_COMPONENT'?'chung nhãn hình dạng':'chứa theo nhãn hình dạng'}`;
-  if(isComponent())renderComponentDetail();metrics.renders.push(performance.now()-started);
+  if(isComponent())renderComponentDetail();window.KanjiWorkspace?.detail();metrics.renders.push(performance.now()-started);
  }
- $('graphToggle').addEventListener('click',()=>active?close():open());$('graphClose').addEventListener('click',close);$('graphBack').addEventListener('click',()=>moveHistory(-1));$('graphForward').addEventListener('click',()=>moveHistory(1));$('graphHome').addEventListener('click',()=>{mode='decomposition';if(initial)navigate(initial)});
+ $('graphToggle').addEventListener('click',()=>{if(!window.KanjiWorkspace)active?close():open()});$('graphClose').addEventListener('click',close);$('graphBack').addEventListener('click',()=>moveHistory(-1));$('graphForward').addEventListener('click',()=>moveHistory(1));$('graphHome').addEventListener('click',()=>{mode='decomposition';if(initial)navigate(initial)});
  $('graphModes').addEventListener('click',event=>{const button=event.target.closest('[data-graph-mode]');if(button){mode=button.dataset.graphMode;resetView();render()}});
  for(const id of ['graphDepth','graphRecursive','graphRelatedKind','graphUseLevels'])$(id).addEventListener('change',()=>{resetView();render()});
  $('graphStandalone').addEventListener('click',()=>{const node=context()?.node;if(node)navigate(node.physicalNodeId||node.id)});
@@ -129,6 +131,6 @@ window.KanjiGraphUI=(()=>{
  $('graphSvg').addEventListener('pointermove',event=>{if(!drag)return;const rect=$('graphSvg').getBoundingClientRect(),box=$('graphSvg').viewBox.baseVal;view.x=drag.baseX+(event.clientX-drag.x)*box.width/rect.width;view.y=drag.baseY+(event.clientY-drag.y)*box.height/rect.height;applyView()});
  for(const type of ['pointerup','pointercancel'])$('graphSvg').addEventListener(type,()=>{drag=null});
  $('graphSvg').addEventListener('keydown',event=>{if(!['ArrowLeft','ArrowRight','ArrowUp','ArrowDown'].includes(event.key))return;const targets=[...$('graphSvg').querySelectorAll('.graph-node')],current=targets.indexOf(document.activeElement);if(current>=0){event.preventDefault();targets[(current+(['ArrowLeft','ArrowUp'].includes(event.key)?-1:1)+targets.length)%targets.length].focus()}});
- document.addEventListener('keydown',event=>{if(active&&event.key==='Escape'&&!$('flashModal').classList.contains('open'))close()});
- return {get active(){return active},get center(){return center},get mode(){return mode},open,close,navigate,render,isComponent,renderComponentDetail,highlightOccurrences,metrics,getHistory:()=>({values:history.slice(),index:historyIndex})};
+ document.addEventListener('keydown',event=>{if(!window.KanjiWorkspace&&active&&!event.isComposing&&event.key==='Escape'&&!$('flashModal').classList.contains('open'))close()});
+ return {get active(){return active&&(!window.KanjiWorkspace||KanjiWorkspace.mode==='graph')},get center(){return center},get mode(){return mode},open,close,resume,navigate,render,isComponent,renderComponentDetail,highlightOccurrences,metrics,getHistory:()=>({values:history.slice(),index:historyIndex})};
 })();

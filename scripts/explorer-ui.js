@@ -12,14 +12,14 @@ window.KanjiExplorerUI=(()=>{
   if(!c?.occurrence||!c.glyph)return '◇';const ids=new Set(c.occurrence.strokeIds);
   return `<svg viewBox="${esc(c.glyph.viewBox)}" aria-label="Nhóm nét trong ${esc(c.glyph.character)}">${c.glyph.strokes.filter(s=>ids.has(s.id)).map(s=>`<path d="${esc(s.d)}"${s.transforms?` transform="${esc(s.transforms.join(' '))}"`:''}/>`).join('')}</svg>`;
  }
- function open(nextTab=tab){active=true;tab=nextTab;$('explorerPanel').classList.remove('hidden');document.querySelector('.app').classList.add('explorer-open');$('explorerToggle').setAttribute('aria-pressed','true');$('explorerReturn').classList.add('hidden');render();$('componentQuery').focus()}
- function close(){active=false;$('explorerPanel').classList.add('hidden');document.querySelector('.app').classList.remove('explorer-open');$('explorerToggle').setAttribute('aria-pressed','false');$('explorerToggle').focus()}
+ function open(nextTab=tab){window.KanjiWorkspace?.go('explorer',{fromEngine:true});active=true;tab=nextTab;$('explorerPanel').classList.remove('hidden');$('explorerToggle').setAttribute('aria-pressed','true');$('explorerReturn').classList.add('hidden');render();$('componentQuery').focus()}
+ function close({navigate=true}={}){active=false;$('explorerPanel').classList.add('hidden');document.querySelector('.app').classList.remove('explorer-open');$('explorerToggle').setAttribute('aria-pressed','false');if(navigate)window.KanjiWorkspace?.go('library');$('explorerToggle').focus()}
  function add(nodeId){const node=graph.findNode(nodeId);if(!node)return;const c=criteria.find(c=>c.nodeId===node.id);if(c)c.minOccurrences=Math.min(10,c.minOccurrences+1);else criteria.push({nodeId:node.id,minOccurrences:1,position:''});if(node.partial||node.kind==='fragment')$('componentPartial').checked=true;tab='components';open(tab)}
  function showFamily(nodeId){familyNode=nodeId;open('families')}
  function filters(){const f={levels:$('explorerLevel').value?[$('explorerLevel').value]:[],status:$('explorerStatus').value};if($('explorerFrequency').value)f.frequencyId=$('explorerFrequency').value;return f}
  function options(){return {filters:filters(),allowedIds:$('explorerUseFilters').checked?new Set(currentList().map(r=>r.id)):null,limit:120}}
  function showGraph(match){
-  close();KanjiGraphUI.open(match.record.id);$('explorerReturn').classList.remove('hidden');
+  close({navigate:false});KanjiGraphUI.open(match.record.id);$('explorerReturn').classList.remove('hidden');
   const occurrences=match.evidence.flatMap(e=>e.occurrences||[]);requestAnimationFrame(()=>KanjiGraphUI.highlightOccurrences(occurrences.map(o=>o.id)));
  }
  function renderLibrary(){
@@ -54,13 +54,13 @@ window.KanjiExplorerUI=(()=>{
   }).join('')||'<p class="explorer-empty">Chưa có kết quả. Chọn thành phần hoặc nới điều kiện tìm kiếm; bộ lọc thư viện vẫn được giữ.</p>';
  }
  function render(){if(!active)return;document.querySelectorAll('[data-explorer-tab]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.explorerTab===tab)));$('componentSearchControls').hidden=tab!=='components';$('radicalControls').hidden=tab!=='radicals';$('familyControls').hidden=tab!=='families';$('radicalSortLabel').hidden=tab!=='radicals';$('componentKindLabel').hidden=tab==='radicals';renderSelections();renderLibrary();renderResults()}
- $('explorerToggle').addEventListener('click',()=>active?close():open());$('explorerClose').addEventListener('click',close);$('explorerReturn').addEventListener('click',()=>open(tab));
+ $('explorerToggle').addEventListener('click',()=>{if(!window.KanjiWorkspace)active?close():open()});$('explorerClose').addEventListener('click',close);$('explorerReturn').addEventListener('click',()=>open(tab));
  $('explorerTabs').addEventListener('click',e=>{const b=e.target.closest('[data-explorer-tab]');if(b){tab=b.dataset.explorerTab;pageSize=60;render()}});
  $('explorerPanel').addEventListener('click',e=>{
   const b=e.target.closest('button');if(!b)return;
   if(b.dataset.componentAdd){if(tab==='radicals'){radicalNode=b.dataset.componentAdd;radicalShapeNode=null;renderResults()}else if(tab==='families')showFamily(b.dataset.componentAdd);else add(b.dataset.componentAdd)}
   if(b.dataset.componentFamily)showFamily(b.dataset.componentFamily);
-  if(b.dataset.componentGraph){close();KanjiGraphUI.open(b.dataset.componentGraph);$('explorerReturn').classList.remove('hidden')}
+  if(b.dataset.componentGraph){close({navigate:false});KanjiGraphUI.open(b.dataset.componentGraph);$('explorerReturn').classList.remove('hidden')}
   if(b.dataset.componentRemove!==undefined){criteria.splice(Number(b.dataset.componentRemove),1);renderSelections();renderResults()}
   if(b.dataset.explorerResult!==undefined)showGraph(lastResult.rows[Number(b.dataset.explorerResult)]);
   if(b.dataset.radicalShape){radicalShapeNode=b.dataset.radicalShape;$('radicalRelation').value='shape';renderResults()}
@@ -70,5 +70,5 @@ window.KanjiExplorerUI=(()=>{
  for(const id of ['componentKind','radicalSort'])$(id).addEventListener('change',()=>{pageSize=60;renderLibrary()});
  for(const id of ['componentOperator','componentRecursive','componentPartial','componentIndependent','explorerUseFilters','explorerLevel','explorerFrequency','explorerStatus','radicalRelation'])$(id).addEventListener('change',renderResults);
  $('componentMore').addEventListener('click',()=>{pageSize+=60;renderLibrary()});$('componentClear').addEventListener('click',()=>{criteria=[];renderSelections();renderResults()});$('drawComponent').addEventListener('click',()=>window.KanjiHandwritingUI?.open('component'));
- return {engine,open,close,add,showFamily,render,get active(){return active},get criteria(){return criteria.map(c=>({...c}))},get tab(){return tab}};
+ return {engine,open,close,add,showFamily,render,get active(){return active&&(!window.KanjiWorkspace||KanjiWorkspace.mode==='explorer')},get criteria(){return criteria.map(c=>({...c}))},get tab(){return tab}};
 })();
