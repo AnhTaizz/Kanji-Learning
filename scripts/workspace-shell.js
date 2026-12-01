@@ -3,18 +3,22 @@
 window.KanjiWorkspace=(()=>{
  const modes=['library','graph','explorer','handwriting','compare','focus','practice'];
  const layoutKey='kanji-workspace-layout-v1',defaults={collapsed:false,listWidth:42,graphWidth:60,expanded:false};
- let layout={...defaults},mode='library',previous='library',switching=false,libraryId=selected?.id;
+ let layout={...defaults},layoutOriginal=null,mode='library',previous='library',switching=false,libraryId=selected?.id;
  let detailTab='overview',focusHidden=false,mobileDetail=false,composing=false;
  const views=new Map(),trail=[],metrics={switches:[]};
  const scrollIds=['charList','detailScroll','librarySidebar','explorerPanel','componentLibrary','explorerResults','comparisonDialog','handwritingDialog','graphBody','graphDna'];
  const validTab=value=>['overview','structure','related','mnemonic','bridge','notes','sources'].includes(value);
- try{const saved=JSON.parse(getStore(layoutKey)||'null');if(saved&&typeof saved==='object'){
+ const storedLayout=getStore(layoutKey);
+ try{const saved=JSON.parse(storedLayout||'null');if(saved&&typeof saved==='object'&&!Array.isArray(saved)){
   if(typeof saved.collapsed==='boolean')layout.collapsed=saved.collapsed;
   if(Number.isFinite(saved.listWidth))layout.listWidth=Math.min(65,Math.max(28,saved.listWidth));
   if(Number.isFinite(saved.graphWidth))layout.graphWidth=Math.min(65,Math.max(28,saved.graphWidth));
   if(typeof saved.expanded==='boolean')layout.expanded=saved.expanded;
- }}catch{/* Invalid preference remains recoverable; nothing is deleted. */}
- function saveLayout(){setStore(layoutKey,JSON.stringify(layout))}
+ }else if(storedLayout!==null)layoutOriginal=storedLayout}catch{layoutOriginal=storedLayout}
+ function saveLayout(){
+  if(layoutOriginal!==null){if(!setStore(layoutKey+':recovery:'+Date.now(),layoutOriginal)){toast('Chưa sao lưu được bố cục cũ; bản gốc vẫn được giữ.');return}layoutOriginal=null}
+  setStore(layoutKey,JSON.stringify(layout));
+ }
  function applyLayout(){
   const panelWidth=mode==='graph'?layout.graphWidth:layout.listWidth;
   document.documentElement.style.setProperty('--list-width',panelWidth+'%');
