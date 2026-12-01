@@ -40,7 +40,13 @@ const KanjiRecognition=(()=>{
    const candidates=coarse.map(({template:t,coarse})=>({id:t.id,glyphId:t.glyphId,character:t.character,strokeCount:t.features.lines.length,componentEligible:t.componentEligible,distance:fineDistance(input,t.features)+0.06*coarse})).sort((a,b)=>a.distance-b.distance||a.id.localeCompare(b.id)).slice(0,Math.max(10,Math.min(50,topK)));
    return {candidates,latencyMs:(typeof performance!=='undefined'?performance.now():Date.now())-started,poolSize:pool.length,reason:'ranked'};
   }
-  return {rank,coverage:{total:references.length,components:references.filter(t=>t.componentEligible).length},referenceBytes:references.reduce((n,t)=>n+t.features.histogram.byteLength+t.features.lines.reduce((n,line)=>n+line.byteLength,0),0)};
+  const byId=new Map(references.map(t=>[t.id,t]));
+  function similar(id,{topK=8}={}){
+   const origin=byId.get(id);if(!origin)return [];
+   const coarse=references.filter(t=>t.id!==id).map(t=>({template:t,coarse:coarseDistance(origin.features,t.features)})).sort((a,b)=>a.coarse-b.coarse||(a.template.id<b.template.id?-1:a.template.id>b.template.id?1:0)).slice(0,96);
+   return coarse.map(({template:t,coarse})=>({id:t.id,glyphId:t.glyphId,character:t.character,distance:fineDistance(origin.features,t.features)+.06*coarse,strokeDifference:t.features.lines.length-origin.features.lines.length,coarseDistance:coarse,type:'algorithmic-shape'})).sort((a,b)=>a.distance-b.distance||(a.id<b.id?-1:a.id>b.id?1:0)).slice(0,Math.max(1,Math.min(20,topK)));
+  }
+  return {rank,similar,coverage:{total:references.length,components:references.filter(t=>t.componentEligible).length},referenceBytes:references.reduce((n,t)=>n+t.features.histogram.byteLength+t.features.lines.reduce((n,line)=>n+line.byteLength,0),0)};
  }
  return {createEngine,prepare,resample,assignment,MAX_STROKES};
 })();
