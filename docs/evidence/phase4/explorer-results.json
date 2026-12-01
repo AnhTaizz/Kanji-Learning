@@ -1,0 +1,60 @@
+{
+  "results": [
+    {
+      "name": "AND uses actual source evidence for 日+寺, 言+吾 and 日+月",
+      "status": "PASS"
+    },
+    {
+      "name": "OR returns union and differs from AND",
+      "status": "PASS"
+    },
+    {
+      "name": "Two and three 木 count disjoint occurrences including physical variants",
+      "status": "PASS"
+    },
+    {
+      "name": "Direct versus recursive queries follow the context tree",
+      "status": "PASS"
+    },
+    {
+      "name": "Partial fragments are opt-in and do not become complete characters",
+      "status": "PASS"
+    },
+    {
+      "name": "Outside-JLPT components and exact Unicode identity remain available",
+      "status": "PASS"
+    },
+    {
+      "name": "Position is source-backed rather than guessed",
+      "status": "PASS"
+    },
+    {
+      "name": "Nested and independent branches have explicit semantics",
+      "status": "PASS"
+    },
+    {
+      "name": "Library distinguishes all six node types and stroke/search metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "Radical dictionary results are separate from actual shape membership",
+      "status": "PASS"
+    },
+    {
+      "name": "Dynamic families have source positions, remainder strokes and live progress",
+      "status": "PASS"
+    },
+    {
+      "name": "Existing level/stroke/status/frequency filters combine without mutating records",
+      "status": "PASS"
+    },
+    {
+      "name": "Empty, invalid, and impossible searches are explicit",
+      "status": "PASS"
+    }
+  ],
+  "summary": {
+    "pass": 13,
+    "fail": 0
+  }
+}

@@ -112,7 +112,7 @@ function renderDetail(){
  $('personalNote').addEventListener('input',event=>{progress[k.character]={...record(k.character),note:event.target.value};saveProgress()});
  document.querySelectorAll('.status-btn').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.status===statusOf(k.character))));
 }
-function refresh(){reconcileSelection();renderList();renderDetail();renderClassification();if(window.KanjiGraphUI?.active)window.KanjiGraphUI.render()}
+function refresh(){reconcileSelection();renderList();renderDetail();renderClassification();if(window.KanjiGraphUI?.active)window.KanjiGraphUI.render();if(window.KanjiExplorerUI?.active)window.KanjiExplorerUI.render()}
 function selectChar(ch){selected=allKanji.find(k=>k.character===ch)||null;renderList();renderDetail();$('detailScroll').scrollTop=0}
 function setStatus(ch,status){if(!STATUSES.includes(status))return;progress[ch]={...record(ch),status};saveProgress();refresh();toast('Đã cập nhật trạng thái.')}
 function move(delta){const list=currentList();if(!list.length)return;const index=list.indexOf(selected);selectChar(list[(index+delta+list.length)%list.length].character)}
@@ -251,7 +251,7 @@ document.addEventListener('keydown',event=>{
   if(event.key==='Tab'){const buttons=[...$('flashModal').querySelectorAll('button')].filter(b=>b.getClientRects().length);const first=buttons[0],last=buttons.at(-1);if(event.shiftKey&&document.activeElement===first){event.preventDefault();last.focus()}else if(!event.shiftKey&&document.activeElement===last){event.preventDefault();first.focus()}}
   return;
  }
- if(window.KanjiGraphUI?.active)return;
+ if(window.KanjiGraphUI?.active||window.KanjiExplorerUI?.active||window.KanjiHandwritingUI?.active)return;
  if(['INPUT','TEXTAREA','SELECT','BUTTON','A','SUMMARY'].includes(document.activeElement?.tagName)||event.ctrlKey||event.altKey||event.metaKey)return;
  if(event.key==='/'){event.preventDefault();$('searchInput').focus()}
  else if(event.key==='ArrowLeft'){event.preventDefault();move(-1)}
