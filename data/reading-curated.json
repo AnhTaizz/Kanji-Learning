@@ -547,6 +547,230 @@
         }
       ],
       "noteVi": "Chọn cách phân bổ theo okurigana KANJIDIC2 và nguyên từ JMdict; nhiều cách đặt dấu nguồn có thể cùng cho nguyên từ, nên mapping này là biên soạn tự rà soát."
+    },
+    {
+      "spelling": "長い",
+      "reading": "ながい",
+      "assignments": [
+        {
+          "kanjiId": "kanji-9577",
+          "characterIndex": 0,
+          "dictionaryReading": "なが.い",
+          "surfaceReading": "なが",
+          "kind": "exact-dictionary-reading",
+          "method": "editorial-single-kanji-source-reading-and-okurigana-check",
+          "reviewStatus": "editorial-self-review-independent-pending"
+        }
+      ],
+      "noteVi": "Đối chiếu cách đọc của một Kanji và okurigana nguyên văn với KANJIDIC2/JMdict; tự rà soát, chưa thẩm định độc lập."
+    },
+    {
+      "spelling": "入る",
+      "reading": "はいる",
+      "assignments": [
+        {
+          "kanjiId": "kanji-5165",
+          "characterIndex": 0,
+          "dictionaryReading": "はい.る",
+          "surfaceReading": "はい",
+          "kind": "exact-dictionary-reading",
+          "method": "editorial-single-kanji-source-reading-and-okurigana-check",
+          "reviewStatus": "editorial-self-review-independent-pending"
+        }
+      ],
+      "noteVi": "Đối chiếu cách đọc của một Kanji và okurigana nguyên văn với KANJIDIC2/JMdict; tự rà soát, chưa thẩm định độc lập."
+    },
+    {
+      "spelling": "多い",
+      "reading": "おおい",
+      "assignments": [
+        {
+          "kanjiId": "kanji-591A",
+          "characterIndex": 0,
+          "dictionaryReading": "おお.い",
+          "surfaceReading": "おお",
+          "kind": "exact-dictionary-reading",
+          "method": "editorial-single-kanji-source-reading-and-okurigana-check",
+          "reviewStatus": "editorial-self-review-independent-pending"
+        }
+      ],
+      "noteVi": "Đối chiếu cách đọc của một Kanji và okurigana nguyên văn với KANJIDIC2/JMdict; tự rà soát, chưa thẩm định độc lập."
+    },
+    {
+      "spelling": "近い",
+      "reading": "ちかい",
+      "assignments": [
+        {
+          "kanjiId": "kanji-8FD1",
+          "characterIndex": 0,
+          "dictionaryReading": "ちか.い",
+          "surfaceReading": "ちか",
+          "kind": "exact-dictionary-reading",
+          "method": "editorial-single-kanji-source-reading-and-okurigana-check",
+          "reviewStatus": "editorial-self-review-independent-pending"
+        }
+      ],
+      "noteVi": "Đối chiếu cách đọc của một Kanji và okurigana nguyên văn với KANJIDIC2/JMdict; tự rà soát, chưa thẩm định độc lập."
+    },
+    {
+      "spelling": "知る",
+      "reading": "しる",
+      "assignments": [
+        {
+          "kanjiId": "kanji-77E5",
+          "characterIndex": 0,
+          "dictionaryReading": "し.る",
+          "surfaceReading": "し",
+          "kind": "exact-dictionary-reading",
+          "method": "editorial-single-kanji-source-reading-and-okurigana-check",
+          "reviewStatus": "editorial-self-review-independent-pending"
+        }
+      ],
+      "noteVi": "Đối chiếu cách đọc của một Kanji và okurigana nguyên văn với KANJIDIC2/JMdict; tự rà soát, chưa thẩm định độc lập."
+    },
+    {
+      "spelling": "使う",
+      "reading": "つかう",
+      "assignments": [
+        {
+          "kanjiId": "kanji-4F7F",
+          "characterIndex": 0,
+          "dictionaryReading": "つか.う",
+          "surfaceReading": "つか",
+          "kind": "exact-dictionary-reading",
+          "method": "editorial-single-kanji-source-reading-and-okurigana-check",
+          "reviewStatus": "editorial-self-review-independent-pending"
+        }
+      ],
+      "noteVi": "Đối chiếu cách đọc của một Kanji và okurigana nguyên văn với KANJIDIC2/JMdict; tự rà soát, chưa thẩm định độc lập."
+    },
+    {
+      "spelling": "急ぐ",
+      "reading": "いそぐ",
+      "assignments": [
+        {
+          "kanjiId": "kanji-6025",
+          "characterIndex": 0,
+          "dictionaryReading": "いそ.ぐ",
+          "surfaceReading": "いそ",
+          "kind": "exact-dictionary-reading",
+          "method": "editorial-single-kanji-source-reading-and-okurigana-check",
+          "reviewStatus": "editorial-self-review-independent-pending"
+        }
+      ],
+      "noteVi": "Đối chiếu cách đọc của một Kanji và okurigana nguyên văn với KANJIDIC2/JMdict; tự rà soát, chưa thẩm định độc lập."
+    },
+    {
+      "spelling": "送る",
+      "reading": "おくる",
+      "assignments": [
+        {
+          "kanjiId": "kanji-9001",
+          "characterIndex": 0,
+          "dictionaryReading": "おく.る",
+          "surfaceReading": "おく",
+          "kind": "exact-dictionary-reading",
+          "method": "editorial-single-kanji-source-reading-and-okurigana-check",
+          "reviewStatus": "editorial-self-review-independent-pending"
+        }
+      ],
+      "noteVi": "Đối chiếu cách đọc của một Kanji và okurigana nguyên văn với KANJIDIC2/JMdict; tự rà soát, chưa thẩm định độc lập."
+    },
+    {
+      "spelling": "歩く",
+      "reading": "あるく",
+      "assignments": [
+        {
+          "kanjiId": "kanji-6B69",
+          "characterIndex": 0,
+          "dictionaryReading": "ある.く",
+          "surfaceReading": "ある",
+          "kind": "exact-dictionary-reading",
+          "method": "editorial-single-kanji-source-reading-and-okurigana-check",
+          "reviewStatus": "editorial-self-review-independent-pending"
+        }
+      ],
+      "noteVi": "Đối chiếu cách đọc của một Kanji và okurigana nguyên văn với KANJIDIC2/JMdict; tự rà soát, chưa thẩm định độc lập."
+    },
+    {
+      "spelling": "飲む",
+      "reading": "のむ",
+      "assignments": [
+        {
+          "kanjiId": "kanji-98F2",
+          "characterIndex": 0,
+          "dictionaryReading": "の.む",
+          "surfaceReading": "の",
+          "kind": "exact-dictionary-reading",
+          "method": "editorial-single-kanji-source-reading-and-okurigana-check",
+          "reviewStatus": "editorial-self-review-independent-pending"
+        }
+      ],
+      "noteVi": "Đối chiếu cách đọc của một Kanji và okurigana nguyên văn với KANJIDIC2/JMdict; tự rà soát, chưa thẩm định độc lập."
+    },
+    {
+      "spelling": "痩せる",
+      "reading": "やせる",
+      "assignments": [
+        {
+          "kanjiId": "kanji-75E9",
+          "characterIndex": 0,
+          "dictionaryReading": "や.せる",
+          "surfaceReading": "や",
+          "kind": "exact-dictionary-reading",
+          "method": "editorial-single-kanji-source-reading-and-okurigana-check",
+          "reviewStatus": "editorial-self-review-independent-pending"
+        }
+      ],
+      "noteVi": "Đối chiếu cách đọc của một Kanji và okurigana nguyên văn với KANJIDIC2/JMdict; tự rà soát, chưa thẩm định độc lập."
+    },
+    {
+      "spelling": "走る",
+      "reading": "はしる",
+      "assignments": [
+        {
+          "kanjiId": "kanji-8D70",
+          "characterIndex": 0,
+          "dictionaryReading": "はし.る",
+          "surfaceReading": "はし",
+          "kind": "exact-dictionary-reading",
+          "method": "editorial-single-kanji-source-reading-and-okurigana-check",
+          "reviewStatus": "editorial-self-review-independent-pending"
+        }
+      ],
+      "noteVi": "Đối chiếu cách đọc của một Kanji và okurigana nguyên văn với KANJIDIC2/JMdict; tự rà soát, chưa thẩm định độc lập."
+    },
+    {
+      "spelling": "開ける",
+      "reading": "あける",
+      "assignments": [
+        {
+          "kanjiId": "kanji-958B",
+          "characterIndex": 0,
+          "dictionaryReading": "あ.ける",
+          "surfaceReading": "あ",
+          "kind": "exact-dictionary-reading",
+          "method": "editorial-single-kanji-source-reading-and-okurigana-check",
+          "reviewStatus": "editorial-self-review-independent-pending"
+        }
+      ],
+      "noteVi": "Đối chiếu cách đọc của một Kanji và okurigana nguyên văn với KANJIDIC2/JMdict; tự rà soát, chưa thẩm định độc lập."
+    },
+    {
+      "spelling": "着る",
+      "reading": "きる",
+      "assignments": [
+        {
+          "kanjiId": "kanji-7740",
+          "characterIndex": 0,
+          "dictionaryReading": "き.る",
+          "surfaceReading": "き",
+          "kind": "exact-dictionary-reading",
+          "method": "editorial-single-kanji-source-reading-and-okurigana-check",
+          "reviewStatus": "editorial-self-review-independent-pending"
+        }
+      ],
+      "noteVi": "Đối chiếu cách đọc của một Kanji và okurigana nguyên văn với KANJIDIC2/JMdict; tự rà soát, chưa thẩm định độc lập."
     }
   ]
 }

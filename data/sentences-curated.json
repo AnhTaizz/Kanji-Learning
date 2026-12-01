@@ -3183,6 +3183,877 @@
         }
       ],
       "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:completion:5341",
+      "text": "十は九の次の数です。",
+      "meaningVi": "Mười là số liền sau chín.",
+      "words": [
+        {
+          "spelling": "十",
+          "reading": "じゅう",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:4e8c",
+      "text": "二と三を足すと五です。",
+      "meaningVi": "Hai cộng ba bằng năm.",
+      "words": [
+        {
+          "spelling": "二",
+          "reading": "に",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:4e2d",
+      "text": "箱の中を見てください。",
+      "meaningVi": "Hãy nhìn vào bên trong hộp.",
+      "words": [
+        {
+          "spelling": "中",
+          "reading": "なか",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:9577",
+      "text": "これは長い道です。",
+      "meaningVi": "Đây là một con đường dài.",
+      "words": [
+        {
+          "spelling": "長い",
+          "reading": "ながい",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:51fa",
+      "text": "私は朝八時に家を出る。",
+      "meaningVi": "Tôi ra khỏi nhà lúc tám giờ sáng.",
+      "words": [
+        {
+          "spelling": "出る",
+          "reading": "でる",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:5206",
+      "text": "パンを半分に切ります。",
+      "meaningVi": "Tôi cắt bánh mì làm đôi.",
+      "words": [
+        {
+          "spelling": "半分",
+          "reading": "はんぶん",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:4e94",
+      "text": "五は四の次の数です。",
+      "meaningVi": "Năm là số liền sau bốn.",
+      "words": [
+        {
+          "spelling": "五",
+          "reading": "ご",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:6771",
+      "text": "太陽は東から昇ります。",
+      "meaningVi": "Mặt trời mọc từ phía đông.",
+      "words": [
+        {
+          "spelling": "東",
+          "reading": "ひがし",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:56db",
+      "text": "四と一を足すと五です。",
+      "meaningVi": "Bốn cộng một bằng năm.",
+      "words": [
+        {
+          "spelling": "四",
+          "reading": "し",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:4e5d",
+      "text": "九は十より一つ小さい数です。",
+      "meaningVi": "Chín là số nhỏ hơn mười một đơn vị.",
+      "words": [
+        {
+          "spelling": "九",
+          "reading": "きゅう",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:5165",
+      "text": "次の角で右の道に入る。",
+      "meaningVi": "Ở góc tiếp theo, đi vào con đường bên phải.",
+      "words": [
+        {
+          "spelling": "入る",
+          "reading": "はいる",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:5186",
+      "text": "これは百円です。",
+      "meaningVi": "Cái này giá một trăm yên.",
+      "words": [
+        {
+          "spelling": "円",
+          "reading": "えん",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:5916",
+      "text": "外は雨です。",
+      "meaningVi": "Bên ngoài trời đang mưa.",
+      "words": [
+        {
+          "spelling": "外",
+          "reading": "そと",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:516b",
+      "text": "八は七の次の数です。",
+      "meaningVi": "Tám là số liền sau bảy.",
+      "words": [
+        {
+          "spelling": "八",
+          "reading": "はち",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:516d",
+      "text": "六は三の二倍です。",
+      "meaningVi": "Sáu gấp hai lần ba.",
+      "words": [
+        {
+          "spelling": "六",
+          "reading": "ろく",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:4e0b",
+      "text": "机の下に猫がいます。",
+      "meaningVi": "Có một con mèo dưới bàn.",
+      "words": [
+        {
+          "spelling": "下",
+          "reading": "した",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:4e03",
+      "text": "七と一を足すと八です。",
+      "meaningVi": "Bảy cộng một bằng tám.",
+      "words": [
+        {
+          "spelling": "七",
+          "reading": "しち",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:5317",
+      "text": "この地図では上が北です。",
+      "meaningVi": "Trên bản đồ này, phía trên là hướng bắc.",
+      "words": [
+        {
+          "spelling": "北",
+          "reading": "きた",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:767e",
+      "text": "百は十の十倍です。",
+      "meaningVi": "Một trăm gấp mười lần mười.",
+      "words": [
+        {
+          "spelling": "百",
+          "reading": "ひゃく",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:5343",
+      "text": "千は百の十倍です。",
+      "meaningVi": "Một nghìn gấp mười lần một trăm.",
+      "words": [
+        {
+          "spelling": "千",
+          "reading": "せん",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:534a",
+      "text": "半という字には、二分の一という意味があります。",
+      "meaningVi": "Chữ 半 có nghĩa là một phần hai.",
+      "words": [
+        {
+          "spelling": "半",
+          "reading": "はん",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:897f",
+      "text": "窓は西を向いています。",
+      "meaningVi": "Cửa sổ hướng về phía tây.",
+      "words": [
+        {
+          "spelling": "西",
+          "reading": "にし",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:5357",
+      "text": "駅の南に公園があります。",
+      "meaningVi": "Có một công viên phía nam nhà ga.",
+      "words": [
+        {
+          "spelling": "南",
+          "reading": "みなみ",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:4e07",
+      "text": "万は千の十倍です。",
+      "meaningVi": "Mười nghìn gấp mười lần một nghìn.",
+      "words": [
+        {
+          "spelling": "万",
+          "reading": "まん",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:53f3",
+      "text": "右を見てください。",
+      "meaningVi": "Hãy nhìn sang phải.",
+      "words": [
+        {
+          "spelling": "右",
+          "reading": "みぎ",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:5de6",
+      "text": "左に曲がってください。",
+      "meaningVi": "Hãy rẽ trái.",
+      "words": [
+        {
+          "spelling": "左",
+          "reading": "ひだり",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:8cbc",
+      "text": "この写真をノートに貼る。",
+      "meaningVi": "Tôi dán tấm ảnh này vào vở.",
+      "words": [
+        {
+          "spelling": "貼る",
+          "reading": "はる",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:767a",
+      "text": "子どもたちは活発に遊んでいます。",
+      "meaningVi": "Bọn trẻ đang chơi rất sôi nổi.",
+      "words": [
+        {
+          "spelling": "活発",
+          "reading": "かっぱつ",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:7acb",
+      "text": "姉は国立大学で学んでいます。",
+      "meaningVi": "Chị tôi đang học tại một đại học quốc lập.",
+      "words": [
+        {
+          "spelling": "国立",
+          "reading": "こくりつ",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:958b",
+      "text": "窓を開けると、涼しい風が入ってきます。",
+      "meaningVi": "Khi mở cửa sổ, gió mát lùa vào.",
+      "words": [
+        {
+          "spelling": "開ける",
+          "reading": "あける",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:4eac",
+      "text": "明日の午後に帰京します。",
+      "meaningVi": "Chiều mai tôi sẽ trở về Tokyo.",
+      "words": [
+        {
+          "spelling": "帰京",
+          "reading": "ききょう",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:7530",
+      "text": "田には水が入っています。",
+      "meaningVi": "Trong ruộng lúa có nước.",
+      "words": [
+        {
+          "spelling": "田",
+          "reading": "た",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:4f5c",
+      "text": "私は夕食を作る。",
+      "meaningVi": "Tôi nấu bữa tối.",
+      "words": [
+        {
+          "spelling": "作る",
+          "reading": "つくる",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:5ea6",
+      "text": "今度は電車で行きます。",
+      "meaningVi": "Lần này tôi sẽ đi bằng tàu điện.",
+      "words": [
+        {
+          "spelling": "今度",
+          "reading": "こんど",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:6301",
+      "text": "部屋を清潔に維持することが大切です。",
+      "meaningVi": "Giữ phòng sạch sẽ là điều quan trọng.",
+      "words": [
+        {
+          "spelling": "維持",
+          "reading": "いじ",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:601d",
+      "text": "この本は思考の整理に役立ちます。",
+      "meaningVi": "Cuốn sách này giúp sắp xếp suy nghĩ.",
+      "words": [
+        {
+          "spelling": "思考",
+          "reading": "しこう",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:591a",
+      "text": "この公園は木が多い。",
+      "meaningVi": "Công viên này có nhiều cây.",
+      "words": [
+        {
+          "spelling": "多い",
+          "reading": "おおい",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:5fc3",
+      "text": "その言葉が心に残っています。",
+      "meaningVi": "Những lời ấy vẫn đọng lại trong lòng tôi.",
+      "words": [
+        {
+          "spelling": "心",
+          "reading": "こころ",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:5143",
+      "text": "弟は朝から元気です。",
+      "meaningVi": "Em trai tôi tràn đầy sức sống từ sáng.",
+      "words": [
+        {
+          "spelling": "元気",
+          "reading": "げんき",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:8fd1",
+      "text": "駅はここから近い。",
+      "meaningVi": "Nhà ga ở gần đây.",
+      "words": [
+        {
+          "spelling": "近い",
+          "reading": "ちかい",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:8003",
+      "text": "あなたの考えを聞かせてください。",
+      "meaningVi": "Hãy cho tôi nghe ý kiến của bạn.",
+      "words": [
+        {
+          "spelling": "考え",
+          "reading": "かんがえ",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:58f2",
+      "text": "祖父は小さな店で商売をしています。",
+      "meaningVi": "Ông tôi kinh doanh ở một cửa hàng nhỏ.",
+      "words": [
+        {
+          "spelling": "商売",
+          "reading": "しょうばい",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:77e5",
+      "text": "私は新聞でその事実を知る。",
+      "meaningVi": "Tôi biết sự việc đó qua báo.",
+      "words": [
+        {
+          "spelling": "知る",
+          "reading": "しる",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:96c6",
+      "text": "午後から学校で集会があります。",
+      "meaningVi": "Chiều nay có buổi họp tại trường.",
+      "words": [
+        {
+          "spelling": "集会",
+          "reading": "しゅうかい",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:4f7f",
+      "text": "私は料理にこの鍋を使う。",
+      "meaningVi": "Tôi dùng chiếc nồi này để nấu ăn.",
+      "words": [
+        {
+          "spelling": "使う",
+          "reading": "つかう",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:6b7b",
+      "text": "生き物はいつか死ぬ。",
+      "meaningVi": "Sinh vật rồi sẽ có lúc chết.",
+      "words": [
+        {
+          "spelling": "死ぬ",
+          "reading": "しぬ",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:59cb",
+      "text": "授業の開始は九時です。",
+      "meaningVi": "Giờ bắt đầu tiết học là chín giờ.",
+      "words": [
+        {
+          "spelling": "開始",
+          "reading": "かいし",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:904b",
+      "text": "この図書館の運営には多くの人が関わっています。",
+      "meaningVi": "Nhiều người tham gia điều hành thư viện này.",
+      "words": [
+        {
+          "spelling": "運営",
+          "reading": "うんえい",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:7d42",
+      "text": "映画の終わりまで見ました。",
+      "meaningVi": "Tôi đã xem đến cuối bộ phim.",
+      "words": [
+        {
+          "spelling": "終わり",
+          "reading": "おわり",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:53f0",
+      "text": "母は台所で料理をしています。",
+      "meaningVi": "Mẹ tôi đang nấu ăn trong bếp.",
+      "words": [
+        {
+          "spelling": "台所",
+          "reading": "だいどころ",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:5c11",
+      "text": "この町では人口の減少が続いています。",
+      "meaningVi": "Dân số thị trấn này tiếp tục giảm.",
+      "words": [
+        {
+          "spelling": "減少",
+          "reading": "げんしょう",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:5efa",
+      "text": "新しい橋の建設が始まりました。",
+      "meaningVi": "Việc xây cây cầu mới đã bắt đầu.",
+      "words": [
+        {
+          "spelling": "建設",
+          "reading": "けんせつ",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:6025",
+      "text": "時間がないので、駅へ急ぐ。",
+      "meaningVi": "Vì không còn thời gian, tôi vội đến ga.",
+      "words": [
+        {
+          "spelling": "急ぐ",
+          "reading": "いそぐ",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:6b62",
+      "text": "このバスは次の駅で止まる。",
+      "meaningVi": "Xe buýt này dừng ở ga tiếp theo.",
+      "words": [
+        {
+          "spelling": "止まる",
+          "reading": "とまる",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:9001",
+      "text": "友達に手紙を送る。",
+      "meaningVi": "Tôi gửi thư cho bạn.",
+      "words": [
+        {
+          "spelling": "送る",
+          "reading": "おくる",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:7740",
+      "text": "寒い日はこの上着を着る。",
+      "meaningVi": "Vào ngày lạnh, tôi mặc chiếc áo khoác này.",
+      "words": [
+        {
+          "spelling": "着る",
+          "reading": "きる",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:5f85",
+      "text": "新しい本に期待しています。",
+      "meaningVi": "Tôi đang mong đợi cuốn sách mới.",
+      "words": [
+        {
+          "spelling": "期待",
+          "reading": "きたい",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:5e30",
+      "text": "帰りにパンを買いました。",
+      "meaningVi": "Trên đường về, tôi mua bánh mì.",
+      "words": [
+        {
+          "spelling": "帰り",
+          "reading": "かえり",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:6b69",
+      "text": "私は毎朝この道を歩く。",
+      "meaningVi": "Mỗi sáng tôi đi bộ trên con đường này.",
+      "words": [
+        {
+          "spelling": "歩く",
+          "reading": "あるく",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:5c4b",
+      "text": "雨が屋根に当たっています。",
+      "meaningVi": "Mưa đang rơi lên mái nhà.",
+      "words": [
+        {
+          "spelling": "屋根",
+          "reading": "やね",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:8d70",
+      "text": "犬が公園を走る。",
+      "meaningVi": "Con chó chạy trong công viên.",
+      "words": [
+        {
+          "spelling": "走る",
+          "reading": "はしる",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:7fd2",
+      "text": "授業の後で演習問題を解きます。",
+      "meaningVi": "Sau giờ học, tôi giải bài luyện tập.",
+      "words": [
+        {
+          "spelling": "演習",
+          "reading": "えんしゅう",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:6d0b",
+      "text": "この本で海洋の生き物を学びます。",
+      "meaningVi": "Tôi học về sinh vật đại dương qua cuốn sách này.",
+      "words": [
+        {
+          "spelling": "海洋",
+          "reading": "かいよう",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:98f2",
+      "text": "朝は水を飲む。",
+      "meaningVi": "Buổi sáng tôi uống nước.",
+      "words": [
+        {
+          "spelling": "飲む",
+          "reading": "のむ",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:574a",
+      "text": "赤ん坊が静かに眠っています。",
+      "meaningVi": "Em bé đang ngủ yên.",
+      "words": [
+        {
+          "spelling": "赤ん坊",
+          "reading": "あかんぼう",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:51c4",
+      "text": "外では凄い音がしています。",
+      "meaningVi": "Bên ngoài đang có tiếng động ghê gớm.",
+      "words": [
+        {
+          "spelling": "凄い",
+          "reading": "すごい",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:75e9",
+      "text": "辞書で「痩せる」という動詞を調べました。",
+      "meaningVi": "Tôi đã tra động từ “gầy đi” trong từ điển.",
+      "words": [
+        {
+          "spelling": "痩せる",
+          "reading": "やせる",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
     }
   ]
 }
