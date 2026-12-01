@@ -23,7 +23,7 @@
 </div>
 </div>
 <div class="search">
-<span class="glass">⌕</span>
+<span class="glass" aria-hidden="true">⌕</span>
 <input id="searchInput" aria-label="Tìm Kanji, Hán Việt hoặc nghĩa tiếng Việt" type="search" placeholder="Tìm Kanji / Hán Việt / nghĩa / cách đọc..." autocomplete="off">
 <button id="handwritingBtn" aria-label="Viết tay để tìm Kanji" title="Viết tay để tìm Kanji">✎</button>
 <button id="clearSearch" aria-label="Xóa tìm kiếm">×</button>
@@ -58,7 +58,7 @@
 <div class="app-body">
 <aside id="librarySidebar" class="library-sidebar" aria-label="Bộ lọc thư viện">
 <h2>Thư viện Kanji</h2>
-<nav class="levelbar" id="levelbar">
+<nav class="levelbar" id="levelbar" aria-label="Cấp JLPT">
 <button class="level-btn all" data-level="ALL" aria-pressed="false">Tất cả cấp <small>2,383</small>
 </button>
 <button class="level-btn" data-level="N5" aria-pressed="true">N5 <small>84</small>
@@ -140,8 +140,8 @@
 </select>
 </div>
 </aside>
-<div class="workarea" id="workarea">{{EXPLORER}}<button class="btn explorer-return hidden" id="explorerReturn">← Trở lại tra cứu cấu tạo</button>
-<main class="workspace" id="workspace">
+<div class="workarea" id="workarea" role="main" aria-label="Không gian học">{{EXPLORER}}<button class="btn explorer-return hidden" id="explorerReturn">← Trở lại tra cứu cấu tạo</button>
+<section class="workspace" id="workspace" aria-label="Thư viện và chi tiết">
 
 <aside class="panel library-panel">
 <div id="graphPanel" class="graph-panel hidden">
@@ -186,7 +186,7 @@
 <input id="graphUseLevels" type="checkbox" checked=""> Thu hẹp theo cấp thư viện</label>
 <button class="btn" id="graphStandalone">Xem dạng độc lập</button>
 </div>
-<div class="graph-body">
+<div class="graph-body" id="graphBody">
 <section class="graph-vector-panel" aria-label="Nét chữ theo nguồn">
 <div id="graphVector">
 </div>
@@ -261,7 +261,7 @@
 <button class="nav-btn" id="nextBtn" title="Chữ tiếp theo" aria-label="Chữ tiếp theo">›</button>
 </div>
 </section>
-</main>{{HANDWRITING}}{{COMPARISON}}<section id="practicePanel" class="panel practice-panel" hidden="">
+</section>{{HANDWRITING}}{{COMPARISON}}<section id="practicePanel" class="panel practice-panel" hidden="">
 <span class="eyebrow">ÔN TẬP THEO BỘ LỌC</span>
 <h2>Mỗi ngày, nhớ thêm một chữ.</h2>
 <p>Flashcard dùng các chữ trong bộ lọc thư viện hiện tại. Tự nhớ nghĩa và cách đọc, rồi đánh dấu mức độ nhớ.</p>
