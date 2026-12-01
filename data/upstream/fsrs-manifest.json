@@ -1,0 +1,35 @@
+{
+  "package": "ts-fsrs",
+  "version": "5.2.3",
+  "algorithm": "FSRS-6",
+  "license": "MIT",
+  "source": "https://github.com/open-spaced-repetition/ts-fsrs/tree/v5.2.3",
+  "commit": "0d72a487efbd1ee57bae9a6265cf413b20ae4338",
+  "archiveUrl": "https://registry.npmjs.org/ts-fsrs/-/ts-fsrs-5.2.3.tgz",
+  "archiveSha256": "6238f310a7b6a3cfab21943ff5da200c24b105b2d5c0ac56bd150da46b79ad2c",
+  "archiveIntegrity": "sha512-R3IjceC9WfnvUin6Nx+DwqEzh3Qil6Gg2yEHqvocUcC7Nbi+xDrFg/1fKaYBT0tJedDnDAguXMSX0hijhi859w==",
+  "files": {
+    "scripts/vendor/ts-fsrs-5.2.3.js": {
+      "member": "package/dist/index.umd.js",
+      "sha256": "86d829291cfcca322068f86673697ada4c14b801a5e415e88092e3c8b63c2e9c",
+      "bytes": 73405
+    },
+    "docs/licenses/ts-fsrs-MIT.txt": {
+      "member": "package/LICENSE",
+      "sha256": "73c7bdd15a4242419aba5c7fafb63a1bc790ed3a57947451fe2331c2bc966796",
+      "bytes": 1079
+    },
+    "scripts/vendor/ts-fsrs-LICENSE.txt": {
+      "member": "package/LICENSE",
+      "sha256": "73c7bdd15a4242419aba5c7fafb63a1bc790ed3a57947451fe2331c2bc966796",
+      "bytes": 1079
+    }
+  },
+  "transformation": "UMD distribution copied byte-for-byte; no runtime network or dependencies. Pin v5.2.3 standalone synchronous API; v6 API migration intentionally outside first integration. Embedded copy normalizes whitespace-only lines; vendor files and official tests remain byte-exact.",
+  "referenceTests": {
+    "path": "data/upstream/ts-fsrs-reference.test.ts",
+    "source": "https://raw.githubusercontent.com/open-spaced-repetition/ts-fsrs/v5.2.3/__tests__/FSRS-6.test.ts",
+    "sha256": "f4a2fc7c391c1631d94a19b133efc14f8d9745fa3589a6155d769ae66964d8e3",
+    "transformation": "Official source test copied unchanged. Local plain Node tests extract the same numeric vectors; no Jest/TypeScript runtime dependency."
+  }
+}

@@ -8,7 +8,7 @@ const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const norm=v=>String(v??'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d');
 const readHtml=a=>a?.length?a.map(esc).join('、'):'Không được liệt kê trong nguồn';
 let allKanji=[],selected=null,activeLevel='N5',statusFilter='all',searchQuery='',sortMode='freq';
-let progress=Object.create(null),savedEnvelope={},theme='light',storageOK=true,persistenceBlocked=false,originalStoredValue=null;
+let progress=Object.create(null),savedEnvelope={},theme='light',storageOK=true,persistenceBlocked=false,originalStoredValue=null,lastStoredProgress=null;
 let flashDeck=[],flashIndex=0,flashRevealed=false,flashReturnFocus=null;
 let dataset=null;
 let classificationIndex=null,dimensionMode='jlpt',levelScope=['N5'];
@@ -41,10 +41,12 @@ function parseProgress(obj){
  }
  if(obj.progress===undefined&&obj.known===undefined)throw Error('File không chứa tiến độ.');
  validatePersonalConfusions(obj.personalConfusions);
+ if(obj.practice!==undefined)KanjiPracticeStore.validate(obj.practice);
  return entries;
 }
 function loadProgress(){
  originalStoredValue=getStore(STORE);
+ lastStoredProgress=originalStoredValue;
  if(originalStoredValue){try{savedEnvelope=JSON.parse(originalStoredValue);progress=parseProgress(savedEnvelope)}catch{persistenceBlocked=true}}
  if(!persistenceBlocked){
   try{
@@ -56,8 +58,19 @@ function loadProgress(){
  applyTheme();storageMessage();
 }
 function saveProgress(){
- if(!persistenceBlocked)setStore(STORE,JSON.stringify({...savedEnvelope,version:1,updatedAt:new Date().toISOString(),progress}));
+ if(!persistenceBlocked){
+  if(getStore(STORE)!==lastStoredProgress){persistenceBlocked=true;originalStoredValue=getStore(STORE);toast('Tiến độ đã đổi ở cửa sổ khác. Hãy xuất bản trong tab này rồi tải lại để đối chiếu.');}
+  else{const raw=JSON.stringify({...savedEnvelope,version:1,updatedAt:new Date().toISOString(),progress});if(setStore(STORE,raw)){lastStoredProgress=raw;storageOK=true;}}
+ }
  storageMessage();updateProgress();
+}
+function savePractice(value){
+ KanjiPracticeStore.validate(value);
+ if(persistenceBlocked)throw Error('Tiến độ đang ở chế độ khôi phục; hãy xuất bản sao và nhập dữ liệu hợp lệ trước.');
+ if(getStore(STORE)!==lastStoredProgress)throw Error('Tiến độ đã đổi ở tab khác; xuất bản trong tab này rồi tải lại.');
+ const next={...savedEnvelope,version:1,progress,practice:value,updatedAt:new Date().toISOString()},raw=JSON.stringify(next);
+ if(!setStore(STORE,raw)){storageMessage();throw Error('Không lưu được dữ liệu (quyền lưu hoặc quota). Lượt ôn chưa được ghi; hãy xuất backup.');}
+ savedEnvelope=next;lastStoredProgress=raw;storageOK=true;storageMessage();
 }
 function record(ch){return Object.hasOwn(progress,ch)?progress[ch]:{status:'new',note:''}}
 function statusOf(ch){return STATUSES.includes(record(ch).status)?record(ch).status:'new'}
@@ -179,11 +192,16 @@ function exportProgress(){
 async function importProgress(file){
  try{
   const obj=JSON.parse(await file.text()),incoming=parseProgress(obj);
-  if(persistenceBlocked){if(!setStore(STORE+':recovery:'+Date.now(),originalStoredValue))throw Error('Không thể sao lưu dữ liệu gốc.');persistenceBlocked=false}
   const merged=Object.assign(Object.create(null),progress);
   for(const [ch,value] of Object.entries(incoming))merged[ch]={...record(ch),...value};
-  const pairs=mergePersonalConfusions(getPersonalConfusions(),validatePersonalConfusions(obj.personalConfusions));
-  savedEnvelope={...savedEnvelope,...(pairs.length||obj.personalConfusions!==undefined?{personalConfusions:pairs}:{})};progress=merged;saveProgress();refresh();toast('Đã nhập tiến độ; giữ lại ghi chú và các mục khác.');
+  const base=persistenceBlocked?{}:savedEnvelope,pairs=mergePersonalConfusions(validatePersonalConfusions(base.personalConfusions),validatePersonalConfusions(obj.personalConfusions));
+  const practice=(base.practice!==undefined||obj.practice!==undefined)?KanjiPracticeStore.merge(base.practice,obj.practice):undefined;
+  const next={...base,...obj,version:1,...(practice!==undefined?{practice}:{}),...(pairs.length||obj.personalConfusions!==undefined?{personalConfusions:pairs}:{}),progress:merged,updatedAt:new Date().toISOString()};
+  parseProgress(next);if(practice&&new TextEncoder().encode(JSON.stringify(practice)).length>KanjiPracticeStore.MAX_BYTES)throw Error('SRS vượt ngưỡng 3 MiB; chưa nhập.');
+  if(persistenceBlocked&&originalStoredValue!==null&&!setStore(STORE+':recovery:'+Date.now(),originalStoredValue))throw Error('Không thể sao lưu dữ liệu gốc.');
+  if(!persistenceBlocked&&getStore(STORE)!==lastStoredProgress)throw Error('Tab khác đã đổi tiến độ; hãy tải lại sau khi xuất backup.');
+  const raw=JSON.stringify(next);if(!setStore(STORE,raw))throw Error('Không lưu được file nhập; dữ liệu trước vẫn được giữ.');
+  savedEnvelope=next;progress=merged;lastStoredProgress=raw;storageOK=true;persistenceBlocked=false;storageMessage();refresh();window.KanjiPracticeUI?.refresh();toast('Đã nhập tiến độ; giữ ghi chú, dữ liệu khác và lịch sử ôn không trùng.');
  }catch(error){toast('Không nhập được: '+error.message)}
 }
 function closeFlash(){const wasOpen=$('flashModal').classList.contains('open');$('flashModal').classList.remove('open');document.querySelector('.app').inert=false;if(wasOpen)flashReturnFocus?.focus()}

@@ -4,3 +4,7 @@
 /tests/fixtures/kanjivg/*.svg -text
 /data/upstream/bridge-jmdict.xml -text
 /Kanji_N5-N1_Workspace.html text eol=lf
+/scripts/vendor/* -text
+/docs/licenses/ts-fsrs-MIT.txt -text
+/data/upstream/ts-fsrs-reference.test.ts -text
+*.tgz binary
