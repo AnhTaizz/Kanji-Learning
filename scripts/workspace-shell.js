@@ -1,12 +1,12 @@
 'use strict';
 // Coordinates existing engines. Knowledge, progress, tab state and layout use separate stores.
 window.KanjiWorkspace=(()=>{
- const modes=['library','graph','explorer','handwriting','compare','focus','practice'];
+ const modes=['library','graph','explorer','handwriting','compare','focus','practice','reading'];
  const layoutKey='kanji-workspace-layout-v1',defaults={collapsed:false,listWidth:42,graphWidth:60,expanded:false};
  let layout={...defaults},layoutOriginal=null,mode='library',previous='library',switching=false,libraryId=selected?.id;
  let detailTab='overview',focusHidden=false,mobileDetail=false,composing=false;
  const views=new Map(),trail=[],metrics={switches:[]};
- const scrollIds=['charList','detailScroll','librarySidebar','explorerPanel','componentLibrary','explorerResults','comparisonDialog','handwritingDialog','graphBody','graphDna'];
+ const scrollIds=['charList','detailScroll','librarySidebar','explorerPanel','componentLibrary','explorerResults','comparisonDialog','handwritingDialog','graphBody','graphDna','readingPanel'];
  const validTab=value=>['overview','structure','related','mnemonic','bridge','notes','sources'].includes(value);
  const storedLayout=getStore(layoutKey);
  try{const saved=JSON.parse(storedLayout||'null');if(saved&&typeof saved==='object'&&!Array.isArray(saved)){
@@ -48,6 +48,7 @@ window.KanjiWorkspace=(()=>{
   const component=mode==='graph'&&KanjiGraphUI.isComponent(),node=component?KanjiLearning.graph.resolve(KanjiGraphUI.center)?.node:null;
   $('selectionLabel').textContent=component?`${node?.character||'Nhóm nét'} · ngữ cảnh nguồn`:selected?`${selected.character} · ${STATUS_LABELS[statusOf(selected.character)]}`:'Inspector · ngữ cảnh nguồn';
   document.querySelector('.detail-panel').classList.toggle('component-selection',component);
+  window.KanjiLexiconUI?.mount(selected?.id,detailTab,mode);
  }
  function tab(value){if(!validTab(value))return;detailTab=value;detail();$('detailScroll').scrollTop=0}
  function go(next,{fromEngine=false,back=false,focus=true}={}){
@@ -62,6 +63,7 @@ window.KanjiWorkspace=(()=>{
    $('graphPanel').classList.toggle('hidden',mode!=='graph');
    $('explorerPanel').classList.toggle('hidden',mode!=='explorer');
    $('comparisonDialog').hidden=mode!=='compare';$('handwritingDialog').hidden=mode!=='handwriting';$('practicePanel').hidden=mode!=='practice';
+   $('readingPanel').hidden=mode!=='reading';
    for(const b of document.querySelectorAll('[data-workspace]'))b.setAttribute('aria-pressed',String(b.dataset.workspace===mode));
    $('graphToggle').setAttribute('aria-pressed',String(mode==='graph'));$('explorerToggle').setAttribute('aria-pressed',String(mode==='explorer'));
    if(mode==='library'||mode==='focus'){
@@ -72,11 +74,12 @@ window.KanjiWorkspace=(()=>{
     if(mode==='explorer')KanjiExplorerUI.open();
     if(mode==='compare')KanjiLearningUI.resume();
     if(mode==='handwriting')KanjiHandwritingUI.open($('handwritingMode').value,{preserveResult:true});
+    if(mode==='reading')window.KanjiLexiconUI?.resume();
    }
    if(mode==='practice')$('practiceScope').textContent=`${currentList().length.toLocaleString('vi')} chữ trong bộ lọc · ${searchQuery?'Tìm: '+searchQuery:'Không có truy vấn văn bản'}`;
    detail();applyLayout();restore(mode,{focus});
    if(focus&&!views.has(mode)){
-    const target={library:'charList',graph:'graphHome',explorer:'componentQuery',handwriting:'handwritingCanvas',compare:'comparisonSearch',focus:'focusReveal',practice:'flashBtn'}[mode];$(target)?.focus({preventScroll:true});
+    const target={library:'charList',graph:'graphHome',explorer:'componentQuery',handwriting:'handwritingCanvas',compare:'comparisonSearch',focus:'focusReveal',practice:'flashBtn',reading:'readingSentenceSelect'}[mode];$(target)?.focus({preventScroll:true});
    }
    metrics.switches.push({from:previous,to:mode,ms:performance.now()-started});
   }finally{switching=false}
@@ -128,7 +131,7 @@ window.KanjiWorkspace=(()=>{
   if(e.key==='?'){e.preventDefault();help();return}
   if(e.key==='Escape'&&mode!=='library'){e.preventDefault();back();return}
   if(e.target.closest('button,a,summary,[role=button],[role=separator]'))return;
-  const quick={f:'focus',c:'compare'};
+  const quick={f:'focus',c:'compare',r:'reading'};
   if(/^[1-7]$/.test(e.key)){e.preventDefault();go(modes[Number(e.key)-1]);return}
   if(quick[e.key.toLowerCase()]){e.preventDefault();go(quick[e.key.toLowerCase()]);return}
   if(['library','focus'].includes(mode)&&['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();move(e.key==='ArrowLeft'?-1:1)}

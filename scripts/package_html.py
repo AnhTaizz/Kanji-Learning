@@ -7,9 +7,9 @@ from recognition_data import write as write_recognition
 
 ROOT = Path(__file__).resolve().parents[1]
 RUNTIME_FILES = ['bundle-codec.js','graph-engine.js','classification.js','explorer-engine.js',
-                 'recognition-engine.js','learning-engine.js','workspace.js','personal-learning.js',
+                 'recognition-engine.js','learning-engine.js','lexical-engine.js','workspace.js','personal-learning.js',
                  'graph-ui.js','explorer-ui.js','recognition-source.js','handwriting-ui.js',
-                 'comparison-ui.js','workspace-shell.js']
+                 'comparison-ui.js','workspace-shell.js','lexical-ui.js']
 
 def runtime_source(root=ROOT):
     return '\n'.join((root/'scripts'/name).read_text(encoding='utf-8').rstrip() for name in RUNTIME_FILES)
@@ -23,7 +23,8 @@ def main():
     recognition=write_recognition(ROOT,bundle)
     def source(name):return (ROOT/'scripts'/name).read_text(encoding='utf-8').rstrip()
     slots={
-        'STYLES':'\n'.join(source(name) for name in ['base.css','explorer.css','handwriting.css','comparison.css','workspace-shell.css']),
+        'STYLES':'\n'.join(source(name) for name in ['base.css','explorer.css','handwriting.css','comparison.css','workspace-shell.css','lexical.css']),
+        'LEXICAL':source('lexical-panel.html'),
         'EXPLORER':source('explorer-panel.html'),
         'HANDWRITING':source('handwriting-panel.html'),
         'COMPARISON':source('comparison-panel.html'),
