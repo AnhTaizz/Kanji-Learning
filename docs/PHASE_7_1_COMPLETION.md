@@ -2,7 +2,7 @@
 
 Baseline Phase 9 `2d7d7c9e902f2f3950be2b8ec603d49bd2324472`; working tree ban đầu sạch. PR #1–#9 mở/chưa merge và đúng stacked chain khi audit. Nhánh `feat/phase-07.1-knowledge-completion`, nhắm vào Phase 9. Không sửa main, merge hoặc deploy Vercel.
 
-PR: cập nhật sau khi push.
+PR: [#10 — Phase 7.1](https://github.com/AnhTaizz/Kanji-Learning/pull/10), stacked vào Phase 9, chưa merge.
 
 ## Kết quả biên soạn
 
