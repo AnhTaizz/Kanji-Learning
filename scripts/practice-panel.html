@@ -5,7 +5,7 @@
   <div id="practiceStats" class="practice-stats"></div>
   <div class="practice-dashboard-grid">
    <section class="practice-box"><h3>Chọn phần muốn luyện</h3>
-    <fieldset id="practiceLevels"><legend>Cấp nguồn của Kanji</legend><label><input type="checkbox" value="N5" checked>N5</label><label><input type="checkbox" value="N4">N4</label><label><input type="checkbox" value="N3">N3</label><label><input type="checkbox" value="N2">N2</label><label><input type="checkbox" value="N1">N1</label></fieldset>
+    <fieldset id="practiceLevels"><legend>Cấp nguồn của Kanji</legend><label><input type="checkbox" value="N5" checked>N5</label><label><input type="checkbox" value="N4">N4</label><label><input type="checkbox" value="N3">N3</label><label><input type="checkbox" value="N2">N2</label><label><input type="checkbox" value="N1">N1</label></fieldset><p class="hint">Chọn cả 5 cấp để bỏ giới hạn cấp, gồm cả dạng từ không có chữ trong bộ 2.383 Kanji. Không tự gán cấp JLPT cho từ.</p>
     <div class="practice-filters"><label>Dạng bài<select id="practiceType"></select></label><label>Chủ đề<select id="practiceTopic"><option value="">Mọi chủ đề</option></select></label><label>Bộ thủ<select id="practiceRadical"><option value="">Mọi bộ thủ</option></select></label><label>Họ chứa thành phần<input id="practiceFamily" placeholder="Ví dụ 木" lang="ja"></label></div>
     <label class="practice-check"><input type="checkbox" id="practiceLibraryScope">Giao với bộ lọc và tìm kiếm thư viện hiện tại</label><p class="hint" id="practiceScope"></p>
     <div class="practice-actions"><button class="btn primary" id="practiceDue">Ôn thẻ đến hạn</button><button class="btn" id="practiceNew">Học thẻ mới</button><button class="btn" id="practiceResume" hidden>Tiếp tục phiên</button></div>
@@ -24,7 +24,7 @@
    <div id="practiceResponse"></div><div id="practiceBuilder" hidden></div><div id="practiceWriting" hidden></div>
    <div class="practice-actions"><button class="btn" id="practiceCheck">Kiểm tra câu trả lời</button><button class="btn primary" id="practiceReveal">Hiện đáp án · tự đánh giá</button></div>
    <div id="practiceAnswer" class="practice-answer" hidden></div><div id="practiceRatings" class="practice-ratings" hidden></div>
-   <div class="practice-actions practice-study-tools"><button class="btn" id="practiceGraph">Tra chi tiết / đồ thị</button><button class="btn" id="practiceCompare">Mở so sánh</button></div><p class="hint" id="practiceHintLabel">Tra cứu hoặc dùng gợi ý chuyển lượt này sang tự đánh giá có trợ giúp.</p>
+   <div class="practice-actions practice-study-tools"><button class="btn" id="practiceWord" hidden>Tra nguyên từ</button><button class="btn" id="practiceGraph">Tra chi tiết / đồ thị</button><button class="btn" id="practiceCompare">Mở so sánh</button></div><p class="hint" id="practiceHintLabel">Tra cứu hoặc dùng gợi ý chuyển lượt này sang tự đánh giá có trợ giúp.</p>
   </div>
   <div id="practiceResults" class="practice-box" hidden></div>
  </section>

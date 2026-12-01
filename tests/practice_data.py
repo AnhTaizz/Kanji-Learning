@@ -16,6 +16,7 @@ assert 'sha512-'+base64.b64encode(hashlib.sha512(raw).digest()).decode()==manife
 with tarfile.open(ROOT/'data/upstream/ts-fsrs-5.2.3.tgz','r:gz') as archive:
     for name,item in manifest['files'].items():
         data=(ROOT/name).read_bytes();assert data==archive.extractfile(item['member']).read();assert hashlib.sha256(data).hexdigest()==item['sha256']
+assert hashlib.sha256((ROOT/manifest['referenceTests']['path']).read_bytes()).hexdigest()==manifest['referenceTests']['sha256']
 receipt=json.loads((ROOT/'docs/evidence/phase8/kana-inventory-audit.json').read_text(encoding='utf8'))
 assert receipt['sourceVersion']==b['lexicon']['sourceVersion']
 for item in curated['kanaChoices']:

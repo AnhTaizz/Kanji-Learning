@@ -34,8 +34,9 @@
  function create(bundle,curated={meaningChoices:[],kanaChoices:[]}){
   const meaningChoices=new Map(curated.meaningChoices.map(x=>[x.target,x])),kanaChoices=new Map(curated.kanaChoices.map(x=>[x.spelling,x]));
   let cache=null;const metrics={initialized:false,indexMs:null};
-  function ready(){if(cache)return cache;const start=performance.now(),records=new Map(bundle.records.map(r=>[r.id,r])),glyphs=new Map(bundle.graph.glyphs.map(g=>[g.rootNodeId,g])),entries=new Map(),forms=new Map(),sentences=new Map(),groups=new Map(bundle.learning.confusionGroups.map(g=>[g.id,g])),cards=[],byId=new Map(),excluded={meaning:[],builder:[],writing:[],readingUnresolved:[]};
+  function ready(){if(cache)return cache;const start=performance.now(),records=new Map(bundle.records.map(r=>[r.id,r])),glyphs=new Map(bundle.graph.glyphs.map(g=>[g.rootNodeId,g])),entries=new Map(),forms=new Map(),sentences=new Map(),groups=new Map(bundle.learning.confusionGroups.map(g=>[g.id,g])),cards=[],byId=new Map(),excluded={meaning:[],builder:[],writing:[],freeRecall:[],readingUnresolved:[]};
    const nodeIndex=new Map([...bundle.records,...bundle.componentNodes].map(n=>[n.id,n]));
+   const hintKey=r=>JSON.stringify([norm(r.hanViet),(r.meaningNotes?.commonVi?.length?r.meaningNotes.commonVi:r.meaningVi).map(norm).sort()]),hintCounts=new Map();for(const r of records.values()){const key=hintKey(r);hintCounts.set(key,(hintCounts.get(key)||0)+1)}
    function add(type,targetId,kanjiIds,answers,context={},evidence=[]){
     answers=answers.filter(x=>typeof x==='string'&&x.trim());if(!type.startsWith('builder-'))answers=unique(answers);if(!answers.length)return;
     const choice=type==='kanji-meaning'?meaningChoices.get(context.character):type==='word-kana'?kanaChoices.get(context.spelling):null;if(choice)context={...context,choice};
@@ -47,15 +48,16 @@
    for(const r of records.values()){
     const common=r.meaningNotes?.commonVi?.length?r.meaningNotes.commonVi:r.meaningVi,ev=r.sources.filter(s=>s.sourceId==='kanjidic2'||s.sourceId==='knowledge-editorial').map(s=>({...s,version:bundle.sources[s.sourceId]?.version||null}));
     if(common.length)add('kanji-meaning',r.id,[r.id],common,{character:r.character,short:r.shortMeaningVi},ev);else excluded.meaning.push(r.id);
-    if(r.hanViet){add('kanji-hanviet',r.id,[r.id],unique([r.hanViet,...r.hanVietAlternatives]),{character:r.character},ev);const k=vi(r.hanViet);if(!byHV.has(k))byHV.set(k,[]);byHV.get(k).push(r)}
+    if(r.hanViet){add('kanji-hanviet',r.id,[r.id],unique([r.hanViet,...r.hanVietAlternatives]),{character:r.character},ev);const k=norm(r.hanViet);if(!byHV.has(k))byHV.set(k,[]);byHV.get(k).push(r)}
     const g=glyphs.get(r.id),p=partition(bundle,r,g,nodeIndex);
     if(p){for(const type of ['builder-copy',...(r.hanViet||common.length?['builder-recall']:[])])add(type,r.id,[r.id],p.parts.map(x=>x.nodeId),{partition:p,character:r.character,hanViet:r.hanViet,meaning:common},p.parts.map(x=>({sourceId:'kanjivg',version:bundle.sources.kanjivg.version,locator:x.locator,occurrenceId:x.occurrenceId,strokeIds:x.strokeIds})))}else excluded.builder.push(r.id);
     if(g?.strokes.length&&g.strokes.every((s,i)=>s.order===i+1&&s.d)){
      const source={glyphId:g.id,version:bundle.sources.kanjivg.version,strokeIds:g.strokes.map(s=>s.id),pathsFingerprint:fingerprint(JSON.stringify(g.strokes.map(s=>[s.id,s.d,s.transforms||[]])))};
-     for(const type of ['stroke-order','guided-trace',...(r.hanViet||common.length?['free-write']:[])])add(type,r.id,[r.id],[r.character],{character:r.character,hanViet:r.hanViet,meaning:common,glyphId:g.id},[source]);
-    }else excluded.writing.push(r.id);
+     const recall=common.length&&hintCounts.get(hintKey(r))===1;
+     for(const type of ['stroke-order','guided-trace',...(recall?['free-write']:[])])add(type,r.id,[r.id],[r.character],{character:r.character,hanViet:r.hanViet,meaning:common,glyphId:g.id},[source]);if(!recall)excluded.freeRecall.push(r.id);
+    }else{excluded.writing.push(r.id);excluded.freeRecall.push(r.id)}
    }
-   const allByHV=new Map();for(const r of records.values())for(const key of unique([r.hanViet,...r.hanVietAlternatives].filter(Boolean).map(vi))){if(!allByHV.has(key))allByHV.set(key,[]);allByHV.get(key).push(r)}
+   const allByHV=new Map();for(const r of records.values())for(const key of unique([r.hanViet,...r.hanVietAlternatives].filter(Boolean).map(norm))){if(!allByHV.has(key))allByHV.set(key,[]);allByHV.get(key).push(r)}
    for(const [key,primary] of byHV){const rows=allByHV.get(key);add('hanviet-kanji',fingerprint(key),rows.map(r=>r.id),rows.map(r=>r.character),{hanViet:primary[0].hanViet},rows.map(r=>({sourceId:'kanjidic2',locator:r.character})))}
    const spellings=new Map();
    for(const e of bundle.lexicon.entries){entries.set(e.id,e);for(const f of e.combinations){const senses=legalSenses(e,f);if(!senses.length||f.kanjiOccurrences.some(o=>records.get(o.kanjiId)?.character!==[...f.spelling][o.characterIndex]))continue;const ids=unique(f.kanjiOccurrences.map(o=>o.kanjiId));forms.set(f.id,{entry:e,form:f,senses});if(!spellings.has(f.spelling))spellings.set(f.spelling,[]);spellings.get(f.spelling).push(f);
@@ -67,7 +69,7 @@
      if(manualAlignment(f,records))for(const a of f.assignments){add('kanji-reading',f.id+':'+a.characterIndex,[a.kanjiId],[a.surfaceReading],{formId:f.id,spelling:f.spelling,reading:f.reading,characterIndex:a.characterIndex,character:records.get(a.kanjiId).character,assignment:a,sourceVersion:e.sourceVersion},[{sourceId:e.sourceId,version:e.sourceVersion,locator:e.locator},a])}
      else if(f.alignmentStatus==='unresolved')excluded.readingUnresolved.push(f.id);
    }}
-   for(const [spelling,fs] of spellings)add('word-kana',fingerprint(spelling),fs.flatMap(f=>f.kanjiOccurrences.map(o=>o.kanjiId)),fs.map(f=>f.reading),{spelling,formIds:fs.map(f=>f.id)},fs.map(f=>({formId:f.id,senseIds:f.senseIds,version:forms.get(f.id).entry.sourceVersion})));
+   for(const [spelling,fs] of spellings)if(!fs.some(f=>kana(spelling)===kana(f.reading)))add('word-kana',fingerprint(spelling),fs.flatMap(f=>f.kanjiOccurrences.map(o=>o.kanjiId)),fs.map(f=>f.reading),{spelling,formIds:fs.map(f=>f.id)},fs.map(f=>({formId:f.id,senseIds:f.senseIds,version:forms.get(f.id).entry.sourceVersion})));
    for(const s of bundle.lexicon.sentences){sentences.set(s.id,s);const chars=[...s.text];
     for(const t of s.targets){const row=forms.get(t.combinationId),sense=row?.senses.find(x=>x.id===t.senseId);
      if(!row||!sense?.meaningVi.length||!s.sourceId||!s.author||!s.license||!Number.isInteger(t.start)||!Number.isInteger(t.end)||chars.slice(t.start,t.end).join('')!==t.surface||row.form.spelling!==t.surface||row.form.reading!==t.reading||s.targets.some(other=>other!==t&&other.start<t.end&&other.end>t.start))continue;
@@ -77,7 +79,7 @@
    }
    for(const g of groups.values())for(const id of g.nodeIds){const r=records.get(id);if(!r?.hanViet||!r.meaningVi.length)continue;const diffs=g.differences;
     if(!diffs.length||diffs.some(d=>!glyphs.get(d.nodeId)||!d.strokeIds.length||d.strokeIds.some(s=>!glyphs.get(d.nodeId).strokes.some(st=>st.id===s))))continue;
-    add('confusion',g.id+':'+id,[id],g.nodeIds.filter(n=>{const v=records.get(n);return v&&vi(v.hanViet)===vi(r.hanViet)&&vi(v.shortMeaningVi)===vi(r.shortMeaningVi)}).map(n=>records.get(n).character),{groupId:g.id,character:r.character,hanViet:r.hanViet,meaning:r.shortMeaningVi,explanation:g.explanationVi,differences:diffs},diffs);
+    add('confusion',g.id+':'+id,[id],g.nodeIds.filter(n=>{const v=records.get(n);return v&&norm(v.hanViet)===norm(r.hanViet)&&norm(v.shortMeaningVi)===norm(r.shortMeaningVi)}).map(n=>records.get(n).character),{groupId:g.id,character:r.character,hanViet:r.hanViet,meaning:r.shortMeaningVi,explanation:g.explanationVi,differences:diffs},diffs);
    }
    cache={cards,byId,records,glyphs,entries,forms,sentences,groups,excluded};metrics.initialized=true;metrics.indexMs=performance.now()-start;return cache;
   }
@@ -99,14 +101,15 @@
   }
   function prompt(c){const x=c.context;switch(c.type){case 'kanji-meaning':return {title:'Nhớ một nghĩa Việt thông dụng',text:x.character};case 'kanji-hanviet':return {title:'Đọc Hán Việt',text:x.character};case 'hanviet-kanji':return {title:'Nêu một Kanji có âm này (chấp nhận mọi chữ được liệt kê)',text:x.hanViet};case 'word-kana':return {title:'Nhập kana nguyên từ · chấp nhận các cách đọc nguồn',text:x.spelling};case 'kanji-reading':return {title:`Trong ${x.spelling}, phần reading của ${x.character} là gì?`,text:x.spelling+' ('+x.reading+')'};case 'word-meaning':return {title:`Nhớ nghĩa đang học · mục ${ready().forms.get(x.formId).senses.find(s=>s.id===x.senseId).index}`,text:x.spelling+'（'+x.reading+'）'};case 'meaning-word':return {title:'Nhớ một từ Nhật phù hợp · tự đánh giá các cách diễn đạt khác',text:x.meaningVi.join('; ')};case 'confusion':return {title:'Chọn chữ phù hợp',text:x.hanViet+' · '+x.meaning};case 'sentence-cloze':case 'word-context':return {title:c.type==='word-context'?'Chọn từ dự án dùng trong ngữ cảnh · tự đánh giá':'Điền đúng dạng trong câu · tự đánh giá nếu có đáp án khác',text:[...x.text].slice(0,x.start).join('')+'［　］'+[...x.text].slice(x.end).join('')};case 'builder-recall':case 'free-write':return {title:c.type==='free-write'?'Tự nhớ và viết Kanji':'Ghép Kanji theo gợi ý',text:[x.hanViet,...x.meaning].filter(Boolean).join(' · ')};case 'builder-copy':return {title:'Chọn các thành phần đúng vị trí nguồn',text:x.character};case 'stroke-order':return {title:'Quan sát thứ tự nét KanjiVG',text:x.character};case 'guided-trace':return {title:'Viết theo mẫu · tự đánh giá',text:x.character};default:return {title:TYPES[c.type],text:x.character||''}}}
   function check(c,input,{multipleChoice=false}={}){
-   const normalize=['word-kana','kanji-reading'].includes(c.type)?kana:['kanji-hanviet'].includes(c.type)?vi:norm;
+   const normalize=['word-kana','kanji-reading'].includes(c.type)?kana:norm;
    const correct=c.answers.some(a=>normalize(a)===normalize(input));
    if(correct)return {outcome:'correct',message:'Khớp đáp án có nguồn.'};
+   if(c.type==='kanji-hanviet'&&/^[a-z\s-]+$/i.test(input))return {outcome:'unknown',message:'Hán Việt cần đúng dấu và thanh. Cách nhập chưa khớp nguồn; hãy đối chiếu và tự đánh giá.'};
    if(c.type==='word-context'||c.type==='sentence-cloze'||c.type==='word-kana'&&!c.context.choice)return {outcome:'unknown',message:'Chưa có trong đáp án đang học; không loại trừ cách đọc hoặc từ khác ngoài tập. Hãy đối chiếu và tự đánh giá.'};
    if(multipleChoice||['word-kana','kanji-reading','hanviet-kanji','kanji-hanviet','confusion'].includes(c.type))return {outcome:'incorrect',message:'Chưa khớp các đáp án nguồn của câu hỏi.'};
    return {outcome:'unknown',message:'Có thể là cách diễn đạt khác. Hãy xem đáp án và tự đánh giá; không tự chấm sai từ đồng nghĩa.'};
   }
-  function audit(){const i=ready(),levels={};for(const level of ['N5','N4','N3','N2','N1']){const rows={};for(const type of Object.keys(TYPES))rows[type]=list({levels:[level],types:[type]}).length;levels[level]=rows}return {schemaVersion:1,generator:VERSION,uniqueCards:i.cards.length,levels,byType:Object.fromEntries(Object.keys(TYPES).map(t=>[t,list({types:[t]}).length])),excluded:i.excluded,note:'Shared lexical/cards may count in several levels. Eligibility is source/structural readiness, not independent linguistic review; no per-character questions from unresolved/candidate-only alignments.'}}
+  function audit(){const i=ready(),levels={};for(const level of ['N5','N4','N3','N2','N1']){const rows={};for(const type of Object.keys(TYPES))rows[type]=list({levels:[level],types:[type]}).length;levels[level]=rows}return {schemaVersion:1,generator:VERSION,uniqueCards:i.cards.length,levels,byType:Object.fromEntries(Object.keys(TYPES).map(t=>[t,list({types:[t]}).length])),unscopedByType:Object.fromEntries(Object.keys(TYPES).map(t=>[t,list({types:[t]}).filter(c=>!c.kanjiIds.length).length])),excluded:i.excluded,note:'Shared lexical/cards may count in several levels. Unscoped lexical forms have no occurrence of the 2383 canonical characters; they are available with no level restriction, never assigned an invented JLPT level. Eligibility is source/structural readiness, not independent linguistic review; no per-character questions from unresolved/candidate-only alignments. Kana already visible as an accepted answer in the spelling is excluded.'}}
   return {ready,list,get,matches,choices,prompt,check,audit,metrics};
  }
  return {create,partition,legalSenses,manualAlignment,fingerprint,normalizeKana:kana,TYPES,VERSION};

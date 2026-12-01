@@ -8,14 +8,14 @@ window.KanjiPracticeUI=(()=>{
   $('practiceTopic').innerHTML+=[...classificationIndex.groups.values()].filter(g=>g.dimension==='topic').map(g=>`<option value="${esc(g.id)}">${esc(g.nameVi)}</option>`).join('');
   $('practiceRadical').innerHTML+=dataset.radicals.map(r=>`<option value="${r.number}">${esc(r.character)} · ${esc(r.hanViet||'Bộ')} #${r.number}</option>`).join('');initialized=true;
  }
- function filters(){const levels=[...$('practiceLevels').querySelectorAll('input:checked')].map(e=>e.value),types=$('practiceType').value?[$('practiceType').value]:[];let allowedIds=null;
+ function filters(){const checkedLevels=[...$('practiceLevels').querySelectorAll('input:checked')].map(e=>e.value),levels=checkedLevels.length===5?[]:checkedLevels,types=$('practiceType').value?[$('practiceType').value]:[];let allowedIds=null;
   const intersect=ids=>{const set=new Set(ids);allowedIds=allowedIds?new Set([...allowedIds].filter(x=>set.has(x))):set};
   if($('practiceTopic').value)intersect(classificationIndex.kanjiInGroup($('practiceTopic').value).map(r=>r.id));
   if($('practiceRadical').value)intersect(allKanji.filter(r=>r.radical.number===Number($('practiceRadical').value)).map(r=>r.id));
   const family=$('practiceFamily').value.trim();if(family){const node=KanjiLearning.graph.findNode(family);if(!node)throw Error('Chưa tìm thấy thành phần cho họ chữ.');intersect(KanjiLearning.graph.lookup(node.id,{includePartial:false}).rows.map(r=>r.id))}
   if($('practiceLibraryScope').checked)intersect(currentList().map(r=>r.id));
   // No checked levels is an empty scope, not an implicit all-level fallback.
-  if(!levels.length)intersect([]);
+  if(!checkedLevels.length)intersect([]);
   const priorityIds=new Set(getPersonalConfusions().flatMap(p=>[p.expected,p.actual]).map(ch=>allKanji.find(r=>r.character===ch)?.id).filter(Boolean));
   return {levels,types,allowedIds,priorityIds};
  }
@@ -30,12 +30,12 @@ window.KanjiPracticeUI=(()=>{
  function elapsed(){const s=store.state(),q=s.session;if(tick===null||!q||q.paused||!sessionView||document.hidden)return 0;const t=performance.now(),delta=Math.max(0,Math.min(60000,t-tick));tick=t;return delta}
  function stopTick(){tick=null}
  function save(patch={}){return safe(()=>{const s=store.state(),d=s.session?.draft;if(!d)return;const time=elapsed();return store.draft({...patch,activeMs:Math.min(3600000,(d.activeMs||0)+time)})})}
- function reveal({mode='self',outcome=null,input}={}){init();const q=store.state().session;if(!q||q.paused)return;save({revealed:true,mode,outcome,...(input!==undefined?{input}:{})});renderSession()}
+ function reveal({mode='self',outcome=null,input}={}){init();const q=store.state().session;if(!q||q.paused)return;save({revealed:true,mode,outcome,...(store.current()?.type==='free-write'?{guide:'full'}:{}),...(input!==undefined?{input}:{})});renderSession()}
  function assisted(){const d=store.state().session?.draft;if(d)save({helped:true,mode:'self',outcome:'unknown'})}
  function start(includeNew){init();safe(()=>{notice('');const s=store.state();if(s.session&&s.session.index<s.session.queue.length){notice('Phiên trước còn thẻ. Dùng Tiếp tục phiên, hoặc hoàn thành/bỏ qua các thẻ trước khi mở phiên mới.');return}store.start(filters(),includeNew);sessionView=true;renderSession()})}
  function response(card,d){const opts=engine.choices(card),defaultMode=['word-kana','kanji-reading','kanji-hanviet','hanviet-kanji'].includes(card.type)?'input':card.type==='confusion'?'choice':'self',mode=d.responseMode||defaultMode;
   $('practiceResponse').innerHTML=`<div class="practice-response-controls"><label>Cách trả lời <select id="practiceResponseMode"><option value="self">Tự nhớ, xem đáp án</option><option value="input">Nhập đáp án</option>${opts.length?'<option value="choice">Chọn đáp án</option>':''}</select></label></div><div id="practiceResponseBody"></div>`;$('practiceResponseMode').value=mode;
-  if(mode==='input')$('practiceResponseBody').innerHTML=`<label>Đáp án của bạn<input class="practice-input" id="practiceInput" autocomplete="off" spellcheck="false" value="${esc(d.input)}" ${d.revealed?'readonly':''}></label>`;
+  if(mode==='input')$('practiceResponseBody').innerHTML=`<label>Đáp án của bạn<input class="practice-input" id="practiceInput" maxlength="8000" autocomplete="off" spellcheck="false" value="${esc(d.input)}" ${d.revealed?'readonly':''}></label>`;
   else if(mode==='choice')$('practiceResponseBody').innerHTML='<div class="practice-choices">'+opts.map((o,i)=>`<button class="btn" data-practice-option="${i}" aria-pressed="${d.input===o}" ${d.revealed?'disabled':''}>${esc(o)}</button>`).join('')+'</div>';
   else $('practiceResponseBody').innerHTML='<p class="hint">Tự nhắc đáp án trước khi mở. Nghĩa Việt đồng nghĩa chưa liệt kê được tự đánh giá, không tự chấm sai.</p>';
   $('practiceCheck').hidden=mode==='self'||d.revealed;$('practiceCheck').textContent=mode==='choice'?'Kiểm tra lựa chọn':'Kiểm tra câu trả lời';$('practiceReveal').hidden=d.revealed;
@@ -74,6 +74,7 @@ window.KanjiPracticeUI=(()=>{
   if(q.paused)return;if(!c){notice('Nội dung của thẻ trong phiên đã đổi hoặc bị loại. Lịch cũ vẫn được giữ; hãy bỏ qua thẻ này rồi mở phiên mới.');$('practiceQuestionArea').hidden=true;return}
   if(viewToken!==store.token()){viewToken=store.token();builderSlot=0;builderHistory=[];$('practicePanel').scrollTop=0}
   const d=q.draft,p=engine.prompt(c);$('practiceTypeLabel').textContent=KanjiPractice.TYPES[c.type];$('practiceQuestionTitle').textContent=p.title;$('practicePrompt').textContent=p.text;
+  $('practiceGraph').disabled=!c.kanjiIds.length;$('practiceCompare').disabled=!c.kanjiIds.length;$('practiceWord').hidden=!(c.context.formId||c.context.formIds?.length);
   $('practiceBuilder').hidden=true;$('practiceWriting').hidden=true;$('practiceResponse').innerHTML='';$('practiceCheck').hidden=true;$('practiceReveal').hidden=d.revealed;
   if(c.type.startsWith('builder-'))builder(c,d);else if(['stroke-order','guided-trace','free-write'].includes(c.type)){
    KanjiPracticeWriting.mount(c,d,{save,reveal:()=>reveal({mode:'writing'}),compare:id=>{save({helped:true,mode:'writing',outcome:null});KanjiLearningUI.open([...new Set([c.targetId,id])],{returnTo:()=>KanjiWorkspace.go('practice')})}});
@@ -91,6 +92,7 @@ window.KanjiPracticeUI=(()=>{
  $('practiceReveal').addEventListener('click',()=>{const c=store?.current();reveal({mode:c&&['stroke-order','guided-trace','free-write'].includes(c.type)?'writing':'self'})});$('practiceCheck').addEventListener('click',check);
  $('practiceRatings').addEventListener('click',e=>{const b=e.target.closest('[data-srs-grade]');if(!b)return;const token=store.token();safe(()=>{save();store.rate(Number(b.dataset.srsGrade),token);notice('Đã lưu lượt ôn và lịch mới.');renderSession()})});
  $('practiceGraph').addEventListener('click',()=>safe(()=>{const c=store.current();if(!c?.kanjiIds[0])return;assisted();leave();KanjiGraphUI.open(c.kanjiIds[0])}));
+ $('practiceWord').addEventListener('click',()=>safe(()=>{const c=store.current(),id=c?.context.formId||c?.context.formIds?.[0];if(!id)return;assisted();leave();KanjiLexiconUI.openWord(id)}));
  $('practiceCompare').addEventListener('click',()=>safe(()=>{const c=store.current();if(!c?.kanjiIds[0])return;assisted();leave();const group=c.context.groupId&&engine.ready().groups.get(c.context.groupId);KanjiLearningUI.open(group?group.nodeIds:c.kanjiIds.slice(0,4),{returnTo:()=>KanjiWorkspace.go('practice')})}));
  for(const id of ['practiceLevels','practiceType','practiceTopic','practiceRadical','practiceFamily','practiceLibraryScope'])$(id).addEventListener('change',()=>safe(dashboard));
  $('practiceSaveSettings').addEventListener('click',()=>safe(()=>{init();store.configure({newPerDay:Number($('practiceDailyLimit').value),retention:Number($('practiceRetention').value),timezone:$('practiceTimezone').value.trim()});notice('Đã lưu cấu hình; lịch đã có không bị tự dời.');dashboard()}));
