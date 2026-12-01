@@ -1,0 +1,80 @@
+{
+  "results": [
+    {
+      "suite": "classification.cjs",
+      "group": "api",
+      "status": "PASS",
+      "exitCode": 0,
+      "elapsedMs": 1772,
+      "stdout": "PASS Exactly one canonical record and unique group ids\nPASS Every N5 has evidence and at least one topic\nPASS Parent topics include descendants without duplicating records\nPASS One kanji has several topics and parent groups\nPASS All generated group counts match membership, with live progress\nPASS N5 + nature yields the expected intersection\nPASS N5 + new + one to five strokes\nPASS Wood radical + N5–N3 scope\nPASS Frequency and school grade filters use actual fields\nPASS Unknown frequency is distinct from low frequency\nPASS Unclassified topics/structures are explicit\nPASS Incompatible filter combination has no results\nPASS Removing all filters restores the whole collection\nPASS Progress changes update group statistics without rebuilding knowledge\nPASS Queries for shared topics and radicals return actual peers\nPASS Production components have source evidence and no invented linguistic roles\nPASS Legacy recursive/reverse component fixtures remain compatible\nPASS Dangling group references and taxonomy cycles are rejected\nPASS Radical forms share one number and group\n",
+      "stderr": ""
+    },
+    {
+      "suite": "graph.cjs",
+      "group": "api",
+      "status": "PASS",
+      "exitCode": 0,
+      "elapsedMs": 710,
+      "stdout": "PASS Canonical nodes are reused and all node IDs are unique\nPASS Components outside JLPT have stable identities and standalone evidence where available\nPASS Direct and recursive decomposition follow actual glyph hierarchy\nPASS Contextual subtree differs from independent component glyph\nPASS 林 retains two 木 instances and 森 retains three\nPASS Split component uses real non-contiguous stroke IDs\nPASS Partial and unresolved-part shapes remain contextual fragments\nPASS Physical variant and original semantic label remain separate\nPASS Reverse lookup deduplicates kanji while retaining occurrences\nPASS Direct and indirect containing queries differ\nPASS Reverse level filter uses source JLPT levels\nPASS Partial entries are excluded unless requested\nPASS Related-by-shape is computed from reverse index and differs from same radical\nPASS Dictionary radical and radical-variant edges have their own evidence\nPASS Local graph and DNA traversal are bounded\nPASS Unknown node and a contextual-only component have explicit states\nPASS Dangling references, self edges and cycles are rejected\nPASS No imported phon metadata is promoted into linguistic edges\n",
+      "stderr": ""
+    },
+    {
+      "suite": "graph-hardening.cjs",
+      "group": "api",
+      "status": "PASS",
+      "exitCode": 0,
+      "elapsedMs": 384,
+      "stdout": "PASS: occurrenceTree reports node/depth truncation including omitted descendant branches.\n",
+      "stderr": ""
+    },
+    {
+      "suite": "bundle-codec.cjs",
+      "group": "api",
+      "status": "PASS",
+      "exitCode": 0,
+      "elapsedMs": 727,
+      "stdout": "PASS: JS decoded runtime is deeply equal to every canonical field, including graph/evidence; safe property decoding.\n",
+      "stderr": ""
+    },
+    {
+      "suite": "explorer.cjs",
+      "group": "api",
+      "status": "PASS",
+      "exitCode": 0,
+      "elapsedMs": 689,
+      "stdout": "PASS AND uses actual source evidence for 日+寺, 言+吾 and 日+月\nPASS OR returns union and differs from AND\nPASS Two and three 木 count disjoint occurrences including physical variants\nPASS Direct versus recursive queries follow the context tree\nPASS Partial fragments are opt-in and do not become complete characters\nPASS Outside-JLPT components and exact Unicode identity remain available\nPASS Position is source-backed rather than guessed\nPASS Nested and independent branches have explicit semantics\nPASS Library distinguishes all six node types and stroke/search metadata\nPASS Radical dictionary results are separate from actual shape membership\nPASS Dynamic families have source positions, remainder strokes and live progress\nPASS Existing level/stroke/status/frequency filters combine without mutating records\nPASS Empty, invalid, and impossible searches are explicit\nPASS Overlapping shapes use maximum disjoint counts and an independent witness across criteria\n",
+      "stderr": ""
+    },
+    {
+      "suite": "recognition.cjs",
+      "group": "api",
+      "status": "PASS",
+      "exitCode": 0,
+      "elapsedMs": 72,
+      "stdout": "PASS Template checks rank the matching synthetic fixture first\nPASS Translation and scale are normalized\nPASS Stroke permutation is handled by assignment, without sequence assumptions\nPASS Missing and extra strokes produce ranked alternatives, not an assertion\nPASS Components have a separate eligible template pool\nPASS Empty and degenerate input do not select a candidate\nPASS Incomplete, nonfinite and excessive input is rejected\nPASS Assignment minimizes cost and similarity remains a distance\n",
+      "stderr": ""
+    },
+    {
+      "suite": "similarity.cjs",
+      "group": "api",
+      "status": "PASS",
+      "exitCode": 0,
+      "elapsedMs": 602,
+      "stdout": "PASS Source-based similarity is bounded and never suggests itself\nPASS Unknown node and requested bounds are explicit\nPASS Exact ties break by stable node ID rather than source order\nPASS Curated groups, shared components and same readings remain separate types\nPASS Cross-level and outside-JLPT comparison references resolve unchanged\nPASS Stroke focus only comes from authored source IDs, not a whole-glyph distance\n",
+      "stderr": ""
+    },
+    {
+      "suite": "personal-learning.cjs",
+      "group": "api",
+      "status": "PASS",
+      "exitCode": 0,
+      "elapsedMs": 71,
+      "stdout": "PASS Personal mnemonic is separate and preserves existing unknown record fields\nPASS Explicit clear keeps an import-safe empty value and restore history\nPASS Old records need no new fields and wrong reserved types are rejected\nPASS Learner confusion is recorded only by an explicit call, with its own kind\nPASS Confusion import merge is idempotent for export round trips\nPASS Malformed pairs are rejected without rewriting existing learner records\nPASS Outside-dataset characters remain exportable learner reports\nPASS Capacity checks cannot create an envelope that fails on the next load\n",
+      "stderr": ""
+    }
+  ],
+  "summary": {
+    "pass": 8,
+    "fail": 0
+  }
+}

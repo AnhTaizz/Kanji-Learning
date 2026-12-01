@@ -1,0 +1,91 @@
+{
+  "browser": "158.0.8127.38",
+  "viewport": "1366x768",
+  "reports": [
+    {
+      "file": "Kanji_N5-N1_Workspace.html",
+      "bytes": 17103002,
+      "samples": [
+        {
+          "readyMs": 939,
+          "selectMs": [
+            14.399999976158142,
+            12.899999976158142,
+            8.100000023841858,
+            9.700000047683716,
+            10.699999928474426
+          ],
+          "graphMs": 14.600000023841858,
+          "comparisonMs": 9.899999976158142,
+          "searchMs": 5,
+          "allListMs": 37.39999997615814,
+          "scrollMs": 17.5,
+          "workspaceMs": [
+            64.79999995231628,
+            57.700000047683716,
+            53.5,
+            59.89999997615814
+          ],
+          "allCount": 2383,
+          "tiles": 2383,
+          "heapAfterGCBytes": 36351304,
+          "errors": [],
+          "http": []
+        },
+        {
+          "readyMs": 1104,
+          "selectMs": [
+            15.5,
+            12.400000095367432,
+            7.399999976158142,
+            8.899999976158142,
+            9.600000023841858
+          ],
+          "graphMs": 12.299999952316284,
+          "comparisonMs": 8.5,
+          "searchMs": 4.399999976158142,
+          "allListMs": 38.89999997615814,
+          "scrollMs": 25,
+          "workspaceMs": [
+            53.5,
+            20.5,
+            54.799999952316284,
+            157.70000004768372
+          ],
+          "allCount": 2383,
+          "tiles": 2383,
+          "heapAfterGCBytes": 36351280,
+          "errors": [],
+          "http": []
+        },
+        {
+          "readyMs": 995,
+          "selectMs": [
+            13.600000023841858,
+            13.100000023841858,
+            8.5,
+            10.200000047683716,
+            11.5
+          ],
+          "graphMs": 14.899999976158142,
+          "comparisonMs": 9.799999952316284,
+          "searchMs": 5.299999952316284,
+          "allListMs": 43.10000002384186,
+          "scrollMs": 20.899999976158142,
+          "workspaceMs": [
+            52.89999997615814,
+            19.700000047683716,
+            36.59999990463257,
+            67.30000007152557
+          ],
+          "allCount": 2383,
+          "tiles": 2383,
+          "heapAfterGCBytes": 36351320,
+          "errors": [],
+          "http": []
+        }
+      ]
+    }
+  ],
+  "note": "3 fresh offline contexts; warm OS cache possible. Synchronous JS/DOM timings exclude paint; scroll assignment is not a frame-rate measurement. Heap after identical operations and GC. No claim about real handwriting accuracy."
+}

@@ -1,3 +1,4 @@
+const {menuAction,library,note,flash,sidebar}=require('./ui.cjs');
 const {chromium}=require('../.work/node_modules/playwright');
 const fs=require('node:fs/promises'),path=require('node:path'),assert=require('node:assert/strict'),{pathToFileURL}=require('node:url');
 const folder=path.resolve(process.env.KANJI_EVIDENCE||'docs/evidence/phase4'),results=[];

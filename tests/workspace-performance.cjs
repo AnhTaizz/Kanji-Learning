@@ -1,9 +1,11 @@
 // Same operations, isolated offline contexts, source baseline pinned by the Phase 6 task.
 const {chromium}=require('../.work/node_modules/playwright');
 const fs=require('node:fs/promises'),path=require('node:path'),{pathToFileURL}=require('node:url');
+const {execFileSync}=require('node:child_process');
 (async()=>{
  const browser=await chromium.launch({executablePath:process.env.KANJI_BROWSER||'C:/Program Files/Google/Chrome/Application/chrome.exe'}),reports=[];
  const baseline=process.argv.includes('--baseline'),files=baseline?['.work/phase5-baseline.html']:['Kanji_N5-N1_Workspace.html'];
+ if(baseline){await fs.mkdir('.work',{recursive:true});try{await fs.access(files[0])}catch{const raw=execFileSync('git',['show','bf23c7b495502e36de67fa82d69b6372114cec39:Kanji_N5-N1_Workspace.html'],{maxBuffer:32*1024*1024});await fs.writeFile(files[0],raw)}}
  await fs.mkdir('docs/evidence/phase6',{recursive:true});
  for(const file of files){const samples=[];
   for(let i=0;i<3;i++){

@@ -1,0 +1,98 @@
+{
+  "results": [
+    {
+      "suite": "browser.cjs",
+      "group": "browser",
+      "status": "PASS",
+      "exitCode": 0,
+      "elapsedMs": 12040,
+      "stdout": "PASS file:// cold start offline, all 84 N5 cards\nPASS Every N5 card has character, Han Viet, Vietnamese meaning and status\nPASS Switch N5 through N1 and all levels\nPASS Search by Kanji\nPASS Search Han Viet with accents\nPASS Search Han Viet without accents\nPASS Search uppercase Vietnamese D stroke\nPASS Search by Vietnamese meaning\nPASS Search Japanese reading with okurigana\nPASS Select details and source readings\nPASS Notes and statuses persist after refresh\nPASS Status filter keeps selection inside visible results\nPASS Sorting by strokes and by character\nPASS Export includes notes and progress version 1\nPASS Import merges current and unknown characters, preserves notes and metadata\nPASS Legacy known import preserves existing notes\nPASS Export/import round trip restores all exported values\nPASS Invalid import is atomic and preserves previous progress\nPASS Flashcard respects current results, reveal and grade persist\nPASS Empty flashcard filter does not fall back to all kanji\nPASS Modal closes with Escape and returns focus\nPASS Dark and light themes persist\nPASS N4 missing Vietnamese meaning shown explicitly\nPASS Responsive mobile has no page horizontal overflow\nPASS Browser JavaScript console and page errors\nPASS N5 self-review separates specialized senses and retains source glosses\nPASS Learning proposals do not change source JLPT levels\nPASS Automatic legacy N5 migration retains original storage\nPASS Corrupt stored JSON is preserved until explicit recovery import\nPASS Unavailable localStorage does not prevent offline learning\nPASS Baseline screenshot using pinned responses, isolated context\n{\"pass\":31,\"fail\":0}\n",
+      "stderr": ""
+    },
+    {
+      "suite": "classification-browser.cjs",
+      "group": "browser",
+      "status": "PASS",
+      "exitCode": 0,
+      "elapsedMs": 8516,
+      "stdout": "PASS Default N5 and compact JLPT mode preserved\nPASS N5 + nature and exact facet counts\nPASS Selection survives a compatible group change\nPASS Cross-dimension filters compose and clear independently\nPASS Reset clears all filters and restores 2383 unique cards\nPASS Wood radical combined with N5–N3 level checkboxes\nPASS N5 + new + stroke range one to five\nPASS Status changes update filtered results immediately\nPASS Live group progress and clickable membership tags\nPASS Unclassified topic state and empty detail state\nPASS Source grade and real/unclassified structure filters\nPASS Unknown frequency has a visible explicit group\nPASS Incompatible topic/radical filters show empty results\nPASS Radical aliases share one group and are searchable\nPASS Desktop classification uses three columns without overflow\nPASS Dark mode classification layout\nPASS Tablet grouping layout remains usable\nPASS Mobile grouping, active filters and details without horizontal overflow\nPASS Refresh preserves notes and progress; knowledge stays separate\nPASS Offline credits include the complete Unicode permission notice\nPASS Offline cold start, console errors and runtime requests\n{\"pass\":21,\"fail\":0}\n",
+      "stderr": ""
+    },
+    {
+      "suite": "graph-browser.cjs",
+      "group": "browser",
+      "status": "PASS",
+      "exitCode": 0,
+      "elapsedMs": 7116,
+      "stdout": "PASS Cold file startup is offline and indexes real glyphs\nPASS Library selection opens a bounded graph and synchronizes details\nPASS Expand and collapse a branch\nPASS Click canonical node outside N5 without changing the library filter\nPASS Back, forward and breadcrumb history\nPASS Keyboard node navigation and a component outside JLPT\nPASS Contextual subtree differs from explicit independent glyph\nPASS Reverse lookup navigates a component back to containing kanji\nPASS DNA preserves the source hierarchy and repeated component instances\nPASS Hover/focus highlights actual stroke IDs in the original glyph\nPASS Pan and zoom controls work with the local SVG\nPASS Related glyphs use explicit level scope and bounded display\nPASS Dictionary radical mode has a real radical node, separate relation and source\nPASS Missing standalone decomposition is distinct from a source leaf\nPASS Partial components are labeled as incomplete shapes\nPASS An empty reverse result is explained\nPASS Desktop graph layout, source colors and data badges\nPASS Dark mode graph\nPASS Tablet graph layout\nPASS Mobile graph layout\nPASS Graph navigation preserves library state, notes and status\nPASS Export/import still retains graph-edited progress\nPASS Graph closes by Escape and returns keyboard focus\nPASS Measured graph operations remain bounded\nPASS No console errors or runtime HTTP requests\nPASS Touch selects a component node\n{\"pass\":26,\"fail\":0}\n",
+      "stderr": ""
+    },
+    {
+      "suite": "explorer-browser.cjs",
+      "group": "browser",
+      "status": "PASS",
+      "exitCode": 0,
+      "elapsedMs": 5103,
+      "stdout": "PASS Component library opens with actual types and keeps library filters\nPASS AND search and count controls use real matches\nPASS OR and current-filter scope change search results\nPASS Results open graph and highlight union of matched stroke IDs\nPASS Repeated components distinguish 林 and 森, direct vs all levels\nPASS Dynamic family exposes readings, positions, remainder and progress\nPASS Radical explorer separates dictionary and physical shape, with sourced variants\nPASS Radicals browse by source stroke count and number\nPASS Unknown component input has an explicit empty state\nPASS Desktop and dark layouts fit the viewport\nPASS Tablet and mobile search remains reachable and responsive\nPASS Closing explorer preserves N5 library and existing note/status behavior\nPASS No runtime HTTP or browser errors\n",
+      "stderr": ""
+    },
+    {
+      "suite": "handwriting-browser.cjs",
+      "group": "browser",
+      "status": "PASS",
+      "exitCode": 0,
+      "elapsedMs": 8460,
+      "stdout": "PASS Pen button opens a blank DPI-aware canvas without initializing recognition\nPASS Empty canvas and too-short marks are explained without candidates\nPASS Mouse drawing, undo, redo and clear preserve whole-stroke units\nPASS Pointer cancel discards the unfinished stroke\nPASS Emulated pen Pointer Events use the same complete-stroke pipeline\nPASS Recognition returns Top 10 ranked alternatives without auto-selecting\nPASS Recognition Lab records a labelled local trial and exports separately from progress\nPASS Selecting a full-character candidate opens its canonical details and graph\nPASS Component recognition uses its own pool and confirmation feeds reverse search\nPASS Candidates outside JLPT remain explicit and open their exact component node\nPASS Clearing or closing invalidates pending repeated recognition requests\nPASS Light/dark desktop screenshots and keyboard close retain focus\nPASS Tablet/mobile canvas remains usable without horizontal overflow\nPASS Emulated touch draws strokes without scrolling the page\nPASS No runtime HTTP and no console/page errors\n",
+      "stderr": ""
+    },
+    {
+      "suite": "comparison-browser.cjs",
+      "group": "browser",
+      "status": "PASS",
+      "exitCode": 0,
+      "elapsedMs": 4920,
+      "stdout": "PASS Detail opens cross-level comparison without changing library filters\nPASS Curated length difference highlights real authored stroke IDs\nPASS Comparison supports two to four selected glyphs and a hard maximum\nPASS Self-selection search handles Han Viet and explicit missing data\nPASS Algorithmic suggestions are separate, bounded, and exclude the current node\nPASS Shared components highlight source occurrences; uncurated pairs have no invented diff map\nPASS Outside-JLPT component compares without fake canonical progress\nPASS Graph navigation and return preserve comparison and N5 filters\nPASS Graph occurrence context is kept instead of substituted by standalone glyph\nPASS Project mnemonic is labelled as authored association with source evidence\nPASS Personal mnemonic persists, clears and restores without changing project text\nPASS Bridge uses verified whole-word kana and qualified false friends\nPASS Missing bridge and Vietnamese fields stay explicit\nPASS Personal mnemonic export/import preserves legacy values and rejects bad input atomically\nPASS Desktop tablet mobile and light/dark comparisons fit the viewport\nPASS Offline runtime has no browser errors or network requests\n",
+      "stderr": ""
+    },
+    {
+      "suite": "recognition-track-browser.cjs",
+      "group": "browser",
+      "status": "PASS",
+      "exitCode": 0,
+      "elapsedMs": 4481,
+      "stdout": "PASS Recognition candidates open comparison and return with strokes and ranking preserved\nPASS Absent correct answer has an explicit failure path and a zero-rank labelled Lab trial\nPASS Explicit confusion recording persists as personal data, not a curated group\nPASS Personal pairs export and round-trip without duplicating counts; malformed input is atomic\nPASS Explorer can open comparison and reveal its preserved search on close\nPASS No runtime HTTP or page errors in recognition quality track\n",
+      "stderr": ""
+    },
+    {
+      "suite": "workspace-browser.cjs",
+      "group": "browser",
+      "status": "PASS",
+      "exitCode": 0,
+      "elapsedMs": 13481,
+      "stdout": "PASS Offline cold start exposes one application shell and independent Library/detail regions\nPASS Journey A: final N5, immediate adjacent summary, structure, note, status and next\nPASS Library filters, text results, selection, scroll and detail tab survive all workspaces\nPASS Journey B: 吾 in 語 keeps exact occurrence and history across Compare and Explorer\nPASS Graph zoom, expansion and occurrence survive suspend/resume\nPASS Graph expansion uses whole workarea and restores inspector\nPASS Explorer query, criteria, controls and results survive mode changes\nPASS Journey C: pointer strokes, Top 10, chosen candidate and return preserve canvas/ranking\nPASS Global text query and selected Library character survive handwriting open/close\nPASS Journey D: curated differences, mnemonic, graph and original comparison preserved\nPASS Comparison 4 glyphs stays side by side at desktop and can be removed accessibly\nPASS Focus shows components, mnemonic and note, hides/reveals answers and navigates\nPASS Focus and Graph shortcuts work without mutating filters\nPASS Keyboard and Japanese IME never navigate or change status while composing/typing\nPASS Detail navigation is named, keyboard operable and keeps selected tab after changing character\nPASS Sidebar collapse, separator keyboard/pointer resizing, reset and reload preferences\nPASS Shortcut native dialog traps focus, Escape returns focus, accessible names exist\nPASS Practice retains the existing flashcard deck, traps focus, reveals and grades\nPASS Journey F: notes + mnemonic + unknown metadata + progress export/reload/import round trip\nPASS Invalid import stays atomic after workspace navigation\nPASS Required desktop/tablet/mobile portrait/landscape sizes and light/dark have no page overflow\nPASS Journey E: mobile filter → text → detail → graph → Library → canvas → saved note\nPASS All Phase 0–5 tools remain reachable on mobile and 4-way comparison is one readable column\nPASS 200% browser zoom via CDP fits a laptop without horizontal overflow\nPASS Reduced motion disables transitions and system focus outlines remain visible\nPASS Fullscreen unsupported/rejected paths explain browser fallback\nPASS ALL 2383 records remain available; last card opens immediate detail with no data truncation\nPASS No offline runtime HTTP, console or page errors throughout all journeys\n",
+      "stderr": ""
+    },
+    {
+      "suite": "workspace-contrast.cjs",
+      "group": "browser",
+      "status": "PASS",
+      "exitCode": 0,
+      "elapsedMs": 2137,
+      "stdout": "{\"results\":[{\"theme\":\"light\",\"fg\":\"#202c3b\",\"bg\":\"#fff\",\"tokens\":\"ink/panel\",\"ratio\":14.142924193073757,\"status\":\"PASS\"},{\"theme\":\"light\",\"fg\":\"#526174\",\"bg\":\"#fff\",\"tokens\":\"muted/panel\",\"ratio\":6.323708513479427,\"status\":\"PASS\"},{\"theme\":\"light\",\"fg\":\"#245c7c\",\"bg\":\"#fff\",\"tokens\":\"accent/panel\",\"ratio\":7.249080118228307,\"status\":\"PASS\"},{\"theme\":\"light\",\"fg\":\"#14734d\",\"bg\":\"#e7f5ed\",\"tokens\":\"green/greenbg\",\"ratio\":5.204953891325751,\"status\":\"PASS\"},{\"theme\":\"light\",\"fg\":\"#8f5c0b\",\"bg\":\"#fff4dc\",\"tokens\":\"amber/amberbg\",\"ratio\":5.191067419474894,\"status\":\"PASS\"},{\"theme\":\"dark\",\"fg\":\"#edf2f7\",\"bg\":\"#1e2833\",\"tokens\":\"ink/panel\",\"ratio\":13.255969455493544,\"status\":\"PASS\"},{\"theme\":\"dark\",\"fg\":\"#b3c0cf\",\"bg\":\"#1e2833\",\"tokens\":\"muted/panel\",\"ratio\":8.074939237300217,\"status\":\"PASS\"},{\"theme\":\"dark\",\"fg\":\"#9bd3ef\",\"bg\":\"#1e2833\",\"tokens\":\"accent/panel\",\"ratio\":9.212654038334291,\"status\":\"PASS\"},{\"theme\":\"dark\",\"fg\":\"#79d6a8\",\"bg\":\"#203d32\",\"tokens\":\"green/greenbg\",\"ratio\":6.759012163688115,\"status\":\"PASS\"},{\"theme\":\"dark\",\"fg\":\"#f1c46e\",\"bg\":\"#46371e\",\"tokens\":\"amber/amberbg\",\"ratio\":7.044803968506926,\"status\":\"PASS\"}],\"scope\":\"Core normal-text color tokens, WCAG sRGB luminance formula; 4.5:1 threshold. Not a complete screen reader or WCAG conformance audit.\"}\n",
+      "stderr": ""
+    },
+    {
+      "suite": "workspace-native.cjs",
+      "group": "browser",
+      "status": "PASS",
+      "exitCode": 0,
+      "elapsedMs": 3469,
+      "stdout": "[{\"name\":\"Native fullscreen in visible Chrome\",\"status\":\"PASS\",\"reason\":\"Actual fullscreenElement confirmed after trusted click\"},{\"name\":\"Native fullscreen exit\",\"status\":\"PASS\"},{\"name\":\"Native browser Ctrl+plus zoom\",\"status\":\"NOT RUN\",\"before\":1352,\"after\":1352,\"reason\":\"Playwright keyboard did not invoke browser chrome zoom; CDP 200% viewport test is separate\"}]\n",
+      "stderr": ""
+    }
+  ],
+  "summary": {
+    "pass": 10,
+    "fail": 0
+  }
+}
