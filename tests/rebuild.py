@@ -49,6 +49,13 @@ def main():
         learning_path=target/'data/learning-curated.json';learning=json.loads(learning_path.read_text(encoding='utf8'));learning['mnemonics'][0]['textVi']='Synthetic future mnemonic edit, isolated fixture';learning_path.write_text(json.dumps(learning),encoding='utf8')
         bridge_path=target/'data/bridge-curated.json';bridge=json.loads(bridge_path.read_text(encoding='utf8'));bridge['records'][0]['noteVi']='Synthetic future bridge editorial edit';bridge_path.write_text(json.dumps(bridge),encoding='utf8')
         sentence_path=target/'data/sentences-curated.json';sentences=json.loads(sentence_path.read_text(encoding='utf8'));sentences['records'][0]['meaningVi']='Synthetic future translation, isolated fixture';sentence_path.write_text(json.dumps(sentences),encoding='utf8')
+        completion_path=target/'data/completion-manifest.json'
+        if completion_path.exists():
+            completion=json.loads(completion_path.read_text(encoding='utf8'))
+            # Reviewed input changes require updating their checksum, never silently bypass it.
+            run('build_data.py',ok=False)
+            completion['inputs']['data/sentences-curated.json']=hashlib.sha256(sentence_path.read_bytes().replace(b'\r\n',b'\n')).hexdigest()
+            completion_path.write_text(json.dumps(completion),encoding='utf8')
         run('build_data.py');run('build_data.py')
         produced=json.loads((target/'data/kanji.json').read_text(encoding='utf-8'))
         row=next(r for r in produced['records'] if r['character']=='木')

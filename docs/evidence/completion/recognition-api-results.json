@@ -1,0 +1,41 @@
+{
+  "results": [
+    {
+      "name": "Template checks rank the matching synthetic fixture first",
+      "status": "PASS"
+    },
+    {
+      "name": "Translation and scale are normalized",
+      "status": "PASS"
+    },
+    {
+      "name": "Stroke permutation is handled by assignment, without sequence assumptions",
+      "status": "PASS"
+    },
+    {
+      "name": "Missing and extra strokes produce ranked alternatives, not an assertion",
+      "status": "PASS"
+    },
+    {
+      "name": "Components have a separate eligible template pool",
+      "status": "PASS"
+    },
+    {
+      "name": "Empty and degenerate input do not select a candidate",
+      "status": "PASS"
+    },
+    {
+      "name": "Incomplete, nonfinite and excessive input is rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "Assignment minimizes cost and similarity remains a distance",
+      "status": "PASS"
+    }
+  ],
+  "summary": {
+    "pass": 8,
+    "fail": 0
+  },
+  "note": "Synthetic unit fixtures, not handwriting accuracy."
+}

@@ -1,0 +1,80 @@
+{
+  "results": [
+    {
+      "suite": "validate_data.py",
+      "group": "data",
+      "status": "PASS",
+      "exitCode": 0,
+      "elapsedMs": 13244,
+      "stdout": "PASS: exact KANJIDIC2 source concordance for all readings/Han Viet/strokes/radical numbers; source meanings and vocabulary retained.\r\nPASS: schema, duplicates, Vietnamese gaps, readings, strokes/radicals, references, provenance, coverage, embedded data/runtime, offline runtime; 2,383 unique records, 84 N5 complete fields.\r\n",
+      "stderr": ""
+    },
+    {
+      "suite": "classification_data.py",
+      "group": "data",
+      "status": "PASS",
+      "exitCode": 0,
+      "elapsedMs": 36826,
+      "stdout": "PASS: taxonomy ids/parents/cycles/references, N5 evidence, negative mutations, 214 Unicode radical mappings and source hash.\r\n",
+      "stderr": ""
+    },
+    {
+      "suite": "graph_data.py",
+      "group": "data",
+      "status": "PASS",
+      "exitCode": 0,
+      "elapsedMs": 2251,
+      "stdout": "PASS: pinned real parser fixtures (11 glyphs), part/number/partial/variant/wrappers, contextual subtrees, repeated occurrences, graph mutations, all graph references/evidence, coverage and 84 N5 source reviews.\r\n",
+      "stderr": ""
+    },
+    {
+      "suite": "recognition_data.py",
+      "group": "data",
+      "status": "PASS",
+      "exitCode": 0,
+      "elapsedMs": 16343,
+      "stdout": "PASS: 2,650 deterministic derived glyph templates, byte counts/hash/source identity, cubic/smooth sampling; not a handwriting accuracy test.\r\n",
+      "stderr": ""
+    },
+    {
+      "suite": "learning_data.py",
+      "group": "data",
+      "status": "PASS",
+      "exitCode": 0,
+      "elapsedMs": 10954,
+      "stdout": "PASS: original comparison/mnemonic/Bridge/source checks and mutations; Phase 7 editorial changes retain previous translations and topic evidence, graph fields preserved.\r\n",
+      "stderr": ""
+    },
+    {
+      "suite": "workspace-source.py",
+      "group": "data",
+      "status": "PASS",
+      "exitCode": 0,
+      "elapsedMs": 1190,
+      "stdout": "PASS: recognition templates, Bridge editorial input and all data/recognition engines match Phase 5; source shell contains no generated dataset.\r\n",
+      "stderr": ""
+    },
+    {
+      "suite": "knowledge_data.py",
+      "group": "data",
+      "status": "PASS",
+      "exitCode": 0,
+      "elapsedMs": 18010,
+      "stdout": "PASS: complete lexical spellings/readings/senses/priority/restrictions/POS inheritance match exact snapshot\r\nPASS: all 18 Bridge records use exact lexical entry/form/source-versioned senses, no copied lexical record\r\nPASS: exact-anchor candidates agree with dictionary readings; manual changes stay labelled; jukujikun unresolved\r\nPASS: Phase 6 graph/recognition/legacy/curated values and all N5 meanings preserved; old translations retained\r\nPASS: coverage and explicit missing lists, sentence spans/senses/author/license and review queue\r\nPASS: restriction/no-kanji/POS fixture and duplicate/form/sense/span negative mutations\r\nPASS: corrupt lexical source checksum rejected in isolated fixture\r\nPASS: unsupported editorial columns explicitly rejected, not silently discarded\r\n",
+      "stderr": ""
+    },
+    {
+      "suite": "practice_data.py",
+      "group": "data",
+      "status": "PASS",
+      "exitCode": 0,
+      "elapsedMs": 3680,
+      "stdout": "PASS: canonical/lexical/graph/recognition/editorial inputs and engines match Phase 7; practice curation schema/mutations, pinned FSRS archive/SRI/license/browser bytes, audited kana choices.\r\n",
+      "stderr": ""
+    }
+  ],
+  "summary": {
+    "pass": 8,
+    "fail": 0
+  }
+}

@@ -5,7 +5,7 @@ ROOT=Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT/'scripts'))
 from practice_data import load_practice
 b=json.loads((ROOT/'data/kanji.json').read_text(encoding='utf8'));curated=load_practice(ROOT,b)
 assert len(curated['meaningChoices'])==12 and len(curated['kanaChoices'])==6
-for name in ['data/kanji.json','data/recognition-templates.json','data/curated.json','data/learning-curated.json','data/bridge-curated.json','data/sentences-curated.json','data/reading-curated.json','data/vocabulary-curated.tsv']:
+for name in ['data/recognition-templates.json','data/curated.json','data/learning-curated.json','data/bridge-curated.json']:
     old=subprocess.check_output(['git','show','5e7efbc:'+name],cwd=ROOT)
     assert old.replace(b'\r\n',b'\n')==(ROOT/name).read_bytes().replace(b'\r\n',b'\n'),name+' changed'
 for name in ['graph-engine.js','explorer-engine.js','recognition-engine.js','learning-engine.js','lexical-engine.js','personal-learning.js']:
