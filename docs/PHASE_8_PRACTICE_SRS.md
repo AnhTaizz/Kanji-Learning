@@ -2,7 +2,7 @@
 
 Đã triển khai trên `feat/phase-08-practice-srs`, từ baseline `5e7efbc87fa9e9d8197522be52b078e404aa38a5` / PR #7, HTML 20.584.362 byte. Working tree ban đầu sạch; PR #1–#7 mở/chưa merge khi audit. Không sửa main, merge PR, deploy Vercel hoặc triển khai Phase 9–10.
 
-PR: **chưa xuất bản; cập nhật sau khi push**.
+PR: [#8 — Phase 8: source-bound practice, Kanji Builder and offline FSRS review](https://github.com/AnhTaizz/Kanji-Learning/pull/8), stacked vào `feat/phase-07-knowledge-enrichment`; đã push, đang mở và chưa merge.
 
 Ứng dụng vẫn một HTML/CSS/Vanilla JS chạy offline lần đầu. Có dashboard hôm nay, phiên học, FSRS-6, Builder và luyện nét trong vùng Ôn tập Phase 6. Canonical/editorial/lexical/graph/recognition data Phase 7 giữ nguyên; progress/status/note/mnemonic/cặp nhầm cũ giữ riêng. Tổng **19.350 card đủ điều kiện** là khả năng sinh bài theo nguồn, không phải đã học, nội dung đã thẩm định hoặc số Kanji mới.
 
@@ -120,6 +120,7 @@ Phase 9 nên đề xuất lộ trình theo từng kỹ năng/quality gates với
 ## Commits
 
 ```text
+43b8ba7 — docs: report Phase 8 readiness scheduling storage benchmarks and limits
 bc5976e — test: verify Phase 8 practice storage regressions and offline artifact
 4ce883b — fix: keep daily review actions visible before scope controls
 70634fa — fix: isolate imported exercise type keys in personal analytics
