@@ -18,6 +18,7 @@ def coverage(bundle):
             flags={'hanViet':bool(r['hanViet']),'canonicalMeaningVi':bool(r['meaningVi']),'nodeNoteVi':r['id'] in notes,'commonVi':bool(r.get('meaningNotes',{}).get('commonVi')),'extendedVi':bool(r.get('meaningNotes',{}).get('extendedVi')),'rareVi':bool(r.get('meaningNotes',{}).get('rareVi')),'on':bool(r['onyomi']),'kun':bool(r['kunyomi']),'topics':bool(r['topics']),'mnemonic':bool(r['mnemonicVi']),'legacyWordSpelling':any(r['character'] in w['text'] for w in r['vocabulary']),'verifiedVocabularyKana':bool(related),'vocabularyVi':any(any(s.get('meaningVi') and s['id'] in c['senseIds'] for s in e['senses']) for e,c in related),'vocabularySenseEvidence':any(c['senseIds'] for _,c in related),'readingExample':any(r['id']+'|'+reading in examples for reading in r['onyomi']+r['kunyomi']),'sentences':any(r['id'] in s['kanjiIds'] for s in sentences)}
             for key,has in flags.items():
                 counts[key]=counts.get(key,0)+int(has)
+                missing.setdefault(key,[])
                 if not has:missing.setdefault(key,[]).append(r['character'])
             counts['bridgeVerifiedKana']=counts.get('bridgeVerifiedKana',0)+int(bool(bridge_rows))
         result['levels'][level]=counts;result['missing'][level]=missing

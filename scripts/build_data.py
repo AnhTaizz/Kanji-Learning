@@ -114,6 +114,8 @@ def main():
     bundle=apply_curated(bundle,load_curated(ROOT))
     from learning_data import apply_learning
     bundle=apply_learning(ROOT,bundle,kd)
+    from knowledge_data import apply_knowledge
+    bundle=apply_knowledge(ROOT,bundle,kd)
     from learning_data import learning_coverage
     validate_graph(bundle)
     validate_classification(bundle)
