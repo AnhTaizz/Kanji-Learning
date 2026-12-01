@@ -1,6 +1,6 @@
 /* Phase 6 shell: layout only; source-derived glyph/data styles stay in their modules. */
-:root{--bg:#f5f6f8;--panel:#fff;--ink:#202c3b;--muted:#526174;--line:#d7dfe7;--accent:#245c7c;--soft:#edf4f7;--shadow:none;--list-width:42%}
-[data-theme=dark]{--bg:#151c24;--panel:#1e2833;--ink:#edf2f7;--muted:#b3c0cf;--line:#425164;--accent:#9bd3ef;--soft:#293e4d}
+:root{--bg:#f5f6f8;--panel:#fff;--ink:#202c3b;--muted:#526174;--line:#d7dfe7;--accent:#245c7c;--amber:#8f5c0b;--soft:#edf4f7;--shadow:none;--list-width:42%}
+[data-theme=dark]{--bg:#151c24;--panel:#1e2833;--ink:#edf2f7;--muted:#b3c0cf;--line:#425164;--accent:#9bd3ef;--amber:#f1c46e;--soft:#293e4d}
 html,body{overflow:hidden;height:100%;font-size:14px}body{font-size:14px}
 [hidden]{display:none!important}button,input,select,textarea{min-width:0}button{touch-action:manipulation}
 .app{height:100dvh;max-width:none;padding:0;gap:0;overflow:hidden}
