@@ -2,7 +2,7 @@
 
 Đã triển khai mã nguồn, dữ liệu và HTML offline một file trên nhánh `feat/phase-07-knowledge-enrichment`, từ baseline `d5e9b793270507d883994af08104b0ae446d3343` / PR #6. Working tree ban đầu sạch; PR #1–#6 đều mở khi kiểm tra. PR Phase 7 stacked vào nhánh Phase 6, không sửa main/merge/deploy Vercel hoặc triển khai Phase 8–10.
 
-PR: **chưa xuất bản; bổ sung URL sau khi đẩy nhánh**.
+PR: [#7 — Phase 7](https://github.com/AnhTaizz/Kanji-Learning/pull/7), base `feat/phase-06-unified-workspace`, đã push; chưa merge/deploy.
 
 Kết quả nội dung: **820/2.383** canonical có nghĩa Việt (trước 84); **3,290** lexical entries, **6,351** spelling-reading combinations hợp lệ, **14,654** tổ hợp spelling-reading-sense hợp lệ, **6,887** sense nguồn, **333** sense có nghĩa Việt từ 334 hàng biên soạn. Có **176 câu nguyên tác dự án/AI**, 106 mnemonic (thêm 18), 78 topic assignments bổ sung. Tất cả nội dung Việt/câu/mapping mới là **tự rà soát, chưa thẩm định ngôn ngữ độc lập**. Không ép N2/N1 hoặc mọi sense đạt 100%.
 
@@ -160,6 +160,7 @@ Phase 8 nên xây thẻ/scheduler trên stable IDs với migration/backup rõ, c
 ## Commits
 
 ```text
+417eca5 — docs: report Phase 7 coverage provenance benchmarks and review gaps
 966dd5d — test: verify lexical enrichment regressions and publish offline evidence
 eea5648 — fix: harden curation validation and preserve reading evidence state
 17d1f6e — perf: pool repeated strings after lossless packaging benchmarks
