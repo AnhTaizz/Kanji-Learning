@@ -1,3 +1,4 @@
+const {navigate:navTo,picker,closePicker,responseMode,studyTools}=require('./ui.cjs');
 'use strict';
 const {chromium}=require('../.work/node_modules/playwright'),assert=require('node:assert/strict'),fs=require('fs'),path=require('path'),{pathToFileURL}=require('url');
 const dir=path.resolve(process.env.KANJI_EVIDENCE||'docs/evidence/phase10.4'),results=[],shots=[];
@@ -27,7 +28,7 @@ async function test(name,fn){try{await fn();results.push({name,status:'PASS'});c
  await test('Word → Kanji → Graph centers the chosen Kanji and Back has no extra graph entry',async()=>{
   await page.evaluate(id=>KanjiLexiconUI.openWord(id),await form('会社'));
   await page.locator('#wordLearningContent [data-word-part="kanji-793E"]').click();
-  await page.click('[data-workspace="graph"]');assert.equal(await page.evaluate(()=>KanjiLearning.graph.resolve(KanjiGraphUI.center).node.character),'社');
+  await navTo(page,'graph');assert.equal(await page.evaluate(()=>KanjiLearning.graph.resolve(KanjiGraphUI.center).node.character),'社');
   await page.click('#workspaceReturn');assert.equal(await page.evaluate(()=>KanjiWorkspace.mode),'library');assert.equal(await page.evaluate(()=>selected.character),'社');
   await page.click('#workspaceReturn');assert.equal(await page.evaluate(()=>KanjiWorkspace.mode),'word');assert.equal(await page.locator('#wordLearningContent .word-title').innerText(),'会社');
  });

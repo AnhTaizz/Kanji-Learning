@@ -1,3 +1,4 @@
+const {navigate:navTo,picker,closePicker,responseMode,studyTools}=require('./ui.cjs');
 'use strict';
 const { chromium } = require('../.work/node_modules/playwright');
 const assert = require('node:assert/strict');
@@ -47,7 +48,7 @@ async function measurePage(browser, targetUrl, label) {
 
   // Measure Graph canvas area ratio vs available workarea
   const g0 = Date.now();
-  await page.click('[data-workspace="graph"]');
+  await navTo(page,'graph');
   await page.locator('#graphSvg .graph-node').first().waitFor();
   const graphSwitchMs = Date.now() - g0;
   const graphMetrics = await page.evaluate(() => {
@@ -92,8 +93,8 @@ async function measurePage(browser, targetUrl, label) {
     await page.click('[data-level="N4"]');
     await page.click('#filterApply');
     assert.equal(await page.locator('.tile').count(), 169);
-    await page.click('[data-workspace="focus"]');
-    await page.click('[data-workspace="library"]');
+    await navTo(page,'focus');
+    await navTo(page,'library');
     assert.deepEqual(await page.evaluate(() => KanjiLearning.getFilters().levels), ['N4']);
     // Restore N5
     await page.click('#sidebarToggle');
@@ -125,36 +126,36 @@ async function measurePage(browser, targetUrl, label) {
     await page.locator('#kanjiOverviewWords .word-open').first().click();
     assert.equal(await page.locator('#wordLearningPanel').isVisible(),true);
     assert.equal(await page.evaluate(()=>KanjiWorkspace.mode),'word');
-    await page.click('#wordLearningBack');assert.equal(await page.evaluate(()=>KanjiWorkspace.mode),'library');
+    await page.click('#workspaceReturn');assert.equal(await page.evaluate(()=>KanjiWorkspace.mode),'library');
     const zooId=await page.evaluate(()=>KanjiLexiconUI.engine.search({query:'動物園'}).rows.find(r=>r.form.spelling==='動物園')?.form.id);assert.ok(zooId);
     await page.evaluate(id=>KanjiLexiconUI.openWord(id),zooId);
     const text=await page.locator('#wordLearningContent').innerText();for(const token of ['どうぶつえん','Động vật viên','Vườn thú'])assert(text.includes(token));
     assert.equal(await page.locator('#wordLearningContent .word-part').count(),3);
     await page.locator('#wordLearningContent .word-part').first().click();assert.equal(await page.evaluate(()=>selected.character),'動');
     await page.click('#workspaceReturn');assert.equal(await page.evaluate(()=>KanjiLexiconUI.state.wordId),zooId);
-    await page.screenshot({path:path.join(evidence,'1366-word-workspace-zoo.png')});await page.click('#wordLearningBack');
+    await page.screenshot({path:path.join(evidence,'1366-word-workspace-zoo.png')});await page.click('#workspaceReturn');
     const kyoId=await page.evaluate(()=>KanjiLexiconUI.engine.search({query:'今日'}).rows.find(r=>r.form.spelling==='今日'&&r.form.reading==='きょう')?.form.id);
-    await page.evaluate(id=>KanjiLexiconUI.openWord(id),kyoId);assert.equal(await page.locator('#wordLearningContent .part-kana').count(),0,'今日 must not split kana per character');await page.click('#wordLearningBack');
+    await page.evaluate(id=>KanjiLexiconUI.openWord(id),kyoId);assert.equal(await page.locator('#wordLearningContent .part-kana').count(),0,'今日 must not split kana per character');await page.click('#workspaceReturn');
   });
 
   await test('Radical & Component Glyph Grid Picker supports stroke grouping, multi-select dimming, recent history and Kanji result grid', async () => {
-    await page.click('[data-workspace="explorer"]');
+    await navTo(page,'explorer');
     assert.ok(await page.locator('#componentLibrary .glyph-tile').count() >= 20);
-    await page.fill('#componentQuery', '日');
+    await picker(page);await page.fill('#componentQuery', '日');
     await page.locator('#componentLibrary .glyph-tile[data-component-add="kanji-65E5"]').click();
-    await page.fill('#componentQuery', '');
+    await picker(page);await page.fill('#componentQuery', '');
     assert.ok(await page.locator('#componentLibrary .glyph-tile.dimmed').count() > 0, 'Incompatible components are dimmed');
     assert.ok(await page.locator('#componentRecent .recent-chip').count() >= 1);
     assert.ok(await page.locator('#explorerResults.explorer-grid-view .explorer-kanji-tile').count() > 0);
-    await page.click('[data-explorer-tab="radicals"]');
+    await picker(page);await page.click('[data-explorer-tab="radicals"]');
     await page.selectOption('#radicalSort', 'strokes');
     assert.ok(await page.locator('#componentLibrary .stroke-group-header').count() >= 10, '214 radicals grouped by stroke count');
   });
 
   await test('Full-Canvas Graph occupies >=85% workspace area, supports collapsible vector card, detail drawer, split toggle, reverse lookup on 古 and 2/5/10/20+ nodes', async () => {
-    await page.click('[data-workspace="library"]');
+    await navTo(page,'library');
     await page.click('.tile[data-char="語"]');
-    await page.click('[data-workspace="graph"]');
+    await navTo(page,'graph');
     await page.locator('#graphSvg .graph-node').first().waitFor();
     const ratio = await page.evaluate(() => {
       const w = document.getElementById('workarea').getBoundingClientRect();
@@ -193,7 +194,7 @@ async function measurePage(browser, targetUrl, label) {
     for (const [label, width, height] of viewports) {
       await page.setViewportSize({ width, height });
       for (const ws of workspaces) {
-        await page.click(`[data-workspace="${ws}"]`);
+        await navTo(page,ws);
         await page.waitForTimeout(80);
         const overflow = await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 1);
         assert.equal(overflow, false, `Horizontal overflow at ${label}/${ws}`);
@@ -202,14 +203,14 @@ async function measurePage(browser, targetUrl, label) {
     }
     // Dark mode check at 1366x768 & mobile
     await page.setViewportSize({ width: 1366, height: 768 });
-    await page.click('[data-workspace="library"]');
+    await navTo(page,'library');
     await page.locator('.app-menu summary').click();
     await page.click('#themeBtn');
     await page.screenshot({ path: path.join(evidence, '1366-library-dark.png') });
-    await page.click('[data-workspace="graph"]');
+    await navTo(page,'graph');
     await page.screenshot({ path: path.join(evidence, '1366-graph-dark.png') });
     await page.setViewportSize({ width: 390, height: 844 });
-    await page.click('[data-workspace="library"]');
+    await navTo(page,'library');
     await page.screenshot({ path: path.join(evidence, 'mobile-library-dark.png') });
   });
 

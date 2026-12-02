@@ -318,7 +318,9 @@ window.KanjiWorkspace = (() => {
     }
   });
 
-  document.querySelector('.workspace-nav').addEventListener('click', e => { const b = e.target.closest('[data-workspace]'); if (b) go(b.dataset.workspace); });
+  document.querySelector('.workspace-nav').addEventListener('click', e => { const b = e.target.closest('[data-workspace]'); if (b) {go(b.dataset.workspace);if(matchMedia('(max-width:650px)').matches)$('workspaceMore').open=false;} });
+  const mobileNav=matchMedia('(max-width:650px)');
+  const syncMore=()=>{$('workspaceMore').open=!mobileNav.matches};mobileNav.addEventListener('change',syncMore);syncMore();
   $('workspaceReturn').addEventListener('click', back);
   window.addEventListener('resize', applyLayout);
   $('expandWorkspace').addEventListener('click', () => { layout.expanded = !layout.expanded; applyLayout(); saveLayout(); });
@@ -385,12 +387,14 @@ window.KanjiWorkspace = (() => {
       if (!$('wordDetailDrawer').hidden) { e.preventDefault(); window.KanjiLexiconUI?.closeDrawer?.(); return; }
       if (filterOpen) { e.preventDefault(); closeFilterDrawer(); return; }
       if (mode === 'graph' && graphDrawerOpen) { e.preventDefault(); graphDrawerOpen = false; applyLayout(); return; }
+      if(mode==='explorer'&&(!$('componentPicker').hidden||!$('radicalPickerModal').hidden))return;
       if (mode !== 'library') { e.preventDefault(); back(); return; }
     }
     if (e.key === '/') { e.preventDefault(); $('searchInput').focus(); return; }
     if (e.key === '?') { e.preventDefault(); help(); return; }
     if (e.target.closest('button,a,summary,[role=button],[role=separator]')) return;
     const quick = { f: 'focus', c: 'compare', r: 'reading' };
+    if(mode==='practice'&&!$('practiceSession').hidden&&(/^[1-4]$/.test(e.key)||e.code==='Space'))return;
     if (/^[1-7]$/.test(e.key)) { e.preventDefault(); go(modes[Number(e.key) - 1]); return; }
     if (quick[e.key.toLowerCase()]) { e.preventDefault(); go(quick[e.key.toLowerCase()]); return; }
     if (['library', 'focus'].includes(mode) && ['ArrowLeft', 'ArrowRight'].includes(e.key)) { e.preventDefault(); move(e.key === 'ArrowLeft' ? -1 : 1); }

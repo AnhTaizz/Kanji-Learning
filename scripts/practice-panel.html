@@ -1,5 +1,5 @@
 <section id="practicePanel" class="panel practice-panel" hidden aria-labelledby="practiceTitle">
- <header class="practice-heading"><div><span class="eyebrow">HỌC VÀ ÔN MỖI NGÀY</span><h2 id="practiceTitle">Từng thẻ, một điều nhớ.</h2><p class="hint">Nghĩa, cách đọc và viết có lịch riêng. Tiến độ Kanji cũ vẫn do bạn đánh dấu.</p></div><button class="btn" id="practiceHome">Hôm nay</button></header>
+ <header class="practice-heading"><div><span class="eyebrow">HỌC VÀ ÔN MỖI NGÀY</span><h2 id="practiceTitle">Từng thẻ, một điều nhớ.</h2><p class="hint">Nghĩa, cách đọc và viết có lịch riêng. Tiến độ Kanji cũ vẫn do bạn đánh dấu.</p></div></header>
  <p id="practiceNotice" role="status" aria-live="polite"></p>
  <div id="practiceDashboard">
   <section id="practiceSimpleHero" class="practice-simple-hero" aria-label="Ôn tập hôm nay">
@@ -34,13 +34,13 @@
   <div class="practice-legacy"><button class="btn" id="flashBtn">Flashcard trạng thái cũ</button><span class="hint">Giữ thao tác cũ, không ghi review SRS.</span></div>
  </div>
  <section id="practiceSession" hidden aria-labelledby="practiceQuestionTitle">
-  <div class="practice-session-toolbar"><span id="practiceSessionCount"></span><button class="btn" id="practicePause">Tạm dừng</button><button class="btn" id="practiceSkip">Bỏ qua</button><button class="btn" id="practiceUndo">Hoàn tác đánh giá cuối</button></div>
+  <div class="practice-session-toolbar"><span id="practiceSessionCount"></span><button class="btn" id="practiceHome">Hôm nay</button><button class="btn" id="practicePause">Tạm dừng</button><button class="btn" id="practiceSkip">Bỏ qua</button><button class="btn" id="practiceUndo">Hoàn tác đánh giá cuối</button></div>
   <div id="practicePaused" class="practice-box" hidden><h3>Phiên đang tạm dừng</h3><p>Đáp án đang nhập được giữ. Mở lại để tiếp tục.</p><button class="btn primary" id="practiceContinue">Tiếp tục</button></div>
   <div id="practiceQuestionArea"><p id="practiceTypeLabel" class="eyebrow"></p><h3 id="practiceQuestionTitle"></h3><div id="practicePrompt" class="practice-prompt" lang="ja"></div>
    <div id="practiceResponse"></div><div id="practiceBuilder" hidden></div><div id="practiceWriting" hidden></div>
    <div class="practice-actions"><button class="btn" id="practiceCheck">Kiểm tra câu trả lời</button><button class="btn primary" id="practiceReveal">Hiện đáp án · tự đánh giá</button></div>
    <div id="practiceAnswer" class="practice-answer" hidden></div><div id="practiceRatings" class="practice-ratings" hidden></div>
-   <div class="practice-actions practice-study-tools"><button class="btn" id="practiceWord" hidden>Tra nguyên từ</button><button class="btn" id="practiceGraph">Tra chi tiết / đồ thị</button><button class="btn" id="practiceCompare">Mở so sánh</button></div><p class="hint" id="practiceHintLabel">Tra cứu hoặc dùng gợi ý chuyển lượt này sang tự đánh giá có trợ giúp.</p>
+   <details class="practice-extra-tools"><summary>Tra cứu và gợi ý</summary><div class="practice-actions practice-study-tools"><button class="btn" id="practiceWord" hidden>Tra nguyên từ</button><button class="btn" id="practiceGraph">Tra chi tiết / đồ thị</button><button class="btn" id="practiceCompare">Mở so sánh</button></div><p class="hint" id="practiceHintLabel">Tra cứu hoặc dùng gợi ý chuyển lượt này sang tự đánh giá có trợ giúp.</p></details>
   </div>
   <div id="practiceResults" class="practice-box" hidden></div>
  </section>

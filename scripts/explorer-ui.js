@@ -9,7 +9,10 @@ window.KanjiExplorerUI = (() => {
   const positions = { left: 'Trái', right: 'Phải', top: 'Trên', bottom: 'Dưới', middle: 'Giữa', nyo: 'Trái-dưới', tare: 'Trái-trên' };
   const label = node => node?.character || '◇';
   const hv = node => engine.metadata(node.id)?.hanViet || '';
-  const meaning = node => node.shortMeaningVi || (typeof node.meaningVi === 'string' ? node.meaningVi : '');
+  const meaning = node => graph.knowledge(node)?.meaningVi || '';
+  let componentReturnFocus=null;
+  function closeComponentPicker(){ $('componentPicker').hidden=true;$('componentPickerBackdrop').hidden=true;componentReturnFocus?.focus({preventScroll:true});}
+  function openComponentPicker(){componentReturnFocus=document.activeElement;$('componentPicker').hidden=false;$('componentPickerBackdrop').hidden=false;$('componentQuery').focus();}
 
   // Precompute unique corpus Kanji sets per radical number and per physical character (no double counting!)
   const radicalKanjiSet = new Map();
@@ -103,11 +106,11 @@ window.KanjiExplorerUI = (() => {
     $('explorerToggle').setAttribute('aria-pressed', 'true');
     $('explorerReturn').classList.add('hidden');
     render();
-    $('componentQuery').focus();
+    $('openRadicalPicker').focus();
   }
 
   function close({ navigate = true } = {}) {
-    closeRadicalModal();
+    closeRadicalModal();closeComponentPicker();
     active = false;
     $('explorerPanel').classList.add('hidden');
     document.querySelector('.app').classList.remove('explorer-open');
@@ -211,7 +214,7 @@ window.KanjiExplorerUI = (() => {
     const isDimmed = Boolean(compatible && !isSelected && !compatible.has(m.node.id) && !compatible.has(m.node.physicalNodeId) && !(m.node.character && compatible.has('char:' + m.node.character)));
     const variantsHint = m.node.variants?.length ? ` (${m.node.variants.map(v => v.character).join(', ')})` : '';
     const title = [label(m.node) + variantsHint, hv(m.node), meaning(m.node), m.strokeCount ? m.strokeCount + ' nét' : ''].filter(Boolean).join(' · ');
-    return `<button class="glyph-tile${isSelected ? ' selected' : ''}${isDimmed ? ' dimmed' : ''}" ${attrName}="${esc(m.node.id)}" aria-pressed="${isSelected}" title="${esc(title)}"><span class="component-preview">${preview(m.node)}</span><span class="glyph-tile-hv">${esc(hv(m.node) || (m.node.number ? '#' + m.node.number : ''))}</span><small>${m.strokeCount ?? '?'}</small></button>`;
+    return `<button class="glyph-tile${isSelected ? ' selected' : ''}${isDimmed ? ' dimmed' : ''}" ${attrName}="${esc(m.node.id)}" aria-pressed="${isSelected}" title="${esc(title)}"><span class="component-preview">${preview(m.node)}</span><span class="glyph-tile-hv">${esc(hv(m.node) || (m.node.number ? '#' + m.node.number : ''))}</span><span class="glyph-tile-meaning">${esc(meaning(m.node)||'Chưa có nghĩa Việt')}</span><small>${m.strokeCount ?? '?'}</small></button>`;
   }
 
   function renderLibrary() {
@@ -310,7 +313,7 @@ window.KanjiExplorerUI = (() => {
     $('componentSelections').innerHTML = criteria.map((c, i) => {
       const n = graph.findNode(c.nodeId);
       return `<div class="component-selection"><b lang="ja">${esc(label(n))}</b><span class="selection-hv">${esc(hv(n))}</span><label class="selection-mini">×<input type="number" min="1" max="10" value="${c.minOccurrences}" data-component-count="${i}" aria-label="Số lần xuất hiện"></label><select class="selection-mini" data-component-position="${i}" aria-label="Vị trí"><option value="">Mọi vị trí</option>${Object.entries(positions).map(([p, text]) => `<option value="${p}"${c.position === p ? ' selected' : ''}>${text}</option>`).join('')}</select><button class="btn" data-component-remove="${i}" aria-label="Bỏ ${esc(label(n))}">×</button></div>`;
-    }).join('') || '<span class="hint">Chọn một hoặc nhiều bộ thủ / thành phần ở lưới bên trái để lọc.</span>';
+    }).join('') || '<span class="hint">Chọn bộ thủ hoặc thêm thành phần để tìm Kanji.</span>';
   }
 
   function renderResults() {
@@ -318,13 +321,13 @@ window.KanjiExplorerUI = (() => {
     let result = { rows: [], total: 0 };
     try {
       if (tab === 'components') {
-        result = engine.search(criteria, {
+        result = criteria.length?engine.search(criteria, {
           ...opts,
           operator: $('componentOperator').value,
           recursive: $('componentRecursive').value === 'all',
           includePartial: $('componentPartial').checked,
           independentBranches: $('componentIndependent').checked,
-        });
+        }):{rows:classificationIndex.query(opts.filters).filter(r=>!opts.allowedIds||opts.allowedIds.has(r.id)).slice(0,120).map(record=>({record,evidence:[]})),total:classificationIndex.query(opts.filters).filter(r=>!opts.allowedIds||opts.allowedIds.has(r.id)).length};
       }
       if (tab === 'families' && familyNode) {
         result = engine.family(familyNode, opts);
@@ -390,6 +393,10 @@ window.KanjiExplorerUI = (() => {
   $('explorerClose').addEventListener('click', close);
   $('explorerReturn').addEventListener('click', () => open(tab));
   $('openRadicalPicker').addEventListener('click', openRadicalModal);
+  $('openComponentPicker').addEventListener('click',openComponentPicker);
+  $('componentPickerClose').addEventListener('click',closeComponentPicker);
+  $('componentPickerBackdrop').addEventListener('click',closeComponentPicker);
+  $('componentPicker').addEventListener('keydown',e=>{if(e.key==='Escape'){e.preventDefault();e.stopPropagation();closeComponentPicker();}if(e.key==='Tab'){const items=[...$('componentPicker').querySelectorAll('button,input,select')].filter(x=>!x.disabled&&x.getClientRects().length),first=items[0],last=items.at(-1);if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}}});
   $('radicalModalClose').addEventListener('click', closeRadicalModal);
   $('radicalModalBackdrop').addEventListener('click', closeRadicalModal);
   $('radicalModalQuery').addEventListener('input', renderRadicalModal);

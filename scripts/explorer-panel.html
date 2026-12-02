@@ -2,20 +2,24 @@
  <div class="explorer-heading">
   <div class="explorer-heading-main">
    <h2>Bộ thủ &amp; Cấu tạo</h2>
-   <nav id="explorerTabs" class="segmented" aria-label="Chế độ khám phá">
-    <button data-explorer-tab="components" aria-pressed="true">Thành phần</button>
-    <button data-explorer-tab="radicals" aria-pressed="false">214 bộ thủ</button>
-    <button data-explorer-tab="families" aria-pressed="false">Họ chữ</button>
-   </nav>
+
   </div>
   <div class="explorer-heading-actions">
-   <button class="btn" id="openRadicalPicker">214 bộ thủ (Modal)</button>
+   <button class="btn" id="openRadicalPicker">Chọn bộ thủ</button>
+   <button class="btn" id="openComponentPicker">Thêm thành phần</button>
    <button class="btn" id="drawComponent">✎ Vẽ thành phần</button>
    <button id="explorerClose" class="btn">Về thư viện</button>
   </div>
  </div>
  <div class="explorer-layout">
-  <aside class="component-library">
+  <div id="componentPickerBackdrop" class="drawer-backdrop" hidden></div>
+  <aside id="componentPicker" class="component-library component-picker-dialog" role="dialog" aria-modal="true" aria-labelledby="componentPickerTitle" hidden>
+   <div class="drawer-head"><h3 id="componentPickerTitle">Thư viện thành phần · nâng cao</h3><button class="btn" id="componentPickerClose">Xong</button></div>
+   <nav id="explorerTabs" class="segmented" aria-label="Chế độ khám phá">
+    <button data-explorer-tab="components" aria-pressed="true">Thành phần</button>
+    <button data-explorer-tab="radicals" aria-pressed="false">214 bộ thủ</button>
+    <button data-explorer-tab="families" aria-pressed="false">Họ chữ</button>
+   </nav>
    <div class="explorer-picker-bar">
     <input id="componentQuery" type="search" placeholder="Tìm ký tự, Hán Việt, tên bộ (vd: thủy, 木)…" aria-label="Tìm ký tự, Hán Việt hoặc tên bộ thủ">
     <div class="explorer-stroke-inputs">

@@ -51,7 +51,7 @@ window.KanjiLexiconUI = (() => {
     return segments.map(seg => seg.hit ? `<mark class="kana-hit">${esc(seg.text)}</mark>` : esc(seg.text)).join('');
   }
 
-  function cards(rows, targetKanjiId = null) {
+  function cards(rows, targetKanjiId = null, primaryOnly = true) {
     const targetChar = targetKanjiId ? kanjiById.get(targetKanjiId)?.character : null;
     const translated = rows.filter(r => r.meaningVi?.length);
     const untranslated = rows.filter(r => !r.meaningVi?.length);
@@ -59,7 +59,7 @@ window.KanjiLexiconUI = (() => {
     const rowHtml = r => {
       const wl = engine.wordLearning(r.form.id);
       const hvText = wl?.hanViet || '';
-      return `<article class="lexical-word compact-word-row" data-lexical-form="${esc(r.form.id)}"><div class="word-row-top"><strong lang="ja">${highlightSpelling(r.form.spelling, targetChar)}</strong><span class="kana" lang="ja">${highlightKana(r.form.id, r.form.reading, targetKanjiId)}</span>${hvText ? `<span class="lexical-hanviet">${esc(hvText)}</span>` : ''}</div><div class="word-row-bottom"><button class="word-open" data-open-lexical="${esc(r.form.id)}" aria-label="Học từ ${esc(r.form.spelling)}">${esc(r.meaningVi.join('; ') || 'Chưa có nghĩa Việt')} <span aria-hidden="true">→</span></button></div></article>`;
+      return `<article class="lexical-word compact-word-row" data-lexical-form="${esc(r.form.id)}"><div class="word-row-top"><strong lang="ja">${highlightSpelling(r.form.spelling, targetChar)}</strong><span class="kana" lang="ja">${highlightKana(r.form.id, r.form.reading, targetKanjiId)}</span>${hvText ? `<span class="lexical-hanviet">${esc(hvText)}</span>` : ''}</div><div class="word-row-bottom"><button class="word-open" data-open-lexical="${esc(r.form.id)}" aria-label="Học từ ${esc(r.form.spelling)}">${esc((primaryOnly?r.meaningVi.slice(0,1):r.meaningVi).join('; ') || 'Chưa có nghĩa Việt')} <span aria-hidden="true">→</span></button></div></article>`;
     };
 
     if (!translated.length) {
@@ -88,7 +88,7 @@ window.KanjiLexiconUI = (() => {
     if (target.dataset.view === key) return;
     target.dataset.view = key;
     const rows = engine.overview(id, { reading: overviewReading, limit: mode === 'focus' ? 4 : 5 });
-    target.innerHTML = `<div class="section-head"><h3>${overviewReading ? 'Từ có âm ' + esc(overviewReading) : 'Từ vựng tiêu biểu'}</h3><div class="section-head-actions">${overviewReading ? '<button class="btn" data-overview-clear>Bỏ lọc âm</button>' : ''}${mode !== 'focus' ? '<button class="btn" data-overview-all>Xem thêm</button>' : ''}</div></div>${rows.length ? cards(rows, id) : '<p class="lexical-gap">Chưa có từ phù hợp cho âm này.</p>'}`;
+    target.innerHTML = `<div class="section-head"><h3>${overviewReading ? 'Từ có âm ' + esc(overviewReading) : 'Từ vựng tiêu biểu'}</h3><div class="section-head-actions">${overviewReading ? '<button class="btn" data-overview-clear>Bỏ lọc âm</button>' : ''}${mode !== 'focus' ? '<button class="btn" data-overview-all>Xem thêm</button>' : ''}</div></div>${rows.length ? cards(rows, id, mode==='focus') : '<p class="lexical-gap">Chưa có từ phù hợp cho âm này.</p>'}`;
   }
 
   function mapHtml(id) {
@@ -165,7 +165,8 @@ window.KanjiLexiconUI = (() => {
     if (!row) return '<p>Chọn từ để xem chi tiết.</p>';
     const { form: c, senses } = row;
     const examples = engine.sentences({ combinationId: c.id });
-    return `<h3 class="word-title" lang="ja">${highlightSpelling(c.spelling)}</h3><p class="word-kana" lang="ja">${esc(c.reading)}</p><p class="hint">Cách đọc cả từ${c.alignmentStatus === 'unresolved' ? ' · chưa tách theo từng chữ' : ''}</p>${senses.map(s => `<section class="sense"><small>Nghĩa ${s.index}${posVi(s.pos) ? ' · ' + esc(posVi(s.pos)) : ''}</small><p>${esc(s.meaningVi.join('; ') || 'Chưa có nghĩa Việt')}</p></section>`).join('')}${wordBridgeHtml(c.id, slotId)}${examples.length ? `<h4>Câu ví dụ</h4>${examples.slice(0, 4).map(s => `<article class="word-example"><p lang="ja">${charHtml(s.text)}</p><p>${esc(s.meaningVi)}</p><button class="btn" data-open-sentence="${esc(s.id)}">Đọc câu</button></article>`).join('')}` : ''}`;
+    const senseHtml=(s,i)=>`<section class="sense">${senses.length>1||posVi(s.pos)?`<small>${senses.length>1?'Nghĩa '+(i+1):''}${posVi(s.pos)?(senses.length>1?' · ':'')+esc(posVi(s.pos)):''}</small>`:''}<p>${esc(s.meaningVi.join('; ')||'Chưa có nghĩa Việt')}</p></section>`;
+    return `<h3 class="word-title" lang="ja">${highlightSpelling(c.spelling)}</h3><p class="word-kana" lang="ja">${esc(c.reading)}</p><p class="hint">Cách đọc cả từ${c.alignmentStatus === 'unresolved' ? ' · chưa tách theo từng chữ' : ''}</p>${senses.slice(0,1).map(senseHtml).join('')}${senses.length>1?`<details class="word-more-senses"><summary>${senses.length-1} nghĩa khác</summary>${senses.slice(1).map((s,i)=>senseHtml(s,i+1)).join('')}</details>`:''}${wordBridgeHtml(c.id, slotId)}${examples.length ? `<h4>Câu ví dụ</h4>${examples.slice(0, 4).map(s => `<article class="word-example"><p lang="ja">${charHtml(s.text)}</p><p>${esc(s.meaningVi)}</p><button class="btn" data-open-sentence="${esc(s.id)}">Đọc câu</button></article>`).join('')}` : ''}`;
   }
 
   function renderInspector() {
@@ -184,7 +185,7 @@ window.KanjiLexiconUI = (() => {
   }
   function renderWord() {
     if(!wordId||!engine.form(wordId))return;
-    $('wordLearningContent').innerHTML=wordDetailHtml(wordId,'workspaceWordParts')+relatedHtml(wordId);
+    $('wordLearningContent').innerHTML='<div class="word-study-grid"><section class="word-main">'+wordDetailHtml(wordId,'workspaceWordParts')+'</section>'+relatedHtml(wordId)+'</div>';
   }
   function relatedHtml(id) {
     const model=engine.wordLearning(id),seen=new Set([id]),rows=[];

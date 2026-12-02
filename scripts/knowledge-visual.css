@@ -86,3 +86,80 @@
   .word-related .lexical-word-list {grid-template-columns:1fr}
   #workspaceReturn {position:sticky;right:0;z-index:2;box-shadow:-4px 0 10px var(--panel)}
 }
+
+/* Follow-up: useful learning content occupies the available width. */
+.word-learning-content {max-width:1720px;padding:22px clamp(18px,3vw,48px)}
+.word-study-grid {display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:32px;align-items:start}
+.word-main {min-width:0}
+.word-study-grid .word-related {margin:0;padding:0 0 0 28px;border-top:0;border-left:1px solid var(--line);min-width:0}
+.word-study-grid .word-related h3 {margin-top:0}
+.word-more-senses {margin:14px 0}
+.word-more-senses summary {cursor:pointer;padding:8px 0}
+.compact-word-row {cursor:pointer}
+.compact-word-row:hover {border-color:var(--on-edge);background:var(--on-bg)}
+.compact-word-row:focus-within {outline:2px solid var(--on-edge)}
+#wordLearningPanel>.lexical-heading,#readingPanel .lexical-heading #readingBack {display:none}
+[data-workspace="focus"] .detail-panel {max-width:1480px!important}
+[data-workspace="focus"] .focus-grid {grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+[data-workspace="focus"] .focus-stage {padding-top:12px}
+[data-workspace="focus"] .focus-mnemonic-box {margin-top:4px}
+[data-workspace="focus"] .focus-mnemonic-card {padding:16px;background:var(--mnemonic-bg);color:var(--mnemonic-ink);border:1px solid var(--mnemonic-edge);border-radius:12px}
+[data-workspace="focus"] .focus-mnemonic-card blockquote {font-size:17px;line-height:1.65;margin:12px 0}
+.answers-hidden .focus-mnemonic-box {visibility:hidden}
+#graphDna {touch-action:none}
+#graphDna>ul {min-width:0;width:max-content;transform-origin:0 0}
+.explorer-layout {grid-template-columns:minmax(0,1fr)}
+.explorer-heading {align-items:center;flex-wrap:wrap}
+.explorer-heading-actions {flex-wrap:wrap}
+.component-picker-dialog {position:fixed;inset:6vh max(20px,calc((100vw - 1120px)/2));z-index:91;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px;overflow:auto;box-shadow:0 16px 60px #0005}
+.component-picker-dialog .drawer-head {display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:14px}
+.component-picker-dialog #explorerTabs {margin-bottom:16px}
+.component-picker-dialog .component-glyph-grid,.radical-modal .component-glyph-grid {grid-template-columns:repeat(auto-fill,minmax(108px,1fr))!important}
+.component-picker-dialog .glyph-tile,.radical-modal .glyph-tile {min-height:130px;height:auto;padding:12px 8px;justify-content:flex-start}
+.glyph-tile .glyph-tile-hv {font-size:15px}
+.glyph-tile-meaning {font-size:14px;line-height:1.45;white-space:normal;overflow-wrap:anywhere;color:var(--ink)}
+#componentPickerBackdrop {z-index:90}
+.workspace-more {display:contents}
+.workspace-more>summary {display:none}
+.workspace-more-items {display:contents}
+.practice-panel.is-studying {max-width:none;padding:16px 32px}
+.practice-panel.is-studying>.practice-heading {display:none}
+.app[data-workspace="practice"]:has(#practicePanel.is-studying)>.topbar {display:none}
+.practice-panel.is-studying.answer-revealed .practice-prompt {font-size:52px;min-height:0;margin:8px 0}
+.practice-panel.is-studying.answer-revealed .practice-ratings {margin:16px 0}
+.practice-panel.is-studying>.practice-heading .eyebrow {display:none}
+.practice-panel.is-studying #practiceQuestionArea {max-width:1000px;margin:0 auto;text-align:center}
+.practice-panel.is-studying .practice-prompt {font-size:clamp(44px,6vw,80px);line-height:1.35;white-space:pre-wrap;margin:24px 0;min-height:104px;display:flex;align-items:center;justify-content:center}
+.practice-panel.is-studying .practice-actions {justify-content:center}
+#practiceReveal {font-size:20px;min-height:56px;padding:12px 32px}
+.practice-response-controls {display:block;margin:16px auto;text-align:left;width:fit-content;max-width:100%}
+.practice-response-controls summary,.practice-extra-tools summary {cursor:pointer;padding:8px;color:var(--muted)}
+.practice-response-controls label {display:block;padding:12px}
+.practice-panel.is-studying .practice-answer {text-align:left;font-size:17px}
+.practice-panel.is-studying .practice-ratings button {align-items:center;font-size:19px}
+.practice-extra-tools {margin-top:20px;text-align:left}
+.practice-panel.is-studying .practice-choices,.practice-panel.is-studying .practice-input {margin:auto}
+.practice-panel.is-studying .practice-writing-layout,.practice-panel.is-studying #practiceBuilder {text-align:left}
+@media(max-width:900px) {
+ .word-study-grid {grid-template-columns:1fr;gap:24px}
+ .word-study-grid .word-related {border-left:0;border-top:1px solid var(--line);padding:20px 0 0}
+}
+@media(max-width:650px) {
+ .workspace-nav {display:flex!important;flex-wrap:nowrap!important;gap:4px!important;padding:6px!important;overflow:visible!important;position:relative}
+ .workspace-nav>.btn,.workspace-more>summary {font-size:13px;padding:8px 7px;white-space:nowrap;min-height:42px}
+ .workspace-more {display:block}
+ .workspace-more>summary {display:block;list-style:none}
+ .workspace-more-items {display:flex;flex-direction:column;gap:8px;position:absolute;right:8px;top:100%;width:210px;background:var(--panel);padding:12px;border:1px solid var(--line);border-radius:12px;box-shadow:0 12px 30px #0004;z-index:80}
+ .workspace-more:not([open])>.workspace-more-items {display:none}
+ #sidebarToggle {display:none}
+ [data-workspace="library"] #sidebarToggle {display:block}
+ #workspaceReturn {font-size:0;min-width:42px;grid-column:auto;width:auto;margin-left:auto;flex:0 0 42px}
+ #workspaceReturn::after {content:'←';font-size:20px}
+ .component-picker-dialog {inset:0;padding:16px;border-radius:0}
+ #graphDna {padding:20px 16px 70px!important}
+ [data-workspace="focus"] .focus-grid {grid-template-columns:1fr;gap:20px}
+ .practice-panel.is-studying {padding:12px}
+ .practice-panel.is-studying .practice-prompt {font-size:46px;margin:20px 0}
+ .practice-panel.is-studying .practice-ratings {gap:8px}
+ .practice-panel.is-studying .practice-ratings button {font-size:18px}
+}

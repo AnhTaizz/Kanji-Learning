@@ -1,3 +1,4 @@
+const {navigate:navTo,picker,closePicker,responseMode,studyTools}=require('./ui.cjs');
 'use strict';
 const { chromium } = require('../.work/node_modules/playwright');
 const assert = require('node:assert/strict');
@@ -37,11 +38,11 @@ async function test(name, fn) {
 
   await test('Navigation correctness: 日 -> Graph -> Library -> 国 -> Graph shows 国 (1 click)', async () => {
     await page.click('.tile[data-char="日"]');
-    await page.click('button[data-workspace="graph"]');
+    await navTo(page,'graph');
     assert.equal(await page.evaluate(() => KanjiLearning.graph.resolve(KanjiGraphUI.center)?.node.character), '日');
-    await page.click('button[data-workspace="library"]');
+    await navTo(page,'library');
     await page.click('.tile[data-char="国"]');
-    await page.click('button[data-workspace="graph"]');
+    await navTo(page,'graph');
     assert.equal(await page.evaluate(() => KanjiLearning.graph.resolve(KanjiGraphUI.center)?.node.character), '国');
   });
 
@@ -61,7 +62,7 @@ async function test(name, fn) {
 
   await test('Graph -> Focus keeps exact Kanji, has zero duplicate mnemonic, zero inherited scroll, and hides answers without leaks', async () => {
     await page.evaluate(() => KanjiGraphUI.open('国'));
-    await page.click('button[data-workspace="focus"]');
+    await navTo(page,'focus');
     assert.equal(await page.locator('.detail-title h2').textContent(), '国');
     assert.equal(await page.evaluate(() => $('detailScroll').scrollTop), 0);
     const visibleBlockquotes = await page.locator('#detailScroll blockquote:visible').count();
@@ -73,7 +74,7 @@ async function test(name, fn) {
   });
 
   await test('Compact Kanji tiles have no visible status text, soft status tints, and distinct selection border', async () => {
-    await page.click('button[data-workspace="library"]');
+    await navTo(page,'library');
     const statusVisible = await page.locator('.tile .tile-status').first().evaluate(el => {
       const r = el.getBoundingClientRect();
       return r.width > 2 && r.height > 2;
@@ -96,7 +97,7 @@ async function test(name, fn) {
   });
 
   await test('214-Radical Picker has exact 214 unique radicals and basic Component Picker has zero duplicate characters across the entire list', async () => {
-    await page.click('button[data-workspace="explorer"]');
+    await navTo(page,'explorer');
     const dedupCheck = await page.evaluate(() => {
       const radicals = KanjiExplorerUI.getUnique214Radicals({ sort: 'popular' });
       const uniqueNums = new Set(radicals.map(r => r.node.number));
@@ -127,7 +128,7 @@ async function test(name, fn) {
   });
 
   await test('Simple Review UX: 1-click cold start, 6 presets, and Free Practice does not mutate FSRS history', async () => {
-    await page.click('button[data-workspace="practice"]');
+    await navTo(page,'practice');
     assert.equal(await page.locator('#practicePresets [data-practice-preset]').count(), 6);
     await page.screenshot({ path: path.join(evidence, '1366-practice.png') });
     const eventsBefore = await page.evaluate(() => KanjiPracticeUI.store.state().events.length);
@@ -142,7 +143,7 @@ async function test(name, fn) {
   });
 
   await test('Vocabulary diversity for 日 avoids 5 weekday words in overview', async () => {
-    await page.click('button[data-workspace="library"]');
+    await navTo(page,'library');
     await page.click('.tile[data-char="日"]');
     const words = await page.locator('#kanjiOverviewWords .lexical-word strong').allTextContents();
     const weekdayCount = words.filter(w => w.endsWith('曜日')).length;
