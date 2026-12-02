@@ -8,7 +8,7 @@ test('Contextual Hán Việt selections are canonical, evidence-backed and propa
  for(const r of b.records.filter(r=>curation.records[r.character])){const patch=curation.records[r.character];assert.equal(r.hanViet,patch.primary,r.character);assert.deepEqual(r.hanVietSelection.evidence,patch.evidence);assert(patch.evidence.some(e=>e.sourceId==='kanjidic2'&&e.version===b.sources.kanjidic2.sha256Xml));}
  assert.equal(b.records.find(r=>r.character==='会').hanViet,'Hội');assert(b.records.find(r=>r.character==='会').hanVietAlternatives.includes('Cối'));
  for(const [ch,hv] of [['着','Trước'],['戦','Chiến'],['伝','Truyền'],['払','Phất'],['鶏','Kê'],['容','Dung']])assert.equal(b.records.find(r=>r.character===ch).hanViet,hv);
- for(const [ch,hv] of [['侖','Luân'],['聶','Nhiếp']])assert.equal(b.componentNodes.find(r=>r.character===ch&&r.kind==='component').hanViet,hv);
+ for(const [ch,hv] of [['侖','Luân'],['聶','Nhiếp'],['劦','Hiệp'],['并','Tịnh'],['卅','Tạp']])assert.equal(b.componentNodes.find(r=>r.character===ch&&r.kind==='component').hanViet,hv);
  assert(!b.records.find(r=>r.character==='着').hanVietAlternatives.includes('Khán'));
  for(const ch of ['畑','込','枠']){const r=b.records.find(r=>r.character===ch);assert.equal(r.hanViet,null);assert.deepEqual(r.hanVietAlternatives,[]);assert(r.hanVietSelection.previousPrimary);assert(r.validationStatus.missingFields.includes('hanViet'));}
  for(const [word,hv] of [['会員','Hội viên'],['会議','Hội nghị'],['会社','Hội xã'],['社会','Xã hội'],['宴会','Yến hội'],['銀行','Ngân hàng'],['音楽','Âm nhạc']]){assert(exact(word),word);assert.equal(engine.wordLearning(exact(word).form.id).hanViet,hv,word);}

@@ -23145,8 +23145,10 @@
       "character": "卅",
       "kind": "component",
       "primary": "Tạp",
-      "alternatives": [],
-      "status": "source-inventory-checked-not-independently-reviewed",
+      "alternatives": [
+        "Táp"
+      ],
+      "status": "editorial-context-selection-pending-human-review",
       "semanticLabel": null
     },
     {
@@ -24348,16 +24350,16 @@
       "id": "component-5E76",
       "character": "并",
       "kind": "component",
-      "primary": "Bạng",
+      "primary": "Tịnh",
       "alternatives": [
-        "Bính",
         "Bình",
+        "Bính",
         "Phanh",
         "Tinh",
         "Tính",
-        "Tịnh"
+        "Tỉnh"
       ],
-      "status": "source-inventory-checked-not-independently-reviewed",
+      "status": "editorial-context-selection-pending-human-review",
       "semanticLabel": null
     },
     {
@@ -28427,11 +28429,9 @@
       "id": "component-52A6",
       "character": "劦",
       "kind": "component",
-      "primary": "Động",
-      "alternatives": [
-        "Hiệp"
-      ],
-      "status": "source-inventory-checked-not-independently-reviewed",
+      "primary": "Hiệp",
+      "alternatives": [],
+      "status": "editorial-context-selection-pending-human-review",
       "semanticLabel": null
     },
     {

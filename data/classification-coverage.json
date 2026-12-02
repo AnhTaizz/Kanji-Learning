@@ -33,7 +33,7 @@
     "N3": {
       "total": 387,
       "sourceJlpt": 387,
-      "topic": 271,
+      "topic": 371,
       "structure": 335,
       "radical": 387,
       "strokes": 387,
@@ -83,141 +83,141 @@
       "id": "topic:quantity",
       "nameVi": "Số lượng và đo lường",
       "dimension": "topic",
-      "direct": 21,
-      "inclusive": 51
+      "direct": 27,
+      "inclusive": 59
     },
     {
       "id": "topic:time",
       "nameVi": "Thời gian",
       "dimension": "topic",
-      "direct": 40,
-      "inclusive": 51
+      "direct": 45,
+      "inclusive": 60
     },
     {
       "id": "topic:space",
       "nameVi": "Không gian và phương hướng",
       "dimension": "topic",
       "direct": 10,
-      "inclusive": 40
+      "inclusive": 45
     },
     {
       "id": "topic:people",
       "nameVi": "Con người và gia đình",
       "dimension": "topic",
-      "direct": 33,
-      "inclusive": 45
+      "direct": 45,
+      "inclusive": 60
     },
     {
       "id": "topic:body",
       "nameVi": "Cơ thể và sức khỏe",
       "dimension": "topic",
-      "direct": 37,
-      "inclusive": 37
+      "direct": 50,
+      "inclusive": 50
     },
     {
       "id": "topic:nature",
       "nameVi": "Thiên nhiên và môi trường",
       "dimension": "topic",
-      "direct": 25,
-      "inclusive": 38
+      "direct": 27,
+      "inclusive": 43
     },
     {
       "id": "topic:living",
       "nameVi": "Động vật và thực vật",
       "dimension": "topic",
-      "direct": 9,
-      "inclusive": 16
+      "direct": 10,
+      "inclusive": 20
     },
     {
       "id": "topic:food",
       "nameVi": "Ăn uống",
       "dimension": "topic",
-      "direct": 8,
-      "inclusive": 8
+      "direct": 10,
+      "inclusive": 10
     },
     {
       "id": "topic:daily",
       "nameVi": "Sinh hoạt hằng ngày",
       "dimension": "topic",
-      "direct": 27,
-      "inclusive": 27
+      "direct": 43,
+      "inclusive": 43
     },
     {
       "id": "topic:education",
       "nameVi": "Giáo dục và học tập",
       "dimension": "topic",
-      "direct": 25,
-      "inclusive": 25
+      "direct": 29,
+      "inclusive": 29
     },
     {
       "id": "topic:language",
       "nameVi": "Ngôn ngữ và giao tiếp",
       "dimension": "topic",
-      "direct": 53,
-      "inclusive": 63
+      "direct": 63,
+      "inclusive": 75
     },
     {
       "id": "topic:movement",
       "nameVi": "Hoạt động và chuyển động",
       "dimension": "topic",
-      "direct": 77,
-      "inclusive": 77
+      "direct": 105,
+      "inclusive": 105
     },
     {
       "id": "topic:places",
       "nameVi": "Địa điểm và giao thông",
       "dimension": "topic",
-      "direct": 31,
-      "inclusive": 38
+      "direct": 36,
+      "inclusive": 43
     },
     {
       "id": "topic:work",
       "nameVi": "Công việc và nghề nghiệp",
       "dimension": "topic",
-      "direct": 49,
-      "inclusive": 49
+      "direct": 53,
+      "inclusive": 53
     },
     {
       "id": "topic:economy",
       "nameVi": "Tiền bạc và kinh tế",
       "dimension": "topic",
-      "direct": 33,
-      "inclusive": 33
+      "direct": 37,
+      "inclusive": 37
     },
     {
       "id": "topic:society",
       "nameVi": "Xã hội và văn hóa",
       "dimension": "topic",
-      "direct": 76,
-      "inclusive": 76
+      "direct": 87,
+      "inclusive": 87
     },
     {
       "id": "topic:mind",
       "nameVi": "Cảm xúc và tâm lý",
       "dimension": "topic",
-      "direct": 48,
-      "inclusive": 48
+      "direct": 61,
+      "inclusive": 61
     },
     {
       "id": "topic:qualities",
       "nameVi": "Tính chất và trạng thái",
       "dimension": "topic",
-      "direct": 88,
-      "inclusive": 88
+      "direct": 111,
+      "inclusive": 111
     },
     {
       "id": "topic:technology",
       "nameVi": "Khoa học và công nghệ",
       "dimension": "topic",
-      "direct": 7,
-      "inclusive": 7
+      "direct": 8,
+      "inclusive": 8
     },
     {
       "id": "topic:abstract",
       "nameVi": "Khái niệm trừu tượng",
       "dimension": "topic",
-      "direct": 61,
-      "inclusive": 61
+      "direct": 64,
+      "inclusive": 64
     },
     {
       "id": "topic:numbers",
@@ -230,8 +230,8 @@
       "id": "topic:measurement",
       "nameVi": "Đo lường và phần lượng",
       "dimension": "topic",
-      "direct": 18,
-      "inclusive": 18
+      "direct": 20,
+      "inclusive": 20
     },
     {
       "id": "topic:calendar",
@@ -244,8 +244,8 @@
       "id": "topic:dayparts",
       "nameVi": "Thời điểm trong ngày",
       "dimension": "topic",
-      "direct": 5,
-      "inclusive": 5
+      "direct": 9,
+      "inclusive": 9
     },
     {
       "id": "topic:directions",
@@ -258,43 +258,43 @@
       "id": "topic:position",
       "nameVi": "Vị trí và khoảng cách",
       "dimension": "topic",
-      "direct": 23,
-      "inclusive": 23
+      "direct": 28,
+      "inclusive": 28
     },
     {
       "id": "topic:family",
       "nameVi": "Gia đình",
       "dimension": "topic",
-      "direct": 14,
-      "inclusive": 14
+      "direct": 18,
+      "inclusive": 18
     },
     {
       "id": "topic:weather",
       "nameVi": "Thời tiết",
       "dimension": "topic",
-      "direct": 4,
-      "inclusive": 4
+      "direct": 5,
+      "inclusive": 5
     },
     {
       "id": "topic:land-water",
       "nameVi": "Địa hình và nước",
       "dimension": "topic",
-      "direct": 11,
-      "inclusive": 11
+      "direct": 13,
+      "inclusive": 13
     },
     {
       "id": "topic:plants",
       "nameVi": "Cây cối",
       "dimension": "topic",
-      "direct": 8,
-      "inclusive": 8
+      "direct": 11,
+      "inclusive": 11
     },
     {
       "id": "topic:reading",
       "nameVi": "Đọc và viết",
       "dimension": "topic",
-      "direct": 12,
-      "inclusive": 12
+      "direct": 14,
+      "inclusive": 14
     },
     {
       "id": "topic:transport",
@@ -374,7 +374,7 @@
       "grade": 0
     },
     "N3": {
-      "topic": 116,
+      "topic": 16,
       "structure": 52,
       "frequency": 5,
       "grade": 0

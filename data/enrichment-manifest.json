@@ -252,6 +252,46 @@
       "inputSha256": "b7fa2d87fbea21a1dbe6d5d63f3f561b00db0f40d07c3e843c4fa4d15c12c75e",
       "reviewStatus": "llm-editorial-review-human-review-pending",
       "reviewPass": "separate-llm-self-review-no-independent-human-review"
+    },
+    {
+      "id": "10.4-vocabulary-010",
+      "kind": "vocabulary",
+      "path": "data/enrichment-batches/10.4-vocabulary-010.tsv",
+      "sha256": "1243bc935fb1414b9ba7105d7171cef37b09db7570a9af5bdc8c88872022a322",
+      "rows": 100,
+      "inputSha256": "bb8023e6cb8e8d3ba99052e2cfd589171375ffaad504907dd0a15a7cee4275c9",
+      "reviewStatus": "llm-editorial-review-human-review-pending",
+      "reviewPass": "separate-llm-self-review-no-independent-human-review"
+    },
+    {
+      "id": "10.4-vocabulary-011",
+      "kind": "vocabulary",
+      "path": "data/enrichment-batches/10.4-vocabulary-011.tsv",
+      "sha256": "aad4b1c209a08508e9134e134f15acebaaa01723c2a79dcf9a8b94254dee7530",
+      "rows": 100,
+      "inputSha256": "59bab3acb37a598c8219708f554f42b7ad8c04e82eb136a125d2038611889a92",
+      "reviewStatus": "llm-editorial-review-human-review-pending",
+      "reviewPass": "separate-llm-self-review-no-independent-human-review"
+    },
+    {
+      "id": "10.4-topics-005",
+      "kind": "topics",
+      "path": "data/enrichment-batches/10.4-topics-005.tsv",
+      "sha256": "2d57b86f865cecdba0c2e652b0b5dc18d2268af682cb177c04d29dbb5380e123",
+      "rows": 100,
+      "inputSha256": "07b6eee1c2e315dcaaa9bbef7738b80180923ea96e370f7d03c0aa504595af89",
+      "reviewStatus": "llm-editorial-review-human-review-pending",
+      "reviewPass": "separate-llm-self-review-no-independent-human-review"
+    },
+    {
+      "id": "10.4-mnemonics-007",
+      "kind": "mnemonics",
+      "path": "data/enrichment-batches/10.4-mnemonics-007.tsv",
+      "sha256": "305502ad6ca9c4bf67b9158e0a5db5f4da9cad0b69b684e120d07a233594b6f4",
+      "rows": 50,
+      "inputSha256": "4e7ab176b0c22474bb3349827a339c04b4e8b3b40cce0f23b5db1a86c8f65f6e",
+      "reviewStatus": "llm-editorial-review-human-review-pending",
+      "reviewPass": "separate-llm-self-review-no-independent-human-review"
     }
   ]
 }
