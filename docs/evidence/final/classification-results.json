@@ -1,0 +1,84 @@
+{
+  "results": [
+    {
+      "name": "Exactly one canonical record and unique group ids",
+      "status": "PASS"
+    },
+    {
+      "name": "Every N5 has evidence and at least one topic",
+      "status": "PASS"
+    },
+    {
+      "name": "Parent topics include descendants without duplicating records",
+      "status": "PASS"
+    },
+    {
+      "name": "One kanji has several topics and parent groups",
+      "status": "PASS"
+    },
+    {
+      "name": "All generated group counts match membership, with live progress",
+      "status": "PASS"
+    },
+    {
+      "name": "N5 + nature yields the expected intersection",
+      "status": "PASS"
+    },
+    {
+      "name": "N5 + new + one to five strokes",
+      "status": "PASS"
+    },
+    {
+      "name": "Wood radical + N5–N3 scope",
+      "status": "PASS"
+    },
+    {
+      "name": "Frequency and school grade filters use actual fields",
+      "status": "PASS"
+    },
+    {
+      "name": "Unknown frequency is distinct from low frequency",
+      "status": "PASS"
+    },
+    {
+      "name": "Unclassified topics/structures are explicit",
+      "status": "PASS"
+    },
+    {
+      "name": "Incompatible filter combination has no results",
+      "status": "PASS"
+    },
+    {
+      "name": "Removing all filters restores the whole collection",
+      "status": "PASS"
+    },
+    {
+      "name": "Progress changes update group statistics without rebuilding knowledge",
+      "status": "PASS"
+    },
+    {
+      "name": "Queries for shared topics and radicals return actual peers",
+      "status": "PASS"
+    },
+    {
+      "name": "Production components have source evidence and no invented linguistic roles",
+      "status": "PASS"
+    },
+    {
+      "name": "Legacy recursive/reverse component fixtures remain compatible",
+      "status": "PASS"
+    },
+    {
+      "name": "Dangling group references and taxonomy cycles are rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "Radical forms share one number and group",
+      "status": "PASS"
+    }
+  ],
+  "summary": {
+    "pass": 19,
+    "fail": 0
+  }
+}

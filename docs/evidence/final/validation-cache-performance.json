@@ -1,0 +1,46 @@
+{
+  "results": [
+    {
+      "n": 1000,
+      "variant": "before",
+      "samples": [
+        806.7973,
+        1078.1343000000002,
+        1284.937
+      ],
+      "medianMs": 1078.1343000000002
+    },
+    {
+      "n": 1000,
+      "variant": "after",
+      "samples": [
+        1910.3053,
+        1212.8835999999992,
+        1332.2361
+      ],
+      "medianMs": 1332.2361
+    },
+    {
+      "n": 5000,
+      "variant": "before",
+      "samples": [
+        9053.7978,
+        14611.2062,
+        10962.404000000002
+      ],
+      "medianMs": 10962.404000000002
+    },
+    {
+      "n": 5000,
+      "variant": "after",
+      "samples": [
+        12148.737799999995,
+        10174.911900000006,
+        7228.715700000001
+      ],
+      "medianMs": 10174.911900000006
+    }
+  ],
+  "note": "Node same-process alternating-source comparison, three fresh stores/variant/size. Seeded synthetic history; write callback validates as real workspace does. Measures full start/reveal/rate chain, not UI/paint. Exact-serialized input cache with defensive copy; no weaker validation, history pruning or scheduler change.",
+  "decision": "REJECTED: 1000-event median regressed, 5000-event improvement modest and timings contended; keep baseline validator. Candidate not shipped."
+}

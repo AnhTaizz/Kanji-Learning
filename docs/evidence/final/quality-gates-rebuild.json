@@ -1,0 +1,17 @@
+{
+  "results": [
+    {
+      "suite": "rebuild.py",
+      "group": "rebuild",
+      "status": "PASS",
+      "exitCode": 0,
+      "elapsedMs": 3159440,
+      "stdout": "PASS: fresh rebuild and packaging without network/cache; deterministic output; curation survives repeated normalization; unsupported fields rejected; snapshot extraction/promotion/history/hash protection.\r\n",
+      "stderr": ""
+    }
+  ],
+  "summary": {
+    "pass": 1,
+    "fail": 0
+  }
+}
