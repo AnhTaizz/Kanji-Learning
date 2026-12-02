@@ -1,7 +1,7 @@
 {
   "status": "PASS: agent visual self-inspection of all 60 current captures",
   "reviewedOn": "2026-12-02",
-  "htmlSha256": "557c45dc8d1a2aaa9db007d39d71b7e1c2085def9dc430f4845d4b2d1abdbd92",
+  "htmlSha256": "2480a879fcc92c2b7d8bb71bec9cdb9ed4a18bd3ad3178656013649fc980759f",
   "method": "SHA-256 compared every current capture with the prior complete visual review. Reused inspection for byte-identical PNGs; individually viewed every changed current image at full resolution.",
   "viewports": [
     [
@@ -76,7 +76,7 @@
     },
     {
       "file": "1366-dark-library.png",
-      "sha256": "69333c4f118ea8e2f7a268e45982c248f09f5e8590175e1e6477f0b0dba8f9b9"
+      "sha256": "45c0c43aba4658b40fc46de11303088089c9137255e644612de303f2ec274bf9"
     },
     {
       "file": "1366-dark-word.png",
@@ -116,7 +116,7 @@
     },
     {
       "file": "1920-light-library.png",
-      "sha256": "3cb9ce9c946b1d2bf6a2dd58c1aa6f2195f83b1c7aa7fa8986274ab64d1e1140"
+      "sha256": "dfcff1d9ac37206e058ccdf73735c0f893e6d65d7cc899338fb5694eea33da9f"
     },
     {
       "file": "1920-light-word.png",
@@ -156,7 +156,7 @@
     },
     {
       "file": "1920-dark-library.png",
-      "sha256": "c000cb911b25f1f659b6257adee30f931b7d17a056c89bb36b428c4fed7e884d"
+      "sha256": "85848bfe177b22c59d57a06dee06382354f1209c5d8218ca83e5676935a451b5"
     },
     {
       "file": "1920-dark-word.png",
@@ -212,7 +212,7 @@
     },
     {
       "file": "390-light-explorer.png",
-      "sha256": "b7a2cfd2159e4abb9d95141f06b09798ee03599888f85b8995194938254ef71a"
+      "sha256": "9ae79d2d7349bbf03fc83a423ad5cda1b500af50b9a1fa08fad95954c522a5cc"
     },
     {
       "file": "390-light-handwriting.png",
@@ -252,7 +252,7 @@
     },
     {
       "file": "390-dark-explorer.png",
-      "sha256": "885d8611fb8c44627849bef5a3bde0911c1e9d3f2ffd4f18f38fb507c1c1dc6e"
+      "sha256": "09af3151ab5ed8a91b3b9d641b2fc15ba92f0d38d42297b2baea31347325c64a"
     },
     {
       "file": "390-dark-handwriting.png",
@@ -284,7 +284,7 @@
     "contact-390-dark.png"
   ],
   "previousReviewReuse": {
-    "priorHtmlSha256": "3b2a9a05964a0352dd4e2427d7f393f493c65204a7b07cd1489ddddda7ee180d",
+    "priorHtmlSha256": "557c45dc8d1a2aaa9db007d39d71b7e1c2085def9dc430f4845d4b2d1abdbd92",
     "identicalReviewedImages": 55,
     "individuallyInspectedCurrentImages": [
       "1366-dark-library.png",

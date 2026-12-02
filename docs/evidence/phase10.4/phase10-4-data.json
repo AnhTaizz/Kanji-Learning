@@ -23,6 +23,14 @@
     {
       "name": "Corrected Hán Việt retires the affected schedule; unchanged tracing retains its exact key and stored history",
       "status": "PASS"
+    },
+    {
+      "name": "Source-note-only Hán Việt audits preserve reading/cue keys and exact FSRS schedules",
+      "status": "PASS"
+    },
+    {
+      "name": "Published Phase 10.4 schedules keep exact signatures when questions and answers are unchanged",
+      "status": "PASS"
     }
   ],
   "reviewScope": "Structural and source preservation checks; no independent human linguistic review"
