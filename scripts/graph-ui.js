@@ -13,13 +13,18 @@ window.KanjiGraphUI=(()=>{
  function svg(tag,attrs={},text){const element=document.createElementNS(NS,tag);for(const [key,value] of Object.entries(attrs))element.setAttribute(key,String(value));if(text!==undefined)element.textContent=text;return element}
  function context(){return engine?.resolve(center)}
  function isComponent(){return Boolean(active&&context()?.node&&!context().node.jlptLevel)}
- function resetView(){view={x:0,y:0,scale:1};applyView()}
+ let scene=null,cameraReady=false,cameraMode='free';
+ function viewport(){const r=$('graphSvg').getBoundingClientRect();return {width:Math.max(1,r.width),height:Math.max(1,r.height)}}
+ function resetView(){const v=viewport();view={x:v.width/2-(scene?.root.x||0),y:v.height/2-(scene?.root.y||0),scale:1};cameraReady=true;cameraMode='center';applyView()}
+ function fitAll(){if(!scene)return;const v=viewport(),b=scene.bounds,scale=Math.min(1.25,(v.width-24)/b.width,(v.height-24)/b.height);view={x:v.width/2-(b.x+b.width/2)*scale,y:v.height/2-(b.y+b.height/2)*scale,scale};cameraReady=true;cameraMode='fit';applyView()}
+ function canvasPoint(event){return new DOMPoint(event.clientX,event.clientY).matrixTransform($('graphSvg').getScreenCTM().inverse())}
+ function zoom(factor,point){const v=viewport(),p=point||{x:v.width/2,y:v.height/2},scale=Math.min(3.5,Math.max(.06,view.scale*factor)),x=(p.x-view.x)/view.scale,y=(p.y-view.y)/view.scale;view={x:p.x-x*scale,y:p.y-y*scale,scale};cameraMode='free';applyView()}
  function applyView(){const group=$('graphTransform');if(group)group.setAttribute('transform',`translate(${view.x} ${view.y}) scale(${view.scale})`)}
  function navigate(value,{remember=true}={}){
   const started=performance.now(),resolved=engine?.resolve(value);if(!resolved){toast('Không tìm thấy node hoặc dữ liệu nguồn.');return}
-  center=value;expanded=new Set();collapsed=new Set();view={x:0,y:0,scale:1};
+  center=value;expanded=new Set();collapsed=new Set();view={x:0,y:0,scale:1};cameraReady=false;cameraMode='free';
   if(remember){history=history.slice(0,historyIndex+1);if(history.at(-1)!==value)history.push(value);historyIndex=history.length-1}
-  selected=resolved.node.jlptLevel?resolved.node:null;renderDetail();render();metrics.navigations.push(performance.now()-started);requestAnimationFrame(()=>{if(mode==='dna')$('graphDna').querySelector('[data-dna-occurrence]')?.focus();else $('graphSvg').querySelector('.graph-node')?.focus()});
+  selected=resolved.node.jlptLevel?resolved.node:null;renderDetail();render();$('detailScroll').scrollTop=0;metrics.navigations.push(performance.now()-started);requestAnimationFrame(()=>{if(mode==='dna')$('graphDna').querySelector('[data-dna-occurrence]')?.focus({preventScroll:true});else $('graphSvg').querySelector('.graph-node')?.focus({preventScroll:true})});
  }
  function open(value=selected?.id){
   if(!engine){toast('Chưa đọc được dữ liệu đồ thị.');return}
@@ -61,18 +66,22 @@ window.KanjiGraphUI=(()=>{
  function nodeEvents(element,value,occurrence){element.addEventListener('click',()=>navigate(value));element.addEventListener('keydown',event=>{if(event.key==='Enter'||event.code==='Space'){event.preventDefault();event.stopPropagation();navigate(value)}});if(occurrence){element.addEventListener('pointerenter',()=>highlight(occurrence.id));element.addEventListener('focus',()=>highlight(occurrence.id))}}
  function drawGraph(items,edges,{relation='HAS_COMPONENT'}={}){
   const levels=new Map();for(const item of items){if(!levels.has(item.depth))levels.set(item.depth,[]);levels.get(item.depth).push(item)}
-  const width=Math.max(500,...[...levels.values()].map(a=>Math.min(5,a.length)*142)),positions=new Map();let nextY=55;
-  for(const [depth,row] of levels){for(let start=0;start<row.length;start+=5){const chunk=row.slice(start,start+5);chunk.forEach((item,i)=>positions.set(item.id,{x:(i+1)*width/(chunk.length+1),y:nextY}));nextY+=120}}
-  const height=Math.max(300,nextY-20);
-  const canvas=$('graphSvg');canvas.setAttribute('viewBox',`0 0 ${width} ${height}`);const container=svg('g',{id:'graphTransform'});
-  for(const edge of edges){const a=positions.get(edge.source),b=positions.get(edge.target);if(!a||!b)continue;const direction=b.y>=a.y?1:-1;const path=svg('path',{d:`M${a.x},${a.y+42*direction} C${a.x},${a.y+75*direction} ${b.x},${b.y-75*direction} ${b.x},${b.y-42*direction}`,class:'graph-edge','data-relation':edge.type||relation,'data-source':edge.source,'data-target':edge.target});path.appendChild(svg('title',{},edge.type==='HAS_RADICAL'?'Có bộ thủ từ điển':edge.type==='RADICAL_VARIANT'?'Dạng cùng số bộ có nguồn':edge.type==='SHARED_COMPONENT'?'Chung nhãn hình dạng (tính động)':'Có thành phần hình dạng'));container.appendChild(path);}
+  const width=Math.max(640,...[...levels.values()].map(a=>Math.min(5,a.length)*220)),positions=new Map();let nextY=90;
+  for(const [depth,row] of levels){for(let start=0;start<row.length;start+=5){const chunk=row.slice(start,start+5);chunk.forEach((item,i)=>positions.set(item.id,{x:width/2+(i-(chunk.length-1)/2)*220,y:nextY}));nextY+=174}}
+  const canvas=$('graphSvg'),v=viewport(),oldBox=canvas.viewBox.baseVal;
+  if(cameraReady&&oldBox.width>0){view.x+=(v.width-oldBox.width)/2;view.y+=(v.height-oldBox.height)/2}
+  canvas.setAttribute('viewBox',`0 0 ${v.width} ${v.height}`);const container=svg('g',{id:'graphTransform'});
+  const points=[...positions.values()],root=positions.get(items[0]?.id)||{x:0,y:0},minX=Math.min(...points.map(p=>p.x))-100,maxX=Math.max(...points.map(p=>p.x))+100;
+  scene={root,bounds:{x:minX,y:20,width:maxX-minX,height:Math.max(140,nextY-110)}};
+  if(!cameraReady){view={x:v.width/2-root.x,y:84-root.y,scale:1};cameraReady=true}
+  for(const edge of edges){const a=positions.get(edge.source),b=positions.get(edge.target);if(!a||!b)continue;const direction=b.y>=a.y?1:-1;const path=svg('path',{d:`M${a.x},${a.y+66*direction} C${a.x},${a.y+100*direction} ${b.x},${b.y-100*direction} ${b.x},${b.y-66*direction}`,class:'graph-edge','data-relation':edge.type||relation,'data-source':edge.source,'data-target':edge.target});path.appendChild(svg('title',{},edge.type==='HAS_RADICAL'?'Có bộ thủ từ điển':edge.type==='RADICAL_VARIANT'?'Dạng cùng số bộ có nguồn':edge.type==='SHARED_COMPONENT'?'Chung nhãn hình dạng (tính động)':'Có thành phần hình dạng'));container.appendChild(path);}
   for(const item of items){
    const n=engine.findNode(item.nodeId),p=positions.get(item.id),g=svg('g',{class:'graph-node'+(item.depth===0?' center':''),transform:`translate(${p.x} ${p.y})`,role:'button',tabindex:0,'data-value':item.value||item.id,'data-node':item.nodeId,'aria-label':`${name(n)} — ${hv(n)} — ${meaning(n)} — ${kind(n)}`});
-   g.appendChild(svg('rect',{x:-61,y:-43,width:122,height:89,rx:9}));g.appendChild(svg('text',{y:-12,class:'node-char'},[...(n?.character||'')].length===1?n.character:'◇'));g.appendChild(svg('text',{y:6,class:'node-hv'},hv(n).slice(0,22)));g.appendChild(svg('text',{y:21,class:'node-meaning'},meaning(n).slice(0,24)));g.appendChild(svg('text',{y:34,class:'node-meta'},item.occurrence?.partial?'Một phần ký tự':item.occurrence?.incompleteParts?'Nhãn part chưa đủ':item.occurrence?.variant?'Biến thể · ngữ cảnh':n?.jlptLevel?`${n.jlptLevel} · ${STATUS_LABELS[statusOf(n.character)]}`:kind(n)));
+   g.appendChild(svg('rect',{x:-96,y:-62,width:192,height:128,rx:10}));g.appendChild(svg('text',{y:-15,class:'node-char'},[...(n?.character||'')].length===1?n.character:'◇'));g.appendChild(svg('text',{y:10,class:'node-hv'},hv(n).slice(0,22)));g.appendChild(svg('text',{y:31,class:'node-meaning'},meaning(n).slice(0,23)));g.appendChild(svg('text',{y:51,class:'node-meta'},item.occurrence?.partial?'Một phần ký tự':item.occurrence?.incompleteParts?'Nhãn part chưa đủ':item.occurrence?.variant?'Biến thể · ngữ cảnh':n?.jlptLevel?`${n.jlptLevel} · ${STATUS_LABELS[statusOf(n.character)]}`:kind(n)));
    const title=svg('title',{},`${name(n)} · ${item.occurrence?.partial?'Một phần · ':''}${item.occurrence?.variant?'Biến thể · ':''}${positionVi[item.occurrence?.position]||'Vị trí chưa rõ'} · KanjiVG`);g.appendChild(title);nodeEvents(g,item.value||item.id,item.occurrence);container.appendChild(g);
-   if(item.occurrence?.children.length&&(mode==='decomposition')){const depthLimit=Number($('graphDepth').value),opened=!collapsed.has(item.id)&&(item.depth<depthLimit||expanded.has(item.id));const expand=svg('g',{class:'graph-expand',transform:`translate(${p.x+61} ${p.y-35})`,role:'button',tabindex:0,'data-expand':item.id,'aria-label':`${opened?'Thu':'Mở'} nhánh ${name(n)}`,'aria-expanded':opened});expand.appendChild(svg('circle',{r:10}));expand.appendChild(svg('text',{y:5},opened?'−':'+'));expand.addEventListener('click',()=>toggleBranch(item.id));expand.addEventListener('keydown',event=>{if(event.key==='Enter'||event.code==='Space'){event.preventDefault();toggleBranch(item.id)}});container.appendChild(expand)}
+   if(item.occurrence?.children.length&&(mode==='decomposition')){const depthLimit=Number($('graphDepth').value),opened=!collapsed.has(item.id)&&(item.depth<depthLimit||expanded.has(item.id));const expand=svg('g',{class:'graph-expand',transform:`translate(${p.x+96} ${p.y-54})`,role:'button',tabindex:0,'data-expand':item.id,'aria-label':`${opened?'Thu':'Mở'} nhánh ${name(n)}`,'aria-expanded':opened});expand.appendChild(svg('circle',{r:16}));expand.appendChild(svg('text',{y:5},opened?'−':'+'));expand.addEventListener('click',()=>toggleBranch(item.id));expand.addEventListener('keydown',event=>{if(event.key==='Enter'||event.code==='Space'){event.preventDefault();toggleBranch(item.id)}});container.appendChild(expand)}
   }
-  canvas.replaceChildren(container);applyView();
+  canvas.replaceChildren(container);if(cameraMode==='fit')fitAll();else applyView();
  }
  function drawDna(){
   const tree=engine.occurrenceTree(center,{maxDepth:12,maxNodes:100});$('graphDna').replaceChildren();if(!tree)return;
@@ -94,9 +103,9 @@ window.KanjiGraphUI=(()=>{
   else if(mode==='decomposition'){const subgraph=engine.localSubgraph(center,{maxDepth:Number($('graphDepth').value),maxNodes:28,expanded,collapsed});visible=subgraph.nodes;total=visible.length;truncated=subgraph.truncated;drawGraph(visible,subgraph.edges)}
   else{
    const levels=$('graphUseLevels').checked?levelScope:[];let rows=[];
-   if(mode==='reverse'){const result=engine.lookup(c.node.id,{recursive:$('graphRecursive').checked,levels,limit:18});rows=result.rows;total=result.total;relation='HAS_COMPONENT'}
-   else if($('graphRelatedKind').value==='radical'){rows=engine.sameRadical(c.node.id).filter(r=>r.id!==c.node.id&&(!levels.length||levels.includes(r.jlptLevel)));total=rows.length;rows=rows.slice(0,18);relation='HAS_RADICAL'}
-   else{const result=engine.sharedComponents(center,{levels,limit:18});rows=result.rows;total=result.total;relation='SHARED_COMPONENT'}
+   if(mode==='reverse'){const result=engine.lookup(c.node.id,{recursive:$('graphRecursive').checked,levels,limit:24});rows=result.rows;total=result.total;relation='HAS_COMPONENT'}
+   else if($('graphRelatedKind').value==='radical'){rows=engine.sameRadical(c.node.id).filter(r=>r.id!==c.node.id&&(!levels.length||levels.includes(r.jlptLevel)));total=rows.length;rows=rows.slice(0,24);relation='HAS_RADICAL'}
+   else{const result=engine.sharedComponents(center,{levels,limit:24});rows=result.rows;total=result.total;relation='SHARED_COMPONENT'}
    if(relation==='HAS_RADICAL'){
     const physical=engine.findNode(c.node.physicalNodeId)||c.node,radicalId=physical.number?physical.id:physical.radical?.id;
     visible=[{id:'center',nodeId:c.node.id,value:center,depth:0}];const edges=[];
@@ -110,18 +119,20 @@ window.KanjiGraphUI=(()=>{
    if(!rows.length){$('graphEmpty').classList.remove('hidden');$('graphEmpty').textContent='Không có chữ phù hợp với quan hệ và cấp đang chọn.'}
   }
   if(mode==='decomposition'||mode==='dna')$('graphSource').textContent='Cấu tạo chữ';
-  $('graphCount').textContent=mode==='decomposition'||mode==='dna'?`${visible.length} nhóm trong ngữ cảnh${truncated?(mode==='dna'?' · đã cắt bớt theo giới hạn 100 nhóm / 12 tầng; chọn nhóm để xem riêng':' · còn nhánh chưa mở'):''}`:`${total} chữ liên quan · hiện tối đa 18 · ${relation==='HAS_RADICAL'?'cùng bộ từ điển':relation==='SHARED_COMPONENT'?'chung nhãn hình dạng':'chứa theo nhãn hình dạng'}`;
+  $('graphCount').textContent=mode==='decomposition'||mode==='dna'?`${visible.length} nhóm trong ngữ cảnh${truncated?(mode==='dna'?' · đã cắt bớt theo giới hạn 100 nhóm / 12 tầng; chọn nhóm để xem riêng':' · còn nhánh chưa mở'):''}`:`${total} chữ liên quan · hiện tối đa 24 · ${relation==='HAS_RADICAL'?'cùng bộ từ điển':relation==='SHARED_COMPONENT'?'chung nhãn hình dạng':'chứa theo nhãn hình dạng'}`;
   if(isComponent())renderComponentDetail();window.KanjiWorkspace?.detail();metrics.renders.push(performance.now()-started);
  }
  $('graphToggle').addEventListener('click',()=>{if(!window.KanjiWorkspace)active?close():open()});$('graphClose').addEventListener('click',close);$('graphBack').addEventListener('click',()=>moveHistory(-1));$('graphForward').addEventListener('click',()=>moveHistory(1));$('graphHome').addEventListener('click',()=>{mode='decomposition';if(initial)navigate(initial)});
- $('graphModes').addEventListener('click',event=>{const button=event.target.closest('[data-graph-mode]');if(button){mode=button.dataset.graphMode;resetView();render()}});
- for(const id of ['graphDepth','graphRecursive','graphRelatedKind','graphUseLevels'])$(id).addEventListener('change',()=>{resetView();render()});
+ $('graphModes').addEventListener('click',event=>{const button=event.target.closest('[data-graph-mode]');if(button){mode=button.dataset.graphMode;cameraReady=false;cameraMode='free';render()}});
+ for(const id of ['graphDepth','graphRecursive','graphRelatedKind','graphUseLevels'])$(id).addEventListener('change',()=>{cameraReady=false;cameraMode='free';render()});
  $('graphStandalone').addEventListener('click',()=>{const node=context()?.node;if(node)navigate(node.physicalNodeId||node.id)});
- $('graphZoomIn').addEventListener('click',()=>{view.scale=Math.min(3,view.scale*1.2);applyView()});$('graphZoomOut').addEventListener('click',()=>{view.scale=Math.max(.35,view.scale/1.2);applyView()});$('graphZoomReset').addEventListener('click',resetView);
+ $('graphZoomIn').addEventListener('click',()=>zoom(1.2));$('graphZoomOut').addEventListener('click',()=>zoom(1/1.2));$('graphZoomReset').addEventListener('click',resetView);$('graphFitAll').addEventListener('click',fitAll);
+ $('graphSvg').addEventListener('wheel',e=>{e.preventDefault();zoom(Math.exp(-Math.max(-180,Math.min(180,e.deltaY))*.0025),canvasPoint(e))},{passive:false});
  let drag=null;
- $('graphSvg').addEventListener('pointerdown',event=>{if(event.target.closest('[role="button"]'))return;drag={x:event.clientX,y:event.clientY,baseX:view.x,baseY:view.y};$('graphSvg').setPointerCapture(event.pointerId)});
- $('graphSvg').addEventListener('pointermove',event=>{if(!drag)return;const rect=$('graphSvg').getBoundingClientRect(),box=$('graphSvg').viewBox.baseVal;view.x=drag.baseX+(event.clientX-drag.x)*box.width/rect.width;view.y=drag.baseY+(event.clientY-drag.y)*box.height/rect.height;applyView()});
+ $('graphSvg').addEventListener('pointerdown',event=>{if(event.button!==0||event.target.closest('[role="button"]'))return;const p=canvasPoint(event);drag={id:event.pointerId,x:p.x,y:p.y,baseX:view.x,baseY:view.y};cameraMode='free';$('graphSvg').setPointerCapture(event.pointerId)});
+ $('graphSvg').addEventListener('pointermove',event=>{if(!drag||event.pointerId!==drag.id)return;const p=canvasPoint(event);view.x=drag.baseX+p.x-drag.x;view.y=drag.baseY+p.y-drag.y;applyView()});
  for(const type of ['pointerup','pointercancel'])$('graphSvg').addEventListener(type,()=>{drag=null});
+ new ResizeObserver(()=>{if(!active||!$('graphSvg').getClientRects().length)return;const v=viewport(),old=$('graphSvg').viewBox.baseVal;if(Math.abs(v.width-old.width)<.5&&Math.abs(v.height-old.height)<.5)return;view.x+=(v.width-old.width)/2;view.y+=(v.height-old.height)/2;$('graphSvg').setAttribute('viewBox',`0 0 ${v.width} ${v.height}`);if(cameraMode==='fit')fitAll();else if(cameraMode==='center')resetView();else applyView()}).observe($('graphSvg'));
  $('graphSvg').addEventListener('keydown',event=>{if(!['ArrowLeft','ArrowRight','ArrowUp','ArrowDown'].includes(event.key))return;const targets=[...$('graphSvg').querySelectorAll('.graph-node')],current=targets.indexOf(document.activeElement);if(current>=0){event.preventDefault();targets[(current+(['ArrowLeft','ArrowUp'].includes(event.key)?-1:1)+targets.length)%targets.length].focus()}});
  document.addEventListener('keydown',event=>{if(!window.KanjiWorkspace&&active&&!event.isComposing&&event.key==='Escape'&&!$('flashModal').classList.contains('open'))close()});
  return {get active(){return active&&(!window.KanjiWorkspace||KanjiWorkspace.mode==='graph')},get center(){return center},get mode(){return mode},open,close,resume,navigate,render,isComponent,renderComponentDetail,highlightOccurrences,metrics,getHistory:()=>({values:history.slice(),index:historyIndex})};
