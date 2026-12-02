@@ -1,20 +1,76 @@
-<section id="explorerPanel" class="explorer-panel panel hidden" aria-label="Khám phá thành phần và họ chữ">
- <div class="explorer-heading"><div><h2>Tra cứu qua cấu tạo</h2><p class="hint">Cùng một dữ liệu KanjiVG với đồ thị. Họ hình dạng không khẳng định họ biểu âm hay từ nguyên.</p></div><button id="explorerClose" class="btn">Về thư viện</button></div>
- <nav id="explorerTabs" class="segmented" aria-label="Chế độ khám phá"><button data-explorer-tab="components" aria-pressed="true">Thành phần</button><button data-explorer-tab="radicals" aria-pressed="false">214 bộ thủ</button><button data-explorer-tab="families" aria-pressed="false">Họ chữ</button></nav>
- <div class="explorer-layout"><aside class="component-library">
-  <label>Tìm ký tự, Hán Việt hoặc tên bộ thủ<input id="componentQuery" type="search" placeholder="木 / mộc / thủy…"></label>
-  <label id="componentKindLabel">Loại dữ liệu<select id="componentKind"><option value="">Mọi loại</option><option value="canonical">Kanji trong dữ liệu học</option><option value="component">Thành phần đầy đủ ngoài JLPT</option><option value="radical">Bộ thủ từ điển</option><option value="variant">Biến thể trong ngữ cảnh</option><option value="fragment">Fragment / một phần trong ngữ cảnh</option></select></label>
-  <div class="explorer-range"><label>Nét từ<input id="componentStrokeMin" type="number" min="1" max="64"></label><label>đến<input id="componentStrokeMax" type="number" min="1" max="64"></label></div>
-  <label id="radicalSortLabel" hidden>Sắp bộ thủ<select id="radicalSort"><option value="number">Số bộ thủ</option><option value="strokes">Số nét nguồn</option></select></label>
-  <p id="componentLibraryCount" class="hint" role="status"></p><div id="componentLibrary" class="component-library-list"></div><button id="componentMore" class="btn">Xem thêm thành phần</button>
- </aside><section class="explorer-search">
-  <div id="componentSearchControls"><h3>Thành phần cần tìm</h3><div id="componentSelections" class="component-selections"></div>
-   <div class="explorer-options"><label>Kết hợp<select id="componentOperator"><option value="AND">AND · chứa tất cả</option><option value="OR">OR · chứa ít nhất một</option></select></label><label>Phạm vi<select id="componentRecursive"><option value="all">Mọi tầng</option><option value="direct">Chỉ trực tiếp</option></select></label><label><input id="componentPartial" type="checkbox"> Gồm partial / part chưa đủ</label><label><input id="componentIndependent" type="checkbox"> Cần các nhóm nét độc lập</label><button class="btn" id="componentClear">Bỏ mọi thành phần</button><button class="btn" id="drawComponent">✎ Vẽ thêm thành phần</button></div>
-   <p class="hint">Số lần xuất hiện chỉ đếm nhóm nét không giao nhau; các part của cùng occurrence được tính một lần. Mặc định có thể khớp các nhãn lồng nhau; chọn “độc lập” để yêu cầu chứng cứ nét rời nhau.</p>
+<section id="explorerPanel" class="explorer-panel panel hidden" aria-label="Tra cứu bộ thủ và thành phần">
+ <div class="explorer-heading">
+  <div class="explorer-heading-main">
+   <h2>Bộ thủ &amp; Cấu tạo</h2>
+   <nav id="explorerTabs" class="segmented" aria-label="Chế độ khám phá">
+    <button data-explorer-tab="components" aria-pressed="true">Thành phần</button>
+    <button data-explorer-tab="radicals" aria-pressed="false">214 bộ thủ</button>
+    <button data-explorer-tab="families" aria-pressed="false">Họ chữ</button>
+   </nav>
   </div>
-  <div id="radicalControls" hidden><h3 id="radicalTitle">Chọn một bộ thủ</h3><label>Loại quan hệ<select id="radicalRelation"><option value="dictionary">Được từ điển xếp dưới bộ này</option><option value="shape">Chứa đúng hình dạng bộ đang chọn</option></select></label><div id="radicalVariants" class="component-selections"></div><p class="hint">Hai quan hệ được truy riêng. Một biến thể cùng số bộ không tự đồng nghĩa có cùng nét hình dạng.</p></div>
-  <div id="familyControls" hidden><h3 id="familyTitle">Chọn thành phần để mở họ hình dạng</h3><p id="familyProgress" class="hint"></p></div>
-  <div class="explorer-options explorer-result-filters"><label><input id="explorerUseFilters" type="checkbox"> Áp dụng bộ lọc thư viện hiện tại</label><label>JLPT<select id="explorerLevel"><option value="">Mọi cấp</option><option>N5</option><option>N4</option><option>N3</option><option>N2</option><option>N1</option></select></label><label>Tần suất<select id="explorerFrequency"><option value="">Mọi hạng</option><option value="frequency:100">100 đầu</option><option value="frequency:500">101–500</option><option value="frequency:1000">501–1.000</option><option value="frequency:rest">Sau 1.000</option><option value="frequency:unknown">Chưa có hạng</option></select></label><label>Tiến độ<select id="explorerStatus"><option value="all">Mọi trạng thái</option><option value="new">Chưa học</option><option value="learning">Đang học</option><option value="mastered">Đã thuộc</option></select></label></div>
-  <p id="explorerResultCount" class="explorer-result-count" role="status"></p><div id="explorerResults" class="explorer-results"></div>
- </section></div>
+  <div class="explorer-heading-actions">
+   <button class="btn" id="drawComponent">✎ Vẽ thành phần</button>
+   <button id="explorerClose" class="btn">Về thư viện</button>
+  </div>
+ </div>
+ <div class="explorer-layout">
+  <aside class="component-library">
+   <div class="explorer-picker-bar">
+    <input id="componentQuery" type="search" placeholder="Tìm ký tự, Hán Việt, tên bộ (vd: thủy, 木)…" aria-label="Tìm ký tự, Hán Việt hoặc tên bộ thủ">
+    <div class="explorer-stroke-inputs">
+     <input id="componentStrokeMin" type="number" min="1" max="64" placeholder="Từ nét" aria-label="Số nét tối thiểu">
+     <input id="componentStrokeMax" type="number" min="1" max="64" placeholder="Đến nét" aria-label="Số nét tối đa">
+    </div>
+   </div>
+   <div id="componentRecent" class="component-recent" aria-label="Thành phần gần đây"></div>
+   <div id="componentContextBar" class="component-context-bar" hidden></div>
+   <div class="explorer-picker-meta">
+    <span id="componentLibraryCount" class="hint" role="status"></span>
+    <label id="radicalSortLabel" hidden>Sắp xếp<select id="radicalSort"><option value="strokes">Theo số nét</option><option value="number">Theo số bộ</option></select></label>
+   </div>
+   <div id="componentLibrary" class="component-glyph-grid"></div>
+   <button id="componentMore" class="btn">Xem thêm</button>
+  </aside>
+  <section class="explorer-search">
+   <div id="componentSearchControls">
+    <div class="explorer-selection-bar">
+     <div id="componentSelections" class="component-selections"></div>
+     <button class="btn" id="componentClear">Xóa hết</button>
+    </div>
+   </div>
+   <div id="radicalControls" hidden>
+    <div class="explorer-selection-bar">
+     <h3 id="radicalTitle">Chọn một bộ thủ</h3>
+     <select id="radicalRelation" aria-label="Loại quan hệ bộ thủ">
+      <option value="dictionary">Bộ thủ từ điển</option>
+      <option value="shape">Hình dạng thành phần</option>
+     </select>
+    </div>
+    <div id="radicalVariants" class="component-selections"></div>
+   </div>
+   <div id="familyControls" hidden>
+    <h3 id="familyTitle">Chọn thành phần để xem họ hình dạng</h3>
+    <p id="familyProgress" class="hint"></p>
+   </div>
+   <details id="explorerAdvanced" class="explorer-advanced">
+    <summary>Tùy chọn nâng cao</summary>
+    <div class="explorer-options">
+     <label id="componentKindLabel">Loại thành phần<select id="componentKind"><option value="">Phổ biến &amp; Bộ thủ</option><option value="canonical">Kanji trong dữ liệu học</option><option value="component">Thành phần ngoài JLPT</option><option value="radical">Bộ thủ từ điển</option><option value="variant">Biến thể trong chữ</option><option value="fragment">Nhóm nét nhỏ</option></select></label>
+     <label>Kết hợp<select id="componentOperator"><option value="AND">Chứa tất cả (AND)</option><option value="OR">Chứa ít nhất một (OR)</option></select></label>
+     <label>Phạm vi<select id="componentRecursive"><option value="all">Mọi tầng</option><option value="direct">Chỉ trực tiếp</option></select></label>
+     <label><input id="componentPartial" type="checkbox"> Gồm nét chưa đầy đủ</label>
+     <label><input id="componentIndependent" type="checkbox"> Nhóm nét tách biệt</label>
+     <label><input id="explorerUseFilters" type="checkbox"> Theo bộ lọc thư viện</label>
+     <label>JLPT<select id="explorerLevel"><option value="">Mọi cấp</option><option>N5</option><option>N4</option><option>N3</option><option>N2</option><option>N1</option></select></label>
+     <label>Tần suất<select id="explorerFrequency"><option value="">Mọi hạng</option><option value="frequency:100">100 đầu</option><option value="frequency:500">101–500</option><option value="frequency:1000">501–1.000</option><option value="frequency:rest">Sau 1.000</option><option value="frequency:unknown">Chưa rõ</option></select></label>
+     <label>Tiến độ<select id="explorerStatus"><option value="all">Mọi trạng thái</option><option value="new">Chưa học</option><option value="learning">Đang học</option><option value="mastered">Đã thuộc</option></select></label>
+    </div>
+   </details>
+   <div class="explorer-results-head">
+    <p id="explorerResultCount" class="explorer-result-count" role="status"></p>
+    <button class="btn" id="explorerViewToggle" aria-pressed="false">Xem chi tiết</button>
+   </div>
+   <div id="explorerResults" class="explorer-results explorer-grid-view"></div>
+  </section>
+ </div>
 </section>

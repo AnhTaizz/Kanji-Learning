@@ -1,9 +1,32 @@
 <section id="readingPanel" class="panel reading-panel" aria-labelledby="readingTitle" hidden>
- <header class="lexical-heading"><div><h2 id="readingTitle">Đọc và tra từ</h2><p class="hint">Từ JMdict có nguồn · nghĩa Việt và câu ví dụ do dự án tự rà soát, chưa thẩm định độc lập.</p></div><button class="btn" id="readingBack">← Vùng trước</button></header>
- <div class="lexical-tools"><label>Tìm từ / kana / nghĩa Việt<input id="readingWordQuery" type="search" placeholder="学校 / がっこう / trường học"></label><button class="btn" id="readingWordSearch">Tra từ</button><label>Câu ví dụ<select id="readingSentenceSelect" aria-label="Chọn câu ví dụ"></select></label></div>
- <div class="reading-layout"><section id="readingContent" class="reading-content" aria-label="Nội dung đang đọc">
-  <div class="lexical-tools"><button class="btn" id="readingPrevious" aria-label="Câu trước">←</button><button class="btn" id="readingNext" aria-label="Câu tiếp">→</button><button class="btn" id="readingRuby" aria-pressed="true">Furigana nguyên từ</button><button class="btn" id="readingTranslation" aria-pressed="true">Bản dịch Việt</button></div>
-  <div id="readingSentence"></div><details id="readingPaste"><summary>Dán văn bản riêng để tra từng Kanji</summary><label>Văn bản tiếng Nhật<textarea id="readingPasteInput" rows="4" placeholder="Dán văn bản của bạn…"></textarea></label><p class="hint">Chỉ tra đúng ký tự canonical; chưa phân tích từ/ngữ pháp và không tự sinh cách đọc hoặc bản dịch. Văn bản ở trong tab này, không gửi mạng hoặc lưu vào tiến độ.</p><div id="readingPastePreview" lang="ja"></div></details>
-  <section aria-label="Kết quả tra từ"><div id="readingSearchResults"></div><div class="lexical-tools"><button class="btn" id="readingSearchPrevious">Trang trước</button><span id="readingSearchCount" role="status"></span><button class="btn" id="readingSearchNext">Trang tiếp</button></div></section>
- </section><section id="lexicalInspector" class="lexical-inspector" aria-label="Chi tiết từ vựng"><p>Chọn từ trong câu hoặc tra từ để xem các cách viết, cách đọc và nghĩa có nguồn.</p></section></div>
+ <header class="lexical-heading">
+  <h2>Đọc câu &amp; Tra từ</h2>
+  <button class="btn" id="readingBack">← Quay lại</button>
+ </header>
+ <div class="lexical-tools">
+  <input id="readingWordQuery" type="search" placeholder="Tìm từ, kana hoặc nghĩa Việt (vd: 動物園, がっこう)…" aria-label="Tìm từ, kana hoặc nghĩa Việt">
+  <button class="btn primary" id="readingWordSearch">Tra từ</button>
+  <select id="readingSentenceSelect" aria-label="Chọn câu ví dụ"></select>
+ </div>
+ <div class="reading-layout">
+  <section id="readingContent" class="reading-content" aria-label="Nội dung đang đọc">
+   <div class="lexical-tools">
+    <button class="btn" id="readingPrevious" aria-label="Câu trước">←</button>
+    <button class="btn" id="readingNext" aria-label="Câu tiếp">→</button>
+    <button class="btn" id="readingRuby" aria-pressed="true">Furigana</button>
+    <button class="btn" id="readingTranslation" aria-pressed="true">Bản dịch Việt</button>
+   </div>
+   <div id="readingSentence"></div>
+   <details id="readingPaste"><summary>Dán câu tiếng Nhật để tra từng Kanji</summary><textarea id="readingPasteInput" rows="3" placeholder="Dán văn bản của bạn…" aria-label="Văn bản tiếng Nhật"></textarea><div id="readingPastePreview" lang="ja"></div></details>
+   <section aria-label="Kết quả tra từ">
+    <div id="readingSearchResults"></div>
+    <div class="lexical-tools">
+     <button class="btn" id="readingSearchPrevious">Trước</button>
+     <span id="readingSearchCount" role="status"></span>
+     <button class="btn" id="readingSearchNext">Tiếp</button>
+    </div>
+   </section>
+  </section>
+  <section id="lexicalInspector" class="lexical-inspector" aria-label="Chi tiết từ vựng"><p class="hint">Chọn từ trong câu hoặc tra từ để xem nghĩa và Hán Việt từng chữ.</p></section>
+ </div>
 </section>

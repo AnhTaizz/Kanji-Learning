@@ -1,0 +1,681 @@
+/* Phase 10.2 — Learner-First UX Redesign */
+
+/* 1. Unified Filter Drawer & Word Detail Drawer */
+.drawer-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(16, 24, 39, 0.36);
+  z-index: 40;
+}
+.drawer-backdrop[hidden] { display: none !important; }
+
+#librarySidebar.library-sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: min(360px, 92vw);
+  max-width: 92vw;
+  z-index: 45;
+  background: var(--panel);
+  border-right: 1px solid var(--line);
+  box-shadow: 12px 0 36px rgba(15, 23, 42, 0.16);
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  overflow: auto;
+  transform: translateX(-104%);
+  transition: transform 0.18s ease;
+}
+.app.filter-drawer-open #librarySidebar.library-sidebar {
+  display: flex !important;
+  transform: translateX(0);
+}
+.app.sidebar-collapsed #librarySidebar.library-sidebar {
+  display: none;
+}
+.drawer-head, .drawer-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-shrink: 0;
+}
+.drawer-head h2 { margin: 0; font-size: 16px; }
+.drawer-foot {
+  margin-top: auto;
+  padding-top: 10px;
+  border-top: 1px solid var(--line);
+}
+.drawer-foot .btn { flex: 1; }
+#librarySidebar .group-panel {
+  flex: 0 0 auto;
+  min-height: 180px;
+  max-height: 280px;
+  overflow: hidden;
+}
+
+.word-drawer {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: min(440px, 94vw);
+  z-index: 46;
+  background: var(--panel);
+  border-left: 1px solid var(--line);
+  box-shadow: -12px 0 36px rgba(15, 23, 42, 0.18);
+  display: flex;
+  flex-direction: column;
+}
+.word-drawer[hidden] { display: none !important; }
+.word-drawer-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--line);
+  flex-shrink: 0;
+}
+.word-drawer-head h2 { margin: 0; font-size: 20px; font-family: var(--jp); }
+.word-drawer-body {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  padding: 16px;
+}
+.word-drawer-body h3 { margin: 0; font: 600 32px/1.2 var(--jp); }
+.word-drawer-body .word-kana { font: 500 22px/1.4 var(--jp); margin: 4px 0 6px; color: var(--accent); }
+.word-part-detail { margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--line); }
+.word-part-detail h4 { margin: 0 0 8px; font-size: 14px; }
+
+/* 2. Compact Study Header + Inline On/Kun + Vocabulary Highlight + Mnemonic */
+.detail-head.compact-study-header {
+  display: grid;
+  grid-template-columns: 78px minmax(0, 1fr);
+  gap: 14px;
+  align-items: start;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--line);
+}
+.compact-study-header .big-char {
+  width: 78px;
+  height: 78px;
+  font-size: 52px;
+}
+.study-head-main {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.compact-study-header .detail-title {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin: 0;
+}
+.compact-study-header .hanviet {
+  font-size: 20px;
+  font-weight: 750;
+  margin: 0;
+}
+.compact-study-header .meaning-vi {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--ink);
+}
+.compact-study-header .kanji-readings {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 6px 0 0;
+}
+.compact-study-header .kanji-reading-block {
+  flex: 1 1 170px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 10px;
+  border-top: 1px solid var(--line);
+  border-left: 3px solid var(--accent);
+  border-radius: 8px;
+  background: var(--bg);
+}
+.compact-study-header .kanji-reading-block:last-child {
+  border-left-color: var(--muted);
+}
+.compact-study-header .kanji-reading-block h3 {
+  margin: 0;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+  flex-shrink: 0;
+}
+.compact-study-header .reading-sound {
+  font: 500 20px/1.3 var(--jp);
+  min-height: 32px;
+  padding: 2px 7px;
+}
+
+.section-head-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.overview-vocabulary { margin-top: 12px; }
+.overview-vocabulary .lexical-word-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 7px;
+}
+.compact-word-row {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  text-align: left;
+  padding: 8px 11px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: var(--panel);
+  color: var(--ink);
+}
+.compact-word-row:hover {
+  border-color: var(--accent);
+  background: var(--soft);
+}
+.word-row-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px 9px;
+}
+.word-row-top strong {
+  font: 600 20px/1.25 var(--jp);
+}
+.word-row-top .kana {
+  font: 500 15px/1.3 var(--jp);
+  color: var(--muted);
+}
+.word-row-top .lexical-hanviet {
+  margin: 0;
+  font-size: 12px;
+  color: var(--accent);
+  font-weight: 600;
+}
+.word-row-bottom {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+}
+.word-row-bottom p {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.35;
+}
+.word-row-bottom small {
+  font-size: 11px;
+  color: var(--muted);
+  white-space: nowrap;
+}
+mark.kanji-hit, mark.kana-hit {
+  background: var(--soft);
+  color: var(--accent);
+  border-radius: 4px;
+  padding: 0 2px;
+  font-weight: 700;
+}
+.untranslated-words {
+  margin-top: 8px;
+  font-size: 12px;
+}
+.untranslated-words summary {
+  cursor: pointer;
+  color: var(--muted);
+  padding: 4px 0;
+}
+
+.mnemonic-compact {
+  margin-top: 10px;
+}
+.mnemonic-compact blockquote,
+.learning-mnemonic blockquote {
+  margin: 6px 0 0;
+  border-left: 3px solid var(--accent);
+  background: var(--soft);
+  padding: 10px 12px;
+  border-radius: 0 9px 9px 0;
+  font-size: 14px;
+  line-height: 1.55;
+}
+.mnemonic-variant-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+
+/* 3. Radical & Component Glyph Grid Picker */
+.explorer-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.explorer-heading-main {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.explorer-heading-main h2 { margin: 0; font-size: 17px; }
+.explorer-heading-actions { display: flex; gap: 6px; }
+.explorer-picker-bar {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.explorer-picker-bar input[type="search"] {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--bg);
+}
+.explorer-stroke-inputs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+}
+.explorer-stroke-inputs input {
+  width: 100%;
+  padding: 6px 8px;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  background: var(--bg);
+  font-size: 12px;
+}
+.component-recent {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+}
+.component-recent:empty { display: none; }
+.recent-chip {
+  padding: 3px 8px;
+  font: 500 16px/1.2 var(--jp);
+  min-height: 28px;
+}
+.component-context-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  flex-wrap: wrap;
+  padding: 6px 8px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--soft);
+}
+.context-bar-info {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  font-size: 12px;
+}
+.context-bar-info strong { font: 600 20px/1 var(--jp); }
+.context-bar-actions { display: flex; gap: 4px; }
+.context-bar-actions .btn { padding: 4px 7px; font-size: 11px; }
+.explorer-picker-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  font-size: 11px;
+}
+.component-glyph-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(60px, 1fr));
+  gap: 5px;
+  overflow: auto;
+  flex: 1;
+  min-height: 180px;
+  align-content: start;
+  padding: 2px;
+}
+.stroke-group-header {
+  grid-column: 1 / -1;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--muted);
+  padding: 6px 2px 2px;
+  border-bottom: 1px solid var(--line);
+}
+.glyph-tile {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  min-height: 64px;
+  padding: 5px 3px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--panel);
+  color: var(--ink);
+  transition: opacity 0.12s ease, border-color 0.12s ease;
+}
+.glyph-tile:hover {
+  border-color: var(--accent);
+  background: var(--soft);
+}
+.glyph-tile.selected {
+  border: 2px solid var(--accent);
+  background: var(--soft);
+  color: var(--accent);
+}
+.glyph-tile.dimmed {
+  opacity: 0.28;
+}
+.glyph-tile .component-preview {
+  font: 500 24px/1.1 var(--jp);
+  width: 28px;
+  height: 28px;
+  display: grid;
+  place-items: center;
+}
+.glyph-tile .component-preview svg {
+  width: 24px;
+  height: 24px;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 5;
+}
+.glyph-tile-hv {
+  font-size: 9.5px;
+  color: var(--muted);
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.glyph-tile small {
+  position: absolute;
+  top: 2px;
+  right: 4px;
+  font-size: 8.5px;
+  color: var(--muted);
+}
+
+.explorer-selection-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.selection-hv { font-size: 11px; color: var(--muted); }
+.selection-mini { font-size: 11px; }
+.selection-mini input { width: 42px; padding: 2px 4px; }
+.explorer-advanced {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 6px 10px;
+  background: var(--bg);
+  font-size: 12px;
+}
+.explorer-advanced summary { cursor: pointer; font-weight: 600; color: var(--muted); }
+.explorer-results-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.explorer-results.explorer-grid-view {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(92px, 1fr));
+  gap: 7px;
+  align-content: start;
+}
+.explorer-kanji-tile {
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+.explorer-kanji-tile .result-char {
+  position: relative;
+  width: 100%;
+  min-height: 96px;
+  padding: 8px 5px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--panel);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+}
+.explorer-kanji-tile .result-char:hover {
+  border-color: var(--accent);
+  background: var(--soft);
+}
+.explorer-kanji-tile .tile-glyph { font: 500 32px/1.1 var(--jp); }
+.explorer-kanji-tile strong { font-size: 11px; }
+.explorer-kanji-tile small {
+  font-size: 10px;
+  color: var(--muted);
+  text-align: center;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.explorer-kanji-tile .tile-level {
+  position: absolute;
+  top: 4px;
+  right: 5px;
+  font-size: 9px;
+  color: var(--muted);
+}
+
+/* 4. Full-Canvas Graph Workspace (>=85% canvas area) */
+.app.graph-full .workspace.graph-open {
+  grid-template-columns: minmax(0, 1fr) !important;
+}
+.app.graph-full .workspace.graph-open #panelResizer,
+.app.graph-full .workspace.graph-open .detail-panel {
+  display: none !important;
+}
+.app.graph-inspector .workspace.graph-open {
+  grid-template-columns: minmax(0, 1fr) !important;
+}
+.app.graph-inspector .workspace.graph-open #panelResizer {
+  display: none !important;
+}
+.app.graph-inspector .workspace.graph-open .detail-panel {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: min(440px, 92vw);
+  z-index: 44;
+  display: flex !important;
+  box-shadow: -12px 0 36px rgba(15, 23, 42, 0.2);
+}
+.graph-close-legacy { display: none; }
+#graphInspector { display: inline-flex !important; align-items: center; }
+.graph-topbar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 5px 8px;
+  border-bottom: 1px solid var(--line);
+  background: var(--panel);
+  flex-shrink: 0;
+}
+.graph-topbar .graph-header,
+.graph-topbar .graph-history,
+.graph-topbar .graph-options {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 0;
+  border: 0;
+  margin: 0;
+}
+.graph-topbar .graph-modes {
+  margin: 0;
+  padding: 2px;
+}
+.graph-topbar .graph-history nav {
+  max-width: 180px;
+}
+.graph-topbar .btn {
+  padding: 4px 8px;
+  font-size: 11.5px;
+  min-height: 28px;
+}
+.graph-topbar select {
+  padding: 3px 5px;
+  font-size: 11.5px;
+}
+.graph-context { display: none; }
+.graph-context.outside { display: block; padding: 4px 10px; font-size: 11px; }
+.graph-body {
+  position: relative;
+  display: block !important;
+  flex: 1;
+  min-height: 0;
+}
+.graph-stage {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+#graphSvg {
+  width: 100% !important;
+  height: 100% !important;
+  min-height: 0 !important;
+}
+.graph-zoom {
+  position: absolute;
+  top: 8px;
+  right: 10px;
+  z-index: 4;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 4px 6px;
+  box-shadow: var(--shadow);
+}
+.graph-zoom #graphCount {
+  flex: 0 0 auto !important;
+  padding: 0 4px;
+}
+.graph-vector-panel {
+  position: absolute;
+  top: 8px;
+  left: 10px;
+  z-index: 4;
+  width: 144px;
+  max-height: calc(100% - 20px);
+  background: var(--panel);
+  border: 1px solid var(--line) !important;
+  border-radius: 10px;
+  box-shadow: var(--shadow);
+  padding: 6px !important;
+}
+.graph-vector-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--muted);
+  margin-bottom: 4px;
+}
+.graph-vector-head .btn {
+  padding: 1px 7px;
+  min-height: 22px;
+  font-size: 12px;
+}
+.graph-vector-panel.vector-collapsed {
+  width: auto;
+}
+.graph-vector-panel.vector-collapsed #graphVector,
+.graph-vector-panel.vector-collapsed #graphLegend,
+.graph-vector-panel.vector-collapsed #graphVectorNote {
+  display: none;
+}
+.graph-evidence { display: none; }
+.graph-dna {
+  padding: 12px 14px 14px 168px !important;
+}
+.graph-edge-subtle { opacity: 0.25; }
+.graph-zoom-compact .graph-node:not(.center) .node-meaning { display: none; }
+.graph-node .node-char { font: 500 44px var(--jp); }
+.graph-node .node-hv { font-size: 15px; font-weight: 700; }
+.graph-node .node-meaning { font-size: 12.5px; fill: var(--muted); }
+
+/* 5. Focus, Handwriting, Comparison, Practice, Reading Polish */
+[data-workspace="focus"] .detail-panel {
+  max-width: 780px;
+  margin: 0 auto;
+  width: 100%;
+}
+[data-workspace="focus"] .detail-tabs { display: none; }
+.handwriting-head-actions { display: flex; align-items: center; gap: 8px; }
+.handwriting-candidates {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)) !important;
+  gap: 8px;
+}
+.reading-target-active {
+  background: var(--soft);
+  border-radius: 6px;
+  padding: 0 3px;
+}
+.reading-translation {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* Practice Active Session Focus (Anki-like clean question/answer/FSRS bar) */
+.practice-panel.practice-active-session .practice-tabs,
+.practice-panel.practice-active-session .practice-dashboard,
+.practice-panel.practice-active-session .learner-today-header {
+  display: none !important;
+}
+
+/* Mobile refinements */
+@media (max-width: 680px) {
+  .detail-head.compact-study-header {
+    grid-template-columns: 64px minmax(0, 1fr);
+    gap: 10px;
+  }
+  .compact-study-header .big-char {
+    width: 64px;
+    height: 64px;
+    font-size: 42px;
+  }
+  .graph-vector-panel {
+    width: 112px;
+  }
+  .graph-zoom {
+    top: auto;
+    bottom: 8px;
+    right: 8px;
+    left: 8px;
+    justify-content: center;
+  }
+}

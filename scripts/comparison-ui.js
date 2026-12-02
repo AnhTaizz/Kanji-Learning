@@ -19,7 +19,43 @@ window.KanjiLearningUI=(()=>{
   const scope=c.occurrence&&c.occurrence.id!==c.glyph.rootOccurrenceId?new Set(c.occurrence.strokeIds):null;
   return `<svg class="comparison-glyph" viewBox="${esc(c.glyph.viewBox)}" role="img" aria-label="Glyph nguồn của ${esc(name(c.node))}">${c.glyph.strokes.filter(s=>!scope||scope.has(s.id)).map(s=>`<path data-compare-stroke="${esc(s.id)}" class="${highlight?.has(s.id)?'comparison-highlight':highlight?.size?'comparison-dim':''}" d="${esc(s.d)}"${s.transforms?` transform="${esc(s.transforms.join(' '))}"`:''}/>`).join('')}</svg>`;
  }
- function projectMnemonicHtml(id){const m=engine.mnemonic(id);return m?`<blockquote>${esc(m.textVi)}</blockquote><p class="hint">Liên tưởng do dự án biên soạn · không phải từ nguyên lịch sử · chưa thẩm định độc lập.</p>`:'<p class="hint">Chưa có mẹo của dự án; bạn vẫn có thể viết liên tưởng cá nhân.</p>'}
+ const variantData = (() => { try { return JSON.parse($('mnemonicVariantsDataset')?.textContent || '{"records":{}}').records || {}; } catch { return {}; } })();
+ function variantState(id) {
+  const entry = variantData[id];
+  if (!entry?.variants?.length) return null;
+  const n = display(id);
+  const saved = n?.jlptLevel ? record(n.character).selectedMnemonicIndex : 0;
+  const idx = Number.isInteger(saved) && saved >= 0 && saved < entry.variants.length ? saved : 0;
+  return { entry, idx, current: entry.variants[idx], total: entry.variants.length };
+ }
+ function selectMnemonicVariant(id, nextIdx) {
+  const entry = variantData[id];
+  const n = display(id);
+  if (!entry?.variants?.length || !n?.jlptLevel) return;
+  const idx = ((nextIdx % entry.variants.length) + entry.variants.length) % entry.variants.length;
+  progress[n.character] = { ...record(n.character), selectedMnemonicIndex: idx };
+  saveProgress();
+  renderDetail();
+  render();
+ }
+ function compactMnemonicHtml(id) {
+  const vs = variantState(id);
+  const n = display(id);
+  const personal = n?.jlptLevel ? (record(n.character).personalMnemonicVi || '').trim() : '';
+  if (personal) return `<div class="mnemonic-compact"><div class="section-head"><h3>Mẹo nhớ (cá nhân)</h3><button class="btn" data-open-mnemonic-tab>Sửa mẹo</button></div><blockquote>${esc(personal)}</blockquote></div>`;
+  if (vs) return `<div class="mnemonic-compact"><div class="section-head"><h3>Mẹo nhớ · ${esc(vs.current.labelVi)}</h3><button class="btn" data-mnemonic-cycle="${esc(id)}" data-mnemonic-next="${(vs.idx + 1) % vs.total}">Đổi mẹo (${vs.idx + 1}/${vs.total})</button></div><blockquote>${esc(vs.current.textVi)}</blockquote></div>`;
+  const m = engine.mnemonic(id);
+  return m ? `<div class="mnemonic-compact"><div class="section-head"><h3>Mẹo nhớ</h3></div><blockquote>${esc(m.textVi)}</blockquote></div>` : '';
+ }
+ function projectMnemonicHtml(id){
+  const vs = variantState(id);
+  if (vs) {
+   const pills = vs.entry.variants.map((v, i) => `<button class="btn${i === vs.idx ? ' active' : ''}" data-mnemonic-pick="${esc(id)}" data-mnemonic-index="${i}" aria-pressed="${i === vs.idx}">${esc(v.labelVi)}</button>`).join('');
+   return `<div class="mnemonic-variant-bar">${pills}<button class="btn" data-mnemonic-cycle="${esc(id)}" data-mnemonic-next="${(vs.idx + 1) % vs.total}">Đổi mẹo (${vs.idx + 1}/${vs.total})</button></div><blockquote>${esc(vs.current.textVi)}</blockquote><p class="hint">Liên tưởng gợi nhớ (không phải từ nguyên lịch sử).</p>`;
+  }
+  const m=engine.mnemonic(id);
+  return m?`<blockquote>${esc(m.textVi)}</blockquote><p class="hint">Liên tưởng gợi nhớ (không phải từ nguyên lịch sử).</p>`:'<p class="hint">Chưa có mẹo gợi ý; bạn có thể tự viết mẹo cá nhân bên dưới.</p>';
+ }
  function personalHtml(id){const n=display(id);if(!n?.jlptLevel)return '<p class="hint">Thành phần ngoài canonical chưa có ô tiến độ/mẹo cá nhân riêng.</p>';const r=record(n.character);return `<label>Mẹo cá nhân — tách riêng bản dự án<textarea class="note-box mnemonic-personal-main" data-personal-mnemonic="${esc(n.character)}" maxlength="4000" aria-label="Mẹo nhớ cá nhân">${esc(r.personalMnemonicVi||'')}</textarea></label><div class="learning-chips"><button class="btn" data-mnemonic-clear="${esc(n.character)}">Xóa mẹo cá nhân</button><button class="btn" data-mnemonic-restore="${esc(n.character)}"${r.mnemonicHistoryVi?.length?'':' disabled'}>Khôi phục bản trước</button></div>`}
  function mnemonicDetailHtml(id){return `<div class="learning-mnemonic">${projectMnemonicHtml(id)}${personalHtml(id)}</div>`}
  function bridgeHtml(id){
@@ -47,7 +83,12 @@ window.KanjiLearningUI=(()=>{
  $('learningTabs').addEventListener('click',e=>{const b=e.target.closest('[data-learning-tab]');if(b){tab=b.dataset.learningTab;render()}});$('comparisonCurrent').addEventListener('change',e=>{current=e.target.value;render()});$('comparisonColor').addEventListener('change',render);$('comparisonReturnSource').addEventListener('click',()=>{const callback=returnSource;close();callback?.()});
  $('comparisonSearch').addEventListener('input',e=>{const query=norm(e.target.value.trim());$('comparisonSearchResults').innerHTML=query?[...graph.nodes.values()].filter(n=>n.jlptLevel||n.kind==='component').filter(n=>norm(name(n)+' '+(n.hanViet||'')).includes(query)).slice(0,20).map(n=>`<button class="btn" data-compare-add="${esc(n.id)}">${esc(name(n))} · ${esc(n.hanViet||'Thiếu âm Hán Việt')}</button>`).join('')||'<span>Không có node khớp; không thay bằng chữ khác.</span>':''});
  dialog.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.compareAdd)add(b.dataset.compareAdd);if(b.dataset.compareRemove){ids=ids.filter(id=>id!==b.dataset.compareRemove);current=ids[0];groupId=null;render()}if(b.dataset.compareGroup)showGroup(b.dataset.compareGroup);if(b.dataset.learningNode){current=b.dataset.learningNode;tab=b.dataset.learningView;render()}if(b.dataset.compareGraph){const saved=ids.slice(),options={groupId,tab};close({navigate:false});KanjiGraphUI.open(b.dataset.compareGraph);$('comparisonReturn').classList.remove('hidden');$('comparisonReturn').onclick=()=>{open(saved,options);$('comparisonReturn').classList.add('hidden')}}if(b.dataset.personalPair)open(b.dataset.personalPair.split('|'))});
- document.addEventListener('click',e=>{const b=e.target.closest('[data-compare-node],[data-learning-open],[data-compare-current]');if(!b)return;const value=b.dataset.compareNode||b.dataset.learningOpen||KanjiGraphUI.center;open([value],{tab:b.dataset.learningView||'compare'})});
+ document.addEventListener('click',e=>{
+  const cyc=e.target.closest('[data-mnemonic-cycle]');if(cyc){selectMnemonicVariant(cyc.dataset.mnemonicCycle,Number(cyc.dataset.mnemonicNext));return}
+  const pick=e.target.closest('[data-mnemonic-pick]');if(pick){selectMnemonicVariant(pick.dataset.mnemonicPick,Number(pick.dataset.mnemonicIndex));return}
+  if(e.target.closest('[data-open-mnemonic-tab]')){window.KanjiWorkspace?.tab('mnemonic');return}
+  const b=e.target.closest('[data-compare-node],[data-learning-open],[data-compare-current]');if(!b)return;const value=b.dataset.compareNode||b.dataset.learningOpen||KanjiGraphUI.center;open([value],{tab:b.dataset.learningView||'compare'})
+ });
  renderDetail();
- return {engine,open,close,resume,add,suggest,render,mnemonicDetailHtml,bridgeHtml,get active(){return !dialog.hidden},get ids(){return ids.slice()},get current(){return current}};
+ return {engine,open,close,resume,add,suggest,render,mnemonicDetailHtml,compactMnemonicHtml,bridgeHtml,selectMnemonicVariant,get active(){return !dialog.hidden},get ids(){return ids.slice()},get current(){return current}};
 })();

@@ -58,8 +58,12 @@
 <button class="btn" id="expandWorkspace" aria-pressed="false">Mở rộng</button>
 </nav>
 <div class="app-body">
+<div id="filterBackdrop" class="drawer-backdrop" hidden=""></div>
 <aside id="librarySidebar" class="library-sidebar" aria-label="Bộ lọc thư viện">
-<h2>Thư viện Kanji</h2>
+<div class="drawer-head">
+<h2>Bộ lọc Kanji</h2>
+<button class="btn" id="filterClose" aria-label="Đóng bộ lọc">Đóng</button>
+</div>
 <nav class="levelbar" id="levelbar" aria-label="Cấp JLPT">
 <button class="level-btn all" data-level="ALL" aria-pressed="false">Tất cả cấp <small>2,383</small>
 </button>
@@ -141,36 +145,40 @@
 <option value="char">Ký tự</option>
 </select>
 </div>
+<div class="drawer-foot">
+<button class="btn" id="filterCancel">Hủy</button>
+<button class="btn primary" id="filterApply">Áp dụng</button>
+</div>
 </aside>
 <div class="workarea" id="workarea" role="main" aria-label="Không gian học">{{EXPLORER}}<button class="btn explorer-return hidden" id="explorerReturn">← Trở lại tra cứu cấu tạo</button>
 <section class="workspace" id="workspace" aria-label="Thư viện và chi tiết">
 
 <aside class="panel library-panel">
 <div id="graphPanel" class="graph-panel hidden">
+<div class="graph-topbar">
 <div class="graph-header">
-<strong>Đồ thị Kanji</strong><button class="btn" id="graphInspector">Chi tiết node</button>
-<button class="btn" id="comparisonGraphButton" data-compare-current="">So sánh chữ</button>
-<span id="graphSource" class="hint">KanjiVG · Phân rã hình dạng</span>
-<button class="btn hidden" id="comparisonReturn">← Trở lại so sánh</button>
-<button class="btn" id="graphClose">Về thư viện</button>
-</div>
-<div class="graph-history">
-<button class="btn" id="graphBack" aria-label="Lùi trong lịch sử">←</button>
-<button class="btn" id="graphForward" aria-label="Tiến trong lịch sử">→</button>
-<button class="btn" id="graphHome">Chữ ban đầu</button>
-<nav id="graphBreadcrumb" aria-label="Lịch sử khám phá">
-</nav>
+<button class="btn" id="graphInspector" aria-pressed="false">Chi tiết</button>
+<button class="btn" id="graphSplitToggle" aria-pressed="false">Song song</button>
+<button class="btn" id="comparisonGraphButton" data-compare-current="">So sánh</button>
+<span id="graphSource" class="hint"></span>
+<button class="btn hidden" id="comparisonReturn">← So sánh</button>
+<button class="btn graph-close-legacy" id="graphClose">Về thư viện</button>
 </div>
 <div class="segmented graph-modes" id="graphModes">
 <button data-graph-mode="decomposition" aria-pressed="true">Cấu tạo</button>
 <button data-graph-mode="reverse" aria-pressed="false">Truy ngược</button>
-<button data-graph-mode="related" aria-pressed="false">Chữ liên quan</button>
-<button data-graph-mode="dna" aria-pressed="false">Kanji DNA</button>
+<button data-graph-mode="related" aria-pressed="false">Liên quan</button>
+<button data-graph-mode="dna" aria-pressed="false">DNA</button>
 </div>
-<div id="graphContext" class="graph-context" role="status">
+<div class="graph-history">
+<button class="btn" id="graphBack" aria-label="Lùi trong lịch sử">←</button>
+<button class="btn" id="graphForward" aria-label="Tiến trong lịch sử">→</button>
+<button class="btn" id="graphHome">Gốc</button>
+<nav id="graphBreadcrumb" aria-label="Lịch sử khám phá">
+</nav>
 </div>
 <div class="graph-options">
-<label id="graphDepthLabel">Độ sâu <select id="graphDepth" aria-label="Độ sâu đồ thị">
+<label id="graphDepthLabel">Sâu <select id="graphDepth" aria-label="Độ sâu đồ thị">
 <option>1</option>
 <option selected="">2</option>
 <option>3</option>
@@ -178,18 +186,22 @@
 </select>
 </label>
 <label id="graphRecursiveLabel" hidden="">
-<input id="graphRecursive" type="checkbox" checked=""> Gồm chứa gián tiếp</label>
-<label id="graphRelatedLabel" hidden="">Quan hệ <select id="graphRelatedKind" aria-label="Loại chữ liên quan">
-<option value="component">Chung nhãn cấu tạo</option>
-<option value="radical">Cùng bộ thủ từ điển</option>
+<input id="graphRecursive" type="checkbox" checked=""> Gián tiếp</label>
+<label id="graphRelatedLabel" hidden=""><select id="graphRelatedKind" aria-label="Loại chữ liên quan">
+<option value="component">Chung thành phần</option>
+<option value="radical">Cùng bộ thủ</option>
 </select>
 </label>
 <label id="graphScopeLabel" hidden="">
-<input id="graphUseLevels" type="checkbox" checked=""> Thu hẹp theo cấp thư viện</label>
-<button class="btn" id="graphStandalone">Xem dạng độc lập</button>
+<input id="graphUseLevels" type="checkbox" checked=""> Theo cấp</label>
+<button class="btn" id="graphStandalone">Dạng độc lập</button>
+</div>
+</div>
+<div id="graphContext" class="graph-context" role="status">
 </div>
 <div class="graph-body" id="graphBody">
-<section class="graph-vector-panel" aria-label="Nét chữ theo nguồn">
+<section class="graph-vector-panel" id="graphVectorPanel" aria-label="Nét chữ">
+<div class="graph-vector-head"><span>Nét chữ</span><button class="btn" id="graphVectorToggle" aria-expanded="true" aria-label="Thu gọn bảng nét chữ">−</button></div>
 <div id="graphVector">
 </div>
 <div id="graphLegend" class="graph-legend">
@@ -328,6 +340,15 @@
 </div>
 </div>
 </div>
+<div id="wordDrawerBackdrop" class="drawer-backdrop" hidden=""></div>
+<aside id="wordDetailDrawer" class="word-drawer" role="dialog" aria-modal="true" aria-labelledby="wordDrawerTitle" hidden="">
+<div class="word-drawer-head">
+<button class="btn" id="wordDrawerBack" hidden="">← Quay lại</button>
+<h2 id="wordDrawerTitle">Chi tiết từ vựng</h2>
+<button class="btn" id="wordDrawerClose" aria-label="Đóng chi tiết từ">Đóng</button>
+</div>
+<div id="wordDrawerBody" class="word-drawer-body" tabindex="0"></div>
+</aside>
 <div class="toast" id="toast" role="status" aria-live="polite">
 </div>
 
@@ -359,6 +380,7 @@
 </dialog>{{KNOWLEDGE}}
 {{RECOGNITION}}
 {{PRACTICEDATA}}
+{{MNEMONICVARIANTS}}
 <dialog id="aboutDialog" aria-labelledby="aboutTitle"><header><h2 id="aboutTitle">Giới thiệu &amp; nguồn dữ liệu</h2><button class="btn" id="aboutClose">Đóng</button></header><p>Công cụ tự học Kanji bằng tiếng Việt. Bản nghĩa, câu và mapping do dự án biên soạn, chưa được thẩm định ngôn ngữ độc lập. Phân cấp JLPT chỉ để tham khảo; nhận diện chữ viết tay còn thử nghiệm.</p><p>Hán Việt khác với nghĩa tiếng Nhật. Mẹo nhớ là liên tưởng, không phải từ nguyên. Không gửi ghi chú, văn bản hoặc nét viết ra mạng. Xuất backup định kỳ và giữ đủ bộ archive.</p><div id="aboutSources"></div><h3>Giấy phép thư viện lịch ôn</h3><pre id="aboutSchedulerLicense"></pre></dialog>
 {{LICENSENOTICES}}
 <script type="text/plain" id="schedulerLicense">{{FSRSLICENSE}}</script>

@@ -1,12 +1,46 @@
 <section id="handwritingDialog" class="handwriting-dialog integrated-panel" aria-labelledby="handwritingTitle" hidden>
- <div class="handwriting-heading"><div><h2 id="handwritingTitle">Tra Kanji bằng nét viết</h2><p class="hint">Thử nghiệm · so hình dạng với nét KanjiVG; chưa được kiểm chứng trên tập chữ viết tay thật.</p></div><button id="handwritingClose" class="btn" aria-label="Đóng tra chữ viết tay">Đóng</button></div>
- <label>Tra cứu<select id="handwritingMode"><option value="kanji">Viết toàn bộ Kanji</option><option value="component">Vẽ thành phần để tìm Kanji</option></select></label>
- <div class="handwriting-layout"><section class="handwriting-drawing">
-  <canvas id="handwritingCanvas" width="380" height="380" tabindex="0" aria-label="Vùng viết trống, hỗ trợ chuột, ngón tay hoặc bút. Dùng các nút hoàn tác và nhận diện sau khi viết."></canvas>
-  <div class="handwriting-toolbar"><button class="btn" id="handwritingUndo">↶ Bỏ nét</button><button class="btn" id="handwritingRedo">↷ Làm lại</button><button class="btn" id="handwritingClear">Xóa hết</button><strong id="handwritingStrokeCount">0 nét</strong></div>
-  <button class="btn primary handwriting-recognize" id="handwritingRecognize">Tìm ứng viên</button>
-  <p id="handwritingMessage" class="hint" role="status" aria-live="polite">Viết vào ô trống, rồi bấm Tìm ứng viên.</p>
-  <p class="hint">Giữ đủ không gian cho chữ nhiều nét. Nét bị hủy không được ghi lại. Có thể sai thứ tự/thiếu nét; kết quả chỉ là gợi ý để bạn xác nhận. Fragment hoặc thành phần không có glyph độc lập vẫn tra được qua thư viện thành phần, chưa có mẫu viết tay.</p>
- </section><section><h3>Top 10 ứng viên</h3><button class="btn" id="recognitionMissing">Chữ đúng không có trong Top 10</button><p class="hint" id="handwritingPool">Index nhận diện được tạo khi tra lần đầu; không tải dữ liệu qua mạng.</p><div id="handwritingCandidates" class="handwriting-candidates"><p class="hint">Chưa có kết quả.</p></div></section></div>
- <details id="recognitionLab" class="recognition-lab"><summary>Recognition Lab · tự viết và đo kết quả sơ bộ</summary><p class="hint">Viết tự do trong ô trống; không chép SVG template rồi gọi là dữ liệu viết tay thật. Lượt đo nằm trong bộ nhớ tab, chỉ xuất ra file khi bạn chọn. Không tự gửi hoặc nhập vào dữ liệu học.</p><div class="handwriting-toolbar"><label>Nhãn đúng theo bạn<input id="recognitionExpected" type="text" placeholder="Một ký tự" maxlength="2" autocomplete="off"></label><label>Chữ bạn đã nhầm<input id="recognitionConfusedWith" maxlength="2" placeholder="Một ký tự"></label><button class="btn" id="recognitionSaveConfusion">Ghi cặp nhầm cá nhân</button><button class="btn" id="recognitionRecord">Lưu lượt có nhãn</button><button class="btn" id="recognitionExport">Xuất các lượt Lab</button><button class="btn" id="recognitionReset">Xóa lượt Lab</button></div><p id="recognitionLabSummary" class="hint">0 lượt có nhãn; chưa có đánh giá chữ viết tay thật.</p></details>
+ <div class="handwriting-heading">
+  <div>
+   <h2 id="handwritingTitle">Tra Kanji bằng viết tay</h2>
+   <p class="hint">Nhận diện thử nghiệm · gợi ý để bạn tự xác nhận chữ đúng.</p>
+  </div>
+  <div class="handwriting-head-actions">
+   <select id="handwritingMode" aria-label="Chế độ viết"><option value="kanji">Viết toàn bộ Kanji</option><option value="component">Vẽ thành phần</option></select>
+   <button id="handwritingClose" class="btn" aria-label="Đóng tra chữ viết tay">Đóng</button>
+  </div>
+ </div>
+ <div class="handwriting-layout">
+  <section class="handwriting-drawing">
+   <canvas id="handwritingCanvas" width="420" height="420" tabindex="0" aria-label="Vùng viết Kanji bằng chuột, ngón tay hoặc bút"></canvas>
+   <div class="handwriting-toolbar">
+    <button class="btn" id="handwritingUndo">↶ Bỏ nét</button>
+    <button class="btn" id="handwritingRedo">↷ Làm lại</button>
+    <button class="btn" id="handwritingClear">Xóa hết</button>
+    <strong id="handwritingStrokeCount">0 nét</strong>
+   </div>
+   <button class="btn primary handwriting-recognize" id="handwritingRecognize">Tìm ứng viên</button>
+   <p id="handwritingMessage" class="hint" role="status" aria-live="polite">Viết vào ô trống rồi bấm Tìm ứng viên.</p>
+  </section>
+  <section class="handwriting-results-col">
+   <div class="section-head">
+    <h3>Top 10 ứng viên</h3>
+    <button class="btn" id="recognitionMissing">Không có chữ đúng</button>
+   </div>
+   <p class="hint" id="handwritingPool"></p>
+   <div id="handwritingCandidates" class="handwriting-candidates"><p class="hint">Chưa có kết quả.</p></div>
+   <details id="recognitionLab" class="recognition-lab">
+    <summary>Nâng cao · Recognition Lab</summary>
+    <p class="hint">Ghi cặp chữ dễ nhầm hoặc xuất lượt viết thử trong bộ nhớ phiên hiện tại.</p>
+    <div class="handwriting-toolbar">
+     <label>Chữ đúng<input id="recognitionExpected" type="text" placeholder="1 chữ" maxlength="2" autocomplete="off"></label>
+     <label>Chữ hay nhầm<input id="recognitionConfusedWith" maxlength="2" placeholder="1 chữ"></label>
+     <button class="btn" id="recognitionSaveConfusion">Ghi cặp nhầm</button>
+     <button class="btn" id="recognitionRecord">Lưu lượt</button>
+     <button class="btn" id="recognitionExport">Xuất Lab</button>
+     <button class="btn" id="recognitionReset">Xóa Lab</button>
+    </div>
+    <p id="recognitionLabSummary" class="hint">0 lượt đã ghi.</p>
+   </details>
+  </section>
+ </div>
 </section>
