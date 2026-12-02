@@ -82,7 +82,7 @@ window.KanjiGraphUI = (() => {
     applyView();
   }
 
-  function navigate(value, { remember = true } = {}) {
+  function navigate(value, { remember = true, openInspector = false } = {}) {
     const started = performance.now(), resolved = engine?.resolve(value);
     if (!resolved) { toast('Không tìm thấy chữ hoặc thành phần.'); return; }
     center = value;
@@ -100,6 +100,7 @@ window.KanjiGraphUI = (() => {
     renderDetail();
     render();
     $('detailScroll').scrollTop = 0;
+    if (openInspector) window.KanjiWorkspace?.setGraphDrawer?.(true);
     metrics.navigations.push(performance.now() - started);
     requestAnimationFrame(() => {
       if (mode === 'dna') $('graphDna').querySelector('[data-dna-occurrence]')?.focus({ preventScroll: true });
@@ -107,10 +108,11 @@ window.KanjiGraphUI = (() => {
     });
   }
 
-  function open(value = selected?.id) {
+  function open(value = selected?.id, { fromShell = false } = {}) {
     if (!engine) { toast('Chưa đọc được dữ liệu đồ thị.'); return; }
-    window.KanjiWorkspace?.go('graph', { fromEngine: true });
-    if (!active) { librarySelection = selected; initial = value || null; history = []; historyIndex = -1; mode = 'decomposition'; }
+    if (!fromShell) window.KanjiWorkspace?.go('graph', { fromEngine: true });
+    window.KanjiWorkspace?.setGraphDrawer?.(false);
+    if (!active || fromShell) { librarySelection = selected; initial = value || null; history = []; historyIndex = -1; mode = 'decomposition'; }
     active = true;
     $('graphPanel').classList.remove('hidden');
     $('workspace').classList.add('graph-open');
@@ -239,8 +241,8 @@ window.KanjiGraphUI = (() => {
   }
 
   function nodeEvents(element, value, occurrence) {
-    element.addEventListener('click', () => navigate(value));
-    element.addEventListener('keydown', event => { if (event.key === 'Enter' || event.code === 'Space') { event.preventDefault(); event.stopPropagation(); navigate(value); } });
+    element.addEventListener('click', () => navigate(value, { openInspector: true }));
+    element.addEventListener('keydown', event => { if (event.key === 'Enter' || event.code === 'Space') { event.preventDefault(); event.stopPropagation(); navigate(value, { openInspector: true }); } });
     if (occurrence) {
       element.addEventListener('pointerenter', () => highlight(occurrence.id));
       element.addEventListener('focus', () => highlight(occurrence.id));
@@ -339,8 +341,8 @@ window.KanjiGraphUI = (() => {
       cameraReady = true;
     }
 
-    // In peer grid modes (reverse/related), draw subtle light connectors only for <=12 peers or radical relation to avoid visual spaghetti
-    const drawEdges = !isPeerLayout || items.length <= 13 || relation === 'HAS_RADICAL';
+    // In peer grid modes (reverse/related), omit confusing structural connectors unless radical relation
+    const drawEdges = !isPeerLayout || relation === 'HAS_RADICAL';
     if (drawEdges) {
       for (const edge of edges) {
         const a = positions.get(edge.source), b = positions.get(edge.target);
@@ -408,23 +410,26 @@ window.KanjiGraphUI = (() => {
     function visit(o, depth) {
       const li = document.createElement('li'), row = document.createElement('div');
       row.className = 'dna-row';
-      const n = engine.findNode(o.nodeId), toggle = document.createElement('button');
-      toggle.className = 'btn';
-      toggle.dataset.dnaToggle = o.id;
-      toggle.textContent = collapsed.has(o.id) ? '+' : '−';
-      toggle.setAttribute('aria-label', 'Mở hoặc thu nhánh ' + name(n));
-      toggle.disabled = !o.children.length;
-      toggle.addEventListener('click', () => toggleBranch(o.id));
-      row.appendChild(toggle);
+      const n = engine.findNode(o.nodeId);
+      if (o.children.length) {
+        const toggle = document.createElement('button');
+        toggle.className = 'btn';
+        toggle.dataset.dnaToggle = o.id;
+        toggle.textContent = collapsed.has(o.id) ? '+' : '−';
+        toggle.setAttribute('aria-label', 'Mở hoặc thu nhánh ' + name(n));
+        toggle.addEventListener('click', () => toggleBranch(o.id));
+        row.appendChild(toggle);
+      }
       const button = document.createElement('button');
-      button.className = 'btn';
+      button.className = 'btn dna-node-btn';
       button.dataset.dnaOccurrence = o.id;
-      button.textContent = `${name(n)} · ${hv(n)} · ${positionVi[o.position] || 'Chưa rõ'}`;
+      const posLabel = o.position && o.position !== 'unspecified' && positionVi[o.position] ? ` · ${positionVi[o.position]}` : '';
+      button.textContent = `${name(n)} · ${hv(n)}${posLabel}`;
       nodeEvents(button, o.id, o);
       row.appendChild(button);
       li.appendChild(row);
       visible.push({ id: o.id, depth, occurrence: o, nodeId: o.nodeId });
-      if (!collapsed.has(o.id)) {
+      if (o.children.length && !collapsed.has(o.id)) {
         const ul = document.createElement('ul');
         o.children.forEach(child => ul.appendChild(visit(child, depth + 1)));
         li.appendChild(ul);

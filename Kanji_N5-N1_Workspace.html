@@ -644,14 +644,22 @@ mark.kanji-hit, mark.kana-hit {
 .app.graph-inspector .workspace.graph-open #panelResizer {
   display: none !important;
 }
+.topbar {
+  position: relative;
+  z-index: 30;
+}
+.app-menu .menu-items {
+  z-index: 50;
+}
 .app.graph-inspector .workspace.graph-open .detail-panel {
   position: fixed;
-  top: 0;
-  right: 0;
-  bottom: 0;
+  top: 108px;
+  right: 8px;
+  bottom: 24px;
   width: min(440px, 92vw);
-  z-index: 44;
+  z-index: 15;
   display: flex !important;
+  border-radius: 14px;
   box-shadow: -12px 0 36px rgba(15, 23, 42, 0.2);
 }
 .graph-close-legacy { display: none; }
@@ -823,6 +831,359 @@ mark.kanji-hit, mark.kana-hit {
     justify-content: center;
   }
 }
+
+
+/* ==========================================================================
+   Phase 10.3 — Study Flow Simplification & Navigation Correctness
+   ========================================================================== */
+
+/* 1. Compact Kanji Tiles (no visible status text; soft status tint + distinct selection ring) */
+.tile .tile-status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+.tile {
+  min-height: 84px !important;
+  padding: 6px 4px !important;
+  background: var(--panel);
+  border: 1.5px solid var(--line);
+  transition: border-color 0.12s ease, box-shadow 0.12s ease;
+}
+.tile.learning,
+.explorer-kanji-tile .result-char.learning,
+.learner-node.learning {
+  background: var(--amberbg) !important;
+  border-color: color-mix(in srgb, var(--amber) 35%, var(--line));
+}
+.tile.mastered,
+.explorer-kanji-tile .result-char.mastered,
+.learner-node.stable,
+.learner-node.explicit-known {
+  background: var(--greenbg) !important;
+  border-color: color-mix(in srgb, var(--green) 35%, var(--line));
+}
+.tile[aria-pressed="true"] {
+  border: 2.5px solid var(--accent) !important;
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 24%, transparent);
+}
+.learner-node span {
+  display: none;
+}
+
+/* 2. Quick Filters N5–N1 on Library */
+.quick-levels {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-bottom: 4px;
+}
+.quick-level-btn {
+  padding: 4px 10px !important;
+  min-height: 30px !important;
+  font-size: 12px !important;
+  border-radius: 7px;
+}
+.quick-level-btn[aria-pressed="true"] {
+  background: var(--accent) !important;
+  border-color: var(--accent) !important;
+  color: #fff !important;
+}
+
+/* 3. Wide Centered Filter Modal (800–960px desktop, fullscreen sheet mobile) */
+#librarySidebar.library-sidebar {
+  position: fixed !important;
+  top: 50% !important;
+  left: 50% !important;
+  bottom: auto !important;
+  right: auto !important;
+  width: min(920px, 94vw) !important;
+  max-width: 94vw !important;
+  max-height: 84dvh !important;
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  box-shadow: 0 20px 60px rgba(15, 23, 42, 0.28);
+  transform: translate(-50%, -48%) scale(0.98) !important;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.15s ease, transform 0.15s ease;
+  display: none !important;
+}
+.app.filter-drawer-open #librarySidebar.library-sidebar {
+  display: grid !important;
+  grid-template-columns: 220px minmax(0, 1fr);
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  grid-template-areas:
+    "head head"
+    "cats body"
+    "foot foot";
+  gap: 12px 16px;
+  transform: translate(-50%, -50%) scale(1) !important;
+  opacity: 1;
+  pointer-events: auto;
+  overflow: hidden;
+}
+#librarySidebar .drawer-head { grid-area: head; padding-bottom: 8px; border-bottom: 1px solid var(--line); }
+#librarySidebar .classification-bar {
+  grid-area: cats;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 8px;
+  overflow: auto;
+  border-right: 1px solid var(--line);
+  padding-right: 12px;
+}
+#librarySidebar .classification-bar .segmented {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  background: transparent;
+  border: 0;
+  padding: 0;
+}
+#librarySidebar .classification-bar .segmented button {
+  text-align: left;
+  padding: 8px 10px;
+  border-radius: 8px;
+}
+#librarySidebar .filter-modal-body {
+  grid-area: body;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-height: 0;
+  overflow: auto;
+  padding-right: 4px;
+}
+#librarySidebar .levelbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  overflow: visible;
+}
+.app.graph-inspector .graph-zoom {
+  right: min(454px, calc(92vw + 12px));
+}
+.focus-col-right .lexical-word-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 7px;
+}
+.focus-mnemonic-box blockquote {
+  margin: 6px 0 0;
+  border-left: 3px solid var(--accent);
+  background: var(--soft);
+  padding: 10px 12px;
+  border-radius: 0 9px 9px 0;
+  font-size: 14px;
+  line-height: 1.5;
+}
+#librarySidebar .group-panel {
+  max-height: 300px;
+  min-height: 160px;
+  overflow: auto;
+}
+#librarySidebar .group-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+  gap: 6px;
+}
+#librarySidebar .group-button {
+  margin-bottom: 0;
+  width: 100%;
+}
+#librarySidebar .drawer-foot {
+  grid-area: foot;
+  justify-content: flex-end;
+}
+#librarySidebar .drawer-foot .btn {
+  flex: 0 0 auto;
+  min-width: 110px;
+}
+
+/* 4. Dedicated 214-Radical Picker Modal */
+.radical-modal {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: min(940px, 94vw);
+  max-height: 86dvh;
+  z-index: 48;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  box-shadow: 0 20px 60px rgba(15, 23, 42, 0.3);
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.radical-modal[hidden] { display: none !important; }
+.radical-modal-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.radical-modal-controls input[type="search"] {
+  padding: 6px 10px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--bg);
+  min-width: 210px;
+}
+.radical-modal-grid {
+  flex: 1;
+  min-height: 260px;
+  max-height: 68dvh;
+  grid-template-columns: repeat(auto-fill, minmax(66px, 1fr)) !important;
+}
+
+/* 5. Dedicated Wide Focus Mode (zero scroll at 1366x768, zero duplicate mnemonic, zero answer leak) */
+[data-workspace="focus"] .detail-panel {
+  max-width: 1040px !important;
+  margin: 0 auto;
+  width: 100%;
+}
+.focus-grid {
+  display: grid;
+  grid-template-columns: minmax(260px, 0.9fr) minmax(0, 1.35fr);
+  gap: 16px;
+  align-items: start;
+}
+.focus-col-left,
+.focus-col-right {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.focus-personal-toggle {
+  margin-top: 4px;
+  font-size: 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 7px 10px;
+  background: var(--bg);
+}
+.focus-personal-toggle summary {
+  cursor: pointer;
+  color: var(--muted);
+  font-weight: 600;
+}
+.answers-hidden .focus-col-right,
+.answers-hidden .hanviet,
+.answers-hidden .meaning-vi,
+.answers-hidden .kanji-readings {
+  visibility: hidden !important;
+}
+
+/* 6. Simple Review / Today UX & 6 Presets */
+.practice-simple-hero {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 16px 18px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--panel);
+  margin-bottom: 12px;
+}
+.practice-hero-counts {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+.practice-hero-stat strong {
+  display: block;
+  font-size: 26px;
+  line-height: 1.1;
+  color: var(--accent);
+}
+.practice-hero-stat span {
+  font-size: 12px;
+  color: var(--muted);
+}
+.practice-hero-cta {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.practice-presets {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+  gap: 8px;
+  margin-bottom: 14px;
+}
+.practice-preset-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 3px;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--panel);
+  text-align: left;
+  cursor: pointer;
+}
+.practice-preset-btn:hover,
+.practice-preset-btn[aria-pressed="true"] {
+  border-color: var(--accent);
+  background: var(--soft);
+}
+.practice-preset-btn strong { font-size: 13px; color: var(--ink); }
+.practice-preset-btn small { font-size: 11px; color: var(--muted); }
+.practice-advanced-details {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 10px 12px;
+  background: var(--bg);
+  margin-top: 10px;
+}
+.practice-advanced-details > summary {
+  cursor: pointer;
+  font-weight: 650;
+  color: var(--muted);
+}
+
+/* Mobile fullscreen sheets for Filter & Radical Modals + Focus stack */
+@media (max-width: 760px) {
+  .app.filter-drawer-open #librarySidebar.library-sidebar {
+    inset: 0 !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100vw !important;
+    max-width: 100vw !important;
+    max-height: 100dvh !important;
+    border-radius: 0;
+    transform: none !important;
+    display: flex !important;
+    flex-direction: column;
+    overflow: auto;
+  }
+  .radical-modal {
+    inset: 0;
+    top: 0;
+    left: 0;
+    transform: none;
+    width: 100vw;
+    max-height: 100dvh;
+    border-radius: 0;
+  }
+  .focus-grid {
+    grid-template-columns: 1fr;
+  }
+}
 </style>
 </head>
 <body>
@@ -841,7 +1202,7 @@ mark.kanji-hit, mark.kana-hit {
 <span class="glass" aria-hidden="true">⌕</span>
 <input id="searchInput" aria-label="Tìm Kanji, Hán Việt hoặc nghĩa tiếng Việt" type="search" placeholder="Tìm Kanji / Hán Việt / nghĩa / cách đọc..." autocomplete="off">
 <button id="handwritingBtn" aria-label="Viết tay để tìm Kanji" title="Viết tay để tìm Kanji">✎</button>
-<button id="clearSearch" aria-label="Xóa tìm kiếm">×</button>
+<button id="clearSearch" aria-label="Xóa tìm kiếm" hidden="">×</button>
 </div>
 <details class="app-menu">
 <summary class="btn" aria-label="Tùy chọn ứng dụng">Tùy chọn</summary>
@@ -879,6 +1240,17 @@ mark.kanji-hit, mark.kana-hit {
 <h2>Bộ lọc Kanji</h2>
 <button class="btn" id="filterClose" aria-label="Đóng bộ lọc">Đóng</button>
 </div>
+<section class="classification-bar" aria-label="Phân loại Kanji">
+<div class="segmented" id="dimensionModes">
+<button data-dimension="jlpt" aria-pressed="true">Theo cấp JLPT</button>
+<button data-dimension="topic" aria-pressed="false">Theo chủ đề</button>
+<button data-dimension="radical" aria-pressed="false">Theo bộ thủ</button>
+<button data-dimension="strokes" aria-pressed="false">Theo số nét</button>
+<button data-dimension="frequency" aria-pressed="false">Theo tần suất</button>
+</div>
+<button class="btn" id="resetFilters">Xóa bộ lọc</button>
+</section>
+<div class="filter-modal-body">
 <nav class="levelbar" id="levelbar" aria-label="Cấp JLPT">
 <button class="level-btn all" data-level="ALL" aria-pressed="false">Tất cả cấp <small>2,383</small>
 </button>
@@ -894,16 +1266,6 @@ mark.kanji-hit, mark.kana-hit {
 </button>
 <div class="level-summary" id="levelSummary">Đang tải dữ liệu...</div>
 </nav>
-<section class="classification-bar" aria-label="Phân loại Kanji">
-<div class="segmented" id="dimensionModes">
-<button data-dimension="jlpt" aria-pressed="true">Theo cấp JLPT</button>
-<button data-dimension="topic" aria-pressed="false">Theo chủ đề</button>
-<button data-dimension="radical" aria-pressed="false">Theo bộ thủ</button>
-<button data-dimension="strokes" aria-pressed="false">Theo số nét</button>
-<button data-dimension="frequency" aria-pressed="false">Theo tần suất</button>
-</div>
-<button class="btn" id="resetFilters">Xóa bộ lọc</button>
-</section>
 <details class="combined-filters" id="combinedFilters">
 <summary>Kết hợp cấp học, khoảng nét, lớp học và cấu trúc</summary>
 <div class="combined-filter-grid">
@@ -960,9 +1322,10 @@ mark.kanji-hit, mark.kana-hit {
 <option value="char">Ký tự</option>
 </select>
 </div>
+</div>
 <div class="drawer-foot">
 <button class="btn" id="filterCancel">Hủy</button>
-<button class="btn primary" id="filterApply">Áp dụng</button>
+<button class="btn primary" id="filterApply">Xem kết quả</button>
 </div>
 </aside>
 <div class="workarea" id="workarea" role="main" aria-label="Không gian học"><section id="explorerPanel" class="explorer-panel panel hidden" aria-label="Tra cứu bộ thủ và thành phần">
@@ -976,6 +1339,7 @@ mark.kanji-hit, mark.kana-hit {
    </nav>
   </div>
   <div class="explorer-heading-actions">
+   <button class="btn" id="openRadicalPicker">214 bộ thủ (Modal)</button>
    <button class="btn" id="drawComponent">✎ Vẽ thành phần</button>
    <button id="explorerClose" class="btn">Về thư viện</button>
   </div>
@@ -993,7 +1357,7 @@ mark.kanji-hit, mark.kana-hit {
    <div id="componentContextBar" class="component-context-bar" hidden></div>
    <div class="explorer-picker-meta">
     <span id="componentLibraryCount" class="hint" role="status"></span>
-    <label id="radicalSortLabel" hidden>Sắp xếp<select id="radicalSort"><option value="strokes">Theo số nét</option><option value="number">Theo số bộ</option></select></label>
+    <label id="radicalSortLabel" hidden>Sắp xếp<select id="radicalSort"><option value="popular" selected>Thường gặp</option><option value="strokes">Theo số nét</option><option value="number">Theo số bộ</option></select></label>
    </div>
    <div id="componentLibrary" class="component-glyph-grid"></div>
    <button id="componentMore" class="btn">Xem thêm</button>
@@ -1039,6 +1403,22 @@ mark.kanji-hit, mark.kana-hit {
    </div>
    <div id="explorerResults" class="explorer-results explorer-grid-view"></div>
   </section>
+ </div>
+ <div id="radicalModalBackdrop" class="drawer-backdrop" hidden></div>
+ <div id="radicalPickerModal" class="radical-modal" role="dialog" aria-modal="true" aria-labelledby="radicalModalTitle" hidden>
+  <div class="drawer-head">
+   <h3 id="radicalModalTitle">Chọn trong 214 bộ thủ</h3>
+   <div class="radical-modal-controls">
+    <input id="radicalModalQuery" type="search" placeholder="Tìm ký tự, Hán Việt hoặc số nét…" aria-label="Tìm trong 214 bộ thủ">
+    <select id="radicalModalSort" aria-label="Sắp xếp 214 bộ thủ">
+     <option value="popular" selected>Thường gặp</option>
+     <option value="strokes">Theo số nét</option>
+     <option value="number">Theo số bộ</option>
+    </select>
+    <button class="btn" id="radicalModalClose" aria-label="Đóng bảng 214 bộ thủ">Đóng</button>
+   </div>
+  </div>
+  <div id="radicalModalGrid" class="component-glyph-grid radical-modal-grid"></div>
  </div>
 </section><button class="btn explorer-return hidden" id="explorerReturn">← Trở lại tra cứu cấu tạo</button>
 <section class="workspace" id="workspace" aria-label="Thư viện và chi tiết">
@@ -1123,6 +1503,14 @@ mark.kanji-hit, mark.kana-hit {
 </details>
 </div>
 <div class="side-controls">
+<div class="quick-levels" id="quickLevels" role="group" aria-label="Lọc nhanh theo cấp JLPT">
+<button class="btn quick-level-btn" data-quick-level="ALL" aria-pressed="false">Tất cả</button>
+<button class="btn quick-level-btn" data-quick-level="N5" aria-pressed="true">N5</button>
+<button class="btn quick-level-btn" data-quick-level="N4" aria-pressed="false">N4</button>
+<button class="btn quick-level-btn" data-quick-level="N3" aria-pressed="false">N3</button>
+<button class="btn quick-level-btn" data-quick-level="N2" aria-pressed="false">N2</button>
+<button class="btn quick-level-btn" data-quick-level="N1" aria-pressed="false">N1</button>
+</div>
 <div id="activeFilters" class="active-filters" aria-label="Bộ lọc đang dùng">
 </div>
 <div class="list-meta">
@@ -1279,7 +1667,22 @@ mark.kanji-hit, mark.kana-hit {
  <header class="practice-heading"><div><span class="eyebrow">HỌC VÀ ÔN MỖI NGÀY</span><h2 id="practiceTitle">Từng thẻ, một điều nhớ.</h2><p class="hint">Nghĩa, cách đọc và viết có lịch riêng. Tiến độ Kanji cũ vẫn do bạn đánh dấu.</p></div><button class="btn" id="practiceHome">Hôm nay</button></header>
  <p id="practiceNotice" role="status" aria-live="polite"></p>
  <div id="practiceDashboard">
-  <section id="learnerPanel" class="learner-panel" aria-label="L? tr?nh c? nh?n"><nav id="learnerNav" class="learner-nav" aria-label="V?ng h?c c? nh?n"></nav><div id="learnerBody"></div></section>
+  <section id="practiceSimpleHero" class="practice-simple-hero" aria-label="Ôn tập hôm nay">
+   <div id="practiceHeroCounts" class="practice-hero-counts"></div>
+   <div class="practice-hero-cta">
+    <button class="btn primary" id="practicePrimaryStart">Bắt đầu ôn</button>
+    <button class="btn" id="practiceFreeBtn">Luyện tự do (không đổi SRS)</button>
+   </div>
+  </section>
+  <div id="practicePresets" class="practice-presets" role="group" aria-label="Chọn nhanh dạng luyện">
+   <button class="practice-preset-btn" data-practice-preset="kanji-meaning" aria-pressed="true"><strong>1. Nghĩa &amp; Hán Việt</strong><small>Nhìn chữ nhớ nghĩa</small></button>
+   <button class="practice-preset-btn" data-practice-preset="kanji-reading" aria-pressed="false"><strong>2. Nhớ cách đọc</strong><small>Âm On &amp; Kun</small></button>
+   <button class="practice-preset-btn" data-practice-preset="hanviet-kanji" aria-pressed="false"><strong>3. Nhìn nghĩa nhớ Kanji</strong><small>Hồi tưởng mặt chữ</small></button>
+   <button class="practice-preset-btn" data-practice-preset="guided-trace" aria-pressed="false"><strong>4. Luyện viết</strong><small>Tập viết theo nét</small></button>
+   <button class="practice-preset-btn" data-practice-preset="confusion" aria-pressed="false"><strong>5. Phân biệt chữ</strong><small>Các cặp dễ nhầm</small></button>
+   <button class="practice-preset-btn" data-practice-preset="builder-recall" aria-pressed="false"><strong>6. Ghép chữ</strong><small>Lắp thành phần cấu tạo</small></button>
+  </div>
+  <section id="learnerPanel" class="learner-panel" aria-label="Lộ trình cá nhân"><nav id="learnerNav" class="learner-nav" aria-label="Vùng học cá nhân"></nav><div id="learnerBody"></div></section>
   <div id="practiceStats" class="practice-stats"></div>
   <div class="practice-actions"><button class="btn primary" id="practiceDue">Ôn thẻ đến hạn</button><button class="btn" id="practiceNew">Học thẻ mới</button><button class="btn" id="practiceResume" hidden>Tiếp tục phiên</button></div>
   <div class="practice-dashboard-grid">
@@ -1803,7 +2206,22 @@ if(typeof module!=='undefined'&&module.exports)module.exports=KanjiLearningEngin
    const rows=reading?readingExamples(kanjiId,reading):(ready().byKanji.get(kanjiId)||[]).slice();
    const priority=r=>r.form.priority.reading.filter(t=>r.form.priority.spelling.includes(t)),common=r=>priority(r).some(t=>['ichi1','news1','spec1','gai1'].includes(t)),frequency=r=>Math.min(99,...priority(r).filter(t=>/^nf\d+$/.test(t)).map(t=>Number(t.slice(2))));
    rows.sort((a,b)=>Number(!a.meaningVi.length)-Number(!b.meaningVi.length)||Number(!mapped(a))-Number(!mapped(b))||Number(!common(a))-Number(!common(b))||frequency(a)-frequency(b)||compare(a,b));
-   const seen=new Set();return rows.filter(r=>{if(seen.has(r.entry.id))return false;seen.add(r.entry.id);return true}).slice(0,Math.min(5,Math.max(1,limit)));
+   const max=Math.min(5,Math.max(1,limit)),seen=new Set(),unique=[],picked=[],suffixCount=new Map(),readingUsed=new Set();
+   for(const r of rows){if(!seen.has(r.entry.id)){seen.add(r.entry.id);unique.push(r)}}
+   // Diversity pass: avoid 5 near-identical words (e.g. 月曜日/火曜日/水曜日/木曜日/金曜日 for 日) and prefer varied readings.
+   const suffixOf=s=>s.length>=3?s.slice(-2):'';
+   const readingOf=r=>r.form.alignmentStatus==='editorial-self-review'?(r.form.assignments.find(a=>a.kanjiId===kanjiId)?.dictionaryReading||''):'';
+   for(const pass of [0,1]){
+    for(const r of unique){
+     if(picked.length>=max)break;
+     if(picked.includes(r))continue;
+     const suf=suffixOf(r.form.spelling),rd=readingOf(r);
+     if(pass===0&&suf&&(suffixCount.get(suf)||0)>=1)continue;
+     if(pass===0&&rd&&readingUsed.has(rd)&&unique.some(u=>!picked.includes(u)&&u.meaningVi.length&&readingOf(u)&&!readingUsed.has(readingOf(u))))continue;
+     picked.push(r);if(suf)suffixCount.set(suf,(suffixCount.get(suf)||0)+1);if(rd)readingUsed.add(rd);
+    }
+   }
+   return picked;
   }
   function wordLearning(id){
    const row=form(id);if(!row)return null;
@@ -4291,7 +4709,7 @@ function updateProgress(){
  document.querySelectorAll('[data-level]').forEach(button=>{const items=allKanji.filter(k=>button.dataset.level==='ALL'||k.jlptLevel===button.dataset.level);button.querySelector('small').textContent=`${items.filter(k=>statusOf(k.character)==='mastered').length}/${items.length}`});
 }
 function renderList(){
- const list=currentList();$('resultCount').textContent=`${list.length.toLocaleString('vi')} chữ`;updateProgress();
+ const list=currentList();$('resultCount').textContent=`${list.length.toLocaleString('vi')} chữ`;if($('filterApply'))$('filterApply').textContent=`Xem ${list.length.toLocaleString('vi')} kết quả`;if($('clearSearch'))$('clearSearch').hidden=!searchQuery.trim();document.querySelectorAll('[data-quick-level]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.quickLevel==='ALL'?!levelScope.length:levelScope.length===1&&levelScope[0]===b.dataset.quickLevel)));updateProgress();
  if(!list.length){$('charList').innerHTML='<div class="empty-list">Không có chữ phù hợp với bộ lọc.</div>';return}
  const grid=document.createElement('div');grid.className='char-grid';
  list.forEach(k=>{
@@ -4326,6 +4744,7 @@ function renderDetail(){
  <section class="section" data-detail-section="related"><div class="section-head"><h3>So sánh và chữ dễ nhầm</h3></div><div class="learning-chips"><button class="btn" data-compare-node="${esc(k.id)}">So sánh chữ</button><button class="btn" data-learning-open="${esc(k.id)}" data-learning-view="compare">Chữ dễ nhầm</button><button class="btn" data-learning-open="${esc(k.id)}" data-learning-view="bridge">Liên hệ Hán Việt</button></div></section>
  <section class="section" data-detail-section="bridge"><div id="kanjiLexicalMount"></div></section>
  <section class="section" data-detail-section="notes"><div class="section-head"><h3>Ghi chú riêng</h3><span>Lưu trên thiết bị</span></div><textarea class="note-box" id="personalNote" aria-label="Ghi chú riêng" placeholder="Ghi liên tưởng, ví dụ hoặc điểm dễ nhầm...">${esc(r.note||'')}</textarea></section>
+ <section class="section focus-stage" data-detail-section="focus"><div class="focus-grid"><div class="focus-col-left"><div class="section-head"><h3>Cấu tạo trực quan</h3></div><div class="component-selections">${structureHtml}</div><div class="learning-chips" style="margin-top:8px"><button class="btn" data-open-graph="${esc(k.id)}">Mở đồ thị</button><button class="btn" data-focus-write="${esc(k.character)}">Luyện viết</button></div><details class="focus-personal-toggle"><summary>Mẹo / ghi chú cá nhân</summary><p class="hint">${esc(r.personalMnemonicVi||r.note||'Chưa có ghi chú cá nhân.')}</p><button class="btn" data-open-mnemonic-tab>Mở trình sửa ghi chú</button></details></div><div class="focus-col-right"><div id="focusOverviewWords"></div>${quickMnemonic?`<div class="focus-mnemonic-box">${quickMnemonic.replace('mnemonic-compact','focus-mnemonic-card')}</div>`:''}</div></div></section>
  `;
  $('detailScroll').insertAdjacentHTML('beforeend',`<section class="section" data-detail-section="mnemonic"><h3>Mẹo ghi nhớ</h3>${window.KanjiLearningUI?.mnemonicDetailHtml(k.id)||'<p>Đang chuẩn bị mẹo nhớ…</p>'}</section><section class="section" data-detail-section="bridge"><h3>Liên hệ Hán Việt</h3>${window.KanjiLearningUI?.bridgeHtml(k.id)||'<p>Đang chuẩn bị liên hệ…</p>'}</section>`);
  $('personalNote').addEventListener('input',event=>{progress[k.character]={...record(k.character),note:event.target.value};saveProgress()});
@@ -4443,6 +4862,8 @@ function loadData(){
  }catch(error){$('loadError').style.display='block';$('loadError').textContent='Không đọc được dữ liệu đóng gói: '+error.message;$('retryBtn').classList.remove('hidden')}
 }
 $('levelbar').addEventListener('click',event=>{const b=event.target.closest('[data-level]');if(b)setLevel(b.dataset.level)});
+$('quickLevels')?.addEventListener('click',event=>{const b=event.target.closest('[data-quick-level]');if(b)setLevel(b.dataset.quickLevel)});
+document.addEventListener('click',e=>{const w=e.target.closest('[data-focus-write]');if(w){window.KanjiHandwritingUI?.open('kanji');}});
 $('dimensionModes').addEventListener('click',event=>{const button=event.target.closest('[data-dimension]');if(!button)return;dimensionMode=button.dataset.dimension;$('groupSearch').value='';renderClassification()});
 $('groupSearch').addEventListener('input',renderClassification);
 $('groupList').addEventListener('click',event=>{const button=event.target.closest('[data-group]');if(button)applyGroup(button.dataset.group)});
@@ -4592,7 +5013,7 @@ window.KanjiGraphUI = (() => {
     applyView();
   }
 
-  function navigate(value, { remember = true } = {}) {
+  function navigate(value, { remember = true, openInspector = false } = {}) {
     const started = performance.now(), resolved = engine?.resolve(value);
     if (!resolved) { toast('Không tìm thấy chữ hoặc thành phần.'); return; }
     center = value;
@@ -4610,6 +5031,7 @@ window.KanjiGraphUI = (() => {
     renderDetail();
     render();
     $('detailScroll').scrollTop = 0;
+    if (openInspector) window.KanjiWorkspace?.setGraphDrawer?.(true);
     metrics.navigations.push(performance.now() - started);
     requestAnimationFrame(() => {
       if (mode === 'dna') $('graphDna').querySelector('[data-dna-occurrence]')?.focus({ preventScroll: true });
@@ -4617,10 +5039,11 @@ window.KanjiGraphUI = (() => {
     });
   }
 
-  function open(value = selected?.id) {
+  function open(value = selected?.id, { fromShell = false } = {}) {
     if (!engine) { toast('Chưa đọc được dữ liệu đồ thị.'); return; }
-    window.KanjiWorkspace?.go('graph', { fromEngine: true });
-    if (!active) { librarySelection = selected; initial = value || null; history = []; historyIndex = -1; mode = 'decomposition'; }
+    if (!fromShell) window.KanjiWorkspace?.go('graph', { fromEngine: true });
+    window.KanjiWorkspace?.setGraphDrawer?.(false);
+    if (!active || fromShell) { librarySelection = selected; initial = value || null; history = []; historyIndex = -1; mode = 'decomposition'; }
     active = true;
     $('graphPanel').classList.remove('hidden');
     $('workspace').classList.add('graph-open');
@@ -4749,8 +5172,8 @@ window.KanjiGraphUI = (() => {
   }
 
   function nodeEvents(element, value, occurrence) {
-    element.addEventListener('click', () => navigate(value));
-    element.addEventListener('keydown', event => { if (event.key === 'Enter' || event.code === 'Space') { event.preventDefault(); event.stopPropagation(); navigate(value); } });
+    element.addEventListener('click', () => navigate(value, { openInspector: true }));
+    element.addEventListener('keydown', event => { if (event.key === 'Enter' || event.code === 'Space') { event.preventDefault(); event.stopPropagation(); navigate(value, { openInspector: true }); } });
     if (occurrence) {
       element.addEventListener('pointerenter', () => highlight(occurrence.id));
       element.addEventListener('focus', () => highlight(occurrence.id));
@@ -4849,8 +5272,8 @@ window.KanjiGraphUI = (() => {
       cameraReady = true;
     }
 
-    // In peer grid modes (reverse/related), draw subtle light connectors only for <=12 peers or radical relation to avoid visual spaghetti
-    const drawEdges = !isPeerLayout || items.length <= 13 || relation === 'HAS_RADICAL';
+    // In peer grid modes (reverse/related), omit confusing structural connectors unless radical relation
+    const drawEdges = !isPeerLayout || relation === 'HAS_RADICAL';
     if (drawEdges) {
       for (const edge of edges) {
         const a = positions.get(edge.source), b = positions.get(edge.target);
@@ -4918,23 +5341,26 @@ window.KanjiGraphUI = (() => {
     function visit(o, depth) {
       const li = document.createElement('li'), row = document.createElement('div');
       row.className = 'dna-row';
-      const n = engine.findNode(o.nodeId), toggle = document.createElement('button');
-      toggle.className = 'btn';
-      toggle.dataset.dnaToggle = o.id;
-      toggle.textContent = collapsed.has(o.id) ? '+' : '−';
-      toggle.setAttribute('aria-label', 'Mở hoặc thu nhánh ' + name(n));
-      toggle.disabled = !o.children.length;
-      toggle.addEventListener('click', () => toggleBranch(o.id));
-      row.appendChild(toggle);
+      const n = engine.findNode(o.nodeId);
+      if (o.children.length) {
+        const toggle = document.createElement('button');
+        toggle.className = 'btn';
+        toggle.dataset.dnaToggle = o.id;
+        toggle.textContent = collapsed.has(o.id) ? '+' : '−';
+        toggle.setAttribute('aria-label', 'Mở hoặc thu nhánh ' + name(n));
+        toggle.addEventListener('click', () => toggleBranch(o.id));
+        row.appendChild(toggle);
+      }
       const button = document.createElement('button');
-      button.className = 'btn';
+      button.className = 'btn dna-node-btn';
       button.dataset.dnaOccurrence = o.id;
-      button.textContent = `${name(n)} · ${hv(n)} · ${positionVi[o.position] || 'Chưa rõ'}`;
+      const posLabel = o.position && o.position !== 'unspecified' && positionVi[o.position] ? ` · ${positionVi[o.position]}` : '';
+      button.textContent = `${name(n)} · ${hv(n)}${posLabel}`;
       nodeEvents(button, o.id, o);
       row.appendChild(button);
       li.appendChild(row);
       visible.push({ id: o.id, depth, occurrence: o, nodeId: o.nodeId });
-      if (!collapsed.has(o.id)) {
+      if (o.children.length && !collapsed.has(o.id)) {
         const ul = document.createElement('ul');
         o.children.forEach(child => ul.appendChild(visit(child, depth + 1)));
         li.appendChild(ul);
@@ -5125,6 +5551,27 @@ window.KanjiExplorerUI = (() => {
   const hv = node => engine.metadata(node.id)?.hanViet || '';
   const meaning = node => node.shortMeaningVi || (typeof node.meaningVi === 'string' ? node.meaningVi : '');
 
+  // Precompute unique corpus Kanji sets per radical number and per physical character (no double counting!)
+  const radicalKanjiSet = new Map();
+  for (const r of allKanji) {
+    const num = r.radical?.number;
+    if (!num) continue;
+    if (!radicalKanjiSet.has(num)) radicalKanjiSet.set(num, new Set());
+    radicalKanjiSet.get(num).add(r.id);
+  }
+  const activeLevelScore = ids => {
+    const scope = levelScope.length ? new Set(levelScope) : null;
+    let total = 0, inScope = 0;
+    for (const id of ids) {
+      total++;
+      if (scope) {
+        const k = allKanji.find(r => r.id === id);
+        if (k && scope.has(k.jlptLevel)) inScope++;
+      }
+    }
+    return inScope * 10000 + total;
+  };
+
   function preview(node) {
     const c = graph.resolve(node.id);
     if (!['fragment', 'variant'].includes(node.kind)) return `<span lang="ja">${esc(label(node))}</span>`;
@@ -5141,6 +5588,53 @@ window.KanjiExplorerUI = (() => {
     if (recentIds.length > 8) recentIds.length = 8;
   }
 
+  // Deduplicate basic component rows by physical character BEFORE sorting, pagination & rendering.
+  // Never deduplicate by Han Viet alone; never mutate underlying graph nodes or occurrences.
+  function deduplicateComponents(rows) {
+    const priority = { canonical: 0, radical: 1, component: 2, variant: 3, fragment: 4 };
+    const byChar = new Map();
+    const passthrough = [];
+    for (const m of rows) {
+      const ch = m.node.character;
+      if (!ch || [...ch].length !== 1) { passthrough.push(m); continue; }
+      const existing = byChar.get(ch);
+      if (!existing) {
+        byChar.set(ch, { ...m, mergedIds: new Set([m.node.id]) });
+      } else {
+        existing.mergedIds.add(m.node.id);
+        const keepNew = (priority[m.kind] ?? 9) < (priority[existing.kind] ?? 9) ||
+          ((priority[m.kind] ?? 9) === (priority[existing.kind] ?? 9) && m.containingCount > existing.containingCount);
+        if (keepNew) {
+          const ids = existing.mergedIds;
+          byChar.set(ch, { ...m, containingCount: Math.max(m.containingCount, existing.containingCount), mergedIds: ids });
+        } else {
+          existing.containingCount = Math.max(existing.containingCount, m.containingCount);
+        }
+      }
+    }
+    return [...byChar.values(), ...passthrough];
+  }
+
+  function getUnique214Radicals({ query = '', strokeMin = null, strokeMax = null, sort = 'popular' } = {}) {
+    const raw = engine.library({ query, kind: 'radical', strokeMin, strokeMax, limit: Infinity }).rows;
+    const byNum = new Map();
+    for (const m of raw) {
+      if (m.node.number && !byNum.has(m.node.number)) {
+        const kset = radicalKanjiSet.get(m.node.number) || new Set();
+        byNum.set(m.node.number, { ...m, uniqueKanjiCount: kset.size, popularityScore: activeLevelScore(kset) });
+      }
+    }
+    const rows = [...byNum.values()];
+    if (sort === 'popular') {
+      rows.sort((a, b) => b.popularityScore - a.popularityScore || b.uniqueKanjiCount - a.uniqueKanjiCount || a.node.number - b.node.number);
+    } else if (sort === 'strokes') {
+      rows.sort((a, b) => (a.strokeCount ?? 99) - (b.strokeCount ?? 99) || a.node.number - b.node.number);
+    } else {
+      rows.sort((a, b) => a.node.number - b.node.number);
+    }
+    return rows;
+  }
+
   function open(nextTab = tab) {
     window.KanjiWorkspace?.go('explorer', { fromEngine: true });
     active = true;
@@ -5153,6 +5647,7 @@ window.KanjiExplorerUI = (() => {
   }
 
   function close({ navigate = true } = {}) {
+    closeRadicalModal();
     active = false;
     $('explorerPanel').classList.add('hidden');
     document.querySelector('.app').classList.remove('explorer-open');
@@ -5227,6 +5722,7 @@ window.KanjiExplorerUI = (() => {
         compatible.add(o.nodeId);
         const node = graph.findNode(o.nodeId);
         if (node?.physicalNodeId) compatible.add(node.physicalNodeId);
+        if (node?.character) compatible.add('char:' + node.character);
       }
       if (m.record.radical?.id) compatible.add(m.record.radical.id);
     }
@@ -5250,31 +5746,32 @@ window.KanjiExplorerUI = (() => {
     bar.innerHTML = `<div class="context-bar-info"><strong lang="ja">${esc(label(n))}</strong><span>${esc(hv(n) || 'Thành phần')}${meaning(n) ? ' · ' + esc(meaning(n)) : ''}</span></div><div class="context-bar-actions"><button class="btn" data-component-family="${esc(n.id)}">Họ chữ</button><button class="btn" data-component-graph="${esc(n.id)}">Đồ thị</button><button class="btn" data-compare-node="${esc(n.id)}">So sánh</button></div>`;
   }
 
-  function tileHtml(m, selectedIds, compatible) {
+  function tileHtml(m, selectedIds, compatible, attrName = 'data-component-add') {
     const isSelected = selectedIds.has(m.node.id);
-    const isDimmed = Boolean(compatible && !isSelected && !compatible.has(m.node.id) && !compatible.has(m.node.physicalNodeId));
-    const title = [label(m.node), hv(m.node), meaning(m.node), m.strokeCount ? m.strokeCount + ' nét' : ''].filter(Boolean).join(' · ');
-    return `<button class="glyph-tile${isSelected ? ' selected' : ''}${isDimmed ? ' dimmed' : ''}" data-component-add="${esc(m.node.id)}" aria-pressed="${isSelected}" title="${esc(title)}"><span class="component-preview">${preview(m.node)}</span><span class="glyph-tile-hv">${esc(hv(m.node) || (m.node.number ? '#' + m.node.number : ''))}</span><small>${m.strokeCount ?? '?'}</small></button>`;
+    const isDimmed = Boolean(compatible && !isSelected && !compatible.has(m.node.id) && !compatible.has(m.node.physicalNodeId) && !(m.node.character && compatible.has('char:' + m.node.character)));
+    const variantsHint = m.node.variants?.length ? ` (${m.node.variants.map(v => v.character).join(', ')})` : '';
+    const title = [label(m.node) + variantsHint, hv(m.node), meaning(m.node), m.strokeCount ? m.strokeCount + ' nét' : ''].filter(Boolean).join(' · ');
+    return `<button class="glyph-tile${isSelected ? ' selected' : ''}${isDimmed ? ' dimmed' : ''}" ${attrName}="${esc(m.node.id)}" aria-pressed="${isSelected}" title="${esc(title)}"><span class="component-preview">${preview(m.node)}</span><span class="glyph-tile-hv">${esc(hv(m.node) || (m.node.number ? '#' + m.node.number : ''))}</span><small>${m.strokeCount ?? '?'}</small></button>`;
   }
 
   function renderLibrary() {
     const query = $('componentQuery').value;
     const explicitKind = $('componentKind').value;
-    const category = tab === 'radicals' ? 'radical' : explicitKind;
     const strokeMin = $('componentStrokeMin').value ? Number($('componentStrokeMin').value) : null;
     const strokeMax = $('componentStrokeMax').value ? Number($('componentStrokeMax').value) : null;
 
     let result;
     if (tab === 'radicals') {
-      result = engine.library({ query, kind: 'radical', strokeMin, strokeMax, limit: Infinity });
-      result.rows.sort((a, b) => $('radicalSort').value === 'strokes'
-        ? (a.strokeCount ?? 99) - (b.strokeCount ?? 99) || a.node.number - b.node.number
-        : a.node.number - b.node.number);
+      const sort = $('radicalSort').value;
+      const rows = getUnique214Radicals({ query, strokeMin, strokeMax, sort });
+      result = { total: rows.length, rows };
     } else if (!explicitKind) {
-      // Prioritize recognizable radicals and common/canonical components; fragments/variants live in Advanced.
+      // Basic component mode: recognizable components only, deduplicated by physical character BEFORE sort/paginate!
       const all = engine.library({ query, kind: '', strokeMin, strokeMax, limit: Infinity });
-      const filtered = all.rows.filter(m => !['fragment', 'variant'].includes(m.kind));
-      result = { total: filtered.length, rows: filtered.slice(0, pageSize) };
+      const recognizable = all.rows.filter(m => !['fragment', 'variant'].includes(m.kind));
+      const deduped = deduplicateComponents(recognizable);
+      deduped.sort((a, b) => b.containingCount - a.containingCount || (a.strokeCount ?? 99) - (b.strokeCount ?? 99));
+      result = { total: deduped.length, rows: deduped.slice(0, pageSize) };
     } else {
       result = engine.library({ query, kind: explicitKind, strokeMin, strokeMax, limit: pageSize });
     }
@@ -5311,6 +5808,44 @@ window.KanjiExplorerUI = (() => {
     renderContextBar();
   }
 
+  function renderRadicalModal() {
+    const q = $('radicalModalQuery').value.trim();
+    const isNum = /^\d+$/.test(q);
+    const rows = getUnique214Radicals({
+      query: isNum ? '' : q,
+      strokeMin: isNum ? Number(q) : null,
+      strokeMax: isNum ? Number(q) : null,
+      sort: $('radicalModalSort').value,
+    });
+    const selectedIds = new Set(radicalNode ? [radicalNode] : []);
+    if ($('radicalModalSort').value === 'strokes') {
+      const byStroke = new Map();
+      for (const m of rows) {
+        const s = m.strokeCount ?? 0;
+        if (!byStroke.has(s)) byStroke.set(s, []);
+        byStroke.get(s).push(m);
+      }
+      $('radicalModalGrid').innerHTML = [...byStroke.entries()].map(([s, items]) =>
+        `<div class="stroke-group-header">${s} nét</div>` +
+        items.map(m => tileHtml(m, selectedIds, null, 'data-modal-radical')).join('')
+      ).join('') || '<p class="explorer-empty">Không tìm thấy bộ thủ phù hợp.</p>';
+    } else {
+      $('radicalModalGrid').innerHTML = rows.map(m => tileHtml(m, selectedIds, null, 'data-modal-radical')).join('') || '<p class="explorer-empty">Không tìm thấy bộ thủ phù hợp.</p>';
+    }
+  }
+
+  function openRadicalModal() {
+    $('radicalModalBackdrop').hidden = false;
+    $('radicalPickerModal').hidden = false;
+    renderRadicalModal();
+    $('radicalModalQuery').focus({ preventScroll: true });
+  }
+
+  function closeRadicalModal() {
+    if ($('radicalPickerModal')) $('radicalPickerModal').hidden = true;
+    if ($('radicalModalBackdrop')) $('radicalModalBackdrop').hidden = true;
+  }
+
   function renderSelections() {
     $('componentSelections').innerHTML = criteria.map((c, i) => {
       const n = graph.findNode(c.nodeId);
@@ -5345,6 +5880,9 @@ window.KanjiExplorerUI = (() => {
           ? engine.search([{ nodeId: radicalShapeNode || node.id }], { ...opts, limit: Infinity })
           : engine.radical(node.number, { filters: opts.filters });
         if (opts.allowedIds) result.rows = result.rows.filter(m => opts.allowedIds.has(m.record.id));
+        // Deduplicate Kanji records in results (no double-counting!)
+        const seen = new Set();
+        result.rows = result.rows.filter(m => { if (seen.has(m.record.id)) return false; seen.add(m.record.id); return true; });
         result.total = result.rows.length;
         result.rows = result.rows.slice(0, 120);
         $('radicalVariants').innerHTML =
@@ -5367,7 +5905,7 @@ window.KanjiExplorerUI = (() => {
       const r = m.record;
       const st = statusOf(r.character);
       if (!showDetailed) {
-        return `<article class="explorer-result explorer-kanji-tile ${st}"><button class="result-char" lang="ja" data-explorer-result="${index}" aria-label="Mở ${esc(r.character)} và nét khớp"><span class="tile-glyph">${esc(r.character)}</span><strong>${esc(hv(r))}</strong><small>${esc(meaning(r) || r.jlptLevel)}</small><span class="tile-level">${r.jlptLevel}</span></button></article>`;
+        return `<article class="explorer-result explorer-kanji-tile ${st}"><button class="result-char ${st}" lang="ja" data-explorer-result="${index}" title="${esc(r.character + ' — ' + hv(r) + ' — ' + (meaning(r) || r.jlptLevel) + ' — ' + STATUS_LABELS[st])}" aria-label="Mở ${esc(r.character)} và nét khớp"><span class="tile-glyph">${esc(r.character)}</span><strong>${esc(hv(r))}</strong><small>${esc(meaning(r) || r.jlptLevel)}</small><span class="tile-level">${r.jlptLevel}</span></button></article>`;
       }
       const matched = m.evidence.filter(e => e.occurrences?.length).map(e => `${label(graph.findNode(e.nodeId))} ×${e.occurrences.length}`).join(' · ');
       const remaining = m.remaining?.map(o => `<button class="btn" data-component-family="${esc(o.nodeId)}">${esc(label(graph.findNode(o.nodeId)))}</button>`).join('');
@@ -5391,6 +5929,22 @@ window.KanjiExplorerUI = (() => {
   $('explorerToggle').addEventListener('click', () => { if (!window.KanjiWorkspace) active ? close() : open(); });
   $('explorerClose').addEventListener('click', close);
   $('explorerReturn').addEventListener('click', () => open(tab));
+  $('openRadicalPicker').addEventListener('click', openRadicalModal);
+  $('radicalModalClose').addEventListener('click', closeRadicalModal);
+  $('radicalModalBackdrop').addEventListener('click', closeRadicalModal);
+  $('radicalModalQuery').addEventListener('input', renderRadicalModal);
+  $('radicalModalSort').addEventListener('change', renderRadicalModal);
+  $('radicalPickerModal').addEventListener('click', e => {
+    const b = e.target.closest('[data-modal-radical]');
+    if (!b) return;
+    tab = 'radicals';
+    radicalNode = b.dataset.modalRadical;
+    radicalShapeNode = null;
+    contextNodeId = radicalNode;
+    rememberRecent(radicalNode);
+    closeRadicalModal();
+    render();
+  });
   $('explorerTabs').addEventListener('click', e => {
     const b = e.target.closest('[data-explorer-tab]');
     if (b) { tab = b.dataset.explorerTab; pageSize = 96; render(); }
@@ -5398,7 +5952,7 @@ window.KanjiExplorerUI = (() => {
   $('explorerViewToggle').addEventListener('click', () => { detailView = !detailView; renderResults(); });
   $('explorerPanel').addEventListener('click', e => {
     const b = e.target.closest('button');
-    if (!b) return;
+    if (!b || b.closest('#radicalPickerModal')) return;
     if (b.dataset.componentAdd) {
       const id = b.dataset.componentAdd;
       contextNodeId = id;
@@ -5438,7 +5992,7 @@ window.KanjiExplorerUI = (() => {
   $('componentClear').addEventListener('click', () => { criteria = []; renderSelections(); renderLibrary(); renderResults(); });
   $('drawComponent').addEventListener('click', () => window.KanjiHandwritingUI?.open('component'));
   return {
-    engine, open, close, add, showFamily, render,
+    engine, open, close, add, showFamily, render, openRadicalModal, closeRadicalModal, getUnique214Radicals,
     get active() { return active && (!window.KanjiWorkspace || KanjiWorkspace.mode === 'explorer'); },
     get criteria() { return criteria.map(c => ({ ...c })); },
     get tab() { return tab; },
@@ -5644,7 +6198,7 @@ window.KanjiWorkspace = (() => {
   let layout = { ...defaults }, layoutOriginal = null, mode = 'library', previous = 'library', switching = false, libraryId = selected?.id;
   let detailTab = 'overview', focusHidden = false, mobileDetail = false, composing = false;
   let filterOpen = false, filterSnapshot = null, filterReturnFocus = null;
-  let graphDrawerOpen = false, graphSplit = false;
+  let graphDrawerOpen = false, graphSplit = false, graphNeedsSync = true;
   const views = new Map(), trail = [], metrics = { switches: [] };
   const scrollIds = ['charList', 'detailScroll', 'librarySidebar', 'explorerPanel', 'componentLibrary', 'explorerResults', 'comparisonDialog', 'handwritingDialog', 'graphBody', 'graphDna', 'readingPanel', 'readingContent', 'lexicalInspector', 'practicePanel'];
   const validTab = value => ['overview', 'structure', 'related', 'mnemonic', 'bridge', 'notes'].includes(value);
@@ -5744,14 +6298,23 @@ window.KanjiWorkspace = (() => {
   }
 
   function capture() {
-    views.set(mode, { focus: document.activeElement, scroll: Object.fromEntries(scrollIds.map(id => [id, $(id)?.scrollTop || 0])) });
+    views.set(mode, {
+      selectedId: selected?.id || null,
+      focus: document.activeElement,
+      scroll: Object.fromEntries(scrollIds.map(id => [id, $(id)?.scrollTop || 0])),
+    });
     if (mode === 'library' || mode === 'focus') libraryId = selected?.id || libraryId;
   }
 
   function restore(name, { focus = true } = {}) {
     const view = views.get(name);
     if (!view) return;
-    for (const [id, top] of Object.entries(view.scroll)) if ($(id)) $(id).scrollTop = top;
+    const sameChar = view.selectedId && view.selectedId === (selected?.id || null);
+    for (const [id, top] of Object.entries(view.scroll)) {
+      if (!$(id)) continue;
+      if (id === 'detailScroll' && (!sameChar || name === 'focus')) $(id).scrollTop = 0;
+      else $(id).scrollTop = top;
+    }
     if (focus && view.focus?.isConnected && view.focus.getClientRects().length) view.focus.focus({ preventScroll: true });
   }
 
@@ -5759,7 +6322,7 @@ window.KanjiWorkspace = (() => {
     const sections = [...$('detailScroll').querySelectorAll('[data-detail-section]')];
     for (const el of sections) {
       el.hidden = mode === 'focus'
-        ? !['overview', 'mnemonic'].includes(el.dataset.detailSection)
+        ? el.dataset.detailSection !== 'focus'
         : el.dataset.detailSection !== detailTab;
     }
     document.querySelectorAll('[data-detail-tab]').forEach(b => {
@@ -5811,19 +6374,35 @@ window.KanjiWorkspace = (() => {
       $('graphToggle').setAttribute('aria-pressed', String(mode === 'graph'));
       $('explorerToggle').setAttribute('aria-pressed', String(mode === 'explorer'));
       if (mode === 'library' || mode === 'focus') {
+        if (mode === 'focus' && previous === 'graph' && KanjiGraphUI.center) {
+          const resolved = KanjiLearning.graph.resolve(KanjiGraphUI.center)?.node;
+          if (resolved?.jlptLevel) { libraryId = resolved.id; selected = resolved; }
+        }
         const list = currentList();
-        selected = list.find(k => k.id === libraryId) || list[0] || null;
+        const found = list.find(k => k.id === libraryId) || (mode === 'focus' && allKanji.find(k => k.id === libraryId)) || list[0] || null;
+        selected = found;
         libraryId = selected?.id || null;
         renderList();
         renderDetail();
+        if (mode === 'focus') $('detailScroll').scrollTop = 0;
       }
       if (!fromEngine) {
-        if (mode === 'graph') KanjiGraphUI.resume();
+        if (mode === 'graph') {
+          if (!back) graphDrawerOpen = false;
+          if (!back && (graphNeedsSync || !KanjiGraphUI.center) && selected?.id && ['library', 'focus'].includes(previous)) {
+            graphNeedsSync = false;
+            KanjiGraphUI.open(selected.id, { fromShell: true });
+          } else {
+            KanjiGraphUI.resume();
+          }
+        }
         if (mode === 'explorer') KanjiExplorerUI.open();
         if (mode === 'compare') KanjiLearningUI.resume();
         if (mode === 'handwriting') KanjiHandwritingUI.open($('handwritingMode').value, { preserveResult: true });
         if (mode === 'reading') window.KanjiLexiconUI?.resume();
         if (mode === 'practice') window.KanjiPracticeUI?.resume();
+      } else if (mode === 'graph') {
+        graphNeedsSync = false;
       }
       detail();
       applyLayout();
@@ -5839,10 +6418,19 @@ window.KanjiWorkspace = (() => {
   function back() { const target = trail.pop() || 'library'; go(target, { back: true }); }
   function showList() { mobileDetail = false; document.querySelector('.app').classList.remove('mobile-detail'); window.KanjiLexiconUI?.closeDrawer?.({ restoreFocus: false }); $('charList').focus({ preventScroll: true }); }
   function selectedChanged() {
-    if (mode === 'library' || mode === 'focus') libraryId = selected?.id;
+    if (mode === 'library' || mode === 'focus') {
+      if (libraryId !== selected?.id) graphNeedsSync = true;
+      libraryId = selected?.id;
+    }
     mobileDetail = true;
     document.querySelector('.app').classList.add('mobile-detail');
     detail();
+  }
+  function setGraphDrawer(open) {
+    if (mode !== 'graph' || graphSplit) return;
+    graphDrawerOpen = Boolean(open);
+    $('mobileList').textContent = graphDrawerOpen ? '← Đồ thị' : '← Danh sách';
+    applyLayout();
   }
 
   // Graph inspector drawer & split view
@@ -5975,7 +6563,7 @@ window.KanjiWorkspace = (() => {
   detail();
 
   return {
-    go, back, tab, detail, selectedChanged, showList, openFilterDrawer, closeFilterDrawer, metrics,
+    go, back, tab, detail, selectedChanged, showList, openFilterDrawer, closeFilterDrawer, setGraphDrawer, metrics,
     get mode() { return mode; },
     get previous() { return previous; },
     get filterOpen() { return filterOpen; },
@@ -6053,8 +6641,7 @@ window.KanjiLexiconUI = (() => {
     const rowHtml = r => {
       const wl = engine.wordLearning(r.form.id);
       const hvText = wl?.hanViet || '';
-      const pos = posVi(r.senses[0]?.pos);
-      return `<button class="lexical-word compact-word-row" data-open-lexical="${esc(r.form.id)}"><div class="word-row-top"><strong lang="ja">${highlightSpelling(r.form.spelling, targetChar)}</strong><span class="kana" lang="ja">${highlightKana(r.form.id, r.form.reading, targetKanjiId)}</span>${hvText ? `<span class="lexical-hanviet">${esc(hvText)}</span>` : ''}</div><div class="word-row-bottom"><p>${esc(r.meaningVi.join('; ') || 'Chưa có nghĩa Việt')}</p>${pos ? `<small>${esc(pos)}</small>` : ''}</div></button>`;
+      return `<button class="lexical-word compact-word-row" data-open-lexical="${esc(r.form.id)}"><div class="word-row-top"><strong lang="ja">${highlightSpelling(r.form.spelling, targetChar)}</strong><span class="kana" lang="ja">${highlightKana(r.form.id, r.form.reading, targetKanjiId)}</span>${hvText ? `<span class="lexical-hanviet">${esc(hvText)}</span>` : ''}</div><div class="word-row-bottom"><p>${esc(r.meaningVi.join('; ') || 'Chưa có nghĩa Việt')}</p></div></button>`;
     };
 
     if (!translated.length) {
@@ -6069,7 +6656,7 @@ window.KanjiLexiconUI = (() => {
 
   function mountOverview(id, tab, mode) {
     if (!id || !['library', 'graph', 'focus'].includes(mode)) return;
-    const target = $('kanjiOverviewWords');
+    const target = mode === 'focus' ? $('focusOverviewWords') : $('kanjiOverviewWords');
     if (!target) return;
     if (overviewKanji !== id) { overviewKanji = id; overviewReading = null; }
     for (const b of document.querySelectorAll('[data-reading-filter]')) {
@@ -6082,8 +6669,8 @@ window.KanjiLexiconUI = (() => {
     const key = id + '|' + (overviewReading || '') + '|' + mode;
     if (target.dataset.view === key) return;
     target.dataset.view = key;
-    const rows = engine.overview(id, { reading: overviewReading, limit: mode === 'focus' ? 3 : 5 });
-    target.innerHTML = `<div class="section-head"><h3>${overviewReading ? 'Từ có âm ' + esc(overviewReading) : 'Từ vựng tiêu biểu'}</h3><div class="section-head-actions">${overviewReading ? '<button class="btn" data-overview-clear>Bỏ lọc âm</button>' : ''}<button class="btn" data-overview-all>Xem thêm</button></div></div>${rows.length ? cards(rows, id) : '<p class="lexical-gap">Chưa có từ phù hợp cho âm này.</p>'}`;
+    const rows = engine.overview(id, { reading: overviewReading, limit: mode === 'focus' ? 4 : 5 });
+    target.innerHTML = `<div class="section-head"><h3>${overviewReading ? 'Từ có âm ' + esc(overviewReading) : 'Từ vựng tiêu biểu'}</h3><div class="section-head-actions">${overviewReading ? '<button class="btn" data-overview-clear>Bỏ lọc âm</button>' : ''}${mode !== 'focus' ? '<button class="btn" data-overview-all>Xem thêm</button>' : ''}</div></div>${rows.length ? cards(rows, id) : '<p class="lexical-gap">Chưa có từ phù hợp cho âm này.</p>'}`;
   }
 
   function mapHtml(id) {
@@ -6405,8 +6992,12 @@ window.KanjiPracticeUI=(()=>{
  }
  function dashboard(){init();stopTick();KanjiPracticeWriting.stop();sessionView=false;$('practicePanel').classList.remove('is-studying');$('practiceDashboard').hidden=false;$('practiceSession').hidden=true;
   const s=store.state(),stats=store.statistics(filters()),global=store.statistics();$('practiceDailyLimit').value=s.settings.newPerDay;$('practiceRetention').value=String(s.settings.retention);$('practiceTimezone').value=s.settings.timezone;
+  const q=s.session,activeScope=[...$('practiceLevels').querySelectorAll('input:checked')].map(e=>e.value).join(', ')||'Trống';
+  if($('practiceHeroCounts'))$('practiceHeroCounts').innerHTML=`<div class="practice-hero-stat"><strong>${stats.due.toLocaleString('vi')}</strong><span>Đến hạn hôm nay</span></div><div class="practice-hero-stat"><strong>${Math.min(stats.newCards,stats.newRemaining).toLocaleString('vi')}</strong><span>Thẻ mới dự kiến</span></div><div class="practice-hero-stat"><strong>${esc(activeScope)}</strong><span>Phạm vi đang học</span></div>`;
+  if($('practicePrimaryStart'))$('practicePrimaryStart').textContent=q&&q.index<q.queue.length?'Tiếp tục phiên':stats.due>0?`Bắt đầu ôn (${stats.due})`:'Học thẻ mới ngay';
+  document.querySelectorAll('[data-practice-preset]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.practicePreset===$('practiceType').value)));
   $('practiceStats').innerHTML=[[stats.due,'Đến hạn trong phạm vi'],[global.overdue,'Quá hạn · mọi thẻ'],[stats.newCards,'Thẻ mới đủ dữ liệu'],[stats.newRemaining,'Còn được mở mới hôm nay']].map(([n,l])=>`<div class="practice-stat"><strong>${n.toLocaleString('vi')}</strong><span>${l}</span></div>`).join('');
-  const q=s.session;$('practiceResume').hidden=!q;$('practiceResume').textContent=q&&q.index>=q.queue.length?'Xem phiên gần nhất':'Tiếp tục phiên';$('practiceScope').textContent=`${stats.total.toLocaleString('vi')} thẻ đủ điều kiện trong lựa chọn · ${global.newToday} thẻ mới đã học hôm nay · ${global.due} đến hạn toàn bộ.`;
+  $('practiceResume').hidden=!q;$('practiceResume').textContent=q&&q.index>=q.queue.length?'Xem phiên gần nhất':'Tiếp tục phiên';$('practiceScope').textContent=`${stats.total.toLocaleString('vi')} thẻ đủ điều kiện trong lựa chọn · ${global.newToday} thẻ mới đã học hôm nay · ${global.due} đến hạn toàn bộ.`;
   $('practiceUpcoming').innerHTML='<h3 style="margin-top:22px">Lịch ôn sắp tới</h3>'+ (stats.upcoming.length?'<ul>'+stats.upcoming.map(x=>`<li>${esc(format(x.due))} · ${['Mới','Đang học','Ôn tập','Học lại'][x.state]}</li>`).join('')+'</ul>':'<p class="hint">Chưa có lịch trong phạm vi này. Mở đáp án chưa tạo lịch; bạn cần tự đánh giá.</p>');
   const labels={recall:'Nhập đáp án, không lựa chọn', 'multiple-choice':'Trắc nghiệm',self:'Tự đánh giá',builder:'Builder',writing:'Viết tự đánh giá'};
   $('practiceAnalytics').innerHTML=`<p>${global.reviews} lượt review hữu hiệu đang nạp (${global.archivedReviews} ở archive) · ${global.todayReviews} hôm nay · ${(global.bytes/1024).toFixed(1)} KiB SRS / 3 MiB · ${global.retired} lịch thẻ nội dung cũ giữ riêng.</p><div class="practice-table-wrap"><table class="practice-table"><thead><tr><th>Cách trả lời</th><th>Lượt</th><th>Khớp / câu được chấm</th><th>Tự đánh giá Nhớ/Dễ</th></tr></thead><tbody>${Object.entries(global.byMode).map(([mode,r])=>`<tr><td>${labels[mode]}</td><td>${r.reviews}</td><td>${r.measured?r.correct+'/'+r.measured+' ('+Math.round(r.correct/r.measured*100)+'%)':'Chưa có phép đo'}</td><td>${r.selfRemembered}</td></tr>`).join('')}</tbody></table></div><p class="hint">Khớp đáp án nhập khác với chọn đúng trắc nghiệm. “Nhớ/Dễ” là tự báo cáo, không phải recall rate đã đo. Thời gian chỉ tính tương tác trong tab, mỗi khoảng nghỉ giới hạn 60 giây; không dùng để suy hiệu quả học.</p><div class="practice-table-wrap"><table class="practice-table"><thead><tr><th>Cấp</th><th>Thẻ mới đủ dữ liệu</th><th>Đến hạn</th><th>Quá hạn</th></tr></thead><tbody>${LEVELS.map(level=>{const n=store.statistics({levels:[level]});return `<tr><td>${level}</td><td>${n.newCards}</td><td>${n.due}</td><td>${n.overdue}</td></tr>`}).join('')}</tbody></table></div><p class="hint">Thẻ từ dùng chung có thể xuất hiện ở nhiều cấp. Đây là cấp của Kanji, không phải cấp JLPT của từ.</p><h3 style="margin-top:18px">Thường quên / tự ghi nhận dễ nhầm</h3><p>${stats.lapses.length?stats.lapses.map(c=>esc(engine.prompt(engine.get(c.id)).text)+' · '+c.lapses+' lần quên').join(' / '):'Chưa có lượt quên trong lịch SRS.'}</p><p>${getPersonalConfusions().length?getPersonalConfusions().map(p=>esc(p.expected+' ↔ '+p.actual)+' · '+p.count+' lần tự ghi nhận').join(' / '):'Chưa có cặp nhầm cá nhân. Không coi similarity score là xác suất nhầm.'}</p>`;
@@ -6472,6 +7063,9 @@ window.KanjiPracticeUI=(()=>{
  function leave(){if(initialized&&sessionView)save();stopTick();KanjiPracticeWriting.stop()}
  function refresh(){if(initialized&&KanjiWorkspace.mode==='practice')resume()}
  $('practiceDue').addEventListener('click',()=>start(false));$('practiceNew').addEventListener('click',()=>start(true));
+ $('practicePrimaryStart')?.addEventListener('click',()=>{init();const s=store.state();if(s.session&&s.session.index<s.session.queue.length){sessionView=true;renderSession();return}const stats=store.statistics(filters());start(stats.due===0)});
+ $('practiceFreeBtn')?.addEventListener('click',()=>startFlash());
+ $('practicePresets')?.addEventListener('click',e=>{const b=e.target.closest('[data-practice-preset]');if(!b)return;$('practiceType').value=b.dataset.practicePreset;dashboard()});
  $('practiceHome').addEventListener('click',()=>safe(()=>{leave();dashboard()}));$('practiceResume').addEventListener('click',()=>safe(()=>{store.pause(false);renderSession()}));
  $('practiceContinue').addEventListener('click',()=>safe(()=>{store.pause(false);renderSession()}));$('practicePause').addEventListener('click',()=>safe(()=>{save();store.pause(true);renderSession()}));
  $('practiceSkip').addEventListener('click',()=>safe(()=>{save();store.skip();notice('Thẻ được bỏ qua, không ghi review.');renderSession()}));$('practiceUndo').addEventListener('click',()=>safe(()=>{store.undo();notice('Đã hoàn tác; sự kiện cũ và dấu hoàn tác vẫn được giữ.');renderSession()}));

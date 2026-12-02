@@ -9,6 +9,7 @@
    </nav>
   </div>
   <div class="explorer-heading-actions">
+   <button class="btn" id="openRadicalPicker">214 bộ thủ (Modal)</button>
    <button class="btn" id="drawComponent">✎ Vẽ thành phần</button>
    <button id="explorerClose" class="btn">Về thư viện</button>
   </div>
@@ -26,7 +27,7 @@
    <div id="componentContextBar" class="component-context-bar" hidden></div>
    <div class="explorer-picker-meta">
     <span id="componentLibraryCount" class="hint" role="status"></span>
-    <label id="radicalSortLabel" hidden>Sắp xếp<select id="radicalSort"><option value="strokes">Theo số nét</option><option value="number">Theo số bộ</option></select></label>
+    <label id="radicalSortLabel" hidden>Sắp xếp<select id="radicalSort"><option value="popular" selected>Thường gặp</option><option value="strokes">Theo số nét</option><option value="number">Theo số bộ</option></select></label>
    </div>
    <div id="componentLibrary" class="component-glyph-grid"></div>
    <button id="componentMore" class="btn">Xem thêm</button>
@@ -72,5 +73,21 @@
    </div>
    <div id="explorerResults" class="explorer-results explorer-grid-view"></div>
   </section>
+ </div>
+ <div id="radicalModalBackdrop" class="drawer-backdrop" hidden></div>
+ <div id="radicalPickerModal" class="radical-modal" role="dialog" aria-modal="true" aria-labelledby="radicalModalTitle" hidden>
+  <div class="drawer-head">
+   <h3 id="radicalModalTitle">Chọn trong 214 bộ thủ</h3>
+   <div class="radical-modal-controls">
+    <input id="radicalModalQuery" type="search" placeholder="Tìm ký tự, Hán Việt hoặc số nét…" aria-label="Tìm trong 214 bộ thủ">
+    <select id="radicalModalSort" aria-label="Sắp xếp 214 bộ thủ">
+     <option value="popular" selected>Thường gặp</option>
+     <option value="strokes">Theo số nét</option>
+     <option value="number">Theo số bộ</option>
+    </select>
+    <button class="btn" id="radicalModalClose" aria-label="Đóng bảng 214 bộ thủ">Đóng</button>
+   </div>
+  </div>
+  <div id="radicalModalGrid" class="component-glyph-grid radical-modal-grid"></div>
  </div>
 </section>

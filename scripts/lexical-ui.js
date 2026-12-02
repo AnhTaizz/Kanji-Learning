@@ -60,8 +60,7 @@ window.KanjiLexiconUI = (() => {
     const rowHtml = r => {
       const wl = engine.wordLearning(r.form.id);
       const hvText = wl?.hanViet || '';
-      const pos = posVi(r.senses[0]?.pos);
-      return `<button class="lexical-word compact-word-row" data-open-lexical="${esc(r.form.id)}"><div class="word-row-top"><strong lang="ja">${highlightSpelling(r.form.spelling, targetChar)}</strong><span class="kana" lang="ja">${highlightKana(r.form.id, r.form.reading, targetKanjiId)}</span>${hvText ? `<span class="lexical-hanviet">${esc(hvText)}</span>` : ''}</div><div class="word-row-bottom"><p>${esc(r.meaningVi.join('; ') || 'Chưa có nghĩa Việt')}</p>${pos ? `<small>${esc(pos)}</small>` : ''}</div></button>`;
+      return `<button class="lexical-word compact-word-row" data-open-lexical="${esc(r.form.id)}"><div class="word-row-top"><strong lang="ja">${highlightSpelling(r.form.spelling, targetChar)}</strong><span class="kana" lang="ja">${highlightKana(r.form.id, r.form.reading, targetKanjiId)}</span>${hvText ? `<span class="lexical-hanviet">${esc(hvText)}</span>` : ''}</div><div class="word-row-bottom"><p>${esc(r.meaningVi.join('; ') || 'Chưa có nghĩa Việt')}</p></div></button>`;
     };
 
     if (!translated.length) {
@@ -76,7 +75,7 @@ window.KanjiLexiconUI = (() => {
 
   function mountOverview(id, tab, mode) {
     if (!id || !['library', 'graph', 'focus'].includes(mode)) return;
-    const target = $('kanjiOverviewWords');
+    const target = mode === 'focus' ? $('focusOverviewWords') : $('kanjiOverviewWords');
     if (!target) return;
     if (overviewKanji !== id) { overviewKanji = id; overviewReading = null; }
     for (const b of document.querySelectorAll('[data-reading-filter]')) {
@@ -89,8 +88,8 @@ window.KanjiLexiconUI = (() => {
     const key = id + '|' + (overviewReading || '') + '|' + mode;
     if (target.dataset.view === key) return;
     target.dataset.view = key;
-    const rows = engine.overview(id, { reading: overviewReading, limit: mode === 'focus' ? 3 : 5 });
-    target.innerHTML = `<div class="section-head"><h3>${overviewReading ? 'Từ có âm ' + esc(overviewReading) : 'Từ vựng tiêu biểu'}</h3><div class="section-head-actions">${overviewReading ? '<button class="btn" data-overview-clear>Bỏ lọc âm</button>' : ''}<button class="btn" data-overview-all>Xem thêm</button></div></div>${rows.length ? cards(rows, id) : '<p class="lexical-gap">Chưa có từ phù hợp cho âm này.</p>'}`;
+    const rows = engine.overview(id, { reading: overviewReading, limit: mode === 'focus' ? 4 : 5 });
+    target.innerHTML = `<div class="section-head"><h3>${overviewReading ? 'Từ có âm ' + esc(overviewReading) : 'Từ vựng tiêu biểu'}</h3><div class="section-head-actions">${overviewReading ? '<button class="btn" data-overview-clear>Bỏ lọc âm</button>' : ''}${mode !== 'focus' ? '<button class="btn" data-overview-all>Xem thêm</button>' : ''}</div></div>${rows.length ? cards(rows, id) : '<p class="lexical-gap">Chưa có từ phù hợp cho âm này.</p>'}`;
   }
 
   function mapHtml(id) {

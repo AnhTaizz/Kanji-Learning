@@ -26,7 +26,7 @@
 <span class="glass" aria-hidden="true">⌕</span>
 <input id="searchInput" aria-label="Tìm Kanji, Hán Việt hoặc nghĩa tiếng Việt" type="search" placeholder="Tìm Kanji / Hán Việt / nghĩa / cách đọc..." autocomplete="off">
 <button id="handwritingBtn" aria-label="Viết tay để tìm Kanji" title="Viết tay để tìm Kanji">✎</button>
-<button id="clearSearch" aria-label="Xóa tìm kiếm">×</button>
+<button id="clearSearch" aria-label="Xóa tìm kiếm" hidden="">×</button>
 </div>
 <details class="app-menu">
 <summary class="btn" aria-label="Tùy chọn ứng dụng">Tùy chọn</summary>
@@ -64,6 +64,17 @@
 <h2>Bộ lọc Kanji</h2>
 <button class="btn" id="filterClose" aria-label="Đóng bộ lọc">Đóng</button>
 </div>
+<section class="classification-bar" aria-label="Phân loại Kanji">
+<div class="segmented" id="dimensionModes">
+<button data-dimension="jlpt" aria-pressed="true">Theo cấp JLPT</button>
+<button data-dimension="topic" aria-pressed="false">Theo chủ đề</button>
+<button data-dimension="radical" aria-pressed="false">Theo bộ thủ</button>
+<button data-dimension="strokes" aria-pressed="false">Theo số nét</button>
+<button data-dimension="frequency" aria-pressed="false">Theo tần suất</button>
+</div>
+<button class="btn" id="resetFilters">Xóa bộ lọc</button>
+</section>
+<div class="filter-modal-body">
 <nav class="levelbar" id="levelbar" aria-label="Cấp JLPT">
 <button class="level-btn all" data-level="ALL" aria-pressed="false">Tất cả cấp <small>2,383</small>
 </button>
@@ -79,16 +90,6 @@
 </button>
 <div class="level-summary" id="levelSummary">Đang tải dữ liệu...</div>
 </nav>
-<section class="classification-bar" aria-label="Phân loại Kanji">
-<div class="segmented" id="dimensionModes">
-<button data-dimension="jlpt" aria-pressed="true">Theo cấp JLPT</button>
-<button data-dimension="topic" aria-pressed="false">Theo chủ đề</button>
-<button data-dimension="radical" aria-pressed="false">Theo bộ thủ</button>
-<button data-dimension="strokes" aria-pressed="false">Theo số nét</button>
-<button data-dimension="frequency" aria-pressed="false">Theo tần suất</button>
-</div>
-<button class="btn" id="resetFilters">Xóa bộ lọc</button>
-</section>
 <details class="combined-filters" id="combinedFilters">
 <summary>Kết hợp cấp học, khoảng nét, lớp học và cấu trúc</summary>
 <div class="combined-filter-grid">
@@ -145,9 +146,10 @@
 <option value="char">Ký tự</option>
 </select>
 </div>
+</div>
 <div class="drawer-foot">
 <button class="btn" id="filterCancel">Hủy</button>
-<button class="btn primary" id="filterApply">Áp dụng</button>
+<button class="btn primary" id="filterApply">Xem kết quả</button>
 </div>
 </aside>
 <div class="workarea" id="workarea" role="main" aria-label="Không gian học">{{EXPLORER}}<button class="btn explorer-return hidden" id="explorerReturn">← Trở lại tra cứu cấu tạo</button>
@@ -233,6 +235,14 @@
 </details>
 </div>
 <div class="side-controls">
+<div class="quick-levels" id="quickLevels" role="group" aria-label="Lọc nhanh theo cấp JLPT">
+<button class="btn quick-level-btn" data-quick-level="ALL" aria-pressed="false">Tất cả</button>
+<button class="btn quick-level-btn" data-quick-level="N5" aria-pressed="true">N5</button>
+<button class="btn quick-level-btn" data-quick-level="N4" aria-pressed="false">N4</button>
+<button class="btn quick-level-btn" data-quick-level="N3" aria-pressed="false">N3</button>
+<button class="btn quick-level-btn" data-quick-level="N2" aria-pressed="false">N2</button>
+<button class="btn quick-level-btn" data-quick-level="N1" aria-pressed="false">N1</button>
+</div>
 <div id="activeFilters" class="active-filters" aria-label="Bộ lọc đang dùng">
 </div>
 <div class="list-meta">

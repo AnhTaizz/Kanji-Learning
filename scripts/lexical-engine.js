@@ -19,7 +19,22 @@
    const rows=reading?readingExamples(kanjiId,reading):(ready().byKanji.get(kanjiId)||[]).slice();
    const priority=r=>r.form.priority.reading.filter(t=>r.form.priority.spelling.includes(t)),common=r=>priority(r).some(t=>['ichi1','news1','spec1','gai1'].includes(t)),frequency=r=>Math.min(99,...priority(r).filter(t=>/^nf\d+$/.test(t)).map(t=>Number(t.slice(2))));
    rows.sort((a,b)=>Number(!a.meaningVi.length)-Number(!b.meaningVi.length)||Number(!mapped(a))-Number(!mapped(b))||Number(!common(a))-Number(!common(b))||frequency(a)-frequency(b)||compare(a,b));
-   const seen=new Set();return rows.filter(r=>{if(seen.has(r.entry.id))return false;seen.add(r.entry.id);return true}).slice(0,Math.min(5,Math.max(1,limit)));
+   const max=Math.min(5,Math.max(1,limit)),seen=new Set(),unique=[],picked=[],suffixCount=new Map(),readingUsed=new Set();
+   for(const r of rows){if(!seen.has(r.entry.id)){seen.add(r.entry.id);unique.push(r)}}
+   // Diversity pass: avoid 5 near-identical words (e.g. 月曜日/火曜日/水曜日/木曜日/金曜日 for 日) and prefer varied readings.
+   const suffixOf=s=>s.length>=3?s.slice(-2):'';
+   const readingOf=r=>r.form.alignmentStatus==='editorial-self-review'?(r.form.assignments.find(a=>a.kanjiId===kanjiId)?.dictionaryReading||''):'';
+   for(const pass of [0,1]){
+    for(const r of unique){
+     if(picked.length>=max)break;
+     if(picked.includes(r))continue;
+     const suf=suffixOf(r.form.spelling),rd=readingOf(r);
+     if(pass===0&&suf&&(suffixCount.get(suf)||0)>=1)continue;
+     if(pass===0&&rd&&readingUsed.has(rd)&&unique.some(u=>!picked.includes(u)&&u.meaningVi.length&&readingOf(u)&&!readingUsed.has(readingOf(u))))continue;
+     picked.push(r);if(suf)suffixCount.set(suf,(suffixCount.get(suf)||0)+1);if(rd)readingUsed.add(rd);
+    }
+   }
+   return picked;
   }
   function wordLearning(id){
    const row=form(id);if(!row)return null;

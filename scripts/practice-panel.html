@@ -2,7 +2,22 @@
  <header class="practice-heading"><div><span class="eyebrow">HỌC VÀ ÔN MỖI NGÀY</span><h2 id="practiceTitle">Từng thẻ, một điều nhớ.</h2><p class="hint">Nghĩa, cách đọc và viết có lịch riêng. Tiến độ Kanji cũ vẫn do bạn đánh dấu.</p></div><button class="btn" id="practiceHome">Hôm nay</button></header>
  <p id="practiceNotice" role="status" aria-live="polite"></p>
  <div id="practiceDashboard">
-  <section id="learnerPanel" class="learner-panel" aria-label="L? tr?nh c? nh?n"><nav id="learnerNav" class="learner-nav" aria-label="V?ng h?c c? nh?n"></nav><div id="learnerBody"></div></section>
+  <section id="practiceSimpleHero" class="practice-simple-hero" aria-label="Ôn tập hôm nay">
+   <div id="practiceHeroCounts" class="practice-hero-counts"></div>
+   <div class="practice-hero-cta">
+    <button class="btn primary" id="practicePrimaryStart">Bắt đầu ôn</button>
+    <button class="btn" id="practiceFreeBtn">Luyện tự do (không đổi SRS)</button>
+   </div>
+  </section>
+  <div id="practicePresets" class="practice-presets" role="group" aria-label="Chọn nhanh dạng luyện">
+   <button class="practice-preset-btn" data-practice-preset="kanji-meaning" aria-pressed="true"><strong>1. Nghĩa &amp; Hán Việt</strong><small>Nhìn chữ nhớ nghĩa</small></button>
+   <button class="practice-preset-btn" data-practice-preset="kanji-reading" aria-pressed="false"><strong>2. Nhớ cách đọc</strong><small>Âm On &amp; Kun</small></button>
+   <button class="practice-preset-btn" data-practice-preset="hanviet-kanji" aria-pressed="false"><strong>3. Nhìn nghĩa nhớ Kanji</strong><small>Hồi tưởng mặt chữ</small></button>
+   <button class="practice-preset-btn" data-practice-preset="guided-trace" aria-pressed="false"><strong>4. Luyện viết</strong><small>Tập viết theo nét</small></button>
+   <button class="practice-preset-btn" data-practice-preset="confusion" aria-pressed="false"><strong>5. Phân biệt chữ</strong><small>Các cặp dễ nhầm</small></button>
+   <button class="practice-preset-btn" data-practice-preset="builder-recall" aria-pressed="false"><strong>6. Ghép chữ</strong><small>Lắp thành phần cấu tạo</small></button>
+  </div>
+  <section id="learnerPanel" class="learner-panel" aria-label="Lộ trình cá nhân"><nav id="learnerNav" class="learner-nav" aria-label="Vùng học cá nhân"></nav><div id="learnerBody"></div></section>
   <div id="practiceStats" class="practice-stats"></div>
   <div class="practice-actions"><button class="btn primary" id="practiceDue">Ôn thẻ đến hạn</button><button class="btn" id="practiceNew">Học thẻ mới</button><button class="btn" id="practiceResume" hidden>Tiếp tục phiên</button></div>
   <div class="practice-dashboard-grid">

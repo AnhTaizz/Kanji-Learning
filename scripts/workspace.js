@@ -102,7 +102,7 @@ function updateProgress(){
  document.querySelectorAll('[data-level]').forEach(button=>{const items=allKanji.filter(k=>button.dataset.level==='ALL'||k.jlptLevel===button.dataset.level);button.querySelector('small').textContent=`${items.filter(k=>statusOf(k.character)==='mastered').length}/${items.length}`});
 }
 function renderList(){
- const list=currentList();$('resultCount').textContent=`${list.length.toLocaleString('vi')} chữ`;updateProgress();
+ const list=currentList();$('resultCount').textContent=`${list.length.toLocaleString('vi')} chữ`;if($('filterApply'))$('filterApply').textContent=`Xem ${list.length.toLocaleString('vi')} kết quả`;if($('clearSearch'))$('clearSearch').hidden=!searchQuery.trim();document.querySelectorAll('[data-quick-level]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.quickLevel==='ALL'?!levelScope.length:levelScope.length===1&&levelScope[0]===b.dataset.quickLevel)));updateProgress();
  if(!list.length){$('charList').innerHTML='<div class="empty-list">Không có chữ phù hợp với bộ lọc.</div>';return}
  const grid=document.createElement('div');grid.className='char-grid';
  list.forEach(k=>{
@@ -137,6 +137,7 @@ function renderDetail(){
  <section class="section" data-detail-section="related"><div class="section-head"><h3>So sánh và chữ dễ nhầm</h3></div><div class="learning-chips"><button class="btn" data-compare-node="${esc(k.id)}">So sánh chữ</button><button class="btn" data-learning-open="${esc(k.id)}" data-learning-view="compare">Chữ dễ nhầm</button><button class="btn" data-learning-open="${esc(k.id)}" data-learning-view="bridge">Liên hệ Hán Việt</button></div></section>
  <section class="section" data-detail-section="bridge"><div id="kanjiLexicalMount"></div></section>
  <section class="section" data-detail-section="notes"><div class="section-head"><h3>Ghi chú riêng</h3><span>Lưu trên thiết bị</span></div><textarea class="note-box" id="personalNote" aria-label="Ghi chú riêng" placeholder="Ghi liên tưởng, ví dụ hoặc điểm dễ nhầm...">${esc(r.note||'')}</textarea></section>
+ <section class="section focus-stage" data-detail-section="focus"><div class="focus-grid"><div class="focus-col-left"><div class="section-head"><h3>Cấu tạo trực quan</h3></div><div class="component-selections">${structureHtml}</div><div class="learning-chips" style="margin-top:8px"><button class="btn" data-open-graph="${esc(k.id)}">Mở đồ thị</button><button class="btn" data-focus-write="${esc(k.character)}">Luyện viết</button></div><details class="focus-personal-toggle"><summary>Mẹo / ghi chú cá nhân</summary><p class="hint">${esc(r.personalMnemonicVi||r.note||'Chưa có ghi chú cá nhân.')}</p><button class="btn" data-open-mnemonic-tab>Mở trình sửa ghi chú</button></details></div><div class="focus-col-right"><div id="focusOverviewWords"></div>${quickMnemonic?`<div class="focus-mnemonic-box">${quickMnemonic.replace('mnemonic-compact','focus-mnemonic-card')}</div>`:''}</div></div></section>
  `;
  $('detailScroll').insertAdjacentHTML('beforeend',`<section class="section" data-detail-section="mnemonic"><h3>Mẹo ghi nhớ</h3>${window.KanjiLearningUI?.mnemonicDetailHtml(k.id)||'<p>Đang chuẩn bị mẹo nhớ…</p>'}</section><section class="section" data-detail-section="bridge"><h3>Liên hệ Hán Việt</h3>${window.KanjiLearningUI?.bridgeHtml(k.id)||'<p>Đang chuẩn bị liên hệ…</p>'}</section>`);
  $('personalNote').addEventListener('input',event=>{progress[k.character]={...record(k.character),note:event.target.value};saveProgress()});
@@ -254,6 +255,8 @@ function loadData(){
  }catch(error){$('loadError').style.display='block';$('loadError').textContent='Không đọc được dữ liệu đóng gói: '+error.message;$('retryBtn').classList.remove('hidden')}
 }
 $('levelbar').addEventListener('click',event=>{const b=event.target.closest('[data-level]');if(b)setLevel(b.dataset.level)});
+$('quickLevels')?.addEventListener('click',event=>{const b=event.target.closest('[data-quick-level]');if(b)setLevel(b.dataset.quickLevel)});
+document.addEventListener('click',e=>{const w=e.target.closest('[data-focus-write]');if(w){window.KanjiHandwritingUI?.open('kanji');}});
 $('dimensionModes').addEventListener('click',event=>{const button=event.target.closest('[data-dimension]');if(!button)return;dimensionMode=button.dataset.dimension;$('groupSearch').value='';renderClassification()});
 $('groupSearch').addEventListener('input',renderClassification);
 $('groupList').addEventListener('click',event=>{const button=event.target.closest('[data-group]');if(button)applyGroup(button.dataset.group)});

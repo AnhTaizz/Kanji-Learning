@@ -11,6 +11,27 @@ window.KanjiExplorerUI = (() => {
   const hv = node => engine.metadata(node.id)?.hanViet || '';
   const meaning = node => node.shortMeaningVi || (typeof node.meaningVi === 'string' ? node.meaningVi : '');
 
+  // Precompute unique corpus Kanji sets per radical number and per physical character (no double counting!)
+  const radicalKanjiSet = new Map();
+  for (const r of allKanji) {
+    const num = r.radical?.number;
+    if (!num) continue;
+    if (!radicalKanjiSet.has(num)) radicalKanjiSet.set(num, new Set());
+    radicalKanjiSet.get(num).add(r.id);
+  }
+  const activeLevelScore = ids => {
+    const scope = levelScope.length ? new Set(levelScope) : null;
+    let total = 0, inScope = 0;
+    for (const id of ids) {
+      total++;
+      if (scope) {
+        const k = allKanji.find(r => r.id === id);
+        if (k && scope.has(k.jlptLevel)) inScope++;
+      }
+    }
+    return inScope * 10000 + total;
+  };
+
   function preview(node) {
     const c = graph.resolve(node.id);
     if (!['fragment', 'variant'].includes(node.kind)) return `<span lang="ja">${esc(label(node))}</span>`;
@@ -27,6 +48,53 @@ window.KanjiExplorerUI = (() => {
     if (recentIds.length > 8) recentIds.length = 8;
   }
 
+  // Deduplicate basic component rows by physical character BEFORE sorting, pagination & rendering.
+  // Never deduplicate by Han Viet alone; never mutate underlying graph nodes or occurrences.
+  function deduplicateComponents(rows) {
+    const priority = { canonical: 0, radical: 1, component: 2, variant: 3, fragment: 4 };
+    const byChar = new Map();
+    const passthrough = [];
+    for (const m of rows) {
+      const ch = m.node.character;
+      if (!ch || [...ch].length !== 1) { passthrough.push(m); continue; }
+      const existing = byChar.get(ch);
+      if (!existing) {
+        byChar.set(ch, { ...m, mergedIds: new Set([m.node.id]) });
+      } else {
+        existing.mergedIds.add(m.node.id);
+        const keepNew = (priority[m.kind] ?? 9) < (priority[existing.kind] ?? 9) ||
+          ((priority[m.kind] ?? 9) === (priority[existing.kind] ?? 9) && m.containingCount > existing.containingCount);
+        if (keepNew) {
+          const ids = existing.mergedIds;
+          byChar.set(ch, { ...m, containingCount: Math.max(m.containingCount, existing.containingCount), mergedIds: ids });
+        } else {
+          existing.containingCount = Math.max(existing.containingCount, m.containingCount);
+        }
+      }
+    }
+    return [...byChar.values(), ...passthrough];
+  }
+
+  function getUnique214Radicals({ query = '', strokeMin = null, strokeMax = null, sort = 'popular' } = {}) {
+    const raw = engine.library({ query, kind: 'radical', strokeMin, strokeMax, limit: Infinity }).rows;
+    const byNum = new Map();
+    for (const m of raw) {
+      if (m.node.number && !byNum.has(m.node.number)) {
+        const kset = radicalKanjiSet.get(m.node.number) || new Set();
+        byNum.set(m.node.number, { ...m, uniqueKanjiCount: kset.size, popularityScore: activeLevelScore(kset) });
+      }
+    }
+    const rows = [...byNum.values()];
+    if (sort === 'popular') {
+      rows.sort((a, b) => b.popularityScore - a.popularityScore || b.uniqueKanjiCount - a.uniqueKanjiCount || a.node.number - b.node.number);
+    } else if (sort === 'strokes') {
+      rows.sort((a, b) => (a.strokeCount ?? 99) - (b.strokeCount ?? 99) || a.node.number - b.node.number);
+    } else {
+      rows.sort((a, b) => a.node.number - b.node.number);
+    }
+    return rows;
+  }
+
   function open(nextTab = tab) {
     window.KanjiWorkspace?.go('explorer', { fromEngine: true });
     active = true;
@@ -39,6 +107,7 @@ window.KanjiExplorerUI = (() => {
   }
 
   function close({ navigate = true } = {}) {
+    closeRadicalModal();
     active = false;
     $('explorerPanel').classList.add('hidden');
     document.querySelector('.app').classList.remove('explorer-open');
@@ -113,6 +182,7 @@ window.KanjiExplorerUI = (() => {
         compatible.add(o.nodeId);
         const node = graph.findNode(o.nodeId);
         if (node?.physicalNodeId) compatible.add(node.physicalNodeId);
+        if (node?.character) compatible.add('char:' + node.character);
       }
       if (m.record.radical?.id) compatible.add(m.record.radical.id);
     }
@@ -136,31 +206,32 @@ window.KanjiExplorerUI = (() => {
     bar.innerHTML = `<div class="context-bar-info"><strong lang="ja">${esc(label(n))}</strong><span>${esc(hv(n) || 'Thành phần')}${meaning(n) ? ' · ' + esc(meaning(n)) : ''}</span></div><div class="context-bar-actions"><button class="btn" data-component-family="${esc(n.id)}">Họ chữ</button><button class="btn" data-component-graph="${esc(n.id)}">Đồ thị</button><button class="btn" data-compare-node="${esc(n.id)}">So sánh</button></div>`;
   }
 
-  function tileHtml(m, selectedIds, compatible) {
+  function tileHtml(m, selectedIds, compatible, attrName = 'data-component-add') {
     const isSelected = selectedIds.has(m.node.id);
-    const isDimmed = Boolean(compatible && !isSelected && !compatible.has(m.node.id) && !compatible.has(m.node.physicalNodeId));
-    const title = [label(m.node), hv(m.node), meaning(m.node), m.strokeCount ? m.strokeCount + ' nét' : ''].filter(Boolean).join(' · ');
-    return `<button class="glyph-tile${isSelected ? ' selected' : ''}${isDimmed ? ' dimmed' : ''}" data-component-add="${esc(m.node.id)}" aria-pressed="${isSelected}" title="${esc(title)}"><span class="component-preview">${preview(m.node)}</span><span class="glyph-tile-hv">${esc(hv(m.node) || (m.node.number ? '#' + m.node.number : ''))}</span><small>${m.strokeCount ?? '?'}</small></button>`;
+    const isDimmed = Boolean(compatible && !isSelected && !compatible.has(m.node.id) && !compatible.has(m.node.physicalNodeId) && !(m.node.character && compatible.has('char:' + m.node.character)));
+    const variantsHint = m.node.variants?.length ? ` (${m.node.variants.map(v => v.character).join(', ')})` : '';
+    const title = [label(m.node) + variantsHint, hv(m.node), meaning(m.node), m.strokeCount ? m.strokeCount + ' nét' : ''].filter(Boolean).join(' · ');
+    return `<button class="glyph-tile${isSelected ? ' selected' : ''}${isDimmed ? ' dimmed' : ''}" ${attrName}="${esc(m.node.id)}" aria-pressed="${isSelected}" title="${esc(title)}"><span class="component-preview">${preview(m.node)}</span><span class="glyph-tile-hv">${esc(hv(m.node) || (m.node.number ? '#' + m.node.number : ''))}</span><small>${m.strokeCount ?? '?'}</small></button>`;
   }
 
   function renderLibrary() {
     const query = $('componentQuery').value;
     const explicitKind = $('componentKind').value;
-    const category = tab === 'radicals' ? 'radical' : explicitKind;
     const strokeMin = $('componentStrokeMin').value ? Number($('componentStrokeMin').value) : null;
     const strokeMax = $('componentStrokeMax').value ? Number($('componentStrokeMax').value) : null;
 
     let result;
     if (tab === 'radicals') {
-      result = engine.library({ query, kind: 'radical', strokeMin, strokeMax, limit: Infinity });
-      result.rows.sort((a, b) => $('radicalSort').value === 'strokes'
-        ? (a.strokeCount ?? 99) - (b.strokeCount ?? 99) || a.node.number - b.node.number
-        : a.node.number - b.node.number);
+      const sort = $('radicalSort').value;
+      const rows = getUnique214Radicals({ query, strokeMin, strokeMax, sort });
+      result = { total: rows.length, rows };
     } else if (!explicitKind) {
-      // Prioritize recognizable radicals and common/canonical components; fragments/variants live in Advanced.
+      // Basic component mode: recognizable components only, deduplicated by physical character BEFORE sort/paginate!
       const all = engine.library({ query, kind: '', strokeMin, strokeMax, limit: Infinity });
-      const filtered = all.rows.filter(m => !['fragment', 'variant'].includes(m.kind));
-      result = { total: filtered.length, rows: filtered.slice(0, pageSize) };
+      const recognizable = all.rows.filter(m => !['fragment', 'variant'].includes(m.kind));
+      const deduped = deduplicateComponents(recognizable);
+      deduped.sort((a, b) => b.containingCount - a.containingCount || (a.strokeCount ?? 99) - (b.strokeCount ?? 99));
+      result = { total: deduped.length, rows: deduped.slice(0, pageSize) };
     } else {
       result = engine.library({ query, kind: explicitKind, strokeMin, strokeMax, limit: pageSize });
     }
@@ -197,6 +268,44 @@ window.KanjiExplorerUI = (() => {
     renderContextBar();
   }
 
+  function renderRadicalModal() {
+    const q = $('radicalModalQuery').value.trim();
+    const isNum = /^\d+$/.test(q);
+    const rows = getUnique214Radicals({
+      query: isNum ? '' : q,
+      strokeMin: isNum ? Number(q) : null,
+      strokeMax: isNum ? Number(q) : null,
+      sort: $('radicalModalSort').value,
+    });
+    const selectedIds = new Set(radicalNode ? [radicalNode] : []);
+    if ($('radicalModalSort').value === 'strokes') {
+      const byStroke = new Map();
+      for (const m of rows) {
+        const s = m.strokeCount ?? 0;
+        if (!byStroke.has(s)) byStroke.set(s, []);
+        byStroke.get(s).push(m);
+      }
+      $('radicalModalGrid').innerHTML = [...byStroke.entries()].map(([s, items]) =>
+        `<div class="stroke-group-header">${s} nét</div>` +
+        items.map(m => tileHtml(m, selectedIds, null, 'data-modal-radical')).join('')
+      ).join('') || '<p class="explorer-empty">Không tìm thấy bộ thủ phù hợp.</p>';
+    } else {
+      $('radicalModalGrid').innerHTML = rows.map(m => tileHtml(m, selectedIds, null, 'data-modal-radical')).join('') || '<p class="explorer-empty">Không tìm thấy bộ thủ phù hợp.</p>';
+    }
+  }
+
+  function openRadicalModal() {
+    $('radicalModalBackdrop').hidden = false;
+    $('radicalPickerModal').hidden = false;
+    renderRadicalModal();
+    $('radicalModalQuery').focus({ preventScroll: true });
+  }
+
+  function closeRadicalModal() {
+    if ($('radicalPickerModal')) $('radicalPickerModal').hidden = true;
+    if ($('radicalModalBackdrop')) $('radicalModalBackdrop').hidden = true;
+  }
+
   function renderSelections() {
     $('componentSelections').innerHTML = criteria.map((c, i) => {
       const n = graph.findNode(c.nodeId);
@@ -231,6 +340,9 @@ window.KanjiExplorerUI = (() => {
           ? engine.search([{ nodeId: radicalShapeNode || node.id }], { ...opts, limit: Infinity })
           : engine.radical(node.number, { filters: opts.filters });
         if (opts.allowedIds) result.rows = result.rows.filter(m => opts.allowedIds.has(m.record.id));
+        // Deduplicate Kanji records in results (no double-counting!)
+        const seen = new Set();
+        result.rows = result.rows.filter(m => { if (seen.has(m.record.id)) return false; seen.add(m.record.id); return true; });
         result.total = result.rows.length;
         result.rows = result.rows.slice(0, 120);
         $('radicalVariants').innerHTML =
@@ -253,7 +365,7 @@ window.KanjiExplorerUI = (() => {
       const r = m.record;
       const st = statusOf(r.character);
       if (!showDetailed) {
-        return `<article class="explorer-result explorer-kanji-tile ${st}"><button class="result-char" lang="ja" data-explorer-result="${index}" aria-label="Mở ${esc(r.character)} và nét khớp"><span class="tile-glyph">${esc(r.character)}</span><strong>${esc(hv(r))}</strong><small>${esc(meaning(r) || r.jlptLevel)}</small><span class="tile-level">${r.jlptLevel}</span></button></article>`;
+        return `<article class="explorer-result explorer-kanji-tile ${st}"><button class="result-char ${st}" lang="ja" data-explorer-result="${index}" title="${esc(r.character + ' — ' + hv(r) + ' — ' + (meaning(r) || r.jlptLevel) + ' — ' + STATUS_LABELS[st])}" aria-label="Mở ${esc(r.character)} và nét khớp"><span class="tile-glyph">${esc(r.character)}</span><strong>${esc(hv(r))}</strong><small>${esc(meaning(r) || r.jlptLevel)}</small><span class="tile-level">${r.jlptLevel}</span></button></article>`;
       }
       const matched = m.evidence.filter(e => e.occurrences?.length).map(e => `${label(graph.findNode(e.nodeId))} ×${e.occurrences.length}`).join(' · ');
       const remaining = m.remaining?.map(o => `<button class="btn" data-component-family="${esc(o.nodeId)}">${esc(label(graph.findNode(o.nodeId)))}</button>`).join('');
@@ -277,6 +389,22 @@ window.KanjiExplorerUI = (() => {
   $('explorerToggle').addEventListener('click', () => { if (!window.KanjiWorkspace) active ? close() : open(); });
   $('explorerClose').addEventListener('click', close);
   $('explorerReturn').addEventListener('click', () => open(tab));
+  $('openRadicalPicker').addEventListener('click', openRadicalModal);
+  $('radicalModalClose').addEventListener('click', closeRadicalModal);
+  $('radicalModalBackdrop').addEventListener('click', closeRadicalModal);
+  $('radicalModalQuery').addEventListener('input', renderRadicalModal);
+  $('radicalModalSort').addEventListener('change', renderRadicalModal);
+  $('radicalPickerModal').addEventListener('click', e => {
+    const b = e.target.closest('[data-modal-radical]');
+    if (!b) return;
+    tab = 'radicals';
+    radicalNode = b.dataset.modalRadical;
+    radicalShapeNode = null;
+    contextNodeId = radicalNode;
+    rememberRecent(radicalNode);
+    closeRadicalModal();
+    render();
+  });
   $('explorerTabs').addEventListener('click', e => {
     const b = e.target.closest('[data-explorer-tab]');
     if (b) { tab = b.dataset.explorerTab; pageSize = 96; render(); }
@@ -284,7 +412,7 @@ window.KanjiExplorerUI = (() => {
   $('explorerViewToggle').addEventListener('click', () => { detailView = !detailView; renderResults(); });
   $('explorerPanel').addEventListener('click', e => {
     const b = e.target.closest('button');
-    if (!b) return;
+    if (!b || b.closest('#radicalPickerModal')) return;
     if (b.dataset.componentAdd) {
       const id = b.dataset.componentAdd;
       contextNodeId = id;
@@ -324,7 +452,7 @@ window.KanjiExplorerUI = (() => {
   $('componentClear').addEventListener('click', () => { criteria = []; renderSelections(); renderLibrary(); renderResults(); });
   $('drawComponent').addEventListener('click', () => window.KanjiHandwritingUI?.open('component'));
   return {
-    engine, open, close, add, showFamily, render,
+    engine, open, close, add, showFamily, render, openRadicalModal, closeRadicalModal, getUnique214Radicals,
     get active() { return active && (!window.KanjiWorkspace || KanjiWorkspace.mode === 'explorer'); },
     get criteria() { return criteria.map(c => ({ ...c })); },
     get tab() { return tab; },

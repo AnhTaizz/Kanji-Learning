@@ -8,7 +8,7 @@ window.KanjiWorkspace = (() => {
   let layout = { ...defaults }, layoutOriginal = null, mode = 'library', previous = 'library', switching = false, libraryId = selected?.id;
   let detailTab = 'overview', focusHidden = false, mobileDetail = false, composing = false;
   let filterOpen = false, filterSnapshot = null, filterReturnFocus = null;
-  let graphDrawerOpen = false, graphSplit = false;
+  let graphDrawerOpen = false, graphSplit = false, graphNeedsSync = true;
   const views = new Map(), trail = [], metrics = { switches: [] };
   const scrollIds = ['charList', 'detailScroll', 'librarySidebar', 'explorerPanel', 'componentLibrary', 'explorerResults', 'comparisonDialog', 'handwritingDialog', 'graphBody', 'graphDna', 'readingPanel', 'readingContent', 'lexicalInspector', 'practicePanel'];
   const validTab = value => ['overview', 'structure', 'related', 'mnemonic', 'bridge', 'notes'].includes(value);
@@ -108,14 +108,23 @@ window.KanjiWorkspace = (() => {
   }
 
   function capture() {
-    views.set(mode, { focus: document.activeElement, scroll: Object.fromEntries(scrollIds.map(id => [id, $(id)?.scrollTop || 0])) });
+    views.set(mode, {
+      selectedId: selected?.id || null,
+      focus: document.activeElement,
+      scroll: Object.fromEntries(scrollIds.map(id => [id, $(id)?.scrollTop || 0])),
+    });
     if (mode === 'library' || mode === 'focus') libraryId = selected?.id || libraryId;
   }
 
   function restore(name, { focus = true } = {}) {
     const view = views.get(name);
     if (!view) return;
-    for (const [id, top] of Object.entries(view.scroll)) if ($(id)) $(id).scrollTop = top;
+    const sameChar = view.selectedId && view.selectedId === (selected?.id || null);
+    for (const [id, top] of Object.entries(view.scroll)) {
+      if (!$(id)) continue;
+      if (id === 'detailScroll' && (!sameChar || name === 'focus')) $(id).scrollTop = 0;
+      else $(id).scrollTop = top;
+    }
     if (focus && view.focus?.isConnected && view.focus.getClientRects().length) view.focus.focus({ preventScroll: true });
   }
 
@@ -123,7 +132,7 @@ window.KanjiWorkspace = (() => {
     const sections = [...$('detailScroll').querySelectorAll('[data-detail-section]')];
     for (const el of sections) {
       el.hidden = mode === 'focus'
-        ? !['overview', 'mnemonic'].includes(el.dataset.detailSection)
+        ? el.dataset.detailSection !== 'focus'
         : el.dataset.detailSection !== detailTab;
     }
     document.querySelectorAll('[data-detail-tab]').forEach(b => {
@@ -175,19 +184,35 @@ window.KanjiWorkspace = (() => {
       $('graphToggle').setAttribute('aria-pressed', String(mode === 'graph'));
       $('explorerToggle').setAttribute('aria-pressed', String(mode === 'explorer'));
       if (mode === 'library' || mode === 'focus') {
+        if (mode === 'focus' && previous === 'graph' && KanjiGraphUI.center) {
+          const resolved = KanjiLearning.graph.resolve(KanjiGraphUI.center)?.node;
+          if (resolved?.jlptLevel) { libraryId = resolved.id; selected = resolved; }
+        }
         const list = currentList();
-        selected = list.find(k => k.id === libraryId) || list[0] || null;
+        const found = list.find(k => k.id === libraryId) || (mode === 'focus' && allKanji.find(k => k.id === libraryId)) || list[0] || null;
+        selected = found;
         libraryId = selected?.id || null;
         renderList();
         renderDetail();
+        if (mode === 'focus') $('detailScroll').scrollTop = 0;
       }
       if (!fromEngine) {
-        if (mode === 'graph') KanjiGraphUI.resume();
+        if (mode === 'graph') {
+          if (!back) graphDrawerOpen = false;
+          if (!back && (graphNeedsSync || !KanjiGraphUI.center) && selected?.id && ['library', 'focus'].includes(previous)) {
+            graphNeedsSync = false;
+            KanjiGraphUI.open(selected.id, { fromShell: true });
+          } else {
+            KanjiGraphUI.resume();
+          }
+        }
         if (mode === 'explorer') KanjiExplorerUI.open();
         if (mode === 'compare') KanjiLearningUI.resume();
         if (mode === 'handwriting') KanjiHandwritingUI.open($('handwritingMode').value, { preserveResult: true });
         if (mode === 'reading') window.KanjiLexiconUI?.resume();
         if (mode === 'practice') window.KanjiPracticeUI?.resume();
+      } else if (mode === 'graph') {
+        graphNeedsSync = false;
       }
       detail();
       applyLayout();
@@ -203,10 +228,19 @@ window.KanjiWorkspace = (() => {
   function back() { const target = trail.pop() || 'library'; go(target, { back: true }); }
   function showList() { mobileDetail = false; document.querySelector('.app').classList.remove('mobile-detail'); window.KanjiLexiconUI?.closeDrawer?.({ restoreFocus: false }); $('charList').focus({ preventScroll: true }); }
   function selectedChanged() {
-    if (mode === 'library' || mode === 'focus') libraryId = selected?.id;
+    if (mode === 'library' || mode === 'focus') {
+      if (libraryId !== selected?.id) graphNeedsSync = true;
+      libraryId = selected?.id;
+    }
     mobileDetail = true;
     document.querySelector('.app').classList.add('mobile-detail');
     detail();
+  }
+  function setGraphDrawer(open) {
+    if (mode !== 'graph' || graphSplit) return;
+    graphDrawerOpen = Boolean(open);
+    $('mobileList').textContent = graphDrawerOpen ? '← Đồ thị' : '← Danh sách';
+    applyLayout();
   }
 
   // Graph inspector drawer & split view
@@ -339,7 +373,7 @@ window.KanjiWorkspace = (() => {
   detail();
 
   return {
-    go, back, tab, detail, selectedChanged, showList, openFilterDrawer, closeFilterDrawer, metrics,
+    go, back, tab, detail, selectedChanged, showList, openFilterDrawer, closeFilterDrawer, setGraphDrawer, metrics,
     get mode() { return mode; },
     get previous() { return previous; },
     get filterOpen() { return filterOpen; },
