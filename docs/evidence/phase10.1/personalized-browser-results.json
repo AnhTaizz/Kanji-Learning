@@ -1,0 +1,95 @@
+{
+  "results": [
+    {
+      "name": "Cold-start Today has default estimate, explanations, no fake history or schedule",
+      "status": "PASS"
+    },
+    {
+      "name": "Plan configuration persists and distinguishes daily Kanji/card budgets with N2 gaps",
+      "status": "PASS"
+    },
+    {
+      "name": "Hiding a new suggestion changes no review, due date or global mastered status",
+      "status": "PASS"
+    },
+    {
+      "name": "Daily plan starts eligible ordered session, respects current draft and resumes after reload",
+      "status": "PASS"
+    },
+    {
+      "name": "Assisted review → undo → rerate cannot become unassisted and keeps elapsed metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "Live queue inserts due short-term review without replacing the active draft",
+      "status": "PASS"
+    },
+    {
+      "name": "Knowledge Map renders at most 32 nodes, keeps user status separate and shows source context",
+      "status": "PASS"
+    },
+    {
+      "name": "Knowledge Map → graph/detail → return retains node and selected map view",
+      "status": "PASS"
+    },
+    {
+      "name": "Map pagination reaches later source nodes without rendering more than 32",
+      "status": "PASS"
+    },
+    {
+      "name": "Radical view filters actual nodes; source graph remains canonical",
+      "status": "PASS"
+    },
+    {
+      "name": "Map extra practice is explicitly outside FSRS and never writes reviews",
+      "status": "PASS"
+    },
+    {
+      "name": "Analytics separates skill and response modes, historical range and explicit status",
+      "status": "PASS"
+    },
+    {
+      "name": "Backup download alone is unverified; read-back comparison verifies exact current envelope",
+      "status": "PASS"
+    },
+    {
+      "name": "Archive corruption rejects atomically and valid file must be read back before consent",
+      "status": "PASS"
+    },
+    {
+      "name": "Compact quota denial preserves all original history and explicit consent can retry safely",
+      "status": "PASS"
+    },
+    {
+      "name": "Checkpoint survives reload with schedule, notes, mnemonics, unknown records and range label",
+      "status": "PASS"
+    },
+    {
+      "name": "Archive restore verifies chain in memory, exports full history and applies within threshold",
+      "status": "PASS"
+    },
+    {
+      "name": "Stale archive and stale tab writes are rejected without overwriting other bytes",
+      "status": "PASS"
+    },
+    {
+      "name": "Desktop/tablet/mobile dark/light views fit without horizontal overflow and keyboard nav works",
+      "status": "PASS"
+    },
+    {
+      "name": "Japanese IME composition does not submit path configuration",
+      "status": "PASS"
+    },
+    {
+      "name": "No runtime HTTP/CDN or console/page errors in all personalized flows",
+      "status": "PASS"
+    }
+  ],
+  "summary": {
+    "pass": 21,
+    "fail": 0
+  },
+  "errors": [],
+  "http": [],
+  "note": "Fresh isolated synthetic progress; no real learner exports. Physical stylus/screen reader/independent linguistic review NOT RUN."
+}

@@ -1,5 +1,9 @@
 # Kanji-Learning
 
+**Phase 10.1:** On/Kun tách riêng, nhấp âm đã đối chiếu để xem từ tương ứng; Tổng quan có tối đa 5 từ ưu tiên nghĩa Việt. Tra từ có Hán Việt từng chữ và liên kết sang các từ chứa cùng Kanji; giữ kana nguyên từ khi chưa có mapping. Graph mặc định dành phần lớn workspace, zoom quanh con trỏ, kéo nền để pan; **Căn về chữ** và **Xem toàn bộ** riêng nhau. Điều hướng mobile hiện đủ các workspace. [Bàn giao và ảnh kiểm tra](docs/PHASE_10_1_LEARNER_EXPERIENCE.md).
+
+Coverage hiện tại: 2.383 Kanji có nghĩa Việt, **567/6.892 sense** được diễn giải Việt, 243 câu, 46 form có mapping tự rà soát; còn **6.325 sense chưa Việt và 4.909 form unresolved**. Nội dung vẫn chờ thẩm định độc lập. Các số liệu Phase 7.1/10 bên dưới là mốc lịch sử.
+
 Công cụ học Kanji cá nhân dành cho người Việt, từ N5 đến N1. Học qua chữ, âm Hán Việt và nghĩa tiếng Nhật diễn giải bằng tiếng Việt; hướng tới học qua cấu tạo và mối quan hệ giữa các chữ.
 
 **Bản hoàn thiện Phase 7.1/10:** 2.383 chữ có nghĩa Việt biên soạn, 525/6.887 sense từ có nghĩa Việt và 243 câu; mọi N5/N4 có câu gắn đúng từ. Nội dung mới vẫn tự rà soát, chưa có thẩm định độc lập; còn 6.362 sense chưa Việt và 4.918 form chưa phân bổ cách đọc từng chữ. Giao diện học bỏ tab Nguồn, raw JSON/IDs/điểm nội bộ; ghi công và giấy phép ở **Tùy chọn → Giới thiệu & nguồn dữ liệu**, đọc được offline. Xem [hướng dẫn học và sao lưu](docs/HUONG_DAN_HOC_VA_SAO_LUU.md), [release notes](docs/RELEASE_NOTES.md), [báo cáo cuối](docs/PHASE_10_FINAL_REPORT.md).

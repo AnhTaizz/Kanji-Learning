@@ -8,7 +8,7 @@ assert len(curated['meaningChoices'])==12 and len(curated['kanaChoices'])==6
 for name in ['data/recognition-templates.json','data/curated.json','data/learning-curated.json','data/bridge-curated.json']:
     old=subprocess.check_output(['git','show','5e7efbc:'+name],cwd=ROOT)
     assert old.replace(b'\r\n',b'\n')==(ROOT/name).read_bytes().replace(b'\r\n',b'\n'),name+' changed'
-for name in ['graph-engine.js','explorer-engine.js','recognition-engine.js','learning-engine.js','lexical-engine.js','personal-learning.js']:
+for name in ['graph-engine.js','explorer-engine.js','recognition-engine.js','learning-engine.js','personal-learning.js']:
     assert subprocess.check_output(['git','show','5e7efbc:scripts/'+name],cwd=ROOT).replace(b'\r\n',b'\n')==(ROOT/'scripts'/name).read_bytes().replace(b'\r\n',b'\n')
 manifest=json.loads((ROOT/'data/upstream/fsrs-manifest.json').read_text(encoding='utf8'));raw=(ROOT/'data/upstream/ts-fsrs-5.2.3.tgz').read_bytes()
 assert hashlib.sha256(raw).hexdigest()==manifest['archiveSha256']
@@ -30,4 +30,4 @@ with tempfile.TemporaryDirectory(prefix='practice-input-',dir=ROOT/'.work') as f
         try:load_practice(root,b)
         except ValueError:pass
         else:raise AssertionError('Invalid practice curation accepted')
-print('PASS: canonical/lexical/graph/recognition/editorial inputs and engines match Phase 7; practice curation schema/mutations, pinned FSRS archive/SRI/license/browser bytes, audited kana choices.')
+print('PASS: protected canonical/graph/recognition/editorial inputs and engines match Phase 7; lexical additions are source-concordance tested in knowledge_data.py and learner-experience.cjs; practice curation schema/mutations, pinned FSRS archive/SRI/license/browser bytes, audited kana choices.')

@@ -1,5 +1,7 @@
 # Quality track — Phase 7.1 trước Phase 10
 
+**Hiện tại sau Phase 10.1:** thêm 42 dòng nghĩa Việt ở đúng sense JMdict và 13 form có mapping biên soạn; snapshot nối thêm đúng ba entry 授業・授ける・授かる từ full pin cũ. Có **567/6.892 sense Việt**, còn **6.325 sense chưa Việt**, **4.909 form unresolved**; 46 form manual và 1.399 candidate được giữ riêng. [Ledger source/version/locator/inputs/issues](../data/learner-experience-review.json). 今日・大人・明日 giữ kana nguyên từ. Chức danh 教授・助教授 cần đối chiếu hệ thống/thời kỳ, không tự đồng nhất với chức danh Việt. Independent review và real handwriting vẫn chưa thực hiện. Các mốc dưới đây là lịch sử.
+
 **Cập nhật sau Phase 7.1:** đã thêm toàn bộ 298 N2 + 1.265 N1 thiếu nghĩa Việt học trước, linked targets đạt N5 84/84 và N4 169/169, thêm 192 dòng nghĩa từ và 14 mapping đơn Kanji. Còn **6.362/6.887 sense chưa Việt**, **4.918 form unresolved**. Nội dung đã biên soạn vẫn **editorial self-review / independent pending**, không đóng phần thẩm định chuyên gia. [Issues thuật ngữ và ngữ cảnh](../data/knowledge-completion-review.json), [báo cáo](PHASE_7_1_COMPLETION.md). Bảng bên dưới là baseline lịch sử trước đợt bổ sung, không phải coverage hiện tại.
 
 Phase 8 không dùng số lượng thẻ để thay cho chất lượng nội dung. Những khoảng trống của Phase 7 vẫn được giữ trong coverage và hàng chờ duyệt.

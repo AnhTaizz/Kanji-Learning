@@ -1,0 +1,43 @@
+{
+  "baseline": "18cc81f9dc5782a348450774994221362f53ada7",
+  "artifactSha256": "c6188eaaa08a4cbd46068af222339350651b292ab8695b845f4753b3be84a4a3",
+  "inspectedSheets": [
+    "review-contact-1366.jpg",
+    "review-contact-1440.jpg",
+    "review-contact-1920.jpg",
+    "review-contact-mobile.jpg"
+  ],
+  "inspectedFullSize": [
+    "1366-graph.png",
+    "word-zoo.png",
+    "word-missing-vietnamese.png",
+    "mobile-reading.png",
+    "mobile-graph-fit.png"
+  ],
+  "findings": [
+    {
+      "area": "Library On/Kun & Overview Words (1366/1440/1920/mobile)",
+      "status": "PASS",
+      "note": "On and Kun readings render in two distinct, large readable boxes (20-24px kana) directly above useful overview vocabulary (e.g. 英語, 言語, 語る for 語) with collapsed metadata below."
+    },
+    {
+      "area": "Word Learning & Han Viet Bridge (動物園 & 化石)",
+      "status": "PASS",
+      "note": "動物園 displays どうぶつえん, Vietnamese sense Vườn thú, Han Viet Động vật viên, and three reviewed Kanji cards (動-Động-ドウ, 物-Vật-ブツ, 園-Viên-エン). 化石 displays whole-word kana かせき with explicit 'Chưa có nghĩa Việt' and 'chưa tách theo từng chữ'."
+    },
+    {
+      "area": "Graph Usability (1366/1440/1920/mobile)",
+      "status": "PASS",
+      "note": "Sidebar auto-collapses, graph occupies the majority of workspace width with readable default 192x128 nodes, separate Căn về chữ and Xem toàn bộ controls, and stroke-colored component legend. On mobile Fit All shows the full depth-4 tree with smaller text as expected and remains zoomable."
+    },
+    {
+      "area": "Refined Workspaces (Explorer, Handwriting, Compare, Focus, Practice, Reading)",
+      "status": "PASS",
+      "note": "Sidebar auto-collapses outside Library; Focus is uncluttered; Compare highlights the four distinguishing strokes on 未/末 with large glyphs; Handwriting Top 10 cards are compact without debug metrics; Mobile navigation wraps cleanly into three reachable rows with no page horizontal overflow."
+    }
+  ],
+  "limitations": [
+    "Visual review covers offline Playwright Chrome renders at 1366x768, 1440x900, 1920x1080 and 390x844.",
+    "Physical touch/stylus, Firefox/WebKit, screen reader and independent linguistic review NOT RUN."
+  ]
+}
