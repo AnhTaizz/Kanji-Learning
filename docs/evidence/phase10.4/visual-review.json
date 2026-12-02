@@ -1,8 +1,8 @@
 {
   "status": "PASS: agent visual self-inspection of all 60 current captures",
   "reviewedOn": "2026-12-02",
-  "htmlSha256": "3b2a9a05964a0352dd4e2427d7f393f493c65204a7b07cd1489ddddda7ee180d",
-  "method": "Viewed all six labeled contact sheets; inspected individual full-resolution Word, Focus, DNA and Practice views during iteration. Screenshot generation and this visual inspection are separate steps.",
+  "htmlSha256": "557c45dc8d1a2aaa9db007d39d71b7e1c2085def9dc430f4845d4b2d1abdbd92",
+  "method": "SHA-256 compared every current capture with the prior complete visual review. Reused inspection for byte-identical PNGs; individually viewed every changed current image at full resolution.",
   "viewports": [
     [
       1366,
@@ -76,7 +76,7 @@
     },
     {
       "file": "1366-dark-library.png",
-      "sha256": "87b7b392fdbb8b3e2bd7a6f53a67cf80442240ef156973b043aedadcd5a5d9b2"
+      "sha256": "69333c4f118ea8e2f7a268e45982c248f09f5e8590175e1e6477f0b0dba8f9b9"
     },
     {
       "file": "1366-dark-word.png",
@@ -116,7 +116,7 @@
     },
     {
       "file": "1920-light-library.png",
-      "sha256": "c1232291d582420fcb1c7cb8bac064124f3378b83db982c767a06c124aad8c43"
+      "sha256": "3cb9ce9c946b1d2bf6a2dd58c1aa6f2195f83b1c7aa7fa8986274ab64d1e1140"
     },
     {
       "file": "1920-light-word.png",
@@ -156,7 +156,7 @@
     },
     {
       "file": "1920-dark-library.png",
-      "sha256": "b2d0b01e2c34c545f945cd4e3e46f1e788652ac5f38a43ce8c5fec8fd329e465"
+      "sha256": "c000cb911b25f1f659b6257adee30f931b7d17a056c89bb36b428c4fed7e884d"
     },
     {
       "file": "1920-dark-word.png",
@@ -212,7 +212,7 @@
     },
     {
       "file": "390-light-explorer.png",
-      "sha256": "08db21b70a6b13c91b9be674312e3c13a1ab7e47202b961fe4ea1a121d0efffc"
+      "sha256": "b7a2cfd2159e4abb9d95141f06b09798ee03599888f85b8995194938254ef71a"
     },
     {
       "file": "390-light-handwriting.png",
@@ -252,7 +252,7 @@
     },
     {
       "file": "390-dark-explorer.png",
-      "sha256": "03c4be1eeb2a63d60d5d1f2c9fc4c8003f3664152e880b8faccf475ed9035a89"
+      "sha256": "885d8611fb8c44627849bef5a3bde0911c1e9d3f2ffd4f18f38fb507c1c1dc6e"
     },
     {
       "file": "390-dark-handwriting.png",
@@ -282,5 +282,16 @@
     "contact-1920-dark.png",
     "contact-390-light.png",
     "contact-390-dark.png"
-  ]
+  ],
+  "previousReviewReuse": {
+    "priorHtmlSha256": "3b2a9a05964a0352dd4e2427d7f393f493c65204a7b07cd1489ddddda7ee180d",
+    "identicalReviewedImages": 55,
+    "individuallyInspectedCurrentImages": [
+      "1366-dark-library.png",
+      "1920-light-library.png",
+      "1920-dark-library.png",
+      "390-light-explorer.png",
+      "390-dark-explorer.png"
+    ]
+  }
 }
