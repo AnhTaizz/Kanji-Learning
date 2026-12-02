@@ -1,11 +1,12 @@
 {
-  "status": "PASS: all eight original supplemental PNGs viewed individually",
+  "status": "PASS: supplemental captures inspected",
   "reviewedOn": "2026-12-02",
-  "htmlSha256": "2480a879fcc92c2b7d8bb71bec9cdb9ed4a18bd3ad3178656013649fc980759f",
+  "htmlSha256": "10663343e2607a602c83e822a0b320fadd87eba3930d0f04229ac06fcfc0b25f",
+  "method": "All eight images were inspected at the previous checkpoint. Re-inspected both newly translated Word views at full resolution; unchanged Related/Word views retain their previous inspected image bytes.",
   "observationsVi": [
     "Related hiển thị nhãn chung 言 hoặc 式; các node giữ cỡ chữ lớn, vùng cây được cuộn riêng trên mobile.",
     "Bốn Word views giữ âm theo ngữ cảnh và kana nguyên từ; không tự tách kana khi chưa có alignment.",
-    "処理 và 容易 còn thiếu nghĩa Việt ở checkpoint này; nhãn thiếu dữ liệu hiển thị rõ, không thay bằng tiếng Anh hay ghép nghĩa Kanji."
+    "処理 và 容易 có nghĩa Việt dễ đọc trong Word workspace."
   ],
   "independentHumanReview": false,
   "files": [
@@ -39,11 +40,11 @@
     },
     {
       "file": "hanviet-処理-1366-light.png",
-      "sha256": "5895f2a15224420c5b177b90e5821a17087e5a77581f56c17acc55091f093799"
+      "sha256": "622b664bf3f34aee550f663bd9a63bb55aa14a9fe6ddb71a03583d029235320d"
     },
     {
       "file": "hanviet-容易-1366-light.png",
-      "sha256": "fcc85b468ae1c321e8e3ca2639158b2381a7eae75d6b681d97a08e4c2cab54b4"
+      "sha256": "7dfd01d78d6939b17d634862bec850d586bb9ad16ffab9dd931ab55f449224ab"
     },
     {
       "file": "hanviet-貿易-390-dark.png",

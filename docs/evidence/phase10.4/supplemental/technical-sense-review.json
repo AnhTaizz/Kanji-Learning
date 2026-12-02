@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "senseId": "jmdict-1282940:sense:2@b73d8e46647f",
+  "spelling": "降伏 / 降服",
+  "reading": "こうふく",
+  "sourceGloss": "yield",
+  "field": "engineering",
+  "meaningVi": "Sự chảy dẻo, bắt đầu biến dạng dẻo của vật liệu (kỹ thuật)",
+  "reference": {
+    "organization": "日本機械学会 — JSME Mechanical Engineering Dictionary",
+    "entry": "引張試験",
+    "url": "https://www.jsme.or.jp/jsme-medwiki/doku.php?id=07%3A1010809",
+    "version": "undated entry; consulted 2026-12-02",
+    "use": "Terminology cross-check only; dictionary prose not redistributed"
+  },
+  "noteVi": "Đối chiếu riêng nghĩa chuyên ngành của yield; giữ tách biệt với sense đầu hàng. Bản dịch biên soạn theo input JMdict đã ghim và nhãn engineering, không ghép nghĩa từng Kanji.",
+  "reviewStatus": "separate-llm-self-review-human-review-pending",
+  "independentHumanReview": false
+}

@@ -1,7 +1,7 @@
 {
   "status": "PASS: agent visual self-inspection of all 60 current captures",
   "reviewedOn": "2026-12-02",
-  "htmlSha256": "2480a879fcc92c2b7d8bb71bec9cdb9ed4a18bd3ad3178656013649fc980759f",
+  "htmlSha256": "10663343e2607a602c83e822a0b320fadd87eba3930d0f04229ac06fcfc0b25f",
   "method": "SHA-256 compared every current capture with the prior complete visual review. Reused inspection for byte-identical PNGs; individually viewed every changed current image at full resolution.",
   "viewports": [
     [
@@ -76,7 +76,7 @@
     },
     {
       "file": "1366-dark-library.png",
-      "sha256": "45c0c43aba4658b40fc46de11303088089c9137255e644612de303f2ec274bf9"
+      "sha256": "b636463794d8f826640b5b4ffd99db2d8d4e3aefe2a21285b83c57e42bfe79c9"
     },
     {
       "file": "1366-dark-word.png",
@@ -116,11 +116,11 @@
     },
     {
       "file": "1920-light-library.png",
-      "sha256": "dfcff1d9ac37206e058ccdf73735c0f893e6d65d7cc899338fb5694eea33da9f"
+      "sha256": "90943507c9b45f18bc425205555999dcae4ffc781d4451e9972a453753fdc688"
     },
     {
       "file": "1920-light-word.png",
-      "sha256": "773563147f355789f1a7fc73ca8c8f68922d8bd3705683f015e848c9112184e7"
+      "sha256": "62bff6d57e8821360d2ac9fe2db0bdbf53a9d6d133d185b9b26c835b33091ca5"
     },
     {
       "file": "1920-light-graph.png",
@@ -156,11 +156,11 @@
     },
     {
       "file": "1920-dark-library.png",
-      "sha256": "85848bfe177b22c59d57a06dee06382354f1209c5d8218ca83e5676935a451b5"
+      "sha256": "9b2f93fc9bdd28d22f3225514a16000e94fe4fcb0bcdc5a24538b3af333a0281"
     },
     {
       "file": "1920-dark-word.png",
-      "sha256": "e0e123405b899a039bbf0725dd64ef1168e07969aba22e3bec48957494c6394b"
+      "sha256": "9b31dcd1ac70fb4248c7facee5c9885a8009d041881025968d9a83d50a847173"
     },
     {
       "file": "1920-dark-graph.png",
@@ -212,7 +212,7 @@
     },
     {
       "file": "390-light-explorer.png",
-      "sha256": "9ae79d2d7349bbf03fc83a423ad5cda1b500af50b9a1fa08fad95954c522a5cc"
+      "sha256": "7ee050606f3107c2f410f6d9f3b135394d587431b933b91c2a76542d627ae161"
     },
     {
       "file": "390-light-handwriting.png",
@@ -252,7 +252,7 @@
     },
     {
       "file": "390-dark-explorer.png",
-      "sha256": "09af3151ab5ed8a91b3b9d641b2fc15ba92f0d38d42297b2baea31347325c64a"
+      "sha256": "a63f3416330e770508195b56e59ca79c8696aad899428bf49073281d3f95eb1e"
     },
     {
       "file": "390-dark-handwriting.png",
@@ -284,12 +284,14 @@
     "contact-390-dark.png"
   ],
   "previousReviewReuse": {
-    "priorHtmlSha256": "557c45dc8d1a2aaa9db007d39d71b7e1c2085def9dc430f4845d4b2d1abdbd92",
-    "identicalReviewedImages": 55,
+    "priorHtmlSha256": "2480a879fcc92c2b7d8bb71bec9cdb9ed4a18bd3ad3178656013649fc980759f",
+    "identicalReviewedImages": 53,
     "individuallyInspectedCurrentImages": [
       "1366-dark-library.png",
       "1920-light-library.png",
+      "1920-light-word.png",
       "1920-dark-library.png",
+      "1920-dark-word.png",
       "390-light-explorer.png",
       "390-dark-explorer.png"
     ]
