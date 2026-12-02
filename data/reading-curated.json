@@ -771,6 +771,322 @@
         }
       ],
       "noteVi": "Đối chiếu cách đọc của một Kanji và okurigana nguyên văn với KANJIDIC2/JMdict; tự rà soát, chưa thẩm định độc lập."
+    },
+    {
+      "spelling": "動物園",
+      "reading": "どうぶつえん",
+      "assignments": [
+        {
+          "kanjiId": "kanji-52D5",
+          "characterIndex": 0,
+          "dictionaryReading": "ドウ",
+          "surfaceReading": "どう",
+          "kind": "exact-dictionary-reading",
+          "method": "editorial-whole-word-and-dictionary-concordance-phase10.1",
+          "reviewStatus": "editorial-self-review-independent-pending"
+        },
+        {
+          "kanjiId": "kanji-7269",
+          "characterIndex": 1,
+          "dictionaryReading": "ブツ",
+          "surfaceReading": "ぶつ",
+          "kind": "exact-dictionary-reading",
+          "method": "editorial-whole-word-and-dictionary-concordance-phase10.1",
+          "reviewStatus": "editorial-self-review-independent-pending"
+        },
+        {
+          "kanjiId": "kanji-5712",
+          "characterIndex": 2,
+          "dictionaryReading": "エン",
+          "surfaceReading": "えん",
+          "kind": "exact-dictionary-reading",
+          "method": "editorial-whole-word-and-dictionary-concordance-phase10.1",
+          "reviewStatus": "editorial-self-review-independent-pending"
+        }
+      ],
+      "noteVi": "Phase 10.1: đối chiếu mặt chữ/kana nguyên từ JMdict đã ghim và từng âm KANJIDIC2, giữ okurigana; phân bổ tự rà soát, chưa thẩm định độc lập. Xem data/learner-experience-review.json."
+    },
+    {
+      "spelling": "動物",
+      "reading": "どうぶつ",
+      "assignments": [
+        {
+          "kanjiId": "kanji-52D5",
+          "characterIndex": 0,
+          "dictionaryReading": "ドウ",
+          "surfaceReading": "どう",
+          "kind": "exact-dictionary-reading",
+          "method": "editorial-whole-word-and-dictionary-concordance-phase10.1",
+          "reviewStatus": "editorial-self-review-independent-pending"
+        },
+        {
+          "kanjiId": "kanji-7269",
+          "characterIndex": 1,
+          "dictionaryReading": "ブツ",
+          "surfaceReading": "ぶつ",
+          "kind": "exact-dictionary-reading",
+          "method": "editorial-whole-word-and-dictionary-concordance-phase10.1",
+          "reviewStatus": "editorial-self-review-independent-pending"
+        }
+      ],
+      "noteVi": "Phase 10.1: đối chiếu mặt chữ/kana nguyên từ JMdict đã ghim và từng âm KANJIDIC2, giữ okurigana; phân bổ tự rà soát, chưa thẩm định độc lập. Xem data/learner-experience-review.json."
+    },
+    {
+      "spelling": "運動",
+      "reading": "うんどう",
+      "assignments": [
+        {
+          "kanjiId": "kanji-904B",
+          "characterIndex": 0,
+          "dictionaryReading": "ウン",
+          "surfaceReading": "うん",
+          "kind": "exact-dictionary-reading",
+          "method": "editorial-whole-word-and-dictionary-concordance-phase10.1",
+          "reviewStatus": "editorial-self-review-independent-pending"
+        },
+        {
+          "kanjiId": "kanji-52D5",
+          "characterIndex": 1,
+          "dictionaryReading": "ドウ",
+          "surfaceReading": "どう",
+          "kind": "exact-dictionary-reading",
+          "method": "editorial-whole-word-and-dictionary-concordance-phase10.1",
+          "reviewStatus": "editorial-self-review-independent-pending"
+        }
+      ],
+      "noteVi": "Phase 10.1: đối chiếu mặt chữ/kana nguyên từ JMdict đã ghim và từng âm KANJIDIC2, giữ okurigana; phân bổ tự rà soát, chưa thẩm định độc lập. Xem data/learner-experience-review.json."
+    },
+    {
+      "spelling": "植物",
+      "reading": "しょくぶつ",
+      "assignments": [
+        {
+          "kanjiId": "kanji-690D",
+          "characterIndex": 0,
+          "dictionaryReading": "ショク",
+          "surfaceReading": "しょく",
+          "kind": "exact-dictionary-reading",
+          "method": "editorial-whole-word-and-dictionary-concordance-phase10.1",
+          "reviewStatus": "editorial-self-review-independent-pending"
+        },
+        {
+          "kanjiId": "kanji-7269",
+          "characterIndex": 1,
+          "dictionaryReading": "ブツ",
+          "surfaceReading": "ぶつ",
+          "kind": "exact-dictionary-reading",
+          "method": "editorial-whole-word-and-dictionary-concordance-phase10.1",
+          "reviewStatus": "editorial-self-review-independent-pending"
+        }
+      ],
+      "noteVi": "Phase 10.1: đối chiếu mặt chữ/kana nguyên từ JMdict đã ghim và từng âm KANJIDIC2, giữ okurigana; phân bổ tự rà soát, chưa thẩm định độc lập. Xem data/learner-experience-review.json."
+    },
+    {
+      "spelling": "公園",
+      "reading": "こうえん",
+      "assignments": [
+        {
+          "kanjiId": "kanji-516C",
+          "characterIndex": 0,
+          "dictionaryReading": "コウ",
+          "surfaceReading": "こう",
+          "kind": "exact-dictionary-reading",
+          "method": "editorial-whole-word-and-dictionary-concordance-phase10.1",
+          "reviewStatus": "editorial-self-review-independent-pending"
+        },
+        {
+          "kanjiId": "kanji-5712",
+          "characterIndex": 1,
+          "dictionaryReading": "エン",
+          "surfaceReading": "えん",
+          "kind": "exact-dictionary-reading",
+          "method": "editorial-whole-word-and-dictionary-concordance-phase10.1",
+          "reviewStatus": "editorial-self-review-independent-pending"
+        }
+      ],
+      "noteVi": "Phase 10.1: đối chiếu mặt chữ/kana nguyên từ JMdict đã ghim và từng âm KANJIDIC2, giữ okurigana; phân bổ tự rà soát, chưa thẩm định độc lập. Xem data/learner-experience-review.json."
+    },
+    {
+      "spelling": "教授",
+      "reading": "きょうじゅ",
+      "assignments": [
+        {
+          "kanjiId": "kanji-6559",
+          "characterIndex": 0,
+          "dictionaryReading": "キョウ",
+          "surfaceReading": "きょう",
+          "kind": "exact-dictionary-reading",
+          "method": "editorial-whole-word-and-dictionary-concordance-phase10.1",
+          "reviewStatus": "editorial-self-review-independent-pending"
+        },
+        {
+          "kanjiId": "kanji-6388",
+          "characterIndex": 1,
+          "dictionaryReading": "ジュ",
+          "surfaceReading": "じゅ",
+          "kind": "exact-dictionary-reading",
+          "method": "editorial-whole-word-and-dictionary-concordance-phase10.1",
+          "reviewStatus": "editorial-self-review-independent-pending"
+        }
+      ],
+      "noteVi": "Phase 10.1: đối chiếu mặt chữ/kana nguyên từ JMdict đã ghim và từng âm KANJIDIC2, giữ okurigana; phân bổ tự rà soát, chưa thẩm định độc lập. Xem data/learner-experience-review.json."
+    },
+    {
+      "spelling": "助教授",
+      "reading": "じょきょうじゅ",
+      "assignments": [
+        {
+          "kanjiId": "kanji-52A9",
+          "characterIndex": 0,
+          "dictionaryReading": "ジョ",
+          "surfaceReading": "じょ",
+          "kind": "exact-dictionary-reading",
+          "method": "editorial-whole-word-and-dictionary-concordance-phase10.1",
+          "reviewStatus": "editorial-self-review-independent-pending"
+        },
+        {
+          "kanjiId": "kanji-6559",
+          "characterIndex": 1,
+          "dictionaryReading": "キョウ",
+          "surfaceReading": "きょう",
+          "kind": "exact-dictionary-reading",
+          "method": "editorial-whole-word-and-dictionary-concordance-phase10.1",
+          "reviewStatus": "editorial-self-review-independent-pending"
+        },
+        {
+          "kanjiId": "kanji-6388",
+          "characterIndex": 2,
+          "dictionaryReading": "ジュ",
+          "surfaceReading": "じゅ",
+          "kind": "exact-dictionary-reading",
+          "method": "editorial-whole-word-and-dictionary-concordance-phase10.1",
+          "reviewStatus": "editorial-self-review-independent-pending"
+        }
+      ],
+      "noteVi": "Phase 10.1: đối chiếu mặt chữ/kana nguyên từ JMdict đã ghim và từng âm KANJIDIC2, giữ okurigana; phân bổ tự rà soát, chưa thẩm định độc lập. Xem data/learner-experience-review.json."
+    },
+    {
+      "spelling": "言語",
+      "reading": "げんご",
+      "assignments": [
+        {
+          "kanjiId": "kanji-8A00",
+          "characterIndex": 0,
+          "dictionaryReading": "ゲン",
+          "surfaceReading": "げん",
+          "kind": "exact-dictionary-reading",
+          "method": "editorial-whole-word-and-dictionary-concordance-phase10.1",
+          "reviewStatus": "editorial-self-review-independent-pending"
+        },
+        {
+          "kanjiId": "kanji-8A9E",
+          "characterIndex": 1,
+          "dictionaryReading": "ゴ",
+          "surfaceReading": "ご",
+          "kind": "exact-dictionary-reading",
+          "method": "editorial-whole-word-and-dictionary-concordance-phase10.1",
+          "reviewStatus": "editorial-self-review-independent-pending"
+        }
+      ],
+      "noteVi": "Phase 10.1: đối chiếu mặt chữ/kana nguyên từ JMdict đã ghim và từng âm KANJIDIC2, giữ okurigana; phân bổ tự rà soát, chưa thẩm định độc lập. Xem data/learner-experience-review.json."
+    },
+    {
+      "spelling": "英語",
+      "reading": "えいご",
+      "assignments": [
+        {
+          "kanjiId": "kanji-82F1",
+          "characterIndex": 0,
+          "dictionaryReading": "エイ",
+          "surfaceReading": "えい",
+          "kind": "exact-dictionary-reading",
+          "method": "editorial-whole-word-and-dictionary-concordance-phase10.1",
+          "reviewStatus": "editorial-self-review-independent-pending"
+        },
+        {
+          "kanjiId": "kanji-8A9E",
+          "characterIndex": 1,
+          "dictionaryReading": "ゴ",
+          "surfaceReading": "ご",
+          "kind": "exact-dictionary-reading",
+          "method": "editorial-whole-word-and-dictionary-concordance-phase10.1",
+          "reviewStatus": "editorial-self-review-independent-pending"
+        }
+      ],
+      "noteVi": "Phase 10.1: đối chiếu mặt chữ/kana nguyên từ JMdict đã ghim và từng âm KANJIDIC2, giữ okurigana; phân bổ tự rà soát, chưa thẩm định độc lập. Xem data/learner-experience-review.json."
+    },
+    {
+      "spelling": "語る",
+      "reading": "かたる",
+      "assignments": [
+        {
+          "kanjiId": "kanji-8A9E",
+          "characterIndex": 0,
+          "dictionaryReading": "かた.る",
+          "surfaceReading": "かた",
+          "kind": "exact-dictionary-reading",
+          "method": "editorial-whole-word-and-dictionary-concordance-phase10.1",
+          "reviewStatus": "editorial-self-review-independent-pending"
+        }
+      ],
+      "noteVi": "Phase 10.1: đối chiếu mặt chữ/kana nguyên từ JMdict đã ghim và từng âm KANJIDIC2, giữ okurigana; phân bổ tự rà soát, chưa thẩm định độc lập. Xem data/learner-experience-review.json."
+    },
+    {
+      "spelling": "授業",
+      "reading": "じゅぎょう",
+      "assignments": [
+        {
+          "kanjiId": "kanji-6388",
+          "characterIndex": 0,
+          "dictionaryReading": "ジュ",
+          "surfaceReading": "じゅ",
+          "kind": "exact-dictionary-reading",
+          "method": "editorial-whole-word-and-dictionary-concordance-phase10.1",
+          "reviewStatus": "editorial-self-review-independent-pending"
+        },
+        {
+          "kanjiId": "kanji-696D",
+          "characterIndex": 1,
+          "dictionaryReading": "ギョウ",
+          "surfaceReading": "ぎょう",
+          "kind": "exact-dictionary-reading",
+          "method": "editorial-whole-word-and-dictionary-concordance-phase10.1",
+          "reviewStatus": "editorial-self-review-independent-pending"
+        }
+      ],
+      "noteVi": "Phase 10.1: đối chiếu mặt chữ/kana nguyên từ JMdict đã ghim và từng âm KANJIDIC2, giữ okurigana; phân bổ tự rà soát, chưa thẩm định độc lập. Xem data/learner-experience-review.json."
+    },
+    {
+      "spelling": "授ける",
+      "reading": "さずける",
+      "assignments": [
+        {
+          "kanjiId": "kanji-6388",
+          "characterIndex": 0,
+          "dictionaryReading": "さず.ける",
+          "surfaceReading": "さず",
+          "kind": "exact-dictionary-reading",
+          "method": "editorial-whole-word-and-dictionary-concordance-phase10.1",
+          "reviewStatus": "editorial-self-review-independent-pending"
+        }
+      ],
+      "noteVi": "Phase 10.1: đối chiếu mặt chữ/kana nguyên từ JMdict đã ghim và từng âm KANJIDIC2, giữ okurigana; phân bổ tự rà soát, chưa thẩm định độc lập. Xem data/learner-experience-review.json."
+    },
+    {
+      "spelling": "授かる",
+      "reading": "さずかる",
+      "assignments": [
+        {
+          "kanjiId": "kanji-6388",
+          "characterIndex": 0,
+          "dictionaryReading": "さず.かる",
+          "surfaceReading": "さず",
+          "kind": "exact-dictionary-reading",
+          "method": "editorial-whole-word-and-dictionary-concordance-phase10.1",
+          "reviewStatus": "editorial-self-review-independent-pending"
+        }
+      ],
+      "noteVi": "Phase 10.1: đối chiếu mặt chữ/kana nguyên từ JMdict đã ghim và từng âm KANJIDIC2, giữ okurigana; phân bổ tự rà soát, chưa thẩm định độc lập. Xem data/learner-experience-review.json."
     }
   ]
 }
