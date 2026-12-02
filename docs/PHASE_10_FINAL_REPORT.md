@@ -1,6 +1,6 @@
 # Bàn giao Phase 7.1 và Phase 10
 
-PR dữ liệu: [#10](https://github.com/AnhTaizz/Kanji-Learning/pull/10), từ Phase 9 `2d7d7c9e902f2f3950be2b8ec603d49bd2324472`. Phase 10 tách từ head Phase 7.1 `03a7616`, trên `feat/phase-10-final-polish`. PR Phase 10: **cập nhật sau push**. PR #1–#9 mở/chưa merge khi audit; không sửa main, merge hoặc deploy Vercel.
+PR dữ liệu: [#10](https://github.com/AnhTaizz/Kanji-Learning/pull/10), từ Phase 9 `2d7d7c9e902f2f3950be2b8ec603d49bd2324472`. Phase 10 tách từ head Phase 7.1 `03a7616`, trên `feat/phase-10-final-polish`. PR Phase 10: [#11](https://github.com/AnhTaizz/Kanji-Learning/pull/11), stacked vào Phase 7.1 và chưa merge. PR #1–#9 mở/chưa merge khi audit; không sửa main, merge hoặc deploy Vercel.
 
 ## Dữ liệu và chất lượng
 
@@ -14,7 +14,7 @@ PR dữ liệu: [#10](https://github.com/AnhTaizz/Kanji-Learning/pull/10), từ 
 
 Thêm 1.563 nghĩa trong 16 batch; source/version/locators, previous values, manifest/checksum và issues được giữ. Không lấy HSK làm nghĩa Nhật. Thêm 192 dòng nghĩa từ: **525/6.887 sense** có Việt, còn **6.362**; không tuyên bố đã hoàn tất mọi từ thông dụng hoặc mọi nghĩa. Tổng **243 câu**, thêm 67 câu nguyên tác dự án/AI, exact legal form/sense/codepoint span; kana toàn câu vẫn null. Thêm **14** mapping đơn Kanji có đối chiếu okurigana, không chia jukujikun. Vẫn **4.918 unresolved**.
 
-Pool sinh bài **19.350 → 23.239**, chỉ là readiness. Card nội dung không đổi giữ exact key/signature; thay đáp án/evidence được versioned, lịch cũ retired và giữ riêng. Không tạo review hoặc chuyển FSRS sang nghĩa khác. Canonical graph/physical occurrence/paths/recognition, old translations và source forms/restrictions được bảo toàn. [Chi tiết Phase 7.1](PHASE_7_1_COMPLETION.md), [coverage và missing lists](../data/knowledge-coverage.json), [preservation và compatibility](evidence/final/completion-data-results.json).
+Pool sinh bài **19.350 → 23.239**, chỉ là readiness. **18.783 thẻ cũ giữ exact key/signature; 567 thẻ đổi gợi ý dùng version mới.** Thẻ nét/viết theo mẫu/Builder nhìn chữ giữ lịch Phase 9 khi chỉ bổ sung nghĩa không dùng trong câu hỏi. Builder từ gợi ý thay cue vẫn version mới; thay đáp án/evidence được versioned, lịch cũ retired và giữ riêng. Không tạo review hoặc chuyển FSRS sang nghĩa khác. Canonical graph/physical occurrence/paths/recognition, old translations và source forms/restrictions được bảo toàn. [Chi tiết Phase 7.1](PHASE_7_1_COMPLETION.md), [coverage và missing lists](../data/knowledge-coverage.json), [preservation và compatibility](evidence/final/completion-data-results.json).
 
 **Data validation, source concordance và editorial self-review đã thực hiện; independent linguistic review NOT RUN.** Nghĩa mới chọn để học trước, không chứng nhận mọi nghĩa/thuật ngữ/chức danh/từ cổ. [Issues còn mở](../data/knowledge-completion-review.json), [backlog cập nhật](KNOWLEDGE_QUALITY_BACKLOG.md). Real handwriting có **0 mẫu thật được thẩm định**, nhận diện giữ nhãn thử nghiệm. [Protocol ngắn](HANDWRITING_REAL_CHECK.md).
 
@@ -30,7 +30,7 @@ Giữ independent scroll, Focus, dark/light, mobile, keyboard/IME và graph occu
 
 ## Kiểm định kỹ thuật
 
-**PASS 252 browser checks** (230 kế thừa + 22 Chrome/Edge), **PASS 176 API checks** (165 kế thừa + 11 preservation/robustness), **PASS 9 data suites** và fresh deterministic rebuild bản cuối. **PASS syntax 81 JS/CJS và whitespace**. [Data](evidence/final/quality-gates-data.json), [API](evidence/final/quality-gates-api.json), [browser](evidence/final/quality-gates-browser.json), [fresh rebuild cuối](evidence/final/quality-gates-rebuild.json), [Chrome/Edge matrix](evidence/final/final-browser-results.json), [robustness](evidence/final/robustness-results.json), [artifact/codec proof](evidence/final/artifact-verification.json). Sau chỉnh layout cuối, classification/workspace/reading và matrix Chrome/Edge được chạy lại; final rebuild kiểm đúng artifact hiện tại.
+**PASS 252 browser checks** (230 kế thừa + 22 Chrome/Edge), **PASS 177 API checks** (165 kế thừa + 12 preservation/robustness), **PASS 9 data suites** và fresh deterministic rebuild bản cuối. **PASS syntax 81 JS/CJS và whitespace**. [Data](evidence/final/quality-gates-data.json), [API](evidence/final/quality-gates-api.json), [browser](evidence/final/quality-gates-browser.json), [fresh rebuild cuối](evidence/final/quality-gates-rebuild.json), [Chrome/Edge matrix](evidence/final/final-browser-results.json), [robustness](evidence/final/robustness-results.json), [artifact/codec proof](evidence/final/artifact-verification.json). Sau chỉnh layout cuối, classification/workspace/reading và matrix Chrome/Edge được chạy lại; final rebuild kiểm đúng artifact hiện tại.
 
 Chrome và Edge native fullscreen vào/thoát PASS; CDP viewport 200%, keyboard/focus/IME/reduced-motion, các kích thước yêu cầu và font Kanji qua visual inspection đều đạt trong phạm vi thử. [Edge native](evidence/final/edge-native/native-browser-results.json), [Chrome native](evidence/final/native-browser-results.json). **NOT RUN:** Firefox/WebKit (không có binary trong môi trường), native Ctrl+plus (đã thử nhưng automation không làm viewport đổi), physical touch/stylus thật, screen reader và nghiên cứu người dùng. Emulated touch/synthetic stroke replay tách riêng, không là handwriting thật.
 
@@ -40,31 +40,33 @@ An toàn: notes/mnemonics, pasted HTML, malformed/prototype-like keys, old/curre
 
 ## Artifact và hiệu năng
 
-HTML **20.810.361 → 21,491,527 byte (+3.27%)**. SHA-256 `1f3f23e85ab51db3003fedff87d94f4d806ec8dc8779cceb91ff89def9ab0387`. Một file mở trực tiếp offline; không bỏ evidence để giảm kích thước. Python build baseline MinGW 3.9.13; learner không cần Python/runtime/server. [Benchmark raw](evidence/final/performance-final.json), [coverage cuối](evidence/final/final-coverage.json), [readiness](evidence/final/practice-readiness.json).
+HTML **20.810.361 → 21,492,074 byte (+3.28%)**. SHA-256 `3ea1c18667a0f120b73a0cb6d1e99e38f74784d249682545fc6d9b34dd2035bb`. Một file mở trực tiếp offline; không bỏ evidence để giảm kích thước. Python build baseline MinGW 3.9.13; learner không cần Python/runtime/server. [Benchmark raw](evidence/final/performance-final.json), [coverage cuối](evidence/final/final-coverage.json), [readiness](evidence/final/practice-readiness.json).
 
 Chrome 158.0.8127.89, 1366×768, ba context offline mới/file; baseline đúng git head Phase 9. OS cache có thể warm, JS/DOM timings không gồm full paint, heap sau GC không phải RSS. Mẫu không chứng minh tăng/giảm tốc chung trên mọi máy.
 
 | Median | Phase 9 chạy lại | Bản cuối |
 |---|---:|---:|
-| Cold file → tile | 933.1 ms | 946.2 ms |
+| Cold file → tile | 1226.2 ms | 1168.0 ms |
 | Startup heap | 41.43 MiB | 42.61 MiB |
-| Sau practice và 1 review | 70.29 MiB | 76.20 MiB |
-| Mở practice lần đầu | 366.4 ms | 417.7 ms |
-| Search filter API, bình quân 3 query/mẫu | 9.6 ms | 10.0 ms |
-| Graph navigate, bình quân 2 chữ/mẫu | 21.1 ms | 24.7 ms |
-| Daily plan | 37.3 ms | 43.7 ms |
-| Map DOM render | 84.2 ms | 78.6 ms |
-| Rating/save/render, history ngắn | 18.7 ms | 19.7 ms |
+| Sau practice và 1 review | 70.28 MiB | 75.98 MiB |
+| Mở practice lần đầu | 335.6 ms | 435.0 ms |
+| Search filter API, bình quân 3 query/mẫu | 9.7 ms | 8.9 ms |
+| Graph navigate, bình quân 2 chữ/mẫu | 30.6 ms | 28.5 ms |
+| Daily plan | 42.8 ms | 43.6 ms |
+| Map DOM render | 77.4 ms | 100.3 ms |
+| Rating/save/render, history ngắn | 19.5 ms | 21.7 ms |
 
 Index practice/learner vẫn lazy ở startup. Dữ liệu giả seed 1909, 40 card nguồn, localStorage thật trong context bỏ đi:
 
 | Review giả | Dashboard refresh | Rating/save | Dashboard sau archive |
 |---:|---:|---:|---:|
-| 100 | 221.2 ms | 14.7 ms | 170.1 ms |
-| 1,000 | 306.1 ms | 168.9 ms | 182.1 ms |
-| 5,000 | 1397.3 ms | 1101.8 ms | 143.1 ms |
+| 100 | 248.3 ms | 17.7 ms | 197.9 ms |
+| 1,000 | 1448.8 ms | 270.3 ms | 593.2 ms |
+| 5,000 | 5314.5 ms | 3595.8 ms | 274.8 ms |
 
 Mốc 10.000 bị cap 3 MiB chặn trước ghi và giữ byte trước. Các mẫu nạp/xuất/restore kiểm equality toàn history; benchmark không dùng tiến độ thật hoặc ngoại suy capacity mọi người. 50.000-event audit/IndexedDB probe và giới hạn full restore vẫn [giữ từ Phase 9](PHASE_9_AUDIT.md); Phase 10 không tuyên bố đo lại hoặc lưu trữ vô hạn.
+
+History dài vẫn gây độ trễ đáng kể: mẫu 5.000 review mất khoảng 5,3 giây refresh và 3,6 giây rating/save trong lần đo này; archive giảm dashboard còn khoảng 275 ms. Cần archive và backup định kỳ; không coi history dài chưa compact là tức thời.
 
 Thử cache validation trên input JSON khớp chính xác không cho lợi ích nhất quán: mẫu 1.000 event chậm hơn, 5.000 chỉ cải thiện ít và các lần đo có cạnh tranh tài nguyên. **Không ship candidate**; baseline validator, FSRS và archive giữ nguyên. [Raw thử nghiệm bị loại](evidence/final/validation-cache-performance.json). Không xóa knowledge/evidence để làm file nhỏ hoặc che chi phí history dài.
 
@@ -79,6 +81,9 @@ Giữ Phase 9 archive/checkpoint: read-back/checksum/current-state verification 
 ## Commits và PR
 
 ```text
+1ec86b6 — test: retain existing tracing schedules across knowledge completion
+fbdb6d9 — fix: preserve review keys when added meanings do not change the task
+83da0dd — docs: deliver final coverage quality report learner guide and safe merge plan
 f15af0f — test: publish final offline artifact browser evidence and verified quality gates
 b95e039 — fix: omit empty classification sections in learner details
 d929d6e — fix: show readings once and keep only useful topic membership chips

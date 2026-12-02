@@ -3050,6 +3050,11 @@ if(typeof module!=='undefined'&&module.exports)module.exports=KanjiLearningEngin
    const hintKey=r=>JSON.stringify([norm(r.hanViet),(r.meaningNotes?.commonVi?.length?r.meaningNotes.commonVi:r.meaningVi).map(norm).sort()]),hintCounts=new Map();for(const r of records.values()){const key=hintKey(r);hintCounts.set(key,(hintCounts.get(key)||0)+1)}
    function add(type,targetId,kanjiIds,answers,context={},evidence=[]){
     answers=answers.filter(x=>typeof x==='string'&&x.trim());if(!type.startsWith('builder-'))answers=unique(answers);if(!answers.length)return;
+    // Phase 7.1 added meanings to previously untranslated records. These three
+    // tasks neither prompt nor answer with meaning: preserve their legacy context
+    // and exact key. Builder recall/free writing still version changed cues normally.
+    const row=records.get(targetId),notes=row?.meaningNotes;
+    if(['builder-copy','stroke-order','guided-trace'].includes(type)&&notes?.batchId?.startsWith('7.1-')&&Array.isArray(notes.previousTranslation?.meaningVi)&&!notes.previousTranslation.meaningVi.length)context={...context,meaning:[]};
     const choice=type==='kanji-meaning'?meaningChoices.get(context.character):type==='word-kana'?kanaChoices.get(context.spelling):null;if(choice)context={...context,choice};
     const id='practice:'+type+':'+targetId,signature=JSON.stringify([VERSION,type,targetId,answers,context,evidence]),contentVersion=fingerprint(signature);
     const card={id,type,targetId,kanjiIds:unique(kanjiIds),answers,context,evidence,contentVersion,signature,key:id+'@'+contentVersion,eligibility:'eligible',reviewStatus:'source-concordant-editorial-review-pending'};

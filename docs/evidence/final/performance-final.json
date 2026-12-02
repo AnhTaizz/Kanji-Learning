@@ -7,25 +7,25 @@
       "bytes": 20810361,
       "samples": [
         {
-          "coldMs": 1089.6333000000002,
-          "startupHeap": 43439752,
-          "afterHeap": 73695932,
+          "coldMs": 996.3447999999999,
+          "startupHeap": 43439932,
+          "afterHeap": 73697724,
           "initializedAtStartup": {
             "practice": false,
             "learner": false
           },
           "practice": {
-            "firstOpenMs": 368.09999990463257,
-            "searchMs": 9,
-            "graphNavigationMs": 32.40000003576279,
-            "catalogMs": 233,
-            "queueMs": 11.200000047683716,
-            "ratingSaveRenderMs": 16.399999976158142,
+            "firstOpenMs": 334.39999997615814,
+            "searchMs": 9.666666666666666,
+            "graphNavigationMs": 24.149999976158142,
+            "catalogMs": 190.59999990463257,
+            "queueMs": 6.699999928474426,
+            "ratingSaveRenderMs": 17.100000023841858,
             "learner": {
-              "indexMs": 8.399999976158142,
-              "planMs": 36.5,
-              "mapProjectionMs": 70,
-              "mapRenderMs": 73.29999995231628,
+              "indexMs": 9.199999928474426,
+              "planMs": 38.89999997615814,
+              "mapProjectionMs": 70.70000004768372,
+              "mapRenderMs": 77.39999997615814,
               "newKanji": 3,
               "newCards": 9
             }
@@ -34,25 +34,25 @@
           "http": []
         },
         {
-          "coldMs": 919.9957999999997,
+          "coldMs": 1226.1835,
           "startupHeap": 43439484,
-          "afterHeap": 73699672,
+          "afterHeap": 73697388,
           "initializedAtStartup": {
             "practice": false,
             "learner": false
           },
           "practice": {
-            "firstOpenMs": 342.39999997615814,
-            "searchMs": 10.166666666666666,
-            "graphNavigationMs": 21.149999976158142,
-            "catalogMs": 178.20000004768372,
-            "queueMs": 12.100000023841858,
-            "ratingSaveRenderMs": 18.699999928474426,
+            "firstOpenMs": 369.10000002384186,
+            "searchMs": 9.399999976158142,
+            "graphNavigationMs": 30.55000001192093,
+            "catalogMs": 224.19999992847443,
+            "queueMs": 8.399999976158142,
+            "ratingSaveRenderMs": 19.5,
             "learner": {
-              "indexMs": 10.600000023841858,
-              "planMs": 37.299999952316284,
-              "mapProjectionMs": 64.70000004768372,
-              "mapRenderMs": 84.20000004768372,
+              "indexMs": 9,
+              "planMs": 42.799999952316284,
+              "mapProjectionMs": 135.40000009536743,
+              "mapRenderMs": 90.09999990463257,
               "newKanji": 3,
               "newCards": 9
             }
@@ -61,25 +61,25 @@
           "http": []
         },
         {
-          "coldMs": 933.1328000000003,
-          "startupHeap": 43440560,
-          "afterHeap": 73704992,
+          "coldMs": 1291.9449999999997,
+          "startupHeap": 43440312,
+          "afterHeap": 73705784,
           "initializedAtStartup": {
             "practice": false,
             "learner": false
           },
           "practice": {
-            "firstOpenMs": 366.39999997615814,
-            "searchMs": 9.633333325386047,
-            "graphNavigationMs": 20.30000001192093,
-            "catalogMs": 222.39999997615814,
-            "queueMs": 18.600000023841858,
-            "ratingSaveRenderMs": 19.799999952316284,
+            "firstOpenMs": 335.60000002384186,
+            "searchMs": 9.833333333333334,
+            "graphNavigationMs": 70.25,
+            "catalogMs": 190.40000009536743,
+            "queueMs": 7.199999928474426,
+            "ratingSaveRenderMs": 19.90000009536743,
             "learner": {
-              "indexMs": 8.600000023841858,
-              "planMs": 46.89999997615814,
-              "mapProjectionMs": 69.20000004768372,
-              "mapRenderMs": 118.70000004768372,
+              "indexMs": 9,
+              "planMs": 48.800000071525574,
+              "mapProjectionMs": 68.69999992847443,
+              "mapRenderMs": 71.90000009536743,
               "newKanji": 3,
               "newCards": 9
             }
@@ -91,28 +91,28 @@
     },
     {
       "file": "Kanji_N5-N1_Workspace.html",
-      "bytes": 21491527,
+      "bytes": 21492074,
       "samples": [
         {
-          "coldMs": 1017.4290000000001,
-          "startupHeap": 44681188,
-          "afterHeap": 79896900,
+          "coldMs": 1167.9646999999986,
+          "startupHeap": 44681416,
+          "afterHeap": 79675008,
           "initializedAtStartup": {
             "practice": false,
             "learner": false
           },
           "practice": {
-            "firstOpenMs": 403,
-            "searchMs": 9.066666642824808,
-            "graphNavigationMs": 21.05000001192093,
-            "catalogMs": 250.19999992847443,
-            "queueMs": 10.200000047683716,
-            "ratingSaveRenderMs": 19.699999928474426,
+            "firstOpenMs": 435,
+            "searchMs": 8.366666634877523,
+            "graphNavigationMs": 28.5,
+            "catalogMs": 232.60000002384186,
+            "queueMs": 9.100000023841858,
+            "ratingSaveRenderMs": 28.399999976158142,
             "learner": {
-              "indexMs": 6.800000071525574,
-              "planMs": 43.700000047683716,
-              "mapProjectionMs": 78.5,
-              "mapRenderMs": 82.29999995231628,
+              "indexMs": 14.100000023841858,
+              "planMs": 43.60000002384186,
+              "mapProjectionMs": 76.69999992847443,
+              "mapRenderMs": 80.20000004768372,
               "newKanji": 3,
               "newCards": 9
             }
@@ -121,25 +121,25 @@
           "http": []
         },
         {
-          "coldMs": 946.2305000000015,
-          "startupHeap": 44681284,
-          "afterHeap": 79898068,
+          "coldMs": 997.4897999999994,
+          "startupHeap": 44681380,
+          "afterHeap": 79674404,
           "initializedAtStartup": {
             "practice": false,
             "learner": false
           },
           "practice": {
-            "firstOpenMs": 446.5,
-            "searchMs": 13.866666674613953,
-            "graphNavigationMs": 24.69999998807907,
-            "catalogMs": 265.39999997615814,
-            "queueMs": 9.700000047683716,
-            "ratingSaveRenderMs": 18.399999976158142,
+            "firstOpenMs": 401.2000000476837,
+            "searchMs": 8.866666674613953,
+            "graphNavigationMs": 27.899999976158142,
+            "catalogMs": 224.5,
+            "queueMs": 11.699999928474426,
+            "ratingSaveRenderMs": 21.700000047683716,
             "learner": {
-              "indexMs": 8.199999928474426,
-              "planMs": 42.89999997615814,
-              "mapProjectionMs": 80.79999995231628,
-              "mapRenderMs": 78.60000002384186,
+              "indexMs": 7.100000023841858,
+              "planMs": 46.59999990463257,
+              "mapProjectionMs": 90.80000007152557,
+              "mapRenderMs": 100.29999995231628,
               "newKanji": 3,
               "newCards": 9
             }
@@ -148,25 +148,25 @@
           "http": []
         },
         {
-          "coldMs": 932.5246000000006,
-          "startupHeap": 44681432,
-          "afterHeap": 79891392,
+          "coldMs": 1271.7741000000005,
+          "startupHeap": 44681380,
+          "afterHeap": 79713224,
           "initializedAtStartup": {
             "practice": false,
             "learner": false
           },
           "practice": {
-            "firstOpenMs": 417.7000000476837,
-            "searchMs": 10,
-            "graphNavigationMs": 38,
-            "catalogMs": 251.79999995231628,
-            "queueMs": 10.200000047683716,
-            "ratingSaveRenderMs": 20,
+            "firstOpenMs": 449.1999999284744,
+            "searchMs": 9.666666666666666,
+            "graphNavigationMs": 42.69999998807907,
+            "catalogMs": 251.80000007152557,
+            "queueMs": 8,
+            "ratingSaveRenderMs": 18.5,
             "learner": {
-              "indexMs": 7.5,
-              "planMs": 54.5,
-              "mapProjectionMs": 76,
-              "mapRenderMs": 78.39999997615814,
+              "indexMs": 14.099999904632568,
+              "planMs": 43.60000002384186,
+              "mapProjectionMs": 72.39999997615814,
+              "mapRenderMs": 101.70000004768372,
               "newKanji": 3,
               "newCards": 9
             }
@@ -180,33 +180,33 @@
   "growth": [
     {
       "n": 100,
-      "importPersistMs": 15.099999904632568,
-      "dashboardRefreshMs": 221.20000004768372,
-      "ratingSaveMs": 14.700000047683716,
-      "afterRatingDashboardMs": 284.89999997615814,
-      "postArchiveDashboardMs": 170.10000002384186,
+      "importPersistMs": 55.39999997615814,
+      "dashboardRefreshMs": 248.29999995231628,
+      "ratingSaveMs": 17.700000047683716,
+      "afterRatingDashboardMs": 202.39999997615814,
+      "postArchiveDashboardMs": 197.89999997615814,
       "bytes": 60350,
       "compactBytes": 32830,
       "lossless": true
     },
     {
       "n": 1000,
-      "importPersistMs": 143,
-      "dashboardRefreshMs": 306.10000002384186,
-      "ratingSaveMs": 168.89999997615814,
-      "afterRatingDashboardMs": 345,
-      "postArchiveDashboardMs": 182.10000002384186,
+      "importPersistMs": 426.2000000476837,
+      "dashboardRefreshMs": 1448.7999999523163,
+      "ratingSaveMs": 270.3000000715256,
+      "afterRatingDashboardMs": 1677.7999999523163,
+      "postArchiveDashboardMs": 593.2000000476837,
       "bytes": 391728,
       "compactBytes": 33209,
       "lossless": true
     },
     {
       "n": 5000,
-      "importPersistMs": 973.5,
-      "dashboardRefreshMs": 1397.3000000715256,
-      "ratingSaveMs": 1101.7999999523163,
-      "afterRatingDashboardMs": 1495.3000000715256,
-      "postArchiveDashboardMs": 143.10000002384186,
+      "importPersistMs": 1767.6000000238419,
+      "dashboardRefreshMs": 5314.5,
+      "ratingSaveMs": 3595.8000000715256,
+      "afterRatingDashboardMs": 3584.399999976158,
+      "postArchiveDashboardMs": 274.8000000715256,
       "bytes": 1862535,
       "compactBytes": 33272,
       "lossless": true
@@ -215,7 +215,7 @@
       "n": 10000,
       "blocked": true,
       "error": "Dữ liệu SRS vượt ngưỡng 3 MiB sau mã hóa không mất dữ liệu. Lịch sử được giữ; hãy xuất backup để quản lý, ứng dụng không tự xóa.",
-      "attemptMs": 574.8999999761581,
+      "attemptMs": 1487.2999999523163,
       "priorUnchanged": true
     }
   ],

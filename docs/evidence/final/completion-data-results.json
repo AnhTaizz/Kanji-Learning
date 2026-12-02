@@ -23,10 +23,14 @@
     {
       "name": "Unchanged card content keeps exact key/signature; changed answer/evidence retires schedule instead of transferring",
       "status": "PASS"
+    },
+    {
+      "name": "Adding meaning never retires unchanged tracing stroke-order or copy-Builder tasks",
+      "status": "PASS"
     }
   ],
   "compatibilityCounts": {
-    "unchanged": 15089,
-    "changed": 4261
+    "unchanged": 18783,
+    "changed": 567
   }
 }

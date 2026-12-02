@@ -2,8 +2,8 @@
   "status": "PASS",
   "artifact": {
     "path": "Kanji_N5-N1_Workspace.html",
-    "bytes": 21491527,
-    "sha256": "1f3f23e85ab51db3003fedff87d94f4d806ec8dc8779cceb91ff89def9ab0387"
+    "bytes": 21492074,
+    "sha256": "3ea1c18667a0f120b73a0cb6d1e99e38f74784d249682545fc6d9b34dd2035bb"
   },
   "baseline": "2d7d7c9e902f2f3950be2b8ec603d49bd2324472",
   "knowledgeHead": "03a7616",
@@ -26,10 +26,11 @@
     }
   },
   "browserChecks": 252,
-  "apiChecks": 176,
+  "apiChecks": 177,
   "syntaxFiles": 81,
   "canonicalAndRecognitionDeepEqual": true,
   "phase10DataChanges": [],
+  "practiceCompatibility": "Non-meaning tracing/stroke-order/copy-Builder retain Phase 9 keys when Phase 7.1 only adds unused meaning context; cue-changing tasks version normally.",
   "protectedEnginesUnchanged": [
     "graph-engine.js",
     "classification.js",
@@ -39,7 +40,6 @@
     "lexical-engine.js",
     "personal-learning.js",
     "practice-store.js",
-    "practice-engine.js",
     "history-archive.js",
     "bundle-codec.js"
   ],
