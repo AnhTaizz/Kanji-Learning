@@ -1,0 +1,29 @@
+{
+  "results": [
+    {
+      "name": "Contextual Hán Việt selections are canonical, evidence-backed and propagated without changing physical identities",
+      "status": "PASS"
+    },
+    {
+      "name": "Authored batch checksums, IDs and generated coverage agree with actual Vietnamese senses",
+      "status": "PASS"
+    },
+    {
+      "name": "All shipped mnemonic variants have stable unique IDs; legacy review retains old prose and all 273 identities",
+      "status": "PASS"
+    },
+    {
+      "name": "Radical/component labels keep exact dictionary input, exclude fragments and match authored checkpoints",
+      "status": "PASS"
+    },
+    {
+      "name": "Authored topics use existing taxonomy, preserve earlier memberships and retain source-grounded editorial reasons",
+      "status": "PASS"
+    },
+    {
+      "name": "Corrected Hán Việt retires the affected schedule; unchanged tracing retains its exact key and stored history",
+      "status": "PASS"
+    }
+  ],
+  "reviewScope": "Structural and source preservation checks; no independent human linguistic review"
+}

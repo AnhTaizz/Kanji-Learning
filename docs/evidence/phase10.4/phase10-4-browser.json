@@ -1,0 +1,643 @@
+{
+  "results": [
+    {
+      "name": "会 → 会社 → 社会 → 社 → Back restores exact word, Kanji, tab and filters",
+      "status": "PASS"
+    },
+    {
+      "name": "New word resets scroll; Back restores old content scroll",
+      "status": "PASS"
+    },
+    {
+      "name": "Graph camera, depth, collapse and occurrence survive word navigation",
+      "status": "PASS"
+    },
+    {
+      "name": "Word → Kanji → Graph centers the chosen Kanji and Back has no extra graph entry",
+      "status": "PASS"
+    },
+    {
+      "name": "Zero-result groups hidden; full radical catalog has all 214 without duplicates",
+      "status": "PASS"
+    },
+    {
+      "name": "Legacy mnemonic index remains readable; choosing a variant stores stable ID and preserves unknown fields",
+      "status": "PASS"
+    },
+    {
+      "name": "Mobile DNA opens with its root visible and Back preserves both scroll axes",
+      "status": "PASS"
+    },
+    {
+      "name": "Multiple Kanji remain selectable in Focus",
+      "status": "PASS"
+    },
+    {
+      "name": "No network requests or page errors",
+      "status": "PASS"
+    }
+  ],
+  "shots": [
+    {
+      "file": "1366-light-library.png",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "theme": "light",
+      "mode": "library",
+      "bodyHorizontalOverflow": false
+    },
+    {
+      "file": "1366-light-word.png",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "theme": "light",
+      "mode": "word",
+      "bodyHorizontalOverflow": false
+    },
+    {
+      "file": "1366-light-graph.png",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "theme": "light",
+      "mode": "graph",
+      "bodyHorizontalOverflow": false
+    },
+    {
+      "file": "1366-light-dna.png",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "theme": "light",
+      "mode": "dna",
+      "bodyHorizontalOverflow": false
+    },
+    {
+      "file": "1366-light-explorer.png",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "theme": "light",
+      "mode": "explorer",
+      "bodyHorizontalOverflow": false
+    },
+    {
+      "file": "1366-light-handwriting.png",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "theme": "light",
+      "mode": "handwriting",
+      "bodyHorizontalOverflow": false
+    },
+    {
+      "file": "1366-light-compare.png",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "theme": "light",
+      "mode": "compare",
+      "bodyHorizontalOverflow": false
+    },
+    {
+      "file": "1366-light-focus.png",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "theme": "light",
+      "mode": "focus",
+      "bodyHorizontalOverflow": false
+    },
+    {
+      "file": "1366-light-reading.png",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "theme": "light",
+      "mode": "reading",
+      "bodyHorizontalOverflow": false
+    },
+    {
+      "file": "1366-light-practice.png",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "theme": "light",
+      "mode": "practice",
+      "bodyHorizontalOverflow": false
+    },
+    {
+      "file": "1366-dark-library.png",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "theme": "dark",
+      "mode": "library",
+      "bodyHorizontalOverflow": false
+    },
+    {
+      "file": "1366-dark-word.png",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "theme": "dark",
+      "mode": "word",
+      "bodyHorizontalOverflow": false
+    },
+    {
+      "file": "1366-dark-graph.png",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "theme": "dark",
+      "mode": "graph",
+      "bodyHorizontalOverflow": false
+    },
+    {
+      "file": "1366-dark-dna.png",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "theme": "dark",
+      "mode": "dna",
+      "bodyHorizontalOverflow": false
+    },
+    {
+      "file": "1366-dark-explorer.png",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "theme": "dark",
+      "mode": "explorer",
+      "bodyHorizontalOverflow": false
+    },
+    {
+      "file": "1366-dark-handwriting.png",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "theme": "dark",
+      "mode": "handwriting",
+      "bodyHorizontalOverflow": false
+    },
+    {
+      "file": "1366-dark-compare.png",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "theme": "dark",
+      "mode": "compare",
+      "bodyHorizontalOverflow": false
+    },
+    {
+      "file": "1366-dark-focus.png",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "theme": "dark",
+      "mode": "focus",
+      "bodyHorizontalOverflow": false
+    },
+    {
+      "file": "1366-dark-reading.png",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "theme": "dark",
+      "mode": "reading",
+      "bodyHorizontalOverflow": false
+    },
+    {
+      "file": "1366-dark-practice.png",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "theme": "dark",
+      "mode": "practice",
+      "bodyHorizontalOverflow": false
+    },
+    {
+      "file": "1920-light-library.png",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "theme": "light",
+      "mode": "library",
+      "bodyHorizontalOverflow": false
+    },
+    {
+      "file": "1920-light-word.png",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "theme": "light",
+      "mode": "word",
+      "bodyHorizontalOverflow": false
+    },
+    {
+      "file": "1920-light-graph.png",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "theme": "light",
+      "mode": "graph",
+      "bodyHorizontalOverflow": false
+    },
+    {
+      "file": "1920-light-dna.png",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "theme": "light",
+      "mode": "dna",
+      "bodyHorizontalOverflow": false
+    },
+    {
+      "file": "1920-light-explorer.png",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "theme": "light",
+      "mode": "explorer",
+      "bodyHorizontalOverflow": false
+    },
+    {
+      "file": "1920-light-handwriting.png",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "theme": "light",
+      "mode": "handwriting",
+      "bodyHorizontalOverflow": false
+    },
+    {
+      "file": "1920-light-compare.png",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "theme": "light",
+      "mode": "compare",
+      "bodyHorizontalOverflow": false
+    },
+    {
+      "file": "1920-light-focus.png",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "theme": "light",
+      "mode": "focus",
+      "bodyHorizontalOverflow": false
+    },
+    {
+      "file": "1920-light-reading.png",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "theme": "light",
+      "mode": "reading",
+      "bodyHorizontalOverflow": false
+    },
+    {
+      "file": "1920-light-practice.png",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "theme": "light",
+      "mode": "practice",
+      "bodyHorizontalOverflow": false
+    },
+    {
+      "file": "1920-dark-library.png",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "theme": "dark",
+      "mode": "library",
+      "bodyHorizontalOverflow": false
+    },
+    {
+      "file": "1920-dark-word.png",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "theme": "dark",
+      "mode": "word",
+      "bodyHorizontalOverflow": false
+    },
+    {
+      "file": "1920-dark-graph.png",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "theme": "dark",
+      "mode": "graph",
+      "bodyHorizontalOverflow": false
+    },
+    {
+      "file": "1920-dark-dna.png",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "theme": "dark",
+      "mode": "dna",
+      "bodyHorizontalOverflow": false
+    },
+    {
+      "file": "1920-dark-explorer.png",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "theme": "dark",
+      "mode": "explorer",
+      "bodyHorizontalOverflow": false
+    },
+    {
+      "file": "1920-dark-handwriting.png",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "theme": "dark",
+      "mode": "handwriting",
+      "bodyHorizontalOverflow": false
+    },
+    {
+      "file": "1920-dark-compare.png",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "theme": "dark",
+      "mode": "compare",
+      "bodyHorizontalOverflow": false
+    },
+    {
+      "file": "1920-dark-focus.png",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "theme": "dark",
+      "mode": "focus",
+      "bodyHorizontalOverflow": false
+    },
+    {
+      "file": "1920-dark-reading.png",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "theme": "dark",
+      "mode": "reading",
+      "bodyHorizontalOverflow": false
+    },
+    {
+      "file": "1920-dark-practice.png",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "theme": "dark",
+      "mode": "practice",
+      "bodyHorizontalOverflow": false
+    },
+    {
+      "file": "390-light-library.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "light",
+      "mode": "library",
+      "bodyHorizontalOverflow": false
+    },
+    {
+      "file": "390-light-word.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "light",
+      "mode": "word",
+      "bodyHorizontalOverflow": false
+    },
+    {
+      "file": "390-light-graph.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "light",
+      "mode": "graph",
+      "bodyHorizontalOverflow": false
+    },
+    {
+      "file": "390-light-dna.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "light",
+      "mode": "dna",
+      "bodyHorizontalOverflow": false
+    },
+    {
+      "file": "390-light-explorer.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "light",
+      "mode": "explorer",
+      "bodyHorizontalOverflow": false
+    },
+    {
+      "file": "390-light-handwriting.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "light",
+      "mode": "handwriting",
+      "bodyHorizontalOverflow": false
+    },
+    {
+      "file": "390-light-compare.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "light",
+      "mode": "compare",
+      "bodyHorizontalOverflow": false
+    },
+    {
+      "file": "390-light-focus.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "light",
+      "mode": "focus",
+      "bodyHorizontalOverflow": false
+    },
+    {
+      "file": "390-light-reading.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "light",
+      "mode": "reading",
+      "bodyHorizontalOverflow": false
+    },
+    {
+      "file": "390-light-practice.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "light",
+      "mode": "practice",
+      "bodyHorizontalOverflow": false
+    },
+    {
+      "file": "390-dark-library.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "dark",
+      "mode": "library",
+      "bodyHorizontalOverflow": false
+    },
+    {
+      "file": "390-dark-word.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "dark",
+      "mode": "word",
+      "bodyHorizontalOverflow": false
+    },
+    {
+      "file": "390-dark-graph.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "dark",
+      "mode": "graph",
+      "bodyHorizontalOverflow": false
+    },
+    {
+      "file": "390-dark-dna.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "dark",
+      "mode": "dna",
+      "bodyHorizontalOverflow": false
+    },
+    {
+      "file": "390-dark-explorer.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "dark",
+      "mode": "explorer",
+      "bodyHorizontalOverflow": false
+    },
+    {
+      "file": "390-dark-handwriting.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "dark",
+      "mode": "handwriting",
+      "bodyHorizontalOverflow": false
+    },
+    {
+      "file": "390-dark-compare.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "dark",
+      "mode": "compare",
+      "bodyHorizontalOverflow": false
+    },
+    {
+      "file": "390-dark-focus.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "dark",
+      "mode": "focus",
+      "bodyHorizontalOverflow": false
+    },
+    {
+      "file": "390-dark-reading.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "dark",
+      "mode": "reading",
+      "bodyHorizontalOverflow": false
+    },
+    {
+      "file": "390-dark-practice.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "dark",
+      "mode": "practice",
+      "bodyHorizontalOverflow": false
+    }
+  ],
+  "visualSelfReview": "PENDING: image inspection required separately"
+}

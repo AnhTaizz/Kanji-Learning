@@ -1,0 +1,286 @@
+{
+  "status": "PASS: agent visual self-inspection of all 60 current captures",
+  "reviewedOn": "2026-12-02",
+  "htmlSha256": "3b2a9a05964a0352dd4e2427d7f393f493c65204a7b07cd1489ddddda7ee180d",
+  "method": "Viewed all six labeled contact sheets; inspected individual full-resolution Word, Focus, DNA and Practice views during iteration. Screenshot generation and this visual inspection are separate steps.",
+  "viewports": [
+    [
+      1366,
+      768
+    ],
+    [
+      1920,
+      1080
+    ],
+    [
+      390,
+      844
+    ]
+  ],
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "observationsVi": [
+    "On/Kun tách rõ; Word hiển thị chữ, kana nguyên từ, nghĩa Việt và từng Kanji.",
+    "Graph và DNA được chụp ở đúng chế độ riêng. DNA trên mobile mở ra thấy chữ gốc và có vùng cuộn cây riêng.",
+    "So sánh 未/末 tô đúng hai nét ngang; Explorer có hai thành phần đã chọn và kết quả 語.",
+    "Viết tay có mười ứng viên từ nét mô phỏng theo nguồn; trên mobile danh sách nằm dưới ô viết và được cuộn theo chiều dọc.",
+    "Câu hỏi luyện 会 và ô đáp án rõ trong cả hai theme; điều hướng mobile xuống dòng, không tràn ngang toàn trang."
+  ],
+  "limitations": [
+    "LLM self-review is not independent human linguistic review.",
+    "Mouse traces derived from canonical source shapes are not real handwriting or an accuracy benchmark.",
+    "Physical touch/stylus, screen reader, Firefox and WebKit NOT RUN."
+  ],
+  "images": [
+    {
+      "file": "1366-light-library.png",
+      "sha256": "e2a6c189e5508ef02805c14313f947d5524f02723c5dd20d86d9d58b41e66df2"
+    },
+    {
+      "file": "1366-light-word.png",
+      "sha256": "c196ee25368018e878a21f52995f65df69242f2d085c9918b2173571477827ce"
+    },
+    {
+      "file": "1366-light-graph.png",
+      "sha256": "2e6d3de3e2c0cc37b8eb74aec4255f33f7a9e657ee08c6e7af564b4c5d867898"
+    },
+    {
+      "file": "1366-light-dna.png",
+      "sha256": "33015a8221e56046f590571e6a834c264a99c882bff6f4eb392ce3da6f94ffcf"
+    },
+    {
+      "file": "1366-light-explorer.png",
+      "sha256": "db81f15da671c64f84a8b79b2eb8666e60738e127beb50eb721f415035d62a53"
+    },
+    {
+      "file": "1366-light-handwriting.png",
+      "sha256": "9da99d03d8594b99f7d324cd8d946b75f7f7be630d452a408d3423a5d0bf132c"
+    },
+    {
+      "file": "1366-light-compare.png",
+      "sha256": "374036148ab501b9dd05bd8396c866731b6962fe86361523110c3880d786a485"
+    },
+    {
+      "file": "1366-light-focus.png",
+      "sha256": "0afe1c662962dc87746733c00a75587344290963d4e4d52b8ac57fc1fb36b977"
+    },
+    {
+      "file": "1366-light-reading.png",
+      "sha256": "0bcc99b030ea52a5735c156cb70d55f43206f947e3802ac59741aad565a84800"
+    },
+    {
+      "file": "1366-light-practice.png",
+      "sha256": "7cb97018cc7b49e8cbccff2870c4692dcf5bf12ff8ce974ca21516aa8ed35094"
+    },
+    {
+      "file": "1366-dark-library.png",
+      "sha256": "87b7b392fdbb8b3e2bd7a6f53a67cf80442240ef156973b043aedadcd5a5d9b2"
+    },
+    {
+      "file": "1366-dark-word.png",
+      "sha256": "d97caba61f20c06de45d73b513a7a18a436b8370e8dc8ba1fc1506a08338758d"
+    },
+    {
+      "file": "1366-dark-graph.png",
+      "sha256": "b52a5808777a9ba3bc1c4b739887752f7a64571d9e3bc4aa08f9a45e479de2aa"
+    },
+    {
+      "file": "1366-dark-dna.png",
+      "sha256": "309fa014869f3a6da2abe3f88e26238857feff58ce801b161403d19885ddd9ca"
+    },
+    {
+      "file": "1366-dark-explorer.png",
+      "sha256": "48f57febaa89232542d1cc52910fa26b1eb5ef6ef4a3981819b4d0c5082de60c"
+    },
+    {
+      "file": "1366-dark-handwriting.png",
+      "sha256": "d698d9491aa1b2b7a21b86b760de1287b99f1f04dda44d6e1c832517cfe1779a"
+    },
+    {
+      "file": "1366-dark-compare.png",
+      "sha256": "ff8c9f7f7a6207624d45b00f0109aac1daf18a2667177dece94f03761ab5e569"
+    },
+    {
+      "file": "1366-dark-focus.png",
+      "sha256": "bd673167e7205364b06d2c36e6d261f81a40a9c69f607addf859b6fc28534455"
+    },
+    {
+      "file": "1366-dark-reading.png",
+      "sha256": "375b4d97fe53d42a1747cc50b40b966025654abaa792ef1c669e46f2caad4b7e"
+    },
+    {
+      "file": "1366-dark-practice.png",
+      "sha256": "a5588646bdae05468f114d3002a0d2459305678193b93e922d93b7571a7dc918"
+    },
+    {
+      "file": "1920-light-library.png",
+      "sha256": "c1232291d582420fcb1c7cb8bac064124f3378b83db982c767a06c124aad8c43"
+    },
+    {
+      "file": "1920-light-word.png",
+      "sha256": "773563147f355789f1a7fc73ca8c8f68922d8bd3705683f015e848c9112184e7"
+    },
+    {
+      "file": "1920-light-graph.png",
+      "sha256": "29e3c8c58ecb81c69d3ef384fb93b2918463f13c6bb427ced3b9ea1e03892925"
+    },
+    {
+      "file": "1920-light-dna.png",
+      "sha256": "2331a50bbe31f73d4c166f60639a987fb395c5998153e14e9ece6051f9d37e85"
+    },
+    {
+      "file": "1920-light-explorer.png",
+      "sha256": "0c8a9b5e06a114c0de4997a7360412dbc8c9123ebb94539430e00ea54c60169b"
+    },
+    {
+      "file": "1920-light-handwriting.png",
+      "sha256": "2304e9a05063c0085c4e7c70a80f63bd205411bcc3c5343cb26edbfe44acb54f"
+    },
+    {
+      "file": "1920-light-compare.png",
+      "sha256": "44997d2bd382e40e4446e63244d72251125edf7a66c584243d29cfdcce67c4cc"
+    },
+    {
+      "file": "1920-light-focus.png",
+      "sha256": "68514708f733f91daa70eb3d88e373d93e4cd92bd4818cfd90701bd9ba429b66"
+    },
+    {
+      "file": "1920-light-reading.png",
+      "sha256": "6a006eedd640a92d01f22abed5d3c9d336917a2e269e4fc0ea9b2d7e275c88d2"
+    },
+    {
+      "file": "1920-light-practice.png",
+      "sha256": "f8a85d3dcda7a45f5d2e997382e5ad391f1551525999c56b76fb9b926c6ad6c0"
+    },
+    {
+      "file": "1920-dark-library.png",
+      "sha256": "b2d0b01e2c34c545f945cd4e3e46f1e788652ac5f38a43ce8c5fec8fd329e465"
+    },
+    {
+      "file": "1920-dark-word.png",
+      "sha256": "e0e123405b899a039bbf0725dd64ef1168e07969aba22e3bec48957494c6394b"
+    },
+    {
+      "file": "1920-dark-graph.png",
+      "sha256": "f231472e06d1f86ff03a42a276141fa1a7892ad4bafa0f4b2e40766ddf2449f3"
+    },
+    {
+      "file": "1920-dark-dna.png",
+      "sha256": "c69324cfe8d1633d41edfc9a2ba9741bffe75e8d097aa2d08741c30a0a521834"
+    },
+    {
+      "file": "1920-dark-explorer.png",
+      "sha256": "23479b58b5d014d9d7e3d4c8503e84bd394011e6d5cee600af665953ef0c438a"
+    },
+    {
+      "file": "1920-dark-handwriting.png",
+      "sha256": "511b57631433c61e6640bb4403cb5c015650fb6a9432a64a1d111cda4152ea63"
+    },
+    {
+      "file": "1920-dark-compare.png",
+      "sha256": "8cfd120ab6e743d02cda0dd9ae855dd96e9f8f6884cce03565baea3e9ad396a2"
+    },
+    {
+      "file": "1920-dark-focus.png",
+      "sha256": "060634ac9c94ba300b2027296a2f019ca0af916d81ae4d3057276b21ac72f3f9"
+    },
+    {
+      "file": "1920-dark-reading.png",
+      "sha256": "71635b4abdb6364a95678861fe7983cf5a2c11b44e3695854eba15e04e6ad78b"
+    },
+    {
+      "file": "1920-dark-practice.png",
+      "sha256": "31cdf683c25cf61b9b743e13e83729c611a26c317091b4c81824b35da95da6ea"
+    },
+    {
+      "file": "390-light-library.png",
+      "sha256": "1d4560ef951f64832f886a1cd3c0a41a5a79d634efe83d081cc5461e8f7fd6d3"
+    },
+    {
+      "file": "390-light-word.png",
+      "sha256": "5d6aeb2ac00ab397a8906686f2da323220e1da87822937377fa6467eb58486bd"
+    },
+    {
+      "file": "390-light-graph.png",
+      "sha256": "8737c2a6a55db7f2f9d2da852af6b27aa640876718cc781cf2717125e2afe6dc"
+    },
+    {
+      "file": "390-light-dna.png",
+      "sha256": "54f6f81f90cde1472bbf1bf77dc0e93e3ee177720fa2a3bae138b03cb5ff5552"
+    },
+    {
+      "file": "390-light-explorer.png",
+      "sha256": "08db21b70a6b13c91b9be674312e3c13a1ab7e47202b961fe4ea1a121d0efffc"
+    },
+    {
+      "file": "390-light-handwriting.png",
+      "sha256": "72527ad45ea3cd8207d22d48b6c962d712688f879c306870b18e4f4ac66b327a"
+    },
+    {
+      "file": "390-light-compare.png",
+      "sha256": "89b965b11ec03e798844a2dad90390d3409865a1e441fdc2faac4e68e5169745"
+    },
+    {
+      "file": "390-light-focus.png",
+      "sha256": "6091523136504cd2c503167c5ad85d238fb75142d95bc3528533817f492db2fb"
+    },
+    {
+      "file": "390-light-reading.png",
+      "sha256": "71b32a54e72e13b60a21eb509c415f71186604026d8f7085533bce4db914eadb"
+    },
+    {
+      "file": "390-light-practice.png",
+      "sha256": "bd0925cfc78b9635d61a1674bc42524153aa652502f2fbc7a31a51c919c40ba6"
+    },
+    {
+      "file": "390-dark-library.png",
+      "sha256": "bce34a70874c8b7fd8a6fe4c4a18f2a7fdbdd95c410ebea5418884f92a0546c4"
+    },
+    {
+      "file": "390-dark-word.png",
+      "sha256": "18566a86cab2e3932211be26753f7dbe6e9a00c7aeac597ac1bee55ad7dc3304"
+    },
+    {
+      "file": "390-dark-graph.png",
+      "sha256": "7039db3b1f8245b14397e63a2979240e8b177cec766fd1e6af9239649d7be466"
+    },
+    {
+      "file": "390-dark-dna.png",
+      "sha256": "2b2999e51d10c91ac0a7ff21183302bcf707bfddf337a2d3728f0354880683ba"
+    },
+    {
+      "file": "390-dark-explorer.png",
+      "sha256": "03c4be1eeb2a63d60d5d1f2c9fc4c8003f3664152e880b8faccf475ed9035a89"
+    },
+    {
+      "file": "390-dark-handwriting.png",
+      "sha256": "d55d917a804dc4f7eb6bae0985943cb32fc4f607b59c82734b12b093004672a5"
+    },
+    {
+      "file": "390-dark-compare.png",
+      "sha256": "abc5f40c43e70f22b551e2bcf3b7e912858ab9a5e4053e98775bb09017041135"
+    },
+    {
+      "file": "390-dark-focus.png",
+      "sha256": "22dbb132e666c01eae3e89a373c7bcb87a6bc62ee52ea9b79fbc804602cb956d"
+    },
+    {
+      "file": "390-dark-reading.png",
+      "sha256": "548376a9ac8e3544b12feb2af22ff12370e5d91e454a8d33d2a77ef3b1d46e69"
+    },
+    {
+      "file": "390-dark-practice.png",
+      "sha256": "5a411ec5f1c51c7914464542663163d3da063502671b4d43aa17844bc2e9bfbf"
+    }
+  ],
+  "contactSheets": [
+    "contact-1366-light.png",
+    "contact-1366-dark.png",
+    "contact-1920-light.png",
+    "contact-1920-dark.png",
+    "contact-390-light.png",
+    "contact-390-dark.png"
+  ]
+}
