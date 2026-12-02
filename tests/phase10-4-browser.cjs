@@ -48,6 +48,11 @@ async function test(name,fn){try{await fn();results.push({name,status:'PASS'});c
   await page.evaluate(id=>KanjiLexiconUI.openWord(id),await form('会社'));await page.click('#workspaceReturn');assert.deepEqual(await page.evaluate(()=>KanjiGraphUI.snapshot().dnaScroll),before);
   await page.setViewportSize({width:1366,height:768});
  });
+ await test('Corrected Word views show authored Vietnamese senses and retain whole-word kana',async()=>{
+  for(const [spelling,kana,meaning,hv] of [['処理','しょり','Việc xử lý, giải quyết, xử trí hoặc loại bỏ','Xử lý'],['容易','ようい','Dễ, đơn giản','Dung dị']]){
+   await page.evaluate(id=>KanjiLexiconUI.openWord(id),await form(spelling));const content=await page.locator('#wordLearningContent').innerText();assert.equal(await page.locator('#wordLearningContent .word-title').innerText(),spelling);assert(content.includes(kana)&&content.includes(meaning)&&content.includes(hv));const parts=await page.evaluate(spelling=>{const row=KanjiLexiconUI.engine.search({query:spelling,limit:100}).rows.find(r=>r.form.spelling===spelling);return KanjiLexiconUI.engine.wordLearning(row.form.id).parts},spelling);assert(parts.every(p=>p.dictionaryReading===null));
+  }
+ });
  if(!process.argv.includes('--no-screens'))for(const viewport of [{width:1366,height:768},{width:1920,height:1080},{width:390,height:844}]){
   await page.setViewportSize(viewport);
   for(const theme of ['light','dark']){

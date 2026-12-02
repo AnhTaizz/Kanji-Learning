@@ -48,7 +48,7 @@
     "N2": {
       "total": 398,
       "sourceJlpt": 398,
-      "topic": 99,
+      "topic": 199,
       "structure": 347,
       "radical": 398,
       "strokes": 398,
@@ -83,162 +83,162 @@
       "id": "topic:quantity",
       "nameVi": "Số lượng và đo lường",
       "dimension": "topic",
-      "direct": 44,
-      "inclusive": 81
+      "direct": 51,
+      "inclusive": 101
     },
     {
       "id": "topic:time",
       "nameVi": "Thời gian",
       "dimension": "topic",
-      "direct": 51,
-      "inclusive": 66
+      "direct": 57,
+      "inclusive": 73
     },
     {
       "id": "topic:space",
       "nameVi": "Không gian và phương hướng",
       "dimension": "topic",
       "direct": 10,
-      "inclusive": 57
+      "inclusive": 66
     },
     {
       "id": "topic:people",
       "nameVi": "Con người và gia đình",
       "dimension": "topic",
-      "direct": 52,
-      "inclusive": 68
+      "direct": 59,
+      "inclusive": 75
     },
     {
       "id": "topic:body",
       "nameVi": "Cơ thể và sức khỏe",
       "dimension": "topic",
-      "direct": 60,
-      "inclusive": 60
+      "direct": 65,
+      "inclusive": 65
     },
     {
       "id": "topic:nature",
       "nameVi": "Thiên nhiên và môi trường",
       "dimension": "topic",
-      "direct": 27,
-      "inclusive": 43
+      "direct": 31,
+      "inclusive": 55
     },
     {
       "id": "topic:living",
       "nameVi": "Động vật và thực vật",
       "dimension": "topic",
-      "direct": 14,
-      "inclusive": 30
+      "direct": 18,
+      "inclusive": 36
     },
     {
       "id": "topic:food",
       "nameVi": "Ăn uống",
       "dimension": "topic",
-      "direct": 12,
-      "inclusive": 12
+      "direct": 13,
+      "inclusive": 13
     },
     {
       "id": "topic:daily",
       "nameVi": "Sinh hoạt hằng ngày",
       "dimension": "topic",
-      "direct": 57,
-      "inclusive": 57
+      "direct": 70,
+      "inclusive": 70
     },
     {
       "id": "topic:education",
       "nameVi": "Giáo dục và học tập",
       "dimension": "topic",
-      "direct": 32,
-      "inclusive": 32
+      "direct": 35,
+      "inclusive": 35
     },
     {
       "id": "topic:language",
       "nameVi": "Ngôn ngữ và giao tiếp",
       "dimension": "topic",
-      "direct": 69,
-      "inclusive": 83
+      "direct": 78,
+      "inclusive": 98
     },
     {
       "id": "topic:movement",
       "nameVi": "Hoạt động và chuyển động",
       "dimension": "topic",
-      "direct": 123,
-      "inclusive": 123
+      "direct": 138,
+      "inclusive": 138
     },
     {
       "id": "topic:places",
       "nameVi": "Địa điểm và giao thông",
       "dimension": "topic",
-      "direct": 48,
-      "inclusive": 58
+      "direct": 55,
+      "inclusive": 68
     },
     {
       "id": "topic:work",
       "nameVi": "Công việc và nghề nghiệp",
       "dimension": "topic",
-      "direct": 67,
-      "inclusive": 67
+      "direct": 76,
+      "inclusive": 76
     },
     {
       "id": "topic:economy",
       "nameVi": "Tiền bạc và kinh tế",
       "dimension": "topic",
-      "direct": 41,
-      "inclusive": 41
+      "direct": 47,
+      "inclusive": 47
     },
     {
       "id": "topic:society",
       "nameVi": "Xã hội và văn hóa",
       "dimension": "topic",
-      "direct": 101,
-      "inclusive": 101
+      "direct": 118,
+      "inclusive": 118
     },
     {
       "id": "topic:mind",
       "nameVi": "Cảm xúc và tâm lý",
       "dimension": "topic",
-      "direct": 68,
-      "inclusive": 68
+      "direct": 70,
+      "inclusive": 70
     },
     {
       "id": "topic:qualities",
       "nameVi": "Tính chất và trạng thái",
       "dimension": "topic",
-      "direct": 125,
-      "inclusive": 125
+      "direct": 148,
+      "inclusive": 148
     },
     {
       "id": "topic:technology",
       "nameVi": "Khoa học và công nghệ",
       "dimension": "topic",
-      "direct": 8,
-      "inclusive": 8
+      "direct": 12,
+      "inclusive": 12
     },
     {
       "id": "topic:abstract",
       "nameVi": "Khái niệm trừu tượng",
       "dimension": "topic",
-      "direct": 70,
-      "inclusive": 70
+      "direct": 76,
+      "inclusive": 76
     },
     {
       "id": "topic:numbers",
       "nameVi": "Số đếm",
       "dimension": "topic",
-      "direct": 13,
-      "inclusive": 13
+      "direct": 14,
+      "inclusive": 14
     },
     {
       "id": "topic:measurement",
       "nameVi": "Đo lường và phần lượng",
       "dimension": "topic",
-      "direct": 26,
-      "inclusive": 26
+      "direct": 38,
+      "inclusive": 38
     },
     {
       "id": "topic:calendar",
       "nameVi": "Ngày, tháng và năm",
       "dimension": "topic",
-      "direct": 7,
-      "inclusive": 7
+      "direct": 8,
+      "inclusive": 8
     },
     {
       "id": "topic:dayparts",
@@ -258,50 +258,50 @@
       "id": "topic:position",
       "nameVi": "Vị trí và khoảng cách",
       "dimension": "topic",
-      "direct": 40,
-      "inclusive": 40
+      "direct": 49,
+      "inclusive": 49
     },
     {
       "id": "topic:family",
       "nameVi": "Gia đình",
       "dimension": "topic",
-      "direct": 19,
-      "inclusive": 19
+      "direct": 20,
+      "inclusive": 20
     },
     {
       "id": "topic:weather",
       "nameVi": "Thời tiết",
       "dimension": "topic",
-      "direct": 5,
-      "inclusive": 5
+      "direct": 7,
+      "inclusive": 7
     },
     {
       "id": "topic:land-water",
       "nameVi": "Địa hình và nước",
       "dimension": "topic",
-      "direct": 13,
-      "inclusive": 13
+      "direct": 19,
+      "inclusive": 19
     },
     {
       "id": "topic:plants",
       "nameVi": "Cây cối",
       "dimension": "topic",
-      "direct": 17,
-      "inclusive": 17
+      "direct": 19,
+      "inclusive": 19
     },
     {
       "id": "topic:reading",
       "nameVi": "Đọc và viết",
       "dimension": "topic",
-      "direct": 17,
-      "inclusive": 17
+      "direct": 25,
+      "inclusive": 25
     },
     {
       "id": "topic:transport",
       "nameVi": "Phương tiện giao thông",
       "dimension": "topic",
-      "direct": 10,
-      "inclusive": 10
+      "direct": 13,
+      "inclusive": 13
     },
     {
       "id": "structure:single",
@@ -380,7 +380,7 @@
       "grade": 0
     },
     "N2": {
-      "topic": 299,
+      "topic": 199,
       "structure": 51,
       "frequency": 12,
       "grade": 0

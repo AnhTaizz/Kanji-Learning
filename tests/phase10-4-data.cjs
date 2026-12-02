@@ -14,6 +14,8 @@ test('Contextual Hán Việt selections are canonical, evidence-backed and propa
  for(const [word,hv] of [['会員','Hội viên'],['会議','Hội nghị'],['会社','Hội xã'],['社会','Xã hội'],['宴会','Yến hội'],['銀行','Ngân hàng'],['音楽','Âm nhạc'],['処理','Xử lý'],['住処','Trú xứ'],['容易','Dung dị'],['貿易','Mậu dịch'],['降服','Hàng phục']]){assert(exact(word),word);assert.equal(engine.wordLearning(exact(word).form.id).hanViet,hv,word);}
  for(const [ch,rejected] of [['国','Cuốc'],['強','Gắng'],['産','Sẵn'],['姉','Chị'],['歳','Tuổi']]){const r=b.records.find(r=>r.character===ch);assert(!r.hanVietAlternatives.includes(rejected));assert(r.hanVietSelection.evidence.some(e=>e.sourceId==='kanjidic2'&&e.sourceReadings.includes(rejected)));assert(r.hanVietSelection.previousAlternatives.includes(rejected));}
  assert(exact('会社').meaningVi.includes('Công ty'));assert(engine.search({query:'hội xã',limit:100}).rows.some(r=>r.form.spelling==='会社'));
+ assert(exact('処理').meaningVi.some(s=>s.includes('xử lý')));assert(exact('容易').meaningVi.includes('Dễ, đơn giản'));
+ const yielding=exact('降伏').senses.find(s=>s.fields.includes('engineering'));assert(yielding);assert(yielding.meaningVi.some(s=>s.includes('biến dạng dẻo')));assert(!yielding.meaningVi.some(s=>s.includes('đầu hàng')));
  for(const [word,kana] of [['今日','きょう'],['大人','おとな'],['明日','あした']])assert(engine.wordLearning(exact(word,kana).form.id).parts.every(p=>p.dictionaryReading===null));
 });
 test('Authored batch checksums, IDs and generated coverage agree with actual Vietnamese senses',()=>{
