@@ -44,6 +44,7 @@ def main():
         'RECOGNITION':data_script('recognitionDataset',recognition),
         'RUNTIME':runtime_source(),
         'FSRSLICENSE':source('vendor/ts-fsrs-LICENSE.txt'),
+        'LICENSENOTICES':data_script('offlineLicenseNotices',{name:(ROOT/'docs/licenses'/name).read_text(encoding='utf8') for name in ['CC-BY-SA-4.0.txt','KanjiVG-CC-BY-SA-3.0.txt','HSK-CC-BY-4.0.txt','OpenJLPT-NOTICE.md']}),
     }
     template=source('app-shell.html')
     for key in slots:
