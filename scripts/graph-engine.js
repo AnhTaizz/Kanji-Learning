@@ -36,10 +36,26 @@ const KanjiGraph=(()=>{
   function sameRadical(value){let row=findNode(value);if(row?.physicalNodeId)row=findNode(row.physicalNodeId);return row?.radical?radicalMembers.get(row.radical.id)||[]:row?.number?radicalMembers.get(row.id)||[]:[]}
   const dictionaryEdges=bundle.records.map(r=>({source:r.id,target:r.radical.id,type:'HAS_RADICAL',sourceId:'kanjidic2',evidenceLocator:r.character+'#radical/classical'}));
   for(const radical of bundle.radicals)for(const variant of radical.variants){const node=byCharacter.get(variant.character);if(node)dictionaryEdges.push({source:node.id,target:radical.id,type:'RADICAL_VARIANT',sourceId:variant.sourceId,evidenceLocator:variant.locator})}
+  const radicalsByCharacter=new Map(bundle.radicals.map(r=>[r.character,r])),variantRadicals=new Map();
+  for(const edge of dictionaryEdges)if(edge.type==='RADICAL_VARIANT'&&!variantRadicals.has(edge.source))variantRadicals.set(edge.source,nodes.get(edge.target));
+  // Presentation knowledge only: identity never changes graph nodes, edges or occurrences.
+  // Exact Unicode identity may reuse radical knowledge; variants require a sourced edge.
+  function knowledge(value){
+   const node=findNode(value);if(!node)return null;
+   const physical=node.physicalNodeId?findNode(node.physicalNodeId):node;
+   const fragment=node.kind==='fragment'||node.partial||node.incompleteParts||node.selfElementSubset;
+   const radical=!fragment&&(node.number?node:radicalsByCharacter.get(physical?.character)||variantRadicals.get(physical?.id));
+   const independent=physical?.jlptLevel?physical:null;
+   const meaningVi=fragment?null:node.number?node.meaningVi:independent?.shortMeaningVi||radical?.meaningVi||physical?.shortMeaningVi||null;
+   return {nodeId:node.id,physicalNodeId:physical?.id||null,hanViet:node.hanViet||physical?.hanViet||radical?.hanViet||null,
+    meaningVi,meaningRole:fragment?'fragment':node.number?'radical':independent?'independent':radical?'radical':'dictionary',
+    radicalMeaningVi:radical?.meaningVi||null,radicalId:radical?.id||null,
+    shapeDescriptionVi:node.shortMeaningVi||null,identity:radical?(node.number||radical.character===physical?.character?'exact-unicode':'sourced-radical-variant'):null};
+  }
   function sharedComponents(value,{levels=[],limit=24}={}){const context=resolve(value);if(!context)return {rows:[],total:0};const keys=new Set(componentsOf(context.occurrence?.id||context.node.id,true).filter(o=>o.element&&!o.partial&&!o.incompleteParts&&!o.selfElementSubset).map(o=>o.physicalNodeId||o.nodeId));const matches=new Map();for(const key of keys)for(const row of lookup(key,{levels}).rows){if(row.id===context.node.id)continue;matches.set(row.id,(matches.get(row.id)||0)+1)}const rows=bundle.records.filter(r=>matches.has(r.id)).sort((a,b)=>matches.get(b.id)-matches.get(a.id)||(a.frequency??99999)-(b.frequency??99999));return {rows:rows.slice(0,limit),total:rows.length,sharedCounts:matches}}
   function localSubgraph(value,{maxDepth=2,maxNodes=28,expanded=new Set(),collapsed=new Set()}={}){const context=resolve(value);if(!context)return {nodes:[],edges:[],truncated:false};const result={nodes:[],edges:[],truncated:false};function visit(o,depth,parentId){if(result.nodes.length>=maxNodes){result.truncated=true;return}result.nodes.push({id:o.id,nodeId:o.nodeId,occurrence:o,depth});if(parentId)result.edges.push({source:parentId,target:o.id,type:'HAS_COMPONENT',sourceId:o.sourceId,evidenceLocator:o.evidenceLocator});if(collapsed.has(o.id))return;if(depth>=maxDepth&&!expanded.has(o.id)){if(o.children.length)result.truncated=true;return}for(const id of o.children)visit(occurrences.get(id),depth+1,o.id)}if(context.occurrence)visit(context.occurrence,0,null);else result.nodes.push({id:context.node.id,nodeId:context.node.id,depth:0});return result}
   function state(value){const context=resolve(value);if(!context)return 'missing-source';if(context.node.kind==='fragment'||context.node.kind==='variant')return 'context-only';if(context.occurrence&&context.occurrence.id!==context.glyph?.rootOccurrenceId)return context.occurrence.children.length?'context-decomposed':'context-leaf';return context.glyph?.state||'missing-source'}
-  return {nodes,glyphs,occurrences,dictionaryEdges,findNode,resolve,state,componentsOf,occurrenceTree,localSubgraph,lookup,kanjiContainingComponent:(value,recursive=false)=>lookup(value,{recursive}).rows,sameRadical,sharedComponents,metadata:value=>resolve(value)};
+  return {nodes,glyphs,occurrences,dictionaryEdges,findNode,resolve,knowledge,state,componentsOf,occurrenceTree,localSubgraph,lookup,kanjiContainingComponent:(value,recursive=false)=>lookup(value,{recursive}).rows,sameRadical,sharedComponents,metadata:value=>resolve(value)};
  }
  return {createEngine};
 })();

@@ -8,8 +8,14 @@ assert len(curated['meaningChoices'])==12 and len(curated['kanaChoices'])==6
 for name in ['data/recognition-templates.json','data/curated.json','data/learning-curated.json','data/bridge-curated.json']:
     old=subprocess.check_output(['git','show','5e7efbc:'+name],cwd=ROOT)
     assert old.replace(b'\r\n',b'\n')==(ROOT/name).read_bytes().replace(b'\r\n',b'\n'),name+' changed'
-for name in ['graph-engine.js','explorer-engine.js','recognition-engine.js','learning-engine.js']:
+for name in ['recognition-engine.js','learning-engine.js']:
     assert subprocess.check_output(['git','show','5e7efbc:scripts/'+name],cwd=ROOT).replace(b'\r\n',b'\n')==(ROOT/'scripts'/name).read_bytes().replace(b'\r\n',b'\n')
+graph=(ROOT/'scripts/graph-engine.js').read_text(encoding='utf8')
+start=graph.index('  const radicalsByCharacter=');end=graph.index('  function sharedComponents',start)
+graph=(graph[:start]+graph[end:]).replace('findNode,resolve,knowledge,state','findNode,resolve,state')
+assert graph==subprocess.check_output(['git','show','5e7efbc:scripts/graph-engine.js'],cwd=ROOT).decode('utf8').replace('\r\n','\n')
+explorer=(ROOT/'scripts/explorer-engine.js').read_text(encoding='utf8').replace('hanViet:graph.knowledge(node.id).hanViet,meaningVi:graph.knowledge(node.id).meaningVi,','hanViet:node.hanViet||physical?.hanViet||null,meaningVi:node.shortMeaningVi||node.meaningVi||null,')
+assert explorer==subprocess.check_output(['git','show','5e7efbc:scripts/explorer-engine.js'],cwd=ROOT).decode('utf8').replace('\r\n','\n')
 personal=(ROOT/'scripts/personal-learning.js').read_text(encoding='utf8')
 addition=" if('selectedMnemonicId' in value&&(typeof value.selectedMnemonicId!=='string'||value.selectedMnemonicId.length>200))throw Error('Lựa chọn mẹo nhớ không hợp lệ.');\n"
 assert personal.count(addition)==1

@@ -14,7 +14,7 @@ const KanjiExplorer=(()=>{
    const node=graph.findNode(value);if(!node)return null;
    const c=graph.resolve(node.id),physical=graph.findNode(node.physicalNodeId),radical=node.number?node:bundle.radicals.find(r=>r.character===node.character);
    return {node,kind:kind(node),contextId:c?.glyph?.id,occurrenceId:c?.occurrence?.id,strokeCount:node.number?node.strokeCount:c?.occurrence?.strokeIds.length??null,
-    hanViet:node.hanViet||physical?.hanViet||null,meaningVi:node.shortMeaningVi||node.meaningVi||null,
+    hanViet:graph.knowledge(node.id).hanViet,meaningVi:graph.knowledge(node.id).meaningVi,
     containingCount:members.get(node.number?(graph.findNode(node.character)?.id||node.id):node.id)?.size||0,canDecompose:Boolean(c?.occurrence?.children.length),state:graph.state(node.id),
     sourceId:node.number?'kanjidic2':'kanjivg',searchText:normalize([node.character,node.hanViet,physical?.hanViet,radical?.hanViet,radical?.meaningVi,node.number].filter(Boolean).join(' '))};
   }
