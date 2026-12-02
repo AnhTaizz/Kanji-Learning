@@ -1,0 +1,11 @@
+'use strict';
+// Central offline credits. All learning metadata remains in the canonical bundle.
+(()=>{
+ let returnFocus=null,ready=false;
+ const display={kanjidic2:'KANJIDIC2 · Hán Việt, nghĩa và cách đọc',kanjivg:'KanjiVG · nét và cấu tạo',openjlpt:'OpenJLPT · danh sách cấp tham khảo','jmdict-lexical':'JMdict · từ vựng','jmdict-bridge':'JMdict · liên hệ Hán Việt','hsk':'Tham chiếu chữ Hán tiếng Trung, không dùng làm kiến thức tiếng Nhật'};
+ function fill(){if(ready)return;const host=$('aboutSources');for(const [id,source] of Object.entries(dataset.sources)){const section=document.createElement('section'),title=document.createElement('h3'),p=document.createElement('p'),license=document.createElement('p');title.textContent=display[id]||id.replaceAll('-',' ');p.textContent=typeof source.attribution==='string'?source.attribution:'Nguồn và biên soạn được giữ trong dữ liệu ứng dụng.';license.textContent=typeof source.license==='string'?source.license:JSON.stringify(source.license||'Xem thông báo nguồn.');section.append(title,p,license);if(typeof source.notice==='string'){const notice=document.createElement('p');notice.textContent=source.notice;section.append(notice)}if(typeof source.url==='string'&&/^https:\/\//.test(source.url)){const link=document.createElement('a');link.href=source.url;link.target='_blank';link.rel='noopener noreferrer';link.textContent='Trang nguồn (cần Internet)';section.append(link)}host.append(section)}$('aboutSchedulerLicense').textContent=$('schedulerLicense').textContent;ready=true}
+ $('creditsBtn').addEventListener('click',()=>{returnFocus=document.activeElement;fill();$('aboutDialog').showModal();$('aboutClose').focus()});
+ function close(){$('aboutDialog').close();returnFocus?.focus()}
+ $('aboutClose').addEventListener('click',close);$('aboutDialog').addEventListener('cancel',e=>{e.preventDefault();close()});
+ $('aboutDialog').addEventListener('keydown',e=>{if(e.key!=='Tab')return;const focusable=[...$('aboutDialog').querySelectorAll('button,a[href]')].filter(x=>x.getClientRects().length),first=focusable[0],last=focusable.at(-1);if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}});
+})();

@@ -39,6 +39,7 @@
 <input type="file" id="importFile" accept="application/json,.json" class="hidden">
 <button class="btn" id="resetLayout">Khôi phục bố cục</button>
 <button class="btn" id="shortcutHelp">Phím tắt</button>
+<button class="btn" id="creditsBtn">Giới thiệu &amp; nguồn dữ liệu</button>
 </div>
 </div>
 </details>
@@ -247,7 +248,7 @@
 <button data-detail-tab="mnemonic" aria-pressed="false">Mẹo nhớ</button>
 <button data-detail-tab="bridge" aria-pressed="false">Hán Việt · Từ</button>
 <button data-detail-tab="notes" aria-pressed="false">Ghi chú</button>
-<button data-detail-tab="sources" aria-pressed="false">Nguồn</button>
+
 </nav>
 <div class="detail-scroll" id="detailScroll" tabindex="0">
 <div class="empty-list">Chọn một Kanji ở danh sách bên trái.</div>
@@ -278,7 +279,7 @@
 <footer class="footer">
 <span id="dataStatus">Dữ liệu đóng gói ngoại tuyến</span>
 <span>
-<a href="https://github.com/evanclan/OpenJLPT" target="_blank" rel="noopener">OpenJLPT</a> · <a href="https://www.edrdg.org/kanjidic/kanjd2index.html" target="_blank" rel="noopener">KANJIDIC2 © EDRDG / J. W. Breen</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a> · <a href="#" id="creditsBtn">Ghi công dữ liệu</a>
+<span>Học và ôn Kanji · lưu trên thiết bị</span>
 </span>
 </footer>
 </div>
@@ -357,8 +358,11 @@
 </dialog>{{KNOWLEDGE}}
 {{RECOGNITION}}
 {{PRACTICEDATA}}
+<dialog id="aboutDialog" aria-labelledby="aboutTitle"><header><h2 id="aboutTitle">Giới thiệu &amp; nguồn dữ liệu</h2><button class="btn" id="aboutClose">Đóng</button></header><p>Công cụ tự học Kanji bằng tiếng Việt. Bản nghĩa, câu và mapping do dự án biên soạn, chưa được thẩm định ngôn ngữ độc lập. Phân cấp JLPT chỉ để tham khảo; nhận diện chữ viết tay còn thử nghiệm.</p><p>Hán Việt khác với nghĩa tiếng Nhật. Mẹo nhớ là liên tưởng, không phải từ nguyên. Không gửi ghi chú, văn bản hoặc nét viết ra mạng. Xuất backup định kỳ và giữ đủ bộ archive.</p><div id="aboutSources"></div><h3>Giấy phép thư viện lịch ôn</h3><pre id="aboutSchedulerLicense"></pre></dialog>
+<script type="text/plain" id="schedulerLicense">{{FSRSLICENSE}}</script>
 <script>
 {{RUNTIME}}
 </script>
+
 </body>
 </html>

@@ -21,7 +21,7 @@ window.KanjiHandwritingUI=(()=>{
  }
  function close({navigate=true}={}){requestId++;cancelPending();dialog.hidden=true;if(navigate)window.KanjiWorkspace?.back();if(returnFocus?.getClientRects().length)returnFocus.focus()}
  function renderCandidates(result){
-  $('handwritingCandidates').innerHTML=result.candidates.map((c,i)=>{const n=KanjiLearning.graph.findNode(c.id);return `<article class="handwriting-candidate"><div class="handwriting-candidate-head"><span lang="ja">${esc(c.character)}</span><strong>${i+1}. ${esc(n.hanViet||'Thiếu âm Hán Việt')}</strong></div><p>${esc(n.shortMeaningVi||'Thiếu nghĩa Việt')}</p><p>${n.jlptLevel||'Ngoài danh sách JLPT học tập'} · ${c.strokeCount} nét vector</p><small>Độ lệch ${c.distance.toFixed(4)} · thấp hơn gần hơn; không phải xác suất</small>${!n.jlptLevel?'<p class="hint">Có glyph tra cứu; metadata học tập còn hạn chế.</p>':''}<button class="btn" data-handwriting-candidate="${i}">${$('handwritingMode').value==='component'?'Xác nhận thành phần':'Chọn và mở đồ thị'}</button><button class="btn" data-recognition-compare="${i}">So sánh ứng viên</button></article>`}).join('')||'<p class="hint">Không có mẫu phù hợp trong tập hỗ trợ. Có thể tìm bằng Component Explorer.</p>';
+  $('handwritingCandidates').innerHTML=result.candidates.map((c,i)=>{const n=KanjiLearning.graph.findNode(c.id);return `<article class="handwriting-candidate"><div class="handwriting-candidate-head"><span lang="ja">${esc(c.character)}</span><strong>${i+1}. ${esc(n.hanViet||'Thiếu âm Hán Việt')}</strong></div><p>${esc(n.shortMeaningVi||'Thiếu nghĩa Việt')}</p><p>${n.jlptLevel||'Ngoài danh sách JLPT học tập'} · ${c.strokeCount} nét vector</p>${!n.jlptLevel?'<p class="hint">Có glyph tra cứu; metadata học tập còn hạn chế.</p>':''}<button class="btn" data-handwriting-candidate="${i}">${$('handwritingMode').value==='component'?'Xác nhận thành phần':'Chọn và mở đồ thị'}</button><button class="btn" data-recognition-compare="${i}">So sánh ứng viên</button></article>`}).join('')||'<p class="hint">Không có mẫu phù hợp trong tập hỗ trợ. Có thể tìm bằng Component Explorer.</p>';
  }
  async function recognize(){
   if(pendingStroke){message('Hoàn tất hoặc hủy nét đang viết trước khi tra.');return}
@@ -31,8 +31,8 @@ window.KanjiHandwritingUI=(()=>{
    const engine=await KanjiRecognitionSource.ready(progress=>{if(id===requestId&&!dialog.hidden)message(`Đang tạo index nét: ${Math.round(progress*100)}%. Bạn vẫn có thể sửa hoặc xóa.`)});
    await new Promise(resolve=>setTimeout(resolve,0));if(id!==requestId||dialog.hidden)return;
    const result=engine.rank(input,{mode,topK:10});if(id!==requestId)return;lastResult=result;lastInput=input;renderCandidates(result);
-   $('handwritingPool').textContent=`${result.poolSize} mẫu ${mode==='component'?'thành phần có glyph độc lập và có chữ chứa':'glyph độc lập'} · index ${Math.round(KanjiRecognitionSource.metrics.initializationMs)} ms lúc tạo lần đầu.`;
-   message(`Xếp hạng ${result.latencyMs.toFixed(1)} ms. Hãy chọn ứng viên; thuật toán có thể nhầm chữ hoặc chữ ngoài tập hỗ trợ.`);
+   $('handwritingPool').textContent=mode==='component'?'Gợi ý thành phần; chọn hình phù hợp để tìm chữ chứa nó.':'Gợi ý theo hình dạng; bạn chọn chữ phù hợp.';
+   message('Chọn chữ phù hợp. Kết quả còn thử nghiệm và có thể nhầm.');
   }catch(error){if(id===requestId)message('Chưa nhận diện được: '+error.message)}finally{if(id===requestId)$('handwritingRecognize').removeAttribute('aria-busy')}
  }
  canvas.addEventListener('pointerdown',event=>{

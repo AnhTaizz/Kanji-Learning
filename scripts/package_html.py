@@ -9,9 +9,9 @@ from practice_data import load_practice
 
 ROOT = Path(__file__).resolve().parents[1]
 RUNTIME_FILES = ['bundle-codec.js','graph-engine.js','classification.js','explorer-engine.js',
-                 'recognition-engine.js','learning-engine.js','lexical-engine.js','vendor/ts-fsrs-5.2.3.js','practice-engine.js','personal-integrity.js','practice-store.js','history-archive.js','learner-engine.js','workspace.js','personal-learning.js',
+                 'recognition-engine.js','learning-engine.js','lexical-engine.js','vendor/ts-fsrs-5.2.3.js','practice-engine.js','personal-integrity.js','practice-store.js','personal-files.js','history-archive.js','learner-engine.js','workspace.js','personal-learning.js',
                  'graph-ui.js','explorer-ui.js','recognition-source.js','handwriting-ui.js',
-                 'comparison-ui.js','workspace-shell.js','lexical-ui.js','practice-writing.js','practice-ui.js','learner-ui.js']
+                 'comparison-ui.js','workspace-shell.js','lexical-ui.js','practice-writing.js','practice-ui.js','learner-ui.js','learner-polish.js']
 
 def runtime_source(root=ROOT):
     manifest=json.loads((root/'data/upstream/fsrs-manifest.json').read_text(encoding='utf8'))
@@ -33,7 +33,7 @@ def main():
     recognition=write_recognition(ROOT,bundle)
     def source(name):return (ROOT/'scripts'/name).read_text(encoding='utf-8').rstrip()
     slots={
-        'STYLES':'\n'.join(source(name) for name in ['base.css','explorer.css','handwriting.css','comparison.css','workspace-shell.css','lexical.css','practice.css','learner.css']),
+        'STYLES':'\n'.join(source(name) for name in ['base.css','explorer.css','handwriting.css','comparison.css','workspace-shell.css','lexical.css','practice.css','learner.css','polish.css']),
         'PRACTICE':source('practice-panel.html'),
         'PRACTICEDATA':data_script('practiceDataset',load_practice(ROOT,bundle)),
         'LEXICAL':source('lexical-panel.html'),
@@ -43,6 +43,7 @@ def main():
         'KNOWLEDGE':data_script('kanjiDataset',encode(bundle)),
         'RECOGNITION':data_script('recognitionDataset',recognition),
         'RUNTIME':runtime_source(),
+        'FSRSLICENSE':source('vendor/ts-fsrs-LICENSE.txt'),
     }
     template=source('app-shell.html')
     for key in slots:

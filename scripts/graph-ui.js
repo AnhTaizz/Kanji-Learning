@@ -31,17 +31,9 @@ window.KanjiGraphUI=(()=>{
  function close(){active=false;$('graphPanel').classList.add('hidden');$('workspace').classList.remove('graph-open');$('graphToggle').setAttribute('aria-pressed','false');const list=currentList();selected=list.includes(librarySelection)?librarySelection:list[0]||null;refresh();window.KanjiWorkspace?.go('library');$('graphToggle').focus()}
  function resume(){if(!center){open();return}active=true;const c=context();selected=c?.node.jlptLevel?c.node:null;renderDetail();render()}
  function moveHistory(delta){const next=historyIndex+delta;if(next<0||next>=history.length)return;historyIndex=next;navigate(history[next],{remember:false})}
- function showEvidence(occurrence){
-  const c=context(),glyph=occurrence?engine.glyphs.get(occurrence.contextId):c?.glyph;
-  if(c?.node.number&&!occurrence){$('graphEvidence').innerHTML=`<p>Bộ số ${c.node.number}: KANJIDIC2 và ánh xạ Unicode. Đây là phân loại từ điển, không phải phân rã hình dạng.</p><p>${esc(c.node.sources.map(s=>s.sourceId+' · '+s.locator).join('; '))}</p>`;return}
-  if(!glyph){$('graphEvidence').textContent='Không có bằng chứng glyph cho node này.';return}
-  const o=occurrence||c.occurrence;
-  const attrs=o?.segments.map(s=>Object.entries(s.attributes).map(([k,v])=>`${k}=${v}`).join('; ')).join(' | ')||'';
-  const hasPhon=o?.segments.some(s=>s.attributes.phon);
-  $('graphEvidence').innerHTML=`<p>KanjiVG © Ulrich Apel và cộng tác viên · CC BY-SA 3.0 · <a target="_blank" rel="noopener" href="https://github.com/KanjiVG/kanjivg/blob/${esc(dataset.sources.kanjivg.version)}/kanji/${esc(glyph.filename)}">${esc(glyph.filename)}</a></p><p>Nhóm nguồn: ${esc(o?.sourceGroupIds.join(', ')||'—')} · đường dẫn ${esc(o?.sourcePaths.join(', ')||'—')}</p><p>Nét: ${esc(o?.strokeIds.join(', ')||'—')}</p><p>Thuộc tính nguyên gốc: ${esc(attrs||'Không có nhãn bổ sung')}</p>${hasPhon?'<p>Nhãn phon được giữ làm metadata nguồn; chưa đủ căn cứ để tạo cạnh biểu âm.</p>':''}${glyph.issues.length?`<p>Lưu ý nguồn: ${glyph.issues.length} trường hợp nhóm/part/vị trí cần chú ý; xem báo cáo dữ liệu.</p>`:''}`;
- }
+ function showEvidence(occurrence){const c=context(),o=occurrence||c?.occurrence;$('graphEvidence').textContent=o?.partial?'Đây chỉ là một phần của chữ.':o?.variant?'Dạng thành phần trong chữ này có thể khác dạng đứng riêng.':'Chọn thành phần để xem các nét tương ứng.'}
  function highlight(id){const o=engine?.occurrences.get(id);const ids=o&&o.contextId===currentGlyph?.id?new Set(o.strokeIds):null;$('graphVector').querySelectorAll('.glyph-stroke').forEach(path=>{path.classList.toggle('dimmed',Boolean(ids&&!ids.has(path.dataset.stroke)));path.classList.toggle('highlighted',Boolean(ids?.has(path.dataset.stroke)))});if(o)showEvidence(o)}
- function highlightOccurrences(values){const matches=values.map(id=>engine.occurrences.get(id)).filter(o=>o?.contextId===currentGlyph?.id);if(!matches.length)return;const ids=new Set(matches.flatMap(o=>o.strokeIds));$('graphVector').querySelectorAll('.glyph-stroke').forEach(path=>{path.classList.toggle('dimmed',!ids.has(path.dataset.stroke));path.classList.toggle('highlighted',ids.has(path.dataset.stroke))});showEvidence(matches[0]);const p=document.createElement('p');p.textContent='Các occurrence khớp: '+matches.map(o=>o.evidenceLocator).join('; ');$('graphEvidence').appendChild(p)}
+ function highlightOccurrences(values){const matches=values.map(id=>engine.occurrences.get(id)).filter(o=>o?.contextId===currentGlyph?.id);if(!matches.length)return;const ids=new Set(matches.flatMap(o=>o.strokeIds));$('graphVector').querySelectorAll('.glyph-stroke').forEach(path=>{path.classList.toggle('dimmed',!ids.has(path.dataset.stroke));path.classList.toggle('highlighted',ids.has(path.dataset.stroke))});showEvidence(matches[0]);const p=document.createElement('p');p.textContent='Đã tô phần nét khớp trong chữ này.';$('graphEvidence').appendChild(p)}
  function drawVector(c){
   $('graphVector').replaceChildren();$('graphLegend').replaceChildren();currentGlyph=c?.glyph||null;
   if(!currentGlyph){$('graphVectorNote').textContent='Không có nét vector đứng riêng trong snapshot.';return}
@@ -59,7 +51,7 @@ window.KanjiGraphUI=(()=>{
   const c=context();if(!c)return;
   const n=c.node,o=c.occurrence;
   $('detailActions').classList.add('hidden');
-  $('detailScroll').innerHTML=`<div class="graph-component-head"><span class="badge">${esc(kind(n))} · ngoài bản ghi Kanji học tập</span><h2 lang="ja">${esc(name(n))}</h2><div class="hanviet">${esc(hv(n))}</div><p>${esc(meaning(n))}</p><p>${esc(stateVi[engine.state(center)])}</p>${o?.partial?'<p>Một phần ký tự theo nhãn partial; không trình bày như chữ hoàn chỉnh.</p>':''}${o?.incompleteParts?'<p>Nguồn chỉ có một phần dãy part; chưa xác nhận thành phần trọn vẹn.</p>':''}<p>Ngữ cảnh: ${esc(c.glyph?.character||'Chưa có glyph đứng riêng')}. Thành phần ở chữ cha có thể khác dạng đứng độc lập.</p><p>${o?.children.length||0} nhánh con theo nguồn. Có thể chuyển sang Truy ngược để tiếp tục khám phá.</p></div><section class="section"><h3>Bằng chứng</h3><p class="hint">${esc(o?.evidenceLocator||'Không có locator glyph đứng riêng')} · KanjiVG</p></section>`;
+  $('detailScroll').innerHTML=`<div class="graph-component-head"><span class="badge">${esc(kind(n))} · ngoài bản ghi Kanji học tập</span><h2 lang="ja">${esc(name(n))}</h2><div class="hanviet">${esc(hv(n))}</div><p>${esc(meaning(n))}</p><p>${esc(stateVi[engine.state(center)])}</p>${o?.partial?'<p>Một phần ký tự theo nhãn partial; không trình bày như chữ hoàn chỉnh.</p>':''}${o?.incompleteParts?'<p>Nguồn chỉ có một phần dãy part; chưa xác nhận thành phần trọn vẹn.</p>':''}<p>Ngữ cảnh: ${esc(c.glyph?.character||'Chưa có glyph đứng riêng')}. Thành phần ở chữ cha có thể khác dạng đứng độc lập.</p><p>${o?.children.length||0} nhánh con theo nguồn. Có thể chuyển sang Truy ngược để tiếp tục khám phá.</p></div>`;
  }
  function renderHistory(){
   $('graphBack').disabled=historyIndex<=0;$('graphForward').disabled=historyIndex>=history.length-1;$('graphHome').disabled=!initial;
@@ -112,12 +104,12 @@ window.KanjiGraphUI=(()=>{
     if(radicalId&&!physical.number){visible.push({id:groupId,nodeId:radicalId,value:radicalId,depth:1});edges.push({source:'center',target:groupId,type:'HAS_RADICAL'})}
     for(const row of rows){visible.push({id:'peer:'+row.id,nodeId:row.id,value:row.id,depth:2});edges.push({source:'peer:'+row.id,target:groupId,type:'HAS_RADICAL'})}
     for(const edge of engine.dictionaryEdges.filter(e=>e.type==='RADICAL_VARIANT'&&e.target===radicalId)){visible.push({id:'variant:'+edge.source,nodeId:edge.source,value:edge.source,depth:1});edges.push({source:'variant:'+edge.source,target:groupId,type:'RADICAL_VARIANT'})}
-    drawGraph(visible,edges,{relation});$('graphSource').textContent='KANJIDIC2 · Bộ thủ từ điển';
-   }else{visible=[{id:'center',nodeId:c.node.id,value:center,depth:0},...rows.map(r=>({id:'peer:'+r.id,nodeId:r.id,value:r.id,depth:1}))];drawGraph(visible,rows.map(r=>({source:mode==='reverse'?'peer:'+r.id:'center',target:mode==='reverse'?'center':'peer:'+r.id,type:relation})),{relation});$('graphSource').textContent='KanjiVG · Nhãn hình dạng';}
+    drawGraph(visible,edges,{relation});$('graphSource').textContent='Bộ thủ';
+   }else{visible=[{id:'center',nodeId:c.node.id,value:center,depth:0},...rows.map(r=>({id:'peer:'+r.id,nodeId:r.id,value:r.id,depth:1}))];drawGraph(visible,rows.map(r=>({source:mode==='reverse'?'peer:'+r.id:'center',target:mode==='reverse'?'center':'peer:'+r.id,type:relation})),{relation});$('graphSource').textContent='Chữ có hình dạng liên quan';}
    truncated=total>rows.length;
    if(!rows.length){$('graphEmpty').classList.remove('hidden');$('graphEmpty').textContent='Không có chữ phù hợp với quan hệ và cấp đang chọn.'}
   }
-  if(mode==='decomposition'||mode==='dna')$('graphSource').textContent='KanjiVG · Phân rã hình dạng';
+  if(mode==='decomposition'||mode==='dna')$('graphSource').textContent='Cấu tạo chữ';
   $('graphCount').textContent=mode==='decomposition'||mode==='dna'?`${visible.length} nhóm trong ngữ cảnh${truncated?(mode==='dna'?' · đã cắt bớt theo giới hạn 100 nhóm / 12 tầng; chọn nhóm để xem riêng':' · còn nhánh chưa mở'):''}`:`${total} chữ liên quan · hiện tối đa 18 · ${relation==='HAS_RADICAL'?'cùng bộ từ điển':relation==='SHARED_COMPONENT'?'chung nhãn hình dạng':'chứa theo nhãn hình dạng'}`;
   if(isComponent())renderComponentDetail();window.KanjiWorkspace?.detail();metrics.renders.push(performance.now()-started);
  }

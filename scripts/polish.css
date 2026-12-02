@@ -1,0 +1,4 @@
+#aboutDialog{width:min(760px,94vw);max-height:88dvh;overflow:auto;border:1px solid var(--line);border-radius:14px;background:var(--panel);color:var(--ink);padding:22px;font:14px/1.6 var(--font)}
+#aboutDialog::backdrop{background:#101827a8}#aboutDialog header{display:flex;justify-content:space-between;align-items:start;gap:15px}#aboutDialog h2{margin:0}#aboutSources section{padding:12px 0;border-top:1px solid var(--line)}#aboutDialog pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px}#aboutDialog a{color:var(--accent)}
+.graph-inspector details:has(#graphEvidence){display:none}.graph-source{display:none}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:0s!important}}
