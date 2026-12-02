@@ -23,7 +23,8 @@ function projectNode(next,old){
  if(next.hanVietSelection){
   assert(patch,next.id);const previousValidation=next.hanVietSelection.previousValidation;
   const previousMissingFields=next.hanVietSelection.previousMissingFields;
-  assert.deepEqual(next.hanVietSelection,{previousPrimary:old.hanViet,...patch,sourceId:'hanviet-editorial',...(previousValidation?{previousValidation}:{}),...(previousMissingFields?{previousMissingFields}:{})},next.id);
+  const compatibility=next.jlptLevel&&require('../data/hanviet-practice-compatibility.json').records[next.character];
+  assert.deepEqual(next.hanVietSelection,{previousPrimary:old.hanViet,previousAlternatives:old.hanVietAlternatives||[],...patch,sourceId:'hanviet-editorial',...(compatibility?{practiceCompatibility:compatibility}:{}),...(previousValidation?{previousValidation}:{}),...(previousMissingFields?{previousMissingFields}:{})},next.id);
   assert.equal(next.hanViet,patch.primary,next.id);
   const aliases=[...new Set(patch.sourceAlternatives)].filter(v=>v!==patch.primary);
   assert.deepEqual(next.hanVietAlternatives,aliases,next.id);

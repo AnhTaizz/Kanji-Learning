@@ -5,6 +5,10 @@ def apply_hanviet(root,bundle):
     path=root/'data/hanviet-curated.json'
     if not path.exists():return
     data=json.loads(path.read_text(encoding='utf8'))
+    compatibility=json.loads((root/'data/hanviet-practice-compatibility.json').read_text(encoding='utf8'))
+    if set(compatibility)!={'version','baseline','records'} or compatibility['version']!=1 or compatibility['baseline']!='6a69bfea2903cf12892cd15a19f8990355db8ae1':raise ValueError('Unsupported prior practice checkpoint')
+    for ch,entry in compatibility['records'].items():
+        if ch not in data['records'] or set(entry)!={'primary','alternatives','version'} or len(entry['version'])!=16 or any(c not in '0123456789abcdef' for c in entry['version']):raise ValueError('Invalid prior practice evidence: '+ch)
     if set(data)!={'version','reviewStatus','sources','records','words'} or data['version']!=1:raise ValueError('Unsupported Han Viet curation')
     nodes=bundle['records']+bundle['componentNodes']+bundle['radicals'];by_char={r['character']:r for r in bundle['componentNodes'] if r.get('kind')=='component'}
     by_char.update({r['character']:r for r in bundle['records']})
@@ -15,9 +19,10 @@ def apply_hanviet(root,bundle):
         matched=[n for n in nodes if n.get('character')==ch and (n.get('jlptLevel') or n.get('kind')=='component' or n.get('number'))]
         if not matched:raise ValueError('Missing Han Viet character: '+ch)
         for n in matched:
-            old=n.get('hanViet');aliases=list(dict.fromkeys(patch['sourceAlternatives']))
+            old=n.get('hanViet');previous_aliases=copy.deepcopy(n.get('hanVietAlternatives',[]));aliases=list(dict.fromkeys(patch['sourceAlternatives']))
             n['hanViet']=patch['primary'];n['hanVietAlternatives']=[v for v in aliases if v!=patch['primary']]
-            n['hanVietSelection']={'previousPrimary':old,**copy.deepcopy(patch),'sourceId':'hanviet-editorial'}
+            n['hanVietSelection']={'previousPrimary':old,'previousAlternatives':previous_aliases,**copy.deepcopy(patch),'sourceId':'hanviet-editorial'}
+            if n.get('jlptLevel') and ch in compatibility['records']:n['hanVietSelection']['practiceCompatibility']=copy.deepcopy(compatibility['records'][ch])
             if n.get('jlptLevel'):
                 prior=copy.deepcopy(n['validationStatus']);n['hanVietSelection']['previousValidation']=prior
                 n['validationStatus']={**prior,'hanViet':'source-context-selection-independent-pending' if patch['primary'] else 'contextual-hanviet-unverified'}

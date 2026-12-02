@@ -1,0 +1,869 @@
+{
+  "version": 1,
+  "baseline": "6a69bfea2903cf12892cd15a19f8990355db8ae1",
+  "records": {
+    "会": {
+      "primary": "Hội",
+      "alternatives": [
+        "Cối",
+        "Hụi"
+      ],
+      "version": "377c420170003f2d"
+    },
+    "発": {
+      "primary": "Phát",
+      "alternatives": [
+        "Bát"
+      ],
+      "version": "a7a32013d88a433d"
+    },
+    "場": {
+      "primary": "Trường",
+      "alternatives": [
+        "Tràng"
+      ],
+      "version": "2c919d954d206d0f"
+    },
+    "正": {
+      "primary": "Chính",
+      "alternatives": [
+        "Chánh"
+      ],
+      "version": "716baf49e8dabca7"
+    },
+    "台": {
+      "primary": "Đài",
+      "alternatives": [
+        "Thai",
+        "Di"
+      ],
+      "version": "26a7598381ae2bdf"
+    },
+    "料": {
+      "primary": "Liệu",
+      "alternatives": [
+        "Liêu"
+      ],
+      "version": "c511153833ca172a"
+    },
+    "着": {
+      "primary": "Trước",
+      "alternatives": [
+        "Hồ",
+        "Trứ",
+        "Trữ"
+      ],
+      "version": "5a8992a8859965fc"
+    },
+    "医": {
+      "primary": "Y",
+      "alternatives": [
+        "Ế",
+        "Ỷ",
+        "I",
+        "Ỉ"
+      ],
+      "version": "68afb86bb93cd4b9"
+    },
+    "飲": {
+      "primary": "Ẩm",
+      "alternatives": [
+        "Ấm",
+        "Hẩm",
+        "Ỡm"
+      ],
+      "version": "f738230aaa3ae05c"
+    },
+    "内": {
+      "primary": "Nội",
+      "alternatives": [
+        "Nạp",
+        "Nói",
+        "Nòi",
+        "Nồi",
+        "Nỗi",
+        "Nụi"
+      ],
+      "version": "47fa93228ac8185a"
+    },
+    "戦": {
+      "primary": "Chiến",
+      "alternatives": [],
+      "version": "443fd06619a1235e"
+    },
+    "治": {
+      "primary": "Trị",
+      "alternatives": [
+        "Trì"
+      ],
+      "version": "deab478d33db824b"
+    },
+    "機": {
+      "primary": "Cơ",
+      "alternatives": [
+        "Ky"
+      ],
+      "version": "3fb82a0a87998e3a"
+    },
+    "数": {
+      "primary": "Số",
+      "alternatives": [
+        "Sác",
+        "Sổ",
+        "Xúc",
+        "Sỗ",
+        "Sộ",
+        "Xọ"
+      ],
+      "version": "e6d587710edddbb5"
+    },
+    "予": {
+      "primary": "Dư",
+      "alternatives": [
+        "Dữ"
+      ],
+      "version": "384445f4aaf06e6a"
+    },
+    "参": {
+      "primary": "Tham",
+      "alternatives": [
+        "Sâm",
+        "Tam",
+        "Tảm",
+        "Xam",
+        "Khươm"
+      ],
+      "version": "6ca18f6551fc879b"
+    },
+    "任": {
+      "primary": "Nhậm",
+      "alternatives": [
+        "Nhâm"
+      ],
+      "version": "9ee8c48fceb61fc3"
+    },
+    "示": {
+      "primary": "Thị",
+      "alternatives": [
+        "Kì"
+      ],
+      "version": "421880a640eb3322"
+    },
+    "容": {
+      "primary": "Dung",
+      "alternatives": [
+        "Dong"
+      ],
+      "version": "1e56caf4a0763f6a"
+    },
+    "説": {
+      "primary": "Thuyết",
+      "alternatives": [
+        "Duyệt",
+        "Thoát",
+        "Thuế",
+        "Thót",
+        "Thốt"
+      ],
+      "version": "ff5780aa6e149f1a"
+    },
+    "収": {
+      "primary": "Thu",
+      "alternatives": [
+        "Thâu",
+        "Thua"
+      ],
+      "version": "d8eaf0120fe268b6"
+    },
+    "断": {
+      "primary": "Đoạn",
+      "alternatives": [
+        "Đoán",
+        "Đón"
+      ],
+      "version": "c6f3bdb10bbc2067"
+    },
+    "訪": {
+      "primary": "Phỏng",
+      "alternatives": [
+        "Phóng"
+      ],
+      "version": "913ff1a76a8d7b95"
+    },
+    "乗": {
+      "primary": "Thừa",
+      "alternatives": [
+        "Thặng"
+      ],
+      "version": "7e26000ceae0ec14"
+    },
+    "伝": {
+      "primary": "Truyền",
+      "alternatives": [
+        "Truyện"
+      ],
+      "version": "a3d241c6eb216f9e"
+    },
+    "退": {
+      "primary": "Thoái",
+      "alternatives": [
+        "Thối"
+      ],
+      "version": "01eb407c39b4eaa0"
+    },
+    "差": {
+      "primary": "Sai",
+      "alternatives": [
+        "Soa",
+        "Si",
+        "Sái"
+      ],
+      "version": "7d5da649f5450d4b"
+    },
+    "単": {
+      "primary": "Đơn",
+      "alternatives": [
+        "Đan",
+        "Đạn",
+        "Thiền"
+      ],
+      "version": "8fb567540282e1c2"
+    },
+    "降": {
+      "primary": "Giáng",
+      "alternatives": [
+        "Hàng"
+      ],
+      "version": "459560091f2e2e29"
+    },
+    "込": {
+      "primary": null,
+      "alternatives": [],
+      "version": "8269901a06162848"
+    },
+    "払": {
+      "primary": "Phất",
+      "alternatives": [
+        "Bật"
+      ],
+      "version": "53f70d7743a18e7d"
+    },
+    "探": {
+      "primary": "Thám",
+      "alternatives": [
+        "Tham"
+      ],
+      "version": "bf22b1bd423513c3"
+    },
+    "盗": {
+      "primary": "Đạo",
+      "alternatives": [
+        "Bàn"
+      ],
+      "version": "b900ea51397454e9"
+    },
+    "畑": {
+      "primary": null,
+      "alternatives": [],
+      "version": "e051b2cd11aa156f"
+    },
+    "晩": {
+      "primary": "Vãn",
+      "alternatives": [
+        "Hào",
+        "Mạn",
+        "Man"
+      ],
+      "version": "2221182c76ec1dd6"
+    },
+    "幾": {
+      "primary": "Kỉ",
+      "alternatives": [
+        "Ki",
+        "Kí"
+      ],
+      "version": "7128d75a06294582"
+    },
+    "区": {
+      "primary": "Khu",
+      "alternatives": [
+        "Âu"
+      ],
+      "version": "e4d7e2ed020b2db1"
+    },
+    "税": {
+      "primary": "Thuế",
+      "alternatives": [
+        "Thoát",
+        "Thối",
+        "Thuê"
+      ],
+      "version": "3e62f4db870508cb"
+    },
+    "営": {
+      "primary": "Doanh",
+      "alternatives": [
+        "Dinh"
+      ],
+      "version": "43a07464ab071e5a"
+    },
+    "担": {
+      "primary": "Đảm",
+      "alternatives": [
+        "Đam",
+        "Đãn",
+        "Đản",
+        "Đẵm",
+        "Đán",
+        "Đắn",
+        "Đẵn",
+        "Dằng",
+        "Đét",
+        "Đởm",
+        "Dứt",
+        "Đứt",
+        "Tạ"
+      ],
+      "version": "8368b674f228e5d2"
+    },
+    "採": {
+      "primary": "Thái",
+      "alternatives": [
+        "Thải"
+      ],
+      "version": "fb4e76218750439b"
+    },
+    "将": {
+      "primary": "Tướng",
+      "alternatives": [
+        "Thương",
+        "Tương"
+      ],
+      "version": "90b28838b0a06468"
+    },
+    "般": {
+      "primary": "Bàn",
+      "alternatives": [
+        "Ban",
+        "Bát"
+      ],
+      "version": "173fb13a8c1d1de2"
+    },
+    "芸": {
+      "primary": "Nghệ",
+      "alternatives": [],
+      "version": "c5d38e12455eb036"
+    },
+    "爆": {
+      "primary": "Bộc",
+      "alternatives": [
+        "Bạo",
+        "Bạc"
+      ],
+      "version": "4ece955d018f46fb"
+    },
+    "帯": {
+      "primary": "Đới",
+      "alternatives": [
+        "Đái",
+        "Đai"
+      ],
+      "version": "9e4801c95f8bfa21"
+    },
+    "豊": {
+      "primary": "Phong",
+      "alternatives": [
+        "Lễ"
+      ],
+      "version": "5b28ee54b76ce120"
+    },
+    "刊": {
+      "primary": "San",
+      "alternatives": [
+        "Khan"
+      ],
+      "version": "2fdf786ea2891010"
+    },
+    "刺": {
+      "primary": "Thích",
+      "alternatives": [
+        "Thứ"
+      ],
+      "version": "63e9f1dc84e84680"
+    },
+    "刷": {
+      "primary": "Xoát",
+      "alternatives": [
+        "Loát"
+      ],
+      "version": "a06f863de4678749"
+    },
+    "鋭": {
+      "primary": "Nhuệ",
+      "alternatives": [
+        "Duệ"
+      ],
+      "version": "9a9d59bf7e4552b7"
+    },
+    "拝": {
+      "primary": "Bái",
+      "alternatives": [],
+      "version": "e554faceed5281f6"
+    },
+    "乾": {
+      "primary": "Can",
+      "alternatives": [
+        "Kiền"
+      ],
+      "version": "209424d05f9372d4"
+    },
+    "湿": {
+      "primary": "Thấp",
+      "alternatives": [
+        "Chập",
+        "Sấp"
+      ],
+      "version": "1cb8351e51344d72"
+    },
+    "机": {
+      "primary": "Kỉ",
+      "alternatives": [
+        "Cơ",
+        "Ki",
+        "Ky",
+        "Kỷ"
+      ],
+      "version": "48d02d52730e8412"
+    },
+    "挟": {
+      "primary": "Hiệp",
+      "alternatives": [
+        "Cáp",
+        "Tiệp",
+        "Giáp"
+      ],
+      "version": "503ec83d59b34ab9"
+    },
+    "伺": {
+      "primary": "Tứ",
+      "alternatives": [
+        "Tý"
+      ],
+      "version": "317a7b10c9c28ce4"
+    },
+    "援": {
+      "primary": "Viện",
+      "alternatives": [
+        "Viên"
+      ],
+      "version": "e61a594d03f03d57"
+    },
+    "条": {
+      "primary": "Điều",
+      "alternatives": [
+        "Thiêu",
+        "Điêu"
+      ],
+      "version": "29a7ccb48026df52"
+    },
+    "監": {
+      "primary": "Giám",
+      "alternatives": [
+        "Giam"
+      ],
+      "version": "d89c9481bf1c4a4d"
+    },
+    "従": {
+      "primary": "Tòng",
+      "alternatives": [
+        "Tùng",
+        "Tuồng"
+      ],
+      "version": "5baf9c1c9b8befae"
+    },
+    "浜": {
+      "primary": "Tân",
+      "alternatives": [],
+      "version": "872efc91dda84b59"
+    },
+    "創": {
+      "primary": "Sáng",
+      "alternatives": [
+        "Sang"
+      ],
+      "version": "5685c3f009577ace"
+    },
+    "継": {
+      "primary": "Kế",
+      "alternatives": [
+        "Bối"
+      ],
+      "version": "1b32983c2a4f7052"
+    },
+    "司": {
+      "primary": "Tư",
+      "alternatives": [
+        "Ti"
+      ],
+      "version": "b243feaa70aaff92"
+    },
+    "脱": {
+      "primary": "Thoát",
+      "alternatives": [
+        "Đoái",
+        "Thoắt",
+        "Thoạt",
+        "Xoát"
+      ],
+      "version": "41e4ee848429c0f2"
+    },
+    "載": {
+      "primary": "Tải",
+      "alternatives": [
+        "Tái",
+        "Tại"
+      ],
+      "version": "a817ae816960c9db"
+    },
+    "択": {
+      "primary": "Trạch",
+      "alternatives": [
+        "Mân",
+        "Thước",
+        "Xách"
+      ],
+      "version": "2e915a02826031e2"
+    },
+    "徴": {
+      "primary": "Trưng",
+      "alternatives": [
+        "Chủy",
+        "Chuỷ",
+        "Trừng",
+        "Chưng"
+      ],
+      "version": "f9d16d9f0accebab"
+    },
+    "属": {
+      "primary": "Thuộc",
+      "alternatives": [
+        "Chú",
+        "Chúc",
+        "Thục"
+      ],
+      "version": "1f95c5d9cdeca6f5"
+    },
+    "枠": {
+      "primary": null,
+      "alternatives": [],
+      "version": "0ae2de9b38a29d35"
+    },
+    "沖": {
+      "primary": "Xung",
+      "alternatives": [
+        "Trùng"
+      ],
+      "version": "2cad24b26bd4cd96"
+    },
+    "併": {
+      "primary": "Tịnh",
+      "alternatives": [
+        "Bính",
+        "Tinh",
+        "Tính"
+      ],
+      "version": "f54d2ab025dc4660"
+    },
+    "挑": {
+      "primary": "Thiêu",
+      "alternatives": [
+        "Thiểu",
+        "Thao"
+      ],
+      "version": "fe62a1dbb7705bed"
+    },
+    "仮": {
+      "primary": "Giả",
+      "alternatives": [
+        "Giá"
+      ],
+      "version": "d2fc122ae97811a2"
+    },
+    "縄": {
+      "primary": "Thằng",
+      "alternatives": [
+        "Mẫn"
+      ],
+      "version": "8cb69eb3a41fd541"
+    },
+    "揺": {
+      "primary": "Dao",
+      "alternatives": [
+        "Đao",
+        "Diêu"
+      ],
+      "version": "3ab08a817d1deead"
+    },
+    "索": {
+      "primary": "Sách",
+      "alternatives": [
+        "Tác"
+      ],
+      "version": "5d207ae355817da9"
+    },
+    "斎": {
+      "primary": "Trai",
+      "alternatives": [
+        "Chái",
+        "Chay",
+        "Trơi"
+      ],
+      "version": "85d8548b446f1723"
+    },
+    "較": {
+      "primary": "Giảo",
+      "alternatives": [
+        "Giác",
+        "Giếu"
+      ],
+      "version": "158d9998d398200c"
+    },
+    "犠": {
+      "primary": "Hy",
+      "alternatives": [],
+      "version": "94e1f7068a32e088"
+    },
+    "斉": {
+      "primary": "Tề",
+      "alternatives": [
+        "Tế",
+        "Tày",
+        "Tầy",
+        "Tè"
+      ],
+      "version": "17dbf73da7eae69d"
+    },
+    "尽": {
+      "primary": "Tận",
+      "alternatives": [
+        "Tẫn",
+        "Hết"
+      ],
+      "version": "44f24f7aa8780fba"
+    },
+    "桜": {
+      "primary": "Anh",
+      "alternatives": [
+        "Tí",
+        "Tý"
+      ],
+      "version": "71544e072d4ba9cd"
+    },
+    "句": {
+      "primary": "Cú",
+      "alternatives": [
+        "Câu",
+        "Cấu"
+      ],
+      "version": "1103f8775887b901"
+    },
+    "縦": {
+      "primary": "Túng",
+      "alternatives": [],
+      "version": "1669fa4d19788239"
+    },
+    "諮": {
+      "primary": "Tư",
+      "alternatives": [
+        "Ti"
+      ],
+      "version": "ad37afffd3f7777d"
+    },
+    "炉": {
+      "primary": "Lô",
+      "alternatives": [
+        "Lò",
+        "Lư"
+      ],
+      "version": "49ef1477cd2dd443"
+    },
+    "据": {
+      "primary": "Cứ",
+      "alternatives": [
+        "Cư"
+      ],
+      "version": "db43e2d6af3300e2"
+    },
+    "亜": {
+      "primary": "Á",
+      "alternatives": [
+        "A"
+      ],
+      "version": "4c11d1cd603b1eab"
+    },
+    "姫": {
+      "primary": "Cơ",
+      "alternatives": [],
+      "version": "ce5e019e172f221c"
+    },
+    "殴": {
+      "primary": "Ẩu",
+      "alternatives": [
+        "Ấu",
+        "Khu"
+      ],
+      "version": "1260e98ecd7aaa9a"
+    },
+    "穂": {
+      "primary": "Tuệ",
+      "alternatives": [
+        "Báng"
+      ],
+      "version": "8051f3fb2423138f"
+    },
+    "壮": {
+      "primary": "Tráng",
+      "alternatives": [
+        "Trang"
+      ],
+      "version": "7f68a44ae833e5dc"
+    },
+    "堤": {
+      "primary": "Đê",
+      "alternatives": [
+        "Đề"
+      ],
+      "version": "2c9453bdf22ceaef"
+    },
+    "柿": {
+      "primary": "Thị",
+      "alternatives": [
+        "Sĩ",
+        "Sỹ"
+      ],
+      "version": "c1d95fb210dfc43e"
+    },
+    "摂": {
+      "primary": "Nhiếp",
+      "alternatives": [],
+      "version": "d61a40f1c43b8e89"
+    },
+    "椿": {
+      "primary": "Xuân",
+      "alternatives": [
+        "Thung"
+      ],
+      "version": "49574e75c39c860d"
+    },
+    "醸": {
+      "primary": "Nhưỡng",
+      "alternatives": [],
+      "version": "a8ef49db17c46a61"
+    },
+    "鶏": {
+      "primary": "Kê",
+      "alternatives": [],
+      "version": "a4048e3af1f9abba"
+    },
+    "暁": {
+      "primary": "Hiểu",
+      "alternatives": [],
+      "version": "cc3e34548af5cde4"
+    },
+    "屯": {
+      "primary": "Đồn",
+      "alternatives": [
+        "Truân"
+      ],
+      "version": "3f288040a9cb0ebc"
+    },
+    "帥": {
+      "primary": "Súy",
+      "alternatives": [
+        "Suất"
+      ],
+      "version": "216b74ff091a603d"
+    },
+    "坑": {
+      "primary": "Khanh",
+      "alternatives": [
+        "Kháng",
+        "Ganh"
+      ],
+      "version": "2d3960df4a380fcd"
+    },
+    "呂": {
+      "primary": "Lữ",
+      "alternatives": [
+        "Lã"
+      ],
+      "version": "9853d7dc05a19e1e"
+    },
+    "錬": {
+      "primary": "Luyện",
+      "alternatives": [
+        "Chương",
+        "Rèn"
+      ],
+      "version": "b10199b6ba8cc25c"
+    },
+    "憧": {
+      "primary": "Sung",
+      "alternatives": [
+        "Tráng"
+      ],
+      "version": "e309cb2527ba4beb"
+    },
+    "綺": {
+      "primary": "Ỷ",
+      "alternatives": [
+        "Khỉ"
+      ],
+      "version": "035a4ba33333835d"
+    },
+    "喩": {
+      "primary": "Dụ",
+      "alternatives": [
+        "Du"
+      ],
+      "version": "834cbc42a3a0a342"
+    },
+    "塡": {
+      "primary": "Điền",
+      "alternatives": [
+        "Chấn",
+        "Điễn",
+        "Trấn",
+        "Trần",
+        "Đền"
+      ],
+      "version": "dfb66e70dd3bc5dc"
+    },
+    "弐": {
+      "primary": "Nhị",
+      "alternatives": [],
+      "version": "a94ba8518df8e60d"
+    },
+    "彙": {
+      "primary": "Vựng",
+      "alternatives": [
+        "Vị"
+      ],
+      "version": "b2932c393427bf45"
+    },
+    "楷": {
+      "primary": "Khải",
+      "alternatives": [
+        "Giai"
+      ],
+      "version": "61155a9abc5a029e"
+    },
+    "竣": {
+      "primary": "Thuân",
+      "alternatives": [
+        "Thuyên"
+      ],
+      "version": "5e2e40d3185856eb"
+    }
+  }
+}

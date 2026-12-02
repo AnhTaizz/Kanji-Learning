@@ -33,7 +33,8 @@ def project_node(new,old):
         assert patch,new['id']
         prior=new['hanVietSelection'].get('previousValidation')
         prior_missing=new['hanVietSelection'].get('previousMissingFields')
-        assert new['hanVietSelection']==dict(previousPrimary=old.get('hanViet'),**patch,sourceId='hanviet-editorial',**({'previousValidation':prior} if prior else {}),**({'previousMissingFields':prior_missing} if prior_missing is not None else {})),new['id']
+        compatibility=json.loads((Path(__file__).resolve().parents[1]/'data/hanviet-practice-compatibility.json').read_text(encoding='utf8'))['records'].get(new.get('character')) if new.get('jlptLevel') else None
+        assert new['hanVietSelection']==dict(previousPrimary=old.get('hanViet'),previousAlternatives=old.get('hanVietAlternatives',[]),**patch,sourceId='hanviet-editorial',**({'practiceCompatibility':compatibility} if compatibility else {}),**({'previousValidation':prior} if prior else {}),**({'previousMissingFields':prior_missing} if prior_missing is not None else {})),new['id']
         assert new['hanViet']==patch['primary'],new['id']
         aliases=list(dict.fromkeys(patch['sourceAlternatives']))
         assert new['hanVietAlternatives']==[v for v in aliases if v!=patch['primary']],new['id']

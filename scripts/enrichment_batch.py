@@ -7,6 +7,12 @@ ROOT=Path(__file__).resolve().parents[1]
 def main():
     p=argparse.ArgumentParser();p.add_argument('kind',choices=['vocabulary','mnemonics','labels','topics']);p.add_argument('--size',type=int,default=75);p.add_argument('--accept',type=Path);p.add_argument('--reviewed',action='store_true');p.add_argument('--input',type=Path);args=p.parse_args()
     bundle=json.loads((ROOT/'data/kanji.json').read_text(encoding='utf8'));manifest_path=ROOT/'data/enrichment-manifest.json';manifest=json.loads(manifest_path.read_text(encoding='utf8'));done=set()
+    # A new reading selection can be reviewed before the next full build.
+    # Resolve that authored input in memory; never edit generated knowledge here.
+    if args.kind=='mnemonics':
+        selections=json.loads((ROOT/'data/hanviet-curated.json').read_text(encoding='utf8'))['records']
+        for record in bundle['records']:
+            if record['character'] in selections:record['hanViet']=selections[record['character']]['primary']
     dictionary=None
     if args.kind=='labels':
         import gzip,xml.etree.ElementTree as ET

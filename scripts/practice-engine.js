@@ -36,6 +36,23 @@
   let cache=null;const metrics={initialized:false,indexMs:null};
   function ready(){if(cache)return cache;const start=performance.now(),records=new Map(bundle.records.map(r=>[r.id,r])),glyphs=new Map(bundle.graph.glyphs.map(g=>[g.rootNodeId,g])),entries=new Map(),forms=new Map(),sentences=new Map(),groups=new Map(bundle.learning.confusionGroups.map(g=>[g.id,g])),cards=[],byId=new Map(),excluded={meaning:[],builder:[],writing:[],freeRecall:[],readingUnresolved:[]};
    const nodeIndex=new Map([...bundle.records,...bundle.componentNodes].map(n=>[n.id,n]));
+   // Editorial notes alone do not change a question. Version the reading values
+   // actually used by that task, retaining legacy keys when its content agrees.
+   const selectedHVEvidence=(r,values)=>[{sourceId:'hanviet-editorial',locator:'data/hanviet-curated.json#'+r.character,version:fingerprint(JSON.stringify(values))}];
+   function readingEvidence(r,withAlternatives){
+    const s=r?.hanVietSelection;if(!s)return [];
+    const next=withAlternatives?unique([r.hanViet,...r.hanVietAlternatives]):[r.hanViet];
+    const saved=s.practiceCompatibility;
+    if(saved){const values=withAlternatives?unique([saved.primary,...saved.alternatives]):[saved.primary];if(JSON.stringify(next)===JSON.stringify(values))return [{sourceId:'hanviet-editorial',locator:'data/hanviet-curated.json#'+r.character,version:saved.version}];}
+    const prior=withAlternatives?(Array.isArray(s.previousAlternatives)?unique([s.previousPrimary,...s.previousAlternatives]):null):[s.previousPrimary];
+    return JSON.stringify(next)===JSON.stringify(prior)?[]:selectedHVEvidence(r,next);
+   }
+   function membershipEvidence(r,key){
+    const s=r.hanVietSelection;if(!s)return [];
+    const saved=s.practiceCompatibility;if(saved&&[saved.primary,...saved.alternatives].map(norm).includes(key))return [{sourceId:'hanviet-editorial',locator:'data/hanviet-curated.json#'+r.character,version:saved.version}];
+    const prior=Array.isArray(s.previousAlternatives)?[s.previousPrimary,...s.previousAlternatives].map(norm):null;
+    return prior?.includes(key)?[]:selectedHVEvidence(r,[key]);
+   }
    const hintKey=r=>JSON.stringify([norm(r.hanViet),(r.meaningNotes?.commonVi?.length?r.meaningNotes.commonVi:r.meaningVi).map(norm).sort()]),hintCounts=new Map();for(const r of records.values()){const key=hintKey(r);hintCounts.set(key,(hintCounts.get(key)||0)+1)}
    function add(type,targetId,kanjiIds,answers,context={},evidence=[]){
     answers=answers.filter(x=>typeof x==='string'&&x.trim());if(!type.startsWith('builder-'))answers=unique(answers);if(!answers.length)return;
@@ -47,7 +64,7 @@
     // These tasks show the glyph and use only canonical paths/parts. Preserve
     // the legacy, non-displayed hint in their signature when a reading is corrected.
     if(['builder-copy','stroke-order','guided-trace'].includes(type)&&row?.hanVietSelection)context={...context,hanViet:row.hanVietSelection.previousPrimary};
-    if(['kanji-hanviet','builder-recall','free-write'].includes(type)&&row?.hanVietSelection)evidence=[...evidence,{sourceId:'hanviet-editorial',locator:'data/hanviet-curated.json#'+row.character,version:fingerprint(JSON.stringify(row.hanVietSelection))}];
+    if(['kanji-hanviet','builder-recall','free-write'].includes(type))evidence=[...evidence,...readingEvidence(row,type==='kanji-hanviet')];
     const choice=type==='kanji-meaning'?meaningChoices.get(context.character):type==='word-kana'?kanaChoices.get(context.spelling):null;if(choice)context={...context,choice};
     const id='practice:'+type+':'+targetId,signature=JSON.stringify([VERSION,type,targetId,answers,context,evidence]),contentVersion=fingerprint(signature);
     const card={id,type,targetId,kanjiIds:unique(kanjiIds),answers,context,evidence,contentVersion,signature,key:id+'@'+contentVersion,eligibility:'eligible',reviewStatus:'source-concordant-editorial-review-pending'};
@@ -67,7 +84,7 @@
     }else{excluded.writing.push(r.id);excluded.freeRecall.push(r.id)}
    }
    const allByHV=new Map();for(const r of records.values())for(const key of unique([r.hanViet,...r.hanVietAlternatives].filter(Boolean).map(norm))){if(!allByHV.has(key))allByHV.set(key,[]);allByHV.get(key).push(r)}
-   for(const [key,primary] of byHV){const rows=allByHV.get(key);add('hanviet-kanji',fingerprint(key),rows.map(r=>r.id),rows.map(r=>r.character),{hanViet:primary[0].hanViet},rows.flatMap(r=>[{sourceId:'kanjidic2',locator:r.character},...(r.hanVietSelection?[{sourceId:'hanviet-editorial',locator:'data/hanviet-curated.json#'+r.character,version:fingerprint(JSON.stringify(r.hanVietSelection))}]:[])]))}
+   for(const [key,primary] of byHV){const rows=allByHV.get(key);add('hanviet-kanji',fingerprint(key),rows.map(r=>r.id),rows.map(r=>r.character),{hanViet:primary[0].hanViet},rows.flatMap(r=>[{sourceId:'kanjidic2',locator:r.character},...membershipEvidence(r,key)]))}
    const spellings=new Map();
    for(const e of bundle.lexicon.entries){entries.set(e.id,e);for(const f of e.combinations){const senses=legalSenses(e,f);if(!senses.length||f.kanjiOccurrences.some(o=>records.get(o.kanjiId)?.character!==[...f.spelling][o.characterIndex]))continue;const ids=unique(f.kanjiOccurrences.map(o=>o.kanjiId));forms.set(f.id,{entry:e,form:f,senses});if(!spellings.has(f.spelling))spellings.set(f.spelling,[]);spellings.get(f.spelling).push(f);
      for(const s of senses.filter(s=>s.meaningVi.length)){

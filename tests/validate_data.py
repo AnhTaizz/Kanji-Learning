@@ -103,7 +103,9 @@ def main():
                     actual=set(([r[field]] if r[field] else [])+r['hanVietAlternatives'])
                     if patch:
                         curated=json.loads((ROOT/'data/hanviet-curated.json').read_text(encoding='utf8'))['records'][r['character']]
-                        assert {k:v for k,v in patch.items() if k not in ['previousPrimary','previousValidation','sourceId']}==curated
+                        assert {k:v for k,v in patch.items() if k not in ['previousPrimary','previousAlternatives','practiceCompatibility','previousValidation','sourceId']}==curated
+                        assert isinstance(patch['previousAlternatives'],list) and len(patch['previousAlternatives'])==len(set(patch['previousAlternatives']))
+                        assert set(([patch['previousPrimary']] if patch['previousPrimary'] else [])+patch['previousAlternatives'])==set(values)
                         assert actual==set(curated['sourceAlternatives'])|({curated['primary']} if curated['primary'] else set())
                         assert any(e.get('sourceReadings')==values and e.get('version')==bundle['sources']['kanjidic2']['sha256Xml'] for e in curated['evidence'])
                         assert r[field]==curated['primary']

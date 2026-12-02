@@ -30713,6 +30713,102 @@
       ]
     },
     {
+      "entryId": "lex-jmdict-1155120",
+      "senseId": "jmdict-1155120:sense:2@b73d8e46647f",
+      "meaningVi": [
+        "Vượt quá, cao hơn, nhiều hơn hoặc xa hơn một mức, chẳng hạn mức mong đợi"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "beyond (e.g. one's expectations)",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "above",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "more than",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "further than",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1155120",
+      "senseId": "jmdict-1155120:sense:3@b73d8e46647f",
+      "meaningVi": [
+        "Những điều trên, phần đã nêu, nội dung nói trước đó"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "the above",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "the above-mentioned",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "the aforementioned",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "the foregoing",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1155120",
+      "senseId": "jmdict-1155120:sense:4@b73d8e46647f",
+      "meaningVi": [
+        "Đã… thì…, một khi…, vì đã… (dùng sau động từ)"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "since ...",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "seeing that ...",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "now that ...",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "once ...",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1155120",
+      "senseId": "jmdict-1155120:sense:5@b73d8e46647f",
+      "meaningVi": [
+        "Hết, chỉ có vậy, kết thúc tại đây"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "that's all",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "that is the end",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "the end",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
       "entryId": "lex-jmdict-1155150",
       "senseId": "jmdict-1155150:sense:1@b73d8e46647f",
       "meaningVi": [
@@ -31677,6 +31773,137 @@
         },
         {
           "text": "spoonful",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1165670",
+      "senseId": "jmdict-1165670:sense:2@b73d8e46647f",
+      "meaningVi": [
+        "Một chén, một ly rượu"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "one drink (of alcohol)",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1165670",
+      "senseId": "jmdict-1165670:sense:3@b73d8e46647f",
+      "meaningVi": [
+        "Đầy, đầy tràn, chật kín"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "full",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "filled (with)",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "brimming (with)",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "crowded",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "packed",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1165670",
+      "senseId": "jmdict-1165670:sense:4@b73d8e46647f",
+      "meaningVi": [
+        "Hết sức, hết cỡ, tới mức tối đa có thể"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "fully",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to capacity",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to the maximum",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "as much as possible",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1165670",
+      "senseId": "jmdict-1165670:sense:5@b73d8e46647f",
+      "meaningVi": [
+        "Nhiều, rất nhiều"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "a lot",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "much",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "many",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1165670",
+      "senseId": "jmdict-1165670:sense:6@b73d8e46647f",
+      "meaningVi": [
+        "Suốt cả…, toàn bộ…"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "all of ...",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "the entire ...",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1165670",
+      "senseId": "jmdict-1165670:sense:7@b73d8e46647f",
+      "meaningVi": [
+        "Một con mực, bạch tuộc, cua hoặc động vật tương tự (cách đếm)"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "one (squid, octopus, crab, etc.)",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1165670",
+      "senseId": "jmdict-1165670:sense:8@b73d8e46647f",
+      "meaningVi": [
+        "Một chiếc thuyền (cách đếm)"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "one (boat)",
           "{http://www.w3.org/XML/1998/namespace}lang": "eng"
         }
       ]
@@ -37356,6 +37583,19 @@
       ]
     },
     {
+      "entryId": "lex-jmdict-1255840",
+      "senseId": "jmdict-1255840:sense:1@b73d8e46647f",
+      "meaningVi": [
+        "Cuối tháng"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "end of the month",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
       "entryId": "lex-jmdict-1255880",
       "senseId": "jmdict-1255880:sense:1@b73d8e46647f",
       "meaningVi": [
@@ -38620,6 +38860,32 @@
       ]
     },
     {
+      "entryId": "lex-jmdict-1277880",
+      "senseId": "jmdict-1277880:sense:1@b73d8e46647f",
+      "meaningVi": [
+        "Lòng hiếu thảo, việc hiếu kính cha mẹ"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "filial piety",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1277880",
+      "senseId": "jmdict-1277880:sense:2@b73d8e46647f",
+      "meaningVi": [
+        "Sự tận tình, hết lòng phục vụ hoặc chăm sóc một người"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "showing devotion (to someone)",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
       "entryId": "lex-jmdict-1278400",
       "senseId": "jmdict-1278400:sense:1@b73d8e46647f",
       "meaningVi": [
@@ -38912,6 +39178,19 @@
         },
         {
           "text": "commuter belt",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1282570",
+      "senseId": "jmdict-1282570:sense:1@b73d8e46647f",
+      "meaningVi": [
+        "Mỏ khoáng sản, như mỏ vàng hoặc mỏ than"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "mine (gold, coal, etc.)",
           "{http://www.w3.org/XML/1998/namespace}lang": "eng"
         }
       ]
@@ -40062,6 +40341,32 @@
       ]
     },
     {
+      "entryId": "lex-jmdict-1294340",
+      "senseId": "jmdict-1294340:sense:1@b73d8e46647f",
+      "meaningVi": [
+        "Vợ con"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "wife and children",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1294340",
+      "senseId": "jmdict-1294340:sense:2@b73d8e46647f",
+      "meaningVi": [
+        "Vợ (nghĩa cổ)"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "wife",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
       "entryId": "lex-jmdict-1297800",
       "senseId": "jmdict-1297800:sense:1@b73d8e46647f",
       "meaningVi": [
@@ -40091,6 +40396,35 @@
         },
         {
           "text": "naval operation",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1298530",
+      "senseId": "jmdict-1298530:sense:1@b73d8e46647f",
+      "meaningVi": [
+        "Sách nhỏ, tập mỏng, tập truyện, tờ giới thiệu hoặc sổ nhỏ"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "book",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "booklet",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "story book",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "pamphlet",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "notebook",
           "{http://www.w3.org/XML/1998/namespace}lang": "eng"
         }
       ]
@@ -40138,6 +40472,23 @@
       "sourceGlosses": [
         {
           "text": "three years of age",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1299970",
+      "senseId": "jmdict-1299970:sense:1@b73d8e46647f",
+      "meaningVi": [
+        "Tam giác, hình tam giác"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "triangle",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "triangular shape",
           "{http://www.w3.org/XML/1998/namespace}lang": "eng"
         }
       ]
@@ -40534,6 +40885,44 @@
       ]
     },
     {
+      "entryId": "lex-jmdict-1303230",
+      "senseId": "jmdict-1303230:sense:1@b73d8e46647f",
+      "meaningVi": [
+        "Rừng trên núi, đất rừng"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "mountain forest",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "forest on a mountain",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "forest land",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "woodland",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1303230",
+      "senseId": "jmdict-1303230:sense:2@b73d8e46647f",
+      "meaningVi": [
+        "Núi và rừng"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "mountains and forests",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
       "entryId": "lex-jmdict-1304970",
       "senseId": "jmdict-1304970:sense:1@b73d8e46647f",
       "meaningVi": [
@@ -40907,6 +41296,27 @@
         },
         {
           "text": "children",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1307990",
+      "senseId": "jmdict-1307990:sense:1@b73d8e46647f",
+      "meaningVi": [
+        "Con cháu, hậu duệ"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "descendant",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "progeny",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "offspring",
           "{http://www.w3.org/XML/1998/namespace}lang": "eng"
         }
       ]
@@ -41698,6 +42108,45 @@
       "sourceGlosses": [
         {
           "text": "seven",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1319220",
+      "senseId": "jmdict-1319220:sense:1@b73d8e46647f",
+      "meaningVi": [
+        "Bảy; bảy cái"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "seven",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1319220",
+      "senseId": "jmdict-1319220:sense:2@b73d8e46647f",
+      "meaningVi": [
+        "Bảy tuổi"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "seven years of age",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1319220",
+      "senseId": "jmdict-1319220:sense:3@b73d8e46647f",
+      "meaningVi": [
+        "Bốn giờ theo hệ thống giờ cổ"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "four o'clock (old time system)",
           "{http://www.w3.org/XML/1998/namespace}lang": "eng"
         }
       ]
@@ -43035,6 +43484,482 @@
       ]
     },
     {
+      "entryId": "lex-jmdict-1338240",
+      "senseId": "jmdict-1338240:sense:2@b73d8e46647f",
+      "meaningVi": [
+        "Khởi hành, lên đường"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "to leave (on a journey)",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to depart",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to start out",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to set out",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1338240",
+      "senseId": "jmdict-1338240:sense:3@b73d8e46647f",
+      "meaningVi": [
+        "Tiến lên phía trước"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "to move forward",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1338240",
+      "senseId": "jmdict-1338240:sense:4@b73d8e46647f",
+      "meaningVi": [
+        "Đi tới, dẫn tới, đến được"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "to come to",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to get to",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to lead to",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to reach",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1338240",
+      "senseId": "jmdict-1338240:sense:5@b73d8e46647f",
+      "meaningVi": [
+        "Xuất hiện, hiện ra, được tìm thấy hoặc phát hiện, lộ ra, được trưng bày"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "to appear",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to come out",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to emerge",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to surface",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to come forth",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to turn up",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to be found",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to be detected",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to be discovered",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to be exposed",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to show",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to be exhibited",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to be on display",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1338240",
+      "senseId": "jmdict-1338240:sense:6@b73d8e46647f",
+      "meaningVi": [
+        "Xuất hiện trên ấn phẩm, được xuất bản, công bố, phát hành hoặc đưa vào danh sách"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "to appear (in print)",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to be published",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to be announced",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to be issued",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to be listed",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to come out",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1338240",
+      "senseId": "jmdict-1338240:sense:7@b73d8e46647f",
+      "meaningVi": [
+        "Tham dự, tham gia, dự thi, ra sân hoặc biểu diễn"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "to attend",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to participate",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to take part",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to enter (an event)",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to play in",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to perform",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1338240",
+      "senseId": "jmdict-1338240:sense:8@b73d8e46647f",
+      "meaningVi": [
+        "Được nói ra, nêu ra, nhắc tới hoặc đưa ra bàn"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "to be stated",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to be expressed",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to come up",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to be brought up",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to be raised",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1338240",
+      "senseId": "jmdict-1338240:sense:9@b73d8e46647f",
+      "meaningVi": [
+        "Bán được, có người mua"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "to sell",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1338240",
+      "senseId": "jmdict-1338240:sense:10@b73d8e46647f",
+      "meaningVi": [
+        "Vượt quá, vượt khỏi một mức"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "to exceed",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to go over",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1338240",
+      "senseId": "jmdict-1338240:sense:11@b73d8e46647f",
+      "meaningVi": [
+        "Nhô ra, chìa ra"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "to stick out",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to protrude",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1338240",
+      "senseId": "jmdict-1338240:sense:12@b73d8e46647f",
+      "meaningVi": [
+        "Bùng lên, phát sinh, bắt đầu hoặc bắt nguồn"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "to break out",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to occur",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to start",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to originate",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1338240",
+      "senseId": "jmdict-1338240:sense:13@b73d8e46647f",
+      "meaningVi": [
+        "Được tạo ra, sản sinh ra"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "to be produced",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1338240",
+      "senseId": "jmdict-1338240:sense:14@b73d8e46647f",
+      "meaningVi": [
+        "Xuất phát từ, có nguồn gốc từ"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "to come from",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to be derived from",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1338240",
+      "senseId": "jmdict-1338240:sense:15@b73d8e46647f",
+      "meaningVi": [
+        "Được cấp, nhận được, được đưa ra, được nộp hoặc được trả tiền"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "to be given",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to get",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to receive",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to be offered",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to be provided",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to be presented",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to be submitted",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to be handed in",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to be turned in",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to be paid",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1338240",
+      "senseId": "jmdict-1338240:sense:16@b73d8e46647f",
+      "meaningVi": [
+        "Ra nghe điện thoại, ra mở cửa hoặc ra tiếp"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "to answer (phone, door, etc.)",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to get",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1338240",
+      "senseId": "jmdict-1338240:sense:17@b73d8e46647f",
+      "meaningVi": [
+        "Tỏ thái độ, hành động, cư xử"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "to assume (an attitude)",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to act",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to behave",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1338240",
+      "senseId": "jmdict-1338240:sense:18@b73d8e46647f",
+      "meaningVi": [
+        "Tăng lên, đạt được, chẳng hạn tăng tốc độ"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "to pick up (speed, etc.)",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to gain",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1338240",
+      "senseId": "jmdict-1338240:sense:19@b73d8e46647f",
+      "meaningVi": [
+        "Chảy ra, tuôn ra hoặc chảy máu"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "to flow (e.g. tears)",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to run",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to bleed",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1338240",
+      "senseId": "jmdict-1338240:sense:20@b73d8e46647f",
+      "meaningVi": [
+        "Tốt nghiệp, học xong một trường"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "to graduate",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1338240",
+      "senseId": "jmdict-1338240:sense:21@b73d8e46647f",
+      "meaningVi": [
+        "Xuất tinh (cách nói thô tục)"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "to ejaculate",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to cum",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
       "entryId": "lex-jmdict-1339260",
       "senseId": "jmdict-1339260:sense:1@b73d8e46647f",
       "meaningVi": [
@@ -43893,6 +44818,19 @@
       ]
     },
     {
+      "entryId": "lex-jmdict-1348630",
+      "senseId": "jmdict-1348630:sense:1@b73d8e46647f",
+      "meaningVi": [
+        "Lúa mì"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "wheat",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
       "entryId": "lex-jmdict-1348870",
       "senseId": "jmdict-1348870:sense:1@b73d8e46647f",
       "meaningVi": [
@@ -44620,6 +45558,27 @@
       ]
     },
     {
+      "entryId": "lex-jmdict-1352570",
+      "senseId": "jmdict-1352570:sense:1@b73d8e46647f",
+      "meaningVi": [
+        "Lên, đi lên, leo lên"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "to ascend",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to go up",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to climb",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
       "entryId": "lex-jmdict-1352980",
       "senseId": "jmdict-1352980:sense:1@b73d8e46647f",
       "meaningVi": [
@@ -45037,6 +45996,19 @@
         },
         {
           "text": "foodstuffs",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1358660",
+      "senseId": "jmdict-1358660:sense:1@b73d8e46647f",
+      "meaningVi": [
+        "Sự thèm ăn, cảm giác muốn ăn"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "appetite (for food)",
           "{http://www.w3.org/XML/1998/namespace}lang": "eng"
         }
       ]
@@ -47039,6 +48011,23 @@
       ]
     },
     {
+      "entryId": "lex-jmdict-1398750",
+      "senseId": "jmdict-1398750:sense:1@b73d8e46647f",
+      "meaningVi": [
+        "Cặp song sinh, người sinh đôi"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "twins",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "twin",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
       "entryId": "lex-jmdict-1400050",
       "senseId": "jmdict-1400050:sense:1@b73d8e46647f",
       "meaningVi": [
@@ -48572,6 +49561,23 @@
       ]
     },
     {
+      "entryId": "lex-jmdict-1423480",
+      "senseId": "jmdict-1423480:sense:1@b73d8e46647f",
+      "meaningVi": [
+        "Chế độ tập quyền, quyền cai trị tập trung ở trung ương"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "centralized authoritarian rule",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "centralised authoritarian rule",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
       "entryId": "lex-jmdict-1424050",
       "senseId": "jmdict-1424050:sense:1@b73d8e46647f",
       "meaningVi": [
@@ -48799,6 +49805,32 @@
       "sourceGlosses": [
         {
           "text": "central nervous system",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1425160",
+      "senseId": "jmdict-1425160:sense:1@b73d8e46647f",
+      "meaningVi": [
+        "Sự ngộ độc, nhiễm độc"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "poisoning",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1425160",
+      "senseId": "jmdict-1425160:sense:2@b73d8e46647f",
+      "meaningVi": [
+        "Chứng nghiện, sự nghiện… (dùng làm hậu tố)"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "addiction",
           "{http://www.w3.org/XML/1998/namespace}lang": "eng"
         }
       ]
@@ -49361,6 +50393,27 @@
       ]
     },
     {
+      "entryId": "lex-jmdict-1429750",
+      "senseId": "jmdict-1429750:sense:2@b73d8e46647f",
+      "meaningVi": [
+        "Dài, kéo dài, lâu (nói về thời gian)"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "long (time)",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "protracted",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "prolonged",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
       "entryId": "lex-jmdict-1430080",
       "senseId": "jmdict-1430080:sense:1@b73d8e46647f",
       "meaningVi": [
@@ -49373,6 +50426,27 @@
         },
         {
           "text": "first-born son",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1430220",
+      "senseId": "jmdict-1430220:sense:1@b73d8e46647f",
+      "meaningVi": [
+        "Đỉnh, chóp, đỉnh núi"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "top",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "summit",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "peak",
           "{http://www.w3.org/XML/1998/namespace}lang": "eng"
         }
       ]
@@ -49679,6 +50753,27 @@
       "sourceGlosses": [
         {
           "text": "weather",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1439090",
+      "senseId": "jmdict-1439090:sense:1@b73d8e46647f",
+      "meaningVi": [
+        "Thiên tài, thần đồng; năng khiếu bẩm sinh"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "genius",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "prodigy",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "natural gift",
           "{http://www.w3.org/XML/1998/namespace}lang": "eng"
         }
       ]
@@ -51190,6 +52285,124 @@
       ]
     },
     {
+      "entryId": "lex-jmdict-1456360",
+      "senseId": "jmdict-1456360:sense:2@b73d8e46647f",
+      "meaningVi": [
+        "Tụng, ngâm, đọc thành tiếng có nhịp, chẳng hạn tụng kinh"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "to recite (e.g. a sutra)",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to chant",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1456360",
+      "senseId": "jmdict-1456360:sense:3@b73d8e46647f",
+      "meaningVi": [
+        "Đoán, dự đoán, nhìn thấu suy nghĩ hoặc ý định, bói đoán"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "to predict",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to guess",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to forecast",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to read (someone's thoughts)",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to see (e.g. into someone's heart)",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to divine",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1456360",
+      "senseId": "jmdict-1456360:sense:4@b73d8e46647f",
+      "meaningVi": [
+        "Đọc, phát âm một chữ, chẳng hạn một Kanji"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "to pronounce",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to read (e.g. a kanji)",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1456360",
+      "senseId": "jmdict-1456360:sense:5@b73d8e46647f",
+      "meaningVi": [
+        "Đọc hiểu hoặc giải mã chữ, biểu đồ, đồng hồ đo, bản nhạc; xem giờ"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "to decipher",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to read (a meter, graph, music, etc.)",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to tell (the time)",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1456360",
+      "senseId": "jmdict-1456360:sense:6@b73d8e46647f",
+      "meaningVi": [
+        "Đếm, ước lượng (nay chủ yếu dùng trong thành ngữ)"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "to count",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to estimate",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1456360",
+      "senseId": "jmdict-1456360:sense:7@b73d8e46647f",
+      "meaningVi": [
+        "Đọc Kanji theo âm thuần Nhật, tức âm Kun; cũng viết 訓む"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "to read (a kanji) with its native Japanese reading",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
       "entryId": "lex-jmdict-1456400",
       "senseId": "jmdict-1456400:sense:1@b73d8e46647f",
       "meaningVi": [
@@ -51934,6 +53147,23 @@
       ]
     },
     {
+      "entryId": "lex-jmdict-1466820",
+      "senseId": "jmdict-1466820:sense:1@b73d8e46647f",
+      "meaningVi": [
+        "Việc tắm, vào bồn tắm"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "bathing",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "going in the bath",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
       "entryId": "lex-jmdict-1467640",
       "senseId": "jmdict-1467640:sense:1@b73d8e46647f",
       "meaningVi": [
@@ -52204,6 +53434,94 @@
       "sourceGlosses": [
         {
           "text": "white",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1474910",
+      "senseId": "jmdict-1474910:sense:2@b73d8e46647f",
+      "meaningVi": [
+        "Trắng, để trắng, chưa tô hoặc chưa đánh dấu; sạch không tì vết"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "blank (e.g. paper)",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "uncolored",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "unmarked",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "spotless",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "immaculate",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1474910",
+      "senseId": "jmdict-1474910:sense:3@b73d8e46647f",
+      "meaningVi": [
+        "Vô tội, trong sạch, thuần khiết"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "innocent",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "not guilty",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "pure",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1474910",
+      "senseId": "jmdict-1474910:sense:4@b73d8e46647f",
+      "meaningVi": [
+        "Sáng, rực rỡ (nghĩa cổ)"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "bright",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "vivid",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1474910",
+      "senseId": "jmdict-1474910:sense:5@b73d8e46647f",
+      "meaningVi": [
+        "Non nớt, ngây thơ, chưa từng trải hoặc chưa tinh tế (nghĩa cổ)"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "inexperienced",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "naive",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "unrefined",
           "{http://www.w3.org/XML/1998/namespace}lang": "eng"
         }
       ]
@@ -52667,6 +53985,23 @@
         },
         {
           "text": "secret book",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1484870",
+      "senseId": "jmdict-1484870:sense:1@b73d8e46647f",
+      "meaningVi": [
+        "Hành vi sai trái, hư hỏng, phạm pháp của người trẻ"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "delinquency",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "misconduct",
           "{http://www.w3.org/XML/1998/namespace}lang": "eng"
         }
       ]
@@ -53595,6 +54930,65 @@
       ]
     },
     {
+      "entryId": "lex-jmdict-1503580",
+      "senseId": "jmdict-1503580:sense:1@b73d8e46647f",
+      "meaningVi": [
+        "Sự phân tán, phân bố, chia nhỏ hoặc phân quyền"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "dispersion",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "breakup",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "scattering",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "decentralization",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "decentralisation",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "distribution",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1503580",
+      "senseId": "jmdict-1503580:sense:2@b73d8e46647f",
+      "meaningVi": [
+        "Phương sai trong thống kê"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "variance",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1503580",
+      "senseId": "jmdict-1503580:sense:3@b73d8e46647f",
+      "meaningVi": [
+        "Sự phân tán trong hóa học hoặc tán sắc trong vật lý"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "dispersion",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
       "entryId": "lex-jmdict-1503870",
       "senseId": "jmdict-1503870:sense:1@b73d8e46647f",
       "meaningVi": [
@@ -53978,6 +55372,19 @@
       ]
     },
     {
+      "entryId": "lex-jmdict-1515040",
+      "senseId": "jmdict-1515040:sense:1@b73d8e46647f",
+      "meaningVi": [
+        "Trường cũ đã theo học"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "alma mater",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
       "entryId": "lex-jmdict-1515120",
       "senseId": "jmdict-1515120:sense:1@b73d8e46647f",
       "meaningVi": [
@@ -54230,6 +55637,19 @@
       ]
     },
     {
+      "entryId": "lex-jmdict-1524700",
+      "senseId": "jmdict-1524700:sense:1@b73d8e46647f",
+      "meaningVi": [
+        "Mỗi sáng, hằng sáng"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "every morning",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
       "entryId": "lex-jmdict-1524720",
       "senseId": "jmdict-1524720:sense:1@b73d8e46647f",
       "meaningVi": [
@@ -54242,6 +55662,49 @@
         },
         {
           "text": "daily",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1525780",
+      "senseId": "jmdict-1525780:sense:1@b73d8e46647f",
+      "meaningVi": [
+        "Tình huống khẩn cấp ít có khả năng xảy ra, trường hợp xấu nhất"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "(unlikely event of) emergency",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "the worst(-case scenario)",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "10000 to 1",
+          "g_type": "lit",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1525780",
+      "senseId": "jmdict-1525780:sense:2@b73d8e46647f",
+      "meaningVi": [
+        "Nếu chẳng may…, nếu có khả năng nhỏ là…"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "(if) by some chance",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "by some possibility",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "in the unlikely event that",
           "{http://www.w3.org/XML/1998/namespace}lang": "eng"
         }
       ]
@@ -55055,6 +56518,19 @@
       ]
     },
     {
+      "entryId": "lex-jmdict-1534880",
+      "senseId": "jmdict-1534880:sense:1@b73d8e46647f",
+      "meaningVi": [
+        "Thứ năm"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "Thursday",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
       "entryId": "lex-jmdict-1534890",
       "senseId": "jmdict-1534890:sense:1@b73d8e46647f",
       "meaningVi": [
@@ -55173,6 +56649,23 @@
         },
         {
           "text": "nighttime",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1536930",
+      "senseId": "jmdict-1536930:sense:1@b73d8e46647f",
+      "meaningVi": [
+        "Nửa đêm, giữa đêm"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "middle of the night",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "dead of night",
           "{http://www.w3.org/XML/1998/namespace}lang": "eng"
         }
       ]
@@ -55683,6 +57176,107 @@
       ]
     },
     {
+      "entryId": "lex-jmdict-1547720",
+      "senseId": "jmdict-1547720:sense:2@b73d8e46647f",
+      "meaningVi": [
+        "Làm… rồi quay lại (trợ động từ sau dạng て)"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "to come back",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to do ... and come back",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1547720",
+      "senseId": "jmdict-1547720:sense:3@b73d8e46647f",
+      "meaningVi": [
+        "Dần trở nên, ngày càng, tiếp tục đến hiện tại (trợ động từ sau dạng て)"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "to come to be",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to become",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to get",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to grow",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to continue",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1547720",
+      "senseId": "jmdict-1547720:sense:4@b73d8e46647f",
+      "meaningVi": [
+        "Bắt nguồn từ, do… gây ra, xuất phát từ"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "to come from",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to be caused by",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to derive from",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1547720",
+      "senseId": "jmdict-1547720:sense:5@b73d8e46647f",
+      "meaningVi": [
+        "Nói đến…, khi bàn đến…"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "to come to (e.g. \"when it comes to spinach ...\")",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1547720",
+      "senseId": "jmdict-1547720:sense:6@b73d8e46647f",
+      "meaningVi": [
+        "Tác động đến cơ thể hoặc tinh thần, khiến bị ảnh hưởng"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "to affect (the body or mind)",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to hit",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "to get to one",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
       "entryId": "lex-jmdict-1547900",
       "senseId": "jmdict-1547900:sense:1@b73d8e46647f",
       "meaningVi": [
@@ -55873,6 +57467,23 @@
         },
         {
           "text": "exchange student",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1552910",
+      "senseId": "jmdict-1552910:sense:1@b73d8e46647f",
+      "meaningVi": [
+        "Hạt, tiểu hạt"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "particle",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "grain",
           "{http://www.w3.org/XML/1998/namespace}lang": "eng"
         }
       ]
@@ -57290,6 +58901,57 @@
       ]
     },
     {
+      "entryId": "lex-jmdict-1579900",
+      "senseId": "jmdict-1579900:sense:1@b73d8e46647f",
+      "meaningVi": [
+        "Tiết mục sở trường, tài lẻ thường đem ra biểu diễn, sở trường của một người"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "one's favourite party trick (favorite)",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "one's specialty",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "one's forte",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1579900",
+      "senseId": "jmdict-1579900:sense:2@b73d8e46647f",
+      "meaningVi": [
+        "Số mười tám, thứ mười tám (đọc じゅうはちばん)"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "No. 18",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "eighteenth",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1579900",
+      "senseId": "jmdict-1579900:sense:3@b73d8e46647f",
+      "meaningVi": [
+        "Bộ mười tám vở kabuki tiêu biểu (cách gọi tắt, đọc じゅうはちばん)"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "repertoire of 18 kabuki plays",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
       "entryId": "lex-jmdict-1580290",
       "senseId": "jmdict-1580290:sense:1@b73d8e46647f",
       "meaningVi": [
@@ -57328,6 +58990,61 @@
       "sourceGlosses": [
         {
           "text": "palm (of the hand)",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1580480",
+      "senseId": "jmdict-1580480:sense:1@b73d8e46647f",
+      "meaningVi": [
+        "Khỏe mạnh, chắc khỏe, vững chắc, bền"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "healthy",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "robust",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "strong",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "solid",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "durable",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1580620",
+      "senseId": "jmdict-1580620:sense:1@b73d8e46647f",
+      "meaningVi": [
+        "Trắng tinh, trắng toát"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "pure white",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1580620",
+      "senseId": "jmdict-1580620:sense:2@b73d8e46647f",
+      "meaningVi": [
+        "Trống trơn, trắng xóa, chẳng hạn đầu óc hoặc tờ giấy"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "blank (e.g. mind, paper)",
           "{http://www.w3.org/XML/1998/namespace}lang": "eng"
         }
       ]
@@ -57696,6 +59413,27 @@
       ]
     },
     {
+      "entryId": "lex-jmdict-1583050",
+      "senseId": "jmdict-1583050:sense:1@b73d8e46647f",
+      "meaningVi": [
+        "Tóc bạc, tóc trắng"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "white hair",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "grey hair",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "gray hair",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
       "entryId": "lex-jmdict-1583090",
       "senseId": "jmdict-1583090:sense:1@b73d8e46647f",
       "meaningVi": [
@@ -57818,6 +59556,52 @@
       ]
     },
     {
+      "entryId": "lex-jmdict-1584530",
+      "senseId": "jmdict-1584530:sense:1@b73d8e46647f",
+      "meaningVi": [
+        "Đa dụng, dùng cho mọi mục đích"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "all-purpose",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "utility",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "universal",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1584530",
+      "senseId": "jmdict-1584530:sense:2@b73d8e46647f",
+      "meaningVi": [
+        "Toàn năng, có mọi khả năng; toàn diện, giỏi nhiều mặt"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "all-powerful",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "almighty",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "omnipotent",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "all-round (e.g. athlete)",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
       "entryId": "lex-jmdict-1584660",
       "senseId": "jmdict-1584660:sense:1@b73d8e46647f",
       "meaningVi": [
@@ -57893,6 +59677,27 @@
         },
         {
           "text": "6",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1586210",
+      "senseId": "jmdict-1586210:sense:2@b73d8e46647f",
+      "meaningVi": [
+        "Đèn, ngọn đèn, ánh đèn"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "(a) light",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "lights",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "lamp",
           "{http://www.w3.org/XML/1998/namespace}lang": "eng"
         }
       ]
@@ -58573,6 +60378,23 @@
         },
         {
           "text": "rank",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1590760",
+      "senseId": "jmdict-1590760:sense:1@b73d8e46647f",
+      "meaningVi": [
+        "Bãi sông, lòng sông cạn"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "dry riverbed",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "river beach",
           "{http://www.w3.org/XML/1998/namespace}lang": "eng"
         }
       ]
@@ -60035,6 +61857,32 @@
       ]
     },
     {
+      "entryId": "lex-jmdict-1601650",
+      "senseId": "jmdict-1601650:sense:2@b73d8e46647f",
+      "meaningVi": [
+        "Việc rút tiền từ tài khoản"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "withdrawal (of money from an account)",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1601650",
+      "senseId": "jmdict-1601650:sense:3@b73d8e46647f",
+      "meaningVi": [
+        "Vốn kiến thức và kinh nghiệm có thể vận dụng linh hoạt để ứng phó tình huống"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "variety of knowledge and experience useful for handling things impromptu",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
       "entryId": "lex-jmdict-1601830",
       "senseId": "jmdict-1601830:sense:1@b73d8e46647f",
       "meaningVi": [
@@ -60283,6 +62131,81 @@
         },
         {
           "text": "imperial edict",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1604590",
+      "senseId": "jmdict-1604590:sense:1@b73d8e46647f",
+      "meaningVi": [
+        "Sự ước tính, định giá; bản dự toán hoặc báo giá"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "estimate",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "estimation",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "valuation",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "quotation",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1604690",
+      "senseId": "jmdict-1604690:sense:1@b73d8e46647f",
+      "meaningVi": [
+        "Việc thăm hỏi, an ủi người đang ốm hoặc gặp chuyện không may"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "visit (to someone affected by illness or misfortune)",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "call",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "inquiry (about someone's health)",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "expression of sympathy",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1604690",
+      "senseId": "jmdict-1604690:sense:2@b73d8e46647f",
+      "meaningVi": [
+        "Thư hỏi thăm, thư chúc mau khỏe hoặc quà thăm hỏi, chia sẻ"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "letter of inquiry",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "letter of sympathy",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "get-well letter",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "gift (in token of one's sympathy)",
           "{http://www.w3.org/XML/1998/namespace}lang": "eng"
         }
       ]
@@ -60803,6 +62726,40 @@
       "sourceGlosses": [
         {
           "text": "uncle",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1611020",
+      "senseId": "jmdict-1611020:sense:1@b73d8e46647f",
+      "meaningVi": [
+        "Tại sao, để làm gì?"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "why?",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "what for?",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1611020",
+      "senseId": "jmdict-1611020:sense:2@b73d8e46647f",
+      "meaningVi": [
+        "Bằng cách nào, bằng phương tiện gì?"
+      ],
+      "sourceGlosses": [
+        {
+          "text": "how?",
+          "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+        },
+        {
+          "text": "by what means?",
           "{http://www.w3.org/XML/1998/namespace}lang": "eng"
         }
       ]

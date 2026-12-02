@@ -1,0 +1,101 @@
+character	topicIds	reasonVi
+尻	topic:body;topic:position	Chỉ mông, hông và phần phía sau.
+猫	topic:living	Chỉ mèo.
+幾	topic:quantity;topic:language	Dùng hỏi bao nhiêu và biểu thị một vài.
+脇	topic:body;topic:position	Chỉ nách, bên sườn hoặc một chỗ bên cạnh.
+鍋	topic:food;topic:daily	Chỉ nồi, chảo và dụng cụ đun nấu.
+袖	topic:daily	Chỉ tay áo; có nghĩa mở rộng là phần cánh, phần nối thêm.
+頃	topic:time	Chỉ lúc, khoảng thời gian.
+謎	topic:language;topic:mind	Chỉ câu đố, điều bí ẩn, điều cần giải đáp.
+挨	topic:movement;topic:language	Có nghĩa tới gần, đẩy mở; từ nguồn có chào hỏi.
+餌	topic:living;topic:food	Chỉ thức ăn cho động vật, mồi và con mồi.
+諦	topic:mind;topic:abstract	Có nghĩa từ bỏ, nhìn rõ và sự thật.
+僅	topic:quantity	Chỉ một chút, số lượng rất ít.
+戚	topic:family;topic:mind	Có nghĩa họ hàng và đau buồn.
+拶	topic:movement;topic:position	Chỉ ép sát, đến gần hoặc sắp tới.
+溺	topic:body;topic:mind	Có nghĩa chết đuối, chìm và đắm mình quá mức vào điều gì.
+籠	topic:daily;topic:living;topic:mind	Chỉ giỏ, lồng và việc khép mình hoặc dốc mình vào một việc.
+協	topic:people;topic:work	Chỉ hợp tác, cùng làm.
+総	topic:quantity	Chỉ tổng, toàn bộ, tất cả.
+区	topic:places;topic:society	Chỉ khu, quận và đơn vị phân chia địa bàn.
+領	topic:places;topic:society	Chỉ lãnh thổ, địa hạt và quyền cai quản.
+設	topic:work;topic:movement	Chỉ thiết lập, chuẩn bị và cung cấp điều kiện.
+改	topic:movement;topic:society	Chỉ sửa đổi, đổi mới và cải cách.
+査	topic:work;topic:abstract	Chỉ điều tra, kiểm tra.
+委	topic:people;topic:work	Chỉ giao phó và ủy ban.
+各	topic:quantity	Chỉ mỗi, từng.
+革	topic:daily;topic:society	Có nghĩa da thuộc và cải cách.
+村	topic:places	Chỉ làng, thị trấn.
+勢	topic:qualities;topic:society	Chỉ sức mạnh, thế lực và lực lượng quân sự.
+減	topic:quantity;topic:movement	Chỉ giảm, bớt và suy giảm.
+再	topic:time;topic:quantity	Chỉ lại, lần nữa, lần thứ hai.
+営	topic:economy;topic:work	Chỉ kinh doanh, điều hành, xây dựng và doanh trại theo từ.
+比	topic:quantity;topic:abstract	Chỉ so sánh, tỷ lệ và sự đua với nhau.
+防	topic:movement;topic:society	Chỉ phòng ngừa, chống đỡ và bảo vệ.
+補	topic:quantity;topic:work	Chỉ bổ sung, bù đắp, hỗ trợ phần thiếu.
+境	topic:position;topic:places	Chỉ ranh giới, biên giới và vùng.
+導	topic:people;topic:movement	Chỉ dẫn đường, hướng dẫn, dẫn dắt.
+副	topic:work;topic:quantity	Chỉ người phó, người phụ giúp hoặc bản sao.
+算	topic:quantity;topic:education	Chỉ tính toán, số và xác suất.
+輸	topic:transport;topic:movement	Chỉ vận chuyển, gửi đi.
+述	topic:language	Chỉ nói, kể và trình bày.
+線	topic:position;topic:transport	Chỉ đường, tuyến và đường ray.
+農	topic:plants;topic:work	Chỉ nông nghiệp và người làm nông.
+州	topic:places;topic:society	Chỉ bang, tỉnh, châu.
+武	topic:society;topic:work	Chỉ võ, người chiến binh, quân sự và binh khí.
+象	topic:living;topic:abstract	Có nghĩa voi, hình tượng, hình dáng và dấu hiệu.
+域	topic:places;topic:position	Chỉ vùng, phạm vi và giới hạn.
+額	topic:body;topic:quantity;topic:economy	Có nghĩa trán, số lượng và số tiền.
+欧	topic:places	Chỉ châu Âu.
+担	topic:movement;topic:work	Chỉ gánh, mang trên vai và đảm đương.
+準	topic:qualities;topic:quantity	Chỉ sự tương ứng, phù hợp, tỷ lệ và mức gần với chuẩn.
+賞	topic:economy;topic:language	Chỉ giải thưởng, phần thưởng và khen ngợi.
+辺	topic:position;topic:places	Chỉ vùng lân cận, bờ và ranh giới.
+造	topic:work;topic:movement	Chỉ tạo ra, làm ra và cấu tạo.
+被	topic:movement;topic:qualities	Chỉ phủ, mặc và chịu một tác động.
+技	topic:work;topic:society	Chỉ kỹ năng, nghề thủ công và nghệ thuật.
+復	topic:movement;topic:qualities	Chỉ quay lại, tiếp tục và khôi phục.
+移	topic:movement	Chỉ chuyển, dời, đổi hoặc truyền sang.
+個	topic:quantity	Chỉ cá thể và đơn vị đếm vật.
+門	topic:places;topic:daily	Chỉ cổng, cửa lớn.
+課	topic:education;topic:work	Chỉ bài học, chương và bộ phận trong cơ quan.
+脳	topic:body;topic:mind	Chỉ não và trí nhớ.
+極	topic:position;topic:qualities	Chỉ cực, đầu mút, mức cao nhất hoặc tận cùng.
+含	topic:quantity;topic:body;topic:mind	Chỉ chứa, bao gồm, ngậm trong miệng hoặc giữ trong lòng.
+蔵	topic:places;topic:daily	Chỉ kho, cất giấu và sở hữu.
+量	topic:quantity;topic:measurement	Chỉ lượng, đo, cân và ước lượng.
+型	topic:daily;topic:qualities	Chỉ khuôn, kiểu, mẫu.
+況	topic:qualities	Chỉ tình trạng, tình hình.
+針	topic:daily;topic:body	Chỉ kim, ghim và ngòi chích.
+専	topic:work;topic:qualities	Chỉ chuyên môn, chuyên biệt và chỉ riêng.
+史	topic:time;topic:reading	Chỉ lịch sử, biên niên.
+階	topic:places;topic:measurement	Chỉ tầng nhà, bậc thang và đơn vị đếm tầng.
+管	topic:daily;topic:society	Có nghĩa ống, nhạc cụ hơi và quản lý, cai quản.
+兵	topic:society;topic:people	Chỉ binh lính, quân đội và chiến tranh.
+接	topic:movement;topic:position	Chỉ tiếp xúc, nối ghép và kề nhau.
+細	topic:qualities;topic:measurement	Chỉ nhỏ mảnh, hẹp và chi tiết, chính xác.
+効	topic:qualities	Chỉ công hiệu, hiệu suất và lợi ích.
+丸	topic:qualities;topic:body	Có nghĩa tròn, viên thuốc và làm tròn, cuộn lại.
+録	topic:reading;topic:language	Chỉ ghi lại, lưu bản ghi.
+省	topic:society;topic:quantity	Có nghĩa bộ trong chính phủ, tiết kiệm và lược bỏ.
+旧	topic:time;topic:qualities	Chỉ cũ, trước đây, những thứ hoặc người quen từ trước.
+周	topic:position;topic:measurement	Chỉ vòng quanh, chu vi và vòng đi.
+材	topic:daily;topic:plants;topic:people	Chỉ gỗ, vật liệu và tài năng theo từ.
+戸	topic:daily;topic:measurement	Chỉ cửa và đơn vị đếm nhà.
+央	topic:position	Chỉ trung tâm, ở giữa.
+券	topic:daily;topic:transport	Chỉ vé, phiếu.
+編	topic:reading;topic:daily	Có nghĩa biên tập, biên soạn, phần sách và đan bện.
+捜	topic:movement	Chỉ tìm kiếm, dò tìm, xác định chỗ.
+竹	topic:plants	Chỉ tre, trúc.
+超	topic:quantity;topic:movement	Chỉ vượt, vượt mức.
+並	topic:position;topic:qualities	Chỉ xếp hàng, cùng hàng và ngang bằng.
+療	topic:body	Chỉ chữa bệnh, chữa trị.
+採	topic:movement;topic:plants	Chỉ lấy, hái, chọn lấy.
+森	topic:plants;topic:places	Chỉ rừng, vùng cây rậm.
+競	topic:society;topic:movement;topic:economy	Chỉ thi đấu, cạnh tranh và đấu giá.
+介	topic:people;topic:abstract	Có nghĩa xen giữa, làm trung gian và can dự.
+根	topic:plants;topic:body	Chỉ rễ, gốc và đầu của mụn.
+歴	topic:time;topic:education	Chỉ quá trình, sự trải qua và chương trình học theo nguồn.
+将	topic:society;topic:people;topic:time	Chỉ người chỉ huy, tướng và ý sắp, từ nay theo từng cách dùng.
+幅	topic:measurement;topic:daily	Chỉ chiều rộng và tranh cuộn treo.
+般	topic:abstract;topic:qualities	Chỉ chung, tất cả, loại.
