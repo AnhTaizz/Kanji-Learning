@@ -2,6 +2,7 @@
 
 Baseline: PR #14, `0f56f68c55d1cc6c083788c0b931e3c91f71db26`.
 Branch: `feat/phase-10.4-knowledge-visual-learning`. Work is in progress; no merge or deployment.
+Stacked draft: [PR #15](https://github.com/AnhTaizz/Kanji-Learning/pull/15), targeting the unchanged Phase 10.3 branch.
 
 Current accepted checkpoint: 25 authored batches, with 875 new Vietnamese senses, 900 new mnemonic variants, 459 radical/component labels and topic curation for 375 Kanji. There are 127 contextual Hán Việt selections. The inventory audit is not a claim that every reading has received a complete contextual editorial review.
 
