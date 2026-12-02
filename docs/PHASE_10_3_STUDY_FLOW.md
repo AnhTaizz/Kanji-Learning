@@ -1,6 +1,6 @@
 # Phase 10.3 — Tinh giản luồng học & Khắc phục lỗi điều hướng
 
-Baseline: Phase 10.2 PR [#13](https://github.com/AnhTaizz/Kanji-Learning/pull/13), head `ab9a6c0e6fe61304c05975dd78bc6968e4f2a4f1`. Nhánh `feat/phase-10.3-study-flow-simplification`, stacked vào `feat/phase-10.2-learner-ux-redesign`. PR bàn giao: PR_PENDING. Không merge, không sửa `main`, không deploy.
+Baseline: Phase 10.2 PR [#13](https://github.com/AnhTaizz/Kanji-Learning/pull/13), head `ab9a6c0e6fe61304c05975dd78bc6968e4f2a4f1`. Nhánh `feat/phase-10.3-study-flow-simplification`, stacked vào `feat/phase-10.2-learner-ux-redesign`. PR bàn giao: [#14](https://github.com/AnhTaizz/Kanji-Learning/pull/14). Không merge, không sửa `main`, không deploy.
 
 ## 1. Các vấn đề thực tế đã khắc phục (P0 & P1)
 
