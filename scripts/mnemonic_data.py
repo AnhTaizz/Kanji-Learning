@@ -1,5 +1,6 @@
 """Validate and load curated multi-variant Vietnamese mnemonics (Phase 10.2)."""
 import json
+import hashlib
 from pathlib import Path
 
 ALLOWED_KINDS = {'component-story', 'visual-image', 'hanviet-vocab'}
@@ -30,16 +31,18 @@ def validate_mnemonics(curated, bundle):
         seen_texts = set()
         seen_kinds = set()
         for v in variants:
-            if not isinstance(v, dict) or set(v) != {'kind', 'labelVi', 'textVi'}:
+            if not isinstance(v, dict) or set(v) not in [{'kind', 'labelVi', 'textVi'},{'id','kind', 'labelVi', 'textVi'}]:
                 raise ValueError(f'Invalid variant shape for {node_id}')
             if v['kind'] not in ALLOWED_KINDS:
                 raise ValueError(f'Unsupported variant kind for {node_id}: {v["kind"]}')
+            if 'id' in v and v['id'] != node_id+':mnemonic:'+v['kind']:
+                raise ValueError(f'Unstable mnemonic identity for {node_id}')
             text = (v['textVi'] or '').strip()
             if len(text) < 12 or text in seen_texts:
                 raise ValueError(f'Duplicate or empty mnemonic variant for {node_id}')
             seen_texts.add(text)
             seen_kinds.add(v['kind'])
-        if len(seen_kinds) < 2:
+        if seen_kinds != ALLOWED_KINDS:
             raise ValueError(f'Variants for {node_id} must be substantively distinct')
 
 
@@ -48,6 +51,16 @@ def load_mnemonic_variants(root, bundle):
     if not path.exists():
         return {'version': 1, 'records': {}}
     curated = json.loads(path.read_text(encoding='utf-8'))
+    review_path=Path(root)/'data/mnemonics-legacy-review.json'
+    if review_path.exists():
+        review=json.loads(review_path.read_text(encoding='utf8'))
+        if hashlib.sha256(path.read_bytes().replace(b'\r\n',b'\n')).hexdigest()!=review['afterSha256']:
+            raise ValueError('Legacy mnemonic review checksum drift')
+        identities=[{'id':v['id'],'character':r['character'],'kind':v['kind']} for r in curated['records'].values() for v in r['variants']]
+        if identities!=review['reviewedVariants'] or review['independentHumanReview'] is not False:
+            raise ValueError('Legacy mnemonic review identity drift')
+    from enrichment_data import apply_mnemonics
+    curated=apply_mnemonics(root,bundle,curated)
     validate_mnemonics(curated, bundle)
     return curated
 

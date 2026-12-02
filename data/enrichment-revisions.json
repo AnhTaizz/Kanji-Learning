@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "reviewStatus": "separate-llm-source-flag-review-human-review-pending",
+  "independentHumanReview": false,
+  "revisions": [
+    {
+      "batchId": "10.4-mnemonics-002",
+      "character": "考",
+      "field": "componentStory",
+      "previousTextVi": "Phần trên 耂 nghiêng xuống, phần dưới 丂 uốn lại như một người đang cúi đầu suy xét.",
+      "textVi": "Những nét phía trên nghiêng xuống, nét dưới uốn lại như một người đang cúi đầu suy xét.",
+      "reasonVi": "Rà soát riêng cờ partial của nguồn: dùng liên tưởng theo nét, không trình bày nhóm chưa đầy đủ như một chữ đứng riêng.",
+      "previousSha256": "09601826f0676ee3435070c498a092544d49d2446c88ef4fb7e0979d16c39a78",
+      "sha256": "0d2cd99b9e50e11fabfbfc9a8305d86d286542809a7ec987971c4e996be49866"
+    },
+    {
+      "batchId": "10.4-mnemonics-002",
+      "character": "研",
+      "field": "componentStory",
+      "previousTextVi": "石 đứng bên 开: tưởng tượng đưa lưỡi dao qua lại trên mặt đá mài.",
+      "textVi": "石 đứng bên các nét ngang và dọc: tưởng tượng đặt lưỡi dao ở cạnh đá rồi mài qua lại.",
+      "reasonVi": "Rà soát riêng cờ partial của nguồn: dùng liên tưởng theo nét, không trình bày nhóm chưa đầy đủ như một chữ đứng riêng.",
+      "previousSha256": "09601826f0676ee3435070c498a092544d49d2446c88ef4fb7e0979d16c39a78",
+      "sha256": "0d2cd99b9e50e11fabfbfc9a8305d86d286542809a7ec987971c4e996be49866"
+    },
+    {
+      "batchId": "10.4-mnemonics-003",
+      "character": "験",
+      "field": "componentStory",
+      "previousTextVi": "馬 ở trái cạnh nhóm 㑒 ở phải: tưởng tượng thử cho ngựa vượt một chướng ngại rồi kiểm tra kết quả.",
+      "textVi": "馬 ở trái, bên phải là cụm nét tụ dưới một mái nhọn: tưởng tượng thử cho ngựa vượt chướng ngại rồi kiểm tra kết quả.",
+      "reasonVi": "Rà soát riêng cờ partial của nguồn: dùng liên tưởng theo nét, không trình bày nhóm chưa đầy đủ như một chữ đứng riêng.",
+      "previousSha256": "194f20b7dc4798d8c9e716ea8352673e0a09afaec4037b62d30988fd20c2d3b6",
+      "sha256": "3ad2db2900621e29397dedd41d2a1cf366ee63190cc6e2d6dcaf03262b190a54"
+    },
+    {
+      "batchId": "10.4-mnemonics-003",
+      "character": "飲",
+      "field": "componentStory",
+      "previousTextVi": "飠 cạnh 欠: tưởng tượng chuẩn bị bữa ăn rồi mở miệng uống một ngụm nước.",
+      "textVi": "Phần nét bên trái như góc bàn ăn, 欠 bên phải như một miệng mở: tưởng tượng uống một ngụm nước sau bữa ăn.",
+      "reasonVi": "Rà soát riêng cờ partial của nguồn: dùng liên tưởng theo nét, không trình bày nhóm chưa đầy đủ như một chữ đứng riêng.",
+      "previousSha256": "194f20b7dc4798d8c9e716ea8352673e0a09afaec4037b62d30988fd20c2d3b6",
+      "sha256": "3ad2db2900621e29397dedd41d2a1cf366ee63190cc6e2d6dcaf03262b190a54"
+    },
+    {
+      "batchId": "10.4-labels-005",
+      "nodeId": "component-8881",
+      "field": "meaningVi",
+      "previousTextVi": "Áo dài theo nghĩa nguồn",
+      "textVi": "Kimono dài (nghĩa từ điển)",
+      "reasonVi": "Tránh nhầm kimono dài trong gloss nguồn với quốc phục áo dài Việt Nam.",
+      "previousSha256": "f77cd764dd7bbabd56acfeb331dbd3afc147b37b805357cc7aa884fc8748070a",
+      "sha256": "94340f3572f92c4290ce59e82e22feeddd49cfe0facd492645d8008ae810a223"
+    },
+    {
+      "batchId": "10.4-mnemonics-006",
+      "character": "球",
+      "field": "componentStory",
+      "previousTextVi": "王 cạnh 求: tưởng tượng một quả bóng lăn tới trước một ngai nhỏ trong trò chơi.",
+      "textVi": "Bên trái có cụm nét ngang với một nét dọc, bên phải là 求: tưởng tượng quả bóng lăn tới một chiếc giá nhỏ trong trò chơi.",
+      "reasonVi": "Lượt rà soát riêng đối chiếu cờ partial: nhóm mang nhãn 王 chưa đầy đủ, nên chỉ mô tả nét nhìn thấy; không nhận là chữ 王 đứng riêng.",
+      "previousSha256": "94273283b0840ab366725899c46609f9739773196a9b764aa81027aa3419f699",
+      "sha256": "9e60d673346694bba387a486291307369f981177087e2012cef441ec19b481a5"
+    }
+  ]
+}

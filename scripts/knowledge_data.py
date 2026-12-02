@@ -50,6 +50,11 @@ def apply_knowledge(root,bundle,kd):
             if set(issue)!={'characters','status','noteVi'} or any(ch not in records for ch in issue['characters']):raise ValueError('Invalid completion issue')
         bundle['sources']['knowledge-completion-review']={'version':hashlib.sha256(review_path.read_bytes().replace(b'\r\n',b'\n')).hexdigest(),'url':'data/knowledge-completion-review.json','license':'Project notes CC-BY-SA-4.0; linked reference text not redistributed','attribution':'Kanji-Learning editorial checks; supplementary bibliographic references to Kanji Pedia (Japan Kanji Aptitude Testing Foundation); independent review pending'}
     import_lexicon(root,bundle)
+    from hanviet_data import apply_hanviet
+    from enrichment_data import apply_labels,apply_topics
+    apply_hanviet(root,bundle)
+    apply_labels(root,bundle,kd)
+    apply_topics(root,bundle)
     report=coverage(bundle);report['batches']=reports;report['n5Preservation']=manifest['n5Preservation']
     (root/'data/knowledge-coverage.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf8')
     queue={'version':1,'reviewStatus':'independent-linguistic-review-pending','kanji':[{'id':r['id'],'character':r['character'],'batchId':r.get('meaningNotes',{}).get('batchId'),'shortMeaningVi':r['shortMeaningVi'],'sourceGlosses':r.get('meaningNotes',{}).get('sourceGlossesEn',r['meaningEn']),'sourceLocator':r['character']} for r in bundle['records'] if r['meaningVi']],'vocabulary':[{'entryId':e['id'],'senseId':s['id'],'meaningVi':s['meaningVi'],'sourceGlosses':s['sourceGlosses']} for e in bundle['lexicon']['entries'] for s in e['senses'] if s['meaningVi']],'sentences':copy.deepcopy(bundle['lexicon']['sentences'])}

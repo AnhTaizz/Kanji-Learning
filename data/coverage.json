@@ -94,7 +94,7 @@
     },
     "N3": {
       "total": 387,
-      "hanViet": 387,
+      "hanViet": 385,
       "meaningVi": 387,
       "shortMeaningVi": 387,
       "radical": 387,
@@ -103,7 +103,7 @@
       "mnemonicVi": 6,
       "vocabulary": 387,
       "readings": 387,
-      "missingRequired": 0,
+      "missingRequired": 2,
       "independentlyReviewedVi": 0
     },
     "N2": {
@@ -122,7 +122,7 @@
     },
     "N1": {
       "total": 1345,
-      "hanViet": 1343,
+      "hanViet": 1342,
       "meaningVi": 1345,
       "shortMeaningVi": 1345,
       "radical": 1345,
@@ -131,12 +131,21 @@
       "mnemonicVi": 3,
       "vocabulary": 798,
       "readings": 1345,
-      "missingRequired": 2,
+      "missingRequired": 3,
       "independentlyReviewedVi": 0
     }
   },
   "duplicatesAcrossLevels": [],
   "missingRequired": {
+    "込": [
+      "hanViet"
+    ],
+    "畑": [
+      "hanViet"
+    ],
+    "枠": [
+      "hanViet"
+    ],
     "剝": [
       "hanViet"
     ],

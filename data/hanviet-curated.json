@@ -1,0 +1,4152 @@
+{
+  "version": 1,
+  "reviewStatus": "llm-contextual-review-human-review-pending",
+  "sources": {
+    "hanviet-editorial": {
+      "url": "data/hanviet-curated.json",
+      "version": "phase10.4-v1",
+      "license": "CC-BY-SA-4.0 project selections; source reading facts retain original attribution",
+      "attribution": "Kanji-Learning contextual Hán Việt selections from pinned KANJIDIC2 and explicitly cited Hán Nôm references; no independent human review"
+    },
+    "han-nom-reference": {
+      "url": "https://hvdic.thivien.net/",
+      "version": "consulted-2026-12-02",
+      "license": "reference-only; no dictionary definitions redistributed",
+      "attribution": "Từ điển Hán Nôm, Thi Viện; Thiều Chửu and Trần Văn Chánh entries where credited on source pages. Bibliographic reading checks only."
+    },
+    "kanjipedia-variant-reference": {
+      "url": "https://www.kanjipedia.jp/",
+      "version": "undated entries; consulted-2026-12-02",
+      "license": "reference-only; no dictionary definitions redistributed",
+      "attribution": "日本漢字能力検定協会 漢字ペディア: Japanese new/old forms and semantic identity checks; no dictionary text copied"
+    }
+  },
+  "records": {
+    "会": {
+      "primary": "Hội",
+      "noteVi": "Hội dùng cho gặp gỡ, hội họp và tổ chức. Cối là âm phụ trong ngữ cảnh tính gộp/sổ sách; Hụi giữ như tham chiếu Nôm/khẩu ngữ, không dùng làm mặc định.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#会",
+          "sourceReadings": [
+            "Cối",
+            "Hội",
+            "Hụi"
+          ],
+          "sourceMeanings": [
+            "meeting",
+            "meet",
+            "party",
+            "association",
+            "interview",
+            "join"
+          ]
+        },
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E4%BC%9A",
+          "version": "undated dictionary entry; consulted 2026-12-02",
+          "locator": "会",
+          "rights": "Bibliographic reference and reading facts only; dictionary text not redistributed"
+        },
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E6%9C%83",
+          "version": "undated dictionary entry; consulted 2026-12-02",
+          "locator": "會",
+          "rights": "Bibliographic reference and reading facts only; dictionary text not redistributed"
+        }
+      ],
+      "sourceAlternatives": [
+        "Cối",
+        "Hội",
+        "Hụi"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "発": {
+      "primary": "Phát",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#発",
+          "sourceReadings": [
+            "Bát",
+            "Phát"
+          ],
+          "sourceMeanings": [
+            "departure",
+            "discharge",
+            "publish",
+            "emit",
+            "start from",
+            "disclose",
+            "counter for gunshots"
+          ]
+        },
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E7%99%BA",
+          "version": "undated dictionary entry; consulted 2026-12-02",
+          "locator": "発",
+          "rights": "Bibliographic reference and reading facts only; dictionary text not redistributed"
+        }
+      ],
+      "sourceAlternatives": [
+        "Bát",
+        "Phát"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "場": {
+      "primary": "Trường",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#場",
+          "sourceReadings": [
+            "Tràng",
+            "Trường"
+          ],
+          "sourceMeanings": [
+            "location",
+            "place"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Tràng",
+        "Trường"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "正": {
+      "primary": "Chính",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#正",
+          "sourceReadings": [
+            "Chánh",
+            "Chính"
+          ],
+          "sourceMeanings": [
+            "correct",
+            "justice",
+            "righteous",
+            "10**40"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Chánh",
+        "Chính"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "台": {
+      "primary": "Đài",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#台",
+          "sourceReadings": [
+            "Thai",
+            "Đài",
+            "Di"
+          ],
+          "sourceMeanings": [
+            "pedestal",
+            "a stand",
+            "counter for machines and vehicles"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Thai",
+        "Đài",
+        "Di"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "料": {
+      "primary": "Liệu",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#料",
+          "sourceReadings": [
+            "Liêu",
+            "Liệu"
+          ],
+          "sourceMeanings": [
+            "fee",
+            "materials"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Liêu",
+        "Liệu"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "医": {
+      "primary": "Y",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#医",
+          "sourceReadings": [
+            "Ế",
+            "Y",
+            "Ỷ",
+            "I",
+            "Ỉ"
+          ],
+          "sourceMeanings": [
+            "doctor",
+            "medicine"
+          ]
+        },
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E5%8C%BB",
+          "version": "undated dictionary entry; consulted 2026-12-02",
+          "locator": "医",
+          "rights": "Bibliographic reference and reading facts only; dictionary text not redistributed"
+        }
+      ],
+      "sourceAlternatives": [
+        "Ế",
+        "Y",
+        "Ỷ",
+        "I",
+        "Ỉ"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "飲": {
+      "primary": "Ẩm",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#飲",
+          "sourceReadings": [
+            "Ấm",
+            "Ẩm",
+            "Hẩm",
+            "Ỡm"
+          ],
+          "sourceMeanings": [
+            "drink",
+            "smoke",
+            "take"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Ấm",
+        "Ẩm",
+        "Hẩm",
+        "Ỡm"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "内": {
+      "primary": "Nội",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#内",
+          "sourceReadings": [
+            "Nạp",
+            "Nội",
+            "Nói",
+            "Nòi",
+            "Nồi",
+            "Nỗi",
+            "Nụi"
+          ],
+          "sourceMeanings": [
+            "inside",
+            "within",
+            "between",
+            "among",
+            "house",
+            "home"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Nạp",
+        "Nội",
+        "Nói",
+        "Nòi",
+        "Nồi",
+        "Nỗi",
+        "Nụi"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "治": {
+      "primary": "Trị",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#治",
+          "sourceReadings": [
+            "Trì",
+            "Trị"
+          ],
+          "sourceMeanings": [
+            "reign",
+            "be at peace",
+            "calm down",
+            "subdue",
+            "quell",
+            "govt",
+            "cure",
+            "heal",
+            "rule",
+            "conserve"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Trì",
+        "Trị"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "機": {
+      "primary": "Cơ",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#機",
+          "sourceReadings": [
+            "Ky",
+            "Cơ"
+          ],
+          "sourceMeanings": [
+            "loom",
+            "mechanism",
+            "machine",
+            "airplane",
+            "opportunity",
+            "potency",
+            "efficacy",
+            "occasion"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Ky",
+        "Cơ"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "数": {
+      "primary": "Số",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#数",
+          "sourceReadings": [
+            "Sác",
+            "Số",
+            "Sổ",
+            "Xúc",
+            "Sỗ",
+            "Sộ",
+            "Xọ"
+          ],
+          "sourceMeanings": [
+            "number",
+            "strength",
+            "fate",
+            "law",
+            "figures"
+          ]
+        },
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E6%95%B0",
+          "version": "undated dictionary entry; consulted 2026-12-02",
+          "locator": "数",
+          "rights": "Bibliographic reference and reading facts only; dictionary text not redistributed"
+        }
+      ],
+      "sourceAlternatives": [
+        "Sác",
+        "Số",
+        "Sổ",
+        "Xúc",
+        "Sỗ",
+        "Sộ",
+        "Xọ"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "予": {
+      "primary": "Dư",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#予",
+          "sourceReadings": [
+            "Dư",
+            "Dữ"
+          ],
+          "sourceMeanings": [
+            "beforehand",
+            "previous",
+            "myself",
+            "I"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Dư",
+        "Dữ"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "参": {
+      "primary": "Tham",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#参",
+          "sourceReadings": [
+            "Sâm",
+            "Tam",
+            "Tảm",
+            "Tham",
+            "Xam",
+            "Khươm"
+          ],
+          "sourceMeanings": [
+            "nonplussed",
+            "three (in documents)",
+            "going",
+            "coming",
+            "visiting",
+            "visit",
+            "be defeated",
+            "die",
+            "be madly in love",
+            "participate",
+            "take part in"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Sâm",
+        "Tam",
+        "Tảm",
+        "Tham",
+        "Xam",
+        "Khươm"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "任": {
+      "primary": "Nhậm",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#任",
+          "sourceReadings": [
+            "Nhâm",
+            "Nhậm"
+          ],
+          "sourceMeanings": [
+            "responsibility",
+            "duty",
+            "term",
+            "entrust to",
+            "appoint"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Nhâm",
+        "Nhậm"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "示": {
+      "primary": "Thị",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#示",
+          "sourceReadings": [
+            "Kì",
+            "Thị"
+          ],
+          "sourceMeanings": [
+            "show",
+            "indicate",
+            "point out",
+            "express",
+            "display"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Kì",
+        "Thị"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "説": {
+      "primary": "Thuyết",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#説",
+          "sourceReadings": [
+            "Duyệt",
+            "Thoát",
+            "Thuế",
+            "Thuyết",
+            "Thót",
+            "Thốt"
+          ],
+          "sourceMeanings": [
+            "opinion",
+            "theory",
+            "explanation",
+            "rumor"
+          ]
+        },
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E8%AA%AC",
+          "version": "undated dictionary entry; consulted 2026-12-02",
+          "locator": "説",
+          "rights": "Bibliographic reference and reading facts only; dictionary text not redistributed"
+        }
+      ],
+      "sourceAlternatives": [
+        "Duyệt",
+        "Thoát",
+        "Thuế",
+        "Thuyết",
+        "Thót",
+        "Thốt"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "収": {
+      "primary": "Thu",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#収",
+          "sourceReadings": [
+            "Thâu",
+            "Thu",
+            "Thua"
+          ],
+          "sourceMeanings": [
+            "income",
+            "obtain",
+            "reap",
+            "pay",
+            "supply",
+            "store"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Thâu",
+        "Thu",
+        "Thua"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "断": {
+      "primary": "Đoạn",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#断",
+          "sourceReadings": [
+            "Đoán",
+            "Đoạn",
+            "Đón"
+          ],
+          "sourceMeanings": [
+            "severance",
+            "decline",
+            "refuse",
+            "apologize",
+            "warn",
+            "dismiss",
+            "prohibit",
+            "decision",
+            "judgement",
+            "cutting"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Đoán",
+        "Đoạn",
+        "Đón"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "訪": {
+      "primary": "Phỏng",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#訪",
+          "sourceReadings": [
+            "Phóng",
+            "Phỏng"
+          ],
+          "sourceMeanings": [
+            "call on",
+            "visit",
+            "look up",
+            "offer sympathy"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Phóng",
+        "Phỏng"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "乗": {
+      "primary": "Thừa",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#乗",
+          "sourceReadings": [
+            "Thặng",
+            "Thừa"
+          ],
+          "sourceMeanings": [
+            "ride",
+            "power",
+            "multiplication",
+            "record",
+            "counter for vehicles",
+            "board",
+            "mount",
+            "join"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Thặng",
+        "Thừa"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "退": {
+      "primary": "Thoái",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#退",
+          "sourceReadings": [
+            "Thối",
+            "Thoái"
+          ],
+          "sourceMeanings": [
+            "retreat",
+            "withdraw",
+            "retire",
+            "resign",
+            "repel",
+            "expel",
+            "reject"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Thối",
+        "Thoái"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "差": {
+      "primary": "Sai",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#差",
+          "sourceReadings": [
+            "Soa",
+            "Si",
+            "Sai",
+            "Sái"
+          ],
+          "sourceMeanings": [
+            "distinction",
+            "difference",
+            "variation",
+            "discrepancy",
+            "margin",
+            "balance"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Soa",
+        "Si",
+        "Sai",
+        "Sái"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "単": {
+      "primary": "Đơn",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#単",
+          "sourceReadings": [
+            "Đan",
+            "Đạn",
+            "Đơn",
+            "Thiền"
+          ],
+          "sourceMeanings": [
+            "simple",
+            "one",
+            "single",
+            "merely"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Đan",
+        "Đạn",
+        "Đơn",
+        "Thiền"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "降": {
+      "primary": "Giáng",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#降",
+          "sourceReadings": [
+            "Hàng",
+            "Giáng"
+          ],
+          "sourceMeanings": [
+            "descend",
+            "precipitate",
+            "fall",
+            "surrender"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Hàng",
+        "Giáng"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "探": {
+      "primary": "Thám",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#探",
+          "sourceReadings": [
+            "Tham",
+            "Thám"
+          ],
+          "sourceMeanings": [
+            "grope",
+            "search",
+            "look for"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Tham",
+        "Thám"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "盗": {
+      "primary": "Đạo",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#盗",
+          "sourceReadings": [
+            "Bàn",
+            "Đạo"
+          ],
+          "sourceMeanings": [
+            "steal",
+            "rob",
+            "pilfer"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Bàn",
+        "Đạo"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "晩": {
+      "primary": "Vãn",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#晩",
+          "sourceReadings": [
+            "Hào",
+            "Mạn",
+            "Man"
+          ],
+          "sourceMeanings": [
+            "nightfall",
+            "night"
+          ]
+        },
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E6%99%A9",
+          "version": "undated; consulted 2026-12-02",
+          "locator": "晩",
+          "rights": "Reading facts and bibliographic reference only; no definitions copied",
+          "checkedReadings": [
+            "Vãn"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Hào",
+        "Mạn",
+        "Man"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "幾": {
+      "primary": "Kỉ",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#幾",
+          "sourceReadings": [
+            "Ki",
+            "Kỉ",
+            "Kí"
+          ],
+          "sourceMeanings": [
+            "how many",
+            "how much",
+            "how far",
+            "how long",
+            "some",
+            "several"
+          ]
+        },
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E5%B9%BE",
+          "version": "undated; consulted 2026-12-02",
+          "locator": "幾",
+          "rights": "Reading facts and bibliographic reference only; no definitions copied"
+        }
+      ],
+      "sourceAlternatives": [
+        "Ki",
+        "Kỉ",
+        "Kí"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "区": {
+      "primary": "Khu",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#区",
+          "sourceReadings": [
+            "Âu",
+            "Khu"
+          ],
+          "sourceMeanings": [
+            "ward",
+            "district"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Âu",
+        "Khu"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "税": {
+      "primary": "Thuế",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#税",
+          "sourceReadings": [
+            "Thoát",
+            "Thối",
+            "Thuế",
+            "Thuê"
+          ],
+          "sourceMeanings": [
+            "tax",
+            "duty"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Thoát",
+        "Thối",
+        "Thuế",
+        "Thuê"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "営": {
+      "primary": "Doanh",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#営",
+          "sourceReadings": [
+            "Dinh",
+            "Doanh"
+          ],
+          "sourceMeanings": [
+            "camp",
+            "perform",
+            "build",
+            "conduct (business)"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Dinh",
+        "Doanh"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "担": {
+      "primary": "Đảm",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#担",
+          "sourceReadings": [
+            "Đam",
+            "Đảm",
+            "Đãn",
+            "Đản",
+            "Đẵm",
+            "Đán",
+            "Đắn",
+            "Đẵn",
+            "Dằng",
+            "Đét",
+            "Đởm",
+            "Dứt",
+            "Đứt",
+            "Tạ"
+          ],
+          "sourceMeanings": [
+            "shouldering",
+            "carry",
+            "raise",
+            "bear"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Đam",
+        "Đảm",
+        "Đãn",
+        "Đản",
+        "Đẵm",
+        "Đán",
+        "Đắn",
+        "Đẵn",
+        "Dằng",
+        "Đét",
+        "Đởm",
+        "Dứt",
+        "Đứt",
+        "Tạ"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "採": {
+      "primary": "Thái",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#採",
+          "sourceReadings": [
+            "Thải",
+            "Thái"
+          ],
+          "sourceMeanings": [
+            "pick",
+            "take",
+            "fetch",
+            "take up"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Thải",
+        "Thái"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "将": {
+      "primary": "Tướng",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#将",
+          "sourceReadings": [
+            "Thương",
+            "Tương",
+            "Tướng"
+          ],
+          "sourceMeanings": [
+            "leader",
+            "commander",
+            "general",
+            "admiral",
+            "or",
+            "and again",
+            "soon",
+            "from now on",
+            "just about"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Thương",
+        "Tương",
+        "Tướng"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "般": {
+      "primary": "Bàn",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#般",
+          "sourceReadings": [
+            "Bàn",
+            "Ban",
+            "Bát"
+          ],
+          "sourceMeanings": [
+            "carrier",
+            "carry",
+            "all",
+            "general",
+            "sort",
+            "kind"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Bàn",
+        "Ban",
+        "Bát"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "爆": {
+      "primary": "Bộc",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#爆",
+          "sourceReadings": [
+            "Bạo",
+            "Bạc",
+            "Bộc"
+          ],
+          "sourceMeanings": [
+            "bomb",
+            "burst open",
+            "pop",
+            "split"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Bạo",
+        "Bạc",
+        "Bộc"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "帯": {
+      "primary": "Đới",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#帯",
+          "sourceReadings": [
+            "Đái",
+            "Đới",
+            "Đai"
+          ],
+          "sourceMeanings": [
+            "sash",
+            "belt",
+            "obi",
+            "zone",
+            "region"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Đái",
+        "Đới",
+        "Đai"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "豊": {
+      "primary": "Phong",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#豊",
+          "sourceReadings": [
+            "Lễ",
+            "Phong"
+          ],
+          "sourceMeanings": [
+            "bountiful",
+            "excellent",
+            "rich"
+          ]
+        },
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E8%B1%8A",
+          "version": "undated dictionary entry; consulted 2026-12-02",
+          "locator": "豊",
+          "rights": "Bibliographic reference and reading facts only; dictionary text not redistributed"
+        }
+      ],
+      "sourceAlternatives": [
+        "Lễ",
+        "Phong"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "刊": {
+      "primary": "San",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#刊",
+          "sourceReadings": [
+            "Khan",
+            "San"
+          ],
+          "sourceMeanings": [
+            "publish",
+            "carve",
+            "engrave"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Khan",
+        "San"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "刺": {
+      "primary": "Thích",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#刺",
+          "sourceReadings": [
+            "Thứ",
+            "Thích"
+          ],
+          "sourceMeanings": [
+            "thorn",
+            "pierce",
+            "stab",
+            "prick",
+            "sting",
+            "calling card"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Thứ",
+        "Thích"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "刷": {
+      "primary": "Xoát",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#刷",
+          "sourceReadings": [
+            "Xoát",
+            "Loát"
+          ],
+          "sourceMeanings": [
+            "printing",
+            "print",
+            "brush"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Xoát",
+        "Loát"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "鋭": {
+      "primary": "Nhuệ",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#鋭",
+          "sourceReadings": [
+            "Duệ",
+            "Nhuệ"
+          ],
+          "sourceMeanings": [
+            "pointed",
+            "sharpness",
+            "edge",
+            "weapon",
+            "sharp",
+            "violent"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Duệ",
+        "Nhuệ"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "乾": {
+      "primary": "Can",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#乾",
+          "sourceReadings": [
+            "Kiền",
+            "Can"
+          ],
+          "sourceMeanings": [
+            "drought",
+            "dry",
+            "desiccate",
+            "drink up",
+            "heaven",
+            "emperor"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Kiền",
+        "Can"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "湿": {
+      "primary": "Thấp",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#湿",
+          "sourceReadings": [
+            "Chập",
+            "Sấp",
+            "Thấp"
+          ],
+          "sourceMeanings": [
+            "damp",
+            "wet",
+            "moist"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Chập",
+        "Sấp",
+        "Thấp"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "机": {
+      "primary": "Kỉ",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#机",
+          "sourceReadings": [
+            "Cơ",
+            "Ki",
+            "Kỉ",
+            "Ky",
+            "Kỷ"
+          ],
+          "sourceMeanings": [
+            "desk",
+            "table"
+          ]
+        },
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E6%9C%BA",
+          "version": "undated; consulted 2026-12-02",
+          "locator": "机",
+          "rights": "Reading facts and bibliographic reference only; no definitions copied"
+        }
+      ],
+      "sourceAlternatives": [
+        "Cơ",
+        "Ki",
+        "Kỉ",
+        "Ky",
+        "Kỷ"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "挟": {
+      "primary": "Hiệp",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#挟",
+          "sourceReadings": [
+            "Cáp",
+            "Hiệp",
+            "Tiệp",
+            "Giáp"
+          ],
+          "sourceMeanings": [
+            "pinch",
+            "between"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Cáp",
+        "Hiệp",
+        "Tiệp",
+        "Giáp"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "伺": {
+      "primary": "Tứ",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#伺",
+          "sourceReadings": [
+            "Tý",
+            "Tứ"
+          ],
+          "sourceMeanings": [
+            "pay respects",
+            "visit",
+            "ask",
+            "inquire",
+            "question",
+            "implore"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Tý",
+        "Tứ"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "援": {
+      "primary": "Viện",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#援",
+          "sourceReadings": [
+            "Viên",
+            "Viện"
+          ],
+          "sourceMeanings": [
+            "abet",
+            "help",
+            "save"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Viên",
+        "Viện"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "監": {
+      "primary": "Giám",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#監",
+          "sourceReadings": [
+            "Giam",
+            "Giám"
+          ],
+          "sourceMeanings": [
+            "oversee",
+            "official",
+            "govt office",
+            "rule",
+            "administer"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Giam",
+        "Giám"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "従": {
+      "primary": "Tòng",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#従",
+          "sourceReadings": [
+            "Tòng",
+            "Tùng",
+            "Tuồng"
+          ],
+          "sourceMeanings": [
+            "accompany",
+            "obey",
+            "submit to",
+            "comply",
+            "follow",
+            "secondary",
+            "incidental",
+            "subordinate"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Tòng",
+        "Tùng",
+        "Tuồng"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "創": {
+      "primary": "Sáng",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#創",
+          "sourceReadings": [
+            "Sang",
+            "Sáng"
+          ],
+          "sourceMeanings": [
+            "genesis",
+            "wound",
+            "injury",
+            "hurt",
+            "start",
+            "originate"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Sang",
+        "Sáng"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "継": {
+      "primary": "Kế",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#継",
+          "sourceReadings": [
+            "Bối",
+            "Kế"
+          ],
+          "sourceMeanings": [
+            "inherit",
+            "succeed",
+            "continue",
+            "patch",
+            "graft (tree)"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Bối",
+        "Kế"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "司": {
+      "primary": "Tư",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#司",
+          "sourceReadings": [
+            "Ti",
+            "Tư"
+          ],
+          "sourceMeanings": [
+            "director",
+            "official",
+            "govt office",
+            "rule",
+            "administer"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Ti",
+        "Tư"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "脱": {
+      "primary": "Thoát",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#脱",
+          "sourceReadings": [
+            "Đoái",
+            "Thoát",
+            "Thoắt",
+            "Thoạt",
+            "Xoát"
+          ],
+          "sourceMeanings": [
+            "undress",
+            "removing",
+            "escape from",
+            "get rid of",
+            "be left out",
+            "take off"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Đoái",
+        "Thoát",
+        "Thoắt",
+        "Thoạt",
+        "Xoát"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "載": {
+      "primary": "Tải",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#載",
+          "sourceReadings": [
+            "Tái",
+            "Tại",
+            "Tải"
+          ],
+          "sourceMeanings": [
+            "ride",
+            "board",
+            "get on",
+            "place",
+            "spread",
+            "10**44",
+            "record",
+            "publish"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Tái",
+        "Tại",
+        "Tải"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "択": {
+      "primary": "Trạch",
+      "noteVi": "Chữ Nhật 択 (lựa chọn) dùng Trạch; giữ các âm pin làm tham chiếu cần rà soát, không dùng Mân mặc định.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#択",
+          "sourceReadings": [
+            "Mân",
+            "Thước",
+            "Xách"
+          ],
+          "sourceMeanings": [
+            "choose",
+            "select",
+            "elect",
+            "prefer"
+          ]
+        },
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E6%8A%9E",
+          "version": "undated dictionary entry; consulted 2026-12-02",
+          "locator": "択",
+          "rights": "Bibliographic reference and reading facts only; dictionary text not redistributed",
+          "checkedReadings": [
+            "Trạch"
+          ]
+        },
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E6%93%87",
+          "version": "undated dictionary entry; consulted 2026-12-02",
+          "locator": "擇",
+          "rights": "Bibliographic reference and reading facts only; dictionary text not redistributed"
+        }
+      ],
+      "sourceAlternatives": [
+        "Mân",
+        "Thước",
+        "Xách"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "徴": {
+      "primary": "Trưng",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#徴",
+          "sourceReadings": [
+            "Chủy",
+            "Chuỷ",
+            "Trưng",
+            "Trừng",
+            "Chưng"
+          ],
+          "sourceMeanings": [
+            "indications",
+            "sign",
+            "omen",
+            "symptom",
+            "collect",
+            "seek",
+            "refer to",
+            "question"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Chủy",
+        "Chuỷ",
+        "Trưng",
+        "Trừng",
+        "Chưng"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "属": {
+      "primary": "Thuộc",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#属",
+          "sourceReadings": [
+            "Chú",
+            "Chúc",
+            "Thục",
+            "Thuộc"
+          ],
+          "sourceMeanings": [
+            "belong",
+            "genus",
+            "subordinate official",
+            "affiliated"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Chú",
+        "Chúc",
+        "Thục",
+        "Thuộc"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "沖": {
+      "primary": "Xung",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#沖",
+          "sourceReadings": [
+            "Trùng",
+            "Xung"
+          ],
+          "sourceMeanings": [
+            "open sea",
+            "offing",
+            "rise high into sky"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Trùng",
+        "Xung"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "併": {
+      "primary": "Tịnh",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#併",
+          "sourceReadings": [
+            "Bính",
+            "Tinh",
+            "Tính",
+            "Tịnh"
+          ],
+          "sourceMeanings": [
+            "join",
+            "get together",
+            "unite",
+            "collective"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Bính",
+        "Tinh",
+        "Tính",
+        "Tịnh"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "挑": {
+      "primary": "Thiêu",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#挑",
+          "sourceReadings": [
+            "Thiêu",
+            "Thiểu",
+            "Thao"
+          ],
+          "sourceMeanings": [
+            "challenge",
+            "contend for",
+            "make love to"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Thiêu",
+        "Thiểu",
+        "Thao"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "縄": {
+      "primary": "Thằng",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#縄",
+          "sourceReadings": [
+            "Mẫn",
+            "Thằng"
+          ],
+          "sourceMeanings": [
+            "straw rope",
+            "cord"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Mẫn",
+        "Thằng"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "揺": {
+      "primary": "Dao",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#揺",
+          "sourceReadings": [
+            "Dao",
+            "Đao",
+            "Diêu"
+          ],
+          "sourceMeanings": [
+            "swing",
+            "shake",
+            "sway",
+            "rock",
+            "tremble",
+            "vibrate"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Dao",
+        "Đao",
+        "Diêu"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "索": {
+      "primary": "Sách",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#索",
+          "sourceReadings": [
+            "Tác",
+            "Sách"
+          ],
+          "sourceMeanings": [
+            "cord",
+            "rope",
+            "searching",
+            "inquiring"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Tác",
+        "Sách"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "斎": {
+      "primary": "Trai",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#斎",
+          "sourceReadings": [
+            "Chái",
+            "Chay",
+            "Trai",
+            "Trơi"
+          ],
+          "sourceMeanings": [
+            "purification",
+            "Buddhist food",
+            "room",
+            "worship",
+            "avoid",
+            "alike"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Chái",
+        "Chay",
+        "Trai",
+        "Trơi"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "較": {
+      "primary": "Giảo",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#較",
+          "sourceReadings": [
+            "Giác",
+            "Giếu",
+            "Giảo"
+          ],
+          "sourceMeanings": [
+            "contrast",
+            "compare"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Giác",
+        "Giếu",
+        "Giảo"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "斉": {
+      "primary": "Tề",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#斉",
+          "sourceReadings": [
+            "Tế",
+            "Tề",
+            "Tày",
+            "Tầy",
+            "Tè"
+          ],
+          "sourceMeanings": [
+            "adjusted",
+            "alike",
+            "equal",
+            "similar variety of"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Tế",
+        "Tề",
+        "Tày",
+        "Tầy",
+        "Tè"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "尽": {
+      "primary": "Tận",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#尽",
+          "sourceReadings": [
+            "Tẫn",
+            "Tận",
+            "Hết"
+          ],
+          "sourceMeanings": [
+            "exhaust",
+            "use up",
+            "run out of",
+            "deplete",
+            "befriend",
+            "serve"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Tẫn",
+        "Tận",
+        "Hết"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "桜": {
+      "primary": "Anh",
+      "noteVi": "Chữ Nhật 桜 trong nghĩa hoa anh đào dùng Anh; các âm Tí/Tý của pin không được dùng làm âm mặc định cho nghĩa này. Giữ nguyên Unicode, không thay glyph bằng 櫻.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#桜",
+          "sourceReadings": [
+            "Tí",
+            "Tý"
+          ],
+          "sourceMeanings": [
+            "cherry"
+          ]
+        },
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E6%A1%9C",
+          "version": "undated dictionary entry; consulted 2026-12-02",
+          "locator": "桜",
+          "rights": "Bibliographic reference and reading facts only; dictionary text not redistributed",
+          "checkedReadings": [
+            "Anh"
+          ]
+        },
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E6%AB%BB",
+          "version": "undated dictionary entry; consulted 2026-12-02",
+          "locator": "櫻",
+          "rights": "Bibliographic reference and reading facts only; dictionary text not redistributed"
+        }
+      ],
+      "sourceAlternatives": [
+        "Tí",
+        "Tý"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "句": {
+      "primary": "Cú",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#句",
+          "sourceReadings": [
+            "Cú",
+            "Câu",
+            "Cấu"
+          ],
+          "sourceMeanings": [
+            "phrase",
+            "clause",
+            "sentence",
+            "passage",
+            "paragraph",
+            "counter for haiku"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Cú",
+        "Câu",
+        "Cấu"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "諮": {
+      "primary": "Tư",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#諮",
+          "sourceReadings": [
+            "Ti",
+            "Tư"
+          ],
+          "sourceMeanings": [
+            "consult with"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Ti",
+        "Tư"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "炉": {
+      "primary": "Lô",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#炉",
+          "sourceReadings": [
+            "Lô",
+            "Lò",
+            "Lư"
+          ],
+          "sourceMeanings": [
+            "hearth",
+            "furnace",
+            "kiln",
+            "reactor"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Lô",
+        "Lò",
+        "Lư"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "据": {
+      "primary": "Cứ",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#据",
+          "sourceReadings": [
+            "Cư",
+            "Cứ"
+          ],
+          "sourceMeanings": [
+            "set",
+            "lay a foundation",
+            "install",
+            "equip",
+            "squat down",
+            "sit down"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Cư",
+        "Cứ"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "亜": {
+      "primary": "Á",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#亜",
+          "sourceReadings": [
+            "A",
+            "Á"
+          ],
+          "sourceMeanings": [
+            "Asia",
+            "rank next",
+            "come after",
+            "-ous"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "A",
+        "Á"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "殴": {
+      "primary": "Ẩu",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#殴",
+          "sourceReadings": [
+            "Ấu",
+            "Ẩu",
+            "Khu"
+          ],
+          "sourceMeanings": [
+            "assault",
+            "hit",
+            "beat",
+            "thrash"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Ấu",
+        "Ẩu",
+        "Khu"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "穂": {
+      "primary": "Tuệ",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#穂",
+          "sourceReadings": [
+            "Báng",
+            "Tuệ"
+          ],
+          "sourceMeanings": [
+            "ear",
+            "ear (grain)",
+            "head",
+            "crest (wave)"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Báng",
+        "Tuệ"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "壮": {
+      "primary": "Tráng",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#壮",
+          "sourceReadings": [
+            "Trang",
+            "Tráng"
+          ],
+          "sourceMeanings": [
+            "robust",
+            "manhood",
+            "prosperity"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Trang",
+        "Tráng"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "柿": {
+      "primary": "Thị",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#柿",
+          "sourceReadings": [
+            "Sĩ",
+            "Thị",
+            "Sỹ"
+          ],
+          "sourceMeanings": [
+            "persimmon"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Sĩ",
+        "Thị",
+        "Sỹ"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "椿": {
+      "primary": "Xuân",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#椿",
+          "sourceReadings": [
+            "Xuân",
+            "Thung"
+          ],
+          "sourceMeanings": [
+            "camellia"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Xuân",
+        "Thung"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "屯": {
+      "primary": "Đồn",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#屯",
+          "sourceReadings": [
+            "Truân",
+            "Đồn"
+          ],
+          "sourceMeanings": [
+            "barracks",
+            "police station",
+            "camp",
+            "ton"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Truân",
+        "Đồn"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "帥": {
+      "primary": "Súy",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#帥",
+          "sourceReadings": [
+            "Suất",
+            "Súy"
+          ],
+          "sourceMeanings": [
+            "commander",
+            "leading troops",
+            "governor"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Suất",
+        "Súy"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "坑": {
+      "primary": "Khanh",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#坑",
+          "sourceReadings": [
+            "Kháng",
+            "Khanh",
+            "Ganh"
+          ],
+          "sourceMeanings": [
+            "pit",
+            "hole"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Kháng",
+        "Khanh",
+        "Ganh"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "呂": {
+      "primary": "Lữ",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#呂",
+          "sourceReadings": [
+            "Lữ",
+            "Lã"
+          ],
+          "sourceMeanings": [
+            "spine",
+            "backbone"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Lữ",
+        "Lã"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "錬": {
+      "primary": "Luyện",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#錬",
+          "sourceReadings": [
+            "Chương",
+            "Luyện",
+            "Rèn"
+          ],
+          "sourceMeanings": [
+            "tempering",
+            "refine",
+            "drill",
+            "train",
+            "polish"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Chương",
+        "Luyện",
+        "Rèn"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "憧": {
+      "primary": "Sung",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#憧",
+          "sourceReadings": [
+            "Sung",
+            "Tráng"
+          ],
+          "sourceMeanings": [
+            "yearn after",
+            "long for",
+            "aspire to",
+            "admire",
+            "adore"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Sung",
+        "Tráng"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "綺": {
+      "primary": "Ỷ",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#綺",
+          "sourceReadings": [
+            "Khỉ",
+            "Ỷ"
+          ],
+          "sourceMeanings": [
+            "figured cloth",
+            "beautiful"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Khỉ",
+        "Ỷ"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "喩": {
+      "primary": "Dụ",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#喩",
+          "sourceReadings": [
+            "Du",
+            "Dụ"
+          ],
+          "sourceMeanings": [
+            "metaphor",
+            "compare"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Du",
+        "Dụ"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "塡": {
+      "primary": "Điền",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#塡",
+          "sourceReadings": [
+            "Chấn",
+            "Điền",
+            "Điễn",
+            "Trấn",
+            "Trần",
+            "Đền"
+          ],
+          "sourceMeanings": [
+            "fill in",
+            "fill up",
+            "make good"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Chấn",
+        "Điền",
+        "Điễn",
+        "Trấn",
+        "Trần",
+        "Đền"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "彙": {
+      "primary": "Vựng",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#彙",
+          "sourceReadings": [
+            "Vị",
+            "Vựng"
+          ],
+          "sourceMeanings": [
+            "same kind",
+            "collect",
+            "classify",
+            "category",
+            "hedgehog"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Vị",
+        "Vựng"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "楷": {
+      "primary": "Khải",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#楷",
+          "sourceReadings": [
+            "Giai",
+            "Khải"
+          ],
+          "sourceMeanings": [
+            "square character style",
+            "correctness"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Giai",
+        "Khải"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "竣": {
+      "primary": "Thuân",
+      "noteVi": "Chọn âm phục vụ nghĩa Nhật đang học; giữ các âm nguồn khác riêng, không dùng vị trí đầu của danh sách nguồn làm tiêu chí.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#竣",
+          "sourceReadings": [
+            "Thuân",
+            "Thuyên"
+          ],
+          "sourceMeanings": [
+            "end",
+            "finish"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Thuân",
+        "Thuyên"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "着": {
+      "primary": "Trước",
+      "noteVi": "Dùng Trước cho các nghĩa Nhật mặc, đến và tiếp xúc. Khán trong dữ liệu cũ không được nguồn Hán Nôm đối chiếu xác nhận cho chữ này.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#着",
+          "sourceReadings": [
+            "Khán"
+          ],
+          "sourceMeanings": [
+            "don",
+            "arrive",
+            "wear",
+            "counter for suits of clothing"
+          ]
+        },
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E7%9D%80",
+          "version": "undated dictionary entry; consulted 2026-12-02",
+          "locator": "着",
+          "checkedReadings": [
+            "Hồ",
+            "Trước",
+            "Trứ",
+            "Trữ"
+          ],
+          "noteVi": "Dùng Trước cho các nghĩa Nhật mặc, đến và tiếp xúc. Khán trong dữ liệu cũ không được nguồn Hán Nôm đối chiếu xác nhận cho chữ này."
+        }
+      ],
+      "sourceAlternatives": [
+        "Hồ",
+        "Trước",
+        "Trứ",
+        "Trữ"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "戦": {
+      "primary": "Chiến",
+      "noteVi": "Đối chiếu trực tiếp chữ 戦: chọn Chiến cho chiến đấu; giữ nguyên mã chữ Nhật.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#戦",
+          "sourceReadings": [
+            "Khuyết"
+          ],
+          "sourceMeanings": [
+            "war",
+            "battle",
+            "match"
+          ]
+        },
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E6%88%A6",
+          "version": "undated dictionary entry; consulted 2026-12-02",
+          "locator": "戦",
+          "checkedReadings": [
+            "Chiến"
+          ],
+          "noteVi": "Đối chiếu trực tiếp chữ 戦: chọn Chiến cho chiến đấu; giữ nguyên mã chữ Nhật."
+        }
+      ],
+      "sourceAlternatives": [
+        "Chiến"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "伝": {
+      "primary": "Truyền",
+      "noteVi": "Chọn Truyền cho truyền đạt và truyền lại; Truyện dùng theo ngữ cảnh truyện ký. Vân là nhãn cũ, không chọn làm âm học mặc định.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#伝",
+          "sourceReadings": [
+            "Vân"
+          ],
+          "sourceMeanings": [
+            "transmit",
+            "go along",
+            "walk along",
+            "follow",
+            "report",
+            "communicate",
+            "legend",
+            "tradition"
+          ]
+        },
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E4%BC%9D",
+          "version": "undated dictionary entry; consulted 2026-12-02",
+          "locator": "伝",
+          "checkedReadings": [
+            "Truyền",
+            "Truyện"
+          ],
+          "noteVi": "Chọn Truyền cho truyền đạt và truyền lại; Truyện dùng theo ngữ cảnh truyện ký. Vân là nhãn cũ, không chọn làm âm học mặc định."
+        }
+      ],
+      "sourceAlternatives": [
+        "Truyền",
+        "Truyện"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "払": {
+      "primary": "Phất",
+      "noteVi": "Chọn Phất theo chữ 払 và dị thể 拂 trong mục từ. Chàng được nguồn đối chiếu xếp ở âm Nôm, không phải âm Hán Việt phục vụ học.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#払",
+          "sourceReadings": [
+            "Chàng"
+          ],
+          "sourceMeanings": [
+            "pay",
+            "clear out",
+            "prune",
+            "banish",
+            "dispose of"
+          ]
+        },
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E6%89%95",
+          "version": "undated dictionary entry; consulted 2026-12-02",
+          "locator": "払",
+          "checkedReadings": [
+            "Bật",
+            "Phất"
+          ],
+          "noteVi": "Chọn Phất theo chữ 払 và dị thể 拂 trong mục từ. Chàng được nguồn đối chiếu xếp ở âm Nôm, không phải âm Hán Việt phục vụ học."
+        }
+      ],
+      "sourceAlternatives": [
+        "Bật",
+        "Phất"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "拝": {
+      "primary": "Bái",
+      "noteVi": "Chọn Bái cho cúi lạy, tôn kính theo mục chữ 拝.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#拝",
+          "sourceReadings": [
+            "Bài"
+          ],
+          "sourceMeanings": [
+            "worship",
+            "adore",
+            "pray to"
+          ]
+        },
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E6%8B%9D",
+          "version": "undated dictionary entry; consulted 2026-12-02",
+          "locator": "拝",
+          "checkedReadings": [
+            "Bái"
+          ],
+          "noteVi": "Chọn Bái cho cúi lạy, tôn kính theo mục chữ 拝."
+        }
+      ],
+      "sourceAlternatives": [
+        "Bái"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "条": {
+      "primary": "Điều",
+      "noteVi": "Chọn Điều cho điều khoản, dải và cành; Thiêu, Điêu được nguồn giải thích là lối dùng thay Điều.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#条",
+          "sourceReadings": [
+            "Điêu"
+          ],
+          "sourceMeanings": [
+            "article",
+            "clause",
+            "counter for articles, clauses, paragraphs, etc.",
+            "twig",
+            "item",
+            "stripe",
+            "streak"
+          ]
+        },
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E6%9D%A1",
+          "version": "undated dictionary entry; consulted 2026-12-02",
+          "locator": "条",
+          "checkedReadings": [
+            "Thiêu",
+            "Điêu",
+            "Điều"
+          ],
+          "noteVi": "Chọn Điều cho điều khoản, dải và cành; Thiêu, Điêu được nguồn giải thích là lối dùng thay Điều."
+        }
+      ],
+      "sourceAlternatives": [
+        "Thiêu",
+        "Điêu",
+        "Điều"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "堤": {
+      "primary": "Đê",
+      "noteVi": "Chọn Đê cho bờ đê ngăn nước; Đề giữ như âm khác theo nguồn.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#堤",
+          "sourceReadings": [
+            "Chỉ"
+          ],
+          "sourceMeanings": [
+            "dike",
+            "bank",
+            "embankment"
+          ]
+        },
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E5%A0%A4",
+          "version": "undated dictionary entry; consulted 2026-12-02",
+          "locator": "堤",
+          "checkedReadings": [
+            "Đê",
+            "Đề"
+          ],
+          "noteVi": "Chọn Đê cho bờ đê ngăn nước; Đề giữ như âm khác theo nguồn."
+        }
+      ],
+      "sourceAlternatives": [
+        "Đê",
+        "Đề"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "摂": {
+      "primary": "Nhiếp",
+      "noteVi": "Mục chữ 摂 ghi Nhiếp và dẫn dị thể 攝; không dùng nhãn Xếp cũ làm Hán Việt mặc định.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#摂",
+          "sourceReadings": [
+            "Xếp"
+          ],
+          "sourceMeanings": [
+            "vicarious",
+            "surrogate",
+            "act in addition to",
+            "take in",
+            "absorb"
+          ]
+        },
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E6%91%82",
+          "version": "undated dictionary entry; consulted 2026-12-02",
+          "locator": "摂",
+          "checkedReadings": [
+            "Nhiếp"
+          ],
+          "noteVi": "Mục chữ 摂 ghi Nhiếp và dẫn dị thể 攝; không dùng nhãn Xếp cũ làm Hán Việt mặc định."
+        }
+      ],
+      "sourceAlternatives": [
+        "Nhiếp"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "醸": {
+      "primary": "Nhưỡng",
+      "noteVi": "Mục chữ 醸 ghi Nhưỡng, phù hợp nghĩa Nhật ủ và lên men.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#醸",
+          "sourceReadings": [
+            "Nhường"
+          ],
+          "sourceMeanings": [
+            "brew",
+            "cause"
+          ]
+        },
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E9%86%B8",
+          "version": "undated dictionary entry; consulted 2026-12-02",
+          "locator": "醸",
+          "checkedReadings": [
+            "Nhưỡng"
+          ],
+          "noteVi": "Mục chữ 醸 ghi Nhưỡng, phù hợp nghĩa Nhật ủ và lên men."
+        }
+      ],
+      "sourceAlternatives": [
+        "Nhưỡng"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "鶏": {
+      "primary": "Kê",
+      "noteVi": "Chọn Kê cho gà. Duật được mục từ xếp ở âm Nôm, không dùng làm Hán Việt mặc định.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#鶏",
+          "sourceReadings": [
+            "Duật"
+          ],
+          "sourceMeanings": [
+            "chicken"
+          ]
+        },
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E9%B6%8F",
+          "version": "undated dictionary entry; consulted 2026-12-02",
+          "locator": "鶏",
+          "checkedReadings": [
+            "Kê"
+          ],
+          "noteVi": "Chọn Kê cho gà. Duật được mục từ xếp ở âm Nôm, không dùng làm Hán Việt mặc định."
+        }
+      ],
+      "sourceAlternatives": [
+        "Kê"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "暁": {
+      "primary": "Hiểu",
+      "noteVi": "Mục chữ 暁 ghi Hiểu, có nghĩa Nhật bình minh và hiểu rõ.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#暁",
+          "sourceReadings": [
+            "Hiếu"
+          ],
+          "sourceMeanings": [
+            "daybreak",
+            "dawn",
+            "in the event"
+          ]
+        },
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E6%9A%81",
+          "version": "undated dictionary entry; consulted 2026-12-02",
+          "locator": "暁",
+          "checkedReadings": [
+            "Hiểu"
+          ],
+          "noteVi": "Mục chữ 暁 ghi Hiểu, có nghĩa Nhật bình minh và hiểu rõ."
+        }
+      ],
+      "sourceAlternatives": [
+        "Hiểu"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "弐": {
+      "primary": "Nhị",
+      "noteVi": "Chọn Nhị cho chữ số hai dùng trong văn bản; giữ nguyên chữ 弐.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#弐",
+          "sourceReadings": [
+            "Thí"
+          ],
+          "sourceMeanings": [
+            "II",
+            "two",
+            "second"
+          ]
+        },
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E5%BC%90",
+          "version": "undated dictionary entry; consulted 2026-12-02",
+          "locator": "弐",
+          "checkedReadings": [
+            "Nhị"
+          ],
+          "noteVi": "Chọn Nhị cho chữ số hai dùng trong văn bản; giữ nguyên chữ 弐."
+        }
+      ],
+      "sourceAlternatives": [
+        "Nhị"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "仮": {
+      "primary": "Giả",
+      "noteVi": "Chọn Giả cho các nghĩa Nhật tạm, giả và giả định theo mục chữ 仮.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#仮",
+          "sourceReadings": [
+            "Phản"
+          ],
+          "sourceMeanings": [
+            "sham",
+            "temporary",
+            "interim",
+            "assumed (name)",
+            "informal"
+          ]
+        },
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E4%BB%AE",
+          "version": "undated dictionary entry; consulted 2026-12-02",
+          "locator": "仮",
+          "checkedReadings": [
+            "Giá",
+            "Giả"
+          ],
+          "noteVi": "Chọn Giả cho các nghĩa Nhật tạm, giả và giả định theo mục chữ 仮."
+        }
+      ],
+      "sourceAlternatives": [
+        "Giá",
+        "Giả"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "姫": {
+      "primary": "Cơ",
+      "noteVi": "Mục chữ 姫 ghi Cơ và dẫn 姬; chọn cho cách gọi phụ nữ quý phái trong ngữ cảnh Nhật.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#姫",
+          "sourceReadings": [
+            "Chẩn"
+          ],
+          "sourceMeanings": [
+            "princess"
+          ]
+        },
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E5%A7%AB",
+          "version": "undated dictionary entry; consulted 2026-12-02",
+          "locator": "姫",
+          "checkedReadings": [
+            "Cơ"
+          ],
+          "noteVi": "Mục chữ 姫 ghi Cơ và dẫn 姬; chọn cho cách gọi phụ nữ quý phái trong ngữ cảnh Nhật."
+        }
+      ],
+      "sourceAlternatives": [
+        "Cơ"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "縦": {
+      "primary": "Túng",
+      "noteVi": "Mục chữ 縦 ghi Túng và dẫn 縱; chọn cho chiều dọc và các nghĩa Nhật đã nhập.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#縦",
+          "sourceReadings": [
+            "Sỉ"
+          ],
+          "sourceMeanings": [
+            "vertical",
+            "length",
+            "height",
+            "self-indulgent",
+            "wayward"
+          ]
+        },
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E7%B8%A6",
+          "version": "undated dictionary entry; consulted 2026-12-02",
+          "locator": "縦",
+          "checkedReadings": [
+            "Túng"
+          ],
+          "noteVi": "Mục chữ 縦 ghi Túng và dẫn 縱; chọn cho chiều dọc và các nghĩa Nhật đã nhập."
+        }
+      ],
+      "sourceAlternatives": [
+        "Túng"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "芸": {
+      "primary": "Nghệ",
+      "noteVi": "Trong tiếng Nhật ゲイ và các nghĩa nghệ thuật/kỹ năng, 芸 là dạng mới của 藝. Kanjipedia phân biệt chữ 芸 đọc ウン khác nghĩa. Chọn Nghệ theo 藝; Vân là tham chiếu cho chữ đồng hình, không dùng cho ngữ cảnh nghệ thuật Nhật.",
+      "sourceAlternatives": [
+        "Nghệ"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#芸",
+          "sourceReadings": [
+            "Vân"
+          ],
+          "sourceMeanings": [
+            "technique",
+            "art",
+            "craft",
+            "performance",
+            "acting",
+            "trick",
+            "stunt"
+          ]
+        },
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E8%97%9D",
+          "version": "undated entry; consulted 2026-12-02",
+          "locator": "藝",
+          "checkedReadings": [
+            "Nghệ"
+          ],
+          "noteVi": "Trong tiếng Nhật ゲイ và các nghĩa nghệ thuật/kỹ năng, 芸 là dạng mới của 藝. Kanjipedia phân biệt chữ 芸 đọc ウン khác nghĩa. Chọn Nghệ theo 藝; Vân là tham chiếu cho chữ đồng hình, không dùng cho ngữ cảnh nghệ thuật Nhật."
+        },
+        {
+          "sourceId": "kanjipedia-variant-reference",
+          "url": "https://www.kanjipedia.jp/kanji/0001828800",
+          "version": "undated entry; consulted 2026-12-02",
+          "locator": "芸 / 藝",
+          "referenceForm": "藝",
+          "noteVi": "Japanese semantic identity checked; physical Unicode/glyph identity is not replaced."
+        }
+      ]
+    },
+    "浜": {
+      "primary": "Tân",
+      "noteVi": "Trong cách dùng Nhật はま/ヒン chỉ bờ nước, 浜 thay 濱. Chọn Tân theo 濱; không lấy âm Banh của cách dùng chữ đồng hình làm mặc định cho bờ biển Nhật.",
+      "sourceAlternatives": [
+        "Tân"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#浜",
+          "sourceReadings": [
+            "Banh"
+          ],
+          "sourceMeanings": [
+            "seacoast",
+            "beach",
+            "seashore"
+          ]
+        },
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E6%BF%B1",
+          "version": "undated entry; consulted 2026-12-02",
+          "locator": "濱",
+          "checkedReadings": [
+            "Tân"
+          ],
+          "noteVi": "Trong cách dùng Nhật はま/ヒン chỉ bờ nước, 浜 thay 濱. Chọn Tân theo 濱; không lấy âm Banh của cách dùng chữ đồng hình làm mặc định cho bờ biển Nhật."
+        },
+        {
+          "sourceId": "kanjipedia-variant-reference",
+          "url": "https://www.kanjipedia.jp/kanji/0005975600",
+          "version": "undated entry; consulted 2026-12-02",
+          "locator": "浜 / 濱",
+          "referenceForm": "濱",
+          "noteVi": "Japanese semantic identity checked; physical Unicode/glyph identity is not replaced."
+        }
+      ]
+    },
+    "犠": {
+      "primary": "Hy",
+      "noteVi": "Mục chữ 犠 ghi Hy và dẫn 犧. Nghé được xếp ở âm Nôm; giữ nhãn cũ trong evidence, không dùng làm Hán Việt mặc định.",
+      "sourceAlternatives": [
+        "Hy"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#犠",
+          "sourceReadings": [
+            "Nghé"
+          ],
+          "sourceMeanings": [
+            "sacrifice"
+          ]
+        },
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E7%8A%A0",
+          "version": "undated entry; consulted 2026-12-02",
+          "locator": "犠",
+          "checkedReadings": [
+            "Hy"
+          ],
+          "noteVi": "Mục chữ 犠 ghi Hy và dẫn 犧. Nghé được xếp ở âm Nôm; giữ nhãn cũ trong evidence, không dùng làm Hán Việt mặc định."
+        }
+      ]
+    },
+    "畑": {
+      "primary": null,
+      "noteVi": "畑 là chữ Nhật cho ruộng cạn. Nguồn Hán Nôm đối chiếu xếp đèn trong âm Nôm, không liệt kê Hán Việt. Chưa có âm Hán Việt đủ căn cứ cho nghĩa Nhật này; không tự đổi thành Điền.",
+      "sourceAlternatives": [],
+      "reviewStatus": "llm-contextual-review-human-review-pending",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#畑",
+          "sourceReadings": [
+            "Đèn"
+          ],
+          "sourceMeanings": [
+            "farm",
+            "field",
+            "garden",
+            "one's specialty",
+            "(kokuji)"
+          ]
+        },
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E7%95%91",
+          "version": "undated entry; consulted 2026-12-02",
+          "locator": "畑",
+          "referenceReadings": [],
+          "noteVi": "畑 là chữ Nhật cho ruộng cạn. Nguồn Hán Nôm đối chiếu xếp đèn trong âm Nôm, không liệt kê Hán Việt. Chưa có âm Hán Việt đủ căn cứ cho nghĩa Nhật này; không tự đổi thành Điền."
+        },
+        {
+          "sourceId": "kanjipedia-variant-reference",
+          "url": "https://www.kanjipedia.jp/kanji/0005671000/",
+          "version": "undated entry; consulted 2026-12-02",
+          "locator": "畑",
+          "kokuji": true,
+          "noteVi": "Japanese lexical use checked; no inferred Hán Việt or altered physical identity."
+        }
+      ]
+    },
+    "込": {
+      "primary": null,
+      "noteVi": "込 trong tiếng Nhật là chữ Nhật, dùng với こむ/こめる. Âm Vu trong nguồn Hán Nôm đi cùng tham chiếu 迂, chưa đủ căn cứ áp vào nghĩa Nhật này; Liêu ở dữ liệu cũ cũng không được chọn. Giữ kana và nghĩa Nhật, để trống Hán Việt.",
+      "sourceAlternatives": [],
+      "reviewStatus": "llm-contextual-review-human-review-pending",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#込",
+          "sourceReadings": [
+            "Liêu"
+          ],
+          "sourceMeanings": [
+            "crowded",
+            "mixture",
+            "in bulk",
+            "included",
+            "(kokuji)"
+          ]
+        },
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E8%BE%BC",
+          "version": "undated entry; consulted 2026-12-02",
+          "locator": "込",
+          "referenceReadings": [
+            "Vu"
+          ],
+          "noteVi": "込 trong tiếng Nhật là chữ Nhật, dùng với こむ/こめる. Âm Vu trong nguồn Hán Nôm đi cùng tham chiếu 迂, chưa đủ căn cứ áp vào nghĩa Nhật này; Liêu ở dữ liệu cũ cũng không được chọn. Giữ kana và nghĩa Nhật, để trống Hán Việt."
+        },
+        {
+          "sourceId": "kanjipedia-variant-reference",
+          "url": "https://www.kanjipedia.jp/kanji/0002411400",
+          "version": "undated entry; consulted 2026-12-02",
+          "locator": "込",
+          "kokuji": true,
+          "noteVi": "Japanese lexical use checked; no inferred Hán Việt or altered physical identity."
+        }
+      ]
+    },
+    "枠": {
+      "primary": null,
+      "noteVi": "枠 là chữ Nhật cho khung và phạm vi. Âm Hoa ở mục Hán Nôm đi cùng tham chiếu chữ khác, chưa đủ căn cứ cho nghĩa khung trong tiếng Nhật. Khung là nghĩa Việt, không dùng làm âm Hán Việt.",
+      "sourceAlternatives": [],
+      "reviewStatus": "llm-contextual-review-human-review-pending",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#枠",
+          "sourceReadings": [
+            "Khung"
+          ],
+          "sourceMeanings": [
+            "frame",
+            "framework",
+            "spindle",
+            "spool",
+            "bounding-box",
+            "(kokuji)"
+          ]
+        },
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E6%9E%A0",
+          "version": "undated entry; consulted 2026-12-02",
+          "locator": "枠",
+          "referenceReadings": [
+            "Hoa"
+          ],
+          "noteVi": "枠 là chữ Nhật cho khung và phạm vi. Âm Hoa ở mục Hán Nôm đi cùng tham chiếu chữ khác, chưa đủ căn cứ cho nghĩa khung trong tiếng Nhật. Khung là nghĩa Việt, không dùng làm âm Hán Việt."
+        },
+        {
+          "sourceId": "kanjipedia-variant-reference",
+          "url": "https://www.kanjipedia.jp/kanji/0007422000",
+          "version": "undated entry; consulted 2026-12-02",
+          "locator": "枠",
+          "kokuji": true,
+          "noteVi": "Japanese lexical use checked; no inferred Hán Việt or altered physical identity."
+        }
+      ]
+    },
+    "戶": {
+      "primary": "Hộ",
+      "sourceAlternatives": [
+        "Hộ"
+      ],
+      "noteVi": "Bổ sung âm cho đúng ký tự vật lý của bộ thủ. Đối chiếu mục Hán Nôm ghi âm này; không thay bằng ký tự Nhật khác hoặc suy thêm cạnh dị thể.",
+      "reviewStatus": "llm-contextual-review-human-review-pending",
+      "evidence": [
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E6%88%B6",
+          "version": "undated entry; consulted 2026-12-02",
+          "locator": "戶",
+          "checkedReadings": [
+            "Hộ"
+          ],
+          "noteVi": "Tra trực tiếp ký tự Unicode này và mục tên bộ, chỉ ghi dữ kiện âm đọc; không sao chép định nghĩa."
+        }
+      ]
+    },
+    "靑": {
+      "primary": "Thanh",
+      "sourceAlternatives": [
+        "Thanh"
+      ],
+      "noteVi": "Bổ sung âm cho đúng ký tự vật lý của bộ thủ. Đối chiếu mục Hán Nôm ghi âm này; không thay bằng ký tự Nhật khác hoặc suy thêm cạnh dị thể.",
+      "reviewStatus": "llm-contextual-review-human-review-pending",
+      "evidence": [
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E9%9D%91",
+          "version": "undated entry; consulted 2026-12-02",
+          "locator": "靑",
+          "checkedReadings": [
+            "Thanh"
+          ],
+          "noteVi": "Tra trực tiếp ký tự Unicode này và mục tên bộ, chỉ ghi dữ kiện âm đọc; không sao chép định nghĩa."
+        }
+      ]
+    },
+    "黃": {
+      "primary": "Hoàng",
+      "sourceAlternatives": [
+        "Hoàng",
+        "Huỳnh"
+      ],
+      "noteVi": "Bổ sung âm cho đúng ký tự vật lý của bộ thủ. Đối chiếu mục Hán Nôm ghi âm này; không thay bằng ký tự Nhật khác hoặc suy thêm cạnh dị thể.",
+      "reviewStatus": "llm-contextual-review-human-review-pending",
+      "evidence": [
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E9%BB%83",
+          "version": "undated entry; consulted 2026-12-02",
+          "locator": "黃",
+          "checkedReadings": [
+            "Hoàng",
+            "Huỳnh"
+          ],
+          "noteVi": "Tra trực tiếp ký tự Unicode này và mục tên bộ, chỉ ghi dữ kiện âm đọc; không sao chép định nghĩa."
+        }
+      ]
+    },
+    "黑": {
+      "primary": "Hắc",
+      "sourceAlternatives": [
+        "Hắc"
+      ],
+      "noteVi": "Bổ sung âm cho đúng ký tự vật lý của bộ thủ. Đối chiếu mục Hán Nôm ghi âm này; không thay bằng ký tự Nhật khác hoặc suy thêm cạnh dị thể.",
+      "reviewStatus": "llm-contextual-review-human-review-pending",
+      "evidence": [
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E9%BB%91",
+          "version": "undated entry; consulted 2026-12-02",
+          "locator": "黑",
+          "checkedReadings": [
+            "Hắc"
+          ],
+          "noteVi": "Tra trực tiếp ký tự Unicode này và mục tên bộ, chỉ ghi dữ kiện âm đọc; không sao chép định nghĩa."
+        }
+      ]
+    },
+    "縣": {
+      "primary": "Huyện",
+      "noteVi": "Chọn Huyện cho đơn vị hành chính trong nghĩa Nhật của thành phần đứng riêng; Huyền dùng cho nghĩa treo.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#縣",
+          "sourceReadings": [
+            "Huyền",
+            "Huyện"
+          ],
+          "sourceMeanings": [
+            "county",
+            "district",
+            "subdivision"
+          ]
+        },
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E7%B8%A3",
+          "version": "undated entry; consulted 2026-12-02",
+          "locator": "縣",
+          "checkedReadings": [
+            "Huyền",
+            "Huyện"
+          ],
+          "noteVi": "Chọn Huyện cho đơn vị hành chính trong nghĩa Nhật của thành phần đứng riêng; Huyền dùng cho nghĩa treo."
+        }
+      ],
+      "sourceAlternatives": [
+        "Huyền",
+        "Huyện"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "戉": {
+      "primary": "Việt",
+      "noteVi": "Chọn Việt theo nghĩa vũ khí cán lớn; Mậu thuộc cách dùng khác được nguồn ghi riêng.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#戉",
+          "sourceReadings": [
+            "Mậu",
+            "Việt"
+          ],
+          "sourceMeanings": [
+            "warrior",
+            "arms",
+            "savage",
+            "Ainu"
+          ]
+        },
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E6%88%89",
+          "version": "undated entry; consulted 2026-12-02",
+          "locator": "戉",
+          "checkedReadings": [
+            "Mậu",
+            "Việt"
+          ],
+          "noteVi": "Chọn Việt theo nghĩa vũ khí cán lớn; Mậu thuộc cách dùng khác được nguồn ghi riêng."
+        }
+      ],
+      "sourceAlternatives": [
+        "Mậu",
+        "Việt"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "壳": {
+      "primary": "Xác",
+      "noteVi": "Chọn Xác cho vỏ cứng. Ê, Ế, Xạc trong dữ liệu cũ không được mục Hán Nôm này xác nhận là âm Hán Việt.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#壳",
+          "sourceReadings": [
+            "Ê",
+            "Ế",
+            "Xác",
+            "Xạc"
+          ],
+          "sourceMeanings": [
+            "casing",
+            "shell",
+            "husk"
+          ]
+        },
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E5%A3%B3",
+          "version": "undated entry; consulted 2026-12-02",
+          "locator": "壳",
+          "checkedReadings": [
+            "Xác"
+          ],
+          "noteVi": "Chọn Xác cho vỏ cứng. Ê, Ế, Xạc trong dữ liệu cũ không được mục Hán Nôm này xác nhận là âm Hán Việt."
+        }
+      ],
+      "sourceAlternatives": [
+        "Xác"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "礻": {
+      "primary": "Thị",
+      "noteVi": "Chọn Thị cho dạng bộ 示; giữ đúng ký tự 礻 và ngữ cảnh glyph, không thay cây nét.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#礻",
+          "sourceReadings": [
+            "Kỳ",
+            "Thị",
+            "Kì"
+          ],
+          "sourceMeanings": [
+            "cult",
+            "showing radical (no. 113)"
+          ]
+        },
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E7%A4%BB",
+          "version": "undated entry; consulted 2026-12-02",
+          "locator": "礻",
+          "checkedReadings": [
+            "Thị"
+          ],
+          "noteVi": "Chọn Thị cho dạng bộ 示; giữ đúng ký tự 礻 và ngữ cảnh glyph, không thay cây nét."
+        }
+      ],
+      "sourceAlternatives": [
+        "Thị"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "圣": {
+      "primary": "Thánh",
+      "noteVi": "Chọn Thánh cho nghĩa thiêng của mục từ đứng riêng. Không diễn giải vai trò của nhóm nét trong 経 thành thánh.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#圣",
+          "sourceReadings": [
+            "Khốt",
+            "Thánh"
+          ],
+          "sourceMeanings": [
+            "holy",
+            "sacred"
+          ]
+        },
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E5%9C%A3",
+          "version": "undated entry; consulted 2026-12-02",
+          "locator": "圣",
+          "checkedReadings": [
+            "Khốt",
+            "Thánh"
+          ],
+          "noteVi": "Chọn Thánh cho nghĩa thiêng của mục từ đứng riêng. Không diễn giải vai trò của nhóm nét trong 経 thành thánh."
+        }
+      ],
+      "sourceAlternatives": [
+        "Khốt",
+        "Thánh"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "巛": {
+      "primary": "Xuyên",
+      "noteVi": "Chọn Xuyên cho tên bộ và nghĩa dòng sông; Khôn giữ cho cách dùng cổ tương ứng 坤.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#巛",
+          "sourceReadings": [
+            "Khôn",
+            "Xuyên",
+            "Sào"
+          ],
+          "sourceMeanings": [
+            "curving river radical (no.47)"
+          ]
+        },
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E5%B7%9B",
+          "version": "undated entry; consulted 2026-12-02",
+          "locator": "巛",
+          "checkedReadings": [
+            "Khôn",
+            "Xuyên"
+          ],
+          "noteVi": "Chọn Xuyên cho tên bộ và nghĩa dòng sông; Khôn giữ cho cách dùng cổ tương ứng 坤."
+        }
+      ],
+      "sourceAlternatives": [
+        "Khôn",
+        "Xuyên"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "屰": {
+      "primary": "Nghịch",
+      "noteVi": "Chọn Nghịch cho nghĩa trái, không thuận của thành phần đứng riêng; không gán vai trò ngữ nghĩa trong chữ cha.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#屰",
+          "sourceReadings": [
+            "Kích",
+            "Nghịch"
+          ],
+          "sourceMeanings": [
+            "disobedient"
+          ]
+        },
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E5%B1%B0",
+          "version": "undated entry; consulted 2026-12-02",
+          "locator": "屰",
+          "checkedReadings": [
+            "Kích",
+            "Nghịch"
+          ],
+          "noteVi": "Chọn Nghịch cho nghĩa trái, không thuận của thành phần đứng riêng; không gán vai trò ngữ nghĩa trong chữ cha."
+        }
+      ],
+      "sourceAlternatives": [
+        "Kích",
+        "Nghịch"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "容": {
+      "primary": "Dung",
+      "noteVi": "Ưu tiên cách đọc Dung quen dùng trong dung lượng, nội dung và khoan dung. Dong là cách đọc khác có nguồn, không phải nghĩa Nhật khác. Trang Hán Nôm ghi rõ thói quen đọc Dung.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#容",
+          "sourceReadings": [
+            "Dong"
+          ],
+          "sourceMeanings": [
+            "contain",
+            "form",
+            "looks"
+          ]
+        },
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/容",
+          "version": "undated dictionary entry; consulted 2026-12-02",
+          "locator": "容",
+          "rights": "Bibliographic reference and reading facts only; dictionary text not redistributed",
+          "checkedReadings": [
+            "Dong",
+            "Dung"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Dung",
+        "Dong"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "侖": {
+      "primary": "Luân",
+      "noteVi": "Dùng Luân cho nhãn thành phần; Lôn được giữ là âm khác có nguồn, thường gặp trong tên Côn Lôn. Không gán vai trò ngữ âm cho từng occurrence chỉ từ nhãn này.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#侖",
+          "sourceReadings": [
+            "Lôn"
+          ],
+          "sourceMeanings": [
+            "think",
+            "be methodical"
+          ]
+        },
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/侖",
+          "version": "undated dictionary entry; consulted 2026-12-02",
+          "locator": "侖",
+          "rights": "Bibliographic reference and reading facts only; dictionary text not redistributed",
+          "checkedReadings": [
+            "Luân",
+            "Lôn"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Luân",
+        "Lôn"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "聶": {
+      "primary": "Nhiếp",
+      "noteVi": "Chọn Nhiếp cho nhãn thành phần theo mục từ Hán Nôm; Niếp là âm khác có nguồn, Chiệp và Triệp chỉ được giữ trong danh sách âm phụ. Nhãn không xác nhận nghĩa hoặc vai trò của từng nét trong chữ ghép.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#聶",
+          "sourceReadings": [
+            "Niếp",
+            "Nhiếp"
+          ],
+          "sourceMeanings": [
+            "whisper"
+          ]
+        },
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/聶",
+          "version": "undated dictionary entry; consulted 2026-12-02",
+          "locator": "聶",
+          "rights": "Bibliographic reference and reading facts only; dictionary text not redistributed",
+          "checkedReadings": [
+            "Nhiếp",
+            "Niếp",
+            "Chiệp",
+            "Triệp"
+          ]
+        }
+      ],
+      "sourceAlternatives": [
+        "Nhiếp",
+        "Niếp",
+        "Chiệp",
+        "Triệp"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    }
+  },
+  "words": [
+    {
+      "formId": "lex-jmdict-1243490:form:d425b056fb0b4d8f",
+      "readings": [
+        {
+          "characterIndex": 1,
+          "hanViet": "Hàng"
+        }
+      ],
+      "actualVietnamese": "Ngân hàng",
+      "noteVi": "Hán Việt theo nghĩa của thành tố trong đúng từ; tách riêng âm từng chữ với nghĩa Nhật của cả từ.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "銀行",
+          "sourceIdWord": "jmdict-lexical",
+          "wordLocator": "JMdict#1243490",
+          "wordSourceVersion": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417"
+        }
+      ]
+    },
+    {
+      "formId": "lex-jmdict-1236350:form:c9983fca56784f45",
+      "readings": [
+        {
+          "characterIndex": 0,
+          "hanViet": "Cưỡng"
+        }
+      ],
+      "actualVietnamese": "Cưỡng chế",
+      "noteVi": "Hán Việt theo nghĩa của thành tố trong đúng từ; tách riêng âm từng chữ với nghĩa Nhật của cả từ.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "強制",
+          "sourceIdWord": "jmdict-lexical",
+          "wordLocator": "JMdict#1236350",
+          "wordSourceVersion": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417"
+        }
+      ]
+    },
+    {
+      "formId": "lex-jmdict-1183720:form:83b219893ecaa958",
+      "readings": [
+        {
+          "characterIndex": 1,
+          "hanViet": "Nhạc"
+        }
+      ],
+      "actualVietnamese": "Âm nhạc",
+      "noteVi": "Hán Việt theo nghĩa của thành tố trong đúng từ; tách riêng âm từng chữ với nghĩa Nhật của cả từ.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "音楽",
+          "sourceIdWord": "jmdict-lexical",
+          "wordLocator": "JMdict#1183720",
+          "wordSourceVersion": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417"
+        }
+      ]
+    },
+    {
+      "formId": "lex-jmdict-1207340:form:d28bcf50a01f48c1",
+      "readings": [
+        {
+          "characterIndex": 0,
+          "hanViet": "Nhạc"
+        }
+      ],
+      "actualVietnamese": "Nhạc khí",
+      "noteVi": "Hán Việt theo nghĩa của thành tố trong đúng từ; tách riêng âm từng chữ với nghĩa Nhật của cả từ.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "楽器",
+          "sourceIdWord": "jmdict-lexical",
+          "wordLocator": "JMdict#1207340",
+          "wordSourceVersion": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417"
+        }
+      ]
+    },
+    {
+      "formId": "lex-jmdict-1279590:form:34ce7b171b18c633",
+      "readings": [
+        {
+          "characterIndex": 1,
+          "hanViet": "Trưởng"
+        }
+      ],
+      "actualVietnamese": "Hiệu trưởng",
+      "noteVi": "Hán Việt theo nghĩa của thành tố trong đúng từ; tách riêng âm từng chữ với nghĩa Nhật của cả từ.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "校長",
+          "sourceIdWord": "jmdict-lexical",
+          "wordLocator": "JMdict#1279590",
+          "wordSourceVersion": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417"
+        }
+      ]
+    },
+    {
+      "formId": "lex-jmdict-1322920:form:5621763f634f5966",
+      "readings": [
+        {
+          "characterIndex": 1,
+          "hanViet": "Trưởng"
+        }
+      ],
+      "actualVietnamese": null,
+      "noteVi": "Hán Việt theo nghĩa của thành tố trong đúng từ; tách riêng âm từng chữ với nghĩa Nhật của cả từ.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "社長",
+          "sourceIdWord": "jmdict-lexical",
+          "wordLocator": "JMdict#1322920",
+          "wordSourceVersion": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417"
+        }
+      ]
+    },
+    {
+      "formId": "lex-jmdict-1375790:form:49ef83d0a7c2a318",
+      "readings": [
+        {
+          "characterIndex": 1,
+          "hanViet": "Trưởng"
+        }
+      ],
+      "actualVietnamese": null,
+      "noteVi": "Hán Việt theo nghĩa của thành tố trong đúng từ; tách riêng âm từng chữ với nghĩa Nhật của cả từ.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "成長",
+          "sourceIdWord": "jmdict-lexical",
+          "wordLocator": "JMdict#1375790",
+          "wordSourceVersion": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417"
+        }
+      ]
+    },
+    {
+      "formId": "lex-jmdict-1579980:form:ff67668999a2ccfc",
+      "readings": [
+        {
+          "characterIndex": 0,
+          "hanViet": "Trùng"
+        }
+      ],
+      "actualVietnamese": null,
+      "noteVi": "Hán Việt theo nghĩa của thành tố trong đúng từ; tách riêng âm từng chữ với nghĩa Nhật của cả từ.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "重複",
+          "sourceIdWord": "jmdict-lexical",
+          "wordLocator": "JMdict#1579980",
+          "wordSourceVersion": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417"
+        }
+      ]
+    },
+    {
+      "formId": "lex-jmdict-1579980:form:b09ba256907fed0e",
+      "readings": [
+        {
+          "characterIndex": 0,
+          "hanViet": "Trùng"
+        }
+      ],
+      "actualVietnamese": null,
+      "noteVi": "Hán Việt theo nghĩa của thành tố trong đúng từ; tách riêng âm từng chữ với nghĩa Nhật của cả từ.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "重複",
+          "sourceIdWord": "jmdict-lexical",
+          "wordLocator": "JMdict#1579980",
+          "wordSourceVersion": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417"
+        }
+      ]
+    },
+    {
+      "formId": "lex-jmdict-1329300:form:a963b0f3dbffc1b0",
+      "readings": [
+        {
+          "characterIndex": 1,
+          "hanViet": "Tướng"
+        }
+      ],
+      "actualVietnamese": "Thủ tướng",
+      "noteVi": "Hán Việt theo nghĩa của thành tố trong đúng từ; tách riêng âm từng chữ với nghĩa Nhật của cả từ.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "首相",
+          "sourceIdWord": "jmdict-lexical",
+          "wordLocator": "JMdict#1329300",
+          "wordSourceVersion": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417"
+        }
+      ]
+    }
+  ]
+}

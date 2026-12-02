@@ -108,6 +108,8 @@ def import_lexicon(root,bundle):
         bridge['lexicalRef']={'entryId':e['id'],'combinationId':combo['id'],'senseIds':ids}
     bundle['lexicon']={'schemaVersion':1,'sourceVersion':version,'entries':entries,'sentences':[],'selection':selected['strategy'],'alignmentPolicy':'No inferred per-character readings for unaligned compounds. Whole-word kana remain source readings.'}
     import_sentences(root,bundle)
+    from enrichment_data import apply_vocabulary
+    apply_vocabulary(root,bundle)
     validate_lexicon(bundle)
 
 def import_sentences(root,bundle):

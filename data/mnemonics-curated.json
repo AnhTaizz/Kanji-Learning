@@ -11,17 +11,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Khung chữ nhật khép kín với một vạch ngang ở giữa như ô lịch chia ngày sáng tối."
+          "textVi": "Khung chữ nhật khép kín với một vạch ngang ở giữa như ô lịch chia ngày sáng tối.",
+          "id": "kanji-65E5:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Nhìn như ô cửa sổ đón ánh mặt trời buổi sớm chiếu thẳng vào phòng."
+          "textVi": "Nhìn như ô cửa sổ đón ánh mặt trời buổi sớm chiếu thẳng vào phòng.",
+          "id": "kanji-65E5:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Nhật — nhớ ngay \"nhật ký\", \"chủ nhật\", \"nhật thực\" đều gắn với ngày và mặt trời."
+          "textVi": "Hán Việt là Nhật — nhớ ngay \"nhật ký\", \"chủ nhật\", \"nhật thực\" đều gắn với ngày và mặt trời.",
+          "id": "kanji-65E5:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -33,17 +36,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Chỉ đúng một nét ngang duy nhất, không thêm nét phụ nào."
+          "textVi": "Chỉ đúng một nét ngang duy nhất, không thêm nét phụ nào.",
+          "id": "kanji-4E00:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Tưởng tượng một chiếc đũa đặt nằm ngang trên bàn ăn: đúng một cái."
+          "textVi": "Tưởng tượng một chiếc đũa đặt nằm ngang trên bàn ăn: đúng một cái.",
+          "id": "kanji-4E00:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Nhất — quen thuộc trong \"nhất định\", \"đệ nhất\", \"thứ nhất\" đều chỉ số một."
+          "textVi": "Nhất trong đệ nhất và nhất thể gợi số một hoặc sự thống nhất; 一 là số một.",
+          "id": "kanji-4E00:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -55,17 +61,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Khung 囗 (biên giới) bao bọc viên ngọc quý 玉 ở bên trong: đó là đất nước."
+          "textVi": "Khung 囗 (biên giới) bao bọc viên ngọc quý 玉 ở bên trong: đó là đất nước.",
+          "id": "kanji-56FD:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Hình dung tường thành bốn phía che chở cho kho báu trung tâm của một quốc gia."
+          "textVi": "Hình dung tường thành bốn phía che chở cho kho báu trung tâm của một quốc gia.",
+          "id": "kanji-56FD:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Quốc — gặp hằng ngày trong \"quốc gia\", \"quốc tế\", \"tổ quốc\"."
+          "textVi": "Hán Việt là Quốc — gặp hằng ngày trong \"quốc gia\", \"quốc tế\", \"tổ quốc\".",
+          "id": "kanji-56FD:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -77,17 +86,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Hai nét chéo tựa vào nhau, nét này đỡ nét kia như con người nương tựa nhau."
+          "textVi": "Hai nét chéo tựa vào nhau, nét này đỡ nét kia như con người nương tựa nhau.",
+          "id": "kanji-4EBA:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Giống dáng một người đang bước đi bằng hai chân sải rộng."
+          "textVi": "Giống dáng một người đang bước đi bằng hai chân sải rộng.",
+          "id": "kanji-4EBA:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Nhân — nhớ \"nhân loại\", \"công nhân\", \"cá nhân\" đều chỉ người."
+          "textVi": "Hán Việt là Nhân — nhớ \"nhân loại\", \"công nhân\", \"cá nhân\" đều chỉ người.",
+          "id": "kanji-4EBA:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -99,17 +111,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Nét phẩy trên đầu che xuống phần 干 bên dưới như mùa màng gặt hái trọn một vòng năm."
+          "textVi": "Nét phẩy trên đầu che xuống phần 干 bên dưới như mùa màng gặt hái trọn một vòng năm.",
+          "id": "kanji-5E74:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Tưởng tượng tờ lịch treo tường đóng đinh trên cùng, đếm từng mùa đi qua trọn một năm."
+          "textVi": "Tưởng tượng tờ lịch treo tường đóng đinh trên cùng, đếm từng mùa đi qua trọn một năm.",
+          "id": "kanji-5E74:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Niên — nhớ \"thanh niên\", \"niên khóa\", \"tân niên\" đều nói về năm."
+          "textVi": "Hán Việt là Niên — nhớ \"thanh niên\", \"niên khóa\", \"tân niên\" đều nói về năm.",
+          "id": "kanji-5E74:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -121,17 +136,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Một người (人) dang thẳng hai tay sang ngang (一) để khoe kích thước to lớn."
+          "textVi": "Một người (人) dang thẳng hai tay sang ngang (一) để khoe kích thước to lớn.",
+          "id": "kanji-5927:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Hình dáng đứa trẻ giang rộng cả tay lẫn chân nói \"to bằng chừng này!\"."
+          "textVi": "Hình dáng đứa trẻ giang rộng cả tay lẫn chân nói \"to bằng chừng này!\".",
+          "id": "kanji-5927:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Đại — gặp ngay trong \"đại học\", \"đại dương\", \"vĩ đại\"."
+          "textVi": "Hán Việt là Đại — gặp ngay trong \"đại học\", \"đại dương\", \"vĩ đại\".",
+          "id": "kanji-5927:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -143,17 +161,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Một nét ngang cắt qua một nét sổ thẳng tạo thành dấu cộng tròn chục."
+          "textVi": "Một nét ngang cắt qua một nét sổ thẳng tạo thành dấu cộng tròn chục.",
+          "id": "kanji-5341:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Giống hai bàn tay đan chéo vào nhau gom đủ mười ngón."
+          "textVi": "Giống hai bàn tay đan chéo vào nhau gom đủ mười ngón.",
+          "id": "kanji-5341:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Thập — nhớ \"thập kỷ\" (10 năm), \"thập toàn\", \"chữ thập\"."
+          "textVi": "Hán Việt là Thập — nhớ \"thập kỷ\" (10 năm), \"thập toàn\", \"chữ thập\".",
+          "id": "kanji-5341:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -165,17 +186,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Hai nét ngang xếp song song, nét trên ngắn hơn nét dưới một chút."
+          "textVi": "Hai nét ngang xếp song song, nét trên ngắn hơn nét dưới một chút.",
+          "id": "kanji-4E8C:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Như hai bậc thang đặt chồng lên nhau: bước một rồi bước hai."
+          "textVi": "Như hai bậc thang đặt chồng lên nhau: bước một rồi bước hai.",
+          "id": "kanji-4E8C:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Nhị — nhớ \"đệ nhị\", \"nhị phân\" (hệ hai số), \"nhị ca\"."
+          "textVi": "Hán Việt là Nhị — nhớ \"đệ nhị\", \"nhị phân\" (hệ hai số), \"nhị ca\".",
+          "id": "kanji-4E8C:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -187,17 +211,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Chữ cây 木 có thêm một vạch ngang đánh dấu ngay phần gốc rễ bên dưới."
+          "textVi": "Chữ cây 木 có thêm một vạch ngang đánh dấu ngay phần gốc rễ bên dưới.",
+          "id": "kanji-672C:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Nhìn vào thân cây rồi chỉ tay xuống đúng gốc cây — gốc là căn bản, giấy làm sách cũng từ gỗ."
+          "textVi": "Nhìn vào thân cây rồi chỉ tay xuống đúng gốc cây — gốc là căn bản, giấy làm sách cũng từ gỗ.",
+          "id": "kanji-672C:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Bản — nhớ \"căn bản\" (gốc rễ), \"bản gốc\", \"xuất bản\" (sách)."
+          "textVi": "Hán Việt là Bản — nhớ \"căn bản\" (gốc rễ), \"bản gốc\", \"xuất bản\" (sách).",
+          "id": "kanji-672C:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -209,17 +236,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Một nét sổ thẳng 丨 xuyên chính giữa khung vuông 口, chia đôi cân xứng."
+          "textVi": "Một nét sổ thẳng 丨 xuyên chính giữa khung vuông 口, chia đôi cân xứng.",
+          "id": "kanji-4E2D:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Giống mũi tên bắn trúng hồng tâm nằm ngay giữa tấm bia."
+          "textVi": "Giống mũi tên bắn trúng hồng tâm nằm ngay giữa tấm bia.",
+          "id": "kanji-4E2D:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Trung — quen thuộc trong \"trung tâm\", \"tập trung\", \"ở giữa\"."
+          "textVi": "Hán Việt là Trung — quen thuộc trong \"trung tâm\", \"tập trung\", \"ở giữa\".",
+          "id": "kanji-4E2D:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -231,17 +261,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Các nét ngang xếp tầng trên phần khung mở rộng bên dưới kéo dài mượt xuống."
+          "textVi": "Các nét ngang xếp tầng trên phần khung mở rộng bên dưới kéo dài mượt xuống.",
+          "id": "kanji-9577:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Tưởng tượng mái tóc dài buông xõa của bậc trưởng lão trong làng."
+          "textVi": "Tưởng tượng mái tóc dài buông xõa của bậc trưởng lão trong làng.",
+          "id": "kanji-9577:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Trường / Trưởng — vừa là \"trường tồn\" (dài), vừa là \"lớp trưởng\" (người đứng đầu)."
+          "textVi": "Hán Việt là Trường / Trưởng — vừa là \"trường tồn\" (dài), vừa là \"lớp trưởng\" (người đứng đầu).",
+          "id": "kanji-9577:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -253,17 +286,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Hai dáng chữ núi 山 chồng lên nhau vươn cao thoát hẳn ra ngoài."
+          "textVi": "Hình chữ có hai tầng nét vươn lên: tưởng tượng mầm cây nhô khỏi lớp đất để đi ra ngoài.",
+          "id": "kanji-51FA:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Giống mầm cây đội đất nhô lên khỏi chậu để đi ra ánh sáng."
+          "textVi": "Giống mầm cây đội đất nhô lên khỏi chậu để đi ra ánh sáng.",
+          "id": "kanji-51FA:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Xuất — nhớ \"xuất phát\", \"xuất khẩu\", \"lối xuất\" đều là đi ra."
+          "textVi": "Hán Việt là Xuất — nhớ \"xuất phát\", \"xuất khẩu\", \"lối xuất\" đều là đi ra.",
+          "id": "kanji-51FA:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -275,17 +311,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Ba nét ngang xếp chồng đều đặn từ trên xuống dưới."
+          "textVi": "Ba nét ngang xếp chồng đều đặn từ trên xuống dưới.",
+          "id": "kanji-4E09:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Như ba thanh gỗ xếp thành hàng: trời ở trên, người ở giữa, đất ở dưới."
+          "textVi": "Như ba thanh gỗ xếp thành hàng: trời ở trên, người ở giữa, đất ở dưới.",
+          "id": "kanji-4E09:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Tam — quen thuộc trong \"tam giác\", \"tam ca\", \"thứ ba\"."
+          "textVi": "Hán Việt là Tam — quen thuộc trong \"tam giác\", \"tam ca\", \"thứ ba\".",
+          "id": "kanji-4E09:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -297,17 +336,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Mặt trời 日 đi cùng ngôi chùa 寺: ngày xưa nghe tiếng chuông chùa và nhìn bóng nắng để biết giờ."
+          "textVi": "日 cạnh 寺: hãy tưởng tượng bóng nắng đi qua sân chùa, tiếng chuông đánh dấu từng giờ.",
+          "id": "kanji-6642:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Ánh nắng mặt trời dịch chuyển qua mái chùa báo hiệu từng khung giờ trong ngày."
+          "textVi": "Ánh nắng mặt trời dịch chuyển qua mái chùa báo hiệu từng khung giờ trong ngày.",
+          "id": "kanji-6642:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Thời — nhớ \"thời gian\", \"thời khóa biểu\", \"đúng thời điểm\"."
+          "textVi": "Hán Việt là Thời — nhớ \"thời gian\", \"thời khóa biểu\", \"đúng thời điểm\".",
+          "id": "kanji-6642:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -319,17 +361,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Bên trái là bước chân 彳, bên phải là ngã tư đường: bước chân đi ra đường là hành động đi."
+          "textVi": "Nhìn 彳 bên trái như bước chân, phần bên phải như mép đường: tưởng tượng đang bước đi.",
+          "id": "kanji-884C:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Nhìn như hai bên vỉa hè của một con phố mời gọi bước tới."
+          "textVi": "Nhìn như hai bên vỉa hè của một con phố mời gọi bước tới.",
+          "id": "kanji-884C:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Hành — gặp trong \"du hành\", \"hành động\", \"ngân hàng\" (lối đi, vận hành)."
+          "textVi": "Hành trong hành động, du hành gợi việc đi; riêng 銀行 dùng âm Hàng như ngân hàng, cần học theo ngữ cảnh.",
+          "id": "kanji-884C:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -341,17 +386,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Con mắt 目 đặt trên đôi chân 儿: có mắt lại bước tới gần để nhìn cho rõ."
+          "textVi": "Con mắt 目 đặt trên đôi chân 儿: có mắt lại bước tới gần để nhìn cho rõ.",
+          "id": "kanji-898B:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Tưởng tượng một con mắt to đang chạy lon ton đi quan sát khắp nơi."
+          "textVi": "Tưởng tượng một con mắt to đang chạy lon ton đi quan sát khắp nơi.",
+          "id": "kanji-898B:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Kiến — nhớ \"chứng kiến\", \"ý kiến\", \"tận mục sở kiến\" đều gắn với nhìn thấy."
+          "textVi": "Hán Việt là Kiến — nhớ \"chứng kiến\", \"ý kiến\", \"tận mục sở kiến\" đều gắn với nhìn thấy.",
+          "id": "kanji-898B:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -363,17 +411,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Khung cong dài với hai vạch ngang bên trong như vầng trăng khuyết có gợn mây."
+          "textVi": "Khung cong dài với hai vạch ngang bên trong như vầng trăng khuyết có gợn mây.",
+          "id": "kanji-6708:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Nhìn giống lưỡi liềm mặt trăng treo trên bầu trời đêm, tròn rồi khuyết trọn một tháng."
+          "textVi": "Nhìn giống lưỡi liềm mặt trăng treo trên bầu trời đêm, tròn rồi khuyết trọn một tháng.",
+          "id": "kanji-6708:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Nguyệt — nhớ \"nguyệt thực\", \"thưởng nguyệt\", \"nguyệt san\" (báo ra hằng tháng)."
+          "textVi": "Hán Việt là Nguyệt — nhớ \"nguyệt thực\", \"thưởng nguyệt\", \"nguyệt san\" (báo ra hằng tháng).",
+          "id": "kanji-6708:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -385,17 +436,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Trên là 八 (tách ra hai phía), dưới là con dao 刀: dùng dao cắt tách thành từng phần."
+          "textVi": "Trên là 八 (tách ra hai phía), dưới là con dao 刀: dùng dao cắt tách thành từng phần.",
+          "id": "kanji-5206:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Tưởng tượng con dao xắt chiếc bánh thành hai nửa đều nhau, rõ ràng từng phần và từng phút."
+          "textVi": "Tưởng tượng con dao xắt chiếc bánh thành hai nửa đều nhau, rõ ràng từng phần và từng phút.",
+          "id": "kanji-5206:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Phân — nhớ \"phân chia\", \"phân biệt\", \"phần trăm\" đều mang nghĩa chia tách."
+          "textVi": "Hán Việt là Phân — nhớ \"phân chia\", \"phân biệt\", \"phần trăm\" đều mang nghĩa chia tách.",
+          "id": "kanji-5206:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -407,17 +461,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Bước chân 彳 ở bên trái, bên phải là sợi dây kéo dài và bước đi chậm lại ở phía sau."
+          "textVi": "Bước chân 彳 ở bên trái, bên phải là sợi dây kéo dài và bước đi chậm lại ở phía sau.",
+          "id": "kanji-5F8C:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Người đi chậm buộc lại dây giày nên tụt lại phía sau đoàn."
+          "textVi": "Người đi chậm buộc lại dây giày nên tụt lại phía sau đoàn.",
+          "id": "kanji-5F8C:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Hậu — nhớ \"hậu quả\", \"phía hậu phương\", \"về sau\"."
+          "textVi": "Hán Việt là Hậu — nhớ \"hậu quả\", \"phía hậu phương\", \"về sau\".",
+          "id": "kanji-5F8C:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -429,17 +486,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Hai nét trên như đôi sừng hướng thẳng về phía trước, bên dưới có 月 và dao 刂 cắt mở lối."
+          "textVi": "Hai nét trên như đôi sừng hướng thẳng về phía trước, bên dưới có 月 và dao 刂 cắt mở lối.",
+          "id": "kanji-524D:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Con thuyền rẽ nước tiến thẳng về phía trước theo ánh trăng."
+          "textVi": "Con thuyền rẽ nước tiến thẳng về phía trước theo ánh trăng.",
+          "id": "kanji-524D:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Tiền — nhớ \"tiền tuyến\", \"tiền bối\", \"mặt tiền\" đều chỉ phía trước."
+          "textVi": "Hán Việt là Tiền — nhớ \"tiền tuyến\", \"tiền bối\", \"mặt tiền\" đều chỉ phía trước.",
+          "id": "kanji-524D:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -451,17 +511,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Các nét ngang như lớp đất, nét sổ vươn thẳng lên thành chồi non đang đâm lá."
+          "textVi": "Các nét ngang như lớp đất, nét sổ vươn thẳng lên thành chồi non đang đâm lá.",
+          "id": "kanji-751F:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Hình ảnh mầm cây xanh mọc lên khỏi mặt đất: biểu tượng của sự sống và sinh ra."
+          "textVi": "Hình ảnh mầm cây xanh mọc lên khỏi mặt đất: biểu tượng của sự sống và sinh ra.",
+          "id": "kanji-751F:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Sinh — nhớ \"học sinh\", \"sinh sống\", \"ngày sinh\", \"tươi sống\"."
+          "textVi": "Hán Việt là Sinh — nhớ \"học sinh\", \"sinh sống\", \"ngày sinh\", \"tươi sống\".",
+          "id": "kanji-751F:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -473,17 +536,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Giữa hai nét ngang 二 là nét sổ và nét gập như bàn tay khép mở đủ năm ngón."
+          "textVi": "Giữa hai nét ngang 二 là nét sổ và nét gập như bàn tay khép mở đủ năm ngón.",
+          "id": "kanji-4E94:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Tưởng tượng dáng số 5 viết theo kiểu khung vuông có gạch ngang khóa hai đầu."
+          "textVi": "Tưởng tượng dáng số 5 viết theo kiểu khung vuông có gạch ngang khóa hai đầu.",
+          "id": "kanji-4E94:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Ngũ — quen thuộc trong \"ngũ hành\", \"ngũ cốc\", \"ngũ giác\"."
+          "textVi": "Hán Việt là Ngũ — quen thuộc trong \"ngũ hành\", \"ngũ cốc\", \"ngũ giác\".",
+          "id": "kanji-4E94:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -495,17 +561,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Cánh cổng lớn 門 hé mở để ánh mặt trời 日 lọt qua khe ở chính giữa."
+          "textVi": "Cánh cổng lớn 門 hé mở để ánh mặt trời 日 lọt qua khe ở chính giữa.",
+          "id": "kanji-9593:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Đứng trước cánh cửa gỗ nhìn tia nắng chiếu vào khoảng trống giữa hai cánh cổng."
+          "textVi": "Đứng trước cánh cửa gỗ nhìn tia nắng chiếu vào khoảng trống giữa hai cánh cổng.",
+          "id": "kanji-9593:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Gian — nhớ \"không gian\", \"thời gian\", \"gian phòng\", \"trung gian\"."
+          "textVi": "Hán Việt là Gian — nhớ \"không gian\", \"thời gian\", \"gian phòng\", \"trung gian\".",
+          "id": "kanji-9593:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -517,17 +586,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Một nét ngang 一 làm mặt đất, bên trên có vạch chỉ 卜 hướng thẳng lên cao."
+          "textVi": "Một nét ngang 一 làm mặt đất, bên trên có vạch chỉ 卜 hướng thẳng lên cao.",
+          "id": "kanji-4E0A:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Giống cây cột cờ dựng đứng trên mặt sàn, mũi chỉ hướng lên trên."
+          "textVi": "Giống cây cột cờ dựng đứng trên mặt sàn, mũi chỉ hướng lên trên.",
+          "id": "kanji-4E0A:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Thượng — nhớ \"thượng đỉnh\", \"lầu thượng\", \"cấp trên\"."
+          "textVi": "Hán Việt là Thượng — nhớ \"thượng đỉnh\", \"lầu thượng\", \"cấp trên\".",
+          "id": "kanji-4E0A:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -539,17 +611,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Mặt trời 日 mọc lên ngay phía sau tán cây 木: đó là hướng mặt trời mọc — phía đông."
+          "textVi": "Mặt trời 日 mọc lên ngay phía sau tán cây 木: đó là hướng mặt trời mọc — phía đông.",
+          "id": "kanji-6771:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Sáng sớm nhìn qua rặng cây thấy vầng mặt trời tròn ló rạng ở chân trời đông."
+          "textVi": "Sáng sớm nhìn qua rặng cây thấy vầng mặt trời tròn ló rạng ở chân trời đông.",
+          "id": "kanji-6771:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Đông — quen thuộc trong \"phương Đông\", \"Đông Nam Á\", \"Tokyo (Đông Kinh)\"."
+          "textVi": "Hán Việt là Đông — quen thuộc trong \"phương Đông\", \"Đông Nam Á\", \"Tokyo (Đông Kinh)\".",
+          "id": "kanji-6771:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -561,17 +636,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Khung vuông 囗 đóng kín bốn cạnh, bên trong có hai nét cong 儿 như cửa sổ chia ô."
+          "textVi": "Khung vuông 囗 đóng kín bốn cạnh, bên trong có hai nét cong 儿 như cửa sổ chia ô.",
+          "id": "kanji-56DB:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Nhìn như chiếc rèm cửa mở ra hai bên trong khung cửa bốn góc vuông vắn."
+          "textVi": "Nhìn như chiếc rèm cửa mở ra hai bên trong khung cửa bốn góc vuông vắn.",
+          "id": "kanji-56DB:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Tứ — nhớ \"tứ phương\", \"tứ giác\", \"tứ quý\" đều là số bốn."
+          "textVi": "Hán Việt là Tứ — nhớ \"tứ phương\", \"tứ giác\", \"tứ quý\" đều là số bốn.",
+          "id": "kanji-56DB:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -583,17 +661,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Mái nhọn 人 úp xuống che lấy nét chấm và nét móc bên dưới: gom khoảnh khắc ngay tại đây."
+          "textVi": "Mái nhọn 人 úp xuống che lấy nét chấm và nét móc bên dưới: gom khoảnh khắc ngay tại đây.",
+          "id": "kanji-4ECA:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Giống chiếc đồng hồ cát vừa đổ hạt xuống đúng thời điểm hiện tại — bây giờ."
+          "textVi": "Giống chiếc đồng hồ cát vừa đổ hạt xuống đúng thời điểm hiện tại — bây giờ.",
+          "id": "kanji-4ECA:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Kim — nhớ \"cổ kim\" (xưa và nay), \"kim nhật\" (hôm nay)."
+          "textVi": "Hán Việt là Kim — nhớ \"cổ kim\" (xưa và nay), \"kim nhật\" (hôm nay).",
+          "id": "kanji-4ECA:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -605,17 +686,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Mái lều trên đỉnh che lấy thỏi kim loại có hai hạt vàng lấp lánh hai bên."
+          "textVi": "Mái lều trên đỉnh che lấy thỏi kim loại có hai hạt vàng lấp lánh hai bên.",
+          "id": "kanji-91D1:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Tưởng tượng mái hầm mỏ bên dưới lấp lánh những thỏi vàng ròng."
+          "textVi": "Tưởng tượng mái hầm mỏ bên dưới lấp lánh những thỏi vàng ròng.",
+          "id": "kanji-91D1:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Kim — nhớ \"kim loại\", \"hoàng kim\", \"ngân kim\" (tiền, vàng)."
+          "textVi": "Kim trong kim loại, hoàng kim giúp nhớ chất kim loại và vàng; 金 còn gắn với tiền trong từ Nhật.",
+          "id": "kanji-91D1:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -627,17 +711,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Nét phẩy dài 丿 cắt qua nét cong móc 乙 vươn lên như cánh tay gập khuỷu."
+          "textVi": "Nét phẩy dài 丿 cắt qua nét cong móc 乙 vươn lên như cánh tay gập khuỷu.",
+          "id": "kanji-4E5D:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Tưởng tượng vận động viên bóng chày vung gậy ghi điểm ở hiệp thứ chín."
+          "textVi": "Tưởng tượng vận động viên bóng chày vung gậy ghi điểm ở hiệp thứ chín.",
+          "id": "kanji-4E5D:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Cửu — nhớ \"cửu chương\" (bảng nhân đến 9), \"cửu trùng\"."
+          "textVi": "Hán Việt là Cửu — nhớ \"cửu chương\" (bảng nhân đến 9), \"cửu trùng\".",
+          "id": "kanji-4E5D:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -649,17 +736,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Nét phải dài hơn đổ nghiêng vào trong, như bước chân cúi đầu đi qua cửa."
+          "textVi": "Nét phải dài hơn đổ nghiêng vào trong, như bước chân cúi đầu đi qua cửa.",
+          "id": "kanji-5165:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Nhìn như mũi tên mở lối dẫn dòng người bước vào bên trong."
+          "textVi": "Nhìn như mũi tên mở lối dẫn dòng người bước vào bên trong.",
+          "id": "kanji-5165:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Nhập — nhớ \"nhập học\", \"nhập khẩu\", \"lối nhập\" đều là đi vào."
+          "textVi": "Hán Việt là Nhập — nhớ \"nhập học\", \"nhập khẩu\", \"lối nhập\" đều là đi vào.",
+          "id": "kanji-5165:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -671,17 +761,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Đứa trẻ 子 ngồi học ngay ngắn dưới mái trường có ba tia sáng ý tưởng lóe lên trên đầu."
+          "textVi": "Đứa trẻ 子 ngồi học ngay ngắn dưới mái trường có ba tia sáng ý tưởng lóe lên trên đầu.",
+          "id": "kanji-5B66:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Ba nét chấm trên mái nhà như ba bóng đèn sáng bừng khi đứa trẻ hiểu bài."
+          "textVi": "Ba nét chấm trên mái nhà như ba bóng đèn sáng bừng khi đứa trẻ hiểu bài.",
+          "id": "kanji-5B66:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Học — quen thuộc trong \"học sinh\", \"đại học\", \"khoa học\"."
+          "textVi": "Hán Việt là Học — quen thuộc trong \"học sinh\", \"đại học\", \"khoa học\".",
+          "id": "kanji-5B66:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -693,17 +786,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Nóc nhọn ở trên cùng, thân tháp nhiều tầng và cổng vòm 冋 ở dưới: một tòa tháp rất cao."
+          "textVi": "Nóc nhọn ở trên cùng, thân tháp nhiều tầng và cổng vòm 冋 ở dưới: một tòa tháp rất cao.",
+          "id": "kanji-9AD8:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Nhìn y hệt một ngôi lầu gác cổ hai tầng cao vút nhìn xuống phố."
+          "textVi": "Nhìn y hệt một ngôi lầu gác cổ hai tầng cao vút nhìn xuống phố.",
+          "id": "kanji-9AD8:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Cao — nhớ ngay \"chiều cao\", \"cao cấp\", \"giá cao (đắt)\"."
+          "textVi": "Hán Việt là Cao — nhớ ngay \"chiều cao\", \"cao cấp\", \"giá cao (đắt)\".",
+          "id": "kanji-9AD8:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -715,17 +811,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Khung vòm 冂 ôm gọn khoang chia đều bên trong như đồng xu đúc chuẩn."
+          "textVi": "Khung vòm 冂 ôm gọn khoang chia đều bên trong như đồng xu đúc chuẩn.",
+          "id": "kanji-5186:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Tưởng tượng quầy đổi tiền tròn trịa đựng những đồng Yên Nhật sáng bóng."
+          "textVi": "Tưởng tượng quầy đổi tiền tròn trịa đựng những đồng Yên Nhật sáng bóng.",
+          "id": "kanji-5186:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Viên — nhớ \"viên mãn\" (tròn đầy) và đơn vị tiền \"Yên\" của Nhật."
+          "textVi": "Hán Việt là Viên — nhớ \"viên mãn\" (tròn đầy) và đơn vị tiền \"Yên\" của Nhật.",
+          "id": "kanji-5186:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -737,17 +836,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Đầu tròn ở trên, thân cong ở giữa và nét ngang như hai cánh tay dang ra đòi bế."
+          "textVi": "Đầu tròn ở trên, thân cong ở giữa và nét ngang như hai cánh tay dang ra đòi bế.",
+          "id": "kanji-5B50:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Giống em bé quấn tã đang giơ hai tay nhỏ xíu về phía mẹ."
+          "textVi": "Giống em bé quấn tã đang giơ hai tay nhỏ xíu về phía mẹ.",
+          "id": "kanji-5B50:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Tử — nhớ \"hoàng tử\", \"điện tử\", \"phụ tử\" (cha con)."
+          "textVi": "Hán Việt là Tử — nhớ \"hoàng tử\", \"điện tử\", \"phụ tử\" (cha con).",
+          "id": "kanji-5B50:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -759,17 +861,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Buổi tối 夕 mà vẫn cầm que bói 卜 bước ra ngoài sân xem sao."
+          "textVi": "Buổi tối 夕 mà vẫn cầm que bói 卜 bước ra ngoài sân xem sao.",
+          "id": "kanji-5916:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Ánh trăng chiều 夕 tách rời khỏi cột mốc 卜 — ở hẳn phía bên ngoài."
+          "textVi": "Ánh trăng chiều 夕 tách rời khỏi cột mốc 卜 — ở hẳn phía bên ngoài.",
+          "id": "kanji-5916:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Ngoại — quen thuộc trong \"nước ngoài (ngoại quốc)\", \"ngoại ngữ\", \"bên ngoài\"."
+          "textVi": "Hán Việt là Ngoại — quen thuộc trong \"nước ngoài (ngoại quốc)\", \"ngoại ngữ\", \"bên ngoài\".",
+          "id": "kanji-5916:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -781,17 +886,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Hai nét mở rộng sang hai bên, tách rời nhau như cánh cửa mở tám hướng."
+          "textVi": "Hai nét mở rộng sang hai bên, tách rời nhau như cánh cửa mở tám hướng.",
+          "id": "kanji-516B:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Giống hình dáng ria mép chia đôi cân xứng hai bên — nhìn là nhớ số tám."
+          "textVi": "Giống hình dáng ria mép chia đôi cân xứng hai bên — nhìn là nhớ số tám.",
+          "id": "kanji-516B:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Bát — nhớ \"bát giác\", \"bát quái\", \"bát âm\"."
+          "textVi": "Hán Việt là Bát — nhớ \"bát giác\", \"bát quái\", \"bát âm\".",
+          "id": "kanji-516B:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -803,17 +911,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Đỉnh nhọn 亠 đứng trên hai chân xòe 八 như chiếc lều cắm trại vững vàng."
+          "textVi": "Đỉnh nhọn 亠 đứng trên hai chân xòe 八 như chiếc lều cắm trại vững vàng.",
+          "id": "kanji-516D:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Tưởng tượng người đội mũ chóp rộng đứng dạng chân đếm đến sáu."
+          "textVi": "Tưởng tượng người đội mũ chóp rộng đứng dạng chân đếm đến sáu.",
+          "id": "kanji-516D:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Lục — quen thuộc trong \"lục giác\", \"lục địa\" (6 châu lục)."
+          "textVi": "Lục trong lục giác chỉ sáu cạnh; 六 là số sáu. Lục địa dùng chữ 陸 khác, không lấy làm ví dụ cho 六.",
+          "id": "kanji-516D:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -825,17 +936,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Nét ngang 一 ở trên cùng làm trần nhà, nét 卜 bên dưới chỉ thẳng xuống đất."
+          "textVi": "Nét ngang 一 ở trên cùng làm trần nhà, nét 卜 bên dưới chỉ thẳng xuống đất.",
+          "id": "kanji-4E0B:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Ngược hẳn với chữ 上: mũi tên chỉ dứt khoát xuống phía dưới."
+          "textVi": "Ngược hẳn với chữ 上: mũi tên chỉ dứt khoát xuống phía dưới.",
+          "id": "kanji-4E0B:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Hạ — nhớ \"hạ cánh\", \"thiên hạ\", \"đi xuống\"."
+          "textVi": "Hán Việt là Hạ — nhớ \"hạ cánh\", \"thiên hạ\", \"đi xuống\".",
+          "id": "kanji-4E0B:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -847,17 +961,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Dựa trên dáng cây lúa 米 có thêm nét ngang trên cùng: mùa gặt đến rồi."
+          "textVi": "Dựa trên dáng cây lúa 米 có thêm nét ngang trên cùng: mùa gặt đến rồi.",
+          "id": "kanji-6765:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Như hình người dang tay chạy tới đón mùa mới đang đến gần."
+          "textVi": "Như hình người dang tay chạy tới đón mùa mới đang đến gần.",
+          "id": "kanji-6765:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Lai — nhớ \"tương lai\" (thời gian sắp tới), \"vãng lai\" (qua lại)."
+          "textVi": "Hán Việt là Lai — nhớ \"tương lai\" (thời gian sắp tới), \"vãng lai\" (qua lại).",
+          "id": "kanji-6765:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -869,17 +986,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Trên là hơi nước bốc lên 气, bên dưới là dấu chéo 乂 giữ luồng năng lượng bên trong."
+          "textVi": "Trên là hơi nước bốc lên 气, bên dưới là dấu chéo 乂 giữ luồng năng lượng bên trong.",
+          "id": "kanji-6C17:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Tưởng tượng làn hơi ấm từ nồi cơm bốc lên tỏa đầy sức sống và tinh thần."
+          "textVi": "Tưởng tượng làn hơi ấm từ nồi cơm bốc lên tỏa đầy sức sống và tinh thần.",
+          "id": "kanji-6C17:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Khí — nhớ \"không khí\", \"thời tiết (thiên khí)\", \"nhuệ khí\", \"tinh thần\"."
+          "textVi": "Hán Việt là Khí — nhớ \"không khí\", \"thời tiết (thiên khí)\", \"nhuệ khí\", \"tinh thần\".",
+          "id": "kanji-6C17:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -891,17 +1011,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Nét móc ở giữa chia hai chấm nhỏ sang hai bên cho thật bé lại."
+          "textVi": "Nét móc ở giữa chia hai chấm nhỏ sang hai bên cho thật bé lại.",
+          "id": "kanji-5C0F:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Giống hai hạt đậu nhỏ xíu nằm hai bên một sợi chỉ mảnh."
+          "textVi": "Giống hai hạt đậu nhỏ xíu nằm hai bên một sợi chỉ mảnh.",
+          "id": "kanji-5C0F:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Tiểu — quen thuộc trong \"tiểu học\", \"tiểu thuyết\", \"nhỏ bé\"."
+          "textVi": "Hán Việt là Tiểu — quen thuộc trong \"tiểu học\", \"tiểu thuyết\", \"nhỏ bé\".",
+          "id": "kanji-5C0F:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -913,17 +1036,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Một nét ngang hơi xiên cắt qua nét móc 乙 như số 7 lật ngược."
+          "textVi": "Một nét ngang hơi xiên cắt qua nét móc 乙 như số 7 lật ngược.",
+          "id": "kanji-4E03:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Xoay chữ này lộn ngược 180 độ sẽ thấy ngay dáng số 7 quen thuộc."
+          "textVi": "Xoay chữ này lộn ngược 180 độ sẽ thấy ngay dáng số 7 quen thuộc.",
+          "id": "kanji-4E03:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Thất — nhớ \"thất tinh\", \"thất sắc\" (7 màu cầu vồng)."
+          "textVi": "Hán Việt là Thất — nhớ \"thất tinh\", \"thất sắc\" (7 màu cầu vồng).",
+          "id": "kanji-4E03:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -935,17 +1061,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Ba nét sổ nhô lên với đỉnh giữa cao nhất, tạo thành dãy núi ba ngọn."
+          "textVi": "Ba nét sổ nhô lên với đỉnh giữa cao nhất, tạo thành dãy núi ba ngọn.",
+          "id": "kanji-5C71:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Nhìn trực diện là thấy ngay hình bóng ba ngọn núi sừng sững."
+          "textVi": "Nhìn trực diện là thấy ngay hình bóng ba ngọn núi sừng sững.",
+          "id": "kanji-5C71:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Sơn — nhớ \"núi non (giang sơn)\", \"sơn thủy\", \"Phú Sĩ Sơn\"."
+          "textVi": "Hán Việt là Sơn — nhớ \"núi non (giang sơn)\", \"sơn thủy\", \"Phú Sĩ Sơn\".",
+          "id": "kanji-5C71:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -957,17 +1086,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Bên trái là lời nói 言, bên phải là cái lưỡi 舌: dùng lưỡi cất lời để trò chuyện."
+          "textVi": "Bên trái là lời nói 言, bên phải là cái lưỡi 舌: dùng lưỡi cất lời để trò chuyện.",
+          "id": "kanji-8A71:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Lời nói đi liền với đầu lưỡi linh hoạt tạo nên câu chuyện sinh động."
+          "textVi": "Lời nói đi liền với đầu lưỡi linh hoạt tạo nên câu chuyện sinh động.",
+          "id": "kanji-8A71:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Thoại — quen thuộc trong \"điện thoại\", \"hội thoại\", \"đối thoại\"."
+          "textVi": "Hán Việt là Thoại — quen thuộc trong \"điện thoại\", \"hội thoại\", \"đối thoại\".",
+          "id": "kanji-8A71:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -979,17 +1111,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Ba nét uốn lượn mềm mại giao nhau tạo dáng người phụ nữ đang ngồi duyên dáng."
+          "textVi": "Ba nét uốn lượn mềm mại giao nhau tạo dáng người phụ nữ đang ngồi duyên dáng.",
+          "id": "kanji-5973:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Tưởng tượng vũ công đang xoay người với dải lụa vắt ngang vai."
+          "textVi": "Tưởng tượng vũ công đang xoay người với dải lụa vắt ngang vai.",
+          "id": "kanji-5973:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Nữ — nhớ ngay \"phụ nữ\", \"nữ sinh\", \"thiếu nữ\"."
+          "textVi": "Hán Việt là Nữ — nhớ ngay \"phụ nữ\", \"nữ sinh\", \"thiếu nữ\".",
+          "id": "kanji-5973:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -1001,17 +1136,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Hai hình người quay lưng vào nhau (phải là 匕): tránh gió lạnh phương bắc thổi tới."
+          "textVi": "Phần bên phải có 匕; hãy nhìn hai phía như hai người quay lưng tựa nhau tránh gió bắc.",
+          "id": "kanji-5317:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Hai người ngồi tựa lưng vào nhau cho đỡ rét ở vùng cực bắc."
+          "textVi": "Hai người ngồi tựa lưng vào nhau cho đỡ rét ở vùng cực bắc.",
+          "id": "kanji-5317:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Bắc — quen thuộc trong \"phía Bắc\", \"Bắc Cực\", \"Đông Bắc\"."
+          "textVi": "Hán Việt là Bắc — quen thuộc trong \"phía Bắc\", \"Bắc Cực\", \"Đông Bắc\".",
+          "id": "kanji-5317:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -1023,17 +1161,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Nét phẩy trên đầu chạm vào khung 干 ở dưới như kim đồng hồ đứng thẳng lúc chính ngọ."
+          "textVi": "Nét phẩy trên đầu chạm vào khung 干 ở dưới như kim đồng hồ đứng thẳng lúc chính ngọ.",
+          "id": "kanji-5348:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Giống bóng cột nắng thu gọn lại đúng đỉnh đầu vào buổi trưa 12 giờ."
+          "textVi": "Giống bóng cột nắng thu gọn lại đúng đỉnh đầu vào buổi trưa 12 giờ.",
+          "id": "kanji-5348:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Ngọ — nhớ \"chính ngọ\" (12 giờ trưa), \"giờ Ngọ\"."
+          "textVi": "Hán Việt là Ngọ — nhớ \"chính ngọ\" (12 giờ trưa), \"giờ Ngọ\".",
+          "id": "kanji-5348:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -1045,17 +1186,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Một nét 一 đặt trên chữ trắng 白: một tờ giấy trắng tròn trịa điểm 100."
+          "textVi": "Một nét 一 đặt trên chữ trắng 白: một tờ giấy trắng tròn trịa điểm 100.",
+          "id": "kanji-767E:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Tưởng tượng bài kiểm tra tinh tươm trắng sạch đạt trọn vẹn 100 điểm."
+          "textVi": "Tưởng tượng bài kiểm tra tinh tươm trắng sạch đạt trọn vẹn 100 điểm.",
+          "id": "kanji-767E:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Bách — nhớ \"bách hóa\", \"bách khoa\", \"bách niên\" (100 năm)."
+          "textVi": "Hán Việt là Bách — nhớ \"bách hóa\", \"bách khoa\", \"bách niên\" (100 năm).",
+          "id": "kanji-767E:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -1067,17 +1211,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Bàn tay cầm bút 聿 đặt trên trang giấy/mặt trời 日: ngồi viết chữ dưới ánh sáng."
+          "textVi": "Bàn tay cầm bút 聿 đặt trên trang giấy/mặt trời 日: ngồi viết chữ dưới ánh sáng.",
+          "id": "kanji-66F8:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Cây bút lông kẻ từng dòng chữ ngay ngắn lên cuốn sổ mở sẵn."
+          "textVi": "Cây bút lông kẻ từng dòng chữ ngay ngắn lên cuốn sổ mở sẵn.",
+          "id": "kanji-66F8:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Thư — quen thuộc trong \"thư viện\", \"thư pháp\", \"tiểu thư\", \"sách vở\"."
+          "textVi": "Thư trong thư pháp và thư viện gắn với viết, sách vở; 書く là viết.",
+          "id": "kanji-66F8:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -1089,17 +1236,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Phần trên vươn lên trước trên đôi chân 儿 bước nhanh: người luôn đi trước dẫn đường."
+          "textVi": "Phần trên vươn lên trước trên đôi chân 儿 bước nhanh: người luôn đi trước dẫn đường.",
+          "id": "kanji-5148:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Đôi chân sải bước băng lên dẫn đầu cả đoàn."
+          "textVi": "Đôi chân sải bước băng lên dẫn đầu cả đoàn.",
+          "id": "kanji-5148:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Tiên — nhớ \"tiên phong\" (đi đầu), \"trước tiên\", \"tiên sinh\"."
+          "textVi": "Hán Việt là Tiên — nhớ \"tiên phong\" (đi đầu), \"trước tiên\", \"tiên sinh\".",
+          "id": "kanji-5148:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -1111,17 +1261,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Trời tối 夕 nên phải mở miệng 口 gọi to tên nhau để nhận ra nhau."
+          "textVi": "Trời tối 夕 nên phải mở miệng 口 gọi to tên nhau để nhận ra nhau.",
+          "id": "kanji-540D:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Trong bóng hoàng hôn mờ tối, người ta gọi tên nhau bằng miệng cho rõ."
+          "textVi": "Trong bóng hoàng hôn mờ tối, người ta gọi tên nhau bằng miệng cho rõ.",
+          "id": "kanji-540D:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Danh — quen thuộc trong \"danh tính\", \"nổi danh\", \"danh sách\"."
+          "textVi": "Hán Việt là Danh — quen thuộc trong \"danh tính\", \"nổi danh\", \"danh sách\".",
+          "id": "kanji-540D:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -1133,17 +1286,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Ba nét sổ song song uốn nhẹ như ba luồng nước chảy xuôi dòng sông."
+          "textVi": "Ba nét sổ song song uốn nhẹ như ba luồng nước chảy xuôi dòng sông.",
+          "id": "kanji-5DDD:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Nhìn từ trên cao xuống thấy ngay dòng sông hiền hòa có làn sóng lượn."
+          "textVi": "Nhìn từ trên cao xuống thấy ngay dòng sông hiền hòa có làn sóng lượn.",
+          "id": "kanji-5DDD:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Xuyên — nhớ \"sơn xuyên\" (núi sông), \"xuyên qua\" như dòng nước chảy."
+          "textVi": "Xuyên trong sơn xuyên gắn với sông; 川 là dòng sông. Xuyên trong xuyên qua thuộc chữ khác, không dùng để đoán nghĩa chữ này.",
+          "id": "kanji-5DDD:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -1155,17 +1311,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Chữ mười 十 có thêm nét phẩy 丿 trên đỉnh biến thành một nghìn."
+          "textVi": "Chữ mười 十 có thêm nét phẩy 丿 trên đỉnh biến thành một nghìn.",
+          "id": "kanji-5343:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Đội thêm chiếc mũ phẩy lên đầu số mười để nhân lên thành con số nghìn."
+          "textVi": "Đội thêm chiếc mũ phẩy lên đầu số mười để nhân lên thành con số nghìn.",
+          "id": "kanji-5343:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Thiên — nhớ \"thiên niên kỷ\" (1.000 năm), \"thiên lý\"."
+          "textVi": "Hán Việt là Thiên — nhớ \"thiên niên kỷ\" (1.000 năm), \"thiên lý\".",
+          "id": "kanji-5343:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -1177,17 +1336,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Trục nước chảy thẳng ở giữa, hai bên là những giọt nước bắn tung tóe."
+          "textVi": "Trục nước chảy thẳng ở giữa, hai bên là những giọt nước bắn tung tóe.",
+          "id": "kanji-6C34:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Tưởng tượng dòng suối róc rách tóe bọt nước sang hai bên bờ."
+          "textVi": "Tưởng tượng dòng suối róc rách tóe bọt nước sang hai bên bờ.",
+          "id": "kanji-6C34:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Thủy — quen thuộc trong \"thủy điện\", \"thủy sản\", \"sơn thủy\"."
+          "textVi": "Hán Việt là Thủy — quen thuộc trong \"thủy điện\", \"thủy sản\", \"sơn thủy\".",
+          "id": "kanji-6C34:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -1199,17 +1361,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Một trục dọc 十 cắt đôi hai nét ngang 二 và hai chấm trên cùng thành hai nửa cân xứng."
+          "textVi": "Một trục dọc 十 cắt đôi hai nét ngang 二 và hai chấm trên cùng thành hai nửa cân xứng.",
+          "id": "kanji-534A:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Như lát cắt gọn chia đôi quả cam thành hai nửa bằng nhau."
+          "textVi": "Như lát cắt gọn chia đôi quả cam thành hai nửa bằng nhau.",
+          "id": "kanji-534A:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Bán — nhớ \"bán cầu\" (nửa quả địa cầu), \"bán kết\", \"một nửa\"."
+          "textVi": "Hán Việt là Bán — nhớ \"bán cầu\" (nửa quả địa cầu), \"bán kết\", \"một nửa\".",
+          "id": "kanji-534A:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -1221,17 +1386,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Trên là ruộng đồng 田, dưới là sức lực 力: người dùng sức cày ruộng ngày xưa gắn với nam giới."
+          "textVi": "田 ở trên 力: tưởng tượng một người đàn ông dùng sức chăm ruộng; đây là câu chuyện để nhớ hình chữ.",
+          "id": "kanji-7537:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Đôi vai khỏe gánh vác công việc nặng nhọc ngoài cánh đồng."
+          "textVi": "Đôi vai khỏe gánh vác công việc nặng nhọc ngoài cánh đồng.",
+          "id": "kanji-7537:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Nam — quen thuộc trong \"nam giới\", \"nam sinh\", \"nam nữ\"."
+          "textVi": "Hán Việt là Nam — quen thuộc trong \"nam giới\", \"nam sinh\", \"nam nữ\".",
+          "id": "kanji-7537:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -1243,17 +1411,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Khung hộp có nắp trên và hai nét cong bên trong như tổ chim chiều tối."
+          "textVi": "Khung hộp có nắp trên và hai nét cong bên trong như tổ chim chiều tối.",
+          "id": "kanji-897F:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Mặt trời lặn về phía tây là lúc chim bay về tổ nghỉ ngơi."
+          "textVi": "Mặt trời lặn về phía tây là lúc chim bay về tổ nghỉ ngơi.",
+          "id": "kanji-897F:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Tây — nhớ ngay \"phương Tây\", \"Tây Âu\", \"Đông Tây\"."
+          "textVi": "Hán Việt là Tây — nhớ ngay \"phương Tây\", \"Tây Âu\", \"Đông Tây\".",
+          "id": "kanji-897F:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -1265,17 +1436,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Trên là mây mưa 雨, dưới là tia chớp uốn cong có đuôi móc: sấm sét tạo ra điện."
+          "textVi": "Trên là mây mưa 雨, dưới là tia chớp uốn cong có đuôi móc: sấm sét tạo ra điện.",
+          "id": "kanji-96FB:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Nhìn thấy rõ đám mây mưa đang phóng tia sét zíc-zắc xuống mặt đất."
+          "textVi": "Nhìn thấy rõ đám mây mưa đang phóng tia sét zíc-zắc xuống mặt đất.",
+          "id": "kanji-96FB:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Điện — quen thuộc trong \"điện thoại\", \"điện lực\", \"điện ảnh\"."
+          "textVi": "Hán Việt là Điện — quen thuộc trong \"điện thoại\", \"điện lực\", \"điện ảnh\".",
+          "id": "kanji-96FB:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -1287,17 +1461,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Phía trên là giàn củi rậm, bên dưới là bốn đốm lửa 灬 cháy rụi sạch chẳng còn gì."
+          "textVi": "Bốn chấm 灬 nằm dưới phần nét dày phía trên: tưởng tượng lửa cháy hết một giàn đồ, cuối cùng chẳng còn gì.",
+          "id": "kanji-7121:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Lửa đốt cháy hết mọi thứ thành tro bụi: kết quả là \"không có gì\"."
+          "textVi": "Lửa đốt cháy hết mọi thứ thành tro bụi: kết quả là \"không có gì\".",
+          "id": "kanji-7121:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Vô — nhớ \"vô tận\", \"vô ích\", \"vô địch\" (không có)."
+          "textVi": "Hán Việt là Vô — nhớ \"vô tận\", \"vô ích\", \"vô địch\" (không có).",
+          "id": "kanji-7121:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -1309,17 +1486,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Bên trái là gỗ 木, bên phải là giao lưu 交: ngôi trường gỗ nơi thầy trò gặp gỡ giao lưu."
+          "textVi": "Bên trái là gỗ 木, bên phải là giao lưu 交: ngôi trường gỗ nơi thầy trò gặp gỡ giao lưu.",
+          "id": "kanji-6821:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Dưới tán cây sân trường, bạn bè tụ họp trao đổi bài vở."
+          "textVi": "Dưới tán cây sân trường, bạn bè tụ họp trao đổi bài vở.",
+          "id": "kanji-6821:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Hiệu — nhớ \"hiệu trưởng\", \"trường học\", \"hiệu đính\"."
+          "textVi": "Hán Việt là Hiệu — nhớ \"hiệu trưởng\", \"trường học\", \"hiệu đính\".",
+          "id": "kanji-6821:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -1331,17 +1511,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Bên trái là lời nói 言, bên phải là chữ 吾 (ngũ 五 + khẩu 口): dùng lời nói truyền đạt ngôn ngữ."
+          "textVi": "Bên trái là lời nói 言, bên phải là chữ 吾 (ngũ 五 + khẩu 口): dùng lời nói truyền đạt ngôn ngữ.",
+          "id": "kanji-8A9E:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Năm câu chuyện kể ra từ cửa miệng làm giàu thêm vốn ngôn ngữ."
+          "textVi": "Năm câu chuyện kể ra từ cửa miệng làm giàu thêm vốn ngôn ngữ.",
+          "id": "kanji-8A9E:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Ngữ — quen thuộc trong \"ngôn ngữ\", \"ngoại ngữ\", \"Nhật ngữ\"."
+          "textVi": "Hán Việt là Ngữ — quen thuộc trong \"ngôn ngữ\", \"ngoại ngữ\", \"Nhật ngữ\".",
+          "id": "kanji-8A9E:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -1353,17 +1536,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Một nét ngang ngắn trên nét ngang dài làm mặt đất, trục đứng vươn lên từ lòng đất."
+          "textVi": "Một nét ngang ngắn trên nét ngang dài làm mặt đất, trục đứng vươn lên từ lòng đất.",
+          "id": "kanji-571F:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Giống mô đất nhỏ nhô lên trên mặt phẳng ruộng vườn."
+          "textVi": "Giống mô đất nhỏ nhô lên trên mặt phẳng ruộng vườn.",
+          "id": "kanji-571F:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Thổ — nhớ \"thổ nhưỡng\", \"lãnh thổ\", \"thổ địa\" đều là đất."
+          "textVi": "Hán Việt là Thổ — nhớ \"thổ nhưỡng\", \"lãnh thổ\", \"thổ địa\" đều là đất.",
+          "id": "kanji-571F:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -1375,17 +1561,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Dáng thân cây thẳng đứng, tán ngang ở trên và hai nhánh rễ tỏa xuống hai bên."
+          "textVi": "Dáng thân cây thẳng đứng, tán ngang ở trên và hai nhánh rễ tỏa xuống hai bên.",
+          "id": "kanji-6728:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Hình vẽ tối giản nhưng nhận ra ngay lập tức một cái cây cổ thụ."
+          "textVi": "Hình vẽ tối giản nhưng nhận ra ngay lập tức một cái cây cổ thụ.",
+          "id": "kanji-6728:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Mộc — quen thuộc trong \"thợ mộc\", \"thảo mộc\", \"gỗ mộc\"."
+          "textVi": "Hán Việt là Mộc — quen thuộc trong \"thợ mộc\", \"thảo mộc\", \"gỗ mộc\".",
+          "id": "kanji-6728:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -1397,17 +1586,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Cái tai 耳 áp sát vào khe cánh cổng 門 để lắng nghe xem bên trong nói gì."
+          "textVi": "Cái tai 耳 áp sát vào khe cánh cổng 門 để lắng nghe xem bên trong nói gì.",
+          "id": "kanji-805E:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Tưởng tượng người đứng ngoài cửa ghé tai nghe ngóng tin tức."
+          "textVi": "Tưởng tượng người đứng ngoài cửa ghé tai nghe ngóng tin tức.",
+          "id": "kanji-805E:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Văn — nhớ \"tân văn\" (tin tức mới nghe được), \"tai nghe mắt thấy\"."
+          "textVi": "Hán Việt là Văn — nhớ \"tân văn\" (tin tức mới nghe được), \"tai nghe mắt thấy\".",
+          "id": "kanji-805E:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -1419,17 +1611,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Mái nhà che trên chiếc bát đầy cơm và chân đế nâng lên: bữa ăn ấm cúng."
+          "textVi": "Mái nhà che trên chiếc bát đầy cơm và chân đế nâng lên: bữa ăn ấm cúng.",
+          "id": "kanji-98DF:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Nhìn như chiếc lồng bàn đậy đĩa thức ăn nóng hổi trên mâm."
+          "textVi": "Nhìn như chiếc lồng bàn đậy đĩa thức ăn nóng hổi trên mâm.",
+          "id": "kanji-98DF:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Thực — quen thuộc trong \"ẩm thực\", \"thực phẩm\", \"thực đơn\"."
+          "textVi": "Hán Việt là Thực — quen thuộc trong \"ẩm thực\", \"thực phẩm\", \"thực đơn\".",
+          "id": "kanji-98DF:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -1441,17 +1636,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Thân xe ở giữa, hai trục bánh nằm trên dưới và thanh sắt xuyên suốt chính giữa."
+          "textVi": "Thân xe ở giữa, hai trục bánh nằm trên dưới và thanh sắt xuyên suốt chính giữa.",
+          "id": "kanji-8ECA:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Nhìn từ trên cao xuống thấy ngay chiếc xe đẩy có hai bánh và trục nối."
+          "textVi": "Nhìn từ trên cao xuống thấy ngay chiếc xe đẩy có hai bánh và trục nối.",
+          "id": "kanji-8ECA:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Xa — nhớ \"xe cộ\", \"hỏa xa\" (tàu hỏa), \"xa lộ\"."
+          "textVi": "Hán Việt là Xa — nhớ \"xe cộ\", \"hỏa xa\" (tàu hỏa), \"xa lộ\".",
+          "id": "kanji-8ECA:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -1463,17 +1661,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Người 亻 bên trái đang gánh trên vai một vật nặng 可 và hỏi: \"Cái gì thế này?\""
+          "textVi": "Người 亻 bên trái đang gánh trên vai một vật nặng 可 và hỏi: \"Cái gì thế này?\"",
+          "id": "kanji-4F55:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Một người đứng nghiêng đầu thắc mắc khi thấy gói đồ lạ."
+          "textVi": "Một người đứng nghiêng đầu thắc mắc khi thấy gói đồ lạ.",
+          "id": "kanji-4F55:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Hà — nhớ câu cổ \"hà cớ gì\", \"như hà\" đều mang nghĩa cái gì / thế nào."
+          "textVi": "Hán Việt là Hà — nhớ câu cổ \"hà cớ gì\", \"như hà\" đều mang nghĩa cái gì / thế nào.",
+          "id": "kanji-4F55:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -1485,17 +1686,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Chữ thập 十 trên mái vòm ấm áp, bên trong có khung che nắng gió phương nam."
+          "textVi": "Chữ thập 十 trên mái vòm ấm áp, bên trong có khung che nắng gió phương nam.",
+          "id": "kanji-5357:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Tưởng tượng chiếc lồng đèn treo dưới mái hiên nắng ấm miền nam."
+          "textVi": "Tưởng tượng chiếc lồng đèn treo dưới mái hiên nắng ấm miền nam.",
+          "id": "kanji-5357:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Nam — quen thuộc trong \"phía Nam\", \"Việt Nam\", \"Đông Nam\"."
+          "textVi": "Hán Việt là Nam — quen thuộc trong \"phía Nam\", \"Việt Nam\", \"Đông Nam\".",
+          "id": "kanji-5357:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -1507,17 +1711,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Nét ngang 一 phủ rộng trên khung móc gọn gàng, đại diện cho con số rất lớn mười nghìn."
+          "textVi": "Nét ngang 一 phủ rộng trên khung móc gọn gàng, đại diện cho con số rất lớn mười nghìn.",
+          "id": "kanji-4E07:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Chỉ ba nét gọn mà ôm trọn cả \"vạn\" điều rộng lớn."
+          "textVi": "Chỉ ba nét gọn mà ôm trọn cả \"vạn\" điều rộng lớn.",
+          "id": "kanji-4E07:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Vạn — nhớ ngay \"vạn vật\", \"vạn tuế\", \"hàng vạn\" (10.000)."
+          "textVi": "Hán Việt là Vạn — nhớ ngay \"vạn vật\", \"vạn tuế\", \"hàng vạn\" (10.000).",
+          "id": "kanji-4E07:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -1529,17 +1736,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Nét mũ 𠂉 đặt trên chữ mẹ 毋: mỗi ngày mẹ đều chăm lo đều đặn không sót hôm nào."
+          "textVi": "Nhóm 𠂉 đặt trên nhóm 毋 trong nét nguồn: tưởng tượng một chiếc mũ được đội đều đặn mỗi ngày; 毋 không phải chữ mẹ 母.",
+          "id": "kanji-6BCE:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Hình ảnh chiếc đồng hồ báo thức lặp đi lặp lại mỗi sáng sớm."
+          "textVi": "Hình ảnh chiếc đồng hồ báo thức lặp đi lặp lại mỗi sáng sớm.",
+          "id": "kanji-6BCE:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Mỗi — khớp gần như nguyên âm tiếng Việt: \"mỗi ngày\", \"mỗi tuần\", \"mọi người\"."
+          "textVi": "Hán Việt là Mỗi — khớp gần như nguyên âm tiếng Việt: \"mỗi ngày\", \"mỗi tuần\", \"mọi người\".",
+          "id": "kanji-6BCE:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -1551,17 +1761,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Một tia sáng nhỏ phẩy trên đầu mặt trời 日: ánh nắng trắng tinh chói lòa."
+          "textVi": "Một tia sáng nhỏ phẩy trên đầu mặt trời 日: ánh nắng trắng tinh chói lòa.",
+          "id": "kanji-767D:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Nhìn như hạt gạo trắng trẻo hay tia sáng đầu ngày rọi qua ô cửa."
+          "textVi": "Nhìn như hạt gạo trắng trẻo hay tia sáng đầu ngày rọi qua ô cửa.",
+          "id": "kanji-767D:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Bạch — nhớ \"bạch tuyết\", \"bạch cầu\", \"minh bạch\" (trắng, rõ)."
+          "textVi": "Hán Việt là Bạch — nhớ \"bạch tuyết\", \"bạch cầu\", \"minh bạch\" (trắng, rõ).",
+          "id": "kanji-767D:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -1573,17 +1786,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Một nét ngang 一 nằm ngay trên đầu người to lớn 大: thứ cao hơn tất thảy chính là bầu trời."
+          "textVi": "Một nét ngang 一 nằm ngay trên đầu người to lớn 大: thứ cao hơn tất thảy chính là bầu trời.",
+          "id": "kanji-5929:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Đứng dang rộng tay ngẩng mặt lên thấy vòm trời cao xanh trải rộng phía trên."
+          "textVi": "Đứng dang rộng tay ngẩng mặt lên thấy vòm trời cao xanh trải rộng phía trên.",
+          "id": "kanji-5929:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Thiên — quen thuộc trong \"thiên nhiên\", \"thiên đường\", \"thời tiết (thiên khí)\"."
+          "textVi": "Hán Việt là Thiên — quen thuộc trong \"thiên nhiên\", \"thiên đường\", \"thời tiết (thiên khí)\".",
+          "id": "kanji-5929:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -1595,17 +1811,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Khung mềm mại 毋 với hai chấm ấm áp bên trong như bầu sữa mẹ nuôi con."
+          "textVi": "Khung chữ ôm hai chấm ở trong: hãy tưởng tượng vòng tay người mẹ che chở đứa con.",
+          "id": "kanji-6BCD:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Hình ảnh vòng tay tròn đầy dịu dàng của người mẹ ôm lấy con."
+          "textVi": "Hình ảnh vòng tay tròn đầy dịu dàng của người mẹ ôm lấy con.",
+          "id": "kanji-6BCD:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Mẫu — nhớ \"phụ mẫu\", \"mẫu tử\", \"mẫu giáo\"."
+          "textVi": "Hán Việt là Mẫu — nhớ \"phụ mẫu\", \"mẫu tử\", \"mẫu giáo\".",
+          "id": "kanji-6BCD:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -1617,17 +1836,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Ngọn lửa bùng lên ở giữa với hai tia lửa nhỏ bắn tách ra hai bên."
+          "textVi": "Ngọn lửa bùng lên ở giữa với hai tia lửa nhỏ bắn tách ra hai bên.",
+          "id": "kanji-706B:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Nhìn như một người đang nhảy lên vì lỡ chạm vào đống lửa nóng."
+          "textVi": "Nhìn như một người đang nhảy lên vì lỡ chạm vào đống lửa nóng.",
+          "id": "kanji-706B:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Hỏa — quen thuộc trong \"hỏa hoạn\", \"núi lửa (hỏa sơn)\", \"tàu hỏa\"."
+          "textVi": "Hán Việt là Hỏa — quen thuộc trong \"hỏa hoạn\", \"núi lửa (hỏa sơn)\", \"tàu hỏa\".",
+          "id": "kanji-706B:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -1639,17 +1861,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Bàn tay 丆 đưa đồ ăn lên miệng 口: phần lớn mọi người dùng tay phải để cầm đũa ăn."
+          "textVi": "Phần nét phía trên đặt gần 口: tưởng tượng tay phải đưa thìa lên miệng; đây là liên tưởng hình ảnh.",
+          "id": "kanji-53F3:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Cầm thìa bằng tay phải đưa tới gần miệng — nhớ ngay 右 có bộ khẩu 口 là bên phải."
+          "textVi": "Cầm thìa bằng tay phải đưa tới gần miệng — nhớ ngay 右 có bộ khẩu 口 là bên phải.",
+          "id": "kanji-53F3:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Hữu — nhớ \"tả hữu\" (trái phải), \"cánh hữu\" (bên phải)."
+          "textVi": "Hán Việt là Hữu — nhớ \"tả hữu\" (trái phải), \"cánh hữu\" (bên phải).",
+          "id": "kanji-53F3:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -1661,17 +1886,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Lời nói 言 bên trái, chữ bán 売 bên phải: đọc to lời rao bán cho mọi người nghe."
+          "textVi": "Lời nói 言 bên trái, chữ bán 売 bên phải: đọc to lời rao bán cho mọi người nghe.",
+          "id": "kanji-8AAD:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Mở cuốn sách ra và đọc thành tiếng từng dòng chữ rõ ràng."
+          "textVi": "Mở cuốn sách ra và đọc thành tiếng từng dòng chữ rõ ràng.",
+          "id": "kanji-8AAD:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Độc — nhớ \"độc giả\" (người đọc), \"đọc sách\"."
+          "textVi": "Hán Việt là Độc — nhớ \"độc giả\" (người đọc), \"đọc sách\".",
+          "id": "kanji-8AAD:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -1683,17 +1911,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Hai bàn tay 𠂇 và 又 bắt chặt lấy nhau: cử chỉ thân thiết của bạn bè."
+          "textVi": "Hai bàn tay 𠂇 và 又 bắt chặt lấy nhau: cử chỉ thân thiết của bạn bè.",
+          "id": "kanji-53CB:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Hình ảnh hai người bạn đưa tay ra nắm lấy nhau cùng bước đi."
+          "textVi": "Hình ảnh hai người bạn đưa tay ra nắm lấy nhau cùng bước đi.",
+          "id": "kanji-53CB:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Hữu — quen thuộc trong \"bằng hữu\", \"hữu nghị\", \"thân hữu\"."
+          "textVi": "Hán Việt là Hữu — quen thuộc trong \"bằng hữu\", \"hữu nghị\", \"thân hữu\".",
+          "id": "kanji-53CB:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -1705,17 +1936,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Bàn tay kết hợp với thước thợ 工: tay trái giữ thước/vật liệu khi làm việc thủ công."
+          "textVi": "Bàn tay kết hợp với thước thợ 工: tay trái giữ thước/vật liệu khi làm việc thủ công.",
+          "id": "kanji-5DE6:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Phân biệt với 右 (có 口): tay trái cầm thước chữ I (工) để giữ thẳng."
+          "textVi": "Phân biệt với 右 (có 口): tay trái cầm thước chữ I (工) để giữ thẳng.",
+          "id": "kanji-5DE6:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Tả — nhớ \"tả hữu\" (trái phải), \"cánh tả\" (bên trái)."
+          "textVi": "Hán Việt là Tả — nhớ \"tả hữu\" (trái phải), \"cánh tả\" (bên trái).",
+          "id": "kanji-5DE6:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -1727,17 +1961,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Một người 亻 dựa lưng vào thân cây 木 mát rượi: nghỉ ngơi thật thoải mái."
+          "textVi": "Một người 亻 dựa lưng vào thân cây 木 mát rượi: nghỉ ngơi thật thoải mái.",
+          "id": "kanji-4F11:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Giữa trưa nắng, bác nông dân ngồi tựa gốc cây to để nghỉ chân."
+          "textVi": "Giữa trưa nắng, bác nông dân ngồi tựa gốc cây to để nghỉ chân.",
+          "id": "kanji-4F11:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Hưu — nhớ ngay \"nghỉ hưu\", \"hưu trí\" đều mang nghĩa nghỉ ngơi."
+          "textVi": "Hán Việt là Hưu — nhớ ngay \"nghỉ hưu\", \"hưu trí\" đều mang nghĩa nghỉ ngơi.",
+          "id": "kanji-4F11:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -1749,17 +1986,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Hai nét trên mở ra như đôi mày nghiêm nghị, hai nét chéo dưới như đôi tay cầm rìu gánh vác gia đình."
+          "textVi": "Hai nét trên mở ra như đôi mày nghiêm nghị, hai nét chéo dưới như đôi tay cầm rìu gánh vác gia đình.",
+          "id": "kanji-7236:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Nhìn như chiếc nơ cổ hoặc bộ ria chéo đầy uy nghiêm của người cha."
+          "textVi": "Nhìn như chiếc nơ cổ hoặc bộ ria chéo đầy uy nghiêm của người cha.",
+          "id": "kanji-7236:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Phụ — quen thuộc trong \"phụ huynh\", \"phụ mẫu\", \"phụ tử\"."
+          "textVi": "Hán Việt là Phụ — quen thuộc trong \"phụ huynh\", \"phụ mẫu\", \"phụ tử\".",
+          "id": "kanji-7236:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -1771,17 +2011,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Nét ngang trên cùng là bầu trời, khung vòm là đám mây và bốn chấm nhỏ là hạt mưa rơi."
+          "textVi": "Nét ngang trên cùng là bầu trời, khung vòm là đám mây và bốn chấm nhỏ là hạt mưa rơi.",
+          "id": "kanji-96E8:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Nhìn qua ô cửa kính thấy từng giọt mưa tí tách rơi xuống dưới mái hiên."
+          "textVi": "Nhìn qua ô cửa kính thấy từng giọt mưa tí tách rơi xuống dưới mái hiên.",
+          "id": "kanji-96E8:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Vũ — nhớ \"vũ bão\", \"phong vũ\" (gió mưa), \"vũ kế\" (đo lượng mưa)."
+          "textVi": "Hán Việt là Vũ — nhớ \"vũ bão\", \"phong vũ\" (gió mưa), \"vũ kế\" (đo lượng mưa).",
+          "id": "kanji-96E8:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -1793,17 +2036,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Nét ngang 一 kết hợp nét chéo 乂 như dáng người trưởng thành đo đạc chiều cao vững chãi."
+          "textVi": "Nét ngang 一 kết hợp nét chéo 乂 như dáng người trưởng thành đo đạc chiều cao vững chãi.",
+          "id": "kanji-4E08:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Như cây thước chuẩn đặt chéo để đo chiều dài một trượng."
+          "textVi": "Như cây thước chuẩn đặt chéo để đo chiều dài một trượng.",
+          "id": "kanji-4E08:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Trượng — nhớ \"trượng phu\" (người đàn ông vững vàng), đơn vị \"một trượng\"."
+          "textVi": "Hán Việt là Trượng — nhớ \"trượng phu\" (người đàn ông vững vàng), đơn vị \"một trượng\".",
+          "id": "kanji-4E08:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -1815,17 +2061,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Lời nói 言 hỏi con chim nhỏ 隹 đang hót ngoài cửa sổ: \"Ai đang kêu đấy?\""
+          "textVi": "Lời nói 言 hỏi con chim nhỏ 隹 đang hót ngoài cửa sổ: \"Ai đang kêu đấy?\"",
+          "id": "kanji-8AB0:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Nghe tiếng nói lạ vọng lại từ bụi cây có chim đậu, liền hỏi \"Ai đó?\"."
+          "textVi": "Nghe tiếng nói lạ vọng lại từ bụi cây có chim đậu, liền hỏi \"Ai đó?\".",
+          "id": "kanji-8AB0:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Thùy — ít dùng thường ngày nhưng gặp trong văn cổ \"thùy tri\" (ai biết)."
+          "textVi": "Hán Việt là Thùy — ít dùng thường ngày nhưng gặp trong văn cổ \"thùy tri\" (ai biết).",
+          "id": "kanji-8AB0:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -1837,17 +2086,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Vỏ sò/tiền 貝 đi cùng 占 (chiếm chỗ): dán tem hoặc nhãn giá lên món hàng."
+          "textVi": "Vỏ sò/tiền 貝 đi cùng 占 (chiếm chỗ): dán tem hoặc nhãn giá lên món hàng.",
+          "id": "kanji-8CBC:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Dán một chiếc tem nhỏ gọn ngay ngắn lên góc phong bì."
+          "textVi": "Dán một chiếc tem nhỏ gọn ngay ngắn lên góc phong bì.",
+          "id": "kanji-8CBC:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Thiếp — nhớ \"thiếp mời\", \"dán thiếp\" (giấy dán)."
+          "textVi": "Thiếp là âm của 貼 trong nghĩa dán; hãy nhớ nhãn dán trên hàng hóa. Thiếp mời dùng chữ 帖 khác, không lấy làm nghĩa của 貼.",
+          "id": "kanji-8CBC:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -1859,17 +2111,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Vật nặng 重 cần có sức lực 力 tác động vào mới bắt đầu chuyển động."
+          "textVi": "Vật nặng 重 cần có sức lực 力 tác động vào mới bắt đầu chuyển động.",
+          "id": "kanji-52D5:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Dùng hết sức đẩy một khối đá nặng lăn đi: đó chính là chuyển động."
+          "textVi": "Dùng hết sức đẩy một khối đá nặng lăn đi: đó chính là chuyển động.",
+          "id": "kanji-52D5:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Động — quen thuộc trong \"động vật\", \"vận động\", \"chuyển động\"."
+          "textVi": "Hán Việt là Động — quen thuộc trong \"động vật\", \"vận động\", \"chuyển động\".",
+          "id": "kanji-52D5:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -1881,17 +2136,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Con trâu 牛 bên trái kết hợp 勿 bên phải: ngày xưa gia súc và đồ dùng đều gọi chung là vật."
+          "textVi": "牛 ở trái, 勿 ở phải: tưởng tượng một con bò đứng cạnh nhiều món đồ, mỗi thứ là một vật riêng.",
+          "id": "kanji-7269:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Phân biệt từng món đồ cụ thể đặt ngay ngắn trên bàn."
+          "textVi": "Phân biệt từng món đồ cụ thể đặt ngay ngắn trên bàn.",
+          "id": "kanji-7269:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Vật — quen thuộc trong \"đồ vật\", \"động vật\", \"thực vật\", \"nhân vật\"."
+          "textVi": "Hán Việt là Vật — quen thuộc trong \"đồ vật\", \"động vật\", \"thực vật\", \"nhân vật\".",
+          "id": "kanji-7269:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -1903,17 +2161,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Mười 十 thế hệ truyền miệng 口 cho nhau: câu chuyện đã trở thành chuyện cổ xưa."
+          "textVi": "Mười 十 thế hệ truyền miệng 口 cho nhau: câu chuyện đã trở thành chuyện cổ xưa.",
+          "id": "kanji-53E4:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Lời kể đi qua mười đời người trở thành ký ức xưa cũ."
+          "textVi": "Lời kể đi qua mười đời người trở thành ký ức xưa cũ.",
+          "id": "kanji-53E4:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Cổ — nhớ ngay \"cổ tích\", \"cổ đại\", \"đồ cổ\" (cũ, xưa)."
+          "textVi": "Hán Việt là Cổ — nhớ ngay \"cổ tích\", \"cổ đại\", \"đồ cổ\" (cũ, xưa).",
+          "id": "kanji-53E4:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -1925,17 +2186,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Chữ cây 木 nhưng nét ngang trên cùng dài hơn nét ngang dưới: chỉ phần ngọn cao và điểm cuối cùng."
+          "textVi": "Chữ cây 木 nhưng nét ngang trên cùng dài hơn nét ngang dưới: chỉ phần ngọn cao và điểm cuối cùng.",
+          "id": "kanji-672B:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "So trực tiếp với 未: 末 có đầu trên xòe dài như ngọn cây đã chạm đỉnh cuối."
+          "textVi": "So trực tiếp với 未: 末 có đầu trên xòe dài như ngọn cây đã chạm đỉnh cuối.",
+          "id": "kanji-672B:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Mạt — nhớ \"mạt kỳ\" (cuối kỳ), \"cuối cùng\", \"ngọn ngành\"."
+          "textVi": "Hán Việt là Mạt — nhớ \"mạt kỳ\" (cuối kỳ), \"cuối cùng\", \"ngọn ngành\".",
+          "id": "kanji-672B:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -1947,17 +2211,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Khung tường rào 囗 bao bọc khu đất trồng trọt 袁 rộng rãi bên trong: khu vườn, công viên."
+          "textVi": "囗 bao quanh 袁: hãy tưởng tượng khung ngoài là hàng rào vườn, phần nét trong là những lối đi; không gán nghĩa vườn cho 袁.",
+          "id": "kanji-5712:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Hàng rào xanh bao quanh cả khu công viên có cây cối và thú vui chơi."
+          "textVi": "Hàng rào xanh bao quanh cả khu công viên có cây cối và thú vui chơi.",
+          "id": "kanji-5712:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Viên — quen thuộc trong \"công viên\", \"động vật viên\" (vườn thú), \"hoa viên\"."
+          "textVi": "Hán Việt là Viên — quen thuộc trong \"công viên\", \"động vật viên\" (vườn thú), \"hoa viên\".",
+          "id": "kanji-5712:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -1969,17 +2236,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Chữ cây 木 với nét ngang trên ngắn hơn nét ngang dưới: mầm ngọn vẫn ngắn, chưa lớn hết."
+          "textVi": "Chữ cây 木 với nét ngang trên ngắn hơn nét ngang dưới: mầm ngọn vẫn ngắn, chưa lớn hết.",
+          "id": "kanji-672A:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "So với 末: 未 có nét trên ngắn vì còn đang lớn, tương lai vẫn \"chưa\" tới hết."
+          "textVi": "So với 末: 未 có nét trên ngắn vì còn đang lớn, tương lai vẫn \"chưa\" tới hết.",
+          "id": "kanji-672A:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Vị — nhớ \"vị thành niên\" (chưa đủ tuổi), \"vị lai\" (tương lai chưa tới)."
+          "textVi": "Hán Việt là Vị — nhớ \"vị thành niên\" (chưa đủ tuổi), \"vị lai\" (tương lai chưa tới).",
+          "id": "kanji-672A:mnemonic:hanviet-vocab"
         }
       ]
     },
@@ -1991,17 +2261,20 @@
         {
           "kind": "component-story",
           "labelVi": "Theo nét & thành phần",
-          "textVi": "Bàn tay 扌 đưa ra kết hợp với nhận lấy 受: một tay trao kiến thức, một tay đón nhận — đó là trao, dạy."
+          "textVi": "Bàn tay 扌 đưa ra kết hợp với nhận lấy 受: một tay trao kiến thức, một tay đón nhận — đó là trao, dạy.",
+          "id": "kanji-6388:mnemonic:component-story"
         },
         {
           "kind": "visual-image",
           "labelVi": "Liên tưởng hình ảnh",
-          "textVi": "Thầy cô giơ tay trao bài giảng cho học trò tiếp nhận."
+          "textVi": "Thầy cô giơ tay trao bài giảng cho học trò tiếp nhận.",
+          "id": "kanji-6388:mnemonic:visual-image"
         },
         {
           "kind": "hanviet-vocab",
           "labelVi": "Hán Việt & từ quen",
-          "textVi": "Hán Việt là Thụ — nhớ \"giáo thụ\" (giáo sư), \"truyền thụ\" kiến thức."
+          "textVi": "Hán Việt là Thụ — nhớ \"giáo thụ\" (giáo sư), \"truyền thụ\" kiến thức.",
+          "id": "kanji-6388:mnemonic:hanviet-vocab"
         }
       ]
     }
