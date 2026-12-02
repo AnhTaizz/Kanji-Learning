@@ -6,6 +6,7 @@ import re
 from bundle_codec import encode
 from recognition_data import write as write_recognition
 from practice_data import load_practice
+from mnemonic_data import load_mnemonic_variants
 
 ROOT = Path(__file__).resolve().parents[1]
 RUNTIME_FILES = ['bundle-codec.js','graph-engine.js','classification.js','explorer-engine.js',
@@ -33,9 +34,10 @@ def main():
     recognition=write_recognition(ROOT,bundle)
     def source(name):return (ROOT/'scripts'/name).read_text(encoding='utf-8').rstrip()
     slots={
-        'STYLES':'\n'.join(source(name) for name in ['base.css','explorer.css','handwriting.css','comparison.css','workspace-shell.css','lexical.css','practice.css','learner.css','polish.css']),
+        'STYLES':'\n'.join(source(name) for name in ['base.css','explorer.css','handwriting.css','comparison.css','workspace-shell.css','lexical.css','practice.css','learner.css','polish.css','ux-redesign.css']),
         'PRACTICE':source('practice-panel.html'),
         'PRACTICEDATA':data_script('practiceDataset',load_practice(ROOT,bundle)),
+        'MNEMONICVARIANTS':data_script('mnemonicVariantsDataset',load_mnemonic_variants(ROOT,bundle)),
         'LEXICAL':source('lexical-panel.html'),
         'EXPLORER':source('explorer-panel.html'),
         'HANDWRITING':source('handwriting-panel.html'),
