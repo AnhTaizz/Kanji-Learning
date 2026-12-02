@@ -157,6 +157,7 @@ async function measurePage(browser, targetUrl, label) {
     assert.ok(await page.locator('#componentRecent .recent-chip').count() >= 1);
     assert.ok(await page.locator('#explorerResults.explorer-grid-view .explorer-kanji-tile').count() > 0);
     await page.click('[data-explorer-tab="radicals"]');
+    await page.selectOption('#radicalSort', 'strokes');
     assert.ok(await page.locator('#componentLibrary .stroke-group-header').count() >= 10, '214 radicals grouped by stroke count');
   });
 

@@ -1,0 +1,33 @@
+{
+  "browser": "158.0.8127.89",
+  "startupToCardsMs": 1013,
+  "initialization": {
+    "dataParseMs": 219.19999992847443,
+    "decodeMs": 98.29999995231628,
+    "indexMs": 41.40000009536743
+  },
+  "graphRender": {
+    "samples": 16,
+    "medianMs": 2.700000047683716,
+    "p95Ms": 6.299999952316284,
+    "maxMs": 6.299999952316284
+  },
+  "navigation": {
+    "samples": 14,
+    "medianMs": 4.700000047683716,
+    "p95Ms": 10.799999952316284,
+    "maxMs": 10.799999952316284
+  },
+  "branchExpansion": {
+    "samples": 2,
+    "medianMs": 5.699999928474426,
+    "p95Ms": 5.699999928474426,
+    "maxMs": 5.699999928474426
+  },
+  "limits": {
+    "decompositionNodes": 28,
+    "relatedPeers": 24,
+    "dnaNodes": 100
+  },
+  "note": "Headless Chrome on this workstation; elapsed JavaScript + DOM update time, not a universal hardware guarantee."
+}

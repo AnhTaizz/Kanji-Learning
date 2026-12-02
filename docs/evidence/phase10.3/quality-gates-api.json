@@ -1,0 +1,161 @@
+{
+  "results": [
+    {
+      "suite": "classification.cjs",
+      "group": "api",
+      "status": "PASS",
+      "exitCode": 0,
+      "elapsedMs": 2804,
+      "stdout": "PASS Exactly one canonical record and unique group ids\nPASS Every N5 has evidence and at least one topic\nPASS Parent topics include descendants without duplicating records\nPASS One kanji has several topics and parent groups\nPASS All generated group counts match membership, with live progress\nPASS N5 + nature yields the expected intersection\nPASS N5 + new + one to five strokes\nPASS Wood radical + N5–N3 scope\nPASS Frequency and school grade filters use actual fields\nPASS Unknown frequency is distinct from low frequency\nPASS Unclassified topics/structures are explicit\nPASS Incompatible filter combination has no results\nPASS Removing all filters restores the whole collection\nPASS Progress changes update group statistics without rebuilding knowledge\nPASS Queries for shared topics and radicals return actual peers\nPASS Production components have source evidence and no invented linguistic roles\nPASS Legacy recursive/reverse component fixtures remain compatible\nPASS Dangling group references and taxonomy cycles are rejected\nPASS Radical forms share one number and group\n",
+      "stderr": ""
+    },
+    {
+      "suite": "graph.cjs",
+      "group": "api",
+      "status": "PASS",
+      "exitCode": 0,
+      "elapsedMs": 1471,
+      "stdout": "PASS Canonical nodes are reused and all node IDs are unique\nPASS Components outside JLPT have stable identities and standalone evidence where available\nPASS Direct and recursive decomposition follow actual glyph hierarchy\nPASS Contextual subtree differs from independent component glyph\nPASS 林 retains two 木 instances and 森 retains three\nPASS Split component uses real non-contiguous stroke IDs\nPASS Partial and unresolved-part shapes remain contextual fragments\nPASS Physical variant and original semantic label remain separate\nPASS Reverse lookup deduplicates kanji while retaining occurrences\nPASS Direct and indirect containing queries differ\nPASS Reverse level filter uses source JLPT levels\nPASS Partial entries are excluded unless requested\nPASS Related-by-shape is computed from reverse index and differs from same radical\nPASS Dictionary radical and radical-variant edges have their own evidence\nPASS Local graph and DNA traversal are bounded\nPASS Unknown node and a contextual-only component have explicit states\nPASS Dangling references, self edges and cycles are rejected\nPASS No imported phon metadata is promoted into linguistic edges\n",
+      "stderr": ""
+    },
+    {
+      "suite": "graph-hardening.cjs",
+      "group": "api",
+      "status": "PASS",
+      "exitCode": 0,
+      "elapsedMs": 560,
+      "stdout": "PASS: occurrenceTree reports node/depth truncation including omitted descendant branches.\n",
+      "stderr": ""
+    },
+    {
+      "suite": "bundle-codec.cjs",
+      "group": "api",
+      "status": "PASS",
+      "exitCode": 0,
+      "elapsedMs": 1303,
+      "stdout": "PASS: JS decoded runtime is deeply equal to every canonical field, including graph/evidence; safe property decoding.\n",
+      "stderr": ""
+    },
+    {
+      "suite": "explorer.cjs",
+      "group": "api",
+      "status": "PASS",
+      "exitCode": 0,
+      "elapsedMs": 981,
+      "stdout": "PASS AND uses actual source evidence for 日+寺, 言+吾 and 日+月\nPASS OR returns union and differs from AND\nPASS Two and three 木 count disjoint occurrences including physical variants\nPASS Direct versus recursive queries follow the context tree\nPASS Partial fragments are opt-in and do not become complete characters\nPASS Outside-JLPT components and exact Unicode identity remain available\nPASS Position is source-backed rather than guessed\nPASS Nested and independent branches have explicit semantics\nPASS Library distinguishes all six node types and stroke/search metadata\nPASS Radical dictionary results are separate from actual shape membership\nPASS Dynamic families have source positions, remainder strokes and live progress\nPASS Existing level/stroke/status/frequency filters combine without mutating records\nPASS Empty, invalid, and impossible searches are explicit\nPASS Overlapping shapes use maximum disjoint counts and an independent witness across criteria\n",
+      "stderr": ""
+    },
+    {
+      "suite": "recognition.cjs",
+      "group": "api",
+      "status": "PASS",
+      "exitCode": 0,
+      "elapsedMs": 164,
+      "stdout": "PASS Template checks rank the matching synthetic fixture first\nPASS Translation and scale are normalized\nPASS Stroke permutation is handled by assignment, without sequence assumptions\nPASS Missing and extra strokes produce ranked alternatives, not an assertion\nPASS Components have a separate eligible template pool\nPASS Empty and degenerate input do not select a candidate\nPASS Incomplete, nonfinite and excessive input is rejected\nPASS Assignment minimizes cost and similarity remains a distance\n",
+      "stderr": ""
+    },
+    {
+      "suite": "similarity.cjs",
+      "group": "api",
+      "status": "PASS",
+      "exitCode": 0,
+      "elapsedMs": 809,
+      "stdout": "PASS Source-based similarity is bounded and never suggests itself\nPASS Unknown node and requested bounds are explicit\nPASS Exact ties break by stable node ID rather than source order\nPASS Curated groups, shared components and same readings remain separate types\nPASS Cross-level and outside-JLPT comparison references resolve unchanged\nPASS Stroke focus only comes from authored source IDs, not a whole-glyph distance\n",
+      "stderr": ""
+    },
+    {
+      "suite": "personal-learning.cjs",
+      "group": "api",
+      "status": "PASS",
+      "exitCode": 0,
+      "elapsedMs": 144,
+      "stdout": "PASS Personal mnemonic is separate and preserves existing unknown record fields\nPASS Explicit clear keeps an import-safe empty value and restore history\nPASS Old records need no new fields and wrong reserved types are rejected\nPASS Learner confusion is recorded only by an explicit call, with its own kind\nPASS Confusion import merge is idempotent for export round trips\nPASS Malformed pairs are rejected without rewriting existing learner records\nPASS Outside-dataset characters remain exportable learner reports\nPASS Capacity checks cannot create an envelope that fails on the next load\n",
+      "stderr": ""
+    },
+    {
+      "suite": "lexical.cjs",
+      "group": "api",
+      "status": "PASS",
+      "exitCode": 0,
+      "elapsedMs": 576,
+      "stdout": "PASS Vocabulary indexes initialize lazily\nPASS One school entry links 学 and 校 without duplicated lexical records\nPASS Search accepts spelling kana accented and unaccented Vietnamese\nPASS Restrictions keep 今日 きょう separate from こんにち sense 2\nPASS Homographs use entry/form IDs and source-versioned senses\nPASS Missing Vietnamese does not become an English primary gloss\nPASS Reading Map 生 preserves dictionary readings and compound changes\nPASS Jukujikun remains unresolved at whole-word scope\nPASS Pagination has deterministic non-overlapping pages\nPASS Sentence links point to exact form and selected sense\nPASS Phase 8 references have stable IDs without progress/SRS changes\nPASS Unknown IDs and impossible queries are explicit\n",
+      "stderr": ""
+    },
+    {
+      "suite": "practice.cjs",
+      "group": "api",
+      "status": "PASS",
+      "exitCode": 0,
+      "elapsedMs": 21755,
+      "stdout": "PASS Catalog is lazy and has unique stable identities/content signatures\nPASS Meanings match curated coverage; missing data in a fixture remains excluded despite nodeNotes\nPASS Meaning answers are common Vietnamese; unknown synonyms use self-assessment\nPASS Han Viet reverse accepts every canonical alias and all homophones\nPASS Han Viet tone differences never collapse into the same accepted answer\nPASS Whole-word kana keeps all selected legal homograph readings and accepts katakana\nPASS Unselected homograph readings are not automatically marked wrong\nPASS All eligible per-character reading cards have manual source mapping and exact location\nPASS Unresolved jukujikun and candidate-only mappings never become character-reading cards\nPASS Word meaning cards retain exact legal form/sense identity and only that sense Vietnamese\nPASS Restricted spelling/reading/sense fixtures cannot generate illegal lexical cards\nPASS Invalid source readings, duplicate positions and failed reconstruction reject manual mapping\nPASS Cloze preserves exact codepoint spans, original surface/okurigana and sense evidence\nPASS Emoji span fixture uses Unicode codepoints; bad span/sense cannot enter cloze pool\nPASS Meaning MC only uses 12 explicit reviewed concept sets, not arbitrary different strings\nPASS Kana MC only uses 6 full-pin inventory audits with unique non-answer distractors\nPASS All Builder partitions have exact nonoverlapping complete source strokes and physical positions\nPASS Repeated components retain separate occurrence tokens and multiplicity\nPASS All 299 unclassified structures excluded; partial/variant/context fragments fail partition\nPASS Confusion exercise focus uses actual source stroke IDs and curated groups\nPASS Writing cards reference exact glyph/source order and keep independent types\nPASS Filters apply levels/types/source family intersections without global fallback\nPASS Content change keeps stable target ID but changes content version\nPASS Knowledge and all source evidence are unchanged by catalog/search/choices/audit\n",
+      "stderr": ""
+    },
+    {
+      "suite": "practice-srs.cjs",
+      "group": "api",
+      "status": "PASS",
+      "exitCode": 0,
+      "elapsedMs": 8152,
+      "stdout": "PASS Pinned browser distribution/license match exact SHA-256 manifest\nPASS Official FSRS-6 interval history vector at pinned tag\nPASS Official short-term and long-term memory state vectors\nPASS Official first review stability/difficulty/state vector for all four ratings\nPASS Opening/revealing/typing a new card never creates a review event or fake schedule\nPASS Rating before reveal and invalid rating are rejected atomically\nPASS Actual injected clock and rating drive all four FSRS schedules\nPASS Fake-clock repeated sequence is deterministic across independent stores\nPASS Learning graduates, review lapse enters relearning, Easy enters review\nPASS Due cards precede new cards and overdue statistics retain out-of-scope cards\nPASS Default daily budget is 10 cards, not 10 distinct Kanji\nPASS Changing limit during session cannot exceed the new limit\nPASS UTC/day boundaries and explicit IANA timezone produce deterministic daily budgets\nPASS DST day boundaries use calendar timezone, not 24-hour offsets\nPASS Clock rollback is blocked before mutating reviews; future overdue dates remain visible\nPASS Stable event token rejects double-click/reload duplicate review\nPASS Pause and reload preserve current draft/queue and prohibit hidden rating\nPASS Skip does not review; undo restores exact snapshot and retains original/undo events\nPASS Undo existing review restores previous scheduling bytes and daily count\nPASS Backup merge is idempotent and old backup without SRS retains current history\nPASS Backup without reviews restores incoming settings and active draft in a fresh namespace\nPASS Duplicate review IDs with conflicting payload and divergent per-card histories reject atomically\nPASS Malformed schedules/events/draft/unknown version do not mutate stored state\nPASS Storage quota failure and explicit 3 MiB limit leave history and draft recoverable\nPASS Content-version mismatch retires old card and never reuses prior schedule\nPASS Recall/MC/self/writing analytics stay separate; no mastered status is generated\nPASS Packed and plain personal namespaces preserve every event, draft and unknown metadata\nPASS Malformed packed references and unsupported wrapper metadata reject without partial decoding\nPASS Browser encoder agrees with Python codec and preserves JSON tuple-like arrays/prototype keys\nPASS Unknown prototype-like exercise type remains inert in derived analytics\n",
+      "stderr": ""
+    },
+    {
+      "suite": "phase9-hardening.cjs",
+      "group": "api",
+      "status": "PASS",
+      "exitCode": 0,
+      "elapsedMs": 2189,
+      "stdout": "PASS SHA-256 agrees with Node for empty, Unicode, boundary and long inputs; canonical keys are stable\nPASS Assisted review undo rerate retains helped and duration, cannot become independent recall\nPASS Undo writing/Builder without raw answers requests redo with assistance instead of inventing evidence\nPASS Learning/Again becomes available again inside finished live session without duplicate pending entry\nPASS Archive requires read-back validation and explicit confirmation; state change invalidates prepared archive\nPASS Checkpoint retains card schedules, daily introduction budget, metadata and lossless packed roundtrip\nPASS Archive generations restore newest first, append tail reviews and reject missing/conflicting files\nPASS Archive write quota failure is atomic and old bytes remain recoverable\nPASS Checkpoint corruption, unsupported version and card content changes do not migrate schedules\nPASS Daily budget remains exact after compaction and timezone changes\n",
+      "stderr": ""
+    },
+    {
+      "suite": "phase9-learner.cjs",
+      "group": "api",
+      "status": "PASS",
+      "exitCode": 0,
+      "elapsedMs": 4012,
+      "stdout": "PASS Cold start is deterministic, explainable, does not mutate state or fabricate history\nPASS JLPT target and missing meaning gates only recommend eligible source cards\nPASS No ready scope or zero card/Kanji limits gives no fabricated fallback\nPASS Due precedence includes out-of-target due and preserves FSRS dates\nPASS Daily card and distinct Kanji budgets use effective events and timezone calendar\nPASS Explicit mastered remains separate from observed skills and never creates a schedule\nPASS Assisted, MC, recall, Builder, self and writing evidence stay distinct; no combined accuracy\nPASS Retired content contributes no current skill recall or schedule readiness\nPASS Personal confusions have explicit reasons; algorithmic similarity is not a personal report\nPASS Unknown skills remain unassessed, weak results separate from no data\nPASS Knowledge Map bounded at 32, overlay cannot mutate canonical nodes or edges\nPASS Invalid settings fail before replacing configuration and default metadata survives\nPASS Three successful independent days and long Review interval are required for stable skill\nPASS Planned session enforces Kanji limit even if pending plan is changed or daily rollover occurs\nPASS Map pagination exposes later nodes with stable bounded ordering\nPASS Manual known status does not bypass first-SRS-Kanji daily budget\n",
+      "stderr": ""
+    },
+    {
+      "suite": "completion-data.cjs",
+      "group": "api",
+      "status": "PASS",
+      "exitCode": 0,
+      "elapsedMs": 2578,
+      "stdout": "PASS All 1563 added Vietnamese meanings have exact source evidence and explicit pending review\nPASS Prior translations, meanings, readings, graphs, physical occurrence evidence and recognition remain intact\nPASS Japanese spelling/readings/sense restrictions unchanged; earlier Vietnamese senses preserved\nPASS N5/N4 exact linked targets complete, original sentences preserved, new sentences remain original/pending\nPASS Phase 7.1 and later authored alignment remain explicit; no guessed jukujikun splits\nPASS Unchanged card content keeps exact key/signature; changed answer/evidence retires schedule instead of transferring\nPASS Adding meaning never retires unchanged tracing stroke-order or copy-Builder tasks\n",
+      "stderr": ""
+    },
+    {
+      "suite": "final-robustness.cjs",
+      "group": "api",
+      "status": "PASS",
+      "exitCode": 0,
+      "elapsedMs": 1168,
+      "stdout": "PASS Validation returns isolated copies and every changed known field is revalidated\nPASS Missing, wrong-order and damaged archive files cannot partially replace schedules or notes\nPASS Retired signatures and unknown metadata remain intact across archive codec and current backup merge\nPASS Import file guard is applied to both progress and archive UI before parsing\nPASS Rendering source has no raw metadata panels and provenance survives in canonical data\n",
+      "stderr": ""
+    },
+    {
+      "suite": "learner-experience.cjs",
+      "group": "api",
+      "status": "PASS",
+      "exitCode": 0,
+      "elapsedMs": 4089,
+      "stdout": "PASS Phase 10 canonical Kanji, graph, physical identities, learning/Bridge and sentences are unchanged\nPASS Every earlier lexical source form/sense and translation survives the append-only extension\nPASS Three source-pinned whole entries are appended for 授 without replacing the selected inventory\nPASS 動物園 and requested words have exact whole-word meanings and authored per-character mappings\nPASS Kana and Vietnamese word meaning never derive from concatenated Han Viet or candidate alignment\nPASS Overview gives at most five distinct entries, Vietnamese before untranslated and source-priority ranking\nPASS Click-to-filter vocabulary uses only exact authored dictionary reading links, preserving Kun okurigana\nPASS Missing Vietnamese and unknown character data stay explicit, no English fallback or invented bridge\nPASS All Phase 10 practice keys stay identical; added meanings/mappings create new eligible tasks without fake review\nPASS Scheduler, progress codec, archives and recognition remain byte-identical to Phase 10\nPASS Phase 10.1 review ledger pins every translation/mapping input and exact dictionary sense\n",
+      "stderr": ""
+    },
+    {
+      "suite": "phase10-2-ux.cjs",
+      "group": "api",
+      "status": "PASS",
+      "exitCode": 0,
+      "elapsedMs": 6069,
+      "stdout": "PASS Curated 3-variant mnemonics validate cleanly via mnemonic_data.py\nPASS Every curated mnemonic has 3 substantively distinct Vietnamese variants and historicalEtymology=false\nPASS Offline HTML embeds mnemonicVariantsDataset and ux-redesign styles\nPASS Phase 10.2 UX redesign does not mutate protected Phase 7 data or engines\n",
+      "stderr": ""
+    }
+  ],
+  "summary": {
+    "pass": 17,
+    "fail": 0
+  }
+}
