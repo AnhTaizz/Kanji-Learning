@@ -1,6 +1,6 @@
 # Phase 10.2 — Cải tổ UX lấy người học làm trung tâm & Mẹo nhớ 3 phương án
 
-Baseline: Phase 10.1 PR [#12](https://github.com/AnhTaizz/Kanji-Learning/pull/12), commit `3d4f0adba0a2583ef2b25bf1442315e87e099412`. Nhánh `feat/phase-10.2-learner-ux-redesign`, stacked vào `feat/phase-10.1-learner-experience`. PR bàn giao: PR_PENDING. Không merge, không sửa `main`, không deploy.
+Baseline: Phase 10.1 PR [#12](https://github.com/AnhTaizz/Kanji-Learning/pull/12), commit `3d4f0adba0a2583ef2b25bf1442315e87e099412`. Nhánh `feat/phase-10.2-learner-ux-redesign`, stacked vào `feat/phase-10.1-learner-experience`. PR bàn giao: [#13](https://github.com/AnhTaizz/Kanji-Learning/pull/13). Không merge, không sửa `main`, không deploy.
 
 ## 1. Nghiên cứu UX đối chiếu
 
