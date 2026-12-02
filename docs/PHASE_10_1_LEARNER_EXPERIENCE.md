@@ -1,6 +1,6 @@
 # Phase 10.1 — Trải nghiệm học Kanji
 
-Baseline PR [#11](https://github.com/AnhTaizz/Kanji-Learning/pull/11), head `18cc81f9dc5782a348450774994221362f53ada7`; nhánh `feat/phase-10.1-learner-experience`. PR bàn giao: PR_PENDING. Stacked vào `feat/phase-10-final-polish`; không merge, sửa main hoặc deploy.
+Baseline PR [#11](https://github.com/AnhTaizz/Kanji-Learning/pull/11), head `18cc81f9dc5782a348450774994221362f53ada7`; nhánh `feat/phase-10.1-learner-experience`. PR bàn giao: [#12](https://github.com/AnhTaizz/Kanji-Learning/pull/12). Stacked vào `feat/phase-10-final-polish`; không merge, sửa main hoặc deploy.
 
 ## Học chữ và học từ
 
