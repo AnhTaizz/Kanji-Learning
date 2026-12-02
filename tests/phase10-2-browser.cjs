@@ -104,7 +104,7 @@ async function measurePage(browser, targetUrl, label) {
   await test('Compact Study Header shows On/Kun inline, >=3 visible words at 1366x768, highlights target Kanji and cycles 3 mnemonics with persistence', async () => {
     await page.click('.tile[data-char="前"]');
     await page.waitForTimeout(80);
-    const hits = await page.locator('#kanjiOverviewWords mark.kanji-hit').count();
+    const hits = await page.locator('#kanjiOverviewWords .kanji-hit').count();
     assert.ok(hits >= 1, 'Expected highlighted occurrences of 前');
     const overviewCount = await page.locator('#kanjiOverviewWords .lexical-word').count();
     assert.ok(overviewCount >= 3, 'Expected at least 3 words for 前');
@@ -120,31 +120,21 @@ async function measurePage(browser, targetUrl, label) {
     assert.equal(await page.locator('.mnemonic-compact blockquote').textContent(), secondText, 'Selected mnemonic persists after reload');
   });
 
-  await test('Word Detail Drawer opens 動物園 without leaving workspace, shows Hán Việt & clickable parts, and keeps 今日/大人 whole-word kana', async () => {
+  await test('Full Word workspace shows 動物園, direct Kanji navigation, Back and whole-word 今日 kana', async () => {
     await page.click('.tile[data-char="語"]');
-    await page.locator('#kanjiOverviewWords .lexical-word').first().click();
-    assert.equal(await page.locator('#wordDetailDrawer').isVisible(), true);
-    assert.equal(await page.evaluate(() => KanjiWorkspace.mode), 'library', 'Word drawer keeps current workspace');
-    await page.click('#wordDrawerClose');
-    assert.equal(await page.locator('#wordDetailDrawer').isVisible(), false);
-
-    // Inspect 動物園 in Word Drawer
-    const zooId = await page.evaluate(() => KanjiLexiconUI.engine.search({ query: '動物園' }).rows.find(r => r.form.spelling === '動物園')?.form.id);
-    assert.ok(zooId, '動物園 exists in lexical snapshot');
-    await page.evaluate(id => KanjiLexiconUI.openDrawer(id), zooId);
-    const drawerText = await page.locator('#wordDetailDrawer').innerText();
-    assert.ok(drawerText.includes('どうぶつえん') && drawerText.includes('Động vật viên') && drawerText.includes('Vườn thú'));
-    assert.equal(await page.locator('#wordDetailDrawer .word-part').count(), 3);
-    await page.locator('#wordDetailDrawer .word-part').first().click();
-    assert.ok((await page.locator('#drawerWordPartWords').innerText()).includes('Động'));
-    await page.screenshot({ path: path.join(evidence, '1366-word-drawer-zoo.png') });
-    await page.click('#wordDrawerClose');
-
-    // Verify 今日 / 大人 keep whole-word kana (no guessed per-char kana highlight)
-    const kyoId = await page.evaluate(() => KanjiLexiconUI.engine.search({ query: '今日' }).rows.find(r => r.form.spelling === '今日')?.form.id);
-    await page.evaluate(id => KanjiLexiconUI.openDrawer(id), kyoId);
-    assert.equal(await page.locator('#wordDetailDrawer .part-kana').count(), 0, '今日 must not split kana per character');
-    await page.click('#wordDrawerClose');
+    await page.locator('#kanjiOverviewWords .word-open').first().click();
+    assert.equal(await page.locator('#wordLearningPanel').isVisible(),true);
+    assert.equal(await page.evaluate(()=>KanjiWorkspace.mode),'word');
+    await page.click('#wordLearningBack');assert.equal(await page.evaluate(()=>KanjiWorkspace.mode),'library');
+    const zooId=await page.evaluate(()=>KanjiLexiconUI.engine.search({query:'動物園'}).rows.find(r=>r.form.spelling==='動物園')?.form.id);assert.ok(zooId);
+    await page.evaluate(id=>KanjiLexiconUI.openWord(id),zooId);
+    const text=await page.locator('#wordLearningContent').innerText();for(const token of ['どうぶつえん','Động vật viên','Vườn thú'])assert(text.includes(token));
+    assert.equal(await page.locator('#wordLearningContent .word-part').count(),3);
+    await page.locator('#wordLearningContent .word-part').first().click();assert.equal(await page.evaluate(()=>selected.character),'動');
+    await page.click('#workspaceReturn');assert.equal(await page.evaluate(()=>KanjiLexiconUI.state.wordId),zooId);
+    await page.screenshot({path:path.join(evidence,'1366-word-workspace-zoo.png')});await page.click('#wordLearningBack');
+    const kyoId=await page.evaluate(()=>KanjiLexiconUI.engine.search({query:'今日'}).rows.find(r=>r.form.spelling==='今日'&&r.form.reading==='きょう')?.form.id);
+    await page.evaluate(id=>KanjiLexiconUI.openWord(id),kyoId);assert.equal(await page.locator('#wordLearningContent .part-kana').count(),0,'今日 must not split kana per character');await page.click('#wordLearningBack');
   });
 
   await test('Radical & Component Glyph Grid Picker supports stroke grouping, multi-select dimming, recent history and Kanji result grid', async () => {

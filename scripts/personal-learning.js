@@ -1,5 +1,6 @@
 'use strict';
 function validatePersonalFields(value){
+ if('selectedMnemonicId' in value&&(typeof value.selectedMnemonicId!=='string'||value.selectedMnemonicId.length>200))throw Error('Lựa chọn mẹo nhớ không hợp lệ.');
  if('personalMnemonicVi' in value&&(typeof value.personalMnemonicVi!=='string'||value.personalMnemonicVi.length>4000))throw Error('Mẹo cá nhân không hợp lệ.');
  if('mnemonicHistoryVi' in value&&(!Array.isArray(value.mnemonicHistoryVi)||value.mnemonicHistoryVi.length>20||value.mnemonicHistoryVi.some(v=>typeof v!=='string'||v.length>4000)))throw Error('Lịch sử mẹo cá nhân không hợp lệ.');
 }

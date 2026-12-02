@@ -4,6 +4,7 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT/'scripts'))
 from learning_data import validate_learning,learning_coverage,apply_learning
 from source_snapshot import load_snapshot
+from hanviet_preservation import project_node,project_nodes
 b=json.loads((ROOT/'data/kanji.json').read_text(encoding='utf8'));validate_learning(b)
 assert learning_coverage(b)==json.loads((ROOT/'data/learning-coverage.json').read_text(encoding='utf8'))
 d=b['learning'];n5={r['id'] for r in b['records'] if r['jlptLevel']=='N5'}
@@ -29,8 +30,9 @@ reject(lambda d:d['mnemonics'][0].update(historicalEtymology=True))
 reject(lambda d:d['mnemonics'][0]['componentIds'].append('invented-component'))
 reject(lambda d:d['bridge'][0].update(sourceId='missing-source'))
 baseline=json.loads(subprocess.check_output(['git','show','c166787f2d74314937f7a14090ae0313a50a97d9:data/kanji.json'],cwd=ROOT))
-for field in ['graph','componentNodes','radicals','classificationGroups','referenceRadicals']:assert b[field]==baseline[field],field
+for field in ['graph','componentNodes','radicals','classificationGroups','referenceRadicals']:assert (project_nodes(b[field],baseline[field]) if field in ['componentNodes','radicals'] else b[field])==baseline[field],field
 for old,new in zip(baseline['records'],b['records']):
+ new=project_node(new,old)
  for key,value in old.items():
   if key not in ['mnemonicVi','sources','shortMeaningVi','meaningVi','meaningNotes','validationStatus','topics','classificationEvidence']:assert new[key]==value,(old['character'],key)
   if key in ['shortMeaningVi','meaningVi','meaningNotes','validationStatus'] and new[key]!=value:assert new['meaningNotes']['previousTranslation'][key]==value

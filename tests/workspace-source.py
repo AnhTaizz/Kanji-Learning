@@ -8,8 +8,12 @@ BASE='bf23c7b495502e36de67fa82d69b6372114cec39'
 def baseline(name):return subprocess.check_output(['git','show',BASE+':'+name],cwd=ROOT).decode('utf8').replace('\r\n','\n')
 for name in ['data/recognition-templates.json','data/bridge-curated.json']:
     assert json.loads(baseline(name))==json.loads((ROOT/name).read_text(encoding='utf8')),name+' changed'
-for name in ['graph-engine.js','explorer-engine.js','recognition-engine.js','recognition-source.js','learning-engine.js','classification.js','personal-learning.js','recognition_data.py']:
+for name in ['graph-engine.js','explorer-engine.js','recognition-engine.js','recognition-source.js','learning-engine.js','classification.js','recognition_data.py']:
     assert baseline('scripts/'+name)==(ROOT/'scripts'/name).read_text(encoding='utf8'),name+' changed'
+personal=(ROOT/'scripts/personal-learning.js').read_text(encoding='utf8')
+addition=" if('selectedMnemonicId' in value&&(typeof value.selectedMnemonicId!=='string'||value.selectedMnemonicId.length>200))throw Error('Lựa chọn mẹo nhớ không hợp lệ.');\n"
+assert personal.count(addition)==1
+assert personal.replace(addition,'')==baseline('scripts/personal-learning.js'),'Unexpected progress extension change'
 shell=(ROOT/'scripts/app-shell.html').read_text(encoding='utf8')
 assert 'kanjiDataset' not in shell and '{{KNOWLEDGE}}' in shell
 assert '{{STYLES}}' in shell and '{{RUNTIME}}' in shell

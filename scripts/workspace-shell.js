@@ -1,7 +1,7 @@
 'use strict';
 // Coordinates existing engines. Knowledge, progress, tab state and layout use separate stores.
 window.KanjiWorkspace = (() => {
-  const modes = ['library', 'graph', 'explorer', 'handwriting', 'compare', 'focus', 'practice', 'reading'];
+  const modes = ['library', 'graph', 'explorer', 'handwriting', 'compare', 'focus', 'practice', 'reading', 'word'];
   const layoutKey = 'kanji-workspace-layout-v1';
   const defaults = { collapsed: true, listWidth: 42, graphWidth: 74, expanded: false };
   const modeCollapsed = new Map();
@@ -9,8 +9,9 @@ window.KanjiWorkspace = (() => {
   let detailTab = 'overview', focusHidden = false, mobileDetail = false, composing = false;
   let filterOpen = false, filterSnapshot = null, filterReturnFocus = null;
   let graphDrawerOpen = false, graphSplit = false, graphNeedsSync = true;
+  let restoringHistory = false;
   const views = new Map(), trail = [], metrics = { switches: [] };
-  const scrollIds = ['charList', 'detailScroll', 'librarySidebar', 'explorerPanel', 'componentLibrary', 'explorerResults', 'comparisonDialog', 'handwritingDialog', 'graphBody', 'graphDna', 'readingPanel', 'readingContent', 'lexicalInspector', 'practicePanel'];
+  const scrollIds = ['charList', 'detailScroll', 'librarySidebar', 'explorerPanel', 'componentLibrary', 'explorerResults', 'comparisonDialog', 'handwritingDialog', 'graphBody', 'graphDna', 'readingPanel', 'readingContent', 'lexicalInspector', 'practicePanel', 'wordLearningContent'];
   const validTab = value => ['overview', 'structure', 'related', 'mnemonic', 'bridge', 'notes'].includes(value);
 
   const storedLayout = getStore(layoutKey);
@@ -165,7 +166,7 @@ window.KanjiWorkspace = (() => {
     window.KanjiLexiconUI?.closeDrawer?.({ restoreFocus: false });
     filterOpen = false;
     previous = mode;
-    if (!back) trail.push(mode);
+    if (!back) checkpoint();
     mode = next;
     switching = true;
     try {
@@ -180,6 +181,7 @@ window.KanjiWorkspace = (() => {
       $('handwritingDialog').hidden = mode !== 'handwriting';
       $('practicePanel').hidden = mode !== 'practice';
       $('readingPanel').hidden = mode !== 'reading';
+      $('wordLearningPanel').hidden = mode !== 'word';
       for (const b of document.querySelectorAll('[data-workspace]')) b.setAttribute('aria-pressed', String(b.dataset.workspace === mode));
       $('graphToggle').setAttribute('aria-pressed', String(mode === 'graph'));
       $('explorerToggle').setAttribute('aria-pressed', String(mode === 'explorer'));
@@ -209,7 +211,7 @@ window.KanjiWorkspace = (() => {
         if (mode === 'explorer') KanjiExplorerUI.open();
         if (mode === 'compare') KanjiLearningUI.resume();
         if (mode === 'handwriting') KanjiHandwritingUI.open($('handwritingMode').value, { preserveResult: true });
-        if (mode === 'reading') window.KanjiLexiconUI?.resume();
+        if (mode === 'reading' || mode === 'word') window.KanjiLexiconUI?.resume();
         if (mode === 'practice') window.KanjiPracticeUI?.resume();
       } else if (mode === 'graph') {
         graphNeedsSync = false;
@@ -225,7 +227,41 @@ window.KanjiWorkspace = (() => {
     } finally { switching = false; }
   }
 
-  function back() { const target = trail.pop() || 'library'; go(target, { back: true }); }
+  function checkpoint() {
+    if (restoringHistory || switching) return;
+    trail.push({mode, selectedId:selected?.id, libraryId, detailTab, focusHidden, focus:document.activeElement,
+      filters:snapshotFilters(), groupQuery:$('groupSearch').value, showAll:$('showAllCategories').checked,
+      graph:window.KanjiGraphUI?.snapshot(), lexical:window.KanjiLexiconUI?.snapshot(),
+      scroll:Object.fromEntries(scrollIds.map(id=>[id,$(id)?.scrollTop||0])), mobileDetail, graphDrawerOpen, graphSplit});
+    if(trail.length>100)trail.shift();
+  }
+  function back() {
+    const target=trail.pop();
+    if(!target){go('library',{back:true});return;}
+    restoringHistory=true;
+    try {
+      libraryId=target.libraryId; detailTab=target.detailTab; focusHidden=target.focusHidden;
+      restoreFilters(target.filters); $('groupSearch').value=target.groupQuery; $('showAllCategories').checked=target.showAll;renderClassification();
+      go(target.mode,{back:true,fromEngine:true,focus:false});
+      selected=allKanji.find(k=>k.id===target.selectedId)||null;
+      libraryId=target.libraryId; graphDrawerOpen=target.graphDrawerOpen;graphSplit=target.graphSplit;
+      mobileDetail=target.mobileDetail;document.querySelector('.app').classList.toggle('mobile-detail',mobileDetail);
+      if(target.mode==='graph')KanjiGraphUI.restore(target.graph);
+      else {renderList();renderDetail();}
+      window.KanjiLexiconUI?.restore(target.lexical);
+      detail();applyLayout();
+      for(const [id,top] of Object.entries(target.scroll))if($(id))$(id).scrollTop=top;
+      const fallback={library:'charList',focus:'focusReveal',graph:'graphHome',word:'wordLearningContent',reading:'readingSentenceSelect',practice:'practiceDue'}[target.mode];
+      if(target.focus?.isConnected&&target.focus.getClientRects().length)target.focus.focus({preventScroll:true});
+      else $(fallback)?.focus({preventScroll:true});
+    } finally {restoringHistory=false;}
+  }
+  function openKanji(id) {
+    const k=allKanji.find(k=>k.id===id||k.character===id);if(!k)return;
+    checkpoint();restoringHistory=true;
+    try {graphNeedsSync=true;libraryId=k.id;go('library',{back:true,focus:false});selectChar(k.character);tab('overview');}
+    finally {restoringHistory=false;}
+  }
   function showList() { mobileDetail = false; document.querySelector('.app').classList.remove('mobile-detail'); window.KanjiLexiconUI?.closeDrawer?.({ restoreFocus: false }); $('charList').focus({ preventScroll: true }); }
   function selectedChanged() {
     if (mode === 'library' || mode === 'focus') {
@@ -373,7 +409,7 @@ window.KanjiWorkspace = (() => {
   detail();
 
   return {
-    go, back, tab, detail, selectedChanged, showList, openFilterDrawer, closeFilterDrawer, setGraphDrawer, metrics,
+    go, back, checkpoint, openKanji, tab, detail, selectedChanged, showList, openFilterDrawer, closeFilterDrawer, setGraphDrawer, metrics,
     get mode() { return mode; },
     get previous() { return previous; },
     get filterOpen() { return filterOpen; },

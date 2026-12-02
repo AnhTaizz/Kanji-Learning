@@ -24,8 +24,10 @@ window.KanjiLearningUI=(()=>{
   const entry = variantData[id];
   if (!entry?.variants?.length) return null;
   const n = display(id);
-  const saved = n?.jlptLevel ? record(n.character).selectedMnemonicIndex : 0;
-  const idx = Number.isInteger(saved) && saved >= 0 && saved < entry.variants.length ? saved : 0;
+  const personal = n?.jlptLevel ? record(n.character) : {};
+  const stable = entry.variants.findIndex(v => v.id === personal.selectedMnemonicId);
+  const saved = personal.selectedMnemonicIndex;
+  const idx = stable >= 0 ? stable : Number.isInteger(saved) && saved >= 0 && saved < entry.variants.length ? saved : 0;
   return { entry, idx, current: entry.variants[idx], total: entry.variants.length };
  }
  function selectMnemonicVariant(id, nextIdx) {
@@ -33,7 +35,7 @@ window.KanjiLearningUI=(()=>{
   const n = display(id);
   if (!entry?.variants?.length || !n?.jlptLevel) return;
   const idx = ((nextIdx % entry.variants.length) + entry.variants.length) % entry.variants.length;
-  progress[n.character] = { ...record(n.character), selectedMnemonicIndex: idx };
+  progress[n.character] = { ...record(n.character), selectedMnemonicIndex: idx, selectedMnemonicId: entry.variants[idx].id };
   saveProgress();
   renderDetail();
   render();
@@ -57,7 +59,7 @@ window.KanjiLearningUI=(()=>{
   return m?`<blockquote>${esc(m.textVi)}</blockquote><p class="hint">Liên tưởng gợi nhớ (không phải từ nguyên lịch sử).</p>`:'<p class="hint">Chưa có mẹo gợi ý; bạn có thể tự viết mẹo cá nhân bên dưới.</p>';
  }
  function personalHtml(id){const n=display(id);if(!n?.jlptLevel)return '<p class="hint">Thành phần ngoài canonical chưa có ô tiến độ/mẹo cá nhân riêng.</p>';const r=record(n.character);return `<label>Mẹo cá nhân — tách riêng bản dự án<textarea class="note-box mnemonic-personal-main" data-personal-mnemonic="${esc(n.character)}" maxlength="4000" aria-label="Mẹo nhớ cá nhân">${esc(r.personalMnemonicVi||'')}</textarea></label><div class="learning-chips"><button class="btn" data-mnemonic-clear="${esc(n.character)}">Xóa mẹo cá nhân</button><button class="btn" data-mnemonic-restore="${esc(n.character)}"${r.mnemonicHistoryVi?.length?'':' disabled'}>Khôi phục bản trước</button></div>`}
- function mnemonicDetailHtml(id){return `<div class="learning-mnemonic">${projectMnemonicHtml(id)}${personalHtml(id)}</div>`}
+ function mnemonicDetailHtml(id){return `<div class="learning-mnemonic">${projectMnemonicHtml(id)}<details class="personal-mnemonic-editor"><summary>Viết hoặc sửa mẹo cá nhân</summary>${personalHtml(id)}</details></div>`}
  function bridgeHtml(id){
   const rows=engine.bridges(id);return `<p class="learning-bridge-warning">Âm Hán Việt không phải cách đọc tiếng Nhật. Kana và nghĩa dưới đây tra theo nguyên từ trong JMdict; liên tưởng Việt chỉ là hỗ trợ nhớ.</p>${rows.length?'<div class="bridge-grid">'+rows.map(b=>`<article class="bridge-card"><h3 lang="ja">${esc(b.text)} <small>${esc(b.reading)}</small></h3>${b.lexicalRef?`<button class="btn" data-open-lexical="${esc(b.lexicalRef.combinationId)}">Tra từ và ví dụ</button>`:''}<p><b>Nghĩa Nhật thường dùng:</b> ${esc(b.meaningVi)}</p><p>Hán Việt từng chữ: ${esc(b.hanVietLiteral)}. Liên tưởng Việt: ${esc(b.familiarVi.join('; '))}.</p><p><b>${{'bridge':'Liên hệ học tập','false-friend':'Bẫy liên tưởng đã biên soạn','literal-reading-trap':'Bẫy ghép âm từng chữ','semantic-range':'Khác phạm vi nghĩa','context-trap':'Cần xem ngữ cảnh','usage-difference':'Khác cách dùng'}[b.kind]}:</b> ${esc(b.noteVi)}</p></article>`).join('')+'</div>':'<p>Chưa có mục Bridge đã biên soạn cho chữ này. Không tự ghép cách đọc hoặc nghĩa từ âm Hán Việt.</p>'}`;
  }

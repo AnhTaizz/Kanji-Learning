@@ -16,7 +16,7 @@ window.KanjiGraphUI = (() => {
   let history = [], historyIndex = -1, mode = 'decomposition';
   let expanded = new Set(), collapsed = new Set(), view = { x: 0, y: 0, scale: 1 };
   let visible = [], currentGlyph = null, scene = null, cameraReady = false, cameraMode = 'free';
-  let vectorCollapsed = false;
+  let vectorCollapsed = false, dnaNeedsCenter = true;
   const metrics = { renders: [], navigations: [], expansions: [] };
 
   const name = node => node?.character || 'Nhóm nét';
@@ -82,10 +82,12 @@ window.KanjiGraphUI = (() => {
     applyView();
   }
 
-  function navigate(value, { remember = true, openInspector = false } = {}) {
+  function navigate(value, { remember = true, openInspector = false, workspaceHistory = true } = {}) {
     const started = performance.now(), resolved = engine?.resolve(value);
     if (!resolved) { toast('Không tìm thấy chữ hoặc thành phần.'); return; }
+    if (workspaceHistory && remember && center && center !== value && window.KanjiWorkspace?.mode === 'graph') window.KanjiWorkspace.checkpoint();
     center = value;
+    dnaNeedsCenter = true;
     expanded = new Set();
     collapsed = new Set();
     view = { x: 0, y: 0, scale: 1 };
@@ -110,6 +112,7 @@ window.KanjiGraphUI = (() => {
 
   function open(value = selected?.id, { fromShell = false } = {}) {
     if (!engine) { toast('Chưa đọc được dữ liệu đồ thị.'); return; }
+    if (!fromShell && active && value !== center && window.KanjiWorkspace?.mode === 'graph') window.KanjiWorkspace.checkpoint();
     if (!fromShell) window.KanjiWorkspace?.go('graph', { fromEngine: true });
     window.KanjiWorkspace?.setGraphDrawer?.(false);
     if (!active || fromShell) { librarySelection = selected; initial = value || null; history = []; historyIndex = -1; mode = 'decomposition'; }
@@ -117,7 +120,7 @@ window.KanjiGraphUI = (() => {
     $('graphPanel').classList.remove('hidden');
     $('workspace').classList.add('graph-open');
     $('graphToggle').setAttribute('aria-pressed', 'true');
-    if (value) navigate(value);
+    if (value) navigate(value, { workspaceHistory: false });
     else { center = null; render(); }
   }
 
@@ -424,7 +427,10 @@ window.KanjiGraphUI = (() => {
       button.className = 'btn dna-node-btn';
       button.dataset.dnaOccurrence = o.id;
       const posLabel = o.position && o.position !== 'unspecified' && positionVi[o.position] ? ` · ${positionVi[o.position]}` : '';
-      button.textContent = `${name(n)} · ${hv(n)}${posLabel}`;
+      for(const [cls,text] of [['dna-glyph',name(n)],['dna-hanviet',hv(n)],['dna-meaning',meaning(n)]]) {
+        const span=document.createElement('span');span.className=cls;span.textContent=text;button.appendChild(span);
+      }
+      if(posLabel){const small=document.createElement('small');small.textContent=posLabel.replace(/^ · /,'');button.appendChild(small);}
       nodeEvents(button, o.id, o);
       row.appendChild(button);
       li.appendChild(row);
@@ -439,6 +445,13 @@ window.KanjiGraphUI = (() => {
     const ul = document.createElement('ul');
     ul.appendChild(visit(tree, 0));
     $('graphDna').appendChild(ul);
+    if (dnaNeedsCenter) {
+      const panel = $('graphDna'), root = ul.querySelector('.dna-node-btn');
+      const bounds = panel.getBoundingClientRect(), node = root.getBoundingClientRect();
+      panel.scrollLeft += node.left + node.width / 2 - bounds.left - panel.clientWidth / 2;
+      panel.scrollTop = 0;
+      dnaNeedsCenter = false;
+    }
     return tree.truncated;
   }
 
@@ -531,7 +544,7 @@ window.KanjiGraphUI = (() => {
   $('graphForward').addEventListener('click', () => moveHistory(1));
   $('graphHome').addEventListener('click', () => { mode = 'decomposition'; if (initial) navigate(initial); });
   $('graphVectorToggle').addEventListener('click', () => { vectorCollapsed = !vectorCollapsed; render(); });
-  $('graphModes').addEventListener('click', e => { const b = e.target.closest('[data-graph-mode]'); if (b) { mode = b.dataset.graphMode; cameraReady = false; cameraMode = 'free'; render(); } });
+  $('graphModes').addEventListener('click', e => { const b = e.target.closest('[data-graph-mode]'); if (b) { mode = b.dataset.graphMode; dnaNeedsCenter = true; cameraReady = false; cameraMode = 'free'; render(); } });
   for (const id of ['graphDepth', 'graphRecursive', 'graphRelatedKind', 'graphUseLevels']) $(id).addEventListener('change', () => { cameraReady = false; cameraMode = 'free'; render(); });
   $('graphStandalone').addEventListener('click', () => { const n = context()?.node; if (n) navigate(n.physicalNodeId || n.id); });
   $('graphZoomIn').addEventListener('click', () => zoom(1.2));
@@ -604,6 +617,11 @@ window.KanjiGraphUI = (() => {
     get center() { return center; },
     get mode() { return mode; },
     open, close, resume, navigate, render, isComponent, renderComponentDetail, highlightOccurrences, metrics,
+    snapshot: () => ({center,initial,history:history.slice(),historyIndex,mode,expanded:[...expanded],collapsed:[...collapsed],view:{...view},cameraMode,vectorCollapsed,dnaScroll:{left:$('graphDna').scrollLeft,top:$('graphDna').scrollTop},controls:Object.fromEntries(['graphDepth','graphRelatedKind'].map(id=>[id,$(id).value])),recursive:$('graphRecursive').checked,useLevels:$('graphUseLevels').checked}),
+    restore(s) {if(!s)return;center=s.center;initial=s.initial;history=s.history.slice();historyIndex=s.historyIndex;mode=s.mode;expanded=new Set(s.expanded);collapsed=new Set(s.collapsed);vectorCollapsed=s.vectorCollapsed;
+      for(const [id,value] of Object.entries(s.controls))$(id).value=value;$('graphRecursive').checked=s.recursive;$('graphUseLevels').checked=s.useLevels;
+      active=true;cameraReady=false;dnaNeedsCenter=false;render();view={...s.view};cameraMode=s.cameraMode;cameraReady=true;applyView();
+      $('graphDna').scrollLeft=s.dnaScroll?.left||0;$('graphDna').scrollTop=s.dnaScroll?.top||0;},
     getHistory: () => ({ values: history.slice(), index: historyIndex }),
   };
 })();

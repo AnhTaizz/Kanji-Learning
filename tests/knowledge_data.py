@@ -4,6 +4,7 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT/'scripts'))
 from lexical_data import load_lexical_snapshot,normalize_entry,validate_lexicon,exact_anchor,editorial_words
 from knowledge_audit import coverage
+from hanviet_preservation import project_node,project_nodes
 b=json.loads((ROOT/'data/kanji.json').read_text(encoding='utf8'));lex=b['lexicon'];validate_lexicon(b);manifest,elements=load_lexical_snapshot(ROOT)
 source={e.findtext('ent_seq'):normalize_entry(e,manifest['upstreamArchiveSha256']) for e in elements}
 assert len({e['entryId'] for e in lex['entries']})==len(lex['entries'])
@@ -33,9 +34,10 @@ for _,c in combos.values():
 assert assignments>0
 print('PASS: exact-anchor candidates agree with dictionary readings; manual changes stay labelled; jukujikun unresolved')
 raw=subprocess.check_output(['git','show','d5e9b793270507d883994af08104b0ae446d3343:data/kanji.json'],cwd=ROOT);baseline=json.loads(raw)
-for key in ['graph','componentNodes','radicals','referenceRadicals','classificationGroups']:assert b[key]==baseline[key]
+for key in ['graph','componentNodes','radicals','referenceRadicals','classificationGroups']:assert (project_nodes(b[key],baseline[key]) if key in ['componentNodes','radicals'] else b[key])==baseline[key]
 allowed={'shortMeaningVi','meaningVi','meaningNotes','validationStatus','sources','topics','classificationEvidence','mnemonicVi'}
 for old,new in zip(baseline['records'],b['records']):
+ new=project_node(new,old)
  assert all(new[k]==v for k,v in old.items() if k not in allowed),(old['character'],'protected field changed')
  assert new['sources'][:len(old['sources'])]==old['sources']
  assert set(old['topics'])<=set(new['topics'])

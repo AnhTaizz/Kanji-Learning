@@ -98,7 +98,17 @@ def main():
             source=dictionary[r['character']]
             for field,kind in [('onyomi','ja_on'),('kunyomi','ja_kun'),('hanViet','vietnam')]:
                 values=list(dict.fromkeys(unicodedata.normalize('NFC',e.text) for e in source.findall('.//reading') if e.get('r_type')==kind))
-                if field=='hanViet':assert set(([r[field]] if r[field] else [])+r['hanVietAlternatives'])==set(values)
+                if field=='hanViet':
+                    patch=r.get('hanVietSelection')
+                    actual=set(([r[field]] if r[field] else [])+r['hanVietAlternatives'])
+                    if patch:
+                        curated=json.loads((ROOT/'data/hanviet-curated.json').read_text(encoding='utf8'))['records'][r['character']]
+                        assert {k:v for k,v in patch.items() if k not in ['previousPrimary','previousValidation','sourceId']}==curated
+                        assert actual==set(curated['sourceAlternatives'])|({curated['primary']} if curated['primary'] else set())
+                        assert any(e.get('sourceReadings')==values and e.get('version')==bundle['sources']['kanjidic2']['sha256Xml'] for e in curated['evidence'])
+                        assert r[field]==curated['primary']
+                        if r[field] and r[field] not in values:assert any(r[field] in e.get('checkedReadings',[]) and e.get('sourceId')=='han-nom-reference' for e in curated['evidence'])
+                    else:assert actual==set(values)
                 else:
                     originals={t['normalized']:t['original'] for t in r['readingTransformations'] if t['field']==field}
                     assert [originals.get(v,v) for v in r[field]]==values, (r['character'],field,'source mismatch')

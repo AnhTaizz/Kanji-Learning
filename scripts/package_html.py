@@ -32,12 +32,15 @@ def data_script(identifier, value):
 def main():
     bundle=json.loads((ROOT/'data/kanji.json').read_text(encoding='utf-8'))
     recognition=write_recognition(ROOT,bundle)
+    mnemonic_variants=load_mnemonic_variants(ROOT,bundle)
+    from enrichment_data import write_coverage
+    write_coverage(ROOT,bundle,mnemonic_variants)
     def source(name):return (ROOT/'scripts'/name).read_text(encoding='utf-8').rstrip()
     slots={
-        'STYLES':'\n'.join(source(name) for name in ['base.css','explorer.css','handwriting.css','comparison.css','workspace-shell.css','lexical.css','practice.css','learner.css','polish.css','ux-redesign.css']),
+        'STYLES':'\n'.join(source(name) for name in ['base.css','explorer.css','handwriting.css','comparison.css','workspace-shell.css','lexical.css','practice.css','learner.css','polish.css','ux-redesign.css','knowledge-visual.css']),
         'PRACTICE':source('practice-panel.html'),
         'PRACTICEDATA':data_script('practiceDataset',load_practice(ROOT,bundle)),
-        'MNEMONICVARIANTS':data_script('mnemonicVariantsDataset',load_mnemonic_variants(ROOT,bundle)),
+        'MNEMONICVARIANTS':data_script('mnemonicVariantsDataset',mnemonic_variants),
         'LEXICAL':source('lexical-panel.html'),
         'EXPLORER':source('explorer-panel.html'),
         'HANDWRITING':source('handwriting-panel.html'),

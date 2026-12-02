@@ -24,8 +24,7 @@ window.KanjiLexiconUI = (() => {
   };
 
   function highlightSpelling(spelling, targetChar) {
-    if (!targetChar) return esc(spelling);
-    return [...spelling].map(ch => ch === targetChar ? `<mark class="kanji-hit">${esc(ch)}</mark>` : esc(ch)).join('');
+    return [...spelling].map(ch => kanjiByChar.has(ch) ? `<button class="word-glyph-link${ch===targetChar?' kanji-hit':''}" data-reading-kanji="${esc(ch)}" aria-label="Học Kanji ${esc(ch)}">${esc(ch)}</button>` : esc(ch)).join('');
   }
 
   function highlightKana(formId, reading, targetKanjiId) {
@@ -60,7 +59,7 @@ window.KanjiLexiconUI = (() => {
     const rowHtml = r => {
       const wl = engine.wordLearning(r.form.id);
       const hvText = wl?.hanViet || '';
-      return `<button class="lexical-word compact-word-row" data-open-lexical="${esc(r.form.id)}"><div class="word-row-top"><strong lang="ja">${highlightSpelling(r.form.spelling, targetChar)}</strong><span class="kana" lang="ja">${highlightKana(r.form.id, r.form.reading, targetKanjiId)}</span>${hvText ? `<span class="lexical-hanviet">${esc(hvText)}</span>` : ''}</div><div class="word-row-bottom"><p>${esc(r.meaningVi.join('; ') || 'Chưa có nghĩa Việt')}</p></div></button>`;
+      return `<article class="lexical-word compact-word-row" data-lexical-form="${esc(r.form.id)}"><div class="word-row-top"><strong lang="ja">${highlightSpelling(r.form.spelling, targetChar)}</strong><span class="kana" lang="ja">${highlightKana(r.form.id, r.form.reading, targetKanjiId)}</span>${hvText ? `<span class="lexical-hanviet">${esc(hvText)}</span>` : ''}</div><div class="word-row-bottom"><button class="word-open" data-open-lexical="${esc(r.form.id)}" aria-label="Học từ ${esc(r.form.spelling)}">${esc(r.meaningVi.join('; ') || 'Chưa có nghĩa Việt')} <span aria-hidden="true">→</span></button></div></article>`;
     };
 
     if (!translated.length) {
@@ -156,7 +155,7 @@ window.KanjiLexiconUI = (() => {
   function wordBridgeHtml(id, targetSlotId = 'wordPartWords') {
     const model = engine.wordLearning(id);
     if (!model) return '';
-    return `<section class="word-bridge"><p class="word-hanviet"><b>Hán Việt:</b> ${esc(model.hanViet || 'Chưa đủ Hán Việt từng chữ')}</p><div class="word-parts">${model.parts.map(p => p.kanjiId
+    return `<section class="word-bridge"><p class="word-hanviet"><b>Hán Việt từng chữ:</b> ${esc(model.hanViet || 'Chưa đủ Hán Việt từng chữ')}</p>${model.actualVietnamese?`<p>Từ Hán Việt trong tiếng Việt: <b>${esc(model.actualVietnamese)}</b></p>`:''}<div class="word-parts">${model.parts.map(p => p.kanjiId
       ? `<button class="word-part" data-word-part="${esc(p.kanjiId)}" data-part-slot="${esc(targetSlotId)}"><strong lang="ja">${esc(p.character)}</strong><span>${esc(p.hanViet || '—')}</span>${p.dictionaryReading ? `<span lang="ja" class="part-kana">${esc(/^[ァ-ヺー]+$/.test(p.dictionaryReading) ? p.surfaceReading.replace(/[ぁ-ゖ]/g, ch => String.fromCharCode(ch.charCodeAt(0) + 96)) : p.surfaceReading)}</span>${p.dictionaryReading.includes('.') || p.dictionaryReading.replace(/[ァ-ヶ]/g, ch => String.fromCharCode(ch.charCodeAt(0) - 96)) !== p.surfaceReading ? `<small>Âm gốc: ${esc(p.dictionaryReading)}</small>` : ''}` : '<small>Học cả từ</small>'}</button>`
       : p.isKana ? `<span class="word-okurigana" lang="ja">${esc(p.character)}</span>` : `<span class="word-part-gap">${esc(p.character)}</span>`).join('')}</div><div id="${esc(targetSlotId)}" aria-live="polite"></div></section>`;
   }
@@ -166,7 +165,7 @@ window.KanjiLexiconUI = (() => {
     if (!row) return '<p>Chọn từ để xem chi tiết.</p>';
     const { form: c, senses } = row;
     const examples = engine.sentences({ combinationId: c.id });
-    return `<h3 lang="ja">${esc(c.spelling)}</h3><p class="word-kana" lang="ja">${esc(c.reading)}</p><p class="hint">Cách đọc cả từ${c.alignmentStatus === 'unresolved' ? ' · chưa tách theo từng chữ' : ''}</p>${senses.map(s => `<section class="sense"><small>Nghĩa ${s.index}${posVi(s.pos) ? ' · ' + esc(posVi(s.pos)) : ''}</small><p>${esc(s.meaningVi.join('; ') || 'Chưa có nghĩa Việt')}</p></section>`).join('')}${wordBridgeHtml(c.id, slotId)}${examples.length ? `<h4>Câu ví dụ</h4>${examples.slice(0, 4).map(s => `<p><button class="btn" data-open-sentence="${esc(s.id)}">${esc(s.text)}</button></p>`).join('')}` : ''}`;
+    return `<h3 class="word-title" lang="ja">${highlightSpelling(c.spelling)}</h3><p class="word-kana" lang="ja">${esc(c.reading)}</p><p class="hint">Cách đọc cả từ${c.alignmentStatus === 'unresolved' ? ' · chưa tách theo từng chữ' : ''}</p>${senses.map(s => `<section class="sense"><small>Nghĩa ${s.index}${posVi(s.pos) ? ' · ' + esc(posVi(s.pos)) : ''}</small><p>${esc(s.meaningVi.join('; ') || 'Chưa có nghĩa Việt')}</p></section>`).join('')}${wordBridgeHtml(c.id, slotId)}${examples.length ? `<h4>Câu ví dụ</h4>${examples.slice(0, 4).map(s => `<article class="word-example"><p lang="ja">${charHtml(s.text)}</p><p>${esc(s.meaningVi)}</p><button class="btn" data-open-sentence="${esc(s.id)}">Đọc câu</button></article>`).join('')}` : ''}`;
   }
 
   function renderInspector() {
@@ -178,35 +177,19 @@ window.KanjiLexiconUI = (() => {
     $('lexicalInspector').innerHTML = wordDetailHtml(wordId, 'wordPartWords');
   }
 
-  function openDrawer(id, { pushHistory = true } = {}) {
-    if (!engine.form(id)) { toast('Chưa tìm thấy từ này.'); return; }
-    window.KanjiWorkspace?.closeFilterDrawer?.({ restoreFocus: false });
-    if ($('wordDetailDrawer').hidden) {
-      drawerReturnFocus = document.activeElement;
-      drawerHistory = [];
-    } else if (pushHistory && wordId && wordId !== id) {
-      drawerHistory.push(wordId);
-    }
-    wordId = id;
-    const row = engine.form(id);
-    $('wordDrawerTitle').textContent = row.form.spelling;
-    $('wordDrawerBack').hidden = !drawerHistory.length;
-    $('wordDrawerBody').innerHTML = wordDetailHtml(id, 'drawerWordPartWords');
-    $('wordDrawerBody').scrollTop = 0;
-    $('wordDetailDrawer').hidden = false;
-    $('wordDrawerBackdrop').hidden = false;
-    renderInspector();
-    if (KanjiWorkspace.mode === 'reading') renderSentence();
-    requestAnimationFrame(() => $('wordDrawerClose')?.focus({ preventScroll: true }));
+  // Legacy callers share the same full workspace; there is one navigation stack.
+  function openDrawer(id) { openWord(id); }
+  function closeDrawer() {
+    $('wordDrawerBackdrop').hidden=true;$('wordDetailDrawer').hidden=true;
   }
-
-  function closeDrawer({ restoreFocus = true } = {}) {
-    $('wordDrawerBackdrop').hidden = true;
-    if ($('wordDetailDrawer').hidden) return;
-    $('wordDetailDrawer').hidden = true;
-    drawerHistory = [];
-    if (restoreFocus && drawerReturnFocus?.isConnected) drawerReturnFocus.focus({ preventScroll: true });
-    drawerReturnFocus = null;
+  function renderWord() {
+    if(!wordId||!engine.form(wordId))return;
+    $('wordLearningContent').innerHTML=wordDetailHtml(wordId,'workspaceWordParts')+relatedHtml(wordId);
+  }
+  function relatedHtml(id) {
+    const model=engine.wordLearning(id),seen=new Set([id]),rows=[];
+    for(const part of model.parts.filter(p=>p.kanjiId))for(const row of engine.search({kanjiId:part.kanjiId,limit:8}).rows)if(!seen.has(row.form.id)){seen.add(row.form.id);rows.push(row);}
+    return rows.length?'<section class="word-related"><h3>Từ cùng Kanji</h3>'+cards(rows.slice(0,12))+'</section>':'';
   }
 
   function renderSearch() {
@@ -224,33 +207,28 @@ window.KanjiLexiconUI = (() => {
     $('readingSearchNext').disabled = (wordPage + 1) * 12 >= r.total;
   }
 
-  function openWord(id, { drawer = false } = {}) {
-    if (!engine.form(id)) { toast('Chưa tìm thấy từ này.'); return; }
-    if (drawer) { openDrawer(id); return; }
-    wordId = id;
-    const examples = engine.sentences({ combinationId: id });
-    if (KanjiWorkspace.mode !== 'reading' && examples.length) sentenceId = examples[0].id;
-    KanjiWorkspace.go('reading', { fromEngine: true });
-    renderSentence();
-    renderInspector();
-    if (!$('readingSearchResults').children.length) renderSearch();
-    if (matchMedia('(max-width:1000px)').matches) {
-      const panel = $('readingPanel'), inspector = $('lexicalInspector');
-      panel.scrollTop += inspector.getBoundingClientRect().top - panel.getBoundingClientRect().top - 12;
-    }
+  function openWord(id) {
+    if(!engine.form(id)){toast('Chưa tìm thấy từ này.');return;}
+    if(KanjiWorkspace.mode==='word'&&wordId===id)return;
+    KanjiWorkspace.checkpoint();wordId=id;
+    KanjiWorkspace.go('word',{fromEngine:true,back:true,focus:false});
+    closeDrawer();renderWord();renderInspector();
+    $('wordLearningContent').scrollTop=0;
+    $('wordLearningContent').focus({preventScroll:true});
   }
 
   function openSentence(id) {
     if (!dataset.lexicon.sentences.some(s => s.id === id)) return;
     closeDrawer({ restoreFocus: false });
-    sentenceId = id;
-    KanjiWorkspace.go('reading', { fromEngine: true });
+    KanjiWorkspace.checkpoint();sentenceId = id;
+    KanjiWorkspace.go('reading', { fromEngine: true, back:true });
     renderSentence();
     if (!$('readingSearchResults').children.length) renderSearch();
     $('readingPanel').scrollTop = 0;
   }
 
   function resume() {
+    if(KanjiWorkspace.mode==='word'){renderWord();return;}
     if (!$('readingSentence').children.length) renderSentence();
     if (!$('readingSearchResults').children.length) renderSearch();
     if (wordId) renderInspector();
@@ -292,39 +270,13 @@ window.KanjiLexiconUI = (() => {
     }
     if (e.target.closest('[data-overview-clear]')) { overviewReading = null; mountOverview(overviewKanji, 'overview', KanjiWorkspace.mode); return; }
     if (e.target.closest('[data-overview-all]')) { KanjiWorkspace.tab('bridge'); return; }
-    const part = e.target.closest('[data-word-part]');
-    if (part) {
-      const k = kanjiById.get(part.dataset.wordPart);
-      if (!k) return;
-      const rows = engine.overview(k.id).filter(r => r.form.id !== wordId);
-      const slot = $(part.dataset.partSlot || 'wordPartWords') || $('wordPartWords');
-      if (slot) {
-        slot.innerHTML = `<div class="word-part-detail"><h4>${esc(k.character)} · ${esc(k.hanViet || 'Chưa có Hán Việt')} — ${esc(k.shortMeaningVi || 'Chưa có nghĩa Việt')}</h4><div class="learning-chips"><button class="btn" data-select-kanji-drawer="${esc(k.character)}">Xem chi tiết chữ</button><button class="btn" data-reading-kanji="${esc(k.character)}">Mở đồ thị ${esc(k.character)}</button></div>${rows.length ? cards(rows, k.id) : '<p class="lexical-gap">Chưa có từ khác trong dữ liệu.</p>'}</div>`;
-      }
-      return;
-    }
-    const selKanji = e.target.closest('[data-select-kanji-drawer]');
-    if (selKanji) {
-      closeDrawer({ restoreFocus: false });
-      selectChar(selKanji.dataset.selectKanjiDrawer);
-      KanjiWorkspace.go('library');
-      return;
-    }
-    const ch = e.target.closest('[data-reading-kanji]');
-    if (ch) {
-      closeDrawer({ restoreFocus: false });
-      const k = kanjiByChar.get(ch.dataset.readingKanji);
-      if (k) KanjiGraphUI.open(k.id);
-      return;
-    }
-    const word = e.target.closest('[data-open-lexical]');
-    if (word) {
-      const insideReading = Boolean(word.closest('#readingPanel'));
-      const insideDrawer = Boolean(word.closest('#wordDetailDrawer'));
-      if (insideDrawer || !insideReading) openDrawer(word.dataset.openLexical);
-      else openWord(word.dataset.openLexical);
-      return;
-    }
+    const part=e.target.closest('[data-word-part]');
+    if(part){KanjiWorkspace.openKanji(part.dataset.wordPart);return;}
+    const ch=e.target.closest('[data-reading-kanji],[data-select-kanji-drawer]');
+    if(ch){KanjiWorkspace.openKanji(ch.dataset.readingKanji||ch.dataset.selectKanjiDrawer);return;}
+    const word=e.target.closest('[data-open-lexical],[data-lexical-form]');
+    if(word){openWord(word.dataset.openLexical||word.dataset.lexicalForm);return;}
+
     const sentence = e.target.closest('[data-open-sentence]');
     if (sentence) openSentence(sentence.dataset.openSentence);
   });
@@ -333,6 +285,7 @@ window.KanjiLexiconUI = (() => {
   document.addEventListener('change', e => { if (e.target.id === 'kanjiWordTranslated') { const s = perKanji.get(currentKanji); s.translatedOnly = e.target.checked; s.page = 0; renderKanjiWords(); } });
   document.addEventListener('click', e => { if (['kanjiWordPrevious', 'kanjiWordNext'].includes(e.target.id)) { const s = perKanji.get(currentKanji); s.page += e.target.id === 'kanjiWordNext' ? 1 : -1; renderKanjiWords(); } });
 
+  $('wordLearningBack').addEventListener('click',()=>KanjiWorkspace.back());
   $('readingBack').addEventListener('click', () => KanjiWorkspace.back());
   $('readingPrevious').addEventListener('click', () => moveSentence(-1));
   $('readingNext').addEventListener('click', () => moveSentence(1));
@@ -354,6 +307,9 @@ window.KanjiLexiconUI = (() => {
   setTimeout(() => window.KanjiWorkspace?.detail(), 0);
   return {
     engine, mount, openWord, openDrawer, closeDrawer, openSentence, resume, exportReview,
+    snapshot:()=>({wordId,sentenceId,wordPage,wordQuery,showRuby,showTranslation,pasted,overviewReading,overviewKanji,perKanji:[...perKanji].map(([id,state])=>[id,{...state}])}),
+    restore(s){if(!s)return;({wordId,sentenceId,wordPage,wordQuery,showRuby,showTranslation,pasted,overviewReading,overviewKanji}=s);perKanji.clear();for(const [id,state] of s.perKanji)perKanji.set(id,{...state});$('readingWordQuery').value=wordQuery;$('readingPasteInput').value=pasted;$('readingPastePreview').innerHTML=charHtml(pasted);renderSentence();renderSearch();renderInspector();renderWord();
+      for(const id of ['kanjiOverviewWords','focusOverviewWords','kanjiLexicalMount'])if($(id)){$(id).removeAttribute('data-view');$(id).removeAttribute('data-kanji');}KanjiWorkspace.detail();},
     get state() { return { wordId, sentenceId, wordPage, wordQuery, showRuby, showTranslation, pasted }; },
   };
 })();

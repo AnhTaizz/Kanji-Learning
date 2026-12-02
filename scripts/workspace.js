@@ -118,7 +118,7 @@ function renderDetail(){
  if(!selected){$('detailScroll').innerHTML='<div class="empty-list">Chọn một Kanji trong danh sách.</div>';return}
  if($('detailScroll').dataset.character!==selected.id){$('detailScroll').scrollTop=0;$('detailScroll').dataset.character=selected.id}
  const k=selected,r=record(k.character),hsk=k.legacyReference.hsk;
- const readingBox=(kind,values)=>`<section class="kanji-reading-block"><h3>${kind}</h3><div>${values.length?values.map(value=>`<button class="reading-sound" lang="ja" data-reading-filter="${esc(value)}" data-reading-kind="${kind}">${esc(value)}</button>`).join(''):'<span class="hint">—</span>'}</div></section>`;
+ const readingBox=(kind,values)=>`<section class="kanji-reading-block ${kind.toLowerCase()}"><h3>${kind}</h3><div>${values.length?values.map(value=>`<button class="reading-sound" lang="ja" data-reading-filter="${esc(value)}" data-reading-kind="${kind}">${esc(value)}</button>`).join(''):'<span class="hint">—</span>'}</div></section>`;
  const viNotes=k.meaningNotes;
  const groupTags=classificationIndex.groupsForKanji(k.character).filter(g=>['topic','family'].includes(g.dimension)&&!g.id.endsWith(':unclassified')).map(g=>`<button class="classification-chip" data-group="${esc(g.id)}">${esc(g.nameVi)}</button>`).join('');
  const radicalMetadata=dataset.radicals.find(radical=>radical.number===k.radical.number);
@@ -145,7 +145,7 @@ function renderDetail(){
  window.KanjiWorkspace?.detail();
 }
 function refresh(){reconcileSelection();renderList();renderDetail();renderClassification();if(window.KanjiGraphUI?.active)window.KanjiGraphUI.render();if(window.KanjiExplorerUI?.active)window.KanjiExplorerUI.render()}
-function selectChar(ch){selected=allKanji.find(k=>k.character===ch)||null;renderList();renderDetail();$('detailScroll').scrollTop=0;window.KanjiWorkspace?.selectedChanged()}
+function selectChar(ch){if(selected?.character!==ch)window.KanjiWorkspace?.checkpoint();selected=allKanji.find(k=>k.character===ch)||null;renderList();renderDetail();$('detailScroll').scrollTop=0;window.KanjiWorkspace?.selectedChanged()}
 function setStatus(ch,status){if(!STATUSES.includes(status))return;progress[ch]={...record(ch),status};saveProgress();refresh();toast('Đã cập nhật trạng thái.')}
 function move(delta){const list=currentList();if(!list.length)return;const index=list.indexOf(selected);selectChar(list[(index+delta+list.length)%list.length].character)}
 function setLevel(level){activeLevel=level;levelScope=level==='ALL'?[]:[level];refresh()}
@@ -194,7 +194,10 @@ function renderClassification(){
  const grouped=ordered.filter(g=>norm(g.nameVi+' '+(g.radical?.meaningVi||'')+' '+(g.radical?.variants.map(v=>v.character).join(' ')||'')).includes(query));
  const selectedGroup=topicId&&dimensionMode==='topic'?topicId:dimensionMode==='radical'?'radical-'+radicalNumber:dimensionMode==='strokes'&&strokeMin===strokeMax?'strokes:'+strokeMin:dimensionMode==='frequency'?frequencyFilter:null;
  const searchMatches=new Set(currentSearch(classificationIndex.query(filters)).map(k=>k.character));
- $('groupList').innerHTML=grouped.length?grouped.map(g=>{const rows=classificationIndex.kanjiInGroup(g.id).filter(k=>searchMatches.has(k.character)),done=rows.filter(k=>statusOf(k.character)==='mastered').length,learning=rows.filter(k=>statusOf(k.character)==='learning').length;return `<button class="group-button${g.parentId?' child':''}" data-group="${esc(g.id)}" aria-pressed="${selectedGroup===g.id}"><span>${esc(g.nameVi)}</span><small>${done}/${rows.length} đã thuộc · ${learning} đang học</small></button>`}).join(''):'<div class="empty-list">Không có nhóm phù hợp.</div>';
+ const showAll=$('showAllCategories').checked;
+ $('categoryCatalogHint').textContent=dimensionMode==='radical'?'· thư viện 214 bộ thủ':'';
+ const visibleGroups=grouped.map(g=>({g,rows:classificationIndex.kanjiInGroup(g.id).filter(k=>searchMatches.has(k.character))})).filter(({g,rows})=>showAll||rows.length||selectedGroup===g.id);
+ $('groupList').innerHTML=visibleGroups.length?visibleGroups.map(({g,rows})=>{const done=rows.filter(k=>statusOf(k.character)==='mastered').length,learning=rows.filter(k=>statusOf(k.character)==='learning').length;return `<button class="group-button${g.parentId?' child':''}" data-group="${esc(g.id)}" aria-pressed="${selectedGroup===g.id}"><span>${esc(g.nameVi)}</span><small>${rows.length?(done||learning?done+'/'+rows.length+' đã thuộc · '+learning+' đang học':rows.length+' chữ'):'Ngoài phạm vi lọc'}</small></button>`}).join(''):'<div class="empty-list">Không có nhóm phù hợp. Bật toàn bộ danh mục để xem thêm.</div>';
 }
 function currentSearch(list){const query=norm(searchQuery.trim());return query?list.filter(k=>norm([k.character,k.jlptLevel,k.hanViet,...k.hanVietAlternatives,...k.meaningVi,k.shortMeaningVi,...k.meaningEn,...k.onyomi,...k.kunyomi,...k.nanori,k.radical.character,...k.vocabulary.map(w=>w.text)].join(' ')).includes(query)):list}
 function exportProgress(){
@@ -259,6 +262,7 @@ $('quickLevels')?.addEventListener('click',event=>{const b=event.target.closest(
 document.addEventListener('click',e=>{const w=e.target.closest('[data-focus-write]');if(w){window.KanjiHandwritingUI?.open('kanji');}});
 $('dimensionModes').addEventListener('click',event=>{const button=event.target.closest('[data-dimension]');if(!button)return;dimensionMode=button.dataset.dimension;$('groupSearch').value='';renderClassification()});
 $('groupSearch').addEventListener('input',renderClassification);
+$('showAllCategories').addEventListener('change',renderClassification);
 $('groupList').addEventListener('click',event=>{const button=event.target.closest('[data-group]');if(button)applyGroup(button.dataset.group)});
 $('detailScroll').addEventListener('click',event=>{const button=event.target.closest('[data-group]');if(button)applyGroup(button.dataset.group)});
 $('detailScroll').addEventListener('click',event=>{const button=event.target.closest('[data-open-graph]');if(button)window.KanjiGraphUI?.open(button.dataset.openGraph)});

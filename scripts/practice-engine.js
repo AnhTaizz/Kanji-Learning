@@ -44,6 +44,10 @@
     // and exact key. Builder recall/free writing still version changed cues normally.
     const row=records.get(targetId),notes=row?.meaningNotes;
     if(['builder-copy','stroke-order','guided-trace'].includes(type)&&notes?.batchId?.startsWith('7.1-')&&Array.isArray(notes.previousTranslation?.meaningVi)&&!notes.previousTranslation.meaningVi.length)context={...context,meaning:[]};
+    // These tasks show the glyph and use only canonical paths/parts. Preserve
+    // the legacy, non-displayed hint in their signature when a reading is corrected.
+    if(['builder-copy','stroke-order','guided-trace'].includes(type)&&row?.hanVietSelection)context={...context,hanViet:row.hanVietSelection.previousPrimary};
+    if(['kanji-hanviet','builder-recall','free-write'].includes(type)&&row?.hanVietSelection)evidence=[...evidence,{sourceId:'hanviet-editorial',locator:'data/hanviet-curated.json#'+row.character,version:fingerprint(JSON.stringify(row.hanVietSelection))}];
     const choice=type==='kanji-meaning'?meaningChoices.get(context.character):type==='word-kana'?kanaChoices.get(context.spelling):null;if(choice)context={...context,choice};
     const id='practice:'+type+':'+targetId,signature=JSON.stringify([VERSION,type,targetId,answers,context,evidence]),contentVersion=fingerprint(signature);
     const card={id,type,targetId,kanjiIds:unique(kanjiIds),answers,context,evidence,contentVersion,signature,key:id+'@'+contentVersion,eligibility:'eligible',reviewStatus:'source-concordant-editorial-review-pending'};
@@ -63,7 +67,7 @@
     }else{excluded.writing.push(r.id);excluded.freeRecall.push(r.id)}
    }
    const allByHV=new Map();for(const r of records.values())for(const key of unique([r.hanViet,...r.hanVietAlternatives].filter(Boolean).map(norm))){if(!allByHV.has(key))allByHV.set(key,[]);allByHV.get(key).push(r)}
-   for(const [key,primary] of byHV){const rows=allByHV.get(key);add('hanviet-kanji',fingerprint(key),rows.map(r=>r.id),rows.map(r=>r.character),{hanViet:primary[0].hanViet},rows.map(r=>({sourceId:'kanjidic2',locator:r.character})))}
+   for(const [key,primary] of byHV){const rows=allByHV.get(key);add('hanviet-kanji',fingerprint(key),rows.map(r=>r.id),rows.map(r=>r.character),{hanViet:primary[0].hanViet},rows.flatMap(r=>[{sourceId:'kanjidic2',locator:r.character},...(r.hanVietSelection?[{sourceId:'hanviet-editorial',locator:'data/hanviet-curated.json#'+r.character,version:fingerprint(JSON.stringify(r.hanVietSelection))}]:[])]))}
    const spellings=new Map();
    for(const e of bundle.lexicon.entries){entries.set(e.id,e);for(const f of e.combinations){const senses=legalSenses(e,f);if(!senses.length||f.kanjiOccurrences.some(o=>records.get(o.kanjiId)?.character!==[...f.spelling][o.characterIndex]))continue;const ids=unique(f.kanjiOccurrences.map(o=>o.kanjiId));forms.set(f.id,{entry:e,form:f,senses});if(!spellings.has(f.spelling))spellings.set(f.spelling,[]);spellings.get(f.spelling).push(f);
      for(const s of senses.filter(s=>s.meaningVi.length)){

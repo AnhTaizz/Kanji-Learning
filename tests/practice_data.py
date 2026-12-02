@@ -8,8 +8,12 @@ assert len(curated['meaningChoices'])==12 and len(curated['kanaChoices'])==6
 for name in ['data/recognition-templates.json','data/curated.json','data/learning-curated.json','data/bridge-curated.json']:
     old=subprocess.check_output(['git','show','5e7efbc:'+name],cwd=ROOT)
     assert old.replace(b'\r\n',b'\n')==(ROOT/name).read_bytes().replace(b'\r\n',b'\n'),name+' changed'
-for name in ['graph-engine.js','explorer-engine.js','recognition-engine.js','learning-engine.js','personal-learning.js']:
+for name in ['graph-engine.js','explorer-engine.js','recognition-engine.js','learning-engine.js']:
     assert subprocess.check_output(['git','show','5e7efbc:scripts/'+name],cwd=ROOT).replace(b'\r\n',b'\n')==(ROOT/'scripts'/name).read_bytes().replace(b'\r\n',b'\n')
+personal=(ROOT/'scripts/personal-learning.js').read_text(encoding='utf8')
+addition=" if('selectedMnemonicId' in value&&(typeof value.selectedMnemonicId!=='string'||value.selectedMnemonicId.length>200))throw Error('Lựa chọn mẹo nhớ không hợp lệ.');\n"
+assert personal.count(addition)==1
+assert personal.replace(addition,'')==subprocess.check_output(['git','show','5e7efbc:scripts/personal-learning.js'],cwd=ROOT).decode('utf8').replace('\r\n','\n'),'Unexpected progress extension change'
 manifest=json.loads((ROOT/'data/upstream/fsrs-manifest.json').read_text(encoding='utf8'));raw=(ROOT/'data/upstream/ts-fsrs-5.2.3.tgz').read_bytes()
 assert hashlib.sha256(raw).hexdigest()==manifest['archiveSha256']
 assert 'sha512-'+base64.b64encode(hashlib.sha512(raw).digest()).decode()==manifest['archiveIntegrity']

@@ -1,0 +1,57 @@
+"""Allow exact evidence-backed overlays while protecting all canonical source fields."""
+import json
+from pathlib import Path
+CURATION=json.loads((Path(__file__).resolve().parents[1]/'data/hanviet-curated.json').read_text(encoding='utf8'))
+def project_node(new,old):
+    if new.get('topicEditorial'):
+        meta=new['topicEditorial'];root=Path(__file__).resolve().parents[1]
+        manifest=json.loads((root/'data/enrichment-manifest.json').read_text(encoding='utf8'))
+        batch=next(b for b in manifest['batches'] if b['id']==meta['batchId']);assert batch['kind']=='topics'
+        import csv
+        with (root/batch['path']).open(encoding='utf8') as stream:row=next(r for r in csv.DictReader(stream,delimiter='\t') if r['character']==new['character'])
+        assert meta['topics']==row['topicIds'].split(';') and meta['reasonVi']==row['reasonVi']
+        assert new['topics']==meta['previousFields']['topics']+meta['topics']
+        assert new['sources']==meta['previousFields']['sources']+[{'sourceId':'phase10.4-editorial','locator':batch['path']+'#'+new['character'],'fields':['topics','classificationEvidence']}]
+        prior=meta['previousFields'].get('classificationEvidence',{})
+        assert new['classificationEvidence']=={**prior,'topics':prior.get('topics',[])+[{'groupId':g,'sourceIds':['phase10.4-editorial','kanjidic2'],'locator':batch['path']+'#'+new['character'],'reasonVi':row['reasonVi']} for g in meta['topics']]}
+        new={**new,**meta['previousFields']};new.pop('topicEditorial')
+        if 'classificationEvidence' not in meta['previousFields']:new.pop('classificationEvidence',None)
+    if new.get('labelEditorial'):
+        meta=new['labelEditorial'];root=Path(__file__).resolve().parents[1]
+        manifest=json.loads((root/'data/enrichment-manifest.json').read_text(encoding='utf8'))
+        batch=next(b for b in manifest['batches'] if b['id']==meta['batchId']);assert batch['kind']=='labels'
+        import csv
+        with (root/batch['path']).open(encoding='utf8') as stream:row=next(r for r in csv.DictReader(stream,delimiter='\t') if r['nodeId']==new['id'])
+        field='meaningVi' if new.get('number') else 'shortMeaningVi'
+        assert new[field]==row['meaningVi'];assert meta['input']['nodeId']==new['id'] and meta['input']['character']==new['character'] and meta['input']['sourceGlossesEn']
+        if new.get('number'):
+            assert new['missingFields']==[f for f in ['hanViet','meaningVi','strokeCount'] if not new[f]]
+            assert new['validationStatus']==('incomplete' if new['missingFields'] else 'source-backed-editorial-review-pending')
+        new={**new,**meta['previousFields']};new.pop('labelEditorial')
+    patch=CURATION['records'].get(new.get('character'));result=new
+    if new.get('hanVietSelection'):
+        assert patch,new['id']
+        prior=new['hanVietSelection'].get('previousValidation')
+        prior_missing=new['hanVietSelection'].get('previousMissingFields')
+        assert new['hanVietSelection']==dict(previousPrimary=old.get('hanViet'),**patch,sourceId='hanviet-editorial',**({'previousValidation':prior} if prior else {}),**({'previousMissingFields':prior_missing} if prior_missing is not None else {})),new['id']
+        assert new['hanViet']==patch['primary'],new['id']
+        aliases=list(dict.fromkeys(patch['sourceAlternatives']))
+        assert new['hanVietAlternatives']==[v for v in aliases if v!=patch['primary']],new['id']
+        result={**new,'hanViet':old.get('hanViet')};result.pop('hanVietSelection')
+        if 'hanVietAlternatives' in old:result['hanVietAlternatives']=old['hanVietAlternatives']
+        else:result.pop('hanVietAlternatives',None)
+        if prior:
+            expected={**prior,'hanViet':'source-context-selection-independent-pending' if patch['primary'] else 'contextual-hanviet-unverified'}
+            if patch['primary'] is None:expected.update(status='incomplete',missingFields=list(dict.fromkeys(prior['missingFields']+['hanViet'])))
+            assert new['validationStatus']==expected
+            result['validationStatus']=prior
+        if prior_missing is not None:
+            assert new['missingFields']==[f for f in ['hanViet','meaningVi','strokeCount'] if not new[f]]
+            result['missingFields']=prior_missing
+    elif patch and new.get('kind') in ['fragment','variant'] and old.get('hanViet'):
+        assert new['hanViet']==patch['primary'];result={**new,'hanViet':old['hanViet']}
+    return result
+def project_nodes(new,old):
+    assert len(new)==len(old)
+    assert all(n['id']==o['id'] for n,o in zip(new,old))
+    return [project_node(n,o) for n,o in zip(new,old)]
