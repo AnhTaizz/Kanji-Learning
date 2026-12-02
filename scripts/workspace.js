@@ -123,10 +123,10 @@ function renderDetail(){
  const radicalMetadata=dataset.radicals.find(radical=>radical.number===k.radical.number);
  const structureParts=classificationIndex.graph.componentsOf(k.id);
  const structureHtml=structureParts.length?structureParts.map(o=>`<button class="btn" data-open-graph="${esc(o.id)}" aria-label="Mở nhóm ${esc(o.element||'nét')} trong ${esc(k.character)}">${esc(o.element||'Nhóm nét')}${o.partial?' · một phần':''}${o.variant?' · biến thể':''}${o.incompleteParts?' · part chưa đủ':''}</button>`).join(''):'<span class="hint">Chưa có phân rã chi tiết cho chữ này.</span>';
- const meaningHtml=k.meaningVi.length?`<p>${esc((viNotes?.commonVi||k.meaningVi).join('; '))}.</p>${viNotes&&(viNotes.extendedVi.length||viNotes.rareVi.length)?`<details class="meaning-extensions"><summary>Nghĩa mở rộng và cách dùng chuyên biệt</summary>${viNotes.extendedVi.length?`<p><b>Mở rộng:</b> ${esc(viNotes.extendedVi.join('; '))}.</p>`:''}${viNotes.rareVi.length?`<p><b>Hiếm hoặc chuyên biệt:</b> ${esc(viNotes.rareVi.join('; '))}.</p>`:''}</details>`:''}`:'';
+ const meaningHtml=k.meaningVi.length?`${viNotes&&(viNotes.extendedVi.length||viNotes.rareVi.length)?`<details class="meaning-extensions"><summary>Nghĩa mở rộng và cách dùng chuyên biệt</summary>${viNotes.extendedVi.length?`<p><b>Mở rộng:</b> ${esc(viNotes.extendedVi.join('; '))}.</p>`:''}${viNotes.rareVi.length?`<p><b>Hiếm hoặc chuyên biệt:</b> ${esc(viNotes.rareVi.join('; '))}.</p>`:''}</details>`:''}`:'';
  $('detailScroll').innerHTML=`
  <div class="detail-head"><div class="big-char" lang="ja">${esc(k.character)}</div><div><div class="detail-title"><h2 lang="ja">${esc(k.character)}</h2><span class="badge">${k.jlptLevel}</span></div><div class="hanviet">${esc(k.hanViet||'Chưa có âm Hán Việt')}</div><div class="meaning-vi">${esc(k.shortMeaningVi||'Chưa có nghĩa Việt')}</div><div class="primary-readings"><b>On</b> <span lang="ja">${readHtml(k.onyomi)}</span> · <b>Kun</b> <span lang="ja">${readHtml(k.kunyomi)}</span></div><div class="meta-pills"><span class="meta-pill">${k.strokeCount} nét</span><span class="meta-pill">${esc(k.radical.character)} · Bộ #${k.radical.number}/214</span>${k.frequency?`<span class="meta-pill">Hạng tần suất ${k.frequency}</span>`:''}</div></div></div>
- <section class="section" data-detail-section="overview"><div class="overview-meaning">${meaningHtml}</div></section>
+ ${meaningHtml?`<section class="section" data-detail-section="overview"><div class="overview-meaning">${meaningHtml}</div></section>`:''}
  <section class="section" data-detail-section="overview"><div class="section-head"><h3>Nhóm của chữ này</h3><span>Nhấp để lọc</span></div><div class="classification-tags">${groupTags}</div></section>
  <section class="section" data-detail-section="overview"><div class="section-head"><h3>Cách đọc tiếng Nhật</h3></div><div class="reading-grid"><div class="reading-card"><label>Âm On</label><div lang="ja">${readHtml(k.onyomi)}</div></div><div class="reading-card"><label>Âm Kun</label><div lang="ja">${readHtml(k.kunyomi)}</div></div><div class="reading-card"><label>Cách đọc tên riêng</label><div lang="ja">${readHtml(k.nanori)}</div></div></div><p class="hint">Dấu chấm phân cách okurigana; dấu gạch nối chỉ cách dùng tiền tố/hậu tố. </p></section>
  <section class="section" data-detail-section="structure"><div class="section-head"><h3>Bộ thủ chính (Kangxi)</h3></div><div class="radical-row"><div class="radical-glyph" lang="ja">${esc(k.radical.character)}</div><div><strong>${esc(radicalMetadata?.hanViet||'Chưa có tên Hán Việt')} · Bộ số ${k.radical.number}</strong><small>${esc(radicalMetadata?.meaningVi||'Chưa có nghĩa Việt của bộ')} · ${radicalMetadata?.strokeCount??'Chưa rõ'} nét</small><small>${radicalMetadata?.variants.length?`Dạng cùng số bộ: ${esc(radicalMetadata.variants.map(v=>v.character).join(', '))}. `:''}Phân loại từ điển; khác với toàn bộ cấu tạo chữ.</small></div></div></section>
@@ -135,7 +135,7 @@ function renderDetail(){
  <section class="section" data-detail-section="bridge"><div id="kanjiLexicalMount"></div></section>
  <section class="section" data-detail-section="notes"><div class="section-head"><h3>Ghi chú riêng</h3><span>Lưu trong trình duyệt</span></div><textarea class="note-box" id="personalNote" aria-label="Ghi chú riêng" placeholder="Ghi liên tưởng, ví dụ hoặc điểm dễ nhầm...">${esc(r.note||'')}</textarea></section>
  ${k.learningPath?`<section class="section" data-detail-section="overview"><div class="section-head"><h3>Gợi ý lộ trình học</h3></div><p>${esc(k.learningPath.reasonVi)}</p><p class="hint">Giữ cấp nguồn ${esc(k.jlptLevel)}; đây là đề xuất thứ tự học, không phải phân cấp JLPT mới.</p></section>`:''}
- 
+
  `;
  $('detailScroll').insertAdjacentHTML('beforeend',`<section class="section" data-detail-section="mnemonic"><h3>Mẹo ghi nhớ</h3>${window.KanjiLearningUI?.mnemonicDetailHtml(k.id)||'<p>Đang chuẩn bị mẹo nhớ…</p>'}</section><section class="section" data-detail-section="bridge"><h3>Liên hệ Hán Việt</h3>${window.KanjiLearningUI?.bridgeHtml(k.id)||'<p>Đang chuẩn bị liên hệ…</p>'}</section>`);
  $('personalNote').addEventListener('input',event=>{progress[k.character]={...record(k.character),note:event.target.value};saveProgress()});
@@ -248,7 +248,7 @@ function loadData(){
   window.KanjiLearning={bundle:dataset,classification:classificationIndex,graph:classificationIndex.graph,getFilters:classificationFilters,metrics:{dataParseMs:parsedAt-initStarted,decodeMs:parsedAt-decodedStarted,indexMs:performance.now()-parsedAt}};
   selected=allKanji.find(k=>k.jlptLevel==='N5')||allKanji[0];refresh();
   const n5=allKanji.filter(k=>k.jlptLevel==='N5'),complete=n5.filter(k=>!k.validationStatus.missingFields.length).length;
-  $('dataStatus').textContent=`Dữ liệu ngoại tuyến · N5: ${complete}/${n5.length} đủ trường · Bản dịch Việt chờ thẩm định`;
+  $('dataStatus').textContent=`Dữ liệu ngoại tuyến · Học theo nhịp của bạn`;
   $('loadScreen').style.display='none';
  }catch(error){$('loadError').style.display='block';$('loadError').textContent='Không đọc được dữ liệu đóng gói: '+error.message;$('retryBtn').classList.remove('hidden')}
 }

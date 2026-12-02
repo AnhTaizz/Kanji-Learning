@@ -122,7 +122,7 @@ window.KanjiWorkspace=(()=>{
  document.addEventListener('keydown',e=>{
   if(composing||e.isComposing||e.keyCode===229||e.ctrlKey||e.metaKey||e.altKey)return;
   if(e.target.closest('input,textarea,select,[contenteditable]:not([contenteditable="false"])'))return;
-  if($('shortcutDialog').open)return;
+  if($('shortcutDialog').open||$('aboutDialog')?.open)return;
   if($('flashModal').classList.contains('open')){
    if(e.code==='Space'&&!e.target.closest('button')){e.preventDefault();if(!flashRevealed)revealFlash()}
    return;
