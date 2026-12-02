@@ -3,6 +3,12 @@ import json
 from pathlib import Path
 CURATION=json.loads((Path(__file__).resolve().parents[1]/'data/hanviet-curated.json').read_text(encoding='utf8'))
 def project_node(new,old):
+    if new.get('variantLabelEditorial'):
+        m=json.loads((Path(__file__).resolve().parents[1]/'data/radical-variant-labels.json').read_text(encoding='utf8'));meta=new['variantLabelEditorial'];row=next(r for r in m['records'] if r['nodeId']==new['id'])
+        assert meta['input']==row and meta['sha256']==m['sha256'] and new['meaningVi']==row['meaningVi'] and row['character']==new['character'] and new.get('number')
+        assert new['missingFields']==[f for f in ['hanViet','meaningVi','strokeCount'] if not new[f]]
+        assert new['validationStatus']==('incomplete' if new['missingFields'] else 'source-backed-editorial-review-pending')
+        new={**new,**meta['previousFields']};new.pop('variantLabelEditorial')
     if new.get('topicEditorial'):
         meta=new['topicEditorial'];root=Path(__file__).resolve().parents[1]
         manifest=json.loads((root/'data/enrichment-manifest.json').read_text(encoding='utf8'))

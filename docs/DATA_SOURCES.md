@@ -71,3 +71,11 @@ Chưa tìm được trong phạm vi này một bộ nghĩa Nhật–Việt đầ
 Vietnamese editorial completion uses the same pinned KANJIDIC2/JMdict snapshots. New batches, prior values, exact locators, independent-pending status and LF-normalized SHA-256 inputs are recorded in data/knowledge-manifest.json and data/completion-manifest.json. Supplementary Kanji Pedia references (undated entries consulted 2026-12-02) are bibliographic factual checks only; no website text is redistributed or relicensed. See data/knowledge-completion-review.json for exact URLs, transformations, rights and open terminology issues.
 
 Phase 10 hides provenance from ordinary learning views while preserving canonical evidence, snapshots and license notices. The offline About dialog contains dataset source attributions, Unicode permission notice and the full ts-fsrs MIT notice. Hidden HSK references remain labeled Chinese-only in provenance. No new handwriting data or independent linguistic review is claimed.
+
+## Phase 10.4 follow-up
+
+`data/enrichment-manifest.json` pins each authored TSV and the hash of its exact KANJIDIC2/JMdict source packet. Sense-specific Vietnamese paraphrases preserve source restrictions, fields and usage. Authored mnemonic associations are not etymologies. All such editorial data remains pending independent human linguistic review.
+
+`data/radical-variant-labels.json` records the two explicit old/new Japanese form checks for 戶/戸 and 靑/青, with a normalized record checksum, dictionary snapshot hash, source glosses, exact identity/meaning URLs, consulted date (2026-12-03), transformation and rights. Identity was checked against Kanji Pedia and National Diet Library Reference Cooperative Database record 1000347804. Linked identity facts and project-written Vietnamese labels are retained; external dictionary definitions are not copied. These labels do not supply missing stroke counts or create glyph/occurrence edges.
+
+The graph/Explorer presentation resolver reuses radical knowledge for exact Unicode identity or an existing sourced radical-variant edge. It retains separate independent-character meanings, radical meanings and shape descriptions. The 禾 label reuses radical-115's existing project meaning Lúa; the original KANJIDIC2 shape gloss and the replaced editorial text remain in evidence.

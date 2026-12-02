@@ -2,6 +2,12 @@
 // Permit only the exact reviewed Hán Việt overlay; compare every other field normally.
 const assert=require('node:assert/strict'),curation=require('../data/hanviet-curated.json');
 function projectNode(next,old){
+ if(next.variantLabelEditorial){
+  const m=require('../data/radical-variant-labels.json'),meta=next.variantLabelEditorial,row=m.records.find(r=>r.nodeId===next.id);assert(row);
+  assert.deepEqual(meta.input,row);assert.equal(meta.sha256,m.sha256);assert.equal(next.meaningVi,row.meaningVi);assert.equal(row.character,next.character);assert(next.number);
+  assert.deepEqual(next.missingFields,['hanViet','meaningVi','strokeCount'].filter(f=>!next[f]));assert.equal(next.validationStatus,next.missingFields.length?'incomplete':'source-backed-editorial-review-pending');
+  next={...next,...meta.previousFields};delete next.variantLabelEditorial;
+ }
  if(next.topicEditorial){
   const meta=next.topicEditorial,manifest=require('../data/enrichment-manifest.json'),batch=manifest.batches.find(b=>b.id===meta.batchId);assert(batch&&batch.kind==='topics');
   const row=require('fs').readFileSync(require('path').resolve(__dirname,'..',batch.path),'utf8').split(/\r?\n/).map(l=>l.split('\t')).find(r=>r[0]===next.character);assert(row);

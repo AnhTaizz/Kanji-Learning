@@ -147,7 +147,7 @@
       "id": "10.4-labels-005",
       "kind": "labels",
       "path": "data/enrichment-batches/10.4-labels-005.tsv",
-      "sha256": "94340f3572f92c4290ce59e82e22feeddd49cfe0facd492645d8008ae810a223",
+      "sha256": "3cfe4b8b73f1f453d92052ec3168b0ccdd690106a416e6aa446ec45026db396a",
       "rows": 100,
       "inputSha256": "0d01d8cd94ac89dae9310bc1ffa38f9659ff30cfb3b0fcaa41ded8ba703ba9ea",
       "reviewStatus": "llm-editorial-review-human-review-pending",
@@ -350,6 +350,86 @@
       "sha256": "4d0c4bc38af2d72992059a7d8cdfd9165cf393325748553b67828cbf51c51bc2",
       "rows": 100,
       "inputSha256": "475c034f4baf81786ace59cb2d193ae074e47ab3d74d81e072e6c43bba020537",
+      "reviewStatus": "llm-editorial-review-human-review-pending",
+      "reviewPass": "separate-llm-self-review-no-independent-human-review"
+    },
+    {
+      "id": "10.4-mnemonics-009",
+      "kind": "mnemonics",
+      "path": "data/enrichment-batches/10.4-mnemonics-009.tsv",
+      "sha256": "5b4fb6ab7531463fcb31ef6fe126de7b8348a9d2ba96a8eda21de2619a82d898",
+      "rows": 50,
+      "inputSha256": "5df903d4d0bd09933376a6784a061270295c364750155709727ff2f9e0715597",
+      "reviewStatus": "llm-editorial-review-human-review-pending",
+      "reviewPass": "separate-llm-self-review-no-independent-human-review"
+    },
+    {
+      "id": "10.4-vocabulary-015",
+      "kind": "vocabulary",
+      "path": "data/enrichment-batches/10.4-vocabulary-015.tsv",
+      "sha256": "6c7e8d171a2671e0cae8d55b8d004cde5eb0daafe12a22bca8002b647152f655",
+      "rows": 100,
+      "inputSha256": "352dcdeb290cbbefe75051fc9e0b948926934f0e9abc281df58172dccce8dcbf",
+      "reviewStatus": "llm-editorial-review-human-review-pending",
+      "reviewPass": "separate-llm-self-review-no-independent-human-review"
+    },
+    {
+      "id": "10.4-topics-008",
+      "kind": "topics",
+      "path": "data/enrichment-batches/10.4-topics-008.tsv",
+      "sha256": "162c42669651f4f616eb1bebcdf9c7455b2be21ca4daa30b46c369dbd01781b7",
+      "rows": 100,
+      "inputSha256": "5c8ea54eff0ee28b6010f4aac15d0ac99888e863e1eec5a842f1828ddf91231d",
+      "reviewStatus": "llm-editorial-review-human-review-pending",
+      "reviewPass": "separate-llm-self-review-no-independent-human-review"
+    },
+    {
+      "id": "10.4-topics-009",
+      "kind": "topics",
+      "path": "data/enrichment-batches/10.4-topics-009.tsv",
+      "sha256": "aa8a9ccd18e6e26719a7631a2ae9c6a41aa3e65bef2e213bbe12b8732c276dc3",
+      "rows": 100,
+      "inputSha256": "5e4e99f3f7dc9aa7cfabf976f4c377feab11f790229c6ac852d597a8b915c6b3",
+      "reviewStatus": "llm-editorial-review-human-review-pending",
+      "reviewPass": "separate-llm-self-review-no-independent-human-review"
+    },
+    {
+      "id": "10.4-vocabulary-016",
+      "kind": "vocabulary",
+      "path": "data/enrichment-batches/10.4-vocabulary-016.tsv",
+      "sha256": "17c59b9d52bf276187422928397db31786b57cc723b2c21f2328395f31ee5ef6",
+      "rows": 100,
+      "inputSha256": "384548af422b79c835313d2c14ab9e020b428ec8752241e1d0180a9381eeae48",
+      "reviewStatus": "llm-editorial-review-human-review-pending",
+      "reviewPass": "separate-llm-self-review-no-independent-human-review"
+    },
+    {
+      "id": "10.4-vocabulary-017",
+      "kind": "vocabulary",
+      "path": "data/enrichment-batches/10.4-vocabulary-017.tsv",
+      "sha256": "2d7fbdc953fdec905ebe5b5d0dc344e3435873d4fba8fbb714177c5e6b2932ed",
+      "rows": 50,
+      "inputSha256": "2988f2e966866fec71c1209d610892dfb7be021938221e29eaa5e3ecea26b1eb",
+      "reviewStatus": "llm-editorial-review-human-review-pending",
+      "reviewPass": "separate-llm-self-review-no-independent-human-review"
+    },
+    {
+      "id": "10.4-topics-010",
+      "kind": "topics",
+      "path": "data/enrichment-batches/10.4-topics-010.tsv",
+      "sha256": "f95988d607b6be2d0015d70738e9e59d0baf193f8f48a104b75cad4e01b667ac",
+      "rows": 100,
+      "inputSha256": "235572fc7ba933deaca0f49b053de36453e676599ffa4afe1a28a6c86199cdd6",
+      "reviewStatus": "llm-editorial-review-human-review-pending",
+      "reviewPass": "separate-llm-self-review-no-independent-human-review"
+    },
+    {
+      "id": "10.4-mnemonics-010",
+      "kind": "mnemonics",
+      "path": "data/enrichment-batches/10.4-mnemonics-010.tsv",
+      "sha256": "bf8d4025f5ec9c8b04bf114fb072687e1e709857c4b99c9a505e28c204f32cb0",
+      "rows": 50,
+      "inputSha256": "b69058164a70828d6ff6f21ee8d575f0b7aef96af22bae10a73cdcbbf3f47d70",
       "reviewStatus": "llm-editorial-review-human-review-pending",
       "reviewPass": "separate-llm-self-review-no-independent-human-review"
     }

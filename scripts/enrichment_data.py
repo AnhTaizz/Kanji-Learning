@@ -84,6 +84,25 @@ def apply_labels(root,bundle,kd):
         if n.get('number'):
             n['missingFields']=[f for f in ['hanViet','meaningVi','strokeCount'] if not n[f]]
             n['validationStatus']='incomplete' if n['missingFields'] else 'source-backed-editorial-review-pending'
+    # Explicitly reviewed old/new Japanese forms. Never relax the exact-literal
+    # rule for ordinary batches or infer a glyph/occurrence equivalence.
+    path=Path(root)/'data/radical-variant-labels.json'
+    if path.exists():
+        m=json.loads(path.read_text(encoding='utf8'))
+        if set(m)!={'version','reviewStatus','sha256','records'} or m['version']!=1 or m['reviewStatus']!='llm-source-review-human-review-pending':raise ValueError('Invalid radical variant labels')
+        if digest(json.dumps(m['records'],ensure_ascii=False,sort_keys=True,separators=(',',':')).encode())!=m['sha256']:raise ValueError('Radical variant label checksum mismatch')
+        seen=set()
+        for row in m['records']:
+            if set(row)!={'nodeId','character','dictionaryLiteral','sourceVersion','sourceGlossesEn','meaningVi','identityReference','meaningReference','version','transformation','rights'}:raise ValueError('Unsupported variant-label fields')
+            n=nodes.get(row['nodeId']);literal=row['dictionaryLiteral'];source=dictionary.get(literal)
+            if not n or not n.get('number') or n['character']!=row['character'] or n['meaningVi'] or n['character'] in dictionary or source is None or n['id'] in seen:raise ValueError('Invalid radical variant target')
+            if row['sourceVersion']!=bundle['sources']['kanjidic2']['sha256Xml'] or row['sourceGlossesEn']!=[v.text for v in source.findall('reading_meaning/rmgroup/meaning') if 'm_lang' not in v.attrib]:raise ValueError('Variant dictionary source drift')
+            if not all(isinstance(row[k],str) and row[k].strip() for k in ['meaningVi','version','transformation','rights']) or not all(row[k].startswith('https://') for k in ['identityReference','meaningReference']):raise ValueError('Missing variant-label evidence')
+            seen.add(n['id']);previous={k:copy.deepcopy(n[k]) for k in ['meaningVi','missingFields','validationStatus']}
+            n['meaningVi']=row['meaningVi'];n['missingFields']=[f for f in ['hanViet','meaningVi','strokeCount'] if not n[f]]
+            n['validationStatus']='incomplete' if n['missingFields'] else 'source-backed-editorial-review-pending'
+            n['variantLabelEditorial']={'path':'data/radical-variant-labels.json#'+n['id'],'input':copy.deepcopy(row),'previousFields':previous,'reviewStatus':m['reviewStatus'],'sha256':m['sha256']}
+        bundle['sources']['radical-variant-labels']={'url':'data/radical-variant-labels.json','version':m['sha256'],'license':'Project paraphrases CC-BY-SA-4.0; external definitions not redistributed','attribution':'Japanese old/new form identity: Kanjipedia / National Diet Library Reference Cooperative Database; linked facts only, independent human review pending'}
 
 def apply_topics(root,bundle):
     nodes={r['character']:r for r in bundle['records']};groups={g['id'] for g in bundle['classificationGroups'] if g['dimension']=='topic'}
