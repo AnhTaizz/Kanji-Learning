@@ -21,6 +21,9 @@ def main():
         assert target.parent==(ROOT/'.work').resolve(), 'Cleanup must remain inside workspace cache'
         for directory in ['data','scripts']:
             shutil.copytree(ROOT/directory,target/directory,ignore=shutil.ignore_patterns('__pycache__'))
+        # Offline About ships the repository's license texts as build inputs.
+        (target/'docs').mkdir()
+        shutil.copytree(ROOT/'docs/licenses',target/'docs/licenses')
         # Phase 6 packager starts from source templates, with no generated HTML seed.
         assert not (target/'Kanji_N5-N1_Workspace.html').exists()
         (target/'sitecustomize.py').write_text('import socket\ndef denied(*a,**k):\n raise RuntimeError("Network forbidden in fresh rebuild test")\nclass OfflineSocket(socket.socket):\n connect=denied\n connect_ex=denied\nsocket.socket=OfflineSocket\nsocket.create_connection=denied\n',encoding='utf-8')
