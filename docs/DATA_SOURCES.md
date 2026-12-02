@@ -63,3 +63,9 @@ Các nhận xét “phù hợp” dưới đây là quyết định kỹ thuật
 | HSK Hán Việt | 659 chữ Hán theo mô tả nguồn, 443 khớp chính xác trong danh sách hiện tại | JSON có mnemonic/meaning tiếng Trung bằng tiếng Việt; không bao phủ nhiều dạng Nhật | CC BY 4.0, dễ dùng offline; chỉ giữ tham khảo, không ép map 気/氣/气 hoặc 読/讀/读 |
 
 Chưa tìm được trong phạm vi này một bộ nghĩa Nhật–Việt đầy đủ có provenance và giấy phép tái phân phối đủ rõ để nhập tự động. Không lấy nghĩa từ website miễn phí rồi suy ra quyền đóng gói. Vì vậy N4–N1 báo thiếu nghĩa Việt và N5 dùng bản dịch có trạng thái chờ duyệt. Phase 3 đã bổ sung cấu tạo và biến thể ngữ cảnh từ KanjiVG; các quan hệ biểu âm/biểu nghĩa vẫn rỗng có chủ ý.
+
+## Phase 7.1 / final polish
+
+Vietnamese editorial completion uses the same pinned KANJIDIC2/JMdict snapshots. New batches, prior values, exact locators, independent-pending status and LF-normalized SHA-256 inputs are recorded in data/knowledge-manifest.json and data/completion-manifest.json. Supplementary Kanji Pedia references (undated entries consulted 2026-12-02) are bibliographic factual checks only; no website text is redistributed or relicensed. See data/knowledge-completion-review.json for exact URLs, transformations, rights and open terminology issues.
+
+Phase 10 hides provenance from ordinary learning views while preserving canonical evidence, snapshots and license notices. The offline About dialog contains dataset source attributions, Unicode permission notice and the full ts-fsrs MIT notice. Hidden HSK references remain labeled Chinese-only in provenance. No new handwriting data or independent linguistic review is claimed.

@@ -5,7 +5,7 @@ Phase 0–1 và hardening đã triển khai. Phase 2 thêm taxonomy và workspac
 | Phase | Nội dung | Trạng thái |
 | --- | --- | --- |
 | 0 | Project Foundation | Audit, tài liệu, schema, build và kiểm thử đã triển khai |
-| 1 | Vietnamese-first Data | Đủ trường cho 84 N5; bản dịch chờ thẩm định độc lập; N4–N1 chưa đủ nghĩa Việt |
+| 1 | Vietnamese-first Data | Có nghĩa Việt cho 2.383 chữ sau Phase 7.1; bản dịch vẫn chờ thẩm định độc lập |
 | 2 | Multidimensional Classification | Đã có chủ đề/bộ thủ/bộ lọc; Phase 3 đã bổ sung 2.084 gán cấu trúc có căn cứ |
 | 3 | Kanji Knowledge Graph & Recursive Decomposition | Đã có cây occurrence KanjiVG, truy ngược, graph/DNA và tô nét; giữ các giới hạn nguồn |
 | 4 | Component Explorer, Radical Explorer, Kanji Families & Handwriting Search | Đã có explorer/họ hình dạng, canvas, Top 10 và Lab; nhận diện thử nghiệm, benchmark chữ viết tay thật NOT RUN |
@@ -14,7 +14,7 @@ Phase 0–1 và hardening đã triển khai. Phase 2 thêm taxonomy và workspac
 | 7 | Contextual Vocabulary, Readings & Example Sentences | Đã có 820 nghĩa Việt canonical, lexical JMdict chọn lọc, Reading Map/câu/Reading Mode; N2/N1 và nhiều sense còn thiếu, thẩm định độc lập pending |
 | 8 | Kanji Builder, Practice & Spaced Repetition | Đã có eligibility/practice, FSRS-6, phiên ôn, Builder và luyện nét tự đánh giá; storage hữu hạn và quality backlog giữ rõ |
 | 9 | Personalized Learning Path | Đã có mô hình 8 kỹ năng, kế hoạch giải thích được, bản đồ cục bộ, điểm yếu/analytics và archive có kiểm chứng; storage/browser/review giới hạn được ghi rõ |
-| 10 | Offline Packaging & Final Polish | Chưa hoàn thiện toàn diện; dữ liệu Phase 1 đã được nhúng offline |
+| 10 | Offline Packaging & Final Polish | Đã dọn giao diện học, gom ghi công offline, chặn file nhập quá lớn và kiểm các luồng; mức sẵn sàng và NOT RUN ghi trong báo cáo cuối |
 
 Phase 3 giữ riêng ngữ cảnh SVG, không thay subtree bằng phân rã đứng riêng của ký tự. Nhãn phon chỉ là metadata chưa thẩm định; không tạo cạnh biểu âm/biểu nghĩa hoặc từ nguyên.
 
@@ -36,4 +36,4 @@ Phase 8 đã triển khai [practice/Builder/SRS](docs/PHASE_8_PRACTICE_SRS.md), 
 
 Phase 9 đã triển khai [lộ trình cá nhân](docs/PHASE_9_PERSONALIZED_LEARNING.md), giữ due FSRS và canonical knowledge. localStorage + archive/checkpoint được chọn sau probe IndexedDB/file://; compact cần read-back verification và xác nhận, không prune. Giới hạn 3 MiB/card states, bộ archive bên ngoài, một tab ghi và phạm vi lịch sử được giữ rõ. Simulation là kiểm thử phần mềm, không chứng minh hiệu quả học.
 
-Trước final release: thực hiện Phase 7.1 theo [kế hoạch](docs/KNOWLEDGE_QUALITY_BACKLOG.md), thẩm định Nhật–Việt độc lập, bổ sung linked sentence targets, đánh giá handwriting thật và browser/accessibility thực tế. Phase 10 mới là đề xuất polish/compatibility/recovery lớn hơn; chưa triển khai, không deploy trong Phase 9.
+Phase 7.1 đã bổ sung 1.563 nghĩa còn thiếu, 192 dòng nghĩa từ, 67 câu liên kết N5/N4 và 14 mapping đơn Kanji có đối chiếu. [Backlog](docs/KNOWLEDGE_QUALITY_BACKLOG.md) vẫn giữ thẩm định độc lập, sense chưa Việt và handwriting thật. Phase 10 đã [đóng gói/dọn UI/kiểm sản phẩm](docs/PHASE_10_FINAL_REPORT.md), không thêm tính năng lớn, merge hoặc deploy. Không coi engineering gates là chứng nhận ngôn ngữ.

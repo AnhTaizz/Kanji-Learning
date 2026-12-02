@@ -1,5 +1,7 @@
 # Quality track — Phase 7.1 trước Phase 10
 
+**Cập nhật sau Phase 7.1:** đã thêm toàn bộ 298 N2 + 1.265 N1 thiếu nghĩa Việt học trước, linked targets đạt N5 84/84 và N4 169/169, thêm 192 dòng nghĩa từ và 14 mapping đơn Kanji. Còn **6.362/6.887 sense chưa Việt**, **4.918 form unresolved**. Nội dung đã biên soạn vẫn **editorial self-review / independent pending**, không đóng phần thẩm định chuyên gia. [Issues thuật ngữ và ngữ cảnh](../data/knowledge-completion-review.json), [báo cáo](PHASE_7_1_COMPLETION.md). Bảng bên dưới là baseline lịch sử trước đợt bổ sung, không phải coverage hiện tại.
+
 Phase 8 không dùng số lượng thẻ để thay cho chất lượng nội dung. Những khoảng trống của Phase 7 vẫn được giữ trong coverage và hàng chờ duyệt.
 
 Phase 9 giữ nguyên toàn bộ số liệu dưới đây. Lộ trình/cá nhân hóa không đóng bất kỳ mục thẩm định ngôn ngữ hoặc handwriting nào. Thực hiện sau Phase 9, trước final release theo thứ tự: (1) sửa lỗi N5/N4 ảnh hưởng đáp án và linked sentence targets; (2) từng batch nghĩa N2/N1 và sense Việt có locator/restrictions, giữ bản trước; (3) đối chiếu reading unresolved với nguồn, giữ nguyên từ khi chưa đủ căn cứ; (4) người duyệt Nhật–Việt thực tế và tập handwriting thật có protocol/provenance riêng. Mỗi batch chạy coverage/source/build/regression, cập nhật card signature và báo rõ lịch nội dung cũ; không tạo review giả để chuyển lịch sang nội dung mới. Chỉ đóng phạm vi được người duyệt thực tế xác nhận.

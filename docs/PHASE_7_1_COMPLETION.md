@@ -28,7 +28,7 @@ Eligible catalog sau build: **23.239 card**, trước 19.350. Số card không l
 
 Canonical JSON/coverage/review queue được rebuild từ inputs, không sửa generated JSON để thay curation. Graph, glyph paths/occurrences, recognition templates, old translations, notes/status và personal history không bị xóa. Runtime vẫn Vanilla JS/single-file offline; Phase 10 mới dọn UI, không đổi architecture.
 
-Engineering gates và final artifact xem báo cáo Phase 10 sau tích hợp. Bản phase này cần data/source/checksum/rebuild và API checks; không lấy structural validation làm linguistic review.
+Data/source/checksum, 9 data suites/rebuild và 165 API regression Phase 9 đều PASS. Engineering gates và artifact cuối sau UI integration xem [báo cáo Phase 10](PHASE_10_FINAL_REPORT.md); không lấy structural validation làm linguistic review.
 
 ## Chưa hoàn tất
 
