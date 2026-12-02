@@ -305,9 +305,9 @@ window.KanjiGraphUI = (() => {
     const positions = new Map();
     const centerItem = items[0];
     const peers = items.slice(1);
-    const cols = Math.min(6, Math.max(2, Math.ceil(Math.sqrt(peers.length * 1.4))));
+    const cols = Math.min(6, Math.max(1, Math.min(peers.length, Math.ceil(Math.sqrt(peers.length * 1.4)))));
     const stepX = 220, stepY = 160;
-    const gridWidth = (Math.min(cols, Math.max(1, peers.length)) - 1) * stepX;
+    const gridWidth = (cols - 1) * stepX;
     const centerX = gridWidth / 2;
     if (centerItem) positions.set(centerItem.id, { x: centerX, y: 96 });
     peers.forEach((item, i) => {
@@ -374,10 +374,12 @@ window.KanjiGraphUI = (() => {
         'data-node': item.nodeId,
         'aria-label': `${name(n)} — ${hv(n)} — ${meaning(n)}`,
       });
-      g.appendChild(svg('rect', { x: -96, y: -62, width: 192, height: 128, rx: 12 }));
-      g.appendChild(svg('text', { y: -10, class: 'node-char' }, [...(n?.character || '')].length === 1 ? n.character : '◇'));
-      g.appendChild(svg('text', { y: 18, class: 'node-hv' }, hv(n).slice(0, 22)));
-      g.appendChild(svg('text', { y: 40, class: 'node-meaning' }, meaning(n).slice(0, 24)));
+      const hasTag = Boolean(item.sharedTag);
+      g.appendChild(svg('rect', { x: -96, y: hasTag ? -68 : -62, width: 192, height: hasTag ? 138 : 128, rx: 12 }));
+      if (hasTag) g.appendChild(svg('text', { y: -48, class: 'node-tag' }, item.sharedTag.slice(0, 24)));
+      g.appendChild(svg('text', { y: hasTag ? -4 : -10, class: 'node-char' }, [...(n?.character || '')].length === 1 ? n.character : '◇'));
+      g.appendChild(svg('text', { y: hasTag ? 24 : 18, class: 'node-hv' }, hv(n).slice(0, 22)));
+      g.appendChild(svg('text', { y: hasTag ? 46 : 40, class: 'node-meaning' }, meaning(n).slice(0, 24)));
       nodeEvents(g, item.value || item.id, item.occurrence);
       container.appendChild(g);
 
@@ -489,7 +491,7 @@ window.KanjiGraphUI = (() => {
     drawVector(c);
     showEvidence(c.occurrence);
 
-    let total = 0, truncated = false, relation = 'HAS_COMPONENT';
+    let total = 0, truncated = false, relation = 'HAS_COMPONENT', directLabels = [];
     if (mode === 'dna') {
       truncated = Boolean(drawDna());
       total = visible.length;
@@ -501,7 +503,7 @@ window.KanjiGraphUI = (() => {
       drawGraph(visible, subgraph.edges);
     } else {
       const levels = $('graphUseLevels').checked ? levelScope : [];
-      let rows = [];
+      let rows = [], sharedByRow = new Map();
       if (mode === 'reverse') {
         const result = engine.lookup(c.node.id, { recursive: $('graphRecursive').checked, levels, limit: 24 });
         rows = result.rows; total = result.total; relation = 'HAS_COMPONENT';
@@ -509,8 +511,36 @@ window.KanjiGraphUI = (() => {
         rows = engine.sameRadical(c.node.id).filter(r => r.id !== c.node.id && (!levels.length || levels.includes(r.jlptLevel)));
         total = rows.length; rows = rows.slice(0, 24); relation = 'HAS_RADICAL';
       } else {
-        const result = engine.sharedComponents(center, { levels, limit: 24 });
-        rows = result.rows; total = result.total; relation = 'SHARED_COMPONENT';
+        // Use direct meaningful components (e.g. 試 -> 言, 式) instead of deep 1-stroke primitives (口, 丶, 工)
+        const seenParts = new Map();
+        for (const o of engine.componentsOf(c.occurrence?.id || c.node.id, false)) {
+          if (!o.element || o.partial || o.incompleteParts || o.selfElementSubset) continue;
+          const key = o.physicalNodeId || o.nodeId;
+          if (!seenParts.has(key)) seenParts.set(key, o.element);
+        }
+        directLabels = [...seenParts.values()];
+        const partTotals = new Map();
+        const rowMap = new Map();
+        for (const [key, label] of seenParts.entries()) {
+          const found = engine.lookup(key, { recursive: true, levels }).rows.filter(r => r.id !== c.node.id);
+          partTotals.set(label, found.length);
+          for (const row of found) {
+            rowMap.set(row.id, row);
+            if (!sharedByRow.has(row.id)) sharedByRow.set(row.id, []);
+            sharedByRow.get(row.id).push(label);
+          }
+        }
+        const allMatches = [...rowMap.values()].sort((a, b) => {
+          const la = sharedByRow.get(a.id), lb = sharedByRow.get(b.id);
+          if (lb.length !== la.length) return lb.length - la.length;
+          const minA = Math.min(...la.map(x => partTotals.get(x) || 9999));
+          const minB = Math.min(...lb.map(x => partTotals.get(x) || 9999));
+          if (minA !== minB) return minA - minB;
+          return (a.frequency ?? 99999) - (b.frequency ?? 99999);
+        });
+        total = allMatches.length;
+        rows = allMatches.slice(0, 24);
+        relation = 'SHARED_COMPONENT';
       }
       if (relation === 'HAS_RADICAL') {
         const physical = engine.findNode(c.node.physicalNodeId) || c.node;
@@ -523,16 +553,29 @@ window.KanjiGraphUI = (() => {
         for (const edge of engine.dictionaryEdges.filter(e => e.type === 'RADICAL_VARIANT' && e.target === radicalId)) { visible.push({ id: 'variant:' + edge.source, nodeId: edge.source, value: edge.source, depth: 1 }); edges.push({ source: 'variant:' + edge.source, target: groupId, type: 'RADICAL_VARIANT' }); }
         drawGraph(visible, edges, { relation });
       } else {
-        visible = [{ id: 'center', nodeId: c.node.id, value: center, depth: 0 }, ...rows.map(r => ({ id: 'peer:' + r.id, nodeId: r.id, value: r.id, depth: 1 }))];
+        visible = [
+          { id: 'center', nodeId: c.node.id, value: center, depth: 0 },
+          ...rows.map(r => {
+            const labels = sharedByRow.get(r.id);
+            return { id: 'peer:' + r.id, nodeId: r.id, value: r.id, depth: 1, sharedTag: labels ? 'Chung ' + labels.join(' · ') : '' };
+          }),
+        ];
         drawGraph(visible, rows.map(r => ({ source: mode === 'reverse' ? 'peer:' + r.id : 'center', target: mode === 'reverse' ? 'center' : 'peer:' + r.id, type: relation })), { relation });
       }
       truncated = total > rows.length;
-      if (!rows.length) { $('graphEmpty').classList.remove('hidden'); $('graphEmpty').textContent = 'Không có chữ phù hợp với cấp đang chọn.'; }
+      if (!rows.length) {
+        $('graphEmpty').classList.remove('hidden');
+        $('graphEmpty').textContent = relation === 'SHARED_COMPONENT'
+          ? (directLabels.length
+            ? `Không có chữ nào trong cấp đang chọn chung thành phần trực tiếp (${directLabels.join(', ')}).${levels.length ? ' Thử bỏ chọn "Theo cấp" để xem toàn bộ N5–N1.' : ''}`
+            : 'Chữ này là thành phần đơn (không tách thêm bộ phận trực tiếp). Chuyển sang "Truy ngược" để xem các chữ chứa nó.')
+          : 'Không có chữ phù hợp với cấp đang chọn.';
+      }
     }
 
     $('graphCount').textContent = mode === 'decomposition' || mode === 'dna'
       ? `${visible.length} thành phần${truncated ? ' · còn nhánh chưa mở' : ''}`
-      : `${total} chữ · hiện ${Math.min(24, total)} · ${relation === 'HAS_RADICAL' ? 'cùng bộ thủ' : relation === 'SHARED_COMPONENT' ? 'chung nhãn hình dạng' : 'chứa thành phần này'}`;
+      : `${total} chữ · hiện ${Math.min(24, total)} · ${relation === 'HAS_RADICAL' ? 'cùng bộ thủ' : relation === 'SHARED_COMPONENT' ? `chung nhãn hình dạng${directLabels.length ? ' (' + directLabels.join(', ') + ')' : ''}` : 'chứa thành phần này'}`;
     if (isComponent()) renderComponentDetail();
     window.KanjiWorkspace?.detail();
     metrics.renders.push(performance.now() - started);
