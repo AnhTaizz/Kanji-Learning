@@ -1,0 +1,72 @@
+{
+  "baseline": "b1f22b571fa1e76d7a36d6ae96892d4aa5f40bf5",
+  "date": "2026-12-03",
+  "htmlSha256": "833d63e9ab37cc593d1c5db705bf6a1b27851f55052d200b2dc5b875e9a0f92b",
+  "manifestSha256": "d6148b81fb18a58c901b9a6a84c7205a4d9272d7bf2567c05ef7558e34ed1d3a",
+  "vocabulary": {
+    "senses": 6892,
+    "withVietnamese": 6892,
+    "remaining": 0,
+    "newSinceBaseline": 4550
+  },
+  "mnemonics": {
+    "targetKanji": 2383,
+    "coveredKanji": 1191,
+    "variants": 3573
+  },
+  "topics": {
+    "N5": {
+      "total": 84,
+      "withTopic": 84
+    },
+    "N4": {
+      "total": 169,
+      "withTopic": 169
+    },
+    "N3": {
+      "total": 387,
+      "withTopic": 387
+    },
+    "N2": {
+      "total": 398,
+      "withTopic": 398
+    },
+    "N1": {
+      "total": 1345,
+      "withTopic": 1345
+    }
+  },
+  "validation": "PASS 47/47 suites after one isolated-fixture correction; original failed attempt retained",
+  "visualSelfReview": {
+    "scope": "Four current Word/Focus originals at desktop/mobile inspected at full resolution. UI frozen; no claim of repeating the previous 180-image visual review.",
+    "files": [
+      {
+        "file": "1366-light-word.png",
+        "sha256": "0fa6aea52dd2f98e53f04494f645bb9b66eed907c91da7136fdaede6f5407109",
+        "status": "PASS",
+        "observation": "Kana, word meanings, per-character Han Viet and source-backed part kana remain legible; Focus tips and mobile navigation reachable; no unexpected horizontal overflow."
+      },
+      {
+        "file": "390-light-word.png",
+        "sha256": "6a0c6ac2a797a09fb0bbefc4c181505450326ac4e80c91512993a815f5256ad1",
+        "status": "PASS",
+        "observation": "Kana, word meanings, per-character Han Viet and source-backed part kana remain legible; Focus tips and mobile navigation reachable; no unexpected horizontal overflow."
+      },
+      {
+        "file": "1366-light-focus.png",
+        "sha256": "c208e7344d880d14e618c719b2655f703752f08fb6fd745839eab14695201ddf",
+        "status": "PASS",
+        "observation": "Kana, word meanings, per-character Han Viet and source-backed part kana remain legible; Focus tips and mobile navigation reachable; no unexpected horizontal overflow."
+      },
+      {
+        "file": "390-light-focus.png",
+        "sha256": "676d33d1dd455785bbcff94860ab641894e90a42d5e751da0e13f6799dd4794b",
+        "status": "PASS",
+        "observation": "Kana, word meanings, per-character Han Viet and source-backed part kana remain legible; Focus tips and mobile navigation reachable; no unexpected horizontal overflow."
+      }
+    ]
+  },
+  "independentHumanReview": false,
+  "phaseStatus": "IN PROGRESS",
+  "pending": "All remaining mnemonic packets authored, not yet integrated; contextual HV/component dictionary research and corrections remain in progress."
+}

@@ -4,17 +4,19 @@ Baseline: PR #14, `0f56f68c55d1cc6c083788c0b931e3c91f71db26`.
 Branch: `feat/phase-10.4-knowledge-visual-learning`. Work is in progress; no merge or deployment.
 Stacked draft: [PR #15](https://github.com/AnhTaizz/Kanji-Learning/pull/15), targeting the unchanged Phase 10.3 branch.
 
-Continuation baseline: `1873ab3b5aebe9bc5d62a41ad61acfe9cbc4fc04`. Current checkpoint: 46 accepted batches, with 1,775 new Vietnamese senses, 1,500 new mnemonic variants for 500 Kanji, 459 radical/component labels and topic curation for 1,075 Kanji. Two additional radical labels use separately checked Japanese old/new form evidence. There are 234 contextual Hán Việt selections. The inventory audit does not imply completed contextual review of every character. **Phase 10.4 remains incomplete.**
+Latest data continuation starts from `b1f22b571fa1e76d7a36d6ae96892d4aa5f40bf5`. [Completion milestone 2](evidence/phase10.4/completion-milestone-2/checkpoint.json) adds all 4,550 previously missing Vietnamese senses and all 1,142 missing N1 topic assignments. It also integrates 1,800 mnemonic variants for 600 more Kanji. The interface is frozen. Remaining authored mnemonic packets await serial acceptance; semantic corrections, contextual Hán Việt review and component research continue. **Phase 10.4 remains incomplete.**
 
 | Coverage | Present | Remaining |
 | --- | ---: | ---: |
-| Vietnamese lexical senses | 2,342 / 6,892 | 4,550 |
-| Mnemonic variants | 1,773 / 7,149 | 5,376 |
-| Kanji with three mnemonic variants | 591 / 2,383 | 1,792 |
+| Vietnamese lexical senses | 6,892 / 6,892 | 0 |
+| Mnemonic variants | 3,573 / 7,149 | 3,576 |
+| Kanji with three mnemonic variants | 1,191 / 2,383 | 1,192 |
 | Radical Vietnamese labels | 214 / 214 | 0 |
 | Named component Vietnamese labels | 313 / 383 | 70 |
 
-Topic coverage is N5 84/84, N4 169/169, N3 387/387, **N2 398/398** and N1 203/1,345. Missing labels without adequate Japanese dictionary evidence remain explicit gaps; shape fragments receive no invented meanings.
+Topic coverage is N5 84/84, N4 169/169, N3 387/387, N2 398/398 and N1 1,345/1,345. Missing labels without adequate Japanese dictionary evidence remain explicit gaps; shape fragments receive no invented meanings. Numeric coverage does not certify linguistic correctness or independent human review.
+
+Milestone 2 passes [47/47 suites after one fixture correction](evidence/phase10.4/completion-milestone-2/quality-gates-final.json), including deterministic offline rebuild. The [first attempt](evidence/phase10.4/completion-milestone-2/quality-gates-first-attempt.json) retains the lexical regression failure: it assumed production data must still contain an untranslated sense. Four related API/browser checks now use explicit cloned or isolated-page missing-data fixtures; no missing sense was introduced into shipped knowledge. Four current Word/Focus screenshots were inspected at full resolution. The previous 180-image review below belongs to the earlier UX checkpoint, not this data build.
 
 `data/enrichment-manifest.json` records accepted authored batches, normalized TSV checksums and hashes of their exact dictionary inputs. `scripts/enrichment_batch.py` prepares inputs and accepts explicitly reviewed prose; it does not generate translations or mnemonic templates. Rebuilds reject duplicate targets, changed checksums, source drift and overwriting an existing translation. `data/enrichment-coverage.json` reports actual coverage and every remaining gap.
 
@@ -32,7 +34,7 @@ The new Word workspace replaces the narrow drawer for learner navigation. The sh
 
 Validation is recorded per run. `tests/phase10-4-data.cjs` checks overlays, source preservation, coverage, identities and schedule compatibility. `tests/phase10-4-browser.cjs` opens the actual offline HTML in an isolated context, exercises navigation and captures ten views at 1366×768, 1920×1080 and 390×844 in both themes. Screenshot capture alone is not visual approval; images must be inspected separately. Existing nine data, seventeen API and seventeen browser suites remain required.
 
-The current checkpoint passes **47/47 suites**: 9 data (including deterministic offline rebuild), 17 API, 17 browser and four Phase 10.4 regressions. A Phase 9 capture/navigation timeout passed when the complete suite was retried on identical HTML with unchanged tests. [Complete results](evidence/phase10.4/quality-gates-data-api-browser-enrichment.json) retain final statuses and earlier failed attempts. Historical-engine comparisons verify more than 20,000 unchanged question/answer/context signatures. The corrected 会 answer receives a different content key; prior cards, schedules and events remain recoverable. No learner localStorage is cleared.
+The earlier UX checkpoint passed **47/47 suites**: 9 data (including deterministic offline rebuild), 17 API, 17 browser and four Phase 10.4 regressions. A Phase 9 capture/navigation timeout passed when the complete suite was retried on identical HTML with unchanged tests. [Complete results](evidence/phase10.4/quality-gates-data-api-browser-enrichment.json) retain final statuses and earlier failed attempts. Historical-engine comparisons verify more than 20,000 unchanged question/answer/context signatures. The corrected 会 answer receives a different content key; prior cards, schedules and events remain recoverable. No learner localStorage is cleared.
 
 The [separate visual self-review](evidence/phase10.4/visual-review.json) covers 180 original screenshots and 18 contact sheets at 1366×768, 1920×1080 and 390×844, light/dark. It includes ten workspaces, recall/answer, Word, Explorer/pickers, DNA center/Fit and twelve Focus cases. All 180 PNG hashes were compared with the complete earlier inspection: 164 are identical and all 16 changed originals were inspected at full resolution. Native fullscreen results and their actual status are retained separately. Inspection found left-aligned Fit; a new unchanged geometry assertion then caught a 7.5px shift when native scrollbars disappeared. The fix remeasures layout before fitting. Source-derived mouse traces establish handwriting UI integration, not real handwriting accuracy. **NOT RUN:** native Ctrl+plus browser zoom (CDP checks are separate), physical touch/stylus, screen reader, Firefox/WebKit, real handwriting corpus and independent human linguistic review.
 
@@ -48,4 +50,4 @@ The revision ledger retains old prose and hashes, including the school-subject s
 
 The separately committed Graph Related change `083864e` is preserved. Earlier supplemental captures for 試, 処理, 住処, 容易 and 貿易 remain associated with their prior HTML hash in [supplemental review](evidence/phase10.4/supplemental/visual-review.json). Their permanent API/browser regressions remain required; the engineering sense of 降伏 is separate from surrender, with a [Japanese terminology cross-check](evidence/phase10.4/supplemental/technical-sense-review.json).
 
-Remaining work includes the full sense/mnemonic backlog, broader topic/component curation and outstanding global Hán Việt cases. Consult generated coverage instead of treating a checkpoint as completion. Validation and image review results are recorded with the evidence for each checkpoint.
+Remaining work includes accepting the rest of the authored mnemonics, applying semantic corrections from cross-review, researching component gaps and completing global Hán Việt cases. Consult generated coverage instead of treating a checkpoint as completion. Validation and image review results are recorded with the evidence for each checkpoint.
