@@ -1,0 +1,176 @@
+{
+  "method": "Actual UI pointer clicks and observed scroll events in isolated offline contexts; setup excluded per step. Scroll events are not assumed to equal wheel gestures.",
+  "rows": [
+    {
+      "width": 1366,
+      "height": 768,
+      "name": "Open whole word card",
+      "actions": {
+        "pointerClicks": 1,
+        "activations": 1,
+        "scrollEvents": 0
+      },
+      "expectedMode": "word",
+      "actualMode": "word"
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "name": "Open constituent Kanji",
+      "actions": {
+        "pointerClicks": 1,
+        "activations": 1,
+        "scrollEvents": 0
+      },
+      "expectedMode": "library",
+      "actualMode": "library"
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "name": "Back to exact Word",
+      "actions": {
+        "pointerClicks": 1,
+        "activations": 1,
+        "scrollEvents": 0
+      },
+      "expectedMode": "word",
+      "actualMode": "word"
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "name": "Open all 214 radicals",
+      "actions": {
+        "pointerClicks": 1,
+        "activations": 1,
+        "scrollEvents": 0
+      },
+      "radicals": 214
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "name": "Open advanced component library",
+      "actions": {
+        "pointerClicks": 1,
+        "activations": 1,
+        "scrollEvents": 0
+      }
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "name": "Open whole word card",
+      "actions": {
+        "pointerClicks": 1,
+        "activations": 1,
+        "scrollEvents": 0
+      },
+      "expectedMode": "word",
+      "actualMode": "word"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "name": "Open constituent Kanji",
+      "actions": {
+        "pointerClicks": 1,
+        "activations": 1,
+        "scrollEvents": 0
+      },
+      "expectedMode": "library",
+      "actualMode": "library"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "name": "Back to exact Word",
+      "actions": {
+        "pointerClicks": 1,
+        "activations": 1,
+        "scrollEvents": 0
+      },
+      "expectedMode": "word",
+      "actualMode": "word"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "name": "Open all 214 radicals",
+      "actions": {
+        "pointerClicks": 1,
+        "activations": 1,
+        "scrollEvents": 0
+      },
+      "radicals": 214
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "name": "Open advanced component library",
+      "actions": {
+        "pointerClicks": 1,
+        "activations": 1,
+        "scrollEvents": 0
+      }
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "name": "Open whole word card",
+      "actions": {
+        "pointerClicks": 1,
+        "activations": 1,
+        "scrollEvents": 0
+      },
+      "expectedMode": "word",
+      "actualMode": "word"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "name": "Open constituent Kanji",
+      "actions": {
+        "pointerClicks": 1,
+        "activations": 1,
+        "scrollEvents": 0
+      },
+      "expectedMode": "library",
+      "actualMode": "library"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "name": "Back to exact Word",
+      "actions": {
+        "pointerClicks": 1,
+        "activations": 1,
+        "scrollEvents": 0
+      },
+      "expectedMode": "word",
+      "actualMode": "word"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "name": "Open all 214 radicals",
+      "actions": {
+        "pointerClicks": 1,
+        "activations": 1,
+        "scrollEvents": 0
+      },
+      "radicals": 214
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "name": "Open advanced component library",
+      "actions": {
+        "pointerClicks": 1,
+        "activations": 1,
+        "scrollEvents": 0
+      }
+    }
+  ]
+}
