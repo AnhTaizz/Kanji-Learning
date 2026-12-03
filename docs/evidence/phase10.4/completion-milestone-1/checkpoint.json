@@ -1,0 +1,41 @@
+{
+  "baseline": "b1f22b571fa1e76d7a36d6ae96892d4aa5f40bf5",
+  "date": "2026-12-03",
+  "htmlSha256": "65895c84d2c7e77020f560b44066a09f689a1025d220d3b3e3ed7da9c982ee78",
+  "manifestSha256Normalized": "f82783ed5a9465f8bdacad8b5fc788bc0eba46ea33f8c39aa35ffcffe757be8f",
+  "acceptedCheckpoints": 17,
+  "vocabulary": {
+    "present": 3442,
+    "remaining": 3450
+  },
+  "mnemonics": {
+    "present": 2133,
+    "coveredKanji": 711
+  },
+  "topics": {
+    "N5": {
+      "total": 84,
+      "withTopic": 84
+    },
+    "N4": {
+      "total": 169,
+      "withTopic": 169
+    },
+    "N3": {
+      "total": 387,
+      "withTopic": 387
+    },
+    "N2": {
+      "total": 398,
+      "withTopic": 398
+    },
+    "N1": {
+      "total": 1345,
+      "withTopic": 503
+    }
+  },
+  "validation": "PASS 10 incremental data/API suites; no FE changes",
+  "browser": "NOT RUN at this batch milestone; full regression deferred to larger milestone and phase final",
+  "independentHumanReview": false,
+  "phaseStatus": "IN PROGRESS"
+}
