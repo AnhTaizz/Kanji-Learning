@@ -7,7 +7,7 @@ window.KanjiExplorerUI = (() => {
   let contextNodeId = null, detailView = false;
   const recentIds = [];
   const positions = { left: 'Trái', right: 'Phải', top: 'Trên', bottom: 'Dưới', middle: 'Giữa', nyo: 'Trái-dưới', tare: 'Trái-trên' };
-  const label = node => node?.character || '◇';
+  const label = node => [...(node?.character||'')].length===1 ? node.character : '◇';
   const hv = node => engine.metadata(node.id)?.hanViet || '';
   const meaning = node => graph.knowledge(node)?.meaningVi || '';
   let componentReturnFocus=null;

@@ -250,7 +250,7 @@ window.KanjiWorkspace = (() => {
       else {renderList();renderDetail();}
       window.KanjiLexiconUI?.restore(target.lexical);
       detail();applyLayout();
-      for(const [id,top] of Object.entries(target.scroll))if($(id))$(id).scrollTop=top;
+      for(const [id,top] of Object.entries(target.scroll))if($(id)&&!(id==='graphDna'&&target.mode==='graph'))$(id).scrollTop=top;
       const fallback={library:'charList',focus:'focusReveal',graph:'graphHome',word:'wordLearningContent',reading:'readingSentenceSelect',practice:'practiceDue'}[target.mode];
       if(target.focus?.isConnected&&target.focus.getClientRects().length)target.focus.focus({preventScroll:true});
       else $(fallback)?.focus({preventScroll:true});

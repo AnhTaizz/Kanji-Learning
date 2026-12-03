@@ -16,11 +16,11 @@ window.KanjiGraphUI = (() => {
   let history = [], historyIndex = -1, mode = 'decomposition';
   let expanded = new Set(), collapsed = new Set(), view = { x: 0, y: 0, scale: 1 };
   let visible = [], currentGlyph = null, scene = null, cameraReady = false, cameraMode = 'free';
-  let vectorCollapsed = matchMedia('(max-width:650px)').matches, vectorUserChoice = false, dnaNeedsCenter = true, dnaScale = 1, dnaCameraMode = 'center';
+  let vectorCollapsed = matchMedia('(max-width:650px)').matches, vectorUserChoice = false, dnaNeedsCenter = true, dnaScale = 1, dnaCameraMode = 'center-top';
   let dnaSize={width:0,height:0};
   const metrics = { renders: [], navigations: [], expansions: [] };
 
-  const name = node => node?.character || 'Nhóm nét';
+  const name = node => [...(node?.character||'')].length===1 ? node.character : 'Nhóm nét';
   const kind = node => node?.jlptLevel ? 'Kanji' : node?.number ? 'Bộ thủ' : node?.kind === 'variant' ? 'Biến thể' : node?.kind === 'fragment' ? 'Nhóm nét' : 'Thành phần';
   const hv = node => engine.knowledge(node)?.hanViet || 'Chưa có Hán Việt';
   const meaning = node => engine.knowledge(node)?.meaningVi || (node?.kind === 'fragment' ? 'Nhóm nét' : 'Chưa có nghĩa Việt');
@@ -99,7 +99,7 @@ window.KanjiGraphUI = (() => {
     if (workspaceHistory && remember && center && center !== value && window.KanjiWorkspace?.mode === 'graph') window.KanjiWorkspace.checkpoint();
     center = value;
     dnaScale = 1;
-    dnaCameraMode = 'center';
+    dnaCameraMode = 'center-top';
     dnaNeedsCenter = true;
     expanded = new Set();
     collapsed = new Set();
@@ -466,15 +466,26 @@ window.KanjiGraphUI = (() => {
     applyDnaScale();
     if(dnaCameraMode==='fit')fitAll();
     if (dnaNeedsCenter) {
-      centerDna();
+      centerDna(true);
       dnaNeedsCenter = false;
     }
     return tree.truncated||visible.some(i=>i.occurrence.children.length&&!visible.some(c=>c.occurrence.parentId===i.id));
   }
 
-  function applyDnaScale(){const tree=$('graphDna').firstElementChild;if(tree)tree.style.zoom=String(dnaScale);}
-  function centerDna(){const panel=$('graphDna'),root=panel.querySelector('.dna-node-btn');if(!root)return;const b=panel.getBoundingClientRect(),n=root.getBoundingClientRect();panel.scrollLeft+=n.left+n.width/2-b.left-panel.clientWidth/2;panel.scrollTop=0;}
-  function zoomDna(factor,point){const p=$('graphDna');if(!p.firstElementChild?.matches('ul'))return;dnaCameraMode='free';const anchor=point||{x:p.clientWidth/2,y:p.clientHeight/2},old=dnaScale;dnaScale=Math.max(.12,Math.min(3.5,old*factor));const style=getComputedStyle(p),left=parseFloat(style.paddingLeft),top=parseFloat(style.paddingTop),x=(p.scrollLeft+anchor.x-left)/old,y=(p.scrollTop+anchor.y-top)/old;applyDnaScale();p.scrollLeft=x*dnaScale-anchor.x+left;p.scrollTop=y*dnaScale-anchor.y+top;}
+  function applyDnaScale(){
+    const p=$('graphDna'),tree=p.firstElementChild;if(!tree?.matches('ul'))return;
+    // A viewport of empty space around a free camera permits centering and cursor
+    // anchoring even when the tree is smaller than the viewport. Fit removes it.
+    tree.style.zoom=String(dnaScale);
+    const x=dnaCameraMode==='fit'?0:p.clientWidth/dnaScale,y=dnaCameraMode==='fit'?0:p.clientHeight/dnaScale;
+    tree.style.margin=`${y}px ${x}px`;
+  }
+  function centerDna(top=false){const panel=$('graphDna'),root=panel.querySelector('.dna-node-btn');if(!root)return;const b=panel.getBoundingClientRect(),n=root.getBoundingClientRect();panel.scrollLeft+=n.left+n.width/2-b.left-panel.clientWidth/2;panel.scrollTop+=top?n.top-b.top-20:n.top+n.height/2-b.top-panel.clientHeight/2;}
+  function zoomDna(factor,point){
+    const p=$('graphDna'),tree=p.firstElementChild;if(!tree?.matches('ul'))return;
+    const bounds=p.getBoundingClientRect(),anchor=point||{x:p.clientWidth/2,y:p.clientHeight/2},screen={x:bounds.left+anchor.x,y:bounds.top+anchor.y},old=tree.getBoundingClientRect(),world={x:(screen.x-old.left)/dnaScale,y:(screen.y-old.top)/dnaScale};
+    dnaCameraMode='free';dnaScale=Math.max(.12,Math.min(3.5,dnaScale*factor));applyDnaScale();const next=tree.getBoundingClientRect();p.scrollLeft+=next.left+world.x*dnaScale-screen.x;p.scrollTop+=next.top+world.y*dnaScale-screen.y;
+  }
 
   function render() {
     if (!active) return;
@@ -609,7 +620,7 @@ window.KanjiGraphUI = (() => {
   $('graphHome').addEventListener('click', () => { mode = 'decomposition'; if (initial) navigate(initial); });
   $('graphVectorToggle').addEventListener('click', () => { vectorUserChoice = true; vectorCollapsed = !vectorCollapsed; render(); });
   matchMedia('(max-width:650px)').addEventListener('change',e=>{if(!vectorUserChoice){vectorCollapsed=e.matches;if(active)render();}});
-  $('graphModes').addEventListener('click', e => { const b = e.target.closest('[data-graph-mode]'); if (b) { mode = b.dataset.graphMode; dnaNeedsCenter = true; cameraReady = false; cameraMode = 'free'; render(); } });
+  $('graphModes').addEventListener('click', e => { const b = e.target.closest('[data-graph-mode]'); if (b) { mode = b.dataset.graphMode; if(mode==='dna')dnaCameraMode='center-top'; dnaNeedsCenter = true; cameraReady = false; cameraMode = 'free'; render(); } });
   for (const id of ['graphDepth', 'graphRecursive', 'graphRelatedKind', 'graphUseLevels']) $(id).addEventListener('change', () => { cameraReady = false; cameraMode = 'free'; render(); });
   $('graphStandalone').addEventListener('click', () => { const n = context()?.node; if (n) navigate(n.physicalNodeId || n.id); });
   $('graphZoomIn').addEventListener('click', () => zoom(1.2));
@@ -619,10 +630,17 @@ window.KanjiGraphUI = (() => {
   $('graphSvg').addEventListener('wheel', e => { e.preventDefault(); zoom(Math.exp(-Math.max(-180, Math.min(180, e.deltaY)) * 0.0025), canvasPoint(e)); }, { passive: false });
   $('graphDna').addEventListener('wheel',e=>{e.preventDefault();const b=$('graphDna').getBoundingClientRect();zoomDna(Math.exp(-Math.max(-180,Math.min(180,e.deltaY))*.0025),{x:e.clientX-b.left,y:e.clientY-b.top});},{passive:false});
   let dnaDrag=null;
-  $('graphDna').addEventListener('pointerdown',e=>{if(e.button!==0||e.target.closest('button'))return;dnaCameraMode='free';const p=$('graphDna');dnaDrag={id:e.pointerId,x:e.clientX,y:e.clientY,left:p.scrollLeft,top:p.scrollTop};p.setPointerCapture(e.pointerId)});
+  $('graphDna').addEventListener('pointerdown',e=>{if(e.button!==0||e.target.closest('button'))return;const p=$('graphDna'),tree=p.firstElementChild;if(!tree?.matches('ul'))return;const old=tree.getBoundingClientRect();dnaCameraMode='free';applyDnaScale();const next=tree.getBoundingClientRect();p.scrollLeft+=next.left-old.left;p.scrollTop+=next.top-old.top;dnaDrag={id:e.pointerId,x:e.clientX,y:e.clientY,left:p.scrollLeft,top:p.scrollTop};p.setPointerCapture(e.pointerId)});
   $('graphDna').addEventListener('pointermove',e=>{if(dnaDrag?.id!==e.pointerId)return;const p=$('graphDna');p.scrollLeft=dnaDrag.left+dnaDrag.x-e.clientX;p.scrollTop=dnaDrag.top+dnaDrag.y-e.clientY});
   for(const type of ['pointerup','pointercancel'])$('graphDna').addEventListener(type,()=>{dnaDrag=null});
-  new ResizeObserver(()=>{const p=$('graphDna');if(active&&mode==='dna'&&p.getClientRects().length){if(dnaSize.width===p.clientWidth&&dnaSize.height===p.clientHeight)return;dnaSize={width:p.clientWidth,height:p.clientHeight};if(dnaCameraMode==='fit')fitAll();else if(dnaCameraMode==='center')centerDna();}}).observe($('graphDna'));
+  new ResizeObserver(()=>{
+    const p=$('graphDna');if(!active||mode!=='dna'||!p.getClientRects().length)return;
+    if(dnaSize.width===p.clientWidth&&dnaSize.height===p.clientHeight)return;
+    const prior=dnaSize;dnaSize={width:p.clientWidth,height:p.clientHeight};
+    if(dnaCameraMode==='fit')fitAll();
+    else if(dnaCameraMode.startsWith('center')){applyDnaScale();centerDna(dnaCameraMode==='center-top');}
+    else {const tree=p.firstElementChild;if(!tree?.matches('ul'))return;const old=tree.getBoundingClientRect();applyDnaScale();const next=tree.getBoundingClientRect();p.scrollLeft+=next.left-old.left-(dnaSize.width-prior.width)/2;p.scrollTop+=next.top-old.top-(dnaSize.height-prior.height)/2;}
+  }).observe($('graphDna'));
 
   // Pan + 2-finger pinch zoom
   const pointers = new Map();
@@ -688,11 +706,14 @@ window.KanjiGraphUI = (() => {
     get center() { return center; },
     get mode() { return mode; },
     open, close, resume, navigate, render, isComponent, renderComponentDetail, highlightOccurrences, metrics,
-    snapshot: () => ({center,initial,history:history.slice(),historyIndex,mode,expanded:[...expanded],collapsed:[...collapsed],view:{...view},cameraMode,vectorCollapsed,dnaScale,dnaCameraMode,dnaScroll:{left:$('graphDna').scrollLeft,top:$('graphDna').scrollTop},controls:Object.fromEntries(['graphDepth','graphRelatedKind'].map(id=>[id,$(id).value])),recursive:$('graphRecursive').checked,useLevels:$('graphUseLevels').checked}),
+    snapshot: () => ({center,initial,history:history.slice(),historyIndex,mode,expanded:[...expanded],collapsed:[...collapsed],view:{...view},cameraMode,vectorCollapsed,dnaScale,dnaCameraMode,dnaViewport:{width:$('graphDna').clientWidth,height:$('graphDna').clientHeight,paddingLeft:parseFloat(getComputedStyle($('graphDna')).paddingLeft),paddingTop:parseFloat(getComputedStyle($('graphDna')).paddingTop)},dnaScroll:{left:$('graphDna').scrollLeft,top:$('graphDna').scrollTop},controls:Object.fromEntries(['graphDepth','graphRelatedKind'].map(id=>[id,$(id).value])),recursive:$('graphRecursive').checked,useLevels:$('graphUseLevels').checked}),
     restore(s) {if(!s)return;center=s.center;initial=s.initial;history=s.history.slice();historyIndex=s.historyIndex;mode=s.mode;expanded=new Set(s.expanded);collapsed=new Set(s.collapsed);vectorCollapsed=s.vectorCollapsed;
       for(const [id,value] of Object.entries(s.controls))$(id).value=value;$('graphRecursive').checked=s.recursive;$('graphUseLevels').checked=s.useLevels;
       active=true;cameraReady=false;dnaNeedsCenter=false;dnaScale=s.dnaScale||1;dnaCameraMode=s.dnaCameraMode||'free';render();view={...s.view};cameraMode=s.cameraMode;cameraReady=true;applyView();
-      $('graphDna').scrollLeft=s.dnaScroll?.left||0;$('graphDna').scrollTop=s.dnaScroll?.top||0;},
+      const p=$('graphDna'),changed=s.dnaViewport&&(p.clientWidth!==s.dnaViewport.width||p.clientHeight!==s.dnaViewport.height);
+      if(changed&&dnaCameraMode==='fit')fitAll();
+      else if(changed&&dnaCameraMode.startsWith('center'))centerDna(dnaCameraMode==='center-top');
+      else {p.scrollLeft=(s.dnaScroll?.left||0)+(changed?(p.clientWidth-s.dnaViewport.width)/2+parseFloat(getComputedStyle(p).paddingLeft)-(s.dnaViewport.paddingLeft??parseFloat(getComputedStyle(p).paddingLeft)):0);p.scrollTop=(s.dnaScroll?.top||0)+(changed?(p.clientHeight-s.dnaViewport.height)/2+parseFloat(getComputedStyle(p).paddingTop)-(s.dnaViewport.paddingTop??parseFloat(getComputedStyle(p).paddingTop)):0);}},
     getHistory: () => ({ values: history.slice(), index: historyIndex }),
   };
 })();
