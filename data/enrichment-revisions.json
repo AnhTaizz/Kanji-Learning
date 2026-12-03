@@ -73,6 +73,26 @@
       "reasonVi": "Cùng ký tự Unicode 禾 với radical-115 đã có nghĩa Lúa trong curated.json. Tái sử dụng nghĩa bộ thủ đã biên soạn; gloss mô tả hình dáng trong KANJIDIC2 được giữ nguyên trong labelEditorial.input, không dùng làm nghĩa chính. Không thêm cạnh hay thay glyph.",
       "previousSha256": "94340f3572f92c4290ce59e82e22feeddd49cfe0facd492645d8008ae810a223",
       "sha256": "3cfe4b8b73f1f453d92052ec3168b0ccdd690106a416e6aa446ec45026db396a"
+    },
+    {
+      "batchId": "10.4-vocabulary-015",
+      "senseId": "jmdict-1322700:sense:2@b73d8e46647f",
+      "field": "meaningVi",
+      "previousTextVi": "Môn xã hội học đường (tên gọi tắt)",
+      "textVi": "Môn Xã hội (tên gọi tắt môn học)",
+      "reasonVi": "Social studies là môn Xã hội; tránh cách viết liền xã hội học làm người học hiểu thành ngành sociology. Giữ nguyên nghĩa, giới hạn và ví dụ nguồn.",
+      "previousSha256": "6c7e8d171a2671e0cae8d55b8d004cde5eb0daafe12a22bca8002b647152f655",
+      "sha256": "c6ee5e6596303a92f9169e9aa38a8b54b5dce18d5a28e0b8ea8267821995f85d"
+    },
+    {
+      "batchId": "10.4-mnemonics-010",
+      "character": "臓",
+      "field": "componentStory",
+      "previousTextVi": "月 dạng bộ phận cơ thể đứng cạnh 蔵: tưởng tượng một kho kín giữ những cơ quan quan trọng bên trong.",
+      "textVi": "Dạng 月 đứng cạnh 蔵: tưởng tượng một kho kín giữ những cơ quan quan trọng bên trong.",
+      "reasonVi": "Chỉ gọi dạng nét 月 như nguồn occurrence. Câu chuyện về kho và nội tạng là liên tưởng được biên soạn; không khẳng định vai trò biểu nghĩa hoặc nguồn gốc lịch sử của thành phần.",
+      "previousSha256": "bf8d4025f5ec9c8b04bf114fb072687e1e709857c4b99c9a505e28c204f32cb0",
+      "sha256": "02ce3b6acf027bf2399b4e8ef749af51c22da1674124b17d8dfdf342371d4ca2"
     }
   ]
 }

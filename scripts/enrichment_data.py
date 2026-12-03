@@ -98,10 +98,12 @@ def apply_labels(root,bundle,kd):
             if not n or not n.get('number') or n['character']!=row['character'] or n['meaningVi'] or n['character'] in dictionary or source is None or n['id'] in seen:raise ValueError('Invalid radical variant target')
             if row['sourceVersion']!=bundle['sources']['kanjidic2']['sha256Xml'] or row['sourceGlossesEn']!=[v.text for v in source.findall('reading_meaning/rmgroup/meaning') if 'm_lang' not in v.attrib]:raise ValueError('Variant dictionary source drift')
             if not all(isinstance(row[k],str) and row[k].strip() for k in ['meaningVi','version','transformation','rights']) or not all(row[k].startswith('https://') for k in ['identityReference','meaningReference']):raise ValueError('Missing variant-label evidence')
-            seen.add(n['id']);previous={k:copy.deepcopy(n[k]) for k in ['meaningVi','missingFields','validationStatus']}
+            seen.add(n['id']);previous={k:copy.deepcopy(n[k]) for k in ['meaningVi','missingFields','validationStatus','sources']}
             n['meaningVi']=row['meaningVi'];n['missingFields']=[f for f in ['hanViet','meaningVi','strokeCount'] if not n[f]]
             n['validationStatus']='incomplete' if n['missingFields'] else 'source-backed-editorial-review-pending'
-            n['variantLabelEditorial']={'path':'data/radical-variant-labels.json#'+n['id'],'input':copy.deepcopy(row),'previousFields':previous,'reviewStatus':m['reviewStatus'],'sha256':m['sha256']}
+            locator='data/radical-variant-labels.json#'+n['id']
+            n['sources'].append({'sourceId':'radical-variant-labels','locator':locator,'fields':['meaningVi']})
+            n['variantLabelEditorial']={'sourceId':'radical-variant-labels','path':locator,'input':copy.deepcopy(row),'previousFields':previous,'reviewStatus':m['reviewStatus'],'sha256':m['sha256']}
         bundle['sources']['radical-variant-labels']={'url':'data/radical-variant-labels.json','version':m['sha256'],'license':'Project paraphrases CC-BY-SA-4.0; external definitions not redistributed','attribution':'Japanese old/new form identity: Kanjipedia / National Diet Library Reference Cooperative Database; linked facts only, independent human review pending'}
 
 def apply_topics(root,bundle):

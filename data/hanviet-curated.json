@@ -24,7 +24,7 @@
   "records": {
     "会": {
       "primary": "Hội",
-      "noteVi": "Hội dùng cho gặp gỡ, hội họp và tổ chức. Cối là âm phụ trong ngữ cảnh tính gộp/sổ sách; Hụi giữ như tham chiếu Nôm/khẩu ngữ, không dùng làm mặc định.",
+      "noteVi": "Hội dùng cho gặp gỡ, hội họp và tổ chức. Cối là âm phụ theo ngữ cảnh tính gộp, sổ sách. Hụi chỉ là tham chiếu Nôm, giữ trong evidence và inventory nguồn, không đưa vào đáp án Hán Việt được chấp nhận.",
       "evidence": [
         {
           "sourceId": "kanjidic2",
@@ -57,12 +57,33 @@
           "version": "undated dictionary entry; consulted 2026-12-02",
           "locator": "會",
           "rights": "Bibliographic reference and reading facts only; dictionary text not redistributed"
+        },
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E4%BC%9A",
+          "version": "undated entry; rechecked 2026-12-03",
+          "locator": "会#Hán Việt / âm Nôm",
+          "checkedReadings": [
+            "Cối",
+            "Hội"
+          ],
+          "referenceNomReadings": [
+            "Hội",
+            "Hụi"
+          ],
+          "previousSelectedAlternatives": [
+            "Cối",
+            "Hội",
+            "Hụi"
+          ],
+          "previousEditorialNoteVi": "Hội dùng cho gặp gỡ, hội họp và tổ chức. Cối là âm phụ trong ngữ cảnh tính gộp/sổ sách; Hụi giữ như tham chiếu Nôm/khẩu ngữ, không dùng làm mặc định.",
+          "noteVi": "Trang tra tách hai nhóm Hán Việt và Nôm. Loại Hụi khỏi đáp án Hán Việt, không xóa inventory KANJIDIC2. Không dùng định nghĩa Hán ngữ làm nghĩa Nhật.",
+          "rights": "Reading classification facts and bibliographic reference only; no dictionary definitions copied."
         }
       ],
       "sourceAlternatives": [
         "Cối",
-        "Hội",
-        "Hụi"
+        "Hội"
       ],
       "reviewStatus": "llm-contextual-review-human-review-pending"
     },

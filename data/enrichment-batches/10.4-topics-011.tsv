@@ -1,0 +1,101 @@
+character	topicIds	reasonVi
+宣	topic:language;topic:society	Tuyên bố, công bố là đưa thông tin tới nhiều người hoặc công chúng.
+昭	topic:qualities	Sáng, rạng rỡ mô tả độ sáng hoặc sự rõ ràng.
+廃	topic:society;topic:movement	Bãi bỏ, ngừng và vứt bỏ là chấm dứt việc dùng một vật, chế độ.
+伊	topic:places;topic:language	Chữ dùng phiên âm nước Ý; đây là cách dùng địa danh, không suy nghĩa cho thành phần nét.
+江	topic:land-water;topic:places	Vịnh nhỏ, nhánh sông và cửa nước là dạng địa hình có nước.
+僚	topic:people;topic:work	Đồng sự, quan chức và người cùng làm việc là vai trò nghề nghiệp, tổ chức.
+吉	topic:mind;topic:qualities	May mắn, vui và tốt lành là trạng thái được xem thuận lợi.
+盛	topic:economy;topic:qualities	Thịnh vượng, hưng thịnh và phát triển mạnh mô tả mức tăng trưởng.
+皇	topic:people;topic:society	Hoàng đế là vai trò trong hệ thống quân chủ.
+臨	topic:position;topic:society	Đối diện, tới dự và gặp gỡ chỉ vị trí hoặc việc tham gia một dịp.
+踏	topic:movement	Giẫm, bước lên là tác động bằng chân.
+壊	topic:movement;topic:qualities	Phá hủy, làm vỡ và hỏng là hành động hoặc kết quả mất cấu trúc.
+債	topic:economy	Nợ, khoản vay và trái phiếu thuộc tài chính.
+興	topic:mind;topic:society	Hứng thú, vui thích và làm hưng khởi gắn với cảm xúc, sinh hoạt giải trí.
+源	topic:nature;topic:abstract	Nguồn nước và nguồn gốc là điểm khởi đầu vật lý hoặc trừu tượng.
+儀	topic:society	Nghi lễ và phép tắc là các thể thức ứng xử xã hội.
+創	topic:work;topic:body	Sáng lập, bắt đầu thuộc hoạt động tạo dựng; vết thương là nghĩa cơ thể riêng của chữ.
+障	topic:qualities;topic:body	Cản trở và gây hại liên hệ chướng ngại, tổn hại trong hoạt động hoặc sức khỏe.
+継	topic:family;topic:movement	Kế thừa và tiếp nối là nối phần sau với phần trước; còn có nghĩa ghép, vá theo nguồn.
+筋	topic:body;topic:abstract	Cơ, gân thuộc cơ thể; cốt truyện và kế hoạch là những nghĩa mạch, tuyến khác.
+闘	topic:movement;topic:society	Chiến đấu và đấu tranh là hoạt động đối đầu.
+葬	topic:society	Chôn cất, mai táng là nghi thức đối với người chết.
+避	topic:movement;topic:position	Tránh, né và tránh xa là hành động giảm tiếp xúc với một đối tượng.
+司	topic:people;topic:work	Quản lý, điều hành và quan chức là vai trò, hoạt động tổ chức công việc.
+康	topic:body;topic:mind	Yên ổn, an lành gắn với trạng thái sống; 健康 liên hệ sức khỏe.
+善	topic:qualities;topic:society	Tốt, đức thiện và đức hạnh là đánh giá về hành vi, phẩm chất.
+逮	topic:movement;topic:society	Bắt giữ, đuổi bắt liên quan hành động truy đuổi hoặc thực thi pháp luật.
+迫	topic:movement;topic:mind	Thúc ép và cận kề chỉ lực tác động hoặc áp lực khi một việc tới gần.
+惑	topic:mind	Hoang mang, mê hoặc và bối rối là trạng thái nhận thức, tình cảm.
+崩	topic:movement;topic:qualities	Sụp đổ, vỡ vụn là sự mất liên kết cấu trúc.
+紀	topic:time;topic:reading	Biên niên, ký sự và kỷ địa chất nối ghi chép với thời gian.
+聴	topic:body;topic:language	Nghe, lắng nghe và nghe hỏi kỹ là tiếp nhận thông tin bằng thính giác.
+脱	topic:daily;topic:movement	Cởi, tháo và thoát khỏi là rời một vật hoặc trạng thái.
+級	topic:quantity;topic:education	Cấp, hạng và lớp là mức xếp loại, có trong hệ thống học tập.
+博	topic:education;topic:society	Bác sĩ, tiến sĩ là danh xưng học vị; triển lãm, hội chợ là nghĩa xã hội khác.
+締	topic:movement;topic:qualities	Thắt chặt, buộc và khóa lại là thao tác tạo trạng thái kín, chặt.
+救	topic:body;topic:society	Cứu và giúp đỡ là hành động giảm nguy hiểm, khôi phục an toàn.
+執	topic:movement;topic:mind	Nắm giữ là hành động; kiên trì, giữ trong lòng là sắc thái tinh thần.
+房	topic:places;topic:quantity	Phòng là đơn vị không gian; chùm, túm và múi là nhóm phần của vật theo nghĩa khác.
+撤	topic:movement;topic:work	Rút bỏ, tháo dỡ và loại bỏ là hành động dừng, thu hồi một bố trí.
+削	topic:movement;topic:quantity	Gọt, cạo và cắt bớt làm giảm phần vật chất hoặc lượng.
+密	topic:qualities;topic:abstract	Kín, dày đặc, bí mật và cẩn mật là các tính chất theo nguồn.
+措	topic:movement;topic:work	Đặt sang bên, ngừng và đình chỉ là thao tác tạm dừng một hoạt động.
+志	topic:mind;topic:work	Ý chí, dự định và nguyện vọng thể hiện hướng hành động mong muốn.
+載	topic:reading;topic:transport	Đăng tải, ghi chép thuộc văn bản; chất lên, chở thuộc vận chuyển.
+陣	topic:places;topic:society	Trại, trận địa và đội hình thuộc bố trí lực lượng, vị trí tập thể.
+我	topic:people;topic:mind	Tôi, bản thân và cái tôi là cách nói về chủ thể con người.
+為	topic:movement;topic:abstract	Làm, tạo và vì lợi ích là các quan hệ hành động, mục đích theo nghĩa nguồn.
+抑	topic:movement;topic:mind	Đè xuống và kìm lại là tác động vật lý hoặc kiềm chế tâm lý.
+幕	topic:daily;topic:society	Màn là vật che; hồi kịch là đơn vị trong trình diễn sân khấu.
+染	topic:daily;topic:qualities	Nhuộm màu và làm vấy bẩn là tác động đổi màu, bề mặt vật.
+奈	topic:places;topic:language	Chữ dùng trong tên Nara; không gán nghĩa địa danh cho các nét cấu tạo.
+傷	topic:body;topic:mind	Vết thương, đau và làm tổn thương liên hệ sức khỏe, cảm xúc.
+択	topic:mind;topic:movement	Chọn lựa, ưu tiên và tuyển chọn là quyết định giữa các phương án.
+秀	topic:qualities;topic:education	Xuất sắc, vượt trội nói về chất lượng hoặc năng lực được đánh giá cao.
+徴	topic:language;topic:abstract	Dấu hiệu, triệu chứng và việc thu gom là các nghĩa nguồn; 特徴 liên hệ nét đặc trưng.
+弾	topic:technology;topic:movement	Viên đạn là vật dụng; gảy, bật là thao tác tạo chuyển động, âm thanh.
+償	topic:economy;topic:society	Bồi thường, đền đáp và bù đắp là quan hệ trả lại giá trị hoặc trách nhiệm.
+功	topic:work;topic:society	Công lao, thành tích và thành công là kết quả được ghi nhận.
+拠	topic:abstract;topic:places	Căn cứ và chỗ đứng là nền để hành động hoặc lập luận.
+秘	topic:language;topic:qualities	Bí mật, giấu kín liên hệ thông tin không công khai.
+拒	topic:language;topic:society	Từ chối, khước từ và chống lại là phản hồi không chấp nhận.
+刑	topic:society	Hình phạt và bản án thuộc pháp luật, xét xử.
+塚	topic:land-water;topic:places	Gò, ụ đất là dạng địa hình hoặc dấu tích được đắp nổi.
+致	topic:movement;topic:abstract	Gây ra và gửi đến là quan hệ tạo kết quả, chuyển tới một đối tượng.
+繰	topic:movement;topic:reading	Cuốn, xoay và lật trang là động tác quay, chuyển từng phần.
+尾	topic:body;topic:position	Đuôi và phần cuối chỉ bộ phận sau cùng, ở người vật hoặc không gian.
+描	topic:reading;topic:language	Vẽ, phác và miêu tả là tạo hình ảnh, văn bản biểu đạt.
+鈴	topic:daily;topic:language	Chuông nhỏ, chuông báo là đồ vật tạo âm hiệu.
+盤	topic:daily;topic:society	Khay, bàn và đĩa là đồ dùng; bàn cờ là nơi tổ chức trò chơi.
+項	topic:reading;topic:body	Mục, khoản thuộc cấu trúc văn bản; gáy là nghĩa cơ thể riêng.
+喪	topic:society;topic:mind	Tang và sự mất mát liên hệ nghi lễ, tình cảm khi mất người hoặc vật.
+伴	topic:people;topic:movement	Bạn đồng hành, đi cùng và mang theo là quan hệ cùng tham gia hành trình.
+養	topic:body;topic:family	Nuôi dưỡng, nuôi lớn và chăm sóc là quá trình duy trì, phát triển sự sống.
+懸	topic:position;topic:abstract	Treo, lơ lửng và phụ thuộc là trạng thái chưa tự đứng vững hoặc gắn với điều kiện khác.
+街	topic:places	Phố, đại lộ và khu phố là không gian đô thị.
+契	topic:language;topic:society	Cam kết, lời hứa và thề là cách tạo sự ràng buộc giữa các bên.
+掲	topic:language;topic:movement	Treo lên, trưng bày và đăng thông báo là đưa vật, thông tin ra để thấy.
+躍	topic:movement;topic:society	Nhảy, nhảy múa và bật lên là hoạt động vận động, biểu diễn.
+棄	topic:movement;topic:abstract	Vứt bỏ và từ bỏ là hành động không giữ vật, vai trò hoặc ý định.
+邸	topic:places	Dinh thự và nhà ở là nơi cư trú.
+縮	topic:qualities;topic:quantity	Co lại, thu nhỏ và nhăn làm giảm kích thước hoặc thay đổi bề mặt.
+還	topic:movement	Trở về, trả lại và gửi lại là hướng quay về nơi hoặc bên trước đó.
+属	topic:abstract;topic:society	Thuộc về, trực thuộc và phân loại chi thể hiện quan hệ thành viên, cấp bậc.
+慮	topic:mind	Cân nhắc, lo nghĩ, thận trọng và suy xét là hoạt động tinh thần.
+枠	topic:daily;topic:technology	Khung, khuôn và ống cuốn là vật có chức năng giới hạn hoặc giữ một hình dạng.
+恵	topic:society;topic:mind	Ân huệ, lòng tốt và sự ban phúc là cách đối đãi mang giá trị tích cực.
+露	topic:nature;topic:qualities	Sương là hiện tượng tự nhiên; để lộ là trạng thái không còn che kín.
+沖	topic:land-water;topic:places	Ngoài khơi là vùng nước cách bờ.
+緩	topic:qualities;topic:movement	Nới lỏng, giảm bớt và làm dịu là sự giảm độ chặt hoặc cường độ.
+節	topic:time;topic:body	Đốt, khớp là chỗ nối của cơ thể, vật; tiết, mùa là đơn vị thời gian riêng.
+需	topic:economy;topic:abstract	Nhu cầu, yêu cầu và sự cần thiết là điều được đòi hỏi để đáp ứng một mục đích.
+射	topic:movement;topic:technology	Bắn và chiếu vào là hướng tác động của vật hoặc tia.
+購	topic:economy	Mua và đặt mua là hoạt động trao đổi kinh tế.
+揮	topic:movement	Vung, vẫy và lắc là các động tác đưa qua lại.
+充	topic:quantity;topic:work	Lấp đầy và phân bổ là đưa phần cần thiết vào một chỗ hoặc nhiệm vụ.
+貢	topic:economy;topic:society	Cống nạp, đóng góp và hỗ trợ tài chính là chuyển giá trị cho tập thể hoặc bên khác.
+鹿	topic:living	Hươu là động vật có vú.
+却	topic:movement;topic:abstract	Rút lui là hướng hành động; trái lại, thay vì là quan hệ đối chiếu khác của chữ.
+端	topic:position;topic:space	Đầu mút, mép và bờ là vị trí ở rìa hoặc cuối một vật, khoảng.

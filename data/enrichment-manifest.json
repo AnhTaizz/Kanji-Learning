@@ -367,7 +367,7 @@
       "id": "10.4-vocabulary-015",
       "kind": "vocabulary",
       "path": "data/enrichment-batches/10.4-vocabulary-015.tsv",
-      "sha256": "6c7e8d171a2671e0cae8d55b8d004cde5eb0daafe12a22bca8002b647152f655",
+      "sha256": "c6ee5e6596303a92f9169e9aa38a8b54b5dce18d5a28e0b8ea8267821995f85d",
       "rows": 100,
       "inputSha256": "352dcdeb290cbbefe75051fc9e0b948926934f0e9abc281df58172dccce8dcbf",
       "reviewStatus": "llm-editorial-review-human-review-pending",
@@ -427,9 +427,39 @@
       "id": "10.4-mnemonics-010",
       "kind": "mnemonics",
       "path": "data/enrichment-batches/10.4-mnemonics-010.tsv",
-      "sha256": "bf8d4025f5ec9c8b04bf114fb072687e1e709857c4b99c9a505e28c204f32cb0",
+      "sha256": "02ce3b6acf027bf2399b4e8ef749af51c22da1674124b17d8dfdf342371d4ca2",
       "rows": 50,
       "inputSha256": "b69058164a70828d6ff6f21ee8d575f0b7aef96af22bae10a73cdcbbf3f47d70",
+      "reviewStatus": "llm-editorial-review-human-review-pending",
+      "reviewPass": "separate-llm-self-review-no-independent-human-review"
+    },
+    {
+      "id": "10.4-vocabulary-018",
+      "kind": "vocabulary",
+      "path": "data/enrichment-batches/10.4-vocabulary-018.tsv",
+      "sha256": "ea8c3290ac2f401ea7ca058fbea889e11716d0022172ee929510614ad4968970",
+      "rows": 100,
+      "inputSha256": "eac9d8166c28b814d33e471315459bd30ab7cd78d38fa66a1635db49b334b75f",
+      "reviewStatus": "llm-editorial-review-human-review-pending",
+      "reviewPass": "separate-llm-self-review-no-independent-human-review"
+    },
+    {
+      "id": "10.4-vocabulary-019",
+      "kind": "vocabulary",
+      "path": "data/enrichment-batches/10.4-vocabulary-019.tsv",
+      "sha256": "e3de3f7c0b3873c57100f9f7f875347a49449afa0dae311009faae50a93ded59",
+      "rows": 50,
+      "inputSha256": "e9cba973d5687bff686187abe2336da4af7fe415a98c97d0cba6f236349a77da",
+      "reviewStatus": "llm-editorial-review-human-review-pending",
+      "reviewPass": "separate-llm-self-review-no-independent-human-review"
+    },
+    {
+      "id": "10.4-topics-011",
+      "kind": "topics",
+      "path": "data/enrichment-batches/10.4-topics-011.tsv",
+      "sha256": "59e5544a3a7bbedc5a409ae075e39458ea46e945ed73da48ed12993b7682b01d",
+      "rows": 100,
+      "inputSha256": "6c7f05c0805fc4edd87ac4cacfa0b1ebe4353ef0dd17d1a7297511a506ce5f0c",
       "reviewStatus": "llm-editorial-review-human-review-pending",
       "reviewPass": "separate-llm-self-review-no-independent-human-review"
     }
