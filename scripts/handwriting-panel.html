@@ -5,9 +5,16 @@
    <p class="hint">Nhận diện thử nghiệm · gợi ý để bạn tự xác nhận chữ đúng.</p>
   </div>
   <div class="handwriting-head-actions">
-   <select id="handwritingMode" aria-label="Chế độ viết"><option value="kanji">Viết toàn bộ Kanji</option><option value="component">Vẽ thành phần</option></select>
+   <select id="handwritingMode" aria-label="Chế độ viết"><option value="kanji">Viết toàn bộ Kanji</option><option value="word">Vẽ ghép nhiều chữ (tra từ)</option><option value="component">Vẽ thành phần</option></select>
    <button id="handwritingClose" class="btn" aria-label="Đóng tra chữ viết tay">Đóng</button>
   </div>
+ </div>
+ <div id="handwritingWordBar" class="handwriting-word-bar">
+  <label class="sr-only" for="handwritingWordInput">Từ đang ghép</label>
+  <input id="handwritingWordInput" type="search" placeholder="Vẽ từng chữ rồi bấm + Ghép (vd: 動物園)…" autocomplete="off">
+  <button class="btn" id="handwritingWordBackspace" type="button" title="Xóa 1 ký tự cuối" aria-label="Xóa ký tự cuối">⌫</button>
+  <button class="btn" id="handwritingWordClear" type="button">Xóa từ</button>
+  <button class="btn primary" id="handwritingWordLookup" type="button">Tra trong Đọc câu</button>
  </div>
  <div class="handwriting-layout">
   <section class="handwriting-drawing">
@@ -28,6 +35,13 @@
    </div>
    <p class="hint" id="handwritingPool"></p>
    <div id="handwritingCandidates" class="handwriting-candidates"><p class="hint">Chưa có kết quả.</p></div>
+   <section id="handwritingWordMatches" class="handwriting-word-matches" aria-label="Từ điển khớp từ đang ghép" hidden>
+    <div class="section-head">
+     <h3>Từ điển khớp</h3>
+     <span id="handwritingWordCount" class="hint"></span>
+    </div>
+    <div id="handwritingWordResults" class="handwriting-word-results"></div>
+   </section>
    <details id="recognitionLab" class="recognition-lab">
     <summary>Nâng cao · Recognition Lab</summary>
     <p class="hint">Ghi cặp chữ dễ nhầm hoặc xuất lượt viết thử trong bộ nhớ phiên hiện tại.</p>

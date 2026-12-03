@@ -103,7 +103,8 @@ function updateProgress(){
 }
 function renderList(){
  const list=currentList();$('resultCount').textContent=`${list.length.toLocaleString('vi')} chữ`;if($('filterApply'))$('filterApply').textContent=`Xem ${list.length.toLocaleString('vi')} kết quả`;if($('clearSearch'))$('clearSearch').hidden=!searchQuery.trim();document.querySelectorAll('[data-quick-level]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.quickLevel==='ALL'?!levelScope.length:levelScope.length===1&&levelScope[0]===b.dataset.quickLevel)));updateProgress();
- if(!list.length){$('charList').innerHTML='<div class="empty-list">Không có chữ phù hợp với bộ lọc.</div>';return}
+ window.KanjiLexiconUI?.renderQuickSearch?.(searchQuery,list.length);
+ if(!list.length){$('charList').innerHTML=`<div class="empty-list">${searchQuery.trim()&&!$('quickWordResults')?.hidden?'Không có Kanji đơn khớp; xem kết quả từ điển phía trên.':'Không có chữ phù hợp với bộ lọc.'}</div>`;return}
  const grid=document.createElement('div');grid.className='char-grid';
  list.forEach(k=>{
   const button=document.createElement('button'),status=statusOf(k.character),hv=k.hanViet||'Thiếu Hán Việt',meaning=k.shortMeaningVi||'Thiếu nghĩa Việt';
@@ -281,6 +282,7 @@ $('structureFilter').addEventListener('change',event=>{structureFilter=event.tar
 $('statusFilters').addEventListener('click',event=>{const b=event.target.closest('[data-filter]');if(!b)return;statusFilter=b.dataset.filter;document.querySelectorAll('[data-filter]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));refresh()});
 $('charList').addEventListener('click',event=>{const b=event.target.closest('[data-char]');if(b)selectChar(b.dataset.char)});
 $('searchInput').addEventListener('input',event=>{searchQuery=event.target.value;refresh()});
+$('searchInput').addEventListener('keydown',event=>{if(event.key==='Enter'&&!event.isComposing&&!currentList().length){const first=$('quickWordResults')?.querySelector('[data-open-lexical]');if(first){event.preventDefault();first.click()}}});
 $('clearSearch').addEventListener('click',()=>{$('searchInput').value='';searchQuery='';refresh();$('searchInput').focus()});
 $('sortSelect').addEventListener('change',event=>{sortMode=event.target.value;renderList()});
 document.querySelectorAll('.status-btn').forEach(b=>b.addEventListener('click',()=>{if(selected)setStatus(selected.character,b.dataset.status)}));

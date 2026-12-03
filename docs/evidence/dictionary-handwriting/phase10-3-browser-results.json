@@ -1,0 +1,48 @@
+{
+  "results": [
+    {
+      "name": "Navigation correctness: 日 -> Graph -> Library -> 国 -> Graph shows 国 (1 click)",
+      "status": "PASS"
+    },
+    {
+      "name": "Clicking graph nodes navigates immediately, opens compact inspector, resets scroll, and expand buttons keep selection",
+      "status": "PASS"
+    },
+    {
+      "name": "Graph -> Focus keeps exact Kanji, has zero duplicate mnemonic, zero inherited scroll, and hides answers without leaks",
+      "status": "PASS"
+    },
+    {
+      "name": "Compact Kanji tiles have no visible status text, soft status tints, and distinct selection border",
+      "status": "PASS"
+    },
+    {
+      "name": "Quick filters N5/N4 switch in 1 click and wide Filter Modal (800-1000px) keeps workspace intact",
+      "status": "PASS"
+    },
+    {
+      "name": "214-Radical Picker has exact 214 unique radicals and basic Component Picker has zero duplicate characters across the entire list",
+      "status": "PASS"
+    },
+    {
+      "name": "DNA of 日 and 出 has no fake leaf buttons and no \"Chưa rõ\" clutter",
+      "status": "PASS"
+    },
+    {
+      "name": "Simple Review UX: 1-click cold start, 6 presets, and Free Practice does not mutate FSRS history",
+      "status": "PASS"
+    },
+    {
+      "name": "Vocabulary diversity for 日 avoids 5 weekday words in overview",
+      "status": "PASS"
+    },
+    {
+      "name": "Capture 1920x1080, mobile 390x844 and dark mode with zero overflow and zero runtime errors",
+      "status": "PASS"
+    }
+  ],
+  "summary": {
+    "pass": 10,
+    "fail": 0
+  }
+}

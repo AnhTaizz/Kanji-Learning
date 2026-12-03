@@ -1,6 +1,139 @@
 'use strict';
 (function(root,factory){const api=factory();if(typeof module==='object'&&module.exports)module.exports=api;else root.KanjiLexicon=api})(typeof window!=='undefined'?window:globalThis,()=>{
  const norm=s=>String(s??'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d');
+ const HAS_JA=/[ぁ-ゖァ-ヺ一-龯]/;
+ const GODAN_I={い:'う',き:'く',ぎ:'ぐ',し:'す',ち:'つ',に:'ぬ',び:'ぶ',み:'む',り:'る'};
+ const GODAN_A={わ:'う',か:'く',が:'ぐ',さ:'す',た:'つ',な:'ぬ',ば:'ぶ',ま:'む',ら:'る'};
+ const GODAN_E={え:'う',け:'く',げ:'ぐ',せ:'す',て:'つ',ね:'ぬ',べ:'ぶ',め:'む',れ:'る'};
+ const GODAN_O={お:'う',こ:'く',ご:'ぐ',そ:'す',と:'つ',の:'ぬ',ぼ:'ぶ',も:'む',ろ:'る'};
+ const TE_RULES=[
+  ['って',['う','つ','る']],['った',['う','つ','る']],['んで',['ぬ','ぶ','む']],['んだ',['ぬ','ぶ','む']],
+  ['いて',['く']],['いた',['く']],['いで',['ぐ']],['いだ',['ぐ']],['して',['す']],['した',['す']],
+ ];
+ const DECONJ_SUFFIXES=[
+  // Irregulars
+  ['しませんでした','する','thể lịch sự quá khứ phủ định',null],['しません','する','thể lịch sự phủ định',null],
+  ['しました','する','thể lịch sự quá khứ',null],['します','する','thể lịch sự',null],
+  ['している','する','thể đang diễn ra',null],['していた','する','thể đang diễn ra (quá khứ)',null],
+  ['してる','する','thể đang diễn ra',null],['してた','する','thể đang diễn ra (quá khứ)',null],
+  ['しない','する','thể phủ định',null],['しなかった','する','quá khứ phủ định',null],
+  ['して','する','thể て',null],['した','する','thể quá khứ',null],['すれば','する','thể điều kiện',null],
+  ['される','する','thể bị động',null],['させる','する','thể sai khiến',null],['できる','する','thể khả năng',null],
+  ['きませんでした','くる','thể lịch sự quá khứ phủ định',null],['きません','くる','thể lịch sự phủ định',null],
+  ['きました','くる','thể lịch sự quá khứ',null],['きます','くる','thể lịch sự',null],
+  ['来ませんでした','来る','thể lịch sự quá khứ phủ định',null],['来ません','来る','thể lịch sự phủ định',null],
+  ['来ました','来る','thể lịch sự quá khứ',null],['来ます','来る','thể lịch sự',null],
+  ['こない','くる','thể phủ định',null],['こなかった','くる','quá khứ phủ định',null],['こられる','くる','thể bị động/khả năng',null],
+  ['来ない','来る','thể phủ định',null],['来なかった','来る','quá khứ phủ định',null],['来られる','来る','thể bị động/khả năng',null],
+  ['きて','くる','thể て',null],['きた','くる','thể quá khứ',null],['来て','来る','thể て',null],['来た','来る','thể quá khứ',null],
+  ['よかった','いい','quá khứ (tính từ)',null],['よくない','いい','phủ định (tính từ)',null],['よくなかった','いい','quá khứ phủ định',null],
+  ['よかった','よい','quá khứ (tính từ)',null],['よくない','よい','phủ định (tính từ)',null],
+  // Polite
+  ['ませんでした','','thể lịch sự quá khứ phủ định','masu'],['ません','','thể lịch sự phủ định','masu'],
+  ['ました','','thể lịch sự quá khứ','masu'],['ます','','thể lịch sự','masu'],
+  // Progressive / completion
+  ['ていません','','đang không diễn ra','te'],['ていない','','đang không diễn ra','te'],
+  ['ていた','','đang diễn ra (quá khứ)','te'],['てた','','đang diễn ra (quá khứ)','te'],
+  ['ている','','thể đang diễn ra','te'],['てる','','thể đang diễn ra','te'],
+  ['てしまった','','đã hoàn tất/lỡ','te'],['てしまう','','hoàn tất/lỡ','te'],
+  ['でいません','','đang không diễn ra','de'],['でいない','','đang không diễn ra','de'],
+  ['でいた','','đang diễn ra (quá khứ)','de'],['でいる','','thể đang diễn ra','de'],
+  ['でしまった','','đã hoàn tất/lỡ','de'],['でしまう','','hoàn tất/lỡ','de'],
+  // Desiderative (たい)
+  ['たくなかった','','mong muốn quá khứ phủ định','masu'],['たくない','','mong muốn phủ định','masu'],
+  ['たかった','','mong muốn quá khứ','masu'],['たい','','thể mong muốn (〜たい)','masu'],
+  // Conditional
+  ['たら','','thể điều kiện (〜たら)','ta'],['だら','','thể điều kiện (〜だら)','da'],
+  ['れば','','thể điều kiện','eba'],['ば','','thể điều kiện','eba'],
+  // i-Adjective (before generic ない/なかった so 高くなかった prioritizes i-adj)
+  ['くなかった','','quá khứ phủ định (tính từ い)','iadj'],['くない','','phủ định (tính từ い)','iadj'],
+  ['かった','','quá khứ (tính từ い)','iadj'],['くて','','thể て (tính từ い)','iadj'],
+  ['く','','dạng phó từ (tính từ い)','iadj'],['さ','','danh từ hóa (tính từ い)','iadj'],
+  // Negative / Past negative
+  ['なかった','','quá khứ phủ định','nai'],['なくて','','thể phủ định (〜なくて)','nai'],
+  ['ない','','thể phủ định','nai'],['ずに','','không làm (〜ずに)','nai'],['ず','','không làm (〜ず)','nai'],
+  // Causative / Passive / Potential
+  ['させられる','','thể sai khiến bị động','passive'],
+  ['させる','','thể sai khiến','causative'],['させた','','thể sai khiến (quá khứ)','causative'],['させない','','thể sai khiến (phủ định)','causative'],
+  ['られる','','thể bị động/khả năng','passive'],['られた','','thể bị động/khả năng (quá khứ)','passive'],
+  ['られない','','thể bị động/khả năng (phủ định)','passive'],['られます','','thể bị động/khả năng (lịch sự)','passive'],
+  ['れて','','thể bị động/khả năng','passive'],['れた','','thể bị động/khả năng (quá khứ)','passive'],
+  ['れない','','thể bị động/khả năng (phủ định)','passive'],['れる','','thể bị động/khả năng','passive'],
+  ['せる','','thể sai khiến','causative'],
+  // Basic te/ta & volitional
+  ['て','','thể て','te'],['た','','thể quá khứ','ta'],['で','','thể て','de'],['だ','','thể quá khứ','da'],
+  ['よう','','thể ý chí','vol-ichi'],['おう','','thể ý chí','vol-go'],['こう','','thể ý chí','vol-go'],
+  ['ごう','','thể ý chí','vol-go'],['そう','','thể ý chí','vol-go'],['とう','','thể ý chí','vol-go'],
+  ['のう','','thể ý chí','vol-go'],['ぼう','','thể ý chí','vol-go'],['もう','','thể ý chí','vol-go'],
+  ['ろう','','thể ý chí','vol-go'],
+ ];
+ function deconjugateStep(word){
+  const out=[];const add=(base,reason)=>{if(base&&base!==word)out.push({base,reason})};
+  if(word==='行って'||word==='行った')add('行く',word==='行って'?'thể て':'thể quá khứ');
+  if(word==='いって'||word==='いった')add('いく',word==='いって'?'thể て':'thể quá khứ');
+  for(const [suf,fixed,reason,kind] of DECONJ_SUFFIXES){
+   if(!word.endsWith(suf))continue;
+   const stem=word.slice(0,word.length-suf.length);
+   if(kind===null){if(stem.length||word===suf)add(stem+fixed,reason);continue}
+   if(!stem.length)continue;
+   const last=stem.slice(-1),head=stem.slice(0,-1);
+   if(kind==='masu'){
+    add(stem+'る',reason);
+    if(GODAN_I[last])add(head+GODAN_I[last],reason);
+   }else if(kind==='nai'){
+    add(stem+'る',reason);
+    if(GODAN_A[last])add(head+GODAN_A[last],reason);
+    if(stem.endsWith('く')&&stem.length>=2)add(stem.slice(0,-1)+'い',reason);
+    if(last==='し')add(head+'する',reason);
+    if(last==='こ')add(head+'くる',reason);
+    if(last==='来')add(head+'来る',reason);
+   }else if(kind==='iadj'){
+    add(stem+'い',reason);
+   }else if(kind==='te'||kind==='ta'||kind==='de'||kind==='da'){
+    if(stem==='行っ'||stem==='いっ')add(stem.slice(0,-1)+'く',reason);
+    add(stem+'る',reason);
+    const full=stem+(kind==='te'?'て':kind==='ta'?'た':kind==='de'?'で':'だ');
+    for(const [tSuf,bases] of TE_RULES){
+     if(full.endsWith(tSuf)&&full.length>tSuf.length){const ts=full.slice(0,full.length-tSuf.length);for(const b of bases)add(ts+b,reason)}
+    }
+   }else if(kind==='passive'||kind==='causative'){
+    add(stem+'る',reason);
+    if(GODAN_A[last])add(head+GODAN_A[last],reason);
+    if(suf==='れる'&&GODAN_E[last])add(head+GODAN_E[last],'thể khả năng');
+    if(suf.startsWith('られ')){add(stem+'れる',reason);add(stem+'る',reason)}
+   }else if(kind==='eba'){
+    if(suf==='れば')add(stem+'る',reason);
+    if(GODAN_E[last])add(head+GODAN_E[last],reason);
+   }else if(kind==='vol-ichi'){
+    add(stem+'る',reason);
+   }else if(kind==='vol-go'){
+    const mapChar=GODAN_O[suf[0]];if(mapChar)add(stem+mapChar,reason);
+   }
+  }
+  // Potential godan e-row + る (e.g. 書ける -> 書く, 読める -> 読む)
+  if(word.length>=3&&word.endsWith('る')){
+   const pre=word.slice(-2,-1),head=word.slice(0,-2);
+   if(GODAN_E[pre])add(head+GODAN_E[pre],'thể khả năng');
+  }
+  return out;
+ }
+ function deconjugate(raw){
+  const q=String(raw??'').trim();
+  if(!q||!HAS_JA.test(q))return [];
+  const results=[],seen=new Set([q]);
+  const step1=deconjugateStep(q);
+  for(const item of step1){
+   if(!seen.has(item.base)){seen.add(item.base);results.push(item)}
+  }
+  // Chain step 2 for compound inflections (e.g. 食べられなかった -> 食べられる -> 食べる)
+  for(const item of step1){
+   if(!HAS_JA.test(item.base))continue;
+   for(const sub of deconjugateStep(item.base)){
+    if(!seen.has(sub.base)){seen.add(sub.base);results.push({base:sub.base,reason:`${item.reason} → ${sub.reason}`})}
+   }
+  }
+  return results;
+ }
  function create(bundle){
   const byChar=new Map(bundle.records.map(k=>[k.character,k]));
   function searchHanViet(c){const overrides=new Map((c.hanVietContext?.readings||[]).map(r=>[r.characterIndex,r.hanViet]));return [...c.spelling].map((ch,i)=>overrides.get(i)||byChar.get(ch)?.hanViet||'').filter(Boolean).join(' ')+' '+(c.hanVietContext?.actualVietnamese||'')}
@@ -10,7 +143,25 @@
    index={entries,forms,byKanji,sentences};metrics.initialized=true;metrics.indexMs=performance.now()-start;return index;
   }
   function compare(a,b){for(let i=0;i<a.rank.length;i++){const x=a.rank[i],y=b.rank[i];if(x!==y)return typeof x==='number'?x-y:x<y?-1:1}return 0}
-  function search({kanjiId=null,query='',translatedOnly=false,offset=0,limit=12}={}){const i=ready(),q=norm(query.trim());const rows=(kanjiId?i.byKanji.get(kanjiId)||[]:[...i.forms.values()]).filter(r=>(!q||r.search.includes(q))&&(!translatedOnly||r.meaningVi.length)).sort(compare);return {total:rows.length,rows:rows.slice(Math.max(0,offset),Math.max(0,offset)+Math.max(1,Math.min(100,limit)))}}
+  function search({kanjiId=null,query='',translatedOnly=false,offset=0,limit=12}={}){
+   const i=ready(),raw=query.trim(),q=norm(raw);
+   const pool=kanjiId?i.byKanji.get(kanjiId)||[]:[...i.forms.values()];
+   const direct=pool.filter(r=>(!q||r.search.includes(q))&&(!translatedOnly||r.meaningVi.length)).sort(compare);
+   const seen=new Set(direct.map(r=>r.form.id)),extra=[],deconjugated=[];
+   if(raw&&HAS_JA.test(raw)){
+    const cands=deconjugate(raw);
+    for(const cand of cands){
+     const matched=pool.filter(r=>(r.form.spelling===cand.base||r.form.reading===cand.base)&&(!translatedOnly||r.meaningVi.length)&&!seen.has(r.form.id));
+     if(matched.length){
+      matched.sort(compare);
+      for(const m of matched){seen.add(m.form.id);extra.push(m)}
+      deconjugated.push({surface:raw,base:cand.base,reason:cand.reason,count:matched.length});
+     }
+    }
+   }
+   const rows=[...direct,...extra];
+   return {total:rows.length,rows:rows.slice(Math.max(0,offset),Math.max(0,offset)+Math.max(1,Math.min(100,limit))),deconjugated};
+  }
   function form(id){return ready().forms.get(id)||null}
   // Only authored, source-concordant assignments support per-character teaching.
   // Exact-anchor candidates remain available in Reading Map, never promoted here.
@@ -58,7 +209,7 @@
    if(sentenceId){const s=ready().sentences.get(sentenceId);for(const t of s?.targets||[])refs.push({id:'practice:cloze:'+sentenceId+':'+t.start+':'+t.combinationId,kind:'sentence-cloze',targetId:sentenceId,span:{start:t.start,end:t.end},combinationId:t.combinationId,senseId:t.senseId})}
    return refs;
   }
-  return {ready,search,form,entry,readingMap,sentences,practiceReferences,overview,readingExamples,wordLearning,metrics};
+  return {ready,search,form,entry,readingMap,sentences,practiceReferences,overview,readingExamples,wordLearning,deconjugate,metrics};
  }
- return {create};
+ return {create,deconjugate};
 });
