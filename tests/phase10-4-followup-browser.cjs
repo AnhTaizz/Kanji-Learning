@@ -51,6 +51,7 @@ try{const ctx=await browser.newContext({offline:true,viewport:{width:1366,height
   for(const [width,height] of [[1366,768],[390,844],[1920,1080]]){
    await p.setViewportSize({width,height});await p.click('#graphFitAll');await p.evaluate(()=>new Promise(requestAnimationFrame));
    const fits=await p.evaluate(()=>{const panel=$('graphDna').getBoundingClientRect();return [...$('graphDna').querySelectorAll('.dna-node-btn')].every(n=>{const b=n.getBoundingClientRect();return b.left>=panel.left-1&&b.right<=panel.right+1&&b.top>=panel.top-1&&b.bottom<=panel.bottom+1})});assert(fits,'Fit clipped at '+width);
+   const centered=await p.evaluate(()=>{const p=$('graphDna'),b=p.getBoundingClientRect(),t=p.firstElementChild.getBoundingClientRect(),s=getComputedStyle(p),left=parseFloat(s.paddingLeft),right=parseFloat(s.paddingRight),top=parseFloat(s.paddingTop),bottom=parseFloat(s.paddingBottom);return Math.abs(t.left+t.width/2-(b.left+p.clientLeft+left+(p.clientWidth-left-right)/2))<2&&Math.abs(t.top+t.height/2-(b.top+p.clientTop+top+(p.clientHeight-top-bottom)/2))<2});assert(centered,'Fit tree not centered at '+width);
   }
   await p.setViewportSize({width:1366,height:768});await p.evaluate(()=>{const g=KanjiLearning.graph,n=[...g.nodes.values()].find(n=>n.kind==='component'&&!g.resolve(n.id)?.occurrence);KanjiGraphUI.open(n.id)});await p.click('[data-graph-mode="dna"]');assert((await p.locator('#graphDna').innerText()).includes('Chưa có cây cấu tạo'));assert(await p.locator('#graphFitAll').isDisabled());
  });

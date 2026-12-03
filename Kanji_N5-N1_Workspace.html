@@ -5221,10 +5221,16 @@ window.KanjiGraphUI = (() => {
     if(mode==='dna'){
       const panel=$('graphDna'),tree=panel.firstElementChild;if(!tree)return;
       if(!tree.matches('ul'))return;
-      const style=getComputedStyle(panel),width=panel.clientWidth-parseFloat(style.paddingLeft)-parseFloat(style.paddingRight),height=panel.clientHeight-parseFloat(style.paddingTop)-parseFloat(style.paddingBottom);
+      const style=getComputedStyle(panel);
       dnaCameraMode='fit';
-      dnaScale=Math.max(.12,Math.min(1.25,width/tree.offsetWidth,height/tree.offsetHeight));
-      applyDnaScale();panel.scrollLeft=0;panel.scrollTop=0;return;
+      // Removing free-camera space can remove native scrollbars. Measure again
+      // after layout so Fit uses the final available width and height.
+      tree.style.margin='0';
+      for(let pass=0;pass<3;pass++){
+        const width=panel.clientWidth-parseFloat(style.paddingLeft)-parseFloat(style.paddingRight),height=panel.clientHeight-parseFloat(style.paddingTop)-parseFloat(style.paddingBottom);
+        dnaScale=Math.max(.12,Math.min(1.25,width/tree.offsetWidth,height/tree.offsetHeight));applyDnaScale();
+      }
+      panel.scrollLeft=0;panel.scrollTop=0;return;
     }
     if (!scene) return;
     const v = viewport(), b = scene.bounds;
@@ -5635,7 +5641,8 @@ window.KanjiGraphUI = (() => {
     // A viewport of empty space around a free camera permits centering and cursor
     // anchoring even when the tree is smaller than the viewport. Fit removes it.
     tree.style.zoom=String(dnaScale);
-    const x=dnaCameraMode==='fit'?0:p.clientWidth/dnaScale,y=dnaCameraMode==='fit'?0:p.clientHeight/dnaScale;
+    const style=getComputedStyle(p),width=p.clientWidth-parseFloat(style.paddingLeft)-parseFloat(style.paddingRight),height=p.clientHeight-parseFloat(style.paddingTop)-parseFloat(style.paddingBottom);
+    const x=dnaCameraMode==='fit'?Math.max(0,(width/dnaScale-tree.offsetWidth)/2):p.clientWidth/dnaScale,y=dnaCameraMode==='fit'?Math.max(0,(height/dnaScale-tree.offsetHeight)/2):p.clientHeight/dnaScale;
     tree.style.margin=`${y}px ${x}px`;
   }
   function centerDna(top=false){const panel=$('graphDna'),root=panel.querySelector('.dna-node-btn');if(!root)return;const b=panel.getBoundingClientRect(),n=root.getBoundingClientRect();panel.scrollLeft+=n.left+n.width/2-b.left-panel.clientWidth/2;panel.scrollTop+=top?n.top-b.top-20:n.top+n.height/2-b.top-panel.clientHeight/2;}
