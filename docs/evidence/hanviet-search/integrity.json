@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "base": "4682724ca800af96f47c6ef0c730f3884b16eff1",
+  "productionJsonPayloadsUnchanged": true,
+  "offlineRuntimePackagingDeterministic": true,
+  "protectedOriginalFiles": 112,
+  "originalHtmlSha256": "d63ed578819d730c646116429a6b645b13da72f79f76d390932fda7d89658744",
+  "branchHtmlSha256": "d6112f4424c9a1a6fc99efe1c3b91f65b74bd0c52736bac86b5631061e4a89bd",
+  "localPatchedHtmlSha256": "d1abcc328d89a06c7371fe91fda97e9a2c0dc0837483e8600c61efb542124de0",
+  "api": {
+    "pass": 10,
+    "fail": 0
+  },
+  "existingLexical": {
+    "pass": 12,
+    "fail": 0
+  },
+  "branchBrowser": {
+    "pass": 16,
+    "fail": 0
+  },
+  "localBrowser": {
+    "pass": 16,
+    "fail": 0
+  },
+  "graphRegression": {
+    "pass": 30,
+    "fail": 0
+  }
+}

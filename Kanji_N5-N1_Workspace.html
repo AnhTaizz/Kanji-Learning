@@ -1203,6 +1203,12 @@ mark.kanji-hit, mark.kana-hit {
   min-height: 0;
 }
 /* Graph dictionary isolation hotfix: end */
+/* Han Viet Kanji lookup layout: start */
+/* Direct Hán Việt lookup presents Kanji cards before optional word results. */
+[data-workspace="library"] .library-panel.hanviet-lookup > #charList { order: 1; }
+[data-workspace="library"] .library-panel.hanviet-lookup > #quickWordResults { order: 2; }
+.lookup-outside { color: var(--muted); font-size: 10px; }
+/* Han Viet Kanji lookup layout: end */
 .quick-word-results {
   border-bottom: 1px solid var(--line);
   background: var(--soft);
@@ -2442,6 +2448,7 @@ if(typeof module!=='undefined'&&module.exports)module.exports=KanjiLearningEngin
 'use strict';
 (function(root,factory){const api=factory();if(typeof module==='object'&&module.exports)module.exports=api;else root.KanjiLexicon=api})(typeof window!=='undefined'?window:globalThis,()=>{
  const norm=s=>String(s??'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d');
+ const accented=s=>String(s??'').normalize('NFC').toLowerCase().trim().replace(/\s+/g,' ');
  const HAS_JA=/[ぁ-ゖァ-ヺ一-龯]/;
  const GODAN_I={い:'う',き:'く',ぎ:'ぐ',し:'す',ち:'つ',に:'ぬ',び:'ぶ',み:'む',り:'る'};
  const GODAN_A={わ:'う',か:'く',が:'ぐ',さ:'す',た:'つ',な:'ぬ',ば:'ぶ',ま:'む',ら:'る'};
@@ -2577,17 +2584,30 @@ if(typeof module!=='undefined'&&module.exports)module.exports=KanjiLearningEngin
  }
  function create(bundle){
   const byChar=new Map(bundle.records.map(k=>[k.character,k]));
-  function searchHanViet(c){const overrides=new Map((c.hanVietContext?.readings||[]).map(r=>[r.characterIndex,r.hanViet]));return [...c.spelling].map((ch,i)=>overrides.get(i)||byChar.get(ch)?.hanViet||'').filter(Boolean).join(' ')+' '+(c.hanVietContext?.actualVietnamese||'')}
+  function hanVietReading(c){const overrides=new Map((c.hanVietContext?.readings||[]).map(r=>[r.characterIndex,r.hanViet]));return [...c.spelling].map((ch,i)=>overrides.get(i)||byChar.get(ch)?.hanViet||'').filter(Boolean).join(' ')}
+  function searchHanViet(c){return hanVietReading(c)+' '+(c.hanVietContext?.actualVietnamese||'')}
   let index=null;const data=bundle.lexicon||{entries:[],sentences:[]},metrics={initialized:false,indexMs:null};
   function ready(){if(index)return index;const start=performance.now(),entries=new Map(),forms=new Map(),byKanji=new Map(),sentences=new Map(data.sentences.map(s=>[s.id,s]));
-   for(const e of data.entries){entries.set(e.id,e);for(const c of e.combinations){const senses=e.senses.filter(s=>c.senseIds.includes(s.id)),vi=senses.flatMap(s=>s.meaningVi),sp=e.spellings.find(s=>s.text===c.spelling);const joint=c.priority.reading.filter(t=>c.priority.spelling.includes(t));const row={entry:e,form:c,senses,meaningVi:[...new Set(vi)],search:norm(c.spelling+' '+c.reading+' '+vi.join(' ')+' '+searchHanViet(c)),rank:[vi.length?0:1,sp?.labels.some(t=>/search-only|rarely/.test(t))?1:0,joint.length?0:1,c.spelling.length,c.id]};forms.set(c.id,row);for(const id of new Set(c.kanjiOccurrences.map(o=>o.kanjiId))){if(!byKanji.has(id))byKanji.set(id,[]);byKanji.get(id).push(row)}}}
+   for(const e of data.entries){entries.set(e.id,e);for(const c of e.combinations){const senses=e.senses.filter(s=>c.senseIds.includes(s.id)),vi=senses.flatMap(s=>s.meaningVi),sp=e.spellings.find(s=>s.text===c.spelling);const joint=c.priority.reading.filter(t=>c.priority.spelling.includes(t));const row={entry:e,form:c,senses,meaningVi:[...new Set(vi)],hanVietSearch:accented(hanVietReading(c)),search:norm(c.spelling+' '+c.reading+' '+vi.join(' ')+' '+searchHanViet(c)),rank:[vi.length?0:1,sp?.labels.some(t=>/search-only|rarely/.test(t))?1:0,joint.length?0:1,c.spelling.length,c.id]};forms.set(c.id,row);for(const id of new Set(c.kanjiOccurrences.map(o=>o.kanjiId))){if(!byKanji.has(id))byKanji.set(id,[]);byKanji.get(id).push(row)}}}
    index={entries,forms,byKanji,sentences};metrics.initialized=true;metrics.indexMs=performance.now()-start;return index;
   }
   function compare(a,b){for(let i=0;i<a.rank.length;i++){const x=a.rank[i],y=b.rank[i];if(x!==y)return typeof x==='number'?x-y:x<y?-1:1}return 0}
   function search({kanjiId=null,query='',translatedOnly=false,offset=0,limit=12}={}){
    const i=ready(),raw=query.trim(),q=norm(raw);
    const pool=kanjiId?i.byKanji.get(kanjiId)||[]:[...i.forms.values()];
-   const direct=pool.filter(r=>(!q||r.search.includes(q))&&(!translatedOnly||r.meaningVi.length)).sort(compare);
+   const exact=accented(raw),phrase=(text,term)=>(' '+text+' ').includes(' '+term+' ');
+   // Keep accent-insensitive recall, but don't let Vietnamese gloss mentions
+   // or a different tone (bạch) bury an exact Hán Việt reading (bách).
+   const relevance=r=>{
+    if(accented(r.form.spelling)===exact||accented(r.form.reading)===exact)return 0;
+    if(r.hanVietSearch===exact)return 1;
+    if(phrase(r.hanVietSearch,exact))return 2;
+    const folded=norm(r.hanVietSearch);
+    if(folded===q)return 3;
+    if(phrase(folded,q))return 4;
+    return 5;
+   };
+   const direct=pool.filter(r=>(!q||r.search.includes(q))&&(!translatedOnly||r.meaningVi.length)).sort((a,b)=>(q?relevance(a)-relevance(b):0)||compare(a,b));
    const seen=new Set(direct.map(r=>r.form.id)),extra=[],deconjugated=[];
    if(raw&&HAS_JA.test(raw)){
     const cands=deconjugate(raw);
@@ -5123,8 +5143,23 @@ function applyTheme(){document.documentElement.dataset.theme=theme;$('themeBtn')
 function currentList(){
  let list=classificationIndex?classificationIndex.query(classificationFilters()):[];
  list=currentSearch(list);
+ const direct=hanVietKanjiMatches(),directIds=new Set(direct.map(k=>k.id)),directOrder=new Map(direct.map((k,i)=>[k.id,i]));
+ list=[...direct,...list.filter(k=>!directIds.has(k.id))];
  const frequency=k=>k.frequency??999999;
- return list.sort(sortMode==='char'?(a,b)=>a.character.localeCompare(b.character,'ja'):sortMode==='strokes'?(a,b)=>a.strokeCount-b.strokeCount||frequency(a)-frequency(b):(a,b)=>frequency(a)-frequency(b));
+ const normalOrder=sortMode==='char'?(a,b)=>a.character.localeCompare(b.character,'ja'):sortMode==='strokes'?(a,b)=>a.strokeCount-b.strokeCount||frequency(a)-frequency(b):(a,b)=>frequency(a)-frequency(b);
+ return list.sort((a,b)=>(directOrder.get(a.id)??99999)-(directOrder.get(b.id)??99999)||normalOrder(a,b));
+}
+function hanVietKanjiMatches(){
+ const clean=s=>String(s??'').normalize('NFC').toLowerCase().trim().replace(/\s+/g,' '),query=clean(searchQuery);
+ if(!query)return [];
+ const unaccented=query===norm(query),score=k=>{
+  if(clean(k.hanViet)===query)return 0;
+  if(k.hanVietAlternatives.some(v=>clean(v)===query))return 1;
+  if(unaccented&&norm(k.hanViet)===query)return 2;
+  if(unaccented&&k.hanVietAlternatives.some(v=>norm(v)===query))return 3;
+  return Infinity;
+ };
+ return allKanji.filter(k=>Number.isFinite(score(k))).sort((a,b)=>score(a)-score(b)||(a.frequency??999999)-(b.frequency??999999)||a.id.localeCompare(b.id));
 }
 function reconcileSelection(){if(window.KanjiGraphUI?.active)return;const list=currentList();if(!list.some(k=>k===selected))selected=list[0]||null}
 function updateProgress(){
@@ -5138,6 +5173,9 @@ function updateProgress(){
 }
 function renderList(){
  const list=currentList();$('resultCount').textContent=`${list.length.toLocaleString('vi')} chữ`;if($('filterApply'))$('filterApply').textContent=`Xem ${list.length.toLocaleString('vi')} kết quả`;if($('clearSearch'))$('clearSearch').hidden=!searchQuery.trim();document.querySelectorAll('[data-quick-level]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.quickLevel==='ALL'?!levelScope.length:levelScope.length===1&&levelScope[0]===b.dataset.quickLevel)));updateProgress();
+ const direct=hanVietKanjiMatches(),directIds=new Set(direct.map(k=>k.id)),scopeIds=new Set(classificationIndex.query(classificationFilters()).map(k=>k.id));
+ $('charList').parentElement.classList.toggle('hanviet-lookup',direct.length>0);
+ if(direct.length)$('resultCount').textContent=`${direct.length} Kanji khớp Hán Việt · tra toàn bộ cấp`;
  window.KanjiLexiconUI?.renderQuickSearch?.(searchQuery,list.length);
  if(!list.length){$('charList').innerHTML=`<div class="empty-list">${searchQuery.trim()&&!$('quickWordResults')?.hidden?'Không có Kanji đơn khớp; xem kết quả từ điển phía trên.':'Không có chữ phù hợp với bộ lọc.'}</div>`;return}
  const grid=document.createElement('div');grid.className='char-grid';
@@ -5145,7 +5183,9 @@ function renderList(){
   const button=document.createElement('button'),status=statusOf(k.character),hv=k.hanViet||'Thiếu Hán Việt',meaning=k.shortMeaningVi||'Thiếu nghĩa Việt';
   button.type='button';button.className=`tile ${status}`;button.dataset.char=k.character;
   button.setAttribute('aria-pressed',String(selected===k));button.title=`${k.character} — ${hv} — ${meaning} — ${STATUS_LABELS[status]}`;button.setAttribute('aria-label',button.title);
-  button.innerHTML=`<span class="status-dot" aria-hidden="true"></span><span class="glyph" lang="ja">${esc(k.character)}</span><strong class="tile-hv">${esc(hv)}</strong><small>${esc(meaning)}</small><span class="tile-status">${STATUS_LABELS[status]}</span>`;grid.appendChild(button);
+  button.dataset.hanvietMatch=String(directIds.has(k.id));
+  const outside=directIds.has(k.id)&&!scopeIds.has(k.id);
+  button.innerHTML=`<span class="status-dot" aria-hidden="true"></span><span class="glyph" lang="ja">${esc(k.character)}</span><strong class="tile-hv">${esc(hv)}</strong><small>${esc(meaning)}</small>${outside?`<small class="lookup-outside">${esc(k.jlptLevel)} · ngoài bộ lọc</small>`:''}<span class="tile-status">${STATUS_LABELS[status]}</span>`;grid.appendChild(button);
  });$('charList').replaceChildren(grid);
 }
 function renderDetail(){
@@ -5316,7 +5356,7 @@ $('gradeFilter').addEventListener('change',event=>{gradeFilter=event.target.valu
 $('structureFilter').addEventListener('change',event=>{structureFilter=event.target.value||null;refresh()});
 $('statusFilters').addEventListener('click',event=>{const b=event.target.closest('[data-filter]');if(!b)return;statusFilter=b.dataset.filter;document.querySelectorAll('[data-filter]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));refresh()});
 $('charList').addEventListener('click',event=>{const b=event.target.closest('[data-char]');if(b)selectChar(b.dataset.char)});
-$('searchInput').addEventListener('input',event=>{searchQuery=event.target.value;refresh()});
+$('searchInput').addEventListener('input',event=>{searchQuery=event.target.value;const direct=hanVietKanjiMatches();if(direct.length&&(!window.KanjiWorkspace||KanjiWorkspace.mode==='library'))selected=direct[0];refresh()});
 $('searchInput').addEventListener('keydown',event=>{if(event.key==='Enter'&&!event.isComposing&&!currentList().length){const first=$('quickWordResults')?.querySelector('[data-open-lexical]');if(first){event.preventDefault();first.click()}}});
 $('clearSearch').addEventListener('click',()=>{$('searchInput').value='';searchQuery='';refresh();$('searchInput').focus()});
 $('sortSelect').addEventListener('change',event=>{sortMode=event.target.value;renderList()});

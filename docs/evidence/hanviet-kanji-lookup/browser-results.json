@@ -1,0 +1,66 @@
+{
+  "artifact": "E:\\Projects\\Language\\Japanese\\Kanji-Learning\\.work\\hanviet-search\\Kanji_N5-N1_Workspace.html",
+  "results": [
+    {
+      "name": "1366: bách presents Kanji 百 before word results",
+      "status": "PASS"
+    },
+    {
+      "name": "1366: bạch selects 白; bach retains both readings",
+      "status": "PASS"
+    },
+    {
+      "name": "1366: direct Hán Việt finds 百 outside N4 without clearing filters",
+      "status": "PASS"
+    },
+    {
+      "name": "1366: selecting the lookup result opens its Kanji details",
+      "status": "PASS"
+    },
+    {
+      "name": "1366: Graph 百 hides all search results and uses full height",
+      "status": "PASS"
+    },
+    {
+      "name": "1366: Library return restores query, filters and Kanji lookup",
+      "status": "PASS"
+    },
+    {
+      "name": "1366: clearing lookup restores the filtered list",
+      "status": "PASS"
+    },
+    {
+      "name": "390: bách presents Kanji 百 before word results",
+      "status": "PASS"
+    },
+    {
+      "name": "390: bạch selects 白; bach retains both readings",
+      "status": "PASS"
+    },
+    {
+      "name": "390: direct Hán Việt finds 百 outside N4 without clearing filters",
+      "status": "PASS"
+    },
+    {
+      "name": "390: selecting the lookup result opens its Kanji details",
+      "status": "PASS"
+    },
+    {
+      "name": "390: Graph 百 hides all search results and uses full height",
+      "status": "PASS"
+    },
+    {
+      "name": "390: Library return restores query, filters and Kanji lookup",
+      "status": "PASS"
+    },
+    {
+      "name": "390: clearing lookup restores the filtered list",
+      "status": "PASS"
+    }
+  ],
+  "errors": [],
+  "summary": {
+    "pass": 14,
+    "fail": 0
+  }
+}

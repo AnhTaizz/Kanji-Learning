@@ -1059,6 +1059,12 @@ mark.kanji-hit, mark.kana-hit {
   min-height: 0;
 }
 /* Graph dictionary isolation hotfix: end */
+/* Han Viet Kanji lookup layout: start */
+/* Direct Hán Việt lookup presents Kanji cards before optional word results. */
+[data-workspace="library"] .library-panel.hanviet-lookup > #charList { order: 1; }
+[data-workspace="library"] .library-panel.hanviet-lookup > #quickWordResults { order: 2; }
+.lookup-outside { color: var(--muted); font-size: 10px; }
+/* Han Viet Kanji lookup layout: end */
 .quick-word-results {
   border-bottom: 1px solid var(--line);
   background: var(--soft);

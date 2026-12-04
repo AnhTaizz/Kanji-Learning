@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "originalHtmlBackupSha256": "d63ed578819d730c646116429a6b645b13da72f79f76d390932fda7d89658744",
+  "appliedRootHtmlSha256": "c3b70b73e262e1aab064fa2097ae3a11f84b1cfcb0a3250d3740d9152ff13a0c",
+  "branchHtmlSha256": "0ab39008d8c933b9696c2b928e343d8656dbda156db8542785e3923e3018e388",
+  "productionKnowledgePayloadsByteIdentical": true,
+  "rootDifferenceExactlyGraphCssAndSearchLookup": true,
+  "offlinePackagingDeterministic": true,
+  "protectedOtherOriginalFilesUnchanged": 111,
+  "authorizedRootChanges": [
+    "Kanji_N5-N1_Workspace.html",
+    "scripts/workspace.js",
+    "scripts/lexical-engine.js",
+    "scripts/ux-redesign.css"
+  ],
+  "branchKanjiLookupChecks": {
+    "pass": 14,
+    "fail": 0
+  },
+  "actualRootKanjiLookupChecks": {
+    "pass": 14,
+    "fail": 0
+  },
+  "graphRegression": {
+    "pass": 30,
+    "fail": 0
+  },
+  "note": "Original HTML changed intentionally at owner request; previous 112-file untouched statement applies only to the earlier copy-only checkpoint. No knowledge or learner storage changed."
+}

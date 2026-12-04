@@ -1,0 +1,16 @@
+const {chromium}=require('../.work/node_modules/playwright'),assert=require('node:assert/strict'),fs=require('node:fs/promises'),path=require('node:path'),{pathToFileURL}=require('node:url');
+const file=path.resolve(process.env.KANJI_HTML||'Kanji_N5-N1_Workspace.html'),folder=path.resolve(process.env.KANJI_EVIDENCE||'docs/evidence/hanviet-search');
+(async()=>{await fs.mkdir(folder,{recursive:true});const browser=await chromium.launch({headless:true,executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe'}),results=[],errors=[],requests=[];
+const check=async(name,fn)=>{await fn();results.push({name,status:'PASS'});console.log('PASS '+name)};
+for(const width of [1366,390]){
+const context=await browser.newContext({offline:true,viewport:{width,height:width===390?844:768}}),page=await context.newPage();page.on('pageerror',e=>errors.push(e.message));page.on('request',r=>{if(/^http/.test(r.url()))requests.push(r.url())});await page.goto(pathToFileURL(file).href);await page.locator('.tile').first().waitFor();
+const filters=await page.evaluate(()=>KanjiLearning.getFilters());
+for(const [query,word] of [['bách','百'],['bạch','白'],['百','百'],['学校','学校'],['がっこう','学校']]){
+await check(`${width}: top-bar ${query} puts ${word} first`,async()=>{await page.fill('#searchInput',query);await page.waitForFunction(w=>{const first=document.querySelector('#quickWordResults [data-open-lexical]');return first&&KanjiLexiconUI.engine.form(first.dataset.openLexical)?.form.spelling===w},word);assert.deepEqual(await page.evaluate(()=>KanjiLearning.getFilters()),filters)});
+if(query==='bách')await page.screenshot({path:path.join(folder,`${width}-bach.png`),fullPage:true});
+}
+await check(`${width}: unaccented and meaning lookup remain available`,async()=>{await page.fill('#searchInput','bach');assert(await page.evaluate(()=>KanjiLexiconUI.engine.search({query:'bach',limit:100}).rows.some(r=>r.form.spelling==='百')));await page.fill('#searchInput','trăm');assert(await page.evaluate(()=>KanjiLexiconUI.engine.search({query:'trăm',limit:100}).rows.some(r=>r.form.spelling==='百')))});
+await check(`${width}: Reading word search also prioritizes bách`,async()=>{await page.evaluate(()=>KanjiLexiconUI.openSearch('bách'));const first=page.locator('#readingSearchResults [data-open-lexical]').first();await first.waitFor();assert.equal(await first.evaluate(el=>KanjiLexiconUI.engine.form(el.dataset.openLexical).form.spelling),'百')});
+await check(`${width}: opening 百 and Back retain the query and filters`,async()=>{await page.locator('#readingSearchResults [data-open-lexical]').first().click();assert(await page.locator('#wordLearningPanel').isVisible());assert((await page.locator('#wordLearningContent').innerText()).includes('ひゃく'));await page.click('#workspaceReturn');assert.equal(await page.locator('#readingWordQuery').inputValue(),'bách');assert.deepEqual(await page.evaluate(()=>KanjiLearning.getFilters()),filters)});
+await context.close();}
+assert.deepEqual(errors,[]);assert.deepEqual(requests,[]);await fs.writeFile(path.join(folder,'browser-results.json'),JSON.stringify({artifact:file,results,errors,requests,summary:{pass:results.length,fail:0}},null,2)+'\n');await browser.close();})().catch(e=>{console.error(e);process.exit(1)});
