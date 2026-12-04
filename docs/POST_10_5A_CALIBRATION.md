@@ -60,4 +60,6 @@ python scripts/research/test_post105a_calibration.py
 
 The tests check all 50 identities, original text preservation, evidence categories, the 26/50 and 24/27 findings, the simple-shape exception list, the owner 森 example, source/evidence gaps and deterministic output. They also verify that the source/production/runtime baseline and frozen 10.5A reports have not changed. No live LLM API or mass mnemonic generation is involved.
 
+Actual result: **PASS — 11 calibration tests**, including two byte-identical offline report rebuilds with hash seeds 1/77 and sockets denied. Full browser regression and the existing 48 suites are **NOT RUN anew** for this research-only change. Owner/independent linguistic approval is **NOT DONE**.
+
 PR #17 was rechecked as open, mergeable and research-only at `76a48ec`; its 23 changed paths are under research documentation/scripts and the main research report. `origin/main` remains `6bc1165`. No GitHub review approval was present when checked. Merge remains an owner action after approval; do not auto-merge or mix the dictionary hotfix into #17. The old report remains the audit record; this document and its linked machine report supersede its retention-quality interpretation, not its measurements.

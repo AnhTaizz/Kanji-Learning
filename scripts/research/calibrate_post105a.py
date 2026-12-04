@@ -39,6 +39,7 @@ def main():
     report=build();write(out/'pilot-shape-calibration.json',report)
     lines=['# Pilot calibration — original 50 proposals','', 'Original candidates remain unchanged. Categories and reasons concern shape learning, not just Vietnamese fluency or meaning recall. Owner approval and independent linguistic review are pending.','', '| Chữ / cấp | Phân loại | Kết luận | Lý do |','| --- | --- | --- | --- |']
     for r in report['rows']:lines.append('| '+' | '.join([r['character']+' / '+r['jlpt'],r['classification'],r['disposition'],r['reasonVi'].replace('|','\\|')])+' |')
-    out.mkdir(parents=True,exist_ok=True);(out/'PILOT_SHAPE_CALIBRATION.md').write_text('\n'.join(lines)+'\n',encoding='utf8')
+    out.mkdir(parents=True,exist_ok=True)
+    with (out/'PILOT_SHAPE_CALIBRATION.md').open('w',encoding='utf8',newline='\n') as handle:handle.write('\n'.join(lines)+'\n')
     print(json.dumps(report['summary'],ensure_ascii=False))
 if __name__=='__main__':main()
