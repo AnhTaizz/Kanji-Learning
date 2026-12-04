@@ -4,17 +4,23 @@ Baseline: PR #14, `0f56f68c55d1cc6c083788c0b931e3c91f71db26`.
 Branch: `feat/phase-10.4-knowledge-visual-learning`. Work is in progress; no merge or deployment.
 Stacked draft: [PR #15](https://github.com/AnhTaizz/Kanji-Learning/pull/15), targeting the unchanged Phase 10.3 branch.
 
-Latest data continuation starts from `b1f22b571fa1e76d7a36d6ae96892d4aa5f40bf5`. [Completion milestone 2](evidence/phase10.4/completion-milestone-2/checkpoint.json) adds all 4,550 previously missing Vietnamese senses and all 1,142 missing N1 topic assignments. It also integrates 1,800 mnemonic variants for 600 more Kanji. The interface is frozen. Remaining authored mnemonic packets await serial acceptance; semantic corrections, contextual Hán Việt review and component research continue. **Phase 10.4 remains incomplete.**
+The data continuation from `b1f22b571fa1e76d7a36d6ae96892d4aa5f40bf5` now includes all 4,550 previously missing Vietnamese senses, 5,376 missing mnemonic variants and 1,142 missing N1 topic assignments. All authored packets have been accepted with checksums, checkpoints and separate LLM review. The interface remains frozen. Final regression and visual review must pass before this checkpoint is marked complete; independent human linguistic review is still pending.
 
 | Coverage | Present | Remaining |
 | --- | ---: | ---: |
 | Vietnamese lexical senses | 6,892 / 6,892 | 0 |
-| Mnemonic variants | 3,573 / 7,149 | 3,576 |
-| Kanji with three mnemonic variants | 1,191 / 2,383 | 1,192 |
+| Mnemonic variants | 7,149 / 7,149 | 0 |
+| Kanji with three mnemonic variants | 2,383 / 2,383 | 0 |
 | Radical Vietnamese labels | 214 / 214 | 0 |
-| Named component Vietnamese labels | 313 / 383 | 70 |
+| Named component Vietnamese labels | 361 / 383 | 22 documented gaps |
 
 Topic coverage is N5 84/84, N4 169/169, N3 387/387, N2 398/398 and N1 1,345/1,345. Missing labels without adequate Japanese dictionary evidence remain explicit gaps; shape fragments receive no invented meanings. Numeric coverage does not certify linguistic correctness or independent human review.
+
+The 70 original component gaps received individual research. There are 37 additional exact-literal Japanese dictionary meanings and 11 qualified Unicode 17 radical references. The remaining 22 retain exact identities, evidence and reasons in `data/component-labels-curated.json`. The hand/snout ambiguity of ⺕ remains unresolved. The later exact Japanese dictionary entry for 𩵋 supports a standalone fish meaning; its earlier gap assessment remains recoverable. No occurrence semantics, readings, strokes or graph edges are inferred from these labels.
+
+The Hán Việt pass screens all 2,383 canonical inventories, examines 356 additional polyphonic cases in detail, and reviews 2,247 exact lexical forms. There are 609 contextual character selections and 94 form-specific compound records. Thirteen canonical characters retain explicit Hán Việt gaps: 込, 畑, 丼, 匂, 枠, 栃, 笹, 峠, 塀, 凪, 匁, 柾 and 麿. Whole-word readings such as 今日, 大人 and 明日 stay unsplit. These inventories are separate from Japanese meanings and actual Vietnamese usage.
+
+Cross-review enumerates every existing and new Vietnamese sense and mnemonic. Five canonical meanings and five lexical senses receive controlled source-backed corrections; 89 further mnemonic fields receive recorded revisions. Earlier values remain recoverable. Twenty-three affected batch input hashes are rebound through an exact before/after ledger; protected Japanese source facts cannot change. Malformed summaries, unsupported revision fields and missing protected keys have synthetic rejection regressions. Corrected answers receive new practice keys while prior FSRS schedules and events remain recoverable without automatic storage writes.
 
 Milestone 2 passes [47/47 suites after one fixture correction](evidence/phase10.4/completion-milestone-2/quality-gates-final.json), including deterministic offline rebuild. The [first attempt](evidence/phase10.4/completion-milestone-2/quality-gates-first-attempt.json) retains the lexical regression failure: it assumed production data must still contain an untranslated sense. Four related API/browser checks now use explicit cloned or isolated-page missing-data fixtures; no missing sense was introduced into shipped knowledge. Four current Word/Focus screenshots were inspected at full resolution. The previous 180-image review below belongs to the earlier UX checkpoint, not this data build.
 
@@ -50,4 +56,6 @@ The revision ledger retains old prose and hashes, including the school-subject s
 
 The separately committed Graph Related change `083864e` is preserved. Earlier supplemental captures for 試, 処理, 住処, 容易 and 貿易 remain associated with their prior HTML hash in [supplemental review](evidence/phase10.4/supplemental/visual-review.json). Their permanent API/browser regressions remain required; the engineering sense of 降伏 is separate from surrender, with a [Japanese terminology cross-check](evidence/phase10.4/supplemental/technical-sense-review.json).
 
-Remaining work includes accepting the rest of the authored mnemonics, applying semantic corrections from cross-review, researching component gaps and completing global Hán Việt cases. Consult generated coverage instead of treating a checkpoint as completion. Validation and image review results are recorded with the evidence for each checkpoint.
+The generated coverage distinguishes completed authoring from unresolved source gaps and pending human review. The final check runs on the Phase 10.4 branch in an isolated worktree; the unrelated `3738e56` dictionary/handwriting commit and the original workspace's screenshots are excluded. Earlier milestone and UX evidence retains its own build identity.
+
+The final visual pass found an existing DNA redraw defect: replacing the tree temporarily removed its scroll extent and reset the camera to zero. Re-selecting depth 4 could leave every node outside the viewport. The focused fix preserves scroll and the root's screen position through depth/branch redraws, while navigation still centers new content and Fit retains its separate behavior. Desktop/mobile regressions cover unchanged depth, changed depth, background pan, collapse/expand and Word/Back. The failed pre-fix capture is retained separately from final acceptance evidence.

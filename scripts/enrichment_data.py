@@ -23,7 +23,7 @@ def source_input(bundle,kind,target,dictionary=None):
         return {'nodeId':n['id'],'character':n['character'],'kind':'radical' if n.get('number') else 'component','sourceVersion':bundle['sources']['kanjidic2']['sha256Xml'],'locator':'KANJIDIC2#'+n['character'],'sourceGlossesEn':glosses}
     if kind=='vocabulary':
         e,s=next((e,s) for e in bundle['lexicon']['entries'] for s in e['senses'] if s['id']==target)
-        return {'entryId':e['id'],'sense':{k:v for k,v in s.items() if k not in ['meaningVi','reviewStatus','editorialSource']},'forms':[{k:c[k] for k in ['id','spelling','reading','senseIds']} for c in e['combinations'] if target in c['senseIds']],'sourceVersion':e['sourceVersion']}
+        return {'entryId':e['id'],'sense':{k:v for k,v in s.items() if k not in ['meaningVi','reviewStatus','editorialSource','semanticCorrection']},'forms':[{k:c[k] for k in ['id','spelling','reading','senseIds']} for c in e['combinations'] if target in c['senseIds']],'sourceVersion':e['sourceVersion']}
     r=next(r for r in bundle['records'] if r['character']==target)
     glyph=next((g for g in bundle['graph']['glyphs'] if g['id']==r.get('glyphId')),None)
     return {'character':target,'id':r['id'],'meaningVi':r['meaningVi'],'hanViet':r['hanViet'],'components':r['components'],'glyph':{'id':glyph['id'],'occurrences':[{'element':o['element'],'partial':o['partial'],'variant':o['variant'],'position':o['position'],'id':o['id']} for o in glyph['occurrences']]} if glyph else None,'vocabulary':[{'entryId':e['id'],'forms':[{'spelling':c['spelling'],'reading':c['reading']} for c in e['combinations'] if target in c['spelling']],'senses':[{'id':s['id'],'sourceGlosses':s['sourceGlosses']} for s in e['senses']]} for e in bundle['lexicon']['entries'] if any(target in c['spelling'] for c in e['combinations'])]}
@@ -50,6 +50,24 @@ def load_batches(root,bundle,kind,dictionary=None):
             seen.add(r[key])
         inputs=[source_input(bundle,kind,r[key],dictionary) for r in rows]
         if digest(json.dumps(inputs,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode())!=batch['inputSha256']:raise ValueError('Enrichment input drift: '+batch['id'])
+        revision_path=root/'data/enrichment-source-reviews.json'
+        if revision_path.exists():
+            revisions=json.loads(revision_path.read_text(encoding='utf8'))
+            if set(revisions)!={'version','independentHumanReview','baseline','reviews'} or revisions['version']!=1 or revisions['independentHumanReview'] is not False:raise ValueError('Invalid source revision ledger')
+            matching=[r for r in revisions['reviews'] if r['batchId']==batch['id']]
+            if len(matching)>1:raise ValueError('Duplicate source revision review')
+            if matching:
+                revision=matching[0];before=copy.deepcopy(inputs);positions={r[key]:i for i,r in enumerate(rows)};affected=set()
+                if set(revision)!={'batchId','kind','previousInputSha256','inputSha256','affectedRows','reviewStatus','reviewedOn','independentHumanReview','reasonVi','references'}:raise ValueError('Unsupported source revision fields')
+                if revision['kind']!=kind or revision['inputSha256']!=batch['inputSha256'] or revision['independentHumanReview'] is not False or not revision['affectedRows']:raise ValueError('Source revision binding mismatch')
+                for change in revision['affectedRows']:
+                    if set(change)!={'target','before','after','changedFields'} or set(change['before'])!=set(change['after']):raise ValueError('Unsupported/missing source revision fields')
+                    target=change['target'];position=positions.get(target)
+                    if position is None or target in affected or change['after']!=inputs[position]:raise ValueError('Invalid reviewed source revision target')
+                    changed={k for k in change['before'] if change['before'][k]!=change['after'][k]}
+                    if not changed or changed!=set(change['changedFields']) or not changed<={'meaningVi','hanViet'}:raise ValueError('Protected source field changed in revision')
+                    before[position]=change['before'];affected.add(target)
+                if digest(json.dumps(before,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode())!=revision['previousInputSha256']:raise ValueError('Previous source packet not recoverable')
         result.extend((r,batch) for r in rows)
     return result
 
@@ -127,4 +145,6 @@ def write_coverage(root,bundle,curated):
         'topics':{level:{'total':sum(r['jlptLevel']==level for r in bundle['records']),'withTopic':sum(r['jlptLevel']==level and bool(r['topics']) for r in bundle['records'])} for level in ['N5','N4','N3','N2','N1']},
         'labels':{'radicalsWithVietnamese':sum(bool(n['meaningVi']) for n in bundle['radicals']),'radicals':len(bundle['radicals']),'namedComponents':sum(n.get('kind')=='component' for n in bundle['componentNodes']),'namedComponentsWithVietnamese':sum(n.get('kind')=='component' and bool(n.get('shortMeaningVi')) for n in bundle['componentNodes'])},
         'independentHumanLinguisticReview':False,'status':'IN PROGRESS'}
+    if not report['vocabulary']['missingVietnamese'] and not report['mnemonics']['missingKanji'] and report['mnemonics']['variants']==3*len(bundle['records']) and all(v['total']==v['withTopic'] for v in report['topics'].values()):
+        report['status']='AUTHORING COMPLETE; SOURCE GAPS DOCUMENTED; HUMAN REVIEW PENDING'
     (Path(root)/'data/enrichment-coverage.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf8')

@@ -1,0 +1,282 @@
+{
+  "version": 1,
+  "reviewStatus": "llm-source-review-human-review-pending",
+  "independentHumanReview": false,
+  "sha256": "6700b2c57b621eafd49694e084876cf2a2219af36cbdf96cc94e3e74e6e04b69",
+  "kanji": [
+    {
+      "id": "kanji-535A",
+      "before": {
+        "shortMeaningVi": "Bác sĩ, tiến sĩ",
+        "meaningVi": [
+          "Bác sĩ",
+          "tiến sĩ"
+        ]
+      },
+      "after": {
+        "shortMeaningVi": "Rộng; hiểu biết rộng",
+        "meaningVi": [
+          "Rộng; lan rộng khắp",
+          "Hiểu biết rộng",
+          "Gọi tắt học vị tiến sĩ hoặc hội triển lãm",
+          "Cờ bạc; đánh bạc"
+        ]
+      },
+      "reasonVi": "Đối chiếu nguồn Nhật chuyên biệt để sửa diễn giải cũ mơ hồ hoặc lẫn nghĩa/loài. Phân biệt rộng, gọi tắt tiến sĩ/triển lãm và cờ bạc; không mặc định bác sĩ y khoa.",
+      "evidence": [
+        {
+          "url": "https://www.kanjipedia.jp/kanji/0005633600",
+          "title": "博 / Japanese meaning check",
+          "locator": "意味",
+          "version": "undated online entry; consulted 2026-12-03",
+          "rights": "Bibliographic reference and short paraphrased facts only; no dictionary definitions copied",
+          "checkedFactVi": "Phân biệt rộng, gọi tắt tiến sĩ/triển lãm và cờ bạc; không mặc định bác sĩ y khoa."
+        }
+      ]
+    },
+    {
+      "id": "kanji-6162",
+      "before": {
+        "shortMeaningVi": "Lười, chế giễu",
+        "meaningVi": [
+          "Lười",
+          "chế giễu"
+        ]
+      },
+      "after": {
+        "shortMeaningVi": "Lười; coi thường; chậm",
+        "meaningVi": [
+          "Lười; sao nhãng",
+          "Kiêu ngạo; coi thường",
+          "Chậm; kéo dài"
+        ]
+      },
+      "reasonVi": "Đối chiếu nguồn Nhật chuyên biệt để sửa diễn giải cũ mơ hồ hoặc lẫn nghĩa/loài. Ba nhóm nghĩa: sao nhãng, kiêu ngạo/coi thường và chậm/kéo dài.",
+      "evidence": [
+        {
+          "url": "https://www.kanjipedia.jp/kanji/0006586900",
+          "title": "慢 / Japanese meaning check",
+          "locator": "意味",
+          "version": "undated online entry; consulted 2026-12-03",
+          "rights": "Bibliographic reference and short paraphrased facts only; no dictionary definitions copied",
+          "checkedFactVi": "Ba nhóm nghĩa: sao nhãng, kiêu ngạo/coi thường và chậm/kéo dài."
+        }
+      ]
+    },
+    {
+      "id": "kanji-67CA",
+      "before": {
+        "shortMeaningVi": "Cây nhựa ruồi",
+        "meaningVi": [
+          "Cây nhựa ruồi"
+        ]
+      },
+      "after": {
+        "shortMeaningVi": "Cây hiiragi",
+        "meaningVi": [
+          "Cây hiiragi (Osmanthus heterophyllus), thuộc họ Ô liu"
+        ]
+      },
+      "reasonVi": "Đối chiếu nguồn Nhật chuyên biệt để sửa diễn giải cũ mơ hồ hoặc lẫn nghĩa/loài. Hiiragi là Osmanthus heterophyllus; phân biệt cây nhựa ruồi Ilex.",
+      "evidence": [
+        {
+          "url": "https://hosho.ees.hokudai.ac.jp/tsuyu/top/plt/olive/osmanthus/het.html",
+          "title": "柊 / Japanese meaning check",
+          "locator": "Osmanthus heterophyllus / Hiiragi / Oleaceae",
+          "version": "undated online entry; consulted 2026-12-03",
+          "rights": "Bibliographic reference and short paraphrased facts only; no dictionary definitions copied",
+          "checkedFactVi": "Hiiragi là Osmanthus heterophyllus; phân biệt cây nhựa ruồi Ilex."
+        }
+      ]
+    },
+    {
+      "id": "kanji-6842",
+      "before": {
+        "shortMeaningVi": "Cây katsura, quế",
+        "meaningVi": [
+          "Cây katsura",
+          "quế"
+        ]
+      },
+      "after": {
+        "shortMeaningVi": "Cây katsura; cây thơm",
+        "meaningVi": [
+          "Cây katsura, một loài cây rụng lá thuộc họ Katsura",
+          "Tên chung của một số cây gỗ thơm, tùy từ ghép",
+          "Cây trong truyền thuyết trên mặt trăng; tên gọi bóng của mặt trăng",
+          "Gọi tắt quân mã trong shōgi"
+        ]
+      },
+      "reasonVi": "Đối chiếu nguồn Nhật chuyên biệt để sửa diễn giải cũ mơ hồ hoặc lẫn nghĩa/loài. かつら chỉ cây thuộc họ Katsura; nhóm cây thơm và quân mã là nghĩa riêng theo ngữ cảnh.",
+      "evidence": [
+        {
+          "url": "https://www.kanjipedia.jp/kanji/0001774100",
+          "title": "桂 / Japanese meaning check",
+          "locator": "意味",
+          "version": "undated online entry; consulted 2026-12-03",
+          "rights": "Bibliographic reference and short paraphrased facts only; no dictionary definitions copied",
+          "checkedFactVi": "かつら chỉ cây thuộc họ Katsura; nhóm cây thơm và quân mã là nghĩa riêng theo ngữ cảnh."
+        }
+      ]
+    },
+    {
+      "id": "kanji-6A80",
+      "before": {
+        "shortMeaningVi": "Gỗ đàn hương, cây đàn",
+        "meaningVi": [
+          "Gỗ đàn hương",
+          "cây đàn"
+        ]
+      },
+      "after": {
+        "shortMeaningVi": "Cây mayumi; gỗ thơm",
+        "meaningVi": [
+          "Cây mayumi, cây bụi rụng lá thuộc họ Dây gối",
+          "Một số cây gỗ thơm, tùy từ ghép như 白檀",
+          "Chữ dùng phiên âm tiếng Phạn; trong từ Phật giáo liên quan bố thí"
+        ]
+      },
+      "reasonVi": "Đối chiếu nguồn Nhật chuyên biệt để sửa diễn giải cũ mơ hồ hoặc lẫn nghĩa/loài. Phân biệt mayumi, nhóm cây gỗ thơm và chữ phiên âm Phạn trong từ Phật giáo.",
+      "evidence": [
+        {
+          "url": "https://www.kanjipedia.jp/kanji/0004629800",
+          "title": "檀 / Japanese meaning check",
+          "locator": "意味",
+          "version": "undated online entry; consulted 2026-12-03",
+          "rights": "Bibliographic reference and short paraphrased facts only; no dictionary definitions copied",
+          "checkedFactVi": "Phân biệt mayumi, nhóm cây gỗ thơm và chữ phiên âm Phạn trong từ Phật giáo."
+        }
+      ]
+    }
+  ],
+  "senses": [
+    {
+      "id": "jmdict-1345020:sense:3@b73d8e46647f",
+      "before": {
+        "meaningVi": [
+          "Quân hậu trong bộ bài"
+        ]
+      },
+      "after": {
+        "meaningVi": [
+          "Quân đầm (Q) trong bộ bài"
+        ]
+      },
+      "reasonVi": "Giới hạn card games đã có trong nguồn. Quân hậu thường gợi cờ vua trong tiếng Việt; quân đầm là tên lá Q quen dùng và tránh nhập hai trò chơi.",
+      "evidence": [
+        {
+          "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+          "title": "Pinned JMdict sense",
+          "locator": "JMdict#1345020/sense[3]",
+          "version": "undated online entry; consulted 2026-12-03",
+          "rights": "Bibliographic reference and short paraphrased facts only; no dictionary definitions copied",
+          "checkedFactVi": "Gloss queen thuộc lĩnh vực card games; dùng thuật ngữ Việt quân đầm Q."
+        }
+      ]
+    },
+    {
+      "id": "jmdict-1202450:sense:9@b73d8e46647f",
+      "before": {
+        "meaningVi": [
+          "Để lịch trống; dành thời gian (đặc biệt viết 明ける)"
+        ]
+      },
+      "after": {
+        "meaningVi": [
+          "Để lịch trống; dành thời gian (thường viết 空ける; nguồn JMdict cũng ghi 明ける)"
+        ]
+      },
+      "reasonVi": "Không coi 明ける là cách viết bịa: Daijisen có ghi dùng thay cho 空ける. Tuy nhiên ví dụ hiện đại dành thời gian của nguồn giáo dục NINJAL và Kanjipedia dùng 空ける, nên không nên hướng người học ưu tiên 明ける ở nghĩa này. Giữ note JMdict nguyên vẹn trong source, chỉ làm rõ trong lời biên soạn.",
+      "evidence": [
+        {
+          "url": "https://www2.ninjal.ac.jp/basicverbbank/single_headwords/%E3%81%82%E3%81%91%E3%82%8B-%E7%A9%BA%E3%81%91%E3%82%8B%E3%83%BB%E9%96%8B%E3%81%91%E3%82%8B.html",
+          "title": "日本語基本動詞バンク｜空ける・開ける",
+          "locator": "sense 1-2",
+          "version": "undated online entry; consulted 2026-12-03",
+          "rights": "Bibliographic reference and short paraphrased facts only; no dictionary definitions copied",
+          "checkedFactVi": "Tạo thời gian rảnh; ví dụ dành lịch trống dùng 空ける"
+        },
+        {
+          "url": "https://www.kanjipedia.jp/kotoba/0001681600",
+          "title": "空ける",
+          "locator": "sense 3",
+          "version": "undated online entry; consulted 2026-12-03",
+          "rights": "Bibliographic reference and short paraphrased facts only; no dictionary definitions copied",
+          "checkedFactVi": "Dành thời gian dùng 空ける"
+        }
+      ]
+    },
+    {
+      "id": "jmdict-1220670:sense:1@b73d8e46647f",
+      "before": {
+        "meaningVi": [
+          "Việc bỏ phiếu trắng; từ bỏ quyền; rút khỏi cuộc thi"
+        ]
+      },
+      "after": {
+        "meaningVi": [
+          "Việc không tham gia bỏ phiếu; từ bỏ quyền; rút khỏi cuộc thi"
+        ]
+      },
+      "reasonVi": "Abstention là không thực hiện quyền bỏ phiếu, không đồng nhất với nộp lá phiếu trắng. Nguồn Nhật xác định người có quyền bầu cử không bỏ phiếu.",
+      "evidence": [
+        {
+          "url": "https://www.kanjipedia.jp/kotoba/0001261800",
+          "title": "棄権",
+          "locator": "meaning paragraph",
+          "version": "undated online entry; consulted 2026-12-03",
+          "rights": "Bibliographic reference and short paraphrased facts only; no dictionary definitions copied",
+          "checkedFactVi": "Từ bỏ quyền; đặc biệt người có quyền bầu cử không bỏ phiếu"
+        }
+      ]
+    },
+    {
+      "id": "jmdict-1411070:sense:2@b73d8e46647f",
+      "before": {
+        "meaningVi": [
+          "Vỏ quả cam hoặc quả tương tự"
+        ]
+      },
+      "after": {
+        "meaningVi": [
+          "Màng mỏng bọc múi cam, quýt hoặc thịt quả tương tự"
+        ]
+      },
+      "reasonVi": "Skin trong gloss ở đây là lớp màng mỏng bọc thịt quả, không phải vỏ ngoài toàn quả. Nguồn Nhật định nghĩa rõ 果肉を包んでいる薄い皮.",
+      "evidence": [
+        {
+          "url": "https://www.kanjipedia.jp/kotoba/0004456300",
+          "title": "袋 ふくろ",
+          "locator": "sense 3",
+          "version": "undated online entry; consulted 2026-12-03",
+          "rights": "Bibliographic reference and short paraphrased facts only; no dictionary definitions copied",
+          "checkedFactVi": "Lớp màng mỏng bọc thịt quả cam, quýt hoặc quả tương tự"
+        }
+      ]
+    },
+    {
+      "id": "jmdict-1390780:sense:1@b73d8e46647f",
+      "before": {
+        "meaningVi": [
+          "Suối; nguồn nước; vòi nước phun"
+        ]
+      },
+      "after": {
+        "meaningVi": [
+          "Mạch nước; suối nguồn; nơi nước tự nhiên trào lên từ lòng đất"
+        ]
+      },
+      "reasonVi": "Fountain ở gloss này chỉ nguồn nước tự nhiên, không đủ căn cứ thêm vòi nước phun nhân tạo. Nguồn Nhật mô tả nơi nước tự nhiên trào từ lòng đất.",
+      "evidence": [
+        {
+          "url": "https://www.kanjipedia.jp/kotoba/0004061400",
+          "title": "泉 いずみ",
+          "locator": "sense 1",
+          "version": "undated online entry; consulted 2026-12-03",
+          "rights": "Bibliographic reference and short paraphrased facts only; no dictionary definitions copied",
+          "checkedFactVi": "Nơi nước tự nhiên trào từ lòng đất, hoặc chính dòng nước ấy"
+        }
+      ]
+    }
+  ]
+}

@@ -8,3 +8,5 @@
 /docs/licenses/ts-fsrs-MIT.txt -text
 /data/upstream/ts-fsrs-reference.test.ts -text
 *.tgz binary
+# Review ledgers are cited by exact byte hashes, including their authored newlines.
+/data/reviews/phase104/*.json -text

@@ -59,6 +59,26 @@ try{const ctx=await browser.newContext({offline:true,viewport:{width:1366,height
   for(const ch of ['臓','律','殿','率']){await p.evaluate(ch=>{KanjiWorkspace.openKanji(ch);KanjiWorkspace.go('focus')},ch);assert(!/Chưa có nghĩa Việt/.test(await p.locator('#focusOverviewWords').innerText()),ch);}
   await seed('kanji-hanviet');await p.keyboard.press('Space');assert(!/Hụi/.test(await p.locator('#practiceAnswer').innerText()));assert(/Hội/.test(await p.locator('#practiceAnswer').innerText()));
  });
+ for(const [width,height] of [[1440,900],[390,844]])await test('DNA redraw preserves visible root and manual camera across depth, branches and Word at '+width,async()=>{
+  await p.setViewportSize({width,height});
+  await p.evaluate(()=>KanjiGraphUI.open('component-2ECF'));await p.click('[data-graph-mode="decomposition"]');
+  await p.evaluate(id=>KanjiLexiconUI.openWord(id),await form('動物園'));await p.click('#workspaceReturn');
+  await p.evaluate(()=>KanjiGraphUI.open('語'));await p.click('[data-graph-mode="dna"]');
+  async function root(){await p.evaluate(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r))));return p.evaluate(()=>{const panel=$('graphDna').getBoundingClientRect(),node=$('graphDna').querySelector('.dna-node-btn');if(!node)return null;const r=node.getBoundingClientRect();return {x:r.left+r.width/2,y:r.top+r.height/2,inside:r.left>=panel.left-1&&r.right<=panel.right+1&&r.top>=panel.top-1&&r.bottom<=panel.bottom+1}})}
+  async function preserved(before,action){await action();const after=await root();assert(after?.inside,'DNA root moved outside its viewport');assert(Math.abs(after.x-before.x)<3&&Math.abs(after.y-before.y)<3,'DNA root anchor drifted after redraw');return after}
+  assert((await root())?.inside,'DNA root must be visible on entry from another graph/Word');
+  await p.selectOption('#graphDepth','4');let anchor=await root();assert(anchor?.inside,'Depth four hid the root');
+  anchor=await preserved(anchor,()=>p.selectOption('#graphDepth','4'));
+  anchor=await preserved(anchor,()=>p.selectOption('#graphDepth','1'));
+  anchor=await preserved(anchor,()=>p.selectOption('#graphDepth','4'));
+  const pan=await p.evaluate(()=>{const panel=$('graphDna'),r=panel.getBoundingClientRect(),old=document.elementFromPoint(r.right-50,r.bottom-50),hit={tag:old?.tagName,id:old?.id,className:old?.className,inDna:old?.closest('#graphDna')===panel,button:Boolean(old?.closest('button'))};for(const [dx,dy]of [[.92,.08],[.9,.25],[.1,.6],[.5,.9]]){const x=r.left+r.width*dx,y=r.top+r.height*dy,e=document.elementFromPoint(x,y);if(e?.closest('#graphDna')===panel&&!e.closest('button'))return {x,y,tag:e.tagName,id:e.id,previousFixtureHit:hit}}return null});assert(pan,'Find a real DNA background point outside buttons');console.log('DNA background drag fixture '+width+' '+JSON.stringify(pan));
+  await p.mouse.move(pan.x,pan.y);await p.mouse.down();await p.mouse.move(pan.x-20,pan.y+20);await p.mouse.up();
+  assert.equal(await p.evaluate(()=>KanjiGraphUI.snapshot().dnaCameraMode),'free');anchor=await root();assert(anchor?.inside,'Synthetic background pan keeps the root on screen');
+  anchor=await preserved(anchor,()=>p.selectOption('#graphDepth','4'));
+  anchor=await preserved(anchor,()=>p.locator('[data-dna-toggle]').first().click());
+  anchor=await preserved(anchor,()=>p.locator('[data-dna-toggle]').first().click());
+  await p.evaluate(id=>KanjiLexiconUI.openWord(id),await form('動物園'));await preserved(anchor,()=>p.click('#workspaceReturn'));
+ });
  if(!process.argv.includes('--no-screens'))await test('Learning hierarchy stays visible across desktop/mobile themes, including representative N2/N1',async()=>{for(const [width,height] of [[1366,768],[1920,1080],[390,844]])for(const theme of ['light','dark']){
   await p.setViewportSize({width,height});await p.evaluate(t=>document.documentElement.dataset.theme=t,theme);const prefix=`followup-${width}-${theme}`;
   await seed();await shot(prefix+'-recall',['#practicePrompt','#practiceReveal']);await p.keyboard.press('Space');await shot(prefix+'-answer',['#practicePrompt','#practiceAnswer','#practiceRatings']);

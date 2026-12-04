@@ -3,6 +3,10 @@ import json
 from pathlib import Path
 CURATION=json.loads((Path(__file__).resolve().parents[1]/'data/hanviet-curated.json').read_text(encoding='utf8'))
 def project_node(new,old):
+    if new.get('externalLabelEditorial'):
+        m=json.loads((Path(__file__).resolve().parents[1]/'data/component-labels-curated.json').read_text(encoding='utf8'));meta=new['externalLabelEditorial'];row=next(r for r in m['records'] if r['nodeId']==new['id'])
+        assert new['kind']=='component' and meta['input']==row and meta['sha256']==m['sha256'] and new['shortMeaningVi']==row['meaningVi'] and row['character']==new['character'] and meta['previousFields']=={'shortMeaningVi':None}
+        new={**new,**meta['previousFields']};new.pop('externalLabelEditorial')
     if new.get('variantLabelEditorial'):
         m=json.loads((Path(__file__).resolve().parents[1]/'data/radical-variant-labels.json').read_text(encoding='utf8'));meta=new['variantLabelEditorial'];row=next(r for r in m['records'] if r['nodeId']==new['id'])
         assert meta['input']==row and meta['sha256']==m['sha256'] and new['meaningVi']==row['meaningVi'] and row['character']==new['character'] and new.get('number')
@@ -50,6 +54,9 @@ def project_node(new,old):
         else:result.pop('hanVietAlternatives',None)
         if prior:
             expected={**prior,'hanViet':'source-context-selection-independent-pending' if patch['primary'] else 'contextual-hanviet-unverified'}
+            if patch['primary']:
+                expected['missingFields']=[f for f in prior['missingFields'] if f!='hanViet']
+                if prior['status']=='incomplete' and not expected['missingFields']:expected['status']='source-backed-editorial-review-pending'
             if patch['primary'] is None:expected.update(status='incomplete',missingFields=list(dict.fromkeys(prior['missingFields']+['hanViet'])))
             assert new['validationStatus']==expected
             result['validationStatus']=prior
@@ -58,6 +65,13 @@ def project_node(new,old):
             result['missingFields']=prior_missing
     elif patch and new.get('kind') in ['fragment','variant'] and old.get('hanViet'):
         assert new['hanViet']==patch['primary'];result={**new,'hanViet':old['hanViet']}
+    if result.get('semanticCorrection'):
+        meta=result['semanticCorrection'];root=Path(__file__).resolve().parents[1]
+        m=json.loads((root/'data/editorial-corrections.json').read_text(encoding='utf8'));row=next(r for r in m['kanji'] if r['id']==result['id'])
+        assert meta['input']==row and meta['sha256']==m['sha256'] and m['independentHumanReview'] is False
+        assert all(result[k]==v for k,v in row['after'].items()) and all(meta['previousFields'][k]==v for k,v in row['before'].items())
+        assert result['meaningNotes']=={**meta['previousFields']['meaningNotes'],'commonVi':row['after']['meaningVi'],'extendedVi':[],'rareVi':[],'additionalCorrectionEvidence':row['evidence']}
+        result={**result,**meta['previousFields']};result.pop('semanticCorrection')
     return result
 def project_nodes(new,old):
     assert len(new)==len(old)

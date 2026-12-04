@@ -50,10 +50,14 @@ def apply_knowledge(root,bundle,kd):
             if set(issue)!={'characters','status','noteVi'} or any(ch not in records for ch in issue['characters']):raise ValueError('Invalid completion issue')
         bundle['sources']['knowledge-completion-review']={'version':hashlib.sha256(review_path.read_bytes().replace(b'\r\n',b'\n')).hexdigest(),'url':'data/knowledge-completion-review.json','license':'Project notes CC-BY-SA-4.0; linked reference text not redistributed','attribution':'Kanji-Learning editorial checks; supplementary bibliographic references to Kanji Pedia (Japan Kanji Aptitude Testing Foundation); independent review pending'}
     import_lexicon(root,bundle)
+    from editorial_corrections import apply as apply_semantic_corrections
+    apply_semantic_corrections(root,bundle)
     from hanviet_data import apply_hanviet
     from enrichment_data import apply_labels,apply_topics
     apply_hanviet(root,bundle)
     apply_labels(root,bundle,kd)
+    from component_labels_data import apply_component_labels
+    apply_component_labels(root,bundle)
     apply_topics(root,bundle)
     report=coverage(bundle);report['batches']=reports;report['n5Preservation']=manifest['n5Preservation']
     (root/'data/knowledge-coverage.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf8')

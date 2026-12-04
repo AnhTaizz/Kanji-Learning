@@ -46,9 +46,10 @@ const KanjiGraph=(()=>{
    const fragment=node.kind==='fragment'||node.partial||node.incompleteParts||node.selfElementSubset;
    const radical=!fragment&&(node.number?node:radicalsByCharacter.get(physical?.character)||variantRadicals.get(physical?.id));
    const independent=physical?.jlptLevel?physical:null;
+   const encodedRadical=physical?.externalLabelEditorial?.input?.meaningRole==='encoded-radical-reference';
    const meaningVi=fragment?null:node.number?node.meaningVi:independent?.shortMeaningVi||radical?.meaningVi||physical?.shortMeaningVi||null;
    return {nodeId:node.id,physicalNodeId:physical?.id||null,hanViet:node.hanViet||physical?.hanViet||radical?.hanViet||null,
-    meaningVi,meaningRole:fragment?'fragment':node.number?'radical':independent?'independent':radical?'radical':'dictionary',
+    meaningVi,meaningRole:fragment?'fragment':node.number?'radical':independent?'independent':radical?'radical':encodedRadical?'radical-reference':'dictionary',
     radicalMeaningVi:radical?.meaningVi||null,radicalId:radical?.id||null,
     shapeDescriptionVi:node.shortMeaningVi||null,identity:radical?(node.number||radical.character===physical?.character?'exact-unicode':'sourced-radical-variant'):null};
   }

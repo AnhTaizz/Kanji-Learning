@@ -2,6 +2,11 @@
 // Permit only the exact reviewed Hán Việt overlay; compare every other field normally.
 const assert=require('node:assert/strict'),curation=require('../data/hanviet-curated.json');
 function projectNode(next,old){
+ if(next.externalLabelEditorial){
+  const m=require('../data/component-labels-curated.json'),meta=next.externalLabelEditorial,row=m.records.find(r=>r.nodeId===next.id);assert(row);
+  assert.equal(next.kind,'component');assert.deepEqual(meta.input,row);assert.equal(meta.sha256,m.sha256);assert.equal(next.shortMeaningVi,row.meaningVi);assert.equal(row.character,next.character);assert.deepEqual(meta.previousFields,{shortMeaningVi:null});
+  next={...next,...meta.previousFields};delete next.externalLabelEditorial;
+ }
  if(next.variantLabelEditorial){
   const m=require('../data/radical-variant-labels.json'),meta=next.variantLabelEditorial,row=m.records.find(r=>r.nodeId===next.id);assert(row);
   assert.deepEqual(meta.input,row);assert.equal(meta.sha256,m.sha256);assert.equal(next.meaningVi,row.meaningVi);assert.equal(row.character,next.character);assert(next.number);
@@ -38,12 +43,12 @@ function projectNode(next,old){
   result={...next,hanViet:old.hanViet};
   if('hanVietAlternatives' in old)result.hanVietAlternatives=old.hanVietAlternatives;else delete result.hanVietAlternatives;
   delete result.hanVietSelection;
-  if(previousValidation){assert.deepEqual(next.validationStatus,{...previousValidation,hanViet:patch.primary?'source-context-selection-independent-pending':'contextual-hanviet-unverified',...(patch.primary?{}:{status:'incomplete',missingFields:[...new Set([...previousValidation.missingFields,'hanViet'])]})});result.validationStatus=previousValidation;}
+  if(previousValidation){const expected={...previousValidation,hanViet:patch.primary?'source-context-selection-independent-pending':'contextual-hanviet-unverified',missingFields:patch.primary?previousValidation.missingFields.filter(f=>f!=='hanViet'):[...new Set([...previousValidation.missingFields,'hanViet'])]};if(!patch.primary)expected.status='incomplete';else if(previousValidation.status==='incomplete'&&!expected.missingFields.length)expected.status='source-backed-editorial-review-pending';assert.deepEqual(next.validationStatus,expected);result.validationStatus=previousValidation;}
   if(previousMissingFields){assert.deepEqual(next.missingFields,['hanViet','meaningVi','strokeCount'].filter(f=>!next[f]));result.missingFields=previousMissingFields;}
  }else if(patch&&['fragment','variant'].includes(next.kind)&&old.hanViet){
   assert.equal(next.hanViet,patch.primary,next.id);result={...next,hanViet:old.hanViet};
  }
- return result;
+ return require('./semantic-preservation.cjs').projectSemantic(result);
 }
 function projectNodes(next,old){assert.equal(next.length,old.length);return next.map((n,i)=>{assert.equal(n.id,old[i].id);return projectNode(n,old[i])})}
 module.exports={projectNode,projectNodes};

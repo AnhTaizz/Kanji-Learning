@@ -73,7 +73,7 @@
       "total": 398,
       "listedReadings": 1195,
       "readingsWithExamples": 294,
-      "hanViet": 398,
+      "hanViet": 396,
       "canonicalMeaningVi": 398,
       "nodeNoteVi": 9,
       "commonVi": 398,
@@ -96,7 +96,7 @@
       "total": 1345,
       "listedReadings": 3727,
       "readingsWithExamples": 559,
-      "hanViet": 1342,
+      "hanViet": 1336,
       "canonicalMeaningVi": 1345,
       "nodeNoteVi": 3,
       "commonVi": 1345,
@@ -3450,7 +3450,10 @@
       ]
     },
     "N2": {
-      "hanViet": [],
+      "hanViet": [
+        "丼",
+        "匂"
+      ],
       "canonicalMeaningVi": [],
       "nodeNoteVi": [
         "党",
@@ -6053,8 +6056,14 @@
     "N1": {
       "hanViet": [
         "枠",
-        "剝",
-        "𠮟"
+        "栃",
+        "笹",
+        "峠",
+        "塀",
+        "凪",
+        "匁",
+        "柾",
+        "麿"
       ],
       "canonicalMeaningVi": [],
       "nodeNoteVi": [

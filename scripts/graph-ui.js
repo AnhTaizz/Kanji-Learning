@@ -428,6 +428,10 @@ window.KanjiGraphUI = (() => {
   }
 
   function drawDna() {
+    const panel=$('graphDna'),previousRoot=panel.querySelector('.dna-node-btn');
+    const previousCamera=previousRoot&&panel.getClientRects().length?{
+      root:previousRoot.getBoundingClientRect(),left:panel.scrollLeft,top:panel.scrollTop
+    }:null;
     const tree = engine.occurrenceTree(center, { maxDepth: 12, maxNodes: 100 });
     $('graphDna').replaceChildren();
     if (!tree) {const gap=document.createElement('p');gap.className='lexical-gap';gap.textContent=`${name(context()?.node)} · ${hv(context()?.node)} · ${meaning(context()?.node)}. Chưa có cây cấu tạo đứng riêng trong nguồn.`;$('graphDna').appendChild(gap);return;}
@@ -474,6 +478,13 @@ window.KanjiGraphUI = (() => {
     if (dnaNeedsCenter) {
       centerDna(true);
       dnaNeedsCenter = false;
+    } else if(previousCamera&&dnaCameraMode!=='fit') {
+      // Replacing the tree briefly removes its scrollable extent. Restore the
+      // camera, then keep the root anchored when a depth/branch change widens it.
+      panel.scrollLeft=previousCamera.left;panel.scrollTop=previousCamera.top;
+      const root=panel.querySelector('.dna-node-btn').getBoundingClientRect(),prior=previousCamera.root;
+      panel.scrollLeft+=root.left+root.width/2-prior.left-prior.width/2;
+      panel.scrollTop+=root.top+root.height/2-prior.top-prior.height/2;
     }
     return tree.truncated||visible.some(i=>i.occurrence.children.length&&!visible.some(c=>c.occurrence.parentId===i.id));
   }

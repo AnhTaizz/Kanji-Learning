@@ -26,6 +26,9 @@ def apply_hanviet(root,bundle):
             if n.get('jlptLevel'):
                 prior=copy.deepcopy(n['validationStatus']);n['hanVietSelection']['previousValidation']=prior
                 n['validationStatus']={**prior,'hanViet':'source-context-selection-independent-pending' if patch['primary'] else 'contextual-hanviet-unverified'}
+                if patch['primary']:
+                    n['validationStatus']['missingFields']=[f for f in prior['missingFields'] if f!='hanViet']
+                    if prior['status']=='incomplete' and not n['validationStatus']['missingFields']:n['validationStatus']['status']='source-backed-editorial-review-pending'
                 if patch['primary'] is None:
                     n['validationStatus']['status']='incomplete'
                     n['validationStatus']['missingFields']=list(dict.fromkeys(prior['missingFields']+['hanViet']))
