@@ -1,0 +1,17 @@
+{
+  "htmlSha256": "44954f37438e189fe80337f87fa623be970795cddbd762ea66e2ce9e6ab30cc8",
+  "status": "PASS",
+  "scope": "Two current desktop/mobile smoke captures, not a new full-workspace visual audit",
+  "images": [
+    {
+      "file": "after-light.png",
+      "sha256": "ffcf5c821de958e73c9e35528747f487d8e5620c93ee2d62dca34033fe6fe865",
+      "inspection": "Original screenshot directly viewed; readable Vietnamese library/overview and responsive navigation. Mobile learned-state marker is an isolated synthetic test fixture."
+    },
+    {
+      "file": "after-mobile.png",
+      "sha256": "e052af0aa03d0498f021d695ddc102d543e619fa5dcbd3c13433d5f4104de51c",
+      "inspection": "Original screenshot directly viewed; readable Vietnamese library/overview and responsive navigation. Mobile learned-state marker is an isolated synthetic test fixture."
+    }
+  ]
+}

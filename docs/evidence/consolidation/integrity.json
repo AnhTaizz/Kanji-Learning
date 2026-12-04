@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "baseline": "ec76126f99c509738602f58463f5d55a796ee45e",
+  "htmlSha256": "44954f37438e189fe80337f87fa623be970795cddbd762ea66e2ce9e6ab30cc8",
+  "dataParsedExactlyEqualToBaseline": true,
+  "counts": {
+    "kanji": 2383,
+    "vietnameseSenses": 6892,
+    "mnemonicVariants": 7149
+  },
+  "sourceHashes": {
+    "data/upstream/sources.zip": "44060432947823373e9da93ab7c68436722d49e5fc8d10eb1e5aa64ee8d301d8",
+    "data/upstream/kanjivg.zip": "be8b15acdcdaed9d0046fc30812fd786445663691935353db8f734c705d48307",
+    "data/upstream/bridge-jmdict.xml": "f0045c307c4ccbb4ed4453d70389fa5eac5ca4ce477b1743997f9f042bfeeab9",
+    "data/hanviet-curated.json": "c32779978a5b5fa99c39d564cd9cdc60224d07bc3c965750d209ff78b537832c",
+    "data/editorial-corrections.json": "4c357f3a20c82d665409715ea4864263f0187f044a60a92a653f9c845e9da876",
+    "data/component-labels-curated.json": "226ec33f6003af6f14b359391792803c66db734f44b49c3ce5e5ada9021d722a"
+  },
+  "prHeadsIncluded": 15,
+  "knowledgeRuntimeSchemaTestsUnchanged": true,
+  "originalWorkspaceEditsPreserved": 112,
+  "progressAndFsrs": "Runtime/store/schema bytes are unchanged; all learner browser tests use isolated contexts. No real learner storage is read or written."
+}

@@ -1,0 +1,1452 @@
+{
+  "version": 1,
+  "scope": "Repository consolidation audit only; no knowledge or learner data edits",
+  "baseline": "ec76126f99c509738602f58463f5d55a796ee45e",
+  "origin": "https://github.com/AnhTaizz/Kanji-Learning.git",
+  "main": {
+    "local": "8682eabf7eed476729a0de04ef2f78ab5c98ef13",
+    "remote": "8682eabf7eed476729a0de04ef2f78ab5c98ef13",
+    "isAncestorOfPhase104": true,
+    "commitsToReceive": 112
+  },
+  "prs": [
+    {
+      "number": 1,
+      "url": "https://github.com/AnhTaizz/Kanji-Learning/pull/1",
+      "title": "Phase 0–1: Vietnamese-first kanji data and offline foundation",
+      "state": "open",
+      "draft": false,
+      "merged": false,
+      "base": "main",
+      "baseSha": "8682eabf7eed476729a0de04ef2f78ab5c98ef13",
+      "head": "feat/phase-01-vietnamese-data-foundation",
+      "headSha": "e92ad1e1c67068397b4e346d790e31d5d406d5ee",
+      "headRepository": "AnhTaizz/Kanji-Learning",
+      "mergeCommitSha": "0a5410341ee7302fbe775f1bdc0ec48c4b7e0ac5",
+      "fetchedHead": "e92ad1e1c67068397b4e346d790e31d5d406d5ee",
+      "isAncestorOfPhase104": true
+    },
+    {
+      "number": 2,
+      "url": "https://github.com/AnhTaizz/Kanji-Learning/pull/2",
+      "title": "Phase 2: multidimensional Vietnamese kanji classification",
+      "state": "open",
+      "draft": false,
+      "merged": false,
+      "base": "feat/phase-01-vietnamese-data-foundation",
+      "baseSha": "e92ad1e1c67068397b4e346d790e31d5d406d5ee",
+      "head": "feat/phase-02-classification",
+      "headSha": "7e7753dd0654a5e36753e53d1c20546e5847fb05",
+      "headRepository": "AnhTaizz/Kanji-Learning",
+      "mergeCommitSha": "9625fb7244eb22f752844e0f696b708a0e58db0a",
+      "fetchedHead": "7e7753dd0654a5e36753e53d1c20546e5847fb05",
+      "isAncestorOfPhase104": true
+    },
+    {
+      "number": 3,
+      "url": "https://github.com/AnhTaizz/Kanji-Learning/pull/3",
+      "title": "Phase 3: contextual Kanji knowledge graph and recursive DNA",
+      "state": "open",
+      "draft": false,
+      "merged": false,
+      "base": "feat/phase-02-classification",
+      "baseSha": "7e7753dd0654a5e36753e53d1c20546e5847fb05",
+      "head": "feat/phase-03-knowledge-graph",
+      "headSha": "8bc87ac99b7b366a33d7e2f664bd06c8f75d7281",
+      "headRepository": "AnhTaizz/Kanji-Learning",
+      "mergeCommitSha": "682642dd1ad339372c77354e2ee2b6e9af0d5b40",
+      "fetchedHead": "8bc87ac99b7b366a33d7e2f664bd06c8f75d7281",
+      "isAncestorOfPhase104": true
+    },
+    {
+      "number": 4,
+      "url": "https://github.com/AnhTaizz/Kanji-Learning/pull/4",
+      "title": "Phase 4: component explorer, shape families and experimental handwriting search",
+      "state": "open",
+      "draft": false,
+      "merged": false,
+      "base": "feat/phase-03-knowledge-graph",
+      "baseSha": "8bc87ac99b7b366a33d7e2f664bd06c8f75d7281",
+      "head": "feat/phase-04-component-handwriting",
+      "headSha": "c166787f2d74314937f7a14090ae0313a50a97d9",
+      "headRepository": "AnhTaizz/Kanji-Learning",
+      "mergeCommitSha": "67b8efe604241f6e44bde430a9e771a33611a5d5",
+      "fetchedHead": "c166787f2d74314937f7a14090ae0313a50a97d9",
+      "isAncestorOfPhase104": true
+    },
+    {
+      "number": 5,
+      "url": "https://github.com/AnhTaizz/Kanji-Learning/pull/5",
+      "title": "Phase 5: similar Kanji comparison, Vietnamese mnemonics and Han Viet Bridge",
+      "state": "open",
+      "draft": false,
+      "merged": false,
+      "base": "feat/phase-04-component-handwriting",
+      "baseSha": "c166787f2d74314937f7a14090ae0313a50a97d9",
+      "head": "feat/phase-05-comparison-mnemonics",
+      "headSha": "bf23c7b495502e36de67fa82d69b6372114cec39",
+      "headRepository": "AnhTaizz/Kanji-Learning",
+      "mergeCommitSha": "295b8fc7eebafb2d50540d0cd9d818bbb5895fe6",
+      "fetchedHead": "bf23c7b495502e36de67fa82d69b6372114cec39",
+      "isAncestorOfPhase104": true
+    },
+    {
+      "number": 6,
+      "url": "https://github.com/AnhTaizz/Kanji-Learning/pull/6",
+      "title": "Phase 6: unified offline learning workspace, focus and responsive navigation",
+      "state": "open",
+      "draft": false,
+      "merged": false,
+      "base": "feat/phase-05-comparison-mnemonics",
+      "baseSha": "bf23c7b495502e36de67fa82d69b6372114cec39",
+      "head": "feat/phase-06-unified-workspace",
+      "headSha": "d5e9b793270507d883994af08104b0ae446d3343",
+      "headRepository": "AnhTaizz/Kanji-Learning",
+      "mergeCommitSha": "d8a228c47f357509925b793ead69b44426156346",
+      "fetchedHead": "d5e9b793270507d883994af08104b0ae446d3343",
+      "isAncestorOfPhase104": true
+    },
+    {
+      "number": 7,
+      "url": "https://github.com/AnhTaizz/Kanji-Learning/pull/7",
+      "title": "Phase 7: Vietnamese knowledge enrichment, lexical Reading Map and offline reading workspace",
+      "state": "open",
+      "draft": false,
+      "merged": false,
+      "base": "feat/phase-06-unified-workspace",
+      "baseSha": "d5e9b793270507d883994af08104b0ae446d3343",
+      "head": "feat/phase-07-knowledge-enrichment",
+      "headSha": "5e7efbc87fa9e9d8197522be52b078e404aa38a5",
+      "headRepository": "AnhTaizz/Kanji-Learning",
+      "mergeCommitSha": "02f20d7dcc8044e70f7d298d835a20f3be147461",
+      "fetchedHead": "5e7efbc87fa9e9d8197522be52b078e404aa38a5",
+      "isAncestorOfPhase104": true
+    },
+    {
+      "number": 8,
+      "url": "https://github.com/AnhTaizz/Kanji-Learning/pull/8",
+      "title": "Phase 8: source-bound practice, Kanji Builder and offline FSRS review",
+      "state": "open",
+      "draft": false,
+      "merged": false,
+      "base": "feat/phase-07-knowledge-enrichment",
+      "baseSha": "5e7efbc87fa9e9d8197522be52b078e404aa38a5",
+      "head": "feat/phase-08-practice-srs",
+      "headSha": "344daeace5087a02587c81da72f2b89b370f5d6b",
+      "headRepository": "AnhTaizz/Kanji-Learning",
+      "mergeCommitSha": "79822bc525d64495dc1692810fc605f2654b57af",
+      "fetchedHead": "344daeace5087a02587c81da72f2b89b370f5d6b",
+      "isAncestorOfPhase104": true
+    },
+    {
+      "number": 9,
+      "url": "https://github.com/AnhTaizz/Kanji-Learning/pull/9",
+      "title": "Phase 9: explainable learning paths, personal knowledge map and verified archives",
+      "state": "open",
+      "draft": false,
+      "merged": false,
+      "base": "feat/phase-08-practice-srs",
+      "baseSha": "344daeace5087a02587c81da72f2b89b370f5d6b",
+      "head": "feat/phase-09-personalized-learning",
+      "headSha": "2d7d7c9e902f2f3950be2b8ec603d49bd2324472",
+      "headRepository": "AnhTaizz/Kanji-Learning",
+      "mergeCommitSha": "613aa5be942232c3c621b14b155f43e31e283b09",
+      "fetchedHead": "2d7d7c9e902f2f3950be2b8ec603d49bd2324472",
+      "isAncestorOfPhase104": true
+    },
+    {
+      "number": 10,
+      "url": "https://github.com/AnhTaizz/Kanji-Learning/pull/10",
+      "title": "Phase 7.1: Vietnamese meaning completion and source-bound lexical examples",
+      "state": "open",
+      "draft": false,
+      "merged": false,
+      "base": "feat/phase-09-personalized-learning",
+      "baseSha": "2d7d7c9e902f2f3950be2b8ec603d49bd2324472",
+      "head": "feat/phase-07.1-knowledge-completion",
+      "headSha": "03a7616a5212702b7fe777a37aaa0eb62610283e",
+      "headRepository": "AnhTaizz/Kanji-Learning",
+      "mergeCommitSha": "3891d9bc06e72043e06a0920a35adfd6da3e8e61",
+      "fetchedHead": "03a7616a5212702b7fe777a37aaa0eb62610283e",
+      "isAncestorOfPhase104": true
+    },
+    {
+      "number": 11,
+      "url": "https://github.com/AnhTaizz/Kanji-Learning/pull/11",
+      "title": "Phase 10: learner-first cleanup, review compatibility and offline release audit",
+      "state": "open",
+      "draft": false,
+      "merged": false,
+      "base": "feat/phase-07.1-knowledge-completion",
+      "baseSha": "03a7616a5212702b7fe777a37aaa0eb62610283e",
+      "head": "feat/phase-10-final-polish",
+      "headSha": "18cc81f9dc5782a348450774994221362f53ada7",
+      "headRepository": "AnhTaizz/Kanji-Learning",
+      "mergeCommitSha": "c1c8fa617d171ea8ab82d993c31f7bddfb5a9ead",
+      "fetchedHead": "18cc81f9dc5782a348450774994221362f53ada7",
+      "isAncestorOfPhase104": true
+    },
+    {
+      "number": 12,
+      "url": "https://github.com/AnhTaizz/Kanji-Learning/pull/12",
+      "title": "Phase 10.1: Learner experience refinement (On/Kun overview, Han Viet word bridge, graph camera & workspace focus)",
+      "state": "open",
+      "draft": false,
+      "merged": false,
+      "base": "feat/phase-10-final-polish",
+      "baseSha": "18cc81f9dc5782a348450774994221362f53ada7",
+      "head": "feat/phase-10.1-learner-experience",
+      "headSha": "3d4f0adba0a2583ef2b25bf1442315e87e099412",
+      "headRepository": "AnhTaizz/Kanji-Learning",
+      "mergeCommitSha": "06a2b9f8d99a08080314aa89b22cfd77474ec401",
+      "fetchedHead": "3d4f0adba0a2583ef2b25bf1442315e87e099412",
+      "isAncestorOfPhase104": true
+    },
+    {
+      "number": 13,
+      "url": "https://github.com/AnhTaizz/Kanji-Learning/pull/13",
+      "title": "Phase 10.2: Learner-first UX redesign & 3-variant Vietnamese mnemonics",
+      "state": "open",
+      "draft": false,
+      "merged": false,
+      "base": "feat/phase-10.1-learner-experience",
+      "baseSha": "3d4f0adba0a2583ef2b25bf1442315e87e099412",
+      "head": "feat/phase-10.2-learner-ux-redesign",
+      "headSha": "ab9a6c0e6fe61304c05975dd78bc6968e4f2a4f1",
+      "headRepository": "AnhTaizz/Kanji-Learning",
+      "mergeCommitSha": "d09d5d3b33d61df35ed799d930aa063ab395dbd3",
+      "fetchedHead": "ab9a6c0e6fe61304c05975dd78bc6968e4f2a4f1",
+      "isAncestorOfPhase104": true
+    },
+    {
+      "number": 14,
+      "url": "https://github.com/AnhTaizz/Kanji-Learning/pull/14",
+      "title": "Phase 10.3 — Study Flow Simplification & Navigation Correctness",
+      "state": "open",
+      "draft": false,
+      "merged": false,
+      "base": "feat/phase-10.2-learner-ux-redesign",
+      "baseSha": "ab9a6c0e6fe61304c05975dd78bc6968e4f2a4f1",
+      "head": "feat/phase-10.3-study-flow-simplification",
+      "headSha": "0f56f68c55d1cc6c083788c0b931e3c91f71db26",
+      "headRepository": "AnhTaizz/Kanji-Learning",
+      "mergeCommitSha": "9e35fe078073dd6ae61821139fb5d3fe0d75106b",
+      "fetchedHead": "0f56f68c55d1cc6c083788c0b931e3c91f71db26",
+      "isAncestorOfPhase104": true
+    },
+    {
+      "number": 15,
+      "url": "https://github.com/AnhTaizz/Kanji-Learning/pull/15",
+      "title": "Phase 10.4 — complete knowledge authoring and learner validation",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "base": "feat/phase-10.3-study-flow-simplification",
+      "baseSha": "0f56f68c55d1cc6c083788c0b931e3c91f71db26",
+      "head": "feat/phase-10.4-knowledge-visual-learning",
+      "headSha": "ec76126f99c509738602f58463f5d55a796ee45e",
+      "headRepository": "AnhTaizz/Kanji-Learning",
+      "mergeCommitSha": "26883bc449c721a1b86039fd9a3d13ded53c38f1",
+      "fetchedHead": "ec76126f99c509738602f58463f5d55a796ee45e",
+      "isAncestorOfPhase104": true
+    }
+  ],
+  "refs": [
+    {
+      "ref": "refs/heads/feat/dictionary-multi-handwriting",
+      "sha": "3738e56e96e81fad1ea30e4955738d6160967307",
+      "upstream": "origin/feat/dictionary-multi-handwriting",
+      "symbolic": "",
+      "isAncestorOfPhase104": false,
+      "commitsOutsidePhase104": [
+        "3738e56e96e81fad1ea30e4955738d6160967307"
+      ]
+    },
+    {
+      "ref": "refs/heads/feat/phase-01-vietnamese-data-foundation",
+      "sha": "e92ad1e1c67068397b4e346d790e31d5d406d5ee",
+      "upstream": "origin/feat/phase-01-vietnamese-data-foundation",
+      "symbolic": "",
+      "isAncestorOfPhase104": true,
+      "commitsOutsidePhase104": []
+    },
+    {
+      "ref": "refs/heads/feat/phase-02-classification",
+      "sha": "7e7753dd0654a5e36753e53d1c20546e5847fb05",
+      "upstream": "origin/feat/phase-02-classification",
+      "symbolic": "",
+      "isAncestorOfPhase104": true,
+      "commitsOutsidePhase104": []
+    },
+    {
+      "ref": "refs/heads/feat/phase-03-knowledge-graph",
+      "sha": "8bc87ac99b7b366a33d7e2f664bd06c8f75d7281",
+      "upstream": "origin/feat/phase-03-knowledge-graph",
+      "symbolic": "",
+      "isAncestorOfPhase104": true,
+      "commitsOutsidePhase104": []
+    },
+    {
+      "ref": "refs/heads/feat/phase-04-component-handwriting",
+      "sha": "c166787f2d74314937f7a14090ae0313a50a97d9",
+      "upstream": "origin/feat/phase-04-component-handwriting",
+      "symbolic": "",
+      "isAncestorOfPhase104": true,
+      "commitsOutsidePhase104": []
+    },
+    {
+      "ref": "refs/heads/feat/phase-05-comparison-mnemonics",
+      "sha": "bf23c7b495502e36de67fa82d69b6372114cec39",
+      "upstream": "origin/feat/phase-05-comparison-mnemonics",
+      "symbolic": "",
+      "isAncestorOfPhase104": true,
+      "commitsOutsidePhase104": []
+    },
+    {
+      "ref": "refs/heads/feat/phase-06-unified-workspace",
+      "sha": "d5e9b793270507d883994af08104b0ae446d3343",
+      "upstream": "origin/feat/phase-06-unified-workspace",
+      "symbolic": "",
+      "isAncestorOfPhase104": true,
+      "commitsOutsidePhase104": []
+    },
+    {
+      "ref": "refs/heads/feat/phase-07-knowledge-enrichment",
+      "sha": "5e7efbc87fa9e9d8197522be52b078e404aa38a5",
+      "upstream": "origin/feat/phase-07-knowledge-enrichment",
+      "symbolic": "",
+      "isAncestorOfPhase104": true,
+      "commitsOutsidePhase104": []
+    },
+    {
+      "ref": "refs/heads/feat/phase-07.1-knowledge-completion",
+      "sha": "03a7616a5212702b7fe777a37aaa0eb62610283e",
+      "upstream": "origin/feat/phase-07.1-knowledge-completion",
+      "symbolic": "",
+      "isAncestorOfPhase104": true,
+      "commitsOutsidePhase104": []
+    },
+    {
+      "ref": "refs/heads/feat/phase-08-practice-srs",
+      "sha": "344daeace5087a02587c81da72f2b89b370f5d6b",
+      "upstream": "origin/feat/phase-08-practice-srs",
+      "symbolic": "",
+      "isAncestorOfPhase104": true,
+      "commitsOutsidePhase104": []
+    },
+    {
+      "ref": "refs/heads/feat/phase-09-personalized-learning",
+      "sha": "2d7d7c9e902f2f3950be2b8ec603d49bd2324472",
+      "upstream": "origin/feat/phase-09-personalized-learning",
+      "symbolic": "",
+      "isAncestorOfPhase104": true,
+      "commitsOutsidePhase104": []
+    },
+    {
+      "ref": "refs/heads/feat/phase-10-final-polish",
+      "sha": "18cc81f9dc5782a348450774994221362f53ada7",
+      "upstream": "origin/feat/phase-10-final-polish",
+      "symbolic": "",
+      "isAncestorOfPhase104": true,
+      "commitsOutsidePhase104": []
+    },
+    {
+      "ref": "refs/heads/feat/phase-10.1-learner-experience",
+      "sha": "3d4f0adba0a2583ef2b25bf1442315e87e099412",
+      "upstream": "origin/feat/phase-10.1-learner-experience",
+      "symbolic": "",
+      "isAncestorOfPhase104": true,
+      "commitsOutsidePhase104": []
+    },
+    {
+      "ref": "refs/heads/feat/phase-10.2-learner-ux-redesign",
+      "sha": "ab9a6c0e6fe61304c05975dd78bc6968e4f2a4f1",
+      "upstream": "origin/feat/phase-10.2-learner-ux-redesign",
+      "symbolic": "",
+      "isAncestorOfPhase104": true,
+      "commitsOutsidePhase104": []
+    },
+    {
+      "ref": "refs/heads/feat/phase-10.3-study-flow-simplification",
+      "sha": "0f56f68c55d1cc6c083788c0b931e3c91f71db26",
+      "upstream": "origin/feat/phase-10.3-study-flow-simplification",
+      "symbolic": "",
+      "isAncestorOfPhase104": true,
+      "commitsOutsidePhase104": []
+    },
+    {
+      "ref": "refs/heads/feat/phase-10.4-knowledge-visual-learning",
+      "sha": "ec76126f99c509738602f58463f5d55a796ee45e",
+      "upstream": "origin/feat/phase-10.4-knowledge-visual-learning",
+      "symbolic": "",
+      "isAncestorOfPhase104": true,
+      "commitsOutsidePhase104": []
+    },
+    {
+      "ref": "refs/heads/integrate/phase-0-10.4-stable",
+      "sha": "ec76126f99c509738602f58463f5d55a796ee45e",
+      "upstream": "",
+      "symbolic": "",
+      "isAncestorOfPhase104": true,
+      "commitsOutsidePhase104": []
+    },
+    {
+      "ref": "refs/heads/main",
+      "sha": "8682eabf7eed476729a0de04ef2f78ab5c98ef13",
+      "upstream": "",
+      "symbolic": "",
+      "isAncestorOfPhase104": true,
+      "commitsOutsidePhase104": []
+    },
+    {
+      "ref": "refs/remotes/origin/HEAD",
+      "sha": "8682eabf7eed476729a0de04ef2f78ab5c98ef13",
+      "upstream": "",
+      "symbolic": "refs/remotes/origin/main",
+      "isAncestorOfPhase104": true,
+      "commitsOutsidePhase104": []
+    },
+    {
+      "ref": "refs/remotes/origin/feat/dictionary-multi-handwriting",
+      "sha": "3738e56e96e81fad1ea30e4955738d6160967307",
+      "upstream": "",
+      "symbolic": "",
+      "isAncestorOfPhase104": false,
+      "commitsOutsidePhase104": [
+        "3738e56e96e81fad1ea30e4955738d6160967307"
+      ]
+    },
+    {
+      "ref": "refs/remotes/origin/feat/phase-01-vietnamese-data-foundation",
+      "sha": "e92ad1e1c67068397b4e346d790e31d5d406d5ee",
+      "upstream": "",
+      "symbolic": "",
+      "isAncestorOfPhase104": true,
+      "commitsOutsidePhase104": []
+    },
+    {
+      "ref": "refs/remotes/origin/feat/phase-02-classification",
+      "sha": "7e7753dd0654a5e36753e53d1c20546e5847fb05",
+      "upstream": "",
+      "symbolic": "",
+      "isAncestorOfPhase104": true,
+      "commitsOutsidePhase104": []
+    },
+    {
+      "ref": "refs/remotes/origin/feat/phase-03-knowledge-graph",
+      "sha": "8bc87ac99b7b366a33d7e2f664bd06c8f75d7281",
+      "upstream": "",
+      "symbolic": "",
+      "isAncestorOfPhase104": true,
+      "commitsOutsidePhase104": []
+    },
+    {
+      "ref": "refs/remotes/origin/feat/phase-04-component-handwriting",
+      "sha": "c166787f2d74314937f7a14090ae0313a50a97d9",
+      "upstream": "",
+      "symbolic": "",
+      "isAncestorOfPhase104": true,
+      "commitsOutsidePhase104": []
+    },
+    {
+      "ref": "refs/remotes/origin/feat/phase-05-comparison-mnemonics",
+      "sha": "bf23c7b495502e36de67fa82d69b6372114cec39",
+      "upstream": "",
+      "symbolic": "",
+      "isAncestorOfPhase104": true,
+      "commitsOutsidePhase104": []
+    },
+    {
+      "ref": "refs/remotes/origin/feat/phase-06-unified-workspace",
+      "sha": "d5e9b793270507d883994af08104b0ae446d3343",
+      "upstream": "",
+      "symbolic": "",
+      "isAncestorOfPhase104": true,
+      "commitsOutsidePhase104": []
+    },
+    {
+      "ref": "refs/remotes/origin/feat/phase-07-knowledge-enrichment",
+      "sha": "5e7efbc87fa9e9d8197522be52b078e404aa38a5",
+      "upstream": "",
+      "symbolic": "",
+      "isAncestorOfPhase104": true,
+      "commitsOutsidePhase104": []
+    },
+    {
+      "ref": "refs/remotes/origin/feat/phase-07.1-knowledge-completion",
+      "sha": "03a7616a5212702b7fe777a37aaa0eb62610283e",
+      "upstream": "",
+      "symbolic": "",
+      "isAncestorOfPhase104": true,
+      "commitsOutsidePhase104": []
+    },
+    {
+      "ref": "refs/remotes/origin/feat/phase-08-practice-srs",
+      "sha": "344daeace5087a02587c81da72f2b89b370f5d6b",
+      "upstream": "",
+      "symbolic": "",
+      "isAncestorOfPhase104": true,
+      "commitsOutsidePhase104": []
+    },
+    {
+      "ref": "refs/remotes/origin/feat/phase-09-personalized-learning",
+      "sha": "2d7d7c9e902f2f3950be2b8ec603d49bd2324472",
+      "upstream": "",
+      "symbolic": "",
+      "isAncestorOfPhase104": true,
+      "commitsOutsidePhase104": []
+    },
+    {
+      "ref": "refs/remotes/origin/feat/phase-10-final-polish",
+      "sha": "18cc81f9dc5782a348450774994221362f53ada7",
+      "upstream": "",
+      "symbolic": "",
+      "isAncestorOfPhase104": true,
+      "commitsOutsidePhase104": []
+    },
+    {
+      "ref": "refs/remotes/origin/feat/phase-10.1-learner-experience",
+      "sha": "3d4f0adba0a2583ef2b25bf1442315e87e099412",
+      "upstream": "",
+      "symbolic": "",
+      "isAncestorOfPhase104": true,
+      "commitsOutsidePhase104": []
+    },
+    {
+      "ref": "refs/remotes/origin/feat/phase-10.2-learner-ux-redesign",
+      "sha": "ab9a6c0e6fe61304c05975dd78bc6968e4f2a4f1",
+      "upstream": "",
+      "symbolic": "",
+      "isAncestorOfPhase104": true,
+      "commitsOutsidePhase104": []
+    },
+    {
+      "ref": "refs/remotes/origin/feat/phase-10.3-study-flow-simplification",
+      "sha": "0f56f68c55d1cc6c083788c0b931e3c91f71db26",
+      "upstream": "",
+      "symbolic": "",
+      "isAncestorOfPhase104": true,
+      "commitsOutsidePhase104": []
+    },
+    {
+      "ref": "refs/remotes/origin/feat/phase-10.4-knowledge-visual-learning",
+      "sha": "ec76126f99c509738602f58463f5d55a796ee45e",
+      "upstream": "",
+      "symbolic": "",
+      "isAncestorOfPhase104": true,
+      "commitsOutsidePhase104": []
+    },
+    {
+      "ref": "refs/remotes/origin/main",
+      "sha": "8682eabf7eed476729a0de04ef2f78ab5c98ef13",
+      "upstream": "",
+      "symbolic": "",
+      "isAncestorOfPhase104": true,
+      "commitsOutsidePhase104": []
+    },
+    {
+      "ref": "refs/remotes/pr/1",
+      "sha": "e92ad1e1c67068397b4e346d790e31d5d406d5ee",
+      "upstream": "",
+      "symbolic": "",
+      "isAncestorOfPhase104": true,
+      "commitsOutsidePhase104": []
+    },
+    {
+      "ref": "refs/remotes/pr/10",
+      "sha": "03a7616a5212702b7fe777a37aaa0eb62610283e",
+      "upstream": "",
+      "symbolic": "",
+      "isAncestorOfPhase104": true,
+      "commitsOutsidePhase104": []
+    },
+    {
+      "ref": "refs/remotes/pr/11",
+      "sha": "18cc81f9dc5782a348450774994221362f53ada7",
+      "upstream": "",
+      "symbolic": "",
+      "isAncestorOfPhase104": true,
+      "commitsOutsidePhase104": []
+    },
+    {
+      "ref": "refs/remotes/pr/12",
+      "sha": "3d4f0adba0a2583ef2b25bf1442315e87e099412",
+      "upstream": "",
+      "symbolic": "",
+      "isAncestorOfPhase104": true,
+      "commitsOutsidePhase104": []
+    },
+    {
+      "ref": "refs/remotes/pr/13",
+      "sha": "ab9a6c0e6fe61304c05975dd78bc6968e4f2a4f1",
+      "upstream": "",
+      "symbolic": "",
+      "isAncestorOfPhase104": true,
+      "commitsOutsidePhase104": []
+    },
+    {
+      "ref": "refs/remotes/pr/14",
+      "sha": "0f56f68c55d1cc6c083788c0b931e3c91f71db26",
+      "upstream": "",
+      "symbolic": "",
+      "isAncestorOfPhase104": true,
+      "commitsOutsidePhase104": []
+    },
+    {
+      "ref": "refs/remotes/pr/15",
+      "sha": "ec76126f99c509738602f58463f5d55a796ee45e",
+      "upstream": "",
+      "symbolic": "",
+      "isAncestorOfPhase104": true,
+      "commitsOutsidePhase104": []
+    },
+    {
+      "ref": "refs/remotes/pr/2",
+      "sha": "7e7753dd0654a5e36753e53d1c20546e5847fb05",
+      "upstream": "",
+      "symbolic": "",
+      "isAncestorOfPhase104": true,
+      "commitsOutsidePhase104": []
+    },
+    {
+      "ref": "refs/remotes/pr/3",
+      "sha": "8bc87ac99b7b366a33d7e2f664bd06c8f75d7281",
+      "upstream": "",
+      "symbolic": "",
+      "isAncestorOfPhase104": true,
+      "commitsOutsidePhase104": []
+    },
+    {
+      "ref": "refs/remotes/pr/4",
+      "sha": "c166787f2d74314937f7a14090ae0313a50a97d9",
+      "upstream": "",
+      "symbolic": "",
+      "isAncestorOfPhase104": true,
+      "commitsOutsidePhase104": []
+    },
+    {
+      "ref": "refs/remotes/pr/5",
+      "sha": "bf23c7b495502e36de67fa82d69b6372114cec39",
+      "upstream": "",
+      "symbolic": "",
+      "isAncestorOfPhase104": true,
+      "commitsOutsidePhase104": []
+    },
+    {
+      "ref": "refs/remotes/pr/6",
+      "sha": "d5e9b793270507d883994af08104b0ae446d3343",
+      "upstream": "",
+      "symbolic": "",
+      "isAncestorOfPhase104": true,
+      "commitsOutsidePhase104": []
+    },
+    {
+      "ref": "refs/remotes/pr/7",
+      "sha": "5e7efbc87fa9e9d8197522be52b078e404aa38a5",
+      "upstream": "",
+      "symbolic": "",
+      "isAncestorOfPhase104": true,
+      "commitsOutsidePhase104": []
+    },
+    {
+      "ref": "refs/remotes/pr/8",
+      "sha": "344daeace5087a02587c81da72f2b89b370f5d6b",
+      "upstream": "",
+      "symbolic": "",
+      "isAncestorOfPhase104": true,
+      "commitsOutsidePhase104": []
+    },
+    {
+      "ref": "refs/remotes/pr/9",
+      "sha": "2d7d7c9e902f2f3950be2b8ec603d49bd2324472",
+      "isAncestorOfPhase104": true,
+      "commitsOutsidePhase104": []
+    }
+  ],
+  "outsideReachableCommits": [
+    {
+      "sha": "3738e56e96e81fad1ea30e4955738d6160967307",
+      "subject": "feat(dictionary): add multi-char handwriting composer, deconjugation and unified search",
+      "changedFiles": [
+        "Kanji_N5-N1_Workspace.html",
+        "docs/evidence/dictionary-handwriting/1366-filter-modal.png",
+        "docs/evidence/dictionary-handwriting/1366-focus.png",
+        "docs/evidence/dictionary-handwriting/1366-handwriting-multi.png",
+        "docs/evidence/dictionary-handwriting/1366-library-dark.png",
+        "docs/evidence/dictionary-handwriting/1366-library.png",
+        "docs/evidence/dictionary-handwriting/1366-practice.png",
+        "docs/evidence/dictionary-handwriting/1366-quick-search-zoo.png",
+        "docs/evidence/dictionary-handwriting/1366-radical-modal.png",
+        "docs/evidence/dictionary-handwriting/1920-library.png",
+        "docs/evidence/dictionary-handwriting/after-dark.png",
+        "docs/evidence/dictionary-handwriting/after-light.png",
+        "docs/evidence/dictionary-handwriting/after-mobile.png",
+        "docs/evidence/dictionary-handwriting/before.png",
+        "docs/evidence/dictionary-handwriting/browser-results.json",
+        "docs/evidence/dictionary-handwriting/comparison-4-mobile.png",
+        "docs/evidence/dictionary-handwriting/dictionary-handwriting-results.json",
+        "docs/evidence/dictionary-handwriting/focus-desktop.png",
+        "docs/evidence/dictionary-handwriting/handwriting-browser-results.json",
+        "docs/evidence/dictionary-handwriting/handwriting-dark.png",
+        "docs/evidence/dictionary-handwriting/handwriting-desktop.png",
+        "docs/evidence/dictionary-handwriting/handwriting-mobile.png",
+        "docs/evidence/dictionary-handwriting/handwriting-tablet.png",
+        "docs/evidence/dictionary-handwriting/journey-a-selected-last.png",
+        "docs/evidence/dictionary-handwriting/journey-b-context.png",
+        "docs/evidence/dictionary-handwriting/journey-c-top10.png",
+        "docs/evidence/dictionary-handwriting/journey-d-differences.png",
+        "docs/evidence/dictionary-handwriting/journey-e-mobile-note.png",
+        "docs/evidence/dictionary-handwriting/knowledge-browser-results.json",
+        "docs/evidence/dictionary-handwriting/lexical-api-results.json",
+        "docs/evidence/dictionary-handwriting/lexical-school.png",
+        "docs/evidence/dictionary-handwriting/mobile-handwriting-composer-dark.png",
+        "docs/evidence/dictionary-handwriting/mobile-handwriting-composer.png",
+        "docs/evidence/dictionary-handwriting/mobile-library.png",
+        "docs/evidence/dictionary-handwriting/mobile-quick-search.png",
+        "docs/evidence/dictionary-handwriting/phase10-3-browser-results.json",
+        "docs/evidence/dictionary-handwriting/reading-dark.png",
+        "docs/evidence/dictionary-handwriting/reading-desktop.png",
+        "docs/evidence/dictionary-handwriting/reading-landscape.png",
+        "docs/evidence/dictionary-handwriting/reading-mobile.png",
+        "docs/evidence/dictionary-handwriting/reading-sentence.png",
+        "docs/evidence/dictionary-handwriting/reading-tablet.png",
+        "docs/evidence/dictionary-handwriting/reading-wide.png",
+        "docs/evidence/dictionary-handwriting/vocabulary-reading-map.png",
+        "docs/evidence/dictionary-handwriting/workspace-1366x768-dark.png",
+        "docs/evidence/dictionary-handwriting/workspace-1366x768-light.png",
+        "docs/evidence/dictionary-handwriting/workspace-1440x900-light.png",
+        "docs/evidence/dictionary-handwriting/workspace-1920x1080-light.png",
+        "docs/evidence/dictionary-handwriting/workspace-390x844-light.png",
+        "docs/evidence/dictionary-handwriting/workspace-844x390-light.png",
+        "docs/evidence/dictionary-handwriting/workspace-900x1100-light.png",
+        "docs/evidence/dictionary-handwriting/workspace-browser-results.json",
+        "docs/evidence/dictionary-handwriting/workspace-zoom-200.png",
+        "scripts/app-shell.html",
+        "scripts/handwriting-panel.html",
+        "scripts/handwriting-ui.js",
+        "scripts/handwriting.css",
+        "scripts/lexical-engine.js",
+        "scripts/lexical-panel.html",
+        "scripts/lexical-ui.js",
+        "scripts/ux-redesign.css",
+        "scripts/workspace.js",
+        "tests/dictionary-handwriting-browser.cjs"
+      ]
+    }
+  ],
+  "reflogCommitsOutsidePhase104": [
+    "3738e56e96e81fad1ea30e4955738d6160967307",
+    "7d154f201bd037e6896b06da9d867fd47788f7aa"
+  ],
+  "dictionary": {
+    "sha": "3738e56e96e81fad1ea30e4955738d6160967307",
+    "isAncestorOfPhase104": false,
+    "mergeBase": "fa0f365c9cea4ee3f40dd232adf41cb5f062e20f",
+    "decision": "EXCLUDED; retain local and remote branch; owner review required separately"
+  },
+  "uncommitted": {
+    "workspaceHead": "3738e56e96e81fad1ea30e4955738d6160967307",
+    "branch": "feat/dictionary-multi-handwriting",
+    "count": 112,
+    "files": [
+      {
+        "path": "data/component-labels-curated.json",
+        "exists": true,
+        "sha256": "21c42d14704b3fa9b72f2469319e566f98f670e23006acbe8cfd49dd368f4d22",
+        "comparisonToVerifiedPhase104": "different-retain-for-owner-review"
+      },
+      {
+        "path": "data/editorial-corrections.json",
+        "exists": true,
+        "sha256": "4c357f3a20c82d665409715ea4864263f0187f044a60a92a653f9c845e9da876",
+        "comparisonToVerifiedPhase104": "identical-after-newline-normalization"
+      },
+      {
+        "path": "data/enrichment-batches/10.4-mnemonics-026.tsv",
+        "exists": true,
+        "sha256": "42df4da5ecd0843e02f505f214bce08936a15b3b24503291d05dbc19bcbd5317",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "data/enrichment-batches/10.4-mnemonics-027.tsv",
+        "exists": true,
+        "sha256": "399aa5d9f21df86e66811876801063064efaab62c5a499b69306be953edf5fbe",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "data/enrichment-batches/10.4-mnemonics-028.tsv",
+        "exists": true,
+        "sha256": "4cfe4b1faf7735730537fd7bbb30b52dbbd79241225efb73dffc469d9d9859c3",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "data/enrichment-batches/10.4-mnemonics-029.tsv",
+        "exists": true,
+        "sha256": "6b0d7efd38a5f834bc825cfb0519583a04a7cca16f928121c97efea30778f18d",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "data/enrichment-batches/10.4-mnemonics-030.tsv",
+        "exists": true,
+        "sha256": "f3cebaec0451618a939db01e5a91f334f5ec86a0311664a30f00769c73ff0e50",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "data/enrichment-batches/10.4-mnemonics-031.tsv",
+        "exists": true,
+        "sha256": "986637f354d0624b082706f96fe12198669c084337239fcd5376d67aeba68888",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "data/enrichment-batches/10.4-mnemonics-032.tsv",
+        "exists": true,
+        "sha256": "85f303779caffe162751aeff501a4872590f8acc1e6f8ede27cae398b434874d",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "data/enrichment-batches/10.4-mnemonics-033.tsv",
+        "exists": true,
+        "sha256": "e4440f2028f52bc413f125f2fbbe3d2c42fbdc0038a10e8eb6f2e55e95eeb5d1",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "data/enrichment-batches/10.4-mnemonics-034.tsv",
+        "exists": true,
+        "sha256": "af8d5371c5f6311615c44cbaf4b4a09507c9b0f53097502fcb86b233d7060626",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "data/enrichment-batches/10.4-mnemonics-035.tsv",
+        "exists": true,
+        "sha256": "4e4f24833d99a86f2334029f2b21cdd00e94552e9bd74da436b4adca7699c16b",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "data/enrichment-batches/10.4-mnemonics-036.tsv",
+        "exists": true,
+        "sha256": "0b00090e46012ed718f024b0be70fd88409a60095c67dbf7529f3f2ce6822ff8",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "data/enrichment-batches/10.4-mnemonics-037.tsv",
+        "exists": true,
+        "sha256": "ce894bf2155d25c563780ed6354d86a9bec7a388ec2cf7483f45274d3599b6a1",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "data/enrichment-batches/10.4-mnemonics-038.tsv",
+        "exists": true,
+        "sha256": "7e703ef71226a5f7c973c120a471b25a9e24bd5367887eb68fadfef7ccfc96d6",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "data/enrichment-batches/10.4-mnemonics-039.tsv",
+        "exists": true,
+        "sha256": "d989cd96d71303db2ee9984c2a9bcfe89ecd79170a08c27857c23cb62fb23b05",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "data/enrichment-batches/10.4-mnemonics-040.tsv",
+        "exists": true,
+        "sha256": "72ede8e8ccb9da7f08028596dd5002ea3ddeb54cc36b0c921622a6acf57bfc2f",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "data/enrichment-batches/10.4-mnemonics-041.tsv",
+        "exists": true,
+        "sha256": "a3f968fcf34486a05a5aa0590dab37894d1905cf1799e3e8a4cbef67ab3d3795",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "data/enrichment-batches/10.4-mnemonics-042.tsv",
+        "exists": true,
+        "sha256": "c0b106d0c1ebd87e04af95bbb4679fc2b7e631248f7237ff0c610853e8ea22b8",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "data/enrichment-batches/10.4-mnemonics-043.tsv",
+        "exists": true,
+        "sha256": "35e67731b9876cb771fb139df8c34e34a07efb15ac08c9166ef2ebdde94b7775",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "data/enrichment-batches/10.4-mnemonics-044.tsv",
+        "exists": true,
+        "sha256": "18514cdf574ae2ec58d1a8eb8c6a6034d1f1816554ea42fb51a7b6293347e29a",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "data/enrichment-batches/10.4-mnemonics-045.tsv",
+        "exists": true,
+        "sha256": "12aed8e3408c55713e2b8df22f292b7865fe20f3b3a3bb22f6d465d6c0c2cd66",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "data/enrichment-batches/10.4-mnemonics-046.tsv",
+        "exists": true,
+        "sha256": "357ae78528e0e5014d48379dd3bd38d93c4951213de80c404a30010e6e0e198c",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "data/enrichment-batches/10.4-mnemonics-047.tsv",
+        "exists": true,
+        "sha256": "53bb5869624ab531c49fc3112a221eb320ea968b9d778daea554cf05f7b94d2d",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "data/enrichment-batches/10.4-mnemonics-048.tsv",
+        "exists": true,
+        "sha256": "fb3c227c526b2dc0108c2652640d7786332eba2844b21b0887ebae2f51af4967",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "data/enrichment-batches/10.4-mnemonics-049.tsv",
+        "exists": true,
+        "sha256": "bee32a2214fa6587d665fcc9593ef09ffb09fa4d8eea143bcc19259f11697ebc",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "data/enrichment-batches/10.4-mnemonics-050.tsv",
+        "exists": true,
+        "sha256": "1a7e26e43815c16233aa9cec8b3b2bdc4186ead9dbf53ea5e834205121ac13fa",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "data/enrichment-batches/10.4-mnemonics-051.tsv",
+        "exists": true,
+        "sha256": "ec51e622b7e315c587e2d9c47f17d884f61c762303556c295baacce90971afaa",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "data/enrichment-batches/10.4-mnemonics-052.tsv",
+        "exists": true,
+        "sha256": "41200d35e2bb376d7028e1ee6fbcbdbabcb0c0b701e745e169d4a1e5016b6754",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "data/enrichment-batches/10.4-mnemonics-053.tsv",
+        "exists": true,
+        "sha256": "2804e8c3ddb1d9fded6452dce9d7615f7e814041e25c9aec9113e156fde116eb",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "data/enrichment-batches/10.4-mnemonics-054.tsv",
+        "exists": true,
+        "sha256": "97006d7fa772ee544a5414472124f80c5f4ba07ae0d289be03ab1a6374e815a6",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "data/enrichment-batches/10.4-mnemonics-055.tsv",
+        "exists": true,
+        "sha256": "852772d2705ec56e82c7fc059ec6f4522cd20bd280cb1615295f6f94a17eff1a",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "data/enrichment-source-reviews.json",
+        "exists": true,
+        "sha256": "144f10b925c046a0039bcc2a116e197ba47a2218785d11cb636ee8cb66cda8d2",
+        "comparisonToVerifiedPhase104": "identical-after-newline-normalization"
+      },
+      {
+        "path": "data/reviews/phase104/component-final-review.json",
+        "exists": true,
+        "sha256": "631c7a64503eb590b2a405af36767c31de7b8f9fd2ff11ae5bdef243e413f1f8",
+        "comparisonToVerifiedPhase104": "different-retain-for-owner-review"
+      },
+      {
+        "path": "data/reviews/phase104/global-review.json",
+        "exists": true,
+        "sha256": "494d48a208a20cf8886ccac098af2055836104baf58bc787eac2bcfbf569ecba",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "data/reviews/phase104/hanviet-corrections.review.json",
+        "exists": true,
+        "sha256": "e0a29fae1cdd22549741f7e73b2415424d58ab5b187c9f6c28db7bd7c28c4c78",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "data/reviews/phase104/hanviet-risk-0-review.json",
+        "exists": true,
+        "sha256": "83e25a6167e2c2b9286c7f1852c8c9512914a01c065e4833c6e19ea71b42b6f3",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "data/reviews/phase104/hanviet-risk-1-review.json",
+        "exists": true,
+        "sha256": "414f7f2584b51fc5cdd9e6717eef44184afd1af0047fe8ced17ecdf6743619e4",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "data/reviews/phase104/hanviet-word-even-review.json",
+        "exists": true,
+        "sha256": "1a54ef483fa54c91ca3ab355b56bd379fb9212d1f2bddd0e6a691215970fe234",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "data/reviews/phase104/hanviet-word-extra-review.json",
+        "exists": true,
+        "sha256": "d6b2da76b560dc23e377599b8f6b2964e61051d334f4b19b1f68f7cb6867a457",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "data/reviews/phase104/hanviet-word-odd-review.json",
+        "exists": true,
+        "sha256": "c986550183e7df814bc3587ea4b69b8c4f72f4554a33e5434458bb8d6a4c29eb",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "data/reviews/phase104/hanviet-word-root-review.json",
+        "exists": true,
+        "sha256": "9e927d3cc3852cc436168485980eed70eda86b09e5aa4f2d32716c7059fc1f96",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "data/reviews/phase104/hv-risk0-fetched-facts.json",
+        "exists": true,
+        "sha256": "cc8e815626877c1b0f5539ba8dea2d1182a7fd807c1129505b2eff9e219fc18e",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "data/reviews/phase104/hv-risk0-web-facts.json",
+        "exists": true,
+        "sha256": "e1cdcfe7eee188698d536b16b92b9568f8ab11d520f6f0e26a8bbad5899ff3bf",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "data/reviews/phase104/hv-risk1-web-facts.json",
+        "exists": true,
+        "sha256": "fa38fbc00a34e3fed28f6c76591e35ea2fd8b752897d02b8f48e6a1cd1a0685e",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "data/reviews/phase104/mnemonic-baseline-cross-review.json",
+        "exists": true,
+        "sha256": "f78f45de76cb7c386e4184f317fd9873778d97af5c8e347eb96ab20ca50d6f9e",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "data/reviews/phase104/mnemonic-cross-review.json",
+        "exists": true,
+        "sha256": "92f7268037e1fafbb644c730dbdc105ab849a6634833723619d720995395eff8",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "data/reviews/phase104/quality-lexical-review.json",
+        "exists": true,
+        "sha256": "f075176ea706d5f1fb8c22c484501e1e2eb395eab71ad20b59154c00556a9dc4",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "data/reviews/phase104/vocab-even-cross-review.json",
+        "exists": true,
+        "sha256": "7879d01321a9651af1480c6ec42f996153f6237da2c110f654cd42285717825e",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "kanji_learner_ux_patch.py",
+        "exists": true,
+        "sha256": "b1608c519c1f805239bd7142b98e2e99b6467e50c2d8be757ec8ef3c7dcd91e3",
+        "comparisonToVerifiedPhase104": "path-not-in-baseline"
+      },
+      {
+        "path": "scripts/component_labels_data.py",
+        "exists": true,
+        "sha256": "4c5aede29b1a3d98b59ae361506f5183413af66fbc2ffbdf0b6b155cd3d00be7",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "scripts/editorial_corrections.py",
+        "exists": true,
+        "sha256": "6b69972e3cc204d180312dae4e13cd8316180a831e79c37f60f1583a9c6c4da9",
+        "comparisonToVerifiedPhase104": "different-retain-for-owner-review"
+      },
+      {
+        "path": "tests/phase10-4-quality.cjs",
+        "exists": true,
+        "sha256": "9f5e471c37f8ea4ff50ad50c3aa42dd1df5eab6b99aeb41a99b0ab3e121e5346",
+        "comparisonToVerifiedPhase104": "different-retain-for-owner-review"
+      },
+      {
+        "path": "tests/phase10-4-validator.py",
+        "exists": true,
+        "sha256": "5197e1081543427679b216f84dd18ee736a5ad6e28acc2a4a545bf741e741633",
+        "comparisonToVerifiedPhase104": "different-retain-for-owner-review"
+      },
+      {
+        "path": "tests/semantic-preservation.cjs",
+        "exists": true,
+        "sha256": "9df538aeb55ac62b21accc98e404d5f039cbcb25a6827311c5b880948d776dc0",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "Kanji_N5-N1_Workspace.html",
+        "exists": true,
+        "sha256": "d63ed578819d730c646116429a6b645b13da72f79f76d390932fda7d89658744",
+        "comparisonToVerifiedPhase104": "different-retain-for-owner-review"
+      },
+      {
+        "path": "data/coverage.json",
+        "exists": true,
+        "sha256": "641f75024d1a30ed85533a3ceabe1337ac9be6ceda54e1504b1c4273513d9ba9",
+        "comparisonToVerifiedPhase104": "identical-after-newline-normalization"
+      },
+      {
+        "path": "data/enrichment-batches/10.4-mnemonics-001.tsv",
+        "exists": true,
+        "sha256": "628ed0992a4c902862514a805efbc3ea2bf1072199e057269116fc1b76881ef4",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "data/enrichment-batches/10.4-mnemonics-002.tsv",
+        "exists": true,
+        "sha256": "4956519e0d7a716e40d84a98e71c5c7e5758587b656d64914ee3b56ed403bfbe",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "data/enrichment-batches/10.4-mnemonics-004.tsv",
+        "exists": true,
+        "sha256": "08df092f2200d24cbfe3a0e94d1c0a5fea41515e2548bb8edaafa73493039f86",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "data/enrichment-batches/10.4-mnemonics-005.tsv",
+        "exists": true,
+        "sha256": "86250b275b463954c7acf6488cabec746a76da376e7b23fb0612103c377bce35",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "data/enrichment-batches/10.4-mnemonics-006.tsv",
+        "exists": true,
+        "sha256": "d33c0b494b695b01ca15a1834e8688328822dd1080497045623d56ce1100a96d",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "data/enrichment-batches/10.4-mnemonics-008.tsv",
+        "exists": true,
+        "sha256": "670e5a2d2a1f9685d1c5667b4febc3893c9ccdfc8cc52f63dd9630affb7739c7",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "data/enrichment-batches/10.4-mnemonics-010.tsv",
+        "exists": true,
+        "sha256": "70ede4092c322eeb5a046f3b0bd457bb5bf02d9923b33e2dedbb1086b6631c59",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "data/enrichment-batches/10.4-mnemonics-012.tsv",
+        "exists": true,
+        "sha256": "8b573f6bf9f82725eac809ff1581df23ee227af8dff962a98f3da44601d3f7c6",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "data/enrichment-batches/10.4-mnemonics-014.tsv",
+        "exists": true,
+        "sha256": "59e5ed444eed90f5e660540377e5ca3ad0f3bda1c99433f6468a07faac24c581",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "data/enrichment-batches/10.4-mnemonics-015.tsv",
+        "exists": true,
+        "sha256": "53c052807d73eb1ef10673b2fed06ef5ed06a57738d8df4b047974c9a6c4cbaa",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "data/enrichment-batches/10.4-mnemonics-016.tsv",
+        "exists": true,
+        "sha256": "ea9c94a23a731c49083c2f5c6cd78c03f90e0cd280a301cd3a9d1c3369e7a4ac",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "data/enrichment-batches/10.4-mnemonics-017.tsv",
+        "exists": true,
+        "sha256": "7c1e593bac7be8bf012f1268ef22c44a05c4887d0aa1e0a36885227dfaf543a8",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "data/enrichment-batches/10.4-mnemonics-019.tsv",
+        "exists": true,
+        "sha256": "a0b398793c26dcf35951035abfa630de3aa4d1b8f799e0634fa148264cb87d21",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "data/enrichment-batches/10.4-mnemonics-020.tsv",
+        "exists": true,
+        "sha256": "728b8ee5364715649ba0341b5a6c4667f716e749366a63f82eba71fb8b961ae7",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "data/enrichment-batches/10.4-mnemonics-021.tsv",
+        "exists": true,
+        "sha256": "b08a0eded1b540f8d214b7231db1f551c17fc694dbba6a385c2720ff84427465",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "data/enrichment-batches/10.4-mnemonics-022.tsv",
+        "exists": true,
+        "sha256": "8be1873f6e25c88ca1ee5a8e4e29c602bd80ef136b64a4daf08d0802a69e4999",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "data/enrichment-batches/10.4-mnemonics-023.tsv",
+        "exists": true,
+        "sha256": "2d5abde34d7eb28f999a9de1722f0903e6db8f8d3614cb3dfb0f2ba87ad6c6c0",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "data/enrichment-batches/10.4-mnemonics-024.tsv",
+        "exists": true,
+        "sha256": "67d7ee62916ec05288f8b096df1fe0635de52510c4c23ca5b15bdbeff4d800bc",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "data/enrichment-batches/10.4-topics-011.tsv",
+        "exists": true,
+        "sha256": "20448a5d81af96f23a879dba4df764122e79e96903f23eec654bd7c64fcb62bc",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "data/enrichment-batches/10.4-topics-014.tsv",
+        "exists": true,
+        "sha256": "b64d1305702975b88dd57ee3b4f4e974bb4a25b4a6f69f36ef60647d20b4202c",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "data/enrichment-batches/10.4-topics-016.tsv",
+        "exists": true,
+        "sha256": "79c23c31ab1fadefed641bb3d2ab04129cafa43a64324e26c29223cf0bbb85a7",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "data/enrichment-batches/10.4-topics-021.tsv",
+        "exists": true,
+        "sha256": "33d93ea462e2f9db91eb2da6f65e1c7d3687d5f73ae3bf9c16aece87186d510e",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "data/enrichment-batches/10.4-topics-022.tsv",
+        "exists": true,
+        "sha256": "fad997dd84495a602aa79ec4a8bbc7ad993e69f1940c3ebe51678cf33f0325af",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "data/enrichment-checkpoints.json",
+        "exists": true,
+        "sha256": "b2fea1b44d57c80223eba71ec3a51be33270c26116ab866897d7108da2a825cd",
+        "comparisonToVerifiedPhase104": "identical-after-newline-normalization"
+      },
+      {
+        "path": "data/enrichment-coverage.json",
+        "exists": true,
+        "sha256": "4cc22bc3a8567189be4e2a873949d1a15a6ccaae2d6deeeafaeecad669a70df5",
+        "comparisonToVerifiedPhase104": "different-retain-for-owner-review"
+      },
+      {
+        "path": "data/enrichment-manifest.json",
+        "exists": true,
+        "sha256": "efb357ba3806fdb1637abfdd9e2730fc0ddbe3484a19a005de4881444f8cfc91",
+        "comparisonToVerifiedPhase104": "identical-after-newline-normalization"
+      },
+      {
+        "path": "data/enrichment-revisions.json",
+        "exists": true,
+        "sha256": "50c9fc8412034e7c1e771210efe7efea8730c8288eb3b42af01f09223ea92bf3",
+        "comparisonToVerifiedPhase104": "identical-after-newline-normalization"
+      },
+      {
+        "path": "data/hanviet-audit.json",
+        "exists": true,
+        "sha256": "ecd4c898b167c6cfc4184e675e44fc8feb7811f89bd7b79603ea907d43e07fee",
+        "comparisonToVerifiedPhase104": "identical-after-newline-normalization"
+      },
+      {
+        "path": "data/hanviet-curated.json",
+        "exists": true,
+        "sha256": "c32779978a5b5fa99c39d564cd9cdc60224d07bc3c965750d209ff78b537832c",
+        "comparisonToVerifiedPhase104": "identical-after-newline-normalization"
+      },
+      {
+        "path": "data/kanji.json",
+        "exists": true,
+        "sha256": "00c5705c1d3a34ee92fb7443d88d21c46bef450168d2a730213c56f37870ff15",
+        "comparisonToVerifiedPhase104": "different-retain-for-owner-review"
+      },
+      {
+        "path": "data/knowledge-coverage.json",
+        "exists": true,
+        "sha256": "36d3114c2cd6ca81a450223aa44e820b5934f73e262b2fcaae19ed65f176340f",
+        "comparisonToVerifiedPhase104": "identical-after-newline-normalization"
+      },
+      {
+        "path": "data/linguistic-review-queue.json",
+        "exists": true,
+        "sha256": "b484fc184afad8d805dda35fcd9cfac440dbd612068f15061b00fcaee2e66bdd",
+        "comparisonToVerifiedPhase104": "identical-after-newline-normalization"
+      },
+      {
+        "path": "docs/evidence/phase10.3/1366-filter-modal.png",
+        "exists": true,
+        "sha256": "7ac9952416d819c22de68137e1d9dded815a85853220b8953adf4d017cf344f7",
+        "comparisonToVerifiedPhase104": "different-retain-for-owner-review"
+      },
+      {
+        "path": "docs/evidence/phase10.3/1366-focus.png",
+        "exists": true,
+        "sha256": "126bb5addf1b4980eb13338e7e80abce1c2371f8516943f7cbaf42ba5c667453",
+        "comparisonToVerifiedPhase104": "different-retain-for-owner-review"
+      },
+      {
+        "path": "docs/evidence/phase10.3/1366-library-dark.png",
+        "exists": true,
+        "sha256": "d76b955cc956edcfc20f49d322b2a41688129225a0906887b0a97244cd17c965",
+        "comparisonToVerifiedPhase104": "different-retain-for-owner-review"
+      },
+      {
+        "path": "docs/evidence/phase10.3/1366-library.png",
+        "exists": true,
+        "sha256": "b5a28a4de35c331f4b0cde01e37e1939775417e326e0ea9fafded61cad3f23d3",
+        "comparisonToVerifiedPhase104": "different-retain-for-owner-review"
+      },
+      {
+        "path": "docs/evidence/phase10.3/1366-practice.png",
+        "exists": true,
+        "sha256": "a4969522f6be0ff3fb76795b635d1bea9435c5f8de629eeed7d36f563d79709e",
+        "comparisonToVerifiedPhase104": "different-retain-for-owner-review"
+      },
+      {
+        "path": "docs/evidence/phase10.3/1366-radical-modal.png",
+        "exists": true,
+        "sha256": "7ade2315fd9fa1160969090c6fab3e39f5ec1df051e8e3405bbc075d74d07706",
+        "comparisonToVerifiedPhase104": "different-retain-for-owner-review"
+      },
+      {
+        "path": "docs/evidence/phase10.3/1920-library.png",
+        "exists": true,
+        "sha256": "53ec899030d892705050733a384c175450a9391a2b271d11def2fab8593bfe41",
+        "comparisonToVerifiedPhase104": "different-retain-for-owner-review"
+      },
+      {
+        "path": "docs/evidence/phase10.3/graph-benchmark.json",
+        "exists": true,
+        "sha256": "dc8e4c51e062a051723d92efc93bec7f77d8fd51dbb94848fbf20d7675349ba3",
+        "comparisonToVerifiedPhase104": "different-retain-for-owner-review"
+      },
+      {
+        "path": "docs/evidence/phase10.3/graph-dark.png",
+        "exists": true,
+        "sha256": "b260cff98c7b11981229c49295ee9d90ce257fca0738477e37377a3e88121dc2",
+        "comparisonToVerifiedPhase104": "different-retain-for-owner-review"
+      },
+      {
+        "path": "docs/evidence/phase10.3/graph-desktop.png",
+        "exists": true,
+        "sha256": "cf421a9cc828b61119a647d1b2db38863d211f905aa03e644201e20d8d00fa33",
+        "comparisonToVerifiedPhase104": "different-retain-for-owner-review"
+      },
+      {
+        "path": "docs/evidence/phase10.3/graph-mobile.png",
+        "exists": true,
+        "sha256": "0ef227f50954602fcdc5d244b17a8b5d36a9acae6db9cd70d32ff982cb692a23",
+        "comparisonToVerifiedPhase104": "different-retain-for-owner-review"
+      },
+      {
+        "path": "docs/evidence/phase10.3/graph-tablet.png",
+        "exists": true,
+        "sha256": "6fbc5772dd6ae1c436b5fac0b459993cfe5ac2a31ddad67ac47042e76b7569f8",
+        "comparisonToVerifiedPhase104": "different-retain-for-owner-review"
+      },
+      {
+        "path": "docs/evidence/phase10.3/mobile-library.png",
+        "exists": true,
+        "sha256": "ed2d57aee82f62b7c8ce14e89a664ad6fde9c7d86cc2b6a21f1807f9f196ab2d",
+        "comparisonToVerifiedPhase104": "different-retain-for-owner-review"
+      },
+      {
+        "path": "scripts/enrichment_data.py",
+        "exists": true,
+        "sha256": "e93ffcd8a95e8e071fa92e37311dd59e3fa93bcfa16784cb81f6c6185d8012e8",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "scripts/graph-engine.js",
+        "exists": true,
+        "sha256": "02daf12cf2a8de31ad990da905780fa38bdaeca0dfc10c964c55668de704807f",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "scripts/hanviet_data.py",
+        "exists": true,
+        "sha256": "275357d79f5e8b1a06e0b642ada0f96c9f8e15e376719b021a439cacd4d16312",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "scripts/knowledge_data.py",
+        "exists": true,
+        "sha256": "7fdc03b597cb252cd5f4658a5d187202c96b871739d269f77251992f9b0812c8",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "tests/completion-data.cjs",
+        "exists": true,
+        "sha256": "7afab7683b76ee00a319cd17285e9d2ed722c6de5f46416f0fcb4ba3b52d1a0a",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "tests/final.cjs",
+        "exists": true,
+        "sha256": "7be57da82471ddf863cd0e0202f6845ad2ee25623b5b7fe94935cac41708b673",
+        "comparisonToVerifiedPhase104": "identical-after-newline-normalization"
+      },
+      {
+        "path": "tests/hanviet-preservation.cjs",
+        "exists": true,
+        "sha256": "9a5566a389552d3cbb078ed302be45070f084d1d2bc0c0d94dad1444850949e8",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "tests/hanviet_preservation.py",
+        "exists": true,
+        "sha256": "c897e10b8c13b983e8ac21720dbaa8076d281e2f2b06b3b1a805cd99fe3c914b",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "tests/learner-experience.cjs",
+        "exists": true,
+        "sha256": "7284713c3968d7a8d2f2c0872503a0c38d2310ca02185810df9edcd645e82386",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      },
+      {
+        "path": "tests/phase10-4-data.cjs",
+        "exists": true,
+        "sha256": "9c5c0e7c31e813eaf62328bba3b8e751568844859893b46bc14f2375e1603dad",
+        "comparisonToVerifiedPhase104": "byte-identical-to-baseline"
+      }
+    ],
+    "preservation": "No stash/reset/checkout/clean in the original workspace. Changes remain on the dictionary worktree.",
+    "summary": {
+      "different-retain-for-owner-review": 21,
+      "identical-after-newline-normalization": 11,
+      "byte-identical-to-baseline": 79,
+      "path-not-in-baseline": 1
+    }
+  },
+  "mergePolicy": "Owner merge commit only; no squash, force push, automatic merge, branch deletion or deployment.",
+  "objectAudit": {
+    "command": "git fsck --no-reflogs --unreachable",
+    "exitCode": 0,
+    "unreachableCommit": {
+      "sha": "7d154f201bd037e6896b06da9d867fd47788f7aa",
+      "subject": "feat(app): ship offline Vietnamese cards and preserve learner progress",
+      "notInPhase104": true,
+      "matchingSubjectInPhase104": "5bb2d2030038591e21356316d8d351cd106efa86",
+      "patchEquivalent": false,
+      "differentFiles": [
+        "docs/licenses/CC-BY-SA-4.0.txt",
+        "docs/licenses/EDRDG-licence.html",
+        "docs/licenses/HSK-CC-BY-4.0.txt"
+      ],
+      "safeguardLocalBranch": "archive/audit-unreachable-7d154f2",
+      "decision": "Preserved locally for owner review; excluded from integration; no garbage collection or deletion."
+    }
+  }
+}
