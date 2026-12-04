@@ -1,0 +1,300 @@
+{
+  "html": "E:\\Projects\\Language\\Japanese\\Kanji-Learning\\.work\\graph-hotfix\\.work\\local-hotfixed.html",
+  "baseline": false,
+  "browser": "158.0.8127.89",
+  "results": [
+    {
+      "name": "1366x768: graph owns panel height and results are absent",
+      "status": "PASS"
+    },
+    {
+      "name": "1366x768: Fit, pointer zoom and background pan",
+      "status": "PASS"
+    },
+    {
+      "name": "1366x768: DNA uses the same full panel without dictionary results",
+      "status": "PASS"
+    },
+    {
+      "name": "1366x768: workspace Back preserves camera, search and filters",
+      "status": "PASS"
+    },
+    {
+      "name": "1366x768: Escape Back restores the exact graph camera and query",
+      "status": "PASS"
+    },
+    {
+      "name": "1366x768: related vocabulary remains in the Kanji detail panel",
+      "status": "PASS"
+    },
+    {
+      "name": "1440x900: graph owns panel height and results are absent",
+      "status": "PASS"
+    },
+    {
+      "name": "1440x900: Fit, pointer zoom and background pan",
+      "status": "PASS"
+    },
+    {
+      "name": "1440x900: DNA uses the same full panel without dictionary results",
+      "status": "PASS"
+    },
+    {
+      "name": "1440x900: workspace Back preserves camera, search and filters",
+      "status": "PASS"
+    },
+    {
+      "name": "1440x900: Escape Back restores the exact graph camera and query",
+      "status": "PASS"
+    },
+    {
+      "name": "1440x900: related vocabulary remains in the Kanji detail panel",
+      "status": "PASS"
+    },
+    {
+      "name": "1920x1080: graph owns panel height and results are absent",
+      "status": "PASS"
+    },
+    {
+      "name": "1920x1080: Fit, pointer zoom and background pan",
+      "status": "PASS"
+    },
+    {
+      "name": "1920x1080: DNA uses the same full panel without dictionary results",
+      "status": "PASS"
+    },
+    {
+      "name": "1920x1080: workspace Back preserves camera, search and filters",
+      "status": "PASS"
+    },
+    {
+      "name": "1920x1080: Escape Back restores the exact graph camera and query",
+      "status": "PASS"
+    },
+    {
+      "name": "1920x1080: related vocabulary remains in the Kanji detail panel",
+      "status": "PASS"
+    },
+    {
+      "name": "390x844: graph owns panel height and results are absent",
+      "status": "PASS"
+    },
+    {
+      "name": "390x844: Fit, pointer zoom and background pan",
+      "status": "PASS"
+    },
+    {
+      "name": "390x844: DNA uses the same full panel without dictionary results",
+      "status": "PASS"
+    },
+    {
+      "name": "390x844: workspace Back preserves camera, search and filters",
+      "status": "PASS"
+    },
+    {
+      "name": "390x844: Escape Back restores the exact graph camera and query",
+      "status": "PASS"
+    },
+    {
+      "name": "390x844: related vocabulary remains in the Kanji detail panel",
+      "status": "PASS"
+    },
+    {
+      "name": "844x390: graph owns panel height and results are absent",
+      "status": "PASS"
+    },
+    {
+      "name": "844x390: Fit, pointer zoom and background pan",
+      "status": "PASS"
+    },
+    {
+      "name": "844x390: DNA uses the same full panel without dictionary results",
+      "status": "PASS"
+    },
+    {
+      "name": "844x390: workspace Back preserves camera, search and filters",
+      "status": "PASS"
+    },
+    {
+      "name": "844x390: Escape Back restores the exact graph camera and query",
+      "status": "PASS"
+    },
+    {
+      "name": "844x390: related vocabulary remains in the Kanji detail panel",
+      "status": "PASS"
+    }
+  ],
+  "measurements": [
+    {
+      "width": 1366,
+      "height": 768,
+      "hasQuick": true,
+      "quick": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "bottom": 0
+      },
+      "graph": {
+        "x": 13,
+        "y": 130,
+        "width": 1340,
+        "height": 599.5,
+        "bottom": 729.5
+      },
+      "svg": {
+        "x": 13,
+        "y": 175,
+        "width": 1340,
+        "height": 554.5,
+        "bottom": 729.5
+      },
+      "library": {
+        "y": 129,
+        "height": 601.5,
+        "bottom": 730.5
+      },
+      "quickVisible": false,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "hasQuick": true,
+      "quick": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "bottom": 0
+      },
+      "graph": {
+        "x": 13,
+        "y": 130,
+        "width": 1414,
+        "height": 731.5,
+        "bottom": 861.5
+      },
+      "svg": {
+        "x": 13,
+        "y": 175,
+        "width": 1414,
+        "height": 686.5,
+        "bottom": 861.5
+      },
+      "library": {
+        "y": 129,
+        "height": 733.5,
+        "bottom": 862.5
+      },
+      "quickVisible": false,
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "hasQuick": true,
+      "quick": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "bottom": 0
+      },
+      "graph": {
+        "x": 17,
+        "y": 134,
+        "width": 1886,
+        "height": 903.5,
+        "bottom": 1037.5
+      },
+      "svg": {
+        "x": 17,
+        "y": 179,
+        "width": 1886,
+        "height": 858.5,
+        "bottom": 1037.5
+      },
+      "library": {
+        "y": 133,
+        "height": 905.5,
+        "bottom": 1038.5
+      },
+      "quickVisible": false,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "hasQuick": true,
+      "quick": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "bottom": 0
+      },
+      "graph": {
+        "x": 7,
+        "y": 125,
+        "width": 376,
+        "height": 712,
+        "bottom": 837
+      },
+      "svg": {
+        "x": 7,
+        "y": 238,
+        "width": 376,
+        "height": 599,
+        "bottom": 837
+      },
+      "library": {
+        "y": 124,
+        "height": 714,
+        "bottom": 838
+      },
+      "quickVisible": false,
+      "overflow": false
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "hasQuick": true,
+      "quick": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "bottom": 0
+      },
+      "graph": {
+        "x": 7,
+        "y": 184,
+        "width": 830,
+        "height": 199,
+        "bottom": 383
+      },
+      "svg": {
+        "x": 7,
+        "y": 229,
+        "width": 830,
+        "height": 154,
+        "bottom": 383
+      },
+      "library": {
+        "y": 183,
+        "height": 201,
+        "bottom": 384
+      },
+      "quickVisible": false,
+      "overflow": false
+    }
+  ],
+  "errors": [],
+  "http": [],
+  "summary": {
+    "pass": 30,
+    "fail": 0
+  }
+}
