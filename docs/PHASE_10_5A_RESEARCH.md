@@ -1,5 +1,7 @@
 # Phase 10.5A — Data-first mnemonic research
 
+Owner calibration follow-up: [Post-10.5A shape-first review](POST_10_5A_CALIBRATION.md) supersedes the retention-quality interpretation below. The original 50 proposals and measured routes remain frozen evidence. In particular, “37 without new prose” and the conditional 801-case scenario do not estimate shape-primary success under the corrected rubric.
+
 Baseline: `origin/main` and annotated tag `v0.10.4` resolve to `6bc116558ddc0cf4236d5c47047a9315e0ec988d`. Research started on a new branch and clean isolated worktree. Production knowledge, generated HTML, glyph/occurrence evidence, progress and FSRS code are unchanged. This phase delivers evidence and a design; nothing below authorizes automatic replacement of learner content.
 
 ## Findings

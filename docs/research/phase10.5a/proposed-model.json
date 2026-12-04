@@ -47,6 +47,17 @@
     "FSRS": "do not alter schedules, history, question/answer/context keys or archive; a future actual graded-content change requires an explicit recoverable content-version policy, never history deletion",
     "canonicalGraph": "no modifications to canonical glyph, context-specific occurrence, graph evidence or source flags"
   },
+  "learningQualityGate": {
+    "classification": "component-association | shape-image | meaning-hint; explicit editorial decision, not inferred solely from presence of Han characters",
+    "shapeLink": "Describe how supported known components or visible shape cues help reconstruct/distinguish this glyph; source presence alone does not certify learning usefulness",
+    "targetPresent": "Target literal appears in the sentence",
+    "conceptAnchors": "Reviewed Vietnamese concept + parenthesized component/target anchors; a target-only anchor cannot pass as a component association",
+    "imageException": "A shape-image primary needs an explicit simple-character or no-useful-decomposition rationale; generic scenes that only evoke meaning are meaning hints",
+    "primaryEligibility": "Meaning-hint is optional only, not an accepted shape primary; component and image candidates still need editorial approval. A single tiny component in a complex glyph can require limited-shape review",
+    "learnerKnownComponents": "Do not infer familiarity from canonical coverage. Future implementation may offer prerequisite component lessons or personal familiarity separately without changing source evidence",
+    "complexCharacters": "Prefer qualified sourced component/phonetic-family hints; retain evidence gaps, never fabricate roles or require all strokes",
+    "workload": "Old no-new-prose count and 801-case scenario do not predict acceptance under shape-first rubric; measure a stratified random review before estimating population editorial load"
+  },
   "pipeline": [
     "Snapshot baseline and immutable catalog; audit indicators, not a quality verdict",
     "Review retention first, N5/N4 before N3/N2/N1; approve explicit anchor spans",
