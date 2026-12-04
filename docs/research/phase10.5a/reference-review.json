@@ -1,0 +1,22 @@
+{
+  "scope": "Assistant triage of all 17 automated unresolved-reference variants; not independent linguistic review and not production corrections",
+  "dispositions": [
+    {"character":"大","kind":"component-story","decision":"review-association-vs-physical-claim","noteVi":"人 và 一 không là whole occurrence trong glyph này. Có thể dùng liên tưởng người dang tay, nhưng không gọi là phân tích thành phần đã xác minh."},
+    {"character":"六","kind":"hanviet-vocab","decision":"retain-contrast-reference","noteVi":"陸 được nhắc để phân biệt, không được trình bày là thành phần của 六."},
+    {"character":"下","kind":"visual-image","decision":"retain-contrast-reference","noteVi":"上 là chữ đối chiếu hướng, không phải thành phần."},
+    {"character":"毎","kind":"component-story","decision":"qualified-partial-reference","noteVi":"Câu đã nói nhóm nét và phân biệt 毋 với 母. Giữ nhãn partial; cần xét lại khả năng đọc tự nhiên."},
+    {"character":"左","kind":"visual-image","decision":"retain-contrast-reference","noteVi":"右 và 口 thuộc chữ đối chiếu, không phải cây thành phần của 左."},
+    {"character":"貼","kind":"hanviet-vocab","decision":"retain-contrast-reference","noteVi":"帖 là cảnh báo từ khác, không phải thành phần."},
+    {"character":"売","kind":"hanviet-vocab","decision":"retain-contrast-reference","noteVi":"買う là từ trái nghĩa được đối chiếu với 売る."},
+    {"character":"買","kind":"hanviet-vocab","decision":"retain-contrast-reference","noteVi":"売る là từ trái nghĩa, không phải thành phần."},
+    {"character":"借","kind":"hanviet-vocab","decision":"retain-contrast-reference","noteVi":"貸す là từ cần phân biệt trong hướng cho/mượn."},
+    {"character":"貸","kind":"hanviet-vocab","decision":"retain-contrast-reference","noteVi":"借りる là từ đối chiếu, không phải thành phần."},
+    {"character":"受","kind":"hanviet-vocab","decision":"retain-contrast-reference","noteVi":"授 là chữ đối chiếu trao/nhận."},
+    {"character":"末","kind":"visual-image","decision":"retain-contrast-reference","noteVi":"未 là chữ so sánh hình dạng; không được nâng thành component edge."},
+    {"character":"未","kind":"visual-image","decision":"retain-contrast-reference","noteVi":"末 là chữ so sánh hình dạng; không được nâng thành component edge."},
+    {"character":"島","kind":"component-story","decision":"qualified-partial-reference","noteVi":"Câu đã ghi rõ 鳥 chưa đầy đủ. Giữ qualification, không thay bằng standalone 鳥."},
+    {"character":"蒸","kind":"hanviet-vocab","decision":"retain-lexical-reference","noteVi":"水 thuộc từ 水蒸気 có bằng chứng lexical, không phải khẳng định whole component trong 蒸. Heuristic hiện ưu tiên partial trước lexical nên báo dư."},
+    {"character":"繊","kind":"component-story","decision":"review-partial-claim-and-weak-association","noteVi":"土 chỉ là partial occurrence; câu chưa nói rõ điều này và liên hệ với mảnh yếu. Cần biên tập có chủ đích ở 10.5B."},
+    {"character":"勺","kind":"hanviet-vocab","decision":"retain-contrast-reference","noteVi":"酌 là chữ cần phân biệt với 勺, không phải thành phần."}
+  ]
+}
