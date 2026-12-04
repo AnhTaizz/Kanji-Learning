@@ -1,0 +1,104 @@
+{
+  "results": [
+    {
+      "name": "Catalog is lazy and has unique stable identities/content signatures",
+      "status": "PASS"
+    },
+    {
+      "name": "Meanings match curated coverage; missing data in a fixture remains excluded despite nodeNotes",
+      "status": "PASS"
+    },
+    {
+      "name": "Meaning answers are common Vietnamese; unknown synonyms use self-assessment",
+      "status": "PASS"
+    },
+    {
+      "name": "Han Viet reverse accepts every canonical alias and all homophones",
+      "status": "PASS"
+    },
+    {
+      "name": "Han Viet tone differences never collapse into the same accepted answer",
+      "status": "PASS"
+    },
+    {
+      "name": "Whole-word kana keeps all selected legal homograph readings and accepts katakana",
+      "status": "PASS"
+    },
+    {
+      "name": "Unselected homograph readings are not automatically marked wrong",
+      "status": "PASS"
+    },
+    {
+      "name": "All eligible per-character reading cards have manual source mapping and exact location",
+      "status": "PASS"
+    },
+    {
+      "name": "Unresolved jukujikun and candidate-only mappings never become character-reading cards",
+      "status": "PASS"
+    },
+    {
+      "name": "Word meaning cards retain exact legal form/sense identity and only that sense Vietnamese",
+      "status": "PASS"
+    },
+    {
+      "name": "Restricted spelling/reading/sense fixtures cannot generate illegal lexical cards",
+      "status": "PASS"
+    },
+    {
+      "name": "Invalid source readings, duplicate positions and failed reconstruction reject manual mapping",
+      "status": "PASS"
+    },
+    {
+      "name": "Cloze preserves exact codepoint spans, original surface/okurigana and sense evidence",
+      "status": "PASS"
+    },
+    {
+      "name": "Emoji span fixture uses Unicode codepoints; bad span/sense cannot enter cloze pool",
+      "status": "PASS"
+    },
+    {
+      "name": "Meaning MC only uses 12 explicit reviewed concept sets, not arbitrary different strings",
+      "status": "PASS"
+    },
+    {
+      "name": "Kana MC only uses 6 full-pin inventory audits with unique non-answer distractors",
+      "status": "PASS"
+    },
+    {
+      "name": "All Builder partitions have exact nonoverlapping complete source strokes and physical positions",
+      "status": "PASS"
+    },
+    {
+      "name": "Repeated components retain separate occurrence tokens and multiplicity",
+      "status": "PASS"
+    },
+    {
+      "name": "All 299 unclassified structures excluded; partial/variant/context fragments fail partition",
+      "status": "PASS"
+    },
+    {
+      "name": "Confusion exercise focus uses actual source stroke IDs and curated groups",
+      "status": "PASS"
+    },
+    {
+      "name": "Writing cards reference exact glyph/source order and keep independent types",
+      "status": "PASS"
+    },
+    {
+      "name": "Filters apply levels/types/source family intersections without global fallback",
+      "status": "PASS"
+    },
+    {
+      "name": "Content change keeps stable target ID but changes content version",
+      "status": "PASS"
+    },
+    {
+      "name": "Knowledge and all source evidence are unchanged by catalog/search/choices/audit",
+      "status": "PASS"
+    }
+  ],
+  "summary": {
+    "pass": 24,
+    "fail": 0
+  }
+}

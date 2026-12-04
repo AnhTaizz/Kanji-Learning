@@ -1,0 +1,4626 @@
+{
+  "results": [
+    {
+      "name": "All recall tasks default to self-recall; Space flips and 1–4 grade once with FSRS metadata intact",
+      "status": "PASS"
+    },
+    {
+      "name": "Optional input, assisted lookup, session resume and undo remain explicit paths",
+      "status": "PASS"
+    },
+    {
+      "name": "An older unfinished input draft without responseMode remains visible without a migration write",
+      "status": "PASS"
+    },
+    {
+      "name": "Whole word cards open exact lexical forms; Kanji clicks and Back restore selected content",
+      "status": "PASS"
+    },
+    {
+      "name": "DNA depth, expansion, zoom, pointer anchor, Fit and Back operate on the visible tree",
+      "status": "PASS"
+    },
+    {
+      "name": "Explorer begins with results, has separate pickers and all 214 unique radicals with consistent 禾",
+      "status": "PASS"
+    },
+    {
+      "name": "DNA Fit contains every node on desktop/mobile and refits on resize; missing source disables irrelevant controls",
+      "status": "PASS"
+    },
+    {
+      "name": "N2/N1 overview words have authored Vietnamese; Nom references are excluded from accepted Han Viet answers",
+      "status": "PASS"
+    },
+    {
+      "name": "DNA redraw preserves visible root and manual camera across depth, branches and Word at 1440",
+      "status": "PASS"
+    },
+    {
+      "name": "DNA redraw preserves visible root and manual camera across depth, branches and Word at 390",
+      "status": "PASS"
+    },
+    {
+      "name": "Learning hierarchy stays visible across desktop/mobile themes, including representative N2/N1",
+      "status": "PASS"
+    },
+    {
+      "name": "Offline activity has no HTTP requests or uncaught browser errors",
+      "status": "PASS"
+    }
+  ],
+  "layouts": [
+    {
+      "file": "followup-1366-light-recall.png",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "workspaceArea": 944589,
+      "contentBoundingBoxOccupancy": 0.13239700017679648,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 222.328125,
+          "bottom": 330.328125,
+          "width": 1000,
+          "height": 108,
+          "fullyVisible": true,
+          "visibleArea": 108000
+        },
+        {
+          "tag": "BUTTON",
+          "top": 406.625,
+          "bottom": 462.625,
+          "width": 304.65625,
+          "height": 56,
+          "fullyVisible": true,
+          "visibleArea": 17060.75
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 54,
+        "scrolls": 45
+      }
+    },
+    {
+      "file": "followup-1366-light-answer.png",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "workspaceArea": 944589,
+      "contentBoundingBoxOccupancy": 0.22033392300778434,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 212.328125,
+          "bottom": 282.515625,
+          "width": 1000,
+          "height": 70.1875,
+          "fullyVisible": true,
+          "visibleArea": 70187.5
+        },
+        {
+          "tag": "DIV",
+          "top": 366.8125,
+          "bottom": 430.703125,
+          "width": 1000,
+          "height": 63.890625,
+          "fullyVisible": true,
+          "visibleArea": 63890.625
+        },
+        {
+          "tag": "DIV",
+          "top": 446.703125,
+          "bottom": 520.75,
+          "width": 1000,
+          "height": 74.046875,
+          "fullyVisible": true,
+          "visibleArea": 74046.875
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 55,
+        "scrolls": 45
+      }
+    },
+    {
+      "file": "followup-1366-light-word.png",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "workspaceArea": 854433,
+      "contentBoundingBoxOccupancy": 0.7295320508326135,
+      "visible": [
+        {
+          "tag": "SECTION",
+          "top": 152,
+          "bottom": 603.421875,
+          "width": 627.96875,
+          "height": 451.421875,
+          "fullyVisible": true,
+          "visibleArea": 283478.83056640625
+        },
+        {
+          "tag": "SECTION",
+          "top": 152,
+          "bottom": 720.234375,
+          "width": 598.09375,
+          "height": 568.234375,
+          "fullyVisible": true,
+          "visibleArea": 339857.42822265625
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 55,
+        "scrolls": 45
+      }
+    },
+    {
+      "file": "followup-1366-light-explorer.png",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "workspaceArea": 854433,
+      "contentBoundingBoxOccupancy": 0.6560043692717861,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 210,
+          "bottom": 230.5,
+          "width": 215.4375,
+          "height": 20.5,
+          "fullyVisible": true,
+          "visibleArea": 4416.46875
+        },
+        {
+          "tag": "DIV",
+          "top": 314.734375,
+          "bottom": 1384.609375,
+          "width": 1300,
+          "height": 1069.875,
+          "fullyVisible": false,
+          "visibleArea": 556095.3125
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 56,
+        "scrolls": 45
+      }
+    },
+    {
+      "file": "followup-1366-light-radicals.png",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "workspaceArea": 854433,
+      "contentBoundingBoxOccupancy": 0.6570442767308847,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 53.765625,
+          "bottom": 714.234375,
+          "width": 940,
+          "height": 660.46875,
+          "fullyVisible": false,
+          "visibleArea": 561400.3125
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 57,
+        "scrolls": 45
+      }
+    },
+    {
+      "file": "followup-1366-light-components.png",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "workspaceArea": 854433,
+      "contentBoundingBoxOccupancy": 0.7929381238786424,
+      "visible": [
+        {
+          "tag": "ASIDE",
+          "top": 46.078125,
+          "bottom": 721.921875,
+          "width": 1120,
+          "height": 675.84375,
+          "fullyVisible": false,
+          "visibleArea": 677512.5
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 59,
+        "scrolls": 45
+      }
+    },
+    {
+      "file": "followup-1366-light-dna.png",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "workspaceArea": 854433,
+      "contentBoundingBoxOccupancy": 0.8696176294688993,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 175,
+          "bottom": 729.5,
+          "width": 1340,
+          "height": 554.5,
+          "fullyVisible": true,
+          "visibleArea": 743030
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 62,
+        "scrolls": 49
+      }
+    },
+    {
+      "file": "followup-1366-light-dna-fit.png",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "workspaceArea": 854433,
+      "contentBoundingBoxOccupancy": 0.8696176294688993,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 175,
+          "bottom": 729.5,
+          "width": 1340,
+          "height": 554.5,
+          "fullyVisible": true,
+          "visibleArea": 743030
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 63,
+        "scrolls": 50
+      }
+    },
+    {
+      "file": "followup-1366-light-focus-日.png",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "workspaceArea": 854433,
+      "contentBoundingBoxOccupancy": 0.4039336807000227,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 205,
+          "bottom": 332.84375,
+          "width": 1161.09375,
+          "height": 127.84375,
+          "fullyVisible": true,
+          "visibleArea": 148438.5791015625
+        },
+        {
+          "tag": "DIV",
+          "top": 454.875,
+          "bottom": 624.96875,
+          "width": 466,
+          "height": 170.09375,
+          "fullyVisible": true,
+          "visibleArea": 79263.6875
+        },
+        {
+          "tag": "DIV",
+          "top": 362.84375,
+          "bottom": 614.84375,
+          "width": 466,
+          "height": 252,
+          "fullyVisible": true,
+          "visibleArea": 117432
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 63,
+        "scrolls": 50
+      }
+    },
+    {
+      "file": "followup-1366-light-focus-国.png",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "workspaceArea": 854433,
+      "contentBoundingBoxOccupancy": 0.39024777729975607,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 205,
+          "bottom": 332.84375,
+          "width": 1161.09375,
+          "height": 127.84375,
+          "fullyVisible": true,
+          "visibleArea": 148438.5791015625
+        },
+        {
+          "tag": "DIV",
+          "top": 465.6875,
+          "bottom": 635.78125,
+          "width": 466,
+          "height": 170.09375,
+          "fullyVisible": true,
+          "visibleArea": 79263.6875
+        },
+        {
+          "tag": "DIV",
+          "top": 362.84375,
+          "bottom": 589.75,
+          "width": 466,
+          "height": 226.90625,
+          "fullyVisible": true,
+          "visibleArea": 105738.3125
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 63,
+        "scrolls": 50
+      }
+    },
+    {
+      "file": "followup-1366-light-focus-会.png",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "workspaceArea": 854433,
+      "contentBoundingBoxOccupancy": 0.39024777729975607,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 205,
+          "bottom": 332.84375,
+          "width": 1161.09375,
+          "height": 127.84375,
+          "fullyVisible": true,
+          "visibleArea": 148438.5791015625
+        },
+        {
+          "tag": "DIV",
+          "top": 465.6875,
+          "bottom": 635.78125,
+          "width": 466,
+          "height": 170.09375,
+          "fullyVisible": true,
+          "visibleArea": 79263.6875
+        },
+        {
+          "tag": "DIV",
+          "top": 362.84375,
+          "bottom": 589.75,
+          "width": 466,
+          "height": 226.90625,
+          "fullyVisible": true,
+          "visibleArea": 105738.3125
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 63,
+        "scrolls": 50
+      }
+    },
+    {
+      "file": "followup-1366-light-focus-生.png",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "workspaceArea": 854433,
+      "contentBoundingBoxOccupancy": 0.39024777729975607,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 205,
+          "bottom": 332.84375,
+          "width": 1161.09375,
+          "height": 127.84375,
+          "fullyVisible": true,
+          "visibleArea": 148438.5791015625
+        },
+        {
+          "tag": "DIV",
+          "top": 454.875,
+          "bottom": 624.96875,
+          "width": 466,
+          "height": 170.09375,
+          "fullyVisible": true,
+          "visibleArea": 79263.6875
+        },
+        {
+          "tag": "DIV",
+          "top": 362.84375,
+          "bottom": 589.75,
+          "width": 466,
+          "height": 226.90625,
+          "fullyVisible": true,
+          "visibleArea": 105738.3125
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 63,
+        "scrolls": 50
+      }
+    },
+    {
+      "file": "followup-1366-light-focus-語.png",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "workspaceArea": 854433,
+      "contentBoundingBoxOccupancy": 0.40207594287856685,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 205,
+          "bottom": 332.84375,
+          "width": 1161.09375,
+          "height": 127.84375,
+          "fullyVisible": true,
+          "visibleArea": 148438.5791015625
+        },
+        {
+          "tag": "DIV",
+          "top": 465.6875,
+          "bottom": 635.78125,
+          "width": 466,
+          "height": 170.09375,
+          "fullyVisible": true,
+          "visibleArea": 79263.6875
+        },
+        {
+          "tag": "DIV",
+          "top": 362.84375,
+          "bottom": 611.4375,
+          "width": 466,
+          "height": 248.59375,
+          "fullyVisible": true,
+          "visibleArea": 115844.6875
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 63,
+        "scrolls": 50
+      }
+    },
+    {
+      "file": "followup-1366-light-focus-授.png",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "workspaceArea": 854433,
+      "contentBoundingBoxOccupancy": 0.40300481178929476,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 205,
+          "bottom": 332.84375,
+          "width": 1161.09375,
+          "height": 127.84375,
+          "fullyVisible": true,
+          "visibleArea": 148438.5791015625
+        },
+        {
+          "tag": "DIV",
+          "top": 465.6875,
+          "bottom": 635.78125,
+          "width": 466,
+          "height": 170.09375,
+          "fullyVisible": true,
+          "visibleArea": 79263.6875
+        },
+        {
+          "tag": "DIV",
+          "top": 362.84375,
+          "bottom": 613.140625,
+          "width": 466,
+          "height": 250.296875,
+          "fullyVisible": true,
+          "visibleArea": 116638.34375
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 63,
+        "scrolls": 50
+      }
+    },
+    {
+      "file": "followup-1366-light-focus-静.png",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "workspaceArea": 854433,
+      "contentBoundingBoxOccupancy": 0.4139041084573776,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 205,
+          "bottom": 332.84375,
+          "width": 1161.09375,
+          "height": 127.84375,
+          "fullyVisible": true,
+          "visibleArea": 148438.5791015625
+        },
+        {
+          "tag": "DIV",
+          "top": 465.6875,
+          "bottom": 635.78125,
+          "width": 466,
+          "height": 170.09375,
+          "fullyVisible": true,
+          "visibleArea": 79263.6875
+        },
+        {
+          "tag": "DIV",
+          "top": 362.84375,
+          "bottom": 633.125,
+          "width": 466,
+          "height": 270.28125,
+          "fullyVisible": true,
+          "visibleArea": 125951.0625
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 63,
+        "scrolls": 50
+      }
+    },
+    {
+      "file": "followup-1366-light-focus-舞.png",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "workspaceArea": 854433,
+      "contentBoundingBoxOccupancy": 0.42573227403618835,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 205,
+          "bottom": 332.84375,
+          "width": 1161.09375,
+          "height": 127.84375,
+          "fullyVisible": true,
+          "visibleArea": 148438.5791015625
+        },
+        {
+          "tag": "DIV",
+          "top": 465.6875,
+          "bottom": 635.78125,
+          "width": 466,
+          "height": 170.09375,
+          "fullyVisible": true,
+          "visibleArea": 79263.6875
+        },
+        {
+          "tag": "DIV",
+          "top": 362.84375,
+          "bottom": 654.8125,
+          "width": 466,
+          "height": 291.96875,
+          "fullyVisible": true,
+          "visibleArea": 136057.4375
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 63,
+        "scrolls": 50
+      }
+    },
+    {
+      "file": "followup-1366-light-focus-臓.png",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "workspaceArea": 854433,
+      "contentBoundingBoxOccupancy": 0.34405998375713776,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 205,
+          "bottom": 332.84375,
+          "width": 1161.09375,
+          "height": 127.84375,
+          "fullyVisible": true,
+          "visibleArea": 148438.5791015625
+        },
+        {
+          "tag": "DIV",
+          "top": 465.6875,
+          "bottom": 635.78125,
+          "width": 466,
+          "height": 170.09375,
+          "fullyVisible": true,
+          "visibleArea": 79263.6875
+        },
+        {
+          "tag": "DIV",
+          "top": 362.84375,
+          "bottom": 505.0625,
+          "width": 466,
+          "height": 142.21875,
+          "fullyVisible": true,
+          "visibleArea": 66273.9375
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 63,
+        "scrolls": 50
+      }
+    },
+    {
+      "file": "followup-1366-light-focus-律.png",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "workspaceArea": 854433,
+      "contentBoundingBoxOccupancy": 0.37841961172094535,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 205,
+          "bottom": 332.84375,
+          "width": 1161.09375,
+          "height": 127.84375,
+          "fullyVisible": true,
+          "visibleArea": 148438.5791015625
+        },
+        {
+          "tag": "DIV",
+          "top": 465.6875,
+          "bottom": 635.78125,
+          "width": 466,
+          "height": 170.09375,
+          "fullyVisible": true,
+          "visibleArea": 79263.6875
+        },
+        {
+          "tag": "DIV",
+          "top": 362.84375,
+          "bottom": 568.0625,
+          "width": 466,
+          "height": 205.21875,
+          "fullyVisible": true,
+          "visibleArea": 95631.9375
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 63,
+        "scrolls": 50
+      }
+    },
+    {
+      "file": "followup-1366-light-focus-殿.png",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "workspaceArea": 854433,
+      "contentBoundingBoxOccupancy": 0.36771631491475926,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 205,
+          "bottom": 332.84375,
+          "width": 1161.09375,
+          "height": 127.84375,
+          "fullyVisible": true,
+          "visibleArea": 148438.5791015625
+        },
+        {
+          "tag": "DIV",
+          "top": 465.6875,
+          "bottom": 635.78125,
+          "width": 466,
+          "height": 170.09375,
+          "fullyVisible": true,
+          "visibleArea": 79263.6875
+        },
+        {
+          "tag": "DIV",
+          "top": 362.84375,
+          "bottom": 548.4375,
+          "width": 466,
+          "height": 185.59375,
+          "fullyVisible": true,
+          "visibleArea": 86486.6875
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 63,
+        "scrolls": 50
+      }
+    },
+    {
+      "file": "followup-1366-light-focus-率.png",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "workspaceArea": 854433,
+      "contentBoundingBoxOccupancy": 0.40207594287856685,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 205,
+          "bottom": 332.84375,
+          "width": 1161.09375,
+          "height": 127.84375,
+          "fullyVisible": true,
+          "visibleArea": 148438.5791015625
+        },
+        {
+          "tag": "DIV",
+          "top": 465.6875,
+          "bottom": 635.78125,
+          "width": 466,
+          "height": 170.09375,
+          "fullyVisible": true,
+          "visibleArea": 79263.6875
+        },
+        {
+          "tag": "DIV",
+          "top": 362.84375,
+          "bottom": 611.4375,
+          "width": 466,
+          "height": 248.59375,
+          "fullyVisible": true,
+          "visibleArea": 115844.6875
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 63,
+        "scrolls": 50
+      }
+    },
+    {
+      "file": "followup-1366-dark-recall.png",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "workspaceArea": 944589,
+      "contentBoundingBoxOccupancy": 0.13239700017679648,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 222.328125,
+          "bottom": 330.328125,
+          "width": 1000,
+          "height": 108,
+          "fullyVisible": true,
+          "visibleArea": 108000
+        },
+        {
+          "tag": "BUTTON",
+          "top": 406.625,
+          "bottom": 462.625,
+          "width": 304.65625,
+          "height": 56,
+          "fullyVisible": true,
+          "visibleArea": 17060.75
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 64,
+        "scrolls": 50
+      }
+    },
+    {
+      "file": "followup-1366-dark-answer.png",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "workspaceArea": 944589,
+      "contentBoundingBoxOccupancy": 0.22033392300778434,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 212.328125,
+          "bottom": 282.515625,
+          "width": 1000,
+          "height": 70.1875,
+          "fullyVisible": true,
+          "visibleArea": 70187.5
+        },
+        {
+          "tag": "DIV",
+          "top": 366.8125,
+          "bottom": 430.703125,
+          "width": 1000,
+          "height": 63.890625,
+          "fullyVisible": true,
+          "visibleArea": 63890.625
+        },
+        {
+          "tag": "DIV",
+          "top": 446.703125,
+          "bottom": 520.75,
+          "width": 1000,
+          "height": 74.046875,
+          "fullyVisible": true,
+          "visibleArea": 74046.875
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 65,
+        "scrolls": 50
+      }
+    },
+    {
+      "file": "followup-1366-dark-word.png",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "workspaceArea": 854433,
+      "contentBoundingBoxOccupancy": 0.7295320508326135,
+      "visible": [
+        {
+          "tag": "SECTION",
+          "top": 152,
+          "bottom": 603.421875,
+          "width": 627.96875,
+          "height": 451.421875,
+          "fullyVisible": true,
+          "visibleArea": 283478.83056640625
+        },
+        {
+          "tag": "SECTION",
+          "top": 152,
+          "bottom": 720.234375,
+          "width": 598.09375,
+          "height": 568.234375,
+          "fullyVisible": true,
+          "visibleArea": 339857.42822265625
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 65,
+        "scrolls": 50
+      }
+    },
+    {
+      "file": "followup-1366-dark-explorer.png",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "workspaceArea": 854433,
+      "contentBoundingBoxOccupancy": 0.6560043692717861,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 210,
+          "bottom": 230.5,
+          "width": 215.4375,
+          "height": 20.5,
+          "fullyVisible": true,
+          "visibleArea": 4416.46875
+        },
+        {
+          "tag": "DIV",
+          "top": 314.734375,
+          "bottom": 1384.609375,
+          "width": 1300,
+          "height": 1069.875,
+          "fullyVisible": false,
+          "visibleArea": 556095.3125
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 66,
+        "scrolls": 50
+      }
+    },
+    {
+      "file": "followup-1366-dark-radicals.png",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "workspaceArea": 854433,
+      "contentBoundingBoxOccupancy": 0.6570442767308847,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 53.765625,
+          "bottom": 714.234375,
+          "width": 940,
+          "height": 660.46875,
+          "fullyVisible": false,
+          "visibleArea": 561400.3125
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 67,
+        "scrolls": 50
+      }
+    },
+    {
+      "file": "followup-1366-dark-components.png",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "workspaceArea": 854433,
+      "contentBoundingBoxOccupancy": 0.7929381238786424,
+      "visible": [
+        {
+          "tag": "ASIDE",
+          "top": 46.078125,
+          "bottom": 721.921875,
+          "width": 1120,
+          "height": 675.84375,
+          "fullyVisible": false,
+          "visibleArea": 677512.5
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 69,
+        "scrolls": 50
+      }
+    },
+    {
+      "file": "followup-1366-dark-dna.png",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "workspaceArea": 854433,
+      "contentBoundingBoxOccupancy": 0.8696176294688993,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 175,
+          "bottom": 729.5,
+          "width": 1340,
+          "height": 554.5,
+          "fullyVisible": true,
+          "visibleArea": 743030
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 72,
+        "scrolls": 54
+      }
+    },
+    {
+      "file": "followup-1366-dark-dna-fit.png",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "workspaceArea": 854433,
+      "contentBoundingBoxOccupancy": 0.8696176294688993,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 175,
+          "bottom": 729.5,
+          "width": 1340,
+          "height": 554.5,
+          "fullyVisible": true,
+          "visibleArea": 743030
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 73,
+        "scrolls": 55
+      }
+    },
+    {
+      "file": "followup-1366-dark-focus-日.png",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "workspaceArea": 854433,
+      "contentBoundingBoxOccupancy": 0.4039336807000227,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 205,
+          "bottom": 332.84375,
+          "width": 1161.09375,
+          "height": 127.84375,
+          "fullyVisible": true,
+          "visibleArea": 148438.5791015625
+        },
+        {
+          "tag": "DIV",
+          "top": 454.875,
+          "bottom": 624.96875,
+          "width": 466,
+          "height": 170.09375,
+          "fullyVisible": true,
+          "visibleArea": 79263.6875
+        },
+        {
+          "tag": "DIV",
+          "top": 362.84375,
+          "bottom": 614.84375,
+          "width": 466,
+          "height": 252,
+          "fullyVisible": true,
+          "visibleArea": 117432
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 73,
+        "scrolls": 55
+      }
+    },
+    {
+      "file": "followup-1366-dark-focus-国.png",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "workspaceArea": 854433,
+      "contentBoundingBoxOccupancy": 0.39024777729975607,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 205,
+          "bottom": 332.84375,
+          "width": 1161.09375,
+          "height": 127.84375,
+          "fullyVisible": true,
+          "visibleArea": 148438.5791015625
+        },
+        {
+          "tag": "DIV",
+          "top": 465.6875,
+          "bottom": 635.78125,
+          "width": 466,
+          "height": 170.09375,
+          "fullyVisible": true,
+          "visibleArea": 79263.6875
+        },
+        {
+          "tag": "DIV",
+          "top": 362.84375,
+          "bottom": 589.75,
+          "width": 466,
+          "height": 226.90625,
+          "fullyVisible": true,
+          "visibleArea": 105738.3125
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 73,
+        "scrolls": 55
+      }
+    },
+    {
+      "file": "followup-1366-dark-focus-会.png",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "workspaceArea": 854433,
+      "contentBoundingBoxOccupancy": 0.39024777729975607,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 205,
+          "bottom": 332.84375,
+          "width": 1161.09375,
+          "height": 127.84375,
+          "fullyVisible": true,
+          "visibleArea": 148438.5791015625
+        },
+        {
+          "tag": "DIV",
+          "top": 465.6875,
+          "bottom": 635.78125,
+          "width": 466,
+          "height": 170.09375,
+          "fullyVisible": true,
+          "visibleArea": 79263.6875
+        },
+        {
+          "tag": "DIV",
+          "top": 362.84375,
+          "bottom": 589.75,
+          "width": 466,
+          "height": 226.90625,
+          "fullyVisible": true,
+          "visibleArea": 105738.3125
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 73,
+        "scrolls": 55
+      }
+    },
+    {
+      "file": "followup-1366-dark-focus-生.png",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "workspaceArea": 854433,
+      "contentBoundingBoxOccupancy": 0.39024777729975607,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 205,
+          "bottom": 332.84375,
+          "width": 1161.09375,
+          "height": 127.84375,
+          "fullyVisible": true,
+          "visibleArea": 148438.5791015625
+        },
+        {
+          "tag": "DIV",
+          "top": 454.875,
+          "bottom": 624.96875,
+          "width": 466,
+          "height": 170.09375,
+          "fullyVisible": true,
+          "visibleArea": 79263.6875
+        },
+        {
+          "tag": "DIV",
+          "top": 362.84375,
+          "bottom": 589.75,
+          "width": 466,
+          "height": 226.90625,
+          "fullyVisible": true,
+          "visibleArea": 105738.3125
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 73,
+        "scrolls": 55
+      }
+    },
+    {
+      "file": "followup-1366-dark-focus-語.png",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "workspaceArea": 854433,
+      "contentBoundingBoxOccupancy": 0.40207594287856685,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 205,
+          "bottom": 332.84375,
+          "width": 1161.09375,
+          "height": 127.84375,
+          "fullyVisible": true,
+          "visibleArea": 148438.5791015625
+        },
+        {
+          "tag": "DIV",
+          "top": 465.6875,
+          "bottom": 635.78125,
+          "width": 466,
+          "height": 170.09375,
+          "fullyVisible": true,
+          "visibleArea": 79263.6875
+        },
+        {
+          "tag": "DIV",
+          "top": 362.84375,
+          "bottom": 611.4375,
+          "width": 466,
+          "height": 248.59375,
+          "fullyVisible": true,
+          "visibleArea": 115844.6875
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 73,
+        "scrolls": 55
+      }
+    },
+    {
+      "file": "followup-1366-dark-focus-授.png",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "workspaceArea": 854433,
+      "contentBoundingBoxOccupancy": 0.40300481178929476,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 205,
+          "bottom": 332.84375,
+          "width": 1161.09375,
+          "height": 127.84375,
+          "fullyVisible": true,
+          "visibleArea": 148438.5791015625
+        },
+        {
+          "tag": "DIV",
+          "top": 465.6875,
+          "bottom": 635.78125,
+          "width": 466,
+          "height": 170.09375,
+          "fullyVisible": true,
+          "visibleArea": 79263.6875
+        },
+        {
+          "tag": "DIV",
+          "top": 362.84375,
+          "bottom": 613.140625,
+          "width": 466,
+          "height": 250.296875,
+          "fullyVisible": true,
+          "visibleArea": 116638.34375
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 73,
+        "scrolls": 55
+      }
+    },
+    {
+      "file": "followup-1366-dark-focus-静.png",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "workspaceArea": 854433,
+      "contentBoundingBoxOccupancy": 0.4139041084573776,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 205,
+          "bottom": 332.84375,
+          "width": 1161.09375,
+          "height": 127.84375,
+          "fullyVisible": true,
+          "visibleArea": 148438.5791015625
+        },
+        {
+          "tag": "DIV",
+          "top": 465.6875,
+          "bottom": 635.78125,
+          "width": 466,
+          "height": 170.09375,
+          "fullyVisible": true,
+          "visibleArea": 79263.6875
+        },
+        {
+          "tag": "DIV",
+          "top": 362.84375,
+          "bottom": 633.125,
+          "width": 466,
+          "height": 270.28125,
+          "fullyVisible": true,
+          "visibleArea": 125951.0625
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 73,
+        "scrolls": 55
+      }
+    },
+    {
+      "file": "followup-1366-dark-focus-舞.png",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "workspaceArea": 854433,
+      "contentBoundingBoxOccupancy": 0.42573227403618835,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 205,
+          "bottom": 332.84375,
+          "width": 1161.09375,
+          "height": 127.84375,
+          "fullyVisible": true,
+          "visibleArea": 148438.5791015625
+        },
+        {
+          "tag": "DIV",
+          "top": 465.6875,
+          "bottom": 635.78125,
+          "width": 466,
+          "height": 170.09375,
+          "fullyVisible": true,
+          "visibleArea": 79263.6875
+        },
+        {
+          "tag": "DIV",
+          "top": 362.84375,
+          "bottom": 654.8125,
+          "width": 466,
+          "height": 291.96875,
+          "fullyVisible": true,
+          "visibleArea": 136057.4375
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 73,
+        "scrolls": 55
+      }
+    },
+    {
+      "file": "followup-1366-dark-focus-臓.png",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "workspaceArea": 854433,
+      "contentBoundingBoxOccupancy": 0.34405998375713776,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 205,
+          "bottom": 332.84375,
+          "width": 1161.09375,
+          "height": 127.84375,
+          "fullyVisible": true,
+          "visibleArea": 148438.5791015625
+        },
+        {
+          "tag": "DIV",
+          "top": 465.6875,
+          "bottom": 635.78125,
+          "width": 466,
+          "height": 170.09375,
+          "fullyVisible": true,
+          "visibleArea": 79263.6875
+        },
+        {
+          "tag": "DIV",
+          "top": 362.84375,
+          "bottom": 505.0625,
+          "width": 466,
+          "height": 142.21875,
+          "fullyVisible": true,
+          "visibleArea": 66273.9375
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 73,
+        "scrolls": 55
+      }
+    },
+    {
+      "file": "followup-1366-dark-focus-律.png",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "workspaceArea": 854433,
+      "contentBoundingBoxOccupancy": 0.37841961172094535,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 205,
+          "bottom": 332.84375,
+          "width": 1161.09375,
+          "height": 127.84375,
+          "fullyVisible": true,
+          "visibleArea": 148438.5791015625
+        },
+        {
+          "tag": "DIV",
+          "top": 465.6875,
+          "bottom": 635.78125,
+          "width": 466,
+          "height": 170.09375,
+          "fullyVisible": true,
+          "visibleArea": 79263.6875
+        },
+        {
+          "tag": "DIV",
+          "top": 362.84375,
+          "bottom": 568.0625,
+          "width": 466,
+          "height": 205.21875,
+          "fullyVisible": true,
+          "visibleArea": 95631.9375
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 73,
+        "scrolls": 55
+      }
+    },
+    {
+      "file": "followup-1366-dark-focus-殿.png",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "workspaceArea": 854433,
+      "contentBoundingBoxOccupancy": 0.36771631491475926,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 205,
+          "bottom": 332.84375,
+          "width": 1161.09375,
+          "height": 127.84375,
+          "fullyVisible": true,
+          "visibleArea": 148438.5791015625
+        },
+        {
+          "tag": "DIV",
+          "top": 465.6875,
+          "bottom": 635.78125,
+          "width": 466,
+          "height": 170.09375,
+          "fullyVisible": true,
+          "visibleArea": 79263.6875
+        },
+        {
+          "tag": "DIV",
+          "top": 362.84375,
+          "bottom": 548.4375,
+          "width": 466,
+          "height": 185.59375,
+          "fullyVisible": true,
+          "visibleArea": 86486.6875
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 73,
+        "scrolls": 55
+      }
+    },
+    {
+      "file": "followup-1366-dark-focus-率.png",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "workspaceArea": 854433,
+      "contentBoundingBoxOccupancy": 0.40207594287856685,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 205,
+          "bottom": 332.84375,
+          "width": 1161.09375,
+          "height": 127.84375,
+          "fullyVisible": true,
+          "visibleArea": 148438.5791015625
+        },
+        {
+          "tag": "DIV",
+          "top": 465.6875,
+          "bottom": 635.78125,
+          "width": 466,
+          "height": 170.09375,
+          "fullyVisible": true,
+          "visibleArea": 79263.6875
+        },
+        {
+          "tag": "DIV",
+          "top": 362.84375,
+          "bottom": 611.4375,
+          "width": 466,
+          "height": 248.59375,
+          "fullyVisible": true,
+          "visibleArea": 115844.6875
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 73,
+        "scrolls": 55
+      }
+    },
+    {
+      "file": "followup-1920-light-recall.png",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "workspaceArea": 1926720,
+      "contentBoundingBoxOccupancy": 0.06490862709682776,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 226.328125,
+          "bottom": 334.328125,
+          "width": 1000,
+          "height": 108,
+          "fullyVisible": true,
+          "visibleArea": 108000
+        },
+        {
+          "tag": "BUTTON",
+          "top": 410.625,
+          "bottom": 466.625,
+          "width": 304.65625,
+          "height": 56,
+          "fullyVisible": true,
+          "visibleArea": 17060.75
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 74,
+        "scrolls": 55
+      }
+    },
+    {
+      "file": "followup-1920-light-answer.png",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "workspaceArea": 1926720,
+      "contentBoundingBoxOccupancy": 0.10802036621823617,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 216.328125,
+          "bottom": 286.515625,
+          "width": 1000,
+          "height": 70.1875,
+          "fullyVisible": true,
+          "visibleArea": 70187.5
+        },
+        {
+          "tag": "DIV",
+          "top": 370.8125,
+          "bottom": 434.703125,
+          "width": 1000,
+          "height": 63.890625,
+          "fullyVisible": true,
+          "visibleArea": 63890.625
+        },
+        {
+          "tag": "DIV",
+          "top": 450.703125,
+          "bottom": 524.75,
+          "width": 1000,
+          "height": 74.046875,
+          "fullyVisible": true,
+          "visibleArea": 74046.875
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 75,
+        "scrolls": 55
+      }
+    },
+    {
+      "file": "followup-1920-light-word.png",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "workspaceArea": 1800000,
+      "contentBoundingBoxOccupancy": 0.4496552680121528,
+      "visible": [
+        {
+          "tag": "SECTION",
+          "top": 156,
+          "bottom": 607.421875,
+          "width": 815.40625,
+          "height": 451.421875,
+          "fullyVisible": true,
+          "visibleArea": 368092.21826171875
+        },
+        {
+          "tag": "SECTION",
+          "top": 156,
+          "bottom": 724.234375,
+          "width": 776.59375,
+          "height": 568.234375,
+          "fullyVisible": true,
+          "visibleArea": 441287.26416015625
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 75,
+        "scrolls": 55
+      }
+    },
+    {
+      "file": "followup-1920-light-explorer.png",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "workspaceArea": 1800000,
+      "contentBoundingBoxOccupancy": 0.7570221180555555,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 214,
+          "bottom": 234.5,
+          "width": 215.4375,
+          "height": 20.5,
+          "fullyVisible": true,
+          "visibleArea": 4416.46875
+        },
+        {
+          "tag": "DIV",
+          "top": 318.734375,
+          "bottom": 1067.359375,
+          "width": 1846,
+          "height": 748.625,
+          "fullyVisible": false,
+          "visibleArea": 1358223.34375
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 76,
+        "scrolls": 55
+      }
+    },
+    {
+      "file": "followup-1920-light-radicals.png",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "workspaceArea": 1800000,
+      "contentBoundingBoxOccupancy": 0.4558184027777778,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 90.15625,
+          "bottom": 989.84375,
+          "width": 940,
+          "height": 899.6875,
+          "fullyVisible": false,
+          "visibleArea": 820473.125
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 77,
+        "scrolls": 55
+      }
+    },
+    {
+      "file": "followup-1920-light-components.png",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "workspaceArea": 1800000,
+      "contentBoundingBoxOccupancy": 0.5588819444444444,
+      "visible": [
+        {
+          "tag": "ASIDE",
+          "top": 64.796875,
+          "bottom": 1015.203125,
+          "width": 1120,
+          "height": 950.40625,
+          "fullyVisible": false,
+          "visibleArea": 1005987.5
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 79,
+        "scrolls": 55
+      }
+    },
+    {
+      "file": "followup-1920-light-dna.png",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "workspaceArea": 1800000,
+      "contentBoundingBoxOccupancy": 0.8995172222222222,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 179,
+          "bottom": 1037.5,
+          "width": 1886,
+          "height": 858.5,
+          "fullyVisible": true,
+          "visibleArea": 1619131
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 82,
+        "scrolls": 59
+      }
+    },
+    {
+      "file": "followup-1920-light-dna-fit.png",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "workspaceArea": 1800000,
+      "contentBoundingBoxOccupancy": 0.8995172222222222,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 179,
+          "bottom": 1037.5,
+          "width": 1886,
+          "height": 858.5,
+          "fullyVisible": true,
+          "visibleArea": 1619131
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 83,
+        "scrolls": 60
+      }
+    },
+    {
+      "file": "followup-1920-light-focus-日.png",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "workspaceArea": 1800000,
+      "contentBoundingBoxOccupancy": 0.1989790798611111,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 209,
+          "bottom": 336.84375,
+          "width": 1263,
+          "height": 127.84375,
+          "fullyVisible": true,
+          "visibleArea": 161466.65625
+        },
+        {
+          "tag": "DIV",
+          "top": 458.875,
+          "bottom": 628.96875,
+          "width": 466,
+          "height": 170.09375,
+          "fullyVisible": true,
+          "visibleArea": 79263.6875
+        },
+        {
+          "tag": "DIV",
+          "top": 366.84375,
+          "bottom": 618.84375,
+          "width": 466,
+          "height": 252,
+          "fullyVisible": true,
+          "visibleArea": 117432
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 83,
+        "scrolls": 60
+      }
+    },
+    {
+      "file": "followup-1920-light-focus-国.png",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "workspaceArea": 1800000,
+      "contentBoundingBoxOccupancy": 0.19248258680555555,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 209,
+          "bottom": 336.84375,
+          "width": 1263,
+          "height": 127.84375,
+          "fullyVisible": true,
+          "visibleArea": 161466.65625
+        },
+        {
+          "tag": "DIV",
+          "top": 469.6875,
+          "bottom": 639.78125,
+          "width": 466,
+          "height": 170.09375,
+          "fullyVisible": true,
+          "visibleArea": 79263.6875
+        },
+        {
+          "tag": "DIV",
+          "top": 366.84375,
+          "bottom": 593.75,
+          "width": 466,
+          "height": 226.90625,
+          "fullyVisible": true,
+          "visibleArea": 105738.3125
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 83,
+        "scrolls": 60
+      }
+    },
+    {
+      "file": "followup-1920-light-focus-会.png",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "workspaceArea": 1800000,
+      "contentBoundingBoxOccupancy": 0.19248258680555555,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 209,
+          "bottom": 336.84375,
+          "width": 1263,
+          "height": 127.84375,
+          "fullyVisible": true,
+          "visibleArea": 161466.65625
+        },
+        {
+          "tag": "DIV",
+          "top": 469.6875,
+          "bottom": 639.78125,
+          "width": 466,
+          "height": 170.09375,
+          "fullyVisible": true,
+          "visibleArea": 79263.6875
+        },
+        {
+          "tag": "DIV",
+          "top": 366.84375,
+          "bottom": 593.75,
+          "width": 466,
+          "height": 226.90625,
+          "fullyVisible": true,
+          "visibleArea": 105738.3125
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 83,
+        "scrolls": 60
+      }
+    },
+    {
+      "file": "followup-1920-light-focus-生.png",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "workspaceArea": 1800000,
+      "contentBoundingBoxOccupancy": 0.19248258680555555,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 209,
+          "bottom": 336.84375,
+          "width": 1263,
+          "height": 127.84375,
+          "fullyVisible": true,
+          "visibleArea": 161466.65625
+        },
+        {
+          "tag": "DIV",
+          "top": 458.875,
+          "bottom": 628.96875,
+          "width": 466,
+          "height": 170.09375,
+          "fullyVisible": true,
+          "visibleArea": 79263.6875
+        },
+        {
+          "tag": "DIV",
+          "top": 366.84375,
+          "bottom": 593.75,
+          "width": 466,
+          "height": 226.90625,
+          "fullyVisible": true,
+          "visibleArea": 105738.3125
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 83,
+        "scrolls": 60
+      }
+    },
+    {
+      "file": "followup-1920-light-focus-語.png",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "workspaceArea": 1800000,
+      "contentBoundingBoxOccupancy": 0.19809723958333333,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 209,
+          "bottom": 336.84375,
+          "width": 1263,
+          "height": 127.84375,
+          "fullyVisible": true,
+          "visibleArea": 161466.65625
+        },
+        {
+          "tag": "DIV",
+          "top": 469.6875,
+          "bottom": 639.78125,
+          "width": 466,
+          "height": 170.09375,
+          "fullyVisible": true,
+          "visibleArea": 79263.6875
+        },
+        {
+          "tag": "DIV",
+          "top": 366.84375,
+          "bottom": 615.4375,
+          "width": 466,
+          "height": 248.59375,
+          "fullyVisible": true,
+          "visibleArea": 115844.6875
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 83,
+        "scrolls": 60
+      }
+    },
+    {
+      "file": "followup-1920-light-focus-授.png",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "workspaceArea": 1800000,
+      "contentBoundingBoxOccupancy": 0.19853815972222222,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 209,
+          "bottom": 336.84375,
+          "width": 1263,
+          "height": 127.84375,
+          "fullyVisible": true,
+          "visibleArea": 161466.65625
+        },
+        {
+          "tag": "DIV",
+          "top": 469.6875,
+          "bottom": 639.78125,
+          "width": 466,
+          "height": 170.09375,
+          "fullyVisible": true,
+          "visibleArea": 79263.6875
+        },
+        {
+          "tag": "DIV",
+          "top": 366.84375,
+          "bottom": 617.140625,
+          "width": 466,
+          "height": 250.296875,
+          "fullyVisible": true,
+          "visibleArea": 116638.34375
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 83,
+        "scrolls": 60
+      }
+    },
+    {
+      "file": "followup-1920-light-focus-静.png",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "workspaceArea": 1800000,
+      "contentBoundingBoxOccupancy": 0.20371189236111112,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 209,
+          "bottom": 336.84375,
+          "width": 1263,
+          "height": 127.84375,
+          "fullyVisible": true,
+          "visibleArea": 161466.65625
+        },
+        {
+          "tag": "DIV",
+          "top": 469.6875,
+          "bottom": 639.78125,
+          "width": 466,
+          "height": 170.09375,
+          "fullyVisible": true,
+          "visibleArea": 79263.6875
+        },
+        {
+          "tag": "DIV",
+          "top": 366.84375,
+          "bottom": 637.125,
+          "width": 466,
+          "height": 270.28125,
+          "fullyVisible": true,
+          "visibleArea": 125951.0625
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 83,
+        "scrolls": 60
+      }
+    },
+    {
+      "file": "followup-1920-light-focus-舞.png",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "workspaceArea": 1800000,
+      "contentBoundingBoxOccupancy": 0.20932654513888888,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 209,
+          "bottom": 336.84375,
+          "width": 1263,
+          "height": 127.84375,
+          "fullyVisible": true,
+          "visibleArea": 161466.65625
+        },
+        {
+          "tag": "DIV",
+          "top": 469.6875,
+          "bottom": 639.78125,
+          "width": 466,
+          "height": 170.09375,
+          "fullyVisible": true,
+          "visibleArea": 79263.6875
+        },
+        {
+          "tag": "DIV",
+          "top": 366.84375,
+          "bottom": 658.8125,
+          "width": 466,
+          "height": 291.96875,
+          "fullyVisible": true,
+          "visibleArea": 136057.4375
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 83,
+        "scrolls": 60
+      }
+    },
+    {
+      "file": "followup-1920-light-focus-臓.png",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "workspaceArea": 1800000,
+      "contentBoundingBoxOccupancy": 0.17055793402777777,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 209,
+          "bottom": 336.84375,
+          "width": 1263,
+          "height": 127.84375,
+          "fullyVisible": true,
+          "visibleArea": 161466.65625
+        },
+        {
+          "tag": "DIV",
+          "top": 469.6875,
+          "bottom": 639.78125,
+          "width": 466,
+          "height": 170.09375,
+          "fullyVisible": true,
+          "visibleArea": 79263.6875
+        },
+        {
+          "tag": "DIV",
+          "top": 366.84375,
+          "bottom": 509.0625,
+          "width": 466,
+          "height": 142.21875,
+          "fullyVisible": true,
+          "visibleArea": 66273.9375
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 83,
+        "scrolls": 60
+      }
+    },
+    {
+      "file": "followup-1920-light-focus-律.png",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "workspaceArea": 1800000,
+      "contentBoundingBoxOccupancy": 0.18686793402777777,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 209,
+          "bottom": 336.84375,
+          "width": 1263,
+          "height": 127.84375,
+          "fullyVisible": true,
+          "visibleArea": 161466.65625
+        },
+        {
+          "tag": "DIV",
+          "top": 469.6875,
+          "bottom": 639.78125,
+          "width": 466,
+          "height": 170.09375,
+          "fullyVisible": true,
+          "visibleArea": 79263.6875
+        },
+        {
+          "tag": "DIV",
+          "top": 366.84375,
+          "bottom": 572.0625,
+          "width": 466,
+          "height": 205.21875,
+          "fullyVisible": true,
+          "visibleArea": 95631.9375
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 83,
+        "scrolls": 60
+      }
+    },
+    {
+      "file": "followup-1920-light-focus-殿.png",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "workspaceArea": 1800000,
+      "contentBoundingBoxOccupancy": 0.18178723958333334,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 209,
+          "bottom": 336.84375,
+          "width": 1263,
+          "height": 127.84375,
+          "fullyVisible": true,
+          "visibleArea": 161466.65625
+        },
+        {
+          "tag": "DIV",
+          "top": 469.6875,
+          "bottom": 639.78125,
+          "width": 466,
+          "height": 170.09375,
+          "fullyVisible": true,
+          "visibleArea": 79263.6875
+        },
+        {
+          "tag": "DIV",
+          "top": 366.84375,
+          "bottom": 552.4375,
+          "width": 466,
+          "height": 185.59375,
+          "fullyVisible": true,
+          "visibleArea": 86486.6875
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 83,
+        "scrolls": 60
+      }
+    },
+    {
+      "file": "followup-1920-light-focus-率.png",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "workspaceArea": 1800000,
+      "contentBoundingBoxOccupancy": 0.19809723958333333,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 209,
+          "bottom": 336.84375,
+          "width": 1263,
+          "height": 127.84375,
+          "fullyVisible": true,
+          "visibleArea": 161466.65625
+        },
+        {
+          "tag": "DIV",
+          "top": 469.6875,
+          "bottom": 639.78125,
+          "width": 466,
+          "height": 170.09375,
+          "fullyVisible": true,
+          "visibleArea": 79263.6875
+        },
+        {
+          "tag": "DIV",
+          "top": 366.84375,
+          "bottom": 615.4375,
+          "width": 466,
+          "height": 248.59375,
+          "fullyVisible": true,
+          "visibleArea": 115844.6875
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 83,
+        "scrolls": 60
+      }
+    },
+    {
+      "file": "followup-1920-dark-recall.png",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "workspaceArea": 1926720,
+      "contentBoundingBoxOccupancy": 0.06490862709682776,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 226.328125,
+          "bottom": 334.328125,
+          "width": 1000,
+          "height": 108,
+          "fullyVisible": true,
+          "visibleArea": 108000
+        },
+        {
+          "tag": "BUTTON",
+          "top": 410.625,
+          "bottom": 466.625,
+          "width": 304.65625,
+          "height": 56,
+          "fullyVisible": true,
+          "visibleArea": 17060.75
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 84,
+        "scrolls": 60
+      }
+    },
+    {
+      "file": "followup-1920-dark-answer.png",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "workspaceArea": 1926720,
+      "contentBoundingBoxOccupancy": 0.10802036621823617,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 216.328125,
+          "bottom": 286.515625,
+          "width": 1000,
+          "height": 70.1875,
+          "fullyVisible": true,
+          "visibleArea": 70187.5
+        },
+        {
+          "tag": "DIV",
+          "top": 370.8125,
+          "bottom": 434.703125,
+          "width": 1000,
+          "height": 63.890625,
+          "fullyVisible": true,
+          "visibleArea": 63890.625
+        },
+        {
+          "tag": "DIV",
+          "top": 450.703125,
+          "bottom": 524.75,
+          "width": 1000,
+          "height": 74.046875,
+          "fullyVisible": true,
+          "visibleArea": 74046.875
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 85,
+        "scrolls": 60
+      }
+    },
+    {
+      "file": "followup-1920-dark-word.png",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "workspaceArea": 1800000,
+      "contentBoundingBoxOccupancy": 0.4496552680121528,
+      "visible": [
+        {
+          "tag": "SECTION",
+          "top": 156,
+          "bottom": 607.421875,
+          "width": 815.40625,
+          "height": 451.421875,
+          "fullyVisible": true,
+          "visibleArea": 368092.21826171875
+        },
+        {
+          "tag": "SECTION",
+          "top": 156,
+          "bottom": 724.234375,
+          "width": 776.59375,
+          "height": 568.234375,
+          "fullyVisible": true,
+          "visibleArea": 441287.26416015625
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 85,
+        "scrolls": 60
+      }
+    },
+    {
+      "file": "followup-1920-dark-explorer.png",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "workspaceArea": 1800000,
+      "contentBoundingBoxOccupancy": 0.7570221180555555,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 214,
+          "bottom": 234.5,
+          "width": 215.4375,
+          "height": 20.5,
+          "fullyVisible": true,
+          "visibleArea": 4416.46875
+        },
+        {
+          "tag": "DIV",
+          "top": 318.734375,
+          "bottom": 1067.359375,
+          "width": 1846,
+          "height": 748.625,
+          "fullyVisible": false,
+          "visibleArea": 1358223.34375
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 86,
+        "scrolls": 60
+      }
+    },
+    {
+      "file": "followup-1920-dark-radicals.png",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "workspaceArea": 1800000,
+      "contentBoundingBoxOccupancy": 0.4558184027777778,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 90.15625,
+          "bottom": 989.84375,
+          "width": 940,
+          "height": 899.6875,
+          "fullyVisible": false,
+          "visibleArea": 820473.125
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 87,
+        "scrolls": 60
+      }
+    },
+    {
+      "file": "followup-1920-dark-components.png",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "workspaceArea": 1800000,
+      "contentBoundingBoxOccupancy": 0.5588819444444444,
+      "visible": [
+        {
+          "tag": "ASIDE",
+          "top": 64.796875,
+          "bottom": 1015.203125,
+          "width": 1120,
+          "height": 950.40625,
+          "fullyVisible": false,
+          "visibleArea": 1005987.5
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 89,
+        "scrolls": 60
+      }
+    },
+    {
+      "file": "followup-1920-dark-dna.png",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "workspaceArea": 1800000,
+      "contentBoundingBoxOccupancy": 0.8995172222222222,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 179,
+          "bottom": 1037.5,
+          "width": 1886,
+          "height": 858.5,
+          "fullyVisible": true,
+          "visibleArea": 1619131
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 92,
+        "scrolls": 64
+      }
+    },
+    {
+      "file": "followup-1920-dark-dna-fit.png",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "workspaceArea": 1800000,
+      "contentBoundingBoxOccupancy": 0.8995172222222222,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 179,
+          "bottom": 1037.5,
+          "width": 1886,
+          "height": 858.5,
+          "fullyVisible": true,
+          "visibleArea": 1619131
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 93,
+        "scrolls": 65
+      }
+    },
+    {
+      "file": "followup-1920-dark-focus-日.png",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "workspaceArea": 1800000,
+      "contentBoundingBoxOccupancy": 0.1989790798611111,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 209,
+          "bottom": 336.84375,
+          "width": 1263,
+          "height": 127.84375,
+          "fullyVisible": true,
+          "visibleArea": 161466.65625
+        },
+        {
+          "tag": "DIV",
+          "top": 458.875,
+          "bottom": 628.96875,
+          "width": 466,
+          "height": 170.09375,
+          "fullyVisible": true,
+          "visibleArea": 79263.6875
+        },
+        {
+          "tag": "DIV",
+          "top": 366.84375,
+          "bottom": 618.84375,
+          "width": 466,
+          "height": 252,
+          "fullyVisible": true,
+          "visibleArea": 117432
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 93,
+        "scrolls": 65
+      }
+    },
+    {
+      "file": "followup-1920-dark-focus-国.png",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "workspaceArea": 1800000,
+      "contentBoundingBoxOccupancy": 0.19248258680555555,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 209,
+          "bottom": 336.84375,
+          "width": 1263,
+          "height": 127.84375,
+          "fullyVisible": true,
+          "visibleArea": 161466.65625
+        },
+        {
+          "tag": "DIV",
+          "top": 469.6875,
+          "bottom": 639.78125,
+          "width": 466,
+          "height": 170.09375,
+          "fullyVisible": true,
+          "visibleArea": 79263.6875
+        },
+        {
+          "tag": "DIV",
+          "top": 366.84375,
+          "bottom": 593.75,
+          "width": 466,
+          "height": 226.90625,
+          "fullyVisible": true,
+          "visibleArea": 105738.3125
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 93,
+        "scrolls": 65
+      }
+    },
+    {
+      "file": "followup-1920-dark-focus-会.png",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "workspaceArea": 1800000,
+      "contentBoundingBoxOccupancy": 0.19248258680555555,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 209,
+          "bottom": 336.84375,
+          "width": 1263,
+          "height": 127.84375,
+          "fullyVisible": true,
+          "visibleArea": 161466.65625
+        },
+        {
+          "tag": "DIV",
+          "top": 469.6875,
+          "bottom": 639.78125,
+          "width": 466,
+          "height": 170.09375,
+          "fullyVisible": true,
+          "visibleArea": 79263.6875
+        },
+        {
+          "tag": "DIV",
+          "top": 366.84375,
+          "bottom": 593.75,
+          "width": 466,
+          "height": 226.90625,
+          "fullyVisible": true,
+          "visibleArea": 105738.3125
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 93,
+        "scrolls": 65
+      }
+    },
+    {
+      "file": "followup-1920-dark-focus-生.png",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "workspaceArea": 1800000,
+      "contentBoundingBoxOccupancy": 0.19248258680555555,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 209,
+          "bottom": 336.84375,
+          "width": 1263,
+          "height": 127.84375,
+          "fullyVisible": true,
+          "visibleArea": 161466.65625
+        },
+        {
+          "tag": "DIV",
+          "top": 458.875,
+          "bottom": 628.96875,
+          "width": 466,
+          "height": 170.09375,
+          "fullyVisible": true,
+          "visibleArea": 79263.6875
+        },
+        {
+          "tag": "DIV",
+          "top": 366.84375,
+          "bottom": 593.75,
+          "width": 466,
+          "height": 226.90625,
+          "fullyVisible": true,
+          "visibleArea": 105738.3125
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 93,
+        "scrolls": 65
+      }
+    },
+    {
+      "file": "followup-1920-dark-focus-語.png",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "workspaceArea": 1800000,
+      "contentBoundingBoxOccupancy": 0.19809723958333333,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 209,
+          "bottom": 336.84375,
+          "width": 1263,
+          "height": 127.84375,
+          "fullyVisible": true,
+          "visibleArea": 161466.65625
+        },
+        {
+          "tag": "DIV",
+          "top": 469.6875,
+          "bottom": 639.78125,
+          "width": 466,
+          "height": 170.09375,
+          "fullyVisible": true,
+          "visibleArea": 79263.6875
+        },
+        {
+          "tag": "DIV",
+          "top": 366.84375,
+          "bottom": 615.4375,
+          "width": 466,
+          "height": 248.59375,
+          "fullyVisible": true,
+          "visibleArea": 115844.6875
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 93,
+        "scrolls": 65
+      }
+    },
+    {
+      "file": "followup-1920-dark-focus-授.png",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "workspaceArea": 1800000,
+      "contentBoundingBoxOccupancy": 0.19853815972222222,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 209,
+          "bottom": 336.84375,
+          "width": 1263,
+          "height": 127.84375,
+          "fullyVisible": true,
+          "visibleArea": 161466.65625
+        },
+        {
+          "tag": "DIV",
+          "top": 469.6875,
+          "bottom": 639.78125,
+          "width": 466,
+          "height": 170.09375,
+          "fullyVisible": true,
+          "visibleArea": 79263.6875
+        },
+        {
+          "tag": "DIV",
+          "top": 366.84375,
+          "bottom": 617.140625,
+          "width": 466,
+          "height": 250.296875,
+          "fullyVisible": true,
+          "visibleArea": 116638.34375
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 93,
+        "scrolls": 65
+      }
+    },
+    {
+      "file": "followup-1920-dark-focus-静.png",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "workspaceArea": 1800000,
+      "contentBoundingBoxOccupancy": 0.20371189236111112,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 209,
+          "bottom": 336.84375,
+          "width": 1263,
+          "height": 127.84375,
+          "fullyVisible": true,
+          "visibleArea": 161466.65625
+        },
+        {
+          "tag": "DIV",
+          "top": 469.6875,
+          "bottom": 639.78125,
+          "width": 466,
+          "height": 170.09375,
+          "fullyVisible": true,
+          "visibleArea": 79263.6875
+        },
+        {
+          "tag": "DIV",
+          "top": 366.84375,
+          "bottom": 637.125,
+          "width": 466,
+          "height": 270.28125,
+          "fullyVisible": true,
+          "visibleArea": 125951.0625
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 93,
+        "scrolls": 65
+      }
+    },
+    {
+      "file": "followup-1920-dark-focus-舞.png",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "workspaceArea": 1800000,
+      "contentBoundingBoxOccupancy": 0.20932654513888888,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 209,
+          "bottom": 336.84375,
+          "width": 1263,
+          "height": 127.84375,
+          "fullyVisible": true,
+          "visibleArea": 161466.65625
+        },
+        {
+          "tag": "DIV",
+          "top": 469.6875,
+          "bottom": 639.78125,
+          "width": 466,
+          "height": 170.09375,
+          "fullyVisible": true,
+          "visibleArea": 79263.6875
+        },
+        {
+          "tag": "DIV",
+          "top": 366.84375,
+          "bottom": 658.8125,
+          "width": 466,
+          "height": 291.96875,
+          "fullyVisible": true,
+          "visibleArea": 136057.4375
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 93,
+        "scrolls": 65
+      }
+    },
+    {
+      "file": "followup-1920-dark-focus-臓.png",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "workspaceArea": 1800000,
+      "contentBoundingBoxOccupancy": 0.17055793402777777,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 209,
+          "bottom": 336.84375,
+          "width": 1263,
+          "height": 127.84375,
+          "fullyVisible": true,
+          "visibleArea": 161466.65625
+        },
+        {
+          "tag": "DIV",
+          "top": 469.6875,
+          "bottom": 639.78125,
+          "width": 466,
+          "height": 170.09375,
+          "fullyVisible": true,
+          "visibleArea": 79263.6875
+        },
+        {
+          "tag": "DIV",
+          "top": 366.84375,
+          "bottom": 509.0625,
+          "width": 466,
+          "height": 142.21875,
+          "fullyVisible": true,
+          "visibleArea": 66273.9375
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 93,
+        "scrolls": 65
+      }
+    },
+    {
+      "file": "followup-1920-dark-focus-律.png",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "workspaceArea": 1800000,
+      "contentBoundingBoxOccupancy": 0.18686793402777777,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 209,
+          "bottom": 336.84375,
+          "width": 1263,
+          "height": 127.84375,
+          "fullyVisible": true,
+          "visibleArea": 161466.65625
+        },
+        {
+          "tag": "DIV",
+          "top": 469.6875,
+          "bottom": 639.78125,
+          "width": 466,
+          "height": 170.09375,
+          "fullyVisible": true,
+          "visibleArea": 79263.6875
+        },
+        {
+          "tag": "DIV",
+          "top": 366.84375,
+          "bottom": 572.0625,
+          "width": 466,
+          "height": 205.21875,
+          "fullyVisible": true,
+          "visibleArea": 95631.9375
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 93,
+        "scrolls": 65
+      }
+    },
+    {
+      "file": "followup-1920-dark-focus-殿.png",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "workspaceArea": 1800000,
+      "contentBoundingBoxOccupancy": 0.18178723958333334,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 209,
+          "bottom": 336.84375,
+          "width": 1263,
+          "height": 127.84375,
+          "fullyVisible": true,
+          "visibleArea": 161466.65625
+        },
+        {
+          "tag": "DIV",
+          "top": 469.6875,
+          "bottom": 639.78125,
+          "width": 466,
+          "height": 170.09375,
+          "fullyVisible": true,
+          "visibleArea": 79263.6875
+        },
+        {
+          "tag": "DIV",
+          "top": 366.84375,
+          "bottom": 552.4375,
+          "width": 466,
+          "height": 185.59375,
+          "fullyVisible": true,
+          "visibleArea": 86486.6875
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 93,
+        "scrolls": 65
+      }
+    },
+    {
+      "file": "followup-1920-dark-focus-率.png",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "workspaceArea": 1800000,
+      "contentBoundingBoxOccupancy": 0.19809723958333333,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 209,
+          "bottom": 336.84375,
+          "width": 1263,
+          "height": 127.84375,
+          "fullyVisible": true,
+          "visibleArea": 161466.65625
+        },
+        {
+          "tag": "DIV",
+          "top": 469.6875,
+          "bottom": 639.78125,
+          "width": 466,
+          "height": 170.09375,
+          "fullyVisible": true,
+          "visibleArea": 79263.6875
+        },
+        {
+          "tag": "DIV",
+          "top": 366.84375,
+          "bottom": 615.4375,
+          "width": 466,
+          "height": 248.59375,
+          "fullyVisible": true,
+          "visibleArea": 115844.6875
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 93,
+        "scrolls": 65
+      }
+    },
+    {
+      "file": "followup-390-light-recall.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "workspaceArea": 305760,
+      "contentBoundingBoxOccupancy": 0.17042369832548404,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 298.71875,
+          "bottom": 402.71875,
+          "width": 337,
+          "height": 104,
+          "fullyVisible": true,
+          "visibleArea": 35048
+        },
+        {
+          "tag": "BUTTON",
+          "top": 475.015625,
+          "bottom": 531.015625,
+          "width": 304.65625,
+          "height": 56,
+          "fullyVisible": true,
+          "visibleArea": 17060.75
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 94,
+        "scrolls": 65
+      }
+    },
+    {
+      "file": "followup-390-light-answer.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "workspaceArea": 305760,
+      "contentBoundingBoxOccupancy": 0.31661602441457354,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 292.71875,
+          "bottom": 362.90625,
+          "width": 337,
+          "height": 70.1875,
+          "fullyVisible": true,
+          "visibleArea": 23653.1875
+        },
+        {
+          "tag": "DIV",
+          "top": 447.203125,
+          "bottom": 511.09375,
+          "width": 337,
+          "height": 63.890625,
+          "fullyVisible": true,
+          "visibleArea": 21531.140625
+        },
+        {
+          "tag": "DIV",
+          "top": 527.09375,
+          "bottom": 680.28125,
+          "width": 337,
+          "height": 153.1875,
+          "fullyVisible": true,
+          "visibleArea": 51624.1875
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 95,
+        "scrolls": 65
+      }
+    },
+    {
+      "file": "followup-390-light-word.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "workspaceArea": 283140,
+      "contentBoundingBoxOccupancy": 0.8081514445150809,
+      "visible": [
+        {
+          "tag": "SECTION",
+          "top": 147,
+          "bottom": 564.8125,
+          "width": 340,
+          "height": 417.8125,
+          "fullyVisible": true,
+          "visibleArea": 142056.25
+        },
+        {
+          "tag": "SECTION",
+          "top": 588.8125,
+          "bottom": 1704.171875,
+          "width": 340,
+          "height": 1115.359375,
+          "fullyVisible": false,
+          "visibleArea": 86763.75
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 95,
+        "scrolls": 65
+      }
+    },
+    {
+      "file": "followup-390-light-explorer.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "workspaceArea": 283140,
+      "contentBoundingBoxOccupancy": 0.5899386125238398,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 274.640625,
+          "bottom": 295.140625,
+          "width": 215.4375,
+          "height": 20.5,
+          "fullyVisible": true,
+          "visibleArea": 4416.46875
+        },
+        {
+          "tag": "DIV",
+          "top": 379.375,
+          "bottom": 4508.625,
+          "width": 350,
+          "height": 4129.25,
+          "fullyVisible": false,
+          "visibleArea": 162618.75
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 97,
+        "scrolls": 65
+      }
+    },
+    {
+      "file": "followup-390-light-radicals.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "workspaceArea": 283140,
+      "contentBoundingBoxOccupancy": 1,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 0,
+          "bottom": 844,
+          "width": 390,
+          "height": 844,
+          "fullyVisible": false,
+          "visibleArea": 283140
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 98,
+        "scrolls": 65
+      }
+    },
+    {
+      "file": "followup-390-light-components.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "workspaceArea": 283140,
+      "contentBoundingBoxOccupancy": 1,
+      "visible": [
+        {
+          "tag": "ASIDE",
+          "top": 0,
+          "bottom": 844,
+          "width": 390,
+          "height": 844,
+          "fullyVisible": false,
+          "visibleArea": 283140
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 100,
+        "scrolls": 65
+      }
+    },
+    {
+      "file": "followup-390-light-dna.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "workspaceArea": 283140,
+      "contentBoundingBoxOccupancy": 0.7503002048456594,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 272,
+          "bottom": 837,
+          "width": 376,
+          "height": 565,
+          "fullyVisible": true,
+          "visibleArea": 212440
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 103,
+        "scrolls": 69
+      }
+    },
+    {
+      "file": "followup-390-light-dna-fit.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "workspaceArea": 283140,
+      "contentBoundingBoxOccupancy": 0.7503002048456594,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 272,
+          "bottom": 837,
+          "width": 376,
+          "height": 565,
+          "fullyVisible": true,
+          "visibleArea": 212440
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 104,
+        "scrolls": 70
+      }
+    },
+    {
+      "file": "followup-390-light-focus-日.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "workspaceArea": 283140,
+      "contentBoundingBoxOccupancy": 0.46476031071201523,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 192,
+          "bottom": 376.4375,
+          "width": 333,
+          "height": 184.4375,
+          "fullyVisible": true,
+          "visibleArea": 61417.6875
+        },
+        {
+          "tag": "DIV",
+          "top": 498.46875,
+          "bottom": 698.296875,
+          "width": 333,
+          "height": 199.828125,
+          "fullyVisible": true,
+          "visibleArea": 66542.765625
+        },
+        {
+          "tag": "DIV",
+          "top": 833.09375,
+          "bottom": 1153.96875,
+          "width": 333,
+          "height": 320.875,
+          "fullyVisible": false,
+          "visibleArea": 3631.78125
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 104,
+        "scrolls": 70
+      }
+    },
+    {
+      "file": "followup-390-light-focus-国.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "workspaceArea": 283140,
+      "contentBoundingBoxOccupancy": 0.4520437658931977,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 192,
+          "bottom": 376.4375,
+          "width": 333,
+          "height": 184.4375,
+          "fullyVisible": true,
+          "visibleArea": 61417.6875
+        },
+        {
+          "tag": "DIV",
+          "top": 509.28125,
+          "bottom": 709.109375,
+          "width": 333,
+          "height": 199.828125,
+          "fullyVisible": true,
+          "visibleArea": 66542.765625
+        },
+        {
+          "tag": "DIV",
+          "top": 843.90625,
+          "bottom": 1160.96875,
+          "width": 333,
+          "height": 317.0625,
+          "fullyVisible": false,
+          "visibleArea": 31.21875
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 104,
+        "scrolls": 70
+      }
+    },
+    {
+      "file": "followup-390-light-focus-会.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "workspaceArea": 283140,
+      "contentBoundingBoxOccupancy": 0.497323486172918,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 192,
+          "bottom": 415.03125,
+          "width": 333,
+          "height": 223.03125,
+          "fullyVisible": true,
+          "visibleArea": 74269.40625
+        },
+        {
+          "tag": "DIV",
+          "top": 547.875,
+          "bottom": 747.703125,
+          "width": 333,
+          "height": 199.828125,
+          "fullyVisible": true,
+          "visibleArea": 66542.765625
+        },
+        {
+          "tag": "DIV",
+          "top": 882.5,
+          "bottom": 1199.5625,
+          "width": 333,
+          "height": 317.0625,
+          "fullyVisible": false,
+          "visibleArea": 0
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 104,
+        "scrolls": 70
+      }
+    },
+    {
+      "file": "followup-390-light-focus-生.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "workspaceArea": 283140,
+      "contentBoundingBoxOccupancy": 0.526487007310871,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 192,
+          "bottom": 439.828125,
+          "width": 333,
+          "height": 247.828125,
+          "fullyVisible": true,
+          "visibleArea": 82526.765625
+        },
+        {
+          "tag": "DIV",
+          "top": 561.859375,
+          "bottom": 761.6875,
+          "width": 333,
+          "height": 199.828125,
+          "fullyVisible": true,
+          "visibleArea": 66542.765625
+        },
+        {
+          "tag": "DIV",
+          "top": 896.484375,
+          "bottom": 1239.046875,
+          "width": 333,
+          "height": 342.5625,
+          "fullyVisible": false,
+          "visibleArea": 0
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 104,
+        "scrolls": 70
+      }
+    },
+    {
+      "file": "followup-390-light-focus-語.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "workspaceArea": 283140,
+      "contentBoundingBoxOccupancy": 0.497323486172918,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 192,
+          "bottom": 415.03125,
+          "width": 333,
+          "height": 223.03125,
+          "fullyVisible": true,
+          "visibleArea": 74269.40625
+        },
+        {
+          "tag": "DIV",
+          "top": 547.875,
+          "bottom": 747.703125,
+          "width": 333,
+          "height": 199.828125,
+          "fullyVisible": true,
+          "visibleArea": 66542.765625
+        },
+        {
+          "tag": "DIV",
+          "top": 882.5,
+          "bottom": 1245.046875,
+          "width": 333,
+          "height": 362.546875,
+          "fullyVisible": false,
+          "visibleArea": 0
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 104,
+        "scrolls": 70
+      }
+    },
+    {
+      "file": "followup-390-light-focus-授.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "workspaceArea": 283140,
+      "contentBoundingBoxOccupancy": 0.497323486172918,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 192,
+          "bottom": 415.03125,
+          "width": 333,
+          "height": 223.03125,
+          "fullyVisible": true,
+          "visibleArea": 74269.40625
+        },
+        {
+          "tag": "DIV",
+          "top": 547.875,
+          "bottom": 747.703125,
+          "width": 333,
+          "height": 199.828125,
+          "fullyVisible": true,
+          "visibleArea": 66542.765625
+        },
+        {
+          "tag": "DIV",
+          "top": 882.5,
+          "bottom": 1183.796875,
+          "width": 333,
+          "height": 301.296875,
+          "fullyVisible": false,
+          "visibleArea": 0
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 104,
+        "scrolls": 70
+      }
+    },
+    {
+      "file": "followup-390-light-focus-静.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "workspaceArea": 283140,
+      "contentBoundingBoxOccupancy": 0.497323486172918,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 192,
+          "bottom": 415.03125,
+          "width": 333,
+          "height": 223.03125,
+          "fullyVisible": true,
+          "visibleArea": 74269.40625
+        },
+        {
+          "tag": "DIV",
+          "top": 547.875,
+          "bottom": 747.703125,
+          "width": 333,
+          "height": 199.828125,
+          "fullyVisible": true,
+          "visibleArea": 66542.765625
+        },
+        {
+          "tag": "DIV",
+          "top": 882.5,
+          "bottom": 1223.359375,
+          "width": 333,
+          "height": 340.859375,
+          "fullyVisible": false,
+          "visibleArea": 0
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 104,
+        "scrolls": 70
+      }
+    },
+    {
+      "file": "followup-390-light-focus-舞.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "workspaceArea": 283140,
+      "contentBoundingBoxOccupancy": 0.497323486172918,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 192,
+          "bottom": 415.03125,
+          "width": 333,
+          "height": 223.03125,
+          "fullyVisible": true,
+          "visibleArea": 74269.40625
+        },
+        {
+          "tag": "DIV",
+          "top": 547.875,
+          "bottom": 747.703125,
+          "width": 333,
+          "height": 199.828125,
+          "fullyVisible": true,
+          "visibleArea": 66542.765625
+        },
+        {
+          "tag": "DIV",
+          "top": 882.5,
+          "bottom": 1264.625,
+          "width": 333,
+          "height": 382.125,
+          "fullyVisible": false,
+          "visibleArea": 0
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 104,
+        "scrolls": 70
+      }
+    },
+    {
+      "file": "followup-390-light-focus-臓.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "workspaceArea": 283140,
+      "contentBoundingBoxOccupancy": 0.4520437658931977,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 192,
+          "bottom": 376.4375,
+          "width": 333,
+          "height": 184.4375,
+          "fullyVisible": true,
+          "visibleArea": 61417.6875
+        },
+        {
+          "tag": "DIV",
+          "top": 509.28125,
+          "bottom": 709.109375,
+          "width": 333,
+          "height": 199.828125,
+          "fullyVisible": true,
+          "visibleArea": 66542.765625
+        },
+        {
+          "tag": "DIV",
+          "top": 843.90625,
+          "bottom": 1031.203125,
+          "width": 333,
+          "height": 187.296875,
+          "fullyVisible": false,
+          "visibleArea": 31.21875
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 104,
+        "scrolls": 70
+      }
+    },
+    {
+      "file": "followup-390-light-focus-律.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "workspaceArea": 283140,
+      "contentBoundingBoxOccupancy": 0.4520437658931977,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 192,
+          "bottom": 367.03125,
+          "width": 333,
+          "height": 175.03125,
+          "fullyVisible": true,
+          "visibleArea": 58285.40625
+        },
+        {
+          "tag": "DIV",
+          "top": 499.875,
+          "bottom": 699.703125,
+          "width": 333,
+          "height": 199.828125,
+          "fullyVisible": true,
+          "visibleArea": 66542.765625
+        },
+        {
+          "tag": "DIV",
+          "top": 834.5,
+          "bottom": 1108.1875,
+          "width": 333,
+          "height": 273.6875,
+          "fullyVisible": false,
+          "visibleArea": 3163.5
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 104,
+        "scrolls": 70
+      }
+    },
+    {
+      "file": "followup-390-light-focus-殿.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "workspaceArea": 283140,
+      "contentBoundingBoxOccupancy": 0.48491934202161474,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 192,
+          "bottom": 376.4375,
+          "width": 333,
+          "height": 184.4375,
+          "fullyVisible": true,
+          "visibleArea": 61417.6875
+        },
+        {
+          "tag": "DIV",
+          "top": 509.28125,
+          "bottom": 737.15625,
+          "width": 333,
+          "height": 227.875,
+          "fullyVisible": true,
+          "visibleArea": 75882.375
+        },
+        {
+          "tag": "DIV",
+          "top": 871.953125,
+          "bottom": 1100.921875,
+          "width": 333,
+          "height": 228.96875,
+          "fullyVisible": false,
+          "visibleArea": 0
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 104,
+        "scrolls": 70
+      }
+    },
+    {
+      "file": "followup-390-light-focus-率.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "workspaceArea": 283140,
+      "contentBoundingBoxOccupancy": 0.5303093213604577,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 192,
+          "bottom": 415.03125,
+          "width": 333,
+          "height": 223.03125,
+          "fullyVisible": true,
+          "visibleArea": 74269.40625
+        },
+        {
+          "tag": "DIV",
+          "top": 547.875,
+          "bottom": 775.75,
+          "width": 333,
+          "height": 227.875,
+          "fullyVisible": true,
+          "visibleArea": 75882.375
+        },
+        {
+          "tag": "DIV",
+          "top": 910.546875,
+          "bottom": 1251.40625,
+          "width": 333,
+          "height": 340.859375,
+          "fullyVisible": false,
+          "visibleArea": 0
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 104,
+        "scrolls": 70
+      }
+    },
+    {
+      "file": "followup-390-dark-recall.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "workspaceArea": 305760,
+      "contentBoundingBoxOccupancy": 0.17042369832548404,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 298.71875,
+          "bottom": 402.71875,
+          "width": 337,
+          "height": 104,
+          "fullyVisible": true,
+          "visibleArea": 35048
+        },
+        {
+          "tag": "BUTTON",
+          "top": 475.015625,
+          "bottom": 531.015625,
+          "width": 304.65625,
+          "height": 56,
+          "fullyVisible": true,
+          "visibleArea": 17060.75
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 105,
+        "scrolls": 70
+      }
+    },
+    {
+      "file": "followup-390-dark-answer.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "workspaceArea": 305760,
+      "contentBoundingBoxOccupancy": 0.31661602441457354,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 292.71875,
+          "bottom": 362.90625,
+          "width": 337,
+          "height": 70.1875,
+          "fullyVisible": true,
+          "visibleArea": 23653.1875
+        },
+        {
+          "tag": "DIV",
+          "top": 447.203125,
+          "bottom": 511.09375,
+          "width": 337,
+          "height": 63.890625,
+          "fullyVisible": true,
+          "visibleArea": 21531.140625
+        },
+        {
+          "tag": "DIV",
+          "top": 527.09375,
+          "bottom": 680.28125,
+          "width": 337,
+          "height": 153.1875,
+          "fullyVisible": true,
+          "visibleArea": 51624.1875
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 106,
+        "scrolls": 70
+      }
+    },
+    {
+      "file": "followup-390-dark-word.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "workspaceArea": 283140,
+      "contentBoundingBoxOccupancy": 0.8081514445150809,
+      "visible": [
+        {
+          "tag": "SECTION",
+          "top": 147,
+          "bottom": 564.8125,
+          "width": 340,
+          "height": 417.8125,
+          "fullyVisible": true,
+          "visibleArea": 142056.25
+        },
+        {
+          "tag": "SECTION",
+          "top": 588.8125,
+          "bottom": 1704.171875,
+          "width": 340,
+          "height": 1115.359375,
+          "fullyVisible": false,
+          "visibleArea": 86763.75
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 106,
+        "scrolls": 70
+      }
+    },
+    {
+      "file": "followup-390-dark-explorer.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "workspaceArea": 283140,
+      "contentBoundingBoxOccupancy": 0.5899386125238398,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 274.640625,
+          "bottom": 295.140625,
+          "width": 215.4375,
+          "height": 20.5,
+          "fullyVisible": true,
+          "visibleArea": 4416.46875
+        },
+        {
+          "tag": "DIV",
+          "top": 379.375,
+          "bottom": 4508.625,
+          "width": 350,
+          "height": 4129.25,
+          "fullyVisible": false,
+          "visibleArea": 162618.75
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 108,
+        "scrolls": 70
+      }
+    },
+    {
+      "file": "followup-390-dark-radicals.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "workspaceArea": 283140,
+      "contentBoundingBoxOccupancy": 1,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 0,
+          "bottom": 844,
+          "width": 390,
+          "height": 844,
+          "fullyVisible": false,
+          "visibleArea": 283140
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 109,
+        "scrolls": 70
+      }
+    },
+    {
+      "file": "followup-390-dark-components.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "workspaceArea": 283140,
+      "contentBoundingBoxOccupancy": 1,
+      "visible": [
+        {
+          "tag": "ASIDE",
+          "top": 0,
+          "bottom": 844,
+          "width": 390,
+          "height": 844,
+          "fullyVisible": false,
+          "visibleArea": 283140
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 111,
+        "scrolls": 70
+      }
+    },
+    {
+      "file": "followup-390-dark-dna.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "workspaceArea": 283140,
+      "contentBoundingBoxOccupancy": 0.7503002048456594,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 272,
+          "bottom": 837,
+          "width": 376,
+          "height": 565,
+          "fullyVisible": true,
+          "visibleArea": 212440
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 114,
+        "scrolls": 74
+      }
+    },
+    {
+      "file": "followup-390-dark-dna-fit.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "workspaceArea": 283140,
+      "contentBoundingBoxOccupancy": 0.7503002048456594,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 272,
+          "bottom": 837,
+          "width": 376,
+          "height": 565,
+          "fullyVisible": true,
+          "visibleArea": 212440
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 115,
+        "scrolls": 75
+      }
+    },
+    {
+      "file": "followup-390-dark-focus-日.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "workspaceArea": 283140,
+      "contentBoundingBoxOccupancy": 0.46476031071201523,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 192,
+          "bottom": 376.4375,
+          "width": 333,
+          "height": 184.4375,
+          "fullyVisible": true,
+          "visibleArea": 61417.6875
+        },
+        {
+          "tag": "DIV",
+          "top": 498.46875,
+          "bottom": 698.296875,
+          "width": 333,
+          "height": 199.828125,
+          "fullyVisible": true,
+          "visibleArea": 66542.765625
+        },
+        {
+          "tag": "DIV",
+          "top": 833.09375,
+          "bottom": 1153.96875,
+          "width": 333,
+          "height": 320.875,
+          "fullyVisible": false,
+          "visibleArea": 3631.78125
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 115,
+        "scrolls": 75
+      }
+    },
+    {
+      "file": "followup-390-dark-focus-国.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "workspaceArea": 283140,
+      "contentBoundingBoxOccupancy": 0.4520437658931977,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 192,
+          "bottom": 376.4375,
+          "width": 333,
+          "height": 184.4375,
+          "fullyVisible": true,
+          "visibleArea": 61417.6875
+        },
+        {
+          "tag": "DIV",
+          "top": 509.28125,
+          "bottom": 709.109375,
+          "width": 333,
+          "height": 199.828125,
+          "fullyVisible": true,
+          "visibleArea": 66542.765625
+        },
+        {
+          "tag": "DIV",
+          "top": 843.90625,
+          "bottom": 1160.96875,
+          "width": 333,
+          "height": 317.0625,
+          "fullyVisible": false,
+          "visibleArea": 31.21875
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 115,
+        "scrolls": 75
+      }
+    },
+    {
+      "file": "followup-390-dark-focus-会.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "workspaceArea": 283140,
+      "contentBoundingBoxOccupancy": 0.497323486172918,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 192,
+          "bottom": 415.03125,
+          "width": 333,
+          "height": 223.03125,
+          "fullyVisible": true,
+          "visibleArea": 74269.40625
+        },
+        {
+          "tag": "DIV",
+          "top": 547.875,
+          "bottom": 747.703125,
+          "width": 333,
+          "height": 199.828125,
+          "fullyVisible": true,
+          "visibleArea": 66542.765625
+        },
+        {
+          "tag": "DIV",
+          "top": 882.5,
+          "bottom": 1199.5625,
+          "width": 333,
+          "height": 317.0625,
+          "fullyVisible": false,
+          "visibleArea": 0
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 115,
+        "scrolls": 75
+      }
+    },
+    {
+      "file": "followup-390-dark-focus-生.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "workspaceArea": 283140,
+      "contentBoundingBoxOccupancy": 0.526487007310871,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 192,
+          "bottom": 439.828125,
+          "width": 333,
+          "height": 247.828125,
+          "fullyVisible": true,
+          "visibleArea": 82526.765625
+        },
+        {
+          "tag": "DIV",
+          "top": 561.859375,
+          "bottom": 761.6875,
+          "width": 333,
+          "height": 199.828125,
+          "fullyVisible": true,
+          "visibleArea": 66542.765625
+        },
+        {
+          "tag": "DIV",
+          "top": 896.484375,
+          "bottom": 1239.046875,
+          "width": 333,
+          "height": 342.5625,
+          "fullyVisible": false,
+          "visibleArea": 0
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 115,
+        "scrolls": 75
+      }
+    },
+    {
+      "file": "followup-390-dark-focus-語.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "workspaceArea": 283140,
+      "contentBoundingBoxOccupancy": 0.497323486172918,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 192,
+          "bottom": 415.03125,
+          "width": 333,
+          "height": 223.03125,
+          "fullyVisible": true,
+          "visibleArea": 74269.40625
+        },
+        {
+          "tag": "DIV",
+          "top": 547.875,
+          "bottom": 747.703125,
+          "width": 333,
+          "height": 199.828125,
+          "fullyVisible": true,
+          "visibleArea": 66542.765625
+        },
+        {
+          "tag": "DIV",
+          "top": 882.5,
+          "bottom": 1245.046875,
+          "width": 333,
+          "height": 362.546875,
+          "fullyVisible": false,
+          "visibleArea": 0
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 115,
+        "scrolls": 75
+      }
+    },
+    {
+      "file": "followup-390-dark-focus-授.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "workspaceArea": 283140,
+      "contentBoundingBoxOccupancy": 0.497323486172918,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 192,
+          "bottom": 415.03125,
+          "width": 333,
+          "height": 223.03125,
+          "fullyVisible": true,
+          "visibleArea": 74269.40625
+        },
+        {
+          "tag": "DIV",
+          "top": 547.875,
+          "bottom": 747.703125,
+          "width": 333,
+          "height": 199.828125,
+          "fullyVisible": true,
+          "visibleArea": 66542.765625
+        },
+        {
+          "tag": "DIV",
+          "top": 882.5,
+          "bottom": 1183.796875,
+          "width": 333,
+          "height": 301.296875,
+          "fullyVisible": false,
+          "visibleArea": 0
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 115,
+        "scrolls": 75
+      }
+    },
+    {
+      "file": "followup-390-dark-focus-静.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "workspaceArea": 283140,
+      "contentBoundingBoxOccupancy": 0.497323486172918,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 192,
+          "bottom": 415.03125,
+          "width": 333,
+          "height": 223.03125,
+          "fullyVisible": true,
+          "visibleArea": 74269.40625
+        },
+        {
+          "tag": "DIV",
+          "top": 547.875,
+          "bottom": 747.703125,
+          "width": 333,
+          "height": 199.828125,
+          "fullyVisible": true,
+          "visibleArea": 66542.765625
+        },
+        {
+          "tag": "DIV",
+          "top": 882.5,
+          "bottom": 1223.359375,
+          "width": 333,
+          "height": 340.859375,
+          "fullyVisible": false,
+          "visibleArea": 0
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 115,
+        "scrolls": 75
+      }
+    },
+    {
+      "file": "followup-390-dark-focus-舞.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "workspaceArea": 283140,
+      "contentBoundingBoxOccupancy": 0.497323486172918,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 192,
+          "bottom": 415.03125,
+          "width": 333,
+          "height": 223.03125,
+          "fullyVisible": true,
+          "visibleArea": 74269.40625
+        },
+        {
+          "tag": "DIV",
+          "top": 547.875,
+          "bottom": 747.703125,
+          "width": 333,
+          "height": 199.828125,
+          "fullyVisible": true,
+          "visibleArea": 66542.765625
+        },
+        {
+          "tag": "DIV",
+          "top": 882.5,
+          "bottom": 1264.625,
+          "width": 333,
+          "height": 382.125,
+          "fullyVisible": false,
+          "visibleArea": 0
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 115,
+        "scrolls": 75
+      }
+    },
+    {
+      "file": "followup-390-dark-focus-臓.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "workspaceArea": 283140,
+      "contentBoundingBoxOccupancy": 0.4520437658931977,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 192,
+          "bottom": 376.4375,
+          "width": 333,
+          "height": 184.4375,
+          "fullyVisible": true,
+          "visibleArea": 61417.6875
+        },
+        {
+          "tag": "DIV",
+          "top": 509.28125,
+          "bottom": 709.109375,
+          "width": 333,
+          "height": 199.828125,
+          "fullyVisible": true,
+          "visibleArea": 66542.765625
+        },
+        {
+          "tag": "DIV",
+          "top": 843.90625,
+          "bottom": 1031.203125,
+          "width": 333,
+          "height": 187.296875,
+          "fullyVisible": false,
+          "visibleArea": 31.21875
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 115,
+        "scrolls": 75
+      }
+    },
+    {
+      "file": "followup-390-dark-focus-律.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "workspaceArea": 283140,
+      "contentBoundingBoxOccupancy": 0.4520437658931977,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 192,
+          "bottom": 367.03125,
+          "width": 333,
+          "height": 175.03125,
+          "fullyVisible": true,
+          "visibleArea": 58285.40625
+        },
+        {
+          "tag": "DIV",
+          "top": 499.875,
+          "bottom": 699.703125,
+          "width": 333,
+          "height": 199.828125,
+          "fullyVisible": true,
+          "visibleArea": 66542.765625
+        },
+        {
+          "tag": "DIV",
+          "top": 834.5,
+          "bottom": 1108.1875,
+          "width": 333,
+          "height": 273.6875,
+          "fullyVisible": false,
+          "visibleArea": 3163.5
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 115,
+        "scrolls": 75
+      }
+    },
+    {
+      "file": "followup-390-dark-focus-殿.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "workspaceArea": 283140,
+      "contentBoundingBoxOccupancy": 0.48491934202161474,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 192,
+          "bottom": 376.4375,
+          "width": 333,
+          "height": 184.4375,
+          "fullyVisible": true,
+          "visibleArea": 61417.6875
+        },
+        {
+          "tag": "DIV",
+          "top": 509.28125,
+          "bottom": 737.15625,
+          "width": 333,
+          "height": 227.875,
+          "fullyVisible": true,
+          "visibleArea": 75882.375
+        },
+        {
+          "tag": "DIV",
+          "top": 871.953125,
+          "bottom": 1100.921875,
+          "width": 333,
+          "height": 228.96875,
+          "fullyVisible": false,
+          "visibleArea": 0
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 115,
+        "scrolls": 75
+      }
+    },
+    {
+      "file": "followup-390-dark-focus-率.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "workspaceArea": 283140,
+      "contentBoundingBoxOccupancy": 0.5303093213604577,
+      "visible": [
+        {
+          "tag": "DIV",
+          "top": 192,
+          "bottom": 415.03125,
+          "width": 333,
+          "height": 223.03125,
+          "fullyVisible": true,
+          "visibleArea": 74269.40625
+        },
+        {
+          "tag": "DIV",
+          "top": 547.875,
+          "bottom": 775.75,
+          "width": 333,
+          "height": 227.875,
+          "fullyVisible": true,
+          "visibleArea": 75882.375
+        },
+        {
+          "tag": "DIV",
+          "top": 910.546875,
+          "bottom": 1251.40625,
+          "width": 333,
+          "height": 340.859375,
+          "fullyVisible": false,
+          "visibleArea": 0
+        }
+      ],
+      "bodyOverflow": false,
+      "actions": {
+        "clicks": 115,
+        "scrolls": 75
+      }
+    }
+  ],
+  "metricDefinition": "Bounding-box occupancy of non-overlapping learning regions, clipped to workspace. It is a layout proxy, not learning effectiveness. Click/scroll events are actual synthetic-context events; setup and previous steps are cumulative.",
+  "visualReview": "PENDING separate image inspection",
+  "summary": {
+    "pass": 12,
+    "fail": 0
+  }
+}

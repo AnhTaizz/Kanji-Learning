@@ -1,0 +1,1396 @@
+{
+  "version": 1,
+  "reviewedOn": "2026-12-03",
+  "status": "COMPLETE_RESEARCH_PROPOSAL_NOT_INSTALLED",
+  "independentHumanReview": false,
+  "scope": "58 exact canonical component labels; 12 encoded Unicode radical variants handled separately by root",
+  "inputFiles": [
+    {
+      "path": "components-dictionary-review.json",
+      "sha256": "61501bd08a607a524c92d694764d2eddabf2f2f6791ab92472b0c760389afe1f"
+    },
+    {
+      "path": "quality-components-review.json",
+      "sha256": "6136fbd7a28831995b030d117af0fcbd8c7a6b0da4ecd61999365188569110a5"
+    }
+  ],
+  "method": "Direct per-record source/fact and Vietnamese paraphrase review, opening exact Japanese dictionary entries for prior candidates and gaps, searching remaining literals. Unicode only establishes kana/stroke identity; KanjiVG only establishes source labels. No graph or runtime edits. Explicit no-evidence gaps remain; dictionary character meanings do not imply occurrence semantics.",
+  "records": [
+    {
+      "target": "component-3064",
+      "character": "つ",
+      "status": "explicit-gap",
+      "candidateVi": null,
+      "meaningRole": null,
+      "factsVi": "Unicode17 xác nhận đúng ký tự là Hiragana: HIRAGANA LETTER TU.",
+      "gapVi": "Đây là Hiragana; không có nghĩa Kanji độc lập để biên soạn. Không đếm tên hình hoặc âm kana thành nghĩa từ vựng Kanji.",
+      "evidence": [
+        {
+          "url": "https://www.unicode.org/Public/17.0.0/ucd/NamesList.txt",
+          "title": "The Unicode Standard17.0.0 NamesList",
+          "locator": "3064 HIRAGANA LETTER TU",
+          "accessDate": "2026-12-03",
+          "version": "17.0.0 final; generation2025-07-30; SHA2560dcedcb47ab03d71bdd6864dd6224508c5722c9556786b1c65c8d7296cad3af4",
+          "rights": "Bibliographic reference, identity/terminology facts and short Vietnamese project paraphrases only; no dictionary text/images redistributed",
+          "checkedFactVi": "Unicode17 xác nhận đúng ký tự là Hiragana: HIRAGANA LETTER TU."
+        }
+      ],
+      "scopeVi": "Nghĩa này chỉ mô tả literal của mục từ điển Nhật được dẫn. Không xác nhận vai trò ngữ nghĩa/ghi âm, lịch sử cấu tạo hay tương đương glyph cho occurrence trong KanjiVG. Không chuyển cách đọc, số nét, Unicode, part/partial/variant hoặc cạnh graph.",
+      "reviewStatus": "separate-llm-source-review-human-review-pending",
+      "independentHumanReview": false
+    },
+    {
+      "target": "component-30DE",
+      "character": "マ",
+      "status": "explicit-gap",
+      "candidateVi": null,
+      "meaningRole": null,
+      "factsVi": "Unicode17 xác nhận đúng ký tự là Katakana: KATAKANA LETTER MA.",
+      "gapVi": "Đây là Katakana; không có nghĩa Kanji độc lập để biên soạn. Không đếm tên hình hoặc âm kana thành nghĩa từ vựng Kanji.",
+      "evidence": [
+        {
+          "url": "https://www.unicode.org/Public/17.0.0/ucd/NamesList.txt",
+          "title": "The Unicode Standard17.0.0 NamesList",
+          "locator": "30DE KATAKANA LETTER MA",
+          "accessDate": "2026-12-03",
+          "version": "17.0.0 final; generation2025-07-30; SHA2560dcedcb47ab03d71bdd6864dd6224508c5722c9556786b1c65c8d7296cad3af4",
+          "rights": "Bibliographic reference, identity/terminology facts and short Vietnamese project paraphrases only; no dictionary text/images redistributed",
+          "checkedFactVi": "Unicode17 xác nhận đúng ký tự là Katakana: KATAKANA LETTER MA."
+        }
+      ],
+      "scopeVi": "Nghĩa này chỉ mô tả literal của mục từ điển Nhật được dẫn. Không xác nhận vai trò ngữ nghĩa/ghi âm, lịch sử cấu tạo hay tương đương glyph cho occurrence trong KanjiVG. Không chuyển cách đọc, số nét, Unicode, part/partial/variant hoặc cạnh graph.",
+      "reviewStatus": "separate-llm-source-review-human-review-pending",
+      "independentHumanReview": false
+    },
+    {
+      "target": "component-353E",
+      "character": "㔾",
+      "status": "dictionary-backed-candidate",
+      "candidateVi": "Thẻ làm tin; phù tiết (nghĩa chữ độc lập)",
+      "meaningRole": "dictionary-character-meaning",
+      "factsVi": "Mục đúng U+353E dẫn nghĩa bằng 卩; mục 卩 ghi thẻ làm tin/warifu.",
+      "gapVi": "Không suy nghĩa quỳ hoặc vai trò ngữ nghĩa cho mọi occurrence của 㔾. Chỉ đối chiếu nghĩa chữ độc lập theo dẫn chiếu từ điển.",
+      "evidence": [
+        {
+          "url": "https://kanji.jitenon.jp/kanjiy/18848",
+          "title": "漢字「㔾」の読み・意味 — 漢字辞典オンライン",
+          "locator": "基本情報 > 意味; Unicode U+353E",
+          "accessDate": "2026-12-03",
+          "version": "Undated online entry; consulted 2026-12-03",
+          "rights": "Bibliographic reference, identity/terminology facts and short Vietnamese project paraphrases only; no dictionary text/images redistributed",
+          "checkedFactVi": "Mục đúng U+353E dẫn nghĩa bằng 卩; mục 卩 ghi thẻ làm tin/warifu."
+        },
+        {
+          "url": "https://kanji.jitenon.jp/kanjim/6020",
+          "title": "漢字「卩」の読み・意味 — 漢字辞典オンライン",
+          "locator": "基本情報 > 意味; UnicodeU+5369",
+          "accessDate": "2026-12-03",
+          "version": "Undated online entry; consulted 2026-12-03",
+          "rights": "Bibliographic reference, identity/terminology facts and short Vietnamese project paraphrases only; no dictionary text/images redistributed",
+          "checkedFactVi": "Mục 卩 ghi warifu/tegata, thẻ dùng làm tin."
+        }
+      ],
+      "scopeVi": "Nghĩa này chỉ mô tả literal của mục từ điển Nhật được dẫn. Không xác nhận vai trò ngữ nghĩa/ghi âm, lịch sử cấu tạo hay tương đương glyph cho occurrence trong KanjiVG. Không chuyển cách đọc, số nét, Unicode, part/partial/variant hoặc cạnh graph.",
+      "reviewStatus": "separate-llm-source-review-human-review-pending",
+      "independentHumanReview": false
+    },
+    {
+      "target": "component-31C1",
+      "character": "㇁",
+      "status": "explicit-gap",
+      "candidateVi": null,
+      "meaningRole": null,
+      "factsVi": "Unicode17 xác nhận đúng ký tự là nét CJK: CJK STROKE WG.",
+      "gapVi": "Đây là nét CJK; không có nghĩa Kanji độc lập để biên soạn. Không đếm tên hình hoặc âm kana thành nghĩa từ vựng Kanji.",
+      "evidence": [
+        {
+          "url": "https://www.unicode.org/Public/17.0.0/ucd/NamesList.txt",
+          "title": "The Unicode Standard17.0.0 NamesList",
+          "locator": "31C1 CJK STROKE WG",
+          "accessDate": "2026-12-03",
+          "version": "17.0.0 final; generation2025-07-30; SHA2560dcedcb47ab03d71bdd6864dd6224508c5722c9556786b1c65c8d7296cad3af4",
+          "rights": "Bibliographic reference, identity/terminology facts and short Vietnamese project paraphrases only; no dictionary text/images redistributed",
+          "checkedFactVi": "Unicode17 xác nhận đúng ký tự là nét CJK: CJK STROKE WG."
+        }
+      ],
+      "scopeVi": "Nghĩa này chỉ mô tả literal của mục từ điển Nhật được dẫn. Không xác nhận vai trò ngữ nghĩa/ghi âm, lịch sử cấu tạo hay tương đương glyph cho occurrence trong KanjiVG. Không chuyển cách đọc, số nét, Unicode, part/partial/variant hoặc cạnh graph.",
+      "reviewStatus": "separate-llm-source-review-human-review-pending",
+      "independentHumanReview": false
+    },
+    {
+      "target": "component-4E1A",
+      "character": "业",
+      "status": "dictionary-backed-candidate",
+      "candidateVi": "Công việc; nghề nghiệp (chữ độc lập)",
+      "meaningRole": "dictionary-character-meaning",
+      "factsVi": "業の異体として仕事・なりわいの義が記載される。ただし北の異体とされる場合もある。",
+      "gapVi": "Đây là nghĩa chữ độc lập; nguồn còn ghi trường hợp biến thể của 北. Không tự áp nghĩa công việc cho mọi hình 业 trong occurrence KanjiVG.",
+      "evidence": [
+        {
+          "url": "https://kanji.jitenon.jp/kanjiy/13005",
+          "title": "漢字「业」の部首・画数・読み方・意味など — 漢字辞典オンライン",
+          "locator": "基本情報 > 意味; Unicode U+4E1A",
+          "accessDate": "2026-12-03",
+          "version": "Online undated entry, consulted 2026-12-03",
+          "rights": "All rights reserved; bibliographic reference and short terminology facts/paraphrase only, no bulk source text redistributed",
+          "checkedFactVi": "業の異体として仕事・なりわいの義が記載される。ただし北の異体とされる場合もある。"
+        }
+      ],
+      "scopeVi": "Nghĩa này chỉ mô tả literal của mục từ điển Nhật được dẫn. Không xác nhận vai trò ngữ nghĩa/ghi âm, lịch sử cấu tạo hay tương đương glyph cho occurrence trong KanjiVG. Không chuyển cách đọc, số nét, Unicode, part/partial/variant hoặc cạnh graph.",
+      "reviewStatus": "separate-llm-source-review-human-review-pending",
+      "independentHumanReview": false
+    },
+    {
+      "target": "component-2008A",
+      "character": "𠂊",
+      "status": "explicit-gap",
+      "candidateVi": null,
+      "meaningRole": null,
+      "factsVi": "Nguồn ghi không có cách đọc, là phần hình phía trên của 免 và 急.",
+      "gapVi": "Chỉ được xác nhận là hình cấu tạo, chưa có nghĩa từ vựng độc lập.",
+      "evidence": [
+        {
+          "url": "https://kanji.jitenon.jp/kanjiy/29842",
+          "locator": "基本情報 > 意味; Unicode identity",
+          "accessDate": "2026-12-03",
+          "version": "Undated online entry, consulted 2026-12-03",
+          "rights": "Bibliographic reference and project paraphrase of facts only; no dictionary text or images redistributed",
+          "title": "漢字「𠂊」の部首・画数・読み方・意味など — 漢字辞典オンライン",
+          "checkedFactVi": "Nguồn ghi không có cách đọc, là phần hình phía trên của 免 và 急."
+        }
+      ],
+      "scopeVi": "Nghĩa này chỉ mô tả literal của mục từ điển Nhật được dẫn. Không xác nhận vai trò ngữ nghĩa/ghi âm, lịch sử cấu tạo hay tương đương glyph cho occurrence trong KanjiVG. Không chuyển cách đọc, số nét, Unicode, part/partial/variant hoặc cạnh graph.",
+      "reviewStatus": "separate-llm-source-review-human-review-pending",
+      "independentHumanReview": false
+    },
+    {
+      "target": "component-20089",
+      "character": "𠂉",
+      "status": "explicit-gap",
+      "candidateVi": null,
+      "meaningRole": null,
+      "factsVi": "Nguồn ghi không có cách đọc; thành phần cấu tạo Kanji.",
+      "gapVi": "Không có nghĩa từ vựng độc lập trong mục đã tra.",
+      "evidence": [
+        {
+          "url": "https://kanji.jitenon.jp/kanjiy/27749",
+          "locator": "基本情報 > 意味; Unicode identity",
+          "accessDate": "2026-12-03",
+          "version": "Undated online entry, consulted 2026-12-03",
+          "rights": "Bibliographic reference and project paraphrase of facts only; no dictionary text or images redistributed",
+          "title": "漢字「𠂉」の部首・画数・読み方・意味など — 漢字辞典オンライン",
+          "checkedFactVi": "Nguồn ghi không có cách đọc; thành phần cấu tạo Kanji."
+        }
+      ],
+      "scopeVi": "Nghĩa này chỉ mô tả literal của mục từ điển Nhật được dẫn. Không xác nhận vai trò ngữ nghĩa/ghi âm, lịch sử cấu tạo hay tương đương glyph cho occurrence trong KanjiVG. Không chuyển cách đọc, số nét, Unicode, part/partial/variant hoặc cạnh graph.",
+      "reviewStatus": "separate-llm-source-review-human-review-pending",
+      "independentHumanReview": false
+    },
+    {
+      "target": "component-2099D",
+      "character": "𠦝",
+      "status": "explicit-gap",
+      "candidateVi": null,
+      "meaningRole": null,
+      "factsVi": "Nguồn ghi không có cách đọc; thành phần cấu tạo Kanji.",
+      "gapVi": "Không có nghĩa từ vựng độc lập trong mục đã tra.",
+      "evidence": [
+        {
+          "url": "https://kanji.jitenon.jp/kanjiy/27765",
+          "locator": "基本情報 > 意味; Unicode identity",
+          "accessDate": "2026-12-03",
+          "version": "Undated online entry, consulted 2026-12-03",
+          "rights": "Bibliographic reference and project paraphrase of facts only; no dictionary text or images redistributed",
+          "title": "漢字「𠦝」の部首・画数・読み方・意味など — 漢字辞典オンライン",
+          "checkedFactVi": "Nguồn ghi không có cách đọc; thành phần cấu tạo Kanji."
+        }
+      ],
+      "scopeVi": "Nghĩa này chỉ mô tả literal của mục từ điển Nhật được dẫn. Không xác nhận vai trò ngữ nghĩa/ghi âm, lịch sử cấu tạo hay tương đương glyph cho occurrence trong KanjiVG. Không chuyển cách đọc, số nét, Unicode, part/partial/variant hoặc cạnh graph.",
+      "reviewStatus": "separate-llm-source-review-human-review-pending",
+      "independentHumanReview": false
+    },
+    {
+      "target": "component-7535",
+      "character": "电",
+      "status": "dictionary-backed-candidate",
+      "candidateVi": "Tia chớp; điện (nghĩa chữ độc lập)",
+      "meaningRole": "dictionary-character-meaning",
+      "factsVi": "Mục U+7535 ghi tia chớp, điện, cực nhanh như chớp; dị thể của 電.",
+      "gapVi": "Không mặc định mọi hình 电 trong 竜, 亀 hoặc 奄 đều mang nghĩa điện.",
+      "evidence": [
+        {
+          "url": "https://kanji.jitenon.jp/kanjiy/25802",
+          "locator": "基本情報 > 意味; Unicode identity",
+          "accessDate": "2026-12-03",
+          "version": "Undated online entry, consulted 2026-12-03",
+          "rights": "Bibliographic reference and project paraphrase of facts only; no dictionary text or images redistributed",
+          "title": "漢字「电」の部首・画数・読み方・意味など — 漢字辞典オンライン",
+          "checkedFactVi": "Mục U+7535 ghi tia chớp, điện, cực nhanh như chớp; dị thể của 電."
+        }
+      ],
+      "scopeVi": "Nghĩa này chỉ mô tả literal của mục từ điển Nhật được dẫn. Không xác nhận vai trò ngữ nghĩa/ghi âm, lịch sử cấu tạo hay tương đương glyph cho occurrence trong KanjiVG. Không chuyển cách đọc, số nét, Unicode, part/partial/variant hoặc cạnh graph.",
+      "reviewStatus": "separate-llm-source-review-human-review-pending",
+      "independentHumanReview": false
+    },
+    {
+      "target": "component-342D",
+      "character": "㐭",
+      "status": "dictionary-backed-candidate",
+      "candidateVi": "Kho chứa thóc, gạo",
+      "meaningRole": "dictionary-character-meaning",
+      "factsVi": "稟のなりたちの説明で、構成要素㐭にこめぐらの説明が付される。",
+      "gapVi": null,
+      "evidence": [
+        {
+          "url": "https://kanji.jitenon.jp/kanjiy/18675",
+          "title": "漢字「㐭」の読み・意味 — 漢字辞典オンライン",
+          "locator": "基本情報 > 意味; U+342D",
+          "accessDate": "2026-12-03",
+          "version": "Undated online entry; consulted 2026-12-03",
+          "rights": "Bibliographic reference, identity/terminology facts and short Vietnamese project paraphrases only; no dictionary text/images redistributed",
+          "checkedFactVi": "Mục đúng U+342D ghi kho thóc/gạo; thu gom, tích trữ."
+        }
+      ],
+      "scopeVi": "Nghĩa này chỉ mô tả literal của mục từ điển Nhật được dẫn. Không xác nhận vai trò ngữ nghĩa/ghi âm, lịch sử cấu tạo hay tương đương glyph cho occurrence trong KanjiVG. Không chuyển cách đọc, số nét, Unicode, part/partial/variant hoặc cạnh graph.",
+      "reviewStatus": "separate-llm-source-review-human-review-pending",
+      "independentHumanReview": false
+    },
+    {
+      "target": "component-9FB0",
+      "character": "龰",
+      "status": "explicit-gap",
+      "candidateVi": null,
+      "meaningRole": null,
+      "factsVi": "Nguồn ghi không có cách đọc; thành phần cấu tạo Kanji.",
+      "gapVi": "Không suy nghĩa dừng hoặc đi từ chữ có hình gần giống.",
+      "evidence": [
+        {
+          "url": "https://kanji.jitenon.jp/kanjiy/26214",
+          "locator": "基本情報 > 意味; Unicode identity",
+          "accessDate": "2026-12-03",
+          "version": "Undated online entry, consulted 2026-12-03",
+          "rights": "Bibliographic reference and project paraphrase of facts only; no dictionary text or images redistributed",
+          "title": "漢字「龰」の部首・画数・読み方・意味など — 漢字辞典オンライン",
+          "checkedFactVi": "Nguồn ghi không có cách đọc; thành phần cấu tạo Kanji."
+        }
+      ],
+      "scopeVi": "Nghĩa này chỉ mô tả literal của mục từ điển Nhật được dẫn. Không xác nhận vai trò ngữ nghĩa/ghi âm, lịch sử cấu tạo hay tương đương glyph cho occurrence trong KanjiVG. Không chuyển cách đọc, số nét, Unicode, part/partial/variant hoặc cạnh graph.",
+      "reviewStatus": "separate-llm-source-review-human-review-pending",
+      "independentHumanReview": false
+    },
+    {
+      "target": "component-590B",
+      "character": "夋",
+      "status": "dictionary-backed-candidate",
+      "candidateVi": "Đi chậm rãi; kiêu ngạo (nghĩa chữ độc lập)",
+      "meaningRole": "dictionary-character-meaning",
+      "factsVi": "Mục chữ độc lập ghi dáng đi chậm; nghĩa khác là kiêu ngạo.",
+      "gapVi": null,
+      "evidence": [
+        {
+          "url": "https://kanji.jitenon.jp/kanjiy/13898",
+          "locator": "基本情報 > 意味; Unicode identity",
+          "accessDate": "2026-12-03",
+          "version": "Undated online entry, consulted 2026-12-03",
+          "rights": "Bibliographic reference and project paraphrase of facts only; no dictionary text or images redistributed",
+          "title": "漢字「夋」の部首・画数・読み方・意味など — 漢字辞典オンライン",
+          "checkedFactVi": "Mục chữ độc lập ghi dáng đi chậm; nghĩa khác là kiêu ngạo."
+        }
+      ],
+      "scopeVi": "Nghĩa này chỉ mô tả literal của mục từ điển Nhật được dẫn. Không xác nhận vai trò ngữ nghĩa/ghi âm, lịch sử cấu tạo hay tương đương glyph cho occurrence trong KanjiVG. Không chuyển cách đọc, số nét, Unicode, part/partial/variant hoặc cạnh graph.",
+      "reviewStatus": "separate-llm-source-review-human-review-pending",
+      "independentHumanReview": false
+    },
+    {
+      "target": "component-215D7",
+      "character": "𡗗",
+      "status": "explicit-gap",
+      "candidateVi": null,
+      "meaningRole": null,
+      "factsVi": "Nguồn ghi là yếu tố cấu tạo tự dạng; không ghi âm/huấn.",
+      "gapVi": "Chỉ có nhãn hình cấu tạo, không có nghĩa từ vựng độc lập.",
+      "evidence": [
+        {
+          "url": "https://kanjitisiki.com/jis4/0664.html",
+          "locator": "基本情報 > 意味; Unicode identity",
+          "accessDate": "2026-12-03",
+          "version": "Undated online entry, consulted 2026-12-03",
+          "rights": "Bibliographic reference and project paraphrase of facts only; no dictionary text or images redistributed",
+          "title": "漢字「𡗗」の部首・画数・読み方・意味など — 日本語漢字辞典",
+          "checkedFactVi": "Nguồn ghi là yếu tố cấu tạo tự dạng; không ghi âm/huấn."
+        }
+      ],
+      "scopeVi": "Nghĩa này chỉ mô tả literal của mục từ điển Nhật được dẫn. Không xác nhận vai trò ngữ nghĩa/ghi âm, lịch sử cấu tạo hay tương đương glyph cho occurrence trong KanjiVG. Không chuyển cách đọc, số nét, Unicode, part/partial/variant hoặc cạnh graph.",
+      "reviewStatus": "separate-llm-source-review-human-review-pending",
+      "independentHumanReview": false
+    },
+    {
+      "target": "component-22189",
+      "character": "𢆉",
+      "status": "explicit-gap",
+      "candidateVi": null,
+      "meaningRole": null,
+      "factsVi": "Mục U+22189 trong từ điển Nhật do tác giả biên soạn ghi nghĩa chưa rõ.",
+      "gapVi": "Giữ thiếu nghĩa: nguồn ghi 未詳. Tên liên tưởng yen của trang học Kanji khác không chứng minh nghĩa từ vựng Nhật; không nhập làm nghĩa.",
+      "evidence": [
+        {
+          "url": "https://ksbookshelf.com/DW/Kanjirin/KanjirinHB13.html",
+          "title": "漢字林(非部首部別) 丶部 — K’sBookshelf",
+          "locator": "U+22189; last update2022-05-04",
+          "accessDate": "2026-12-03",
+          "version": "entry updated2022-05-04; consulted2026-12-03",
+          "rights": "Bibliographic reference, identity/terminology facts and short Vietnamese project paraphrases only; no dictionary text/images redistributed",
+          "checkedFactVi": "Mục U+22189 trong từ điển Nhật do tác giả biên soạn ghi nghĩa chưa rõ."
+        }
+      ],
+      "scopeVi": "Nghĩa này chỉ mô tả literal của mục từ điển Nhật được dẫn. Không xác nhận vai trò ngữ nghĩa/ghi âm, lịch sử cấu tạo hay tương đương glyph cho occurrence trong KanjiVG. Không chuyển cách đọc, số nét, Unicode, part/partial/variant hoặc cạnh graph.",
+      "reviewStatus": "separate-llm-source-review-human-review-pending",
+      "independentHumanReview": false
+    },
+    {
+      "target": "component-3452",
+      "character": "㑒",
+      "status": "dictionary-backed-candidate",
+      "candidateVi": "Tất cả; cùng nhau (nghĩa chữ độc lập)",
+      "meaningRole": "dictionary-character-meaning",
+      "factsVi": "Mục đúng U+3452 ghi tất cả, cùng nhau, toàn bộ; ghi 僉 là dị thể.",
+      "gapVi": null,
+      "evidence": [
+        {
+          "url": "https://kanjitisiki.com/kanji1/0844.html",
+          "title": "「㑒」の漢字‐読み・意味・部首・画数・成り立ち — 漢字辞典",
+          "locator": "意味; 成り立ち; Unicode3452",
+          "accessDate": "2026-12-03",
+          "version": "Undated online entry; consulted 2026-12-03",
+          "rights": "Bibliographic reference, identity/terminology facts and short Vietnamese project paraphrases only; no dictionary text/images redistributed",
+          "checkedFactVi": "Mục đúng U+3452 ghi tất cả, cùng nhau, toàn bộ; ghi 僉 là dị thể."
+        }
+      ],
+      "scopeVi": "Nghĩa này chỉ mô tả literal của mục từ điển Nhật được dẫn. Không xác nhận vai trò ngữ nghĩa/ghi âm, lịch sử cấu tạo hay tương đương glyph cho occurrence trong KanjiVG. Không chuyển cách đọc, số nét, Unicode, part/partial/variant hoặc cạnh graph.",
+      "reviewStatus": "separate-llm-source-review-human-review-pending",
+      "independentHumanReview": false,
+      "sourceAccessNote": "Primary dictionary search result displayed the full definition and code; subsequent open returned an internal retrieval error. Do not claim the failed open itself verified anything."
+    },
+    {
+      "target": "component-3404",
+      "character": "㐄",
+      "status": "explicit-gap",
+      "candidateVi": null,
+      "meaningRole": null,
+      "factsVi": "Mục nguồn ghi dạng viết nhầm của một chữ khác; hình dẫn chiếu là ảnh, không được bộ trích văn bản giải mã.",
+      "gapVi": "Chưa xác nhận được glyph đích của dẫn chiếu bằng chứng nguồn trực tiếp; không lấy nghĩa từ nguồn thứ cấp rồi coi đã xác minh.",
+      "evidence": [
+        {
+          "url": "https://kanji.jitenon.jp/kanjiy/24391",
+          "locator": "基本情報 > 意味; Unicode identity",
+          "accessDate": "2026-12-03",
+          "version": "Undated online entry, consulted 2026-12-03",
+          "rights": "Bibliographic reference and project paraphrase of facts only; no dictionary text or images redistributed",
+          "title": "漢字「㐄」の部首・画数・読み方・意味など — 漢字辞典オンライン",
+          "checkedFactVi": "Mục nguồn ghi dạng viết nhầm của một chữ khác; hình dẫn chiếu là ảnh, không được bộ trích văn bản giải mã."
+        }
+      ],
+      "scopeVi": "Nghĩa này chỉ mô tả literal của mục từ điển Nhật được dẫn. Không xác nhận vai trò ngữ nghĩa/ghi âm, lịch sử cấu tạo hay tương đương glyph cho occurrence trong KanjiVG. Không chuyển cách đọc, số nét, Unicode, part/partial/variant hoặc cạnh graph.",
+      "reviewStatus": "separate-llm-source-review-human-review-pending",
+      "independentHumanReview": false
+    },
+    {
+      "target": "component-9FB6",
+      "character": "龶",
+      "status": "explicit-gap",
+      "candidateVi": null,
+      "meaningRole": null,
+      "factsVi": "Mục đúng U+9FB6 chỉ ghi yếu tố cấu tạo Kanji, không có cách đọc.",
+      "gapVi": "Chỉ là nhãn hình cấu tạo trong nguồn Nhật; không lấy nghĩa xanh, lúa mạch hay độc từ chữ chứa nó.",
+      "evidence": [
+        {
+          "url": "https://kanji.jitenon.jp/kanjiy/26238",
+          "title": "漢字「龶」の読み・意味 — 漢字辞典オンライン",
+          "locator": "基本情報 > 意味; Unicode U+9FB6",
+          "accessDate": "2026-12-03",
+          "version": "Undated online entry; consulted 2026-12-03",
+          "rights": "Bibliographic reference, identity/terminology facts and short Vietnamese project paraphrases only; no dictionary text/images redistributed",
+          "checkedFactVi": "Mục đúng U+9FB6 chỉ ghi yếu tố cấu tạo Kanji, không có cách đọc."
+        }
+      ],
+      "scopeVi": "Nghĩa này chỉ mô tả literal của mục từ điển Nhật được dẫn. Không xác nhận vai trò ngữ nghĩa/ghi âm, lịch sử cấu tạo hay tương đương glyph cho occurrence trong KanjiVG. Không chuyển cách đọc, số nét, Unicode, part/partial/variant hoặc cạnh graph.",
+      "reviewStatus": "separate-llm-source-review-human-review-pending",
+      "independentHumanReview": false
+    },
+    {
+      "target": "component-2C037",
+      "character": "𬀷",
+      "status": "explicit-gap",
+      "candidateVi": null,
+      "meaningRole": null,
+      "factsVi": "KanjiVG gán literal 𬀷 cho nhóm phải trong 傷; nguồn hình giữ occurrence và stroke ID riêng.",
+      "gapVi": "Tra cứu nguồn Nhật chỉ tìm được mô tả cấu tạo/ghi âm trong chữ khác, chưa có mục nghĩa từ vựng độc lập đủ căn cứ. Không lấy nghĩa đau hoặc thương của 傷 áp sang nhóm.",
+      "evidence": [
+        {
+          "url": "https://github.com/KanjiVG/kanjivg/blob/9b39713b8901dbd8ac7fc69d27935168e3e44553/kanji/050b7.svg",
+          "title": "KanjiVG 傷 canonical SVG",
+          "locator": "050b7.svg#kvg:050b7-g2; pinned KanjiVG",
+          "accessDate": "2026-12-03",
+          "version": "9b39713b8901dbd8ac7fc69d27935168e3e44553",
+          "rights": "Bibliographic reference, identity/terminology facts and short Vietnamese project paraphrases only; no dictionary text/images redistributed",
+          "checkedFactVi": "KanjiVG gán literal 𬀷 cho nhóm phải trong 傷; nguồn hình giữ occurrence và stroke ID riêng."
+        }
+      ],
+      "scopeVi": "Nghĩa này chỉ mô tả literal của mục từ điển Nhật được dẫn. Không xác nhận vai trò ngữ nghĩa/ghi âm, lịch sử cấu tạo hay tương đương glyph cho occurrence trong KanjiVG. Không chuyển cách đọc, số nét, Unicode, part/partial/variant hoặc cạnh graph.",
+      "reviewStatus": "separate-llm-source-review-human-review-pending",
+      "independentHumanReview": false
+    },
+    {
+      "target": "component-83D0",
+      "character": "菐",
+      "status": "dictionary-backed-candidate",
+      "candidateVi": "Phiền phức; rắc rối (nghĩa chữ độc lập)",
+      "meaningRole": "dictionary-character-meaning",
+      "factsVi": "Mục chữ độc lập ghi phiền phức, rắc rối.",
+      "gapVi": null,
+      "evidence": [
+        {
+          "url": "https://kanji.jitenon.jp/kanjiy/17251",
+          "locator": "基本情報 > 意味; Unicode identity",
+          "accessDate": "2026-12-03",
+          "version": "Undated online entry, consulted 2026-12-03",
+          "rights": "Bibliographic reference and project paraphrase of facts only; no dictionary text or images redistributed",
+          "title": "漢字「菐」の部首・画数・読み方・意味など — 漢字辞典オンライン",
+          "checkedFactVi": "Mục chữ độc lập ghi phiền phức, rắc rối."
+        }
+      ],
+      "scopeVi": "Nghĩa này chỉ mô tả literal của mục từ điển Nhật được dẫn. Không xác nhận vai trò ngữ nghĩa/ghi âm, lịch sử cấu tạo hay tương đương glyph cho occurrence trong KanjiVG. Không chuyển cách đọc, số nét, Unicode, part/partial/variant hoặc cạnh graph.",
+      "reviewStatus": "separate-llm-source-review-human-review-pending",
+      "independentHumanReview": false
+    },
+    {
+      "target": "component-5DDC",
+      "character": "巜",
+      "status": "dictionary-backed-candidate",
+      "candidateVi": "Mương dẫn nước giữa ruộng",
+      "meaningRole": "dictionary-character-meaning",
+      "factsVi": "田畑の間の用水路を指す義と、ぬれる義が区別される。",
+      "gapVi": null,
+      "evidence": [
+        {
+          "url": "https://kanji.jitenon.jp/kanjiy/14599",
+          "title": "漢字「巜」の部首・画数・読み方・意味など — 漢字辞典オンライン",
+          "locator": "基本情報 > 意味; Unicode U+5DDC",
+          "accessDate": "2026-12-03",
+          "version": "Online undated entry, consulted 2026-12-03",
+          "rights": "All rights reserved; bibliographic reference and short terminology facts/paraphrase only, no bulk source text redistributed",
+          "checkedFactVi": "田畑の間の用水路を指す義と、ぬれる義が区別される。"
+        }
+      ],
+      "scopeVi": "Nghĩa này chỉ mô tả literal của mục từ điển Nhật được dẫn. Không xác nhận vai trò ngữ nghĩa/ghi âm, lịch sử cấu tạo hay tương đương glyph cho occurrence trong KanjiVG. Không chuyển cách đọc, số nét, Unicode, part/partial/variant hoặc cạnh graph.",
+      "reviewStatus": "separate-llm-source-review-human-review-pending",
+      "independentHumanReview": false
+    },
+    {
+      "target": "component-4E37",
+      "character": "丷",
+      "status": "explicit-gap",
+      "candidateVi": null,
+      "meaningRole": null,
+      "factsVi": "Nguồn ghi không có cách đọc; thành phần cấu tạo Kanji.",
+      "gapVi": "Không có nghĩa từ vựng độc lập; không tự đồng nhất với 八.",
+      "evidence": [
+        {
+          "url": "https://kanji.jitenon.jp/kanjiy/27664",
+          "locator": "基本情報 > 意味; Unicode identity",
+          "accessDate": "2026-12-03",
+          "version": "Undated online entry, consulted 2026-12-03",
+          "rights": "Bibliographic reference and project paraphrase of facts only; no dictionary text or images redistributed",
+          "title": "漢字「丷」の部首・画数・読み方・意味など — 漢字辞典オンライン",
+          "checkedFactVi": "Nguồn ghi không có cách đọc; thành phần cấu tạo Kanji."
+        }
+      ],
+      "scopeVi": "Nghĩa này chỉ mô tả literal của mục từ điển Nhật được dẫn. Không xác nhận vai trò ngữ nghĩa/ghi âm, lịch sử cấu tạo hay tương đương glyph cho occurrence trong KanjiVG. Không chuyển cách đọc, số nét, Unicode, part/partial/variant hoặc cạnh graph.",
+      "reviewStatus": "separate-llm-source-review-human-review-pending",
+      "independentHumanReview": false
+    },
+    {
+      "target": "component-20509",
+      "character": "𠔉",
+      "status": "explicit-gap",
+      "candidateVi": null,
+      "meaningRole": null,
+      "factsVi": "Nguồn ghi không có cách đọc; thành phần cấu tạo Kanji.",
+      "gapVi": "Không có nghĩa từ vựng độc lập trong mục đã tra.",
+      "evidence": [
+        {
+          "url": "https://kanji.jitenon.jp/kanjiy/27760",
+          "locator": "基本情報 > 意味; Unicode identity",
+          "accessDate": "2026-12-03",
+          "version": "Undated online entry, consulted 2026-12-03",
+          "rights": "Bibliographic reference and project paraphrase of facts only; no dictionary text or images redistributed",
+          "title": "漢字「𠔉」の部首・画数・読み方・意味など — 漢字辞典オンライン",
+          "checkedFactVi": "Nguồn ghi không có cách đọc; thành phần cấu tạo Kanji."
+        }
+      ],
+      "scopeVi": "Nghĩa này chỉ mô tả literal của mục từ điển Nhật được dẫn. Không xác nhận vai trò ngữ nghĩa/ghi âm, lịch sử cấu tạo hay tương đương glyph cho occurrence trong KanjiVG. Không chuyển cách đọc, số nét, Unicode, part/partial/variant hoặc cạnh graph.",
+      "reviewStatus": "separate-llm-source-review-human-review-pending",
+      "independentHumanReview": false
+    },
+    {
+      "target": "component-52A6",
+      "character": "劦",
+      "status": "dictionary-backed-candidate",
+      "candidateVi": "Hợp sức; cùng góp sức",
+      "meaningRole": "dictionary-character-meaning",
+      "factsVi": "力を一つに合わせる意味が示される。",
+      "gapVi": null,
+      "evidence": [
+        {
+          "url": "https://kanjitisiki.com/jis4/0051.html",
+          "title": "「劦」の漢字‐読み・意味・部首・画数・成り立ち — 漢字辞典",
+          "locator": "意味; Unicode52A6",
+          "accessDate": "2026-12-03",
+          "version": "Undated online entry; consulted 2026-12-03",
+          "rights": "Bibliographic reference, identity/terminology facts and short Vietnamese project paraphrases only; no dictionary text/images redistributed",
+          "checkedFactVi": "Mục đúng U+52A6 ghi cùng góp sức."
+        }
+      ],
+      "scopeVi": "Nghĩa này chỉ mô tả literal của mục từ điển Nhật được dẫn. Không xác nhận vai trò ngữ nghĩa/ghi âm, lịch sử cấu tạo hay tương đương glyph cho occurrence trong KanjiVG. Không chuyển cách đọc, số nét, Unicode, part/partial/variant hoặc cạnh graph.",
+      "reviewStatus": "separate-llm-source-review-human-review-pending",
+      "independentHumanReview": false
+    },
+    {
+      "target": "component-43-44-50-2D-38-42-43-34",
+      "character": "CDP-8BC4",
+      "status": "explicit-gap",
+      "candidateVi": null,
+      "meaningRole": null,
+      "factsVi": "KanjiVG giữ tên CDP-8BC4 cho nhóm nét trong SVG nguồn.",
+      "gapVi": "Đây là mã định danh thành phần, không phải literal từ điển Nhật. Chưa có mapping nghĩa đủ căn cứ; giữ nguyên locator, không đoán nghĩa từ chữ chứa nhóm.",
+      "evidence": [
+        {
+          "url": "https://github.com/KanjiVG/kanjivg/blob/9b39713b8901dbd8ac7fc69d27935168e3e44553/kanji/0539f.svg",
+          "title": "KanjiVG canonical SVG 0539f",
+          "locator": "0539f.svg#kvg:0539f-g2",
+          "accessDate": "2026-12-03",
+          "version": "9b39713b8901dbd8ac7fc69d27935168e3e44553",
+          "rights": "KanjiVG CC-BY-SA-3.0; source label facts only",
+          "checkedFactVi": "Tên nhóm CDP-8BC4 trong source; không có nghĩa từ vựng kèm theo."
+        }
+      ],
+      "scopeVi": "Nghĩa này chỉ mô tả literal của mục từ điển Nhật được dẫn. Không xác nhận vai trò ngữ nghĩa/ghi âm, lịch sử cấu tạo hay tương đương glyph cho occurrence trong KanjiVG. Không chuyển cách đọc, số nét, Unicode, part/partial/variant hoặc cạnh graph.",
+      "reviewStatus": "separate-llm-source-review-human-review-pending",
+      "independentHumanReview": false
+    },
+    {
+      "target": "component-20087",
+      "character": "𠂇",
+      "status": "dictionary-backed-candidate",
+      "candidateVi": "Trái; tay trái (nghĩa chữ độc lập)",
+      "meaningRole": "dictionary-character-meaning",
+      "factsVi": "Mục chữ độc lập ghi trái, tay trái, dạng cổ của 左; nguồn cũng ghi có khi được xử lý là dị thể 有.",
+      "gapVi": "Không suy nghĩa tay trái cho mọi phần hình 𠂇, nhất là occurrence thuộc 有 hoặc 右.",
+      "evidence": [
+        {
+          "url": "https://kanji.jitenon.jp/kanjiy/29278",
+          "locator": "基本情報 > 意味; Unicode identity",
+          "accessDate": "2026-12-03",
+          "version": "Undated online entry, consulted 2026-12-03",
+          "rights": "Bibliographic reference and project paraphrase of facts only; no dictionary text or images redistributed",
+          "title": "漢字「𠂇」の部首・画数・読み方・意味など — 漢字辞典オンライン",
+          "checkedFactVi": "Mục chữ độc lập ghi trái, tay trái, dạng cổ của 左; nguồn cũng ghi có khi được xử lý là dị thể 有."
+        }
+      ],
+      "scopeVi": "Nghĩa này chỉ mô tả literal của mục từ điển Nhật được dẫn. Không xác nhận vai trò ngữ nghĩa/ghi âm, lịch sử cấu tạo hay tương đương glyph cho occurrence trong KanjiVG. Không chuyển cách đọc, số nét, Unicode, part/partial/variant hoặc cạnh graph.",
+      "reviewStatus": "separate-llm-source-review-human-review-pending",
+      "independentHumanReview": false
+    },
+    {
+      "target": "component-26951",
+      "character": "𦥑",
+      "status": "dictionary-backed-candidate",
+      "candidateVi": "Đan ngón hai tay; nâng bằng cả hai tay (nghĩa chữ độc lập)",
+      "meaningRole": "dictionary-character-meaning",
+      "factsVi": "Nguồn ghi đan các ngón hai tay; nâng vật bằng cả hai tay; với cách đọc khác là chữ cổ của 擧.",
+      "gapVi": null,
+      "evidence": [
+        {
+          "url": "https://kanji.jitenon.jp/kanjiy/27775",
+          "locator": "基本情報 > 意味; Unicode identity",
+          "accessDate": "2026-12-03",
+          "version": "Undated online entry, consulted 2026-12-03",
+          "rights": "Bibliographic reference and project paraphrase of facts only; no dictionary text or images redistributed",
+          "title": "漢字「𦥑」の部首・画数・読み方・意味など — 漢字辞典オンライン",
+          "checkedFactVi": "Nguồn ghi đan các ngón hai tay; nâng vật bằng cả hai tay; với cách đọc khác là chữ cổ của 擧."
+        }
+      ],
+      "scopeVi": "Nghĩa này chỉ mô tả literal của mục từ điển Nhật được dẫn. Không xác nhận vai trò ngữ nghĩa/ghi âm, lịch sử cấu tạo hay tương đương glyph cho occurrence trong KanjiVG. Không chuyển cách đọc, số nét, Unicode, part/partial/variant hoặc cạnh graph.",
+      "reviewStatus": "separate-llm-source-review-human-review-pending",
+      "independentHumanReview": false
+    },
+    {
+      "target": "component-4E06",
+      "character": "丆",
+      "status": "explicit-gap",
+      "candidateVi": null,
+      "meaningRole": null,
+      "factsVi": "Nguồn chỉ ghi chữ dùng ở Hàn Quốc; âm chưa rõ.",
+      "gapVi": "Chưa có nghĩa Nhật được từ điển này xác nhận; không suy nghĩa vách núi từ 厂.",
+      "evidence": [
+        {
+          "url": "https://kanji.jitenon.jp/kanjiy/24526",
+          "locator": "基本情報 > 意味; Unicode identity",
+          "accessDate": "2026-12-03",
+          "version": "Undated online entry, consulted 2026-12-03",
+          "rights": "Bibliographic reference and project paraphrase of facts only; no dictionary text or images redistributed",
+          "title": "漢字「丆」の部首・画数・読み方・意味など — 漢字辞典オンライン",
+          "checkedFactVi": "Nguồn chỉ ghi chữ dùng ở Hàn Quốc; âm chưa rõ."
+        }
+      ],
+      "scopeVi": "Nghĩa này chỉ mô tả literal của mục từ điển Nhật được dẫn. Không xác nhận vai trò ngữ nghĩa/ghi âm, lịch sử cấu tạo hay tương đương glyph cho occurrence trong KanjiVG. Không chuyển cách đọc, số nét, Unicode, part/partial/variant hoặc cạnh graph.",
+      "reviewStatus": "separate-llm-source-review-human-review-pending",
+      "independentHumanReview": false
+    },
+    {
+      "target": "component-518E",
+      "character": "冎",
+      "status": "dictionary-backed-candidate",
+      "candidateVi": "Khoét lấy; tách ra",
+      "meaningRole": "dictionary-character-meaning",
+      "factsVi": "内部をえぐり取ること、さいて分けることが記載される。",
+      "gapVi": null,
+      "evidence": [
+        {
+          "url": "https://kanji.jitenon.jp/kanjiy/12699",
+          "title": "漢字「冎」の部首・画数・読み方・意味など — 漢字辞典オンライン",
+          "locator": "基本情報 > 意味; Unicode U+518E",
+          "accessDate": "2026-12-03",
+          "version": "Online undated entry, consulted 2026-12-03",
+          "rights": "All rights reserved; bibliographic reference and short terminology facts/paraphrase only, no bulk source text redistributed",
+          "checkedFactVi": "内部をえぐり取ること、さいて分けることが記載される。"
+        }
+      ],
+      "scopeVi": "Nghĩa này chỉ mô tả literal của mục từ điển Nhật được dẫn. Không xác nhận vai trò ngữ nghĩa/ghi âm, lịch sử cấu tạo hay tương đương glyph cho occurrence trong KanjiVG. Không chuyển cách đọc, số nét, Unicode, part/partial/variant hoặc cạnh graph.",
+      "reviewStatus": "separate-llm-source-review-human-review-pending",
+      "independentHumanReview": false
+    },
+    {
+      "target": "component-7536",
+      "character": "甶",
+      "status": "dictionary-backed-candidate",
+      "candidateVi": "Đầu quỷ hoặc hồn ma",
+      "meaningRole": "dictionary-character-meaning",
+      "factsVi": "鬼または亡霊の頭を指すとされる。",
+      "gapVi": null,
+      "evidence": [
+        {
+          "url": "https://kanji.jitenon.jp/kanjiu/10297",
+          "title": "漢字「甶」の部首・画数・読み方・意味など — 漢字辞典オンライン",
+          "locator": "基本情報 > 意味; Unicode U+7536",
+          "accessDate": "2026-12-03",
+          "version": "Online undated entry, consulted 2026-12-03",
+          "rights": "All rights reserved; bibliographic reference and short terminology facts/paraphrase only, no bulk source text redistributed",
+          "checkedFactVi": "鬼または亡霊の頭を指すとされる。"
+        }
+      ],
+      "scopeVi": "Nghĩa này chỉ mô tả literal của mục từ điển Nhật được dẫn. Không xác nhận vai trò ngữ nghĩa/ghi âm, lịch sử cấu tạo hay tương đương glyph cho occurrence trong KanjiVG. Không chuyển cách đọc, số nét, Unicode, part/partial/variant hoặc cạnh graph.",
+      "reviewStatus": "separate-llm-source-review-human-review-pending",
+      "independentHumanReview": false
+    },
+    {
+      "target": "component-21C2A",
+      "character": "𡰪",
+      "status": "dictionary-backed-candidate",
+      "candidateVi": "Mông; hậu môn (nghĩa chữ độc lập)",
+      "meaningRole": "dictionary-character-meaning",
+      "factsVi": "Mục ghi mông; cách đọc トク còn có nghĩa hậu môn; cách đọc タク có nghĩa béo.",
+      "gapVi": null,
+      "evidence": [
+        {
+          "url": "https://kanji.jitenon.jp/kanjiy/30441",
+          "locator": "基本情報 > 意味; Unicode identity",
+          "accessDate": "2026-12-03",
+          "version": "Undated online entry, consulted 2026-12-03",
+          "rights": "Bibliographic reference and project paraphrase of facts only; no dictionary text or images redistributed",
+          "title": "漢字「𡰪」の部首・画数・読み方・意味など — 漢字辞典オンライン",
+          "checkedFactVi": "Mục ghi mông; cách đọc トク còn có nghĩa hậu môn; cách đọc タク có nghĩa béo."
+        }
+      ],
+      "scopeVi": "Nghĩa này chỉ mô tả literal của mục từ điển Nhật được dẫn. Không xác nhận vai trò ngữ nghĩa/ghi âm, lịch sử cấu tạo hay tương đương glyph cho occurrence trong KanjiVG. Không chuyển cách đọc, số nét, Unicode, part/partial/variant hoặc cạnh graph.",
+      "reviewStatus": "separate-llm-source-review-human-review-pending",
+      "independentHumanReview": false
+    },
+    {
+      "target": "component-27607",
+      "character": "𧘇",
+      "status": "explicit-gap",
+      "candidateVi": null,
+      "meaningRole": null,
+      "factsVi": "Tài liệu tập huấn chữ cổ Nhật của 国文学研究資料館 có bảng đối chiếu 衣 và dạng 𧘇.",
+      "gapVi": "Bảng dạng chữ không phải định nghĩa từ vựng cho literal độc lập. Không đưa tên liên tưởng khăn choàng của sách mẹo nhớ thành nghĩa Nhật đã xác minh.",
+      "evidence": [
+        {
+          "url": "https://kokubunken.repo.nii.ac.jp/record/2000118/files/TK2105.pdf",
+          "title": "古典籍講習会テキスト（松永） — 国文学研究資料館",
+          "locator": "古典籍講習会テキスト（松永）; PDFpage10; 衣/𧘇 table",
+          "accessDate": "2026-12-03",
+          "version": "2021 training material; consulted2026-12-03",
+          "rights": "Bibliographic reference, identity/terminology facts and short Vietnamese project paraphrases only; no dictionary text/images redistributed",
+          "checkedFactVi": "Tài liệu tập huấn chữ cổ Nhật của 国文学研究資料館 có bảng đối chiếu 衣 và dạng 𧘇."
+        }
+      ],
+      "scopeVi": "Nghĩa này chỉ mô tả literal của mục từ điển Nhật được dẫn. Không xác nhận vai trò ngữ nghĩa/ghi âm, lịch sử cấu tạo hay tương đương glyph cho occurrence trong KanjiVG. Không chuyển cách đọc, số nét, Unicode, part/partial/variant hoặc cạnh graph.",
+      "reviewStatus": "separate-llm-source-review-human-review-pending",
+      "independentHumanReview": false
+    },
+    {
+      "target": "component-5917",
+      "character": "夗",
+      "status": "dictionary-backed-candidate",
+      "candidateVi": "Nằm lăn, nằm phục; xúc xắc",
+      "meaningRole": "dictionary-character-meaning",
+      "factsVi": "転がって伏すことと、双六で使うさいの二義が分けられる。",
+      "gapVi": null,
+      "evidence": [
+        {
+          "url": "https://kanji.jitenon.jp/kanjiy/23941",
+          "title": "漢字「夗」の部首・画数・読み方・意味など — 漢字辞典オンライン",
+          "locator": "基本情報 > 意味; Unicode U+5917",
+          "accessDate": "2026-12-03",
+          "version": "Online undated entry, consulted 2026-12-03",
+          "rights": "All rights reserved; bibliographic reference and short terminology facts/paraphrase only, no bulk source text redistributed",
+          "checkedFactVi": "転がって伏すことと、双六で使うさいの二義が分けられる。"
+        }
+      ],
+      "scopeVi": "Nghĩa này chỉ mô tả literal của mục từ điển Nhật được dẫn. Không xác nhận vai trò ngữ nghĩa/ghi âm, lịch sử cấu tạo hay tương đương glyph cho occurrence trong KanjiVG. Không chuyển cách đọc, số nét, Unicode, part/partial/variant hoặc cạnh graph.",
+      "reviewStatus": "separate-llm-source-review-human-review-pending",
+      "independentHumanReview": false
+    },
+    {
+      "target": "component-5939",
+      "character": "夹",
+      "status": "dictionary-backed-candidate",
+      "candidateVi": "Kẹp; xen giữa; giúp đỡ (nghĩa chữ độc lập)",
+      "meaningRole": "dictionary-character-meaning",
+      "factsVi": "Nguồn ghi kẹp hai phía, xen vào giữa, giúp đỡ.",
+      "gapVi": null,
+      "evidence": [
+        {
+          "url": "https://kanji.jitenon.jp/kanjiy/13914",
+          "locator": "基本情報 > 意味; Unicode identity",
+          "accessDate": "2026-12-03",
+          "version": "Undated online entry, consulted 2026-12-03",
+          "rights": "Bibliographic reference and project paraphrase of facts only; no dictionary text or images redistributed",
+          "title": "漢字「夹」の部首・画数・読み方・意味など — 漢字辞典オンライン",
+          "checkedFactVi": "Nguồn ghi kẹp hai phía, xen vào giữa, giúp đỡ."
+        }
+      ],
+      "scopeVi": "Nghĩa này chỉ mô tả literal của mục từ điển Nhật được dẫn. Không xác nhận vai trò ngữ nghĩa/ghi âm, lịch sử cấu tạo hay tương đương glyph cho occurrence trong KanjiVG. Không chuyển cách đọc, số nét, Unicode, part/partial/variant hoặc cạnh graph.",
+      "reviewStatus": "separate-llm-source-review-human-review-pending",
+      "independentHumanReview": false
+    },
+    {
+      "target": "component-58F4",
+      "character": "壴",
+      "status": "dictionary-backed-candidate",
+      "candidateVi": "Bày nhạc cụ; dựng thẳng",
+      "meaningRole": "dictionary-character-meaning",
+      "factsVi": "楽器を並べて置く様子と、まっすぐ立てる義が示される。",
+      "gapVi": null,
+      "evidence": [
+        {
+          "url": "https://kanji.jitenon.jp/kanjiy/23939",
+          "title": "漢字「壴」の部首・画数・読み方・意味など — 漢字辞典オンライン",
+          "locator": "基本情報 > 意味; Unicode U+58F4",
+          "accessDate": "2026-12-03",
+          "version": "Online undated entry, consulted 2026-12-03",
+          "rights": "All rights reserved; bibliographic reference and short terminology facts/paraphrase only, no bulk source text redistributed",
+          "checkedFactVi": "楽器を並べて置く様子と、まっすぐ立てる義が示される。"
+        }
+      ],
+      "scopeVi": "Nghĩa này chỉ mô tả literal của mục từ điển Nhật được dẫn. Không xác nhận vai trò ngữ nghĩa/ghi âm, lịch sử cấu tạo hay tương đương glyph cho occurrence trong KanjiVG. Không chuyển cách đọc, số nét, Unicode, part/partial/variant hoặc cạnh graph.",
+      "reviewStatus": "separate-llm-source-review-human-review-pending",
+      "independentHumanReview": false
+    },
+    {
+      "target": "component-4FDE",
+      "character": "俞",
+      "status": "dictionary-backed-candidate",
+      "candidateVi": "Đồng ý; chấp thuận",
+      "meaningRole": "dictionary-character-meaning",
+      "factsVi": "承諾を表す語の義があり、丸木舟の義等も記載される。",
+      "gapVi": null,
+      "evidence": [
+        {
+          "url": "https://kanji.jitenon.jp/kanjin/6529",
+          "title": "漢字「俞」の部首・画数・読み方・意味など — 漢字辞典オンライン",
+          "locator": "基本情報 > 意味; Unicode U+4FDE",
+          "accessDate": "2026-12-03",
+          "version": "Online undated entry, consulted 2026-12-03",
+          "rights": "All rights reserved; bibliographic reference and short terminology facts/paraphrase only, no bulk source text redistributed",
+          "checkedFactVi": "承諾を表す語の義があり、丸木舟の義等も記載される。"
+        }
+      ],
+      "scopeVi": "Nghĩa này chỉ mô tả literal của mục từ điển Nhật được dẫn. Không xác nhận vai trò ngữ nghĩa/ghi âm, lịch sử cấu tạo hay tương đương glyph cho occurrence trong KanjiVG. Không chuyển cách đọc, số nét, Unicode, part/partial/variant hoặc cạnh graph.",
+      "reviewStatus": "separate-llm-source-review-human-review-pending",
+      "independentHumanReview": false
+    },
+    {
+      "target": "component-5179",
+      "character": "兹",
+      "status": "dictionary-backed-candidate",
+      "candidateVi": "Đây; này; mọc rậm; tăng thêm (nghĩa chữ độc lập)",
+      "meaningRole": "dictionary-character-meaning",
+      "factsVi": "Nguồn ghi đây/này; cỏ mọc rậm; năm; tăng thêm. Nguồn phân biệt rõ với 玆.",
+      "gapVi": "Giữ U+5179, không thay tự động bằng 玆 hoặc suy vai trò trong 慈, 滋.",
+      "evidence": [
+        {
+          "url": "https://kanji.jitenon.jp/kanjis/9439",
+          "locator": "基本情報 > 意味; Unicode identity",
+          "accessDate": "2026-12-03",
+          "version": "Undated online entry, consulted 2026-12-03",
+          "rights": "Bibliographic reference and project paraphrase of facts only; no dictionary text or images redistributed",
+          "title": "漢字「兹」の部首・画数・読み方・意味など — 漢字辞典オンライン",
+          "checkedFactVi": "Nguồn ghi đây/này; cỏ mọc rậm; năm; tăng thêm. Nguồn phân biệt rõ với 玆."
+        }
+      ],
+      "scopeVi": "Nghĩa này chỉ mô tả literal của mục từ điển Nhật được dẫn. Không xác nhận vai trò ngữ nghĩa/ghi âm, lịch sử cấu tạo hay tương đương glyph cho occurrence trong KanjiVG. Không chuyển cách đọc, số nét, Unicode, part/partial/variant hoặc cạnh graph.",
+      "reviewStatus": "separate-llm-source-review-human-review-pending",
+      "independentHumanReview": false
+    },
+    {
+      "target": "component-43CD",
+      "character": "䏍",
+      "status": "dictionary-backed-candidate",
+      "candidateVi": "Bọ gậy; ấu trùng muỗi; chuyển động (nghĩa chữ độc lập)",
+      "meaningRole": "dictionary-character-meaning",
+      "factsVi": "Nguồn ghi bọ gậy/ấu trùng muỗi, tương đương 肙; nghĩa khác là chuyển động.",
+      "gapVi": null,
+      "evidence": [
+        {
+          "url": "https://kanji.jitenon.jp/kanjiy/21762",
+          "locator": "基本情報 > 意味; Unicode identity",
+          "accessDate": "2026-12-03",
+          "version": "Undated online entry, consulted 2026-12-03",
+          "rights": "Bibliographic reference and project paraphrase of facts only; no dictionary text or images redistributed",
+          "title": "漢字「䏍」の部首・画数・読み方・意味など — 漢字辞典オンライン",
+          "checkedFactVi": "Nguồn ghi bọ gậy/ấu trùng muỗi, tương đương 肙; nghĩa khác là chuyển động."
+        }
+      ],
+      "scopeVi": "Nghĩa này chỉ mô tả literal của mục từ điển Nhật được dẫn. Không xác nhận vai trò ngữ nghĩa/ghi âm, lịch sử cấu tạo hay tương đương glyph cho occurrence trong KanjiVG. Không chuyển cách đọc, số nét, Unicode, part/partial/variant hoặc cạnh graph.",
+      "reviewStatus": "separate-llm-source-review-human-review-pending",
+      "independentHumanReview": false
+    },
+    {
+      "target": "component-9FB7",
+      "character": "龷",
+      "status": "explicit-gap",
+      "candidateVi": null,
+      "meaningRole": null,
+      "factsVi": "Mục đúng U+9FB7 ghi yếu tố cấu tạo tự dạng, không ghi âm/huấn.",
+      "gapVi": "Chưa có nghĩa Nhật độc lập đủ căn cứ; không coi nghĩa của 共 hoặc chữ có hình gần giống là nghĩa của thành phần.",
+      "evidence": [
+        {
+          "url": "https://kanjitisiki.com/kanji1/0841.html",
+          "title": "「龷」の漢字‐読み・意味・部首・画数・成り立ち — 漢字辞典",
+          "locator": "意味; Unicode9FB7",
+          "accessDate": "2026-12-03",
+          "version": "Undated online entry; consulted 2026-12-03",
+          "rights": "Bibliographic reference, identity/terminology facts and short Vietnamese project paraphrases only; no dictionary text/images redistributed",
+          "checkedFactVi": "Mục đúng U+9FB7 ghi yếu tố cấu tạo tự dạng, không ghi âm/huấn."
+        }
+      ],
+      "scopeVi": "Nghĩa này chỉ mô tả literal của mục từ điển Nhật được dẫn. Không xác nhận vai trò ngữ nghĩa/ghi âm, lịch sử cấu tạo hay tương đương glyph cho occurrence trong KanjiVG. Không chuyển cách đọc, số nét, Unicode, part/partial/variant hoặc cạnh graph.",
+      "reviewStatus": "separate-llm-source-review-human-review-pending",
+      "independentHumanReview": false
+    },
+    {
+      "target": "component-4E61",
+      "character": "乡",
+      "status": "dictionary-backed-candidate",
+      "candidateVi": "Làng; quê hương; nông thôn (nghĩa chữ độc lập)",
+      "meaningRole": "dictionary-character-meaning",
+      "factsVi": "Mục chữ U+4E61 ghi là dạng giản lược của 鄕; nghĩa là làng, quê, nông thôn.",
+      "gapVi": null,
+      "evidence": [
+        {
+          "url": "https://kanjitisiki.com/kanji1/1111.html",
+          "locator": "基本情報 > 意味; Unicode identity",
+          "accessDate": "2026-12-03",
+          "version": "Undated online entry, consulted 2026-12-03",
+          "rights": "Bibliographic reference and project paraphrase of facts only; no dictionary text or images redistributed",
+          "title": "漢字「乡」の部首・画数・読み方・意味など — 日本語漢字辞典",
+          "checkedFactVi": "Mục chữ U+4E61 ghi là dạng giản lược của 鄕; nghĩa là làng, quê, nông thôn."
+        }
+      ],
+      "scopeVi": "Nghĩa này chỉ mô tả literal của mục từ điển Nhật được dẫn. Không xác nhận vai trò ngữ nghĩa/ghi âm, lịch sử cấu tạo hay tương đương glyph cho occurrence trong KanjiVG. Không chuyển cách đọc, số nét, Unicode, part/partial/variant hoặc cạnh graph.",
+      "reviewStatus": "separate-llm-source-review-human-review-pending",
+      "independentHumanReview": false
+    },
+    {
+      "target": "component-4E9A",
+      "character": "亚",
+      "status": "dictionary-backed-candidate",
+      "candidateVi": "Kế tiếp; thứ hai; đồng loại (nghĩa chữ độc lập)",
+      "meaningRole": "dictionary-character-meaning",
+      "factsVi": "Mục chữ U+4E9A ghi kế tiếp, thứ hai; gần, đồng loại; có dị thể 亞 và 亜.",
+      "gapVi": null,
+      "evidence": [
+        {
+          "url": "https://kanji.jitenon.jp/kanjiy/24545",
+          "locator": "基本情報 > 意味; Unicode identity",
+          "accessDate": "2026-12-03",
+          "version": "Undated online entry, consulted 2026-12-03",
+          "rights": "Bibliographic reference and project paraphrase of facts only; no dictionary text or images redistributed",
+          "title": "漢字「亚」の部首・画数・読み方・意味など — 漢字辞典オンライン",
+          "checkedFactVi": "Mục chữ U+4E9A ghi kế tiếp, thứ hai; gần, đồng loại; có dị thể 亞 và 亜."
+        }
+      ],
+      "scopeVi": "Nghĩa này chỉ mô tả literal của mục từ điển Nhật được dẫn. Không xác nhận vai trò ngữ nghĩa/ghi âm, lịch sử cấu tạo hay tương đương glyph cho occurrence trong KanjiVG. Không chuyển cách đọc, số nét, Unicode, part/partial/variant hoặc cạnh graph.",
+      "reviewStatus": "separate-llm-source-review-human-review-pending",
+      "independentHumanReview": false
+    },
+    {
+      "target": "component-3CDF",
+      "character": "㳟",
+      "status": "dictionary-backed-candidate",
+      "candidateVi": "Kính cẩn; thận trọng (nghĩa chữ độc lập)",
+      "meaningRole": "dictionary-character-meaning",
+      "factsVi": "Mục đúng U+3CDF ghi cung kính, lễ phép, thận trọng; dẫn 恭 ở mục dị thể.",
+      "gapVi": null,
+      "evidence": [
+        {
+          "url": "https://kanji.jitenon.jp/kanjiy/24241",
+          "title": "漢字「㳟」の読み・意味 — 漢字辞典オンライン",
+          "locator": "基本情報 > 意味; Unicode U+3CDF",
+          "accessDate": "2026-12-03",
+          "version": "Undated online entry; consulted 2026-12-03",
+          "rights": "Bibliographic reference, identity/terminology facts and short Vietnamese project paraphrases only; no dictionary text/images redistributed",
+          "checkedFactVi": "Mục đúng U+3CDF ghi cung kính, lễ phép, thận trọng; dẫn 恭 ở mục dị thể."
+        }
+      ],
+      "scopeVi": "Nghĩa này chỉ mô tả literal của mục từ điển Nhật được dẫn. Không xác nhận vai trò ngữ nghĩa/ghi âm, lịch sử cấu tạo hay tương đương glyph cho occurrence trong KanjiVG. Không chuyển cách đọc, số nét, Unicode, part/partial/variant hoặc cạnh graph.",
+      "reviewStatus": "separate-llm-source-review-human-review-pending",
+      "independentHumanReview": false
+    },
+    {
+      "target": "component-620B",
+      "character": "戋",
+      "status": "dictionary-backed-candidate",
+      "candidateVi": "Làm tổn hại; ít; nhỏ (nghĩa chữ độc lập)",
+      "meaningRole": "dictionary-character-meaning",
+      "factsVi": "Mục chữ U+620B ghi làm tổn hại; ít hoặc nhỏ.",
+      "gapVi": null,
+      "evidence": [
+        {
+          "url": "https://kanji.jitenon.jp/kanjiy/25259",
+          "locator": "基本情報 > 意味; Unicode identity",
+          "accessDate": "2026-12-03",
+          "version": "Undated online entry, consulted 2026-12-03",
+          "rights": "Bibliographic reference and project paraphrase of facts only; no dictionary text or images redistributed",
+          "title": "漢字「戋」の部首・画数・読み方・意味など — 漢字辞典オンライン",
+          "checkedFactVi": "Mục chữ U+620B ghi làm tổn hại; ít hoặc nhỏ."
+        }
+      ],
+      "scopeVi": "Nghĩa này chỉ mô tả literal của mục từ điển Nhật được dẫn. Không xác nhận vai trò ngữ nghĩa/ghi âm, lịch sử cấu tạo hay tương đương glyph cho occurrence trong KanjiVG. Không chuyển cách đọc, số nét, Unicode, part/partial/variant hoặc cạnh graph.",
+      "reviewStatus": "separate-llm-source-review-human-review-pending",
+      "independentHumanReview": false
+    },
+    {
+      "target": "component-687C",
+      "character": "桼",
+      "status": "dictionary-backed-candidate",
+      "candidateVi": "Cây sơn; nhựa sơn (nghĩa chữ độc lập)",
+      "meaningRole": "dictionary-character-meaning",
+      "factsVi": "Mục đúng U+687C ghi cây sơn và chất sơn lấy từ cây; nghĩa khác là đen như sơn.",
+      "gapVi": null,
+      "evidence": [
+        {
+          "url": "https://kanji.jitenon.jp/kanjiy/12062",
+          "title": "漢字「桼」の読み・意味 — 漢字辞典オンライン",
+          "locator": "基本情報 > 意味; Unicode U+687C",
+          "accessDate": "2026-12-03",
+          "version": "Undated online entry; consulted 2026-12-03",
+          "rights": "Bibliographic reference, identity/terminology facts and short Vietnamese project paraphrases only; no dictionary text/images redistributed",
+          "checkedFactVi": "Mục đúng U+687C ghi cây sơn và chất sơn lấy từ cây; nghĩa khác là đen như sơn."
+        }
+      ],
+      "scopeVi": "Nghĩa này chỉ mô tả literal của mục từ điển Nhật được dẫn. Không xác nhận vai trò ngữ nghĩa/ghi âm, lịch sử cấu tạo hay tương đương glyph cho occurrence trong KanjiVG. Không chuyển cách đọc, số nét, Unicode, part/partial/variant hoặc cạnh graph.",
+      "reviewStatus": "separate-llm-source-review-human-review-pending",
+      "independentHumanReview": false
+    },
+    {
+      "target": "component-43-44-50-2D-38-43-42-38",
+      "character": "CDP-8CB8",
+      "status": "explicit-gap",
+      "candidateVi": null,
+      "meaningRole": null,
+      "factsVi": "KanjiVG giữ tên CDP-8CB8 cho nhóm nét trong SVG nguồn.",
+      "gapVi": "Đây là mã định danh thành phần, không phải literal từ điển Nhật. Chưa có mapping nghĩa đủ căn cứ; giữ nguyên locator, không đoán nghĩa từ chữ chứa nhóm.",
+      "evidence": [
+        {
+          "url": "https://github.com/KanjiVG/kanjivg/blob/9b39713b8901dbd8ac7fc69d27935168e3e44553/kanji/06b66.svg",
+          "title": "KanjiVG canonical SVG 06b66",
+          "locator": "06b66.svg#kvg:06b66-g1,kvg:06b66-g6",
+          "accessDate": "2026-12-03",
+          "version": "9b39713b8901dbd8ac7fc69d27935168e3e44553",
+          "rights": "KanjiVG CC-BY-SA-3.0; source label facts only",
+          "checkedFactVi": "Tên nhóm CDP-8CB8 trong source; không có nghĩa từ vựng kèm theo."
+        }
+      ],
+      "scopeVi": "Nghĩa này chỉ mô tả literal của mục từ điển Nhật được dẫn. Không xác nhận vai trò ngữ nghĩa/ghi âm, lịch sử cấu tạo hay tương đương glyph cho occurrence trong KanjiVG. Không chuyển cách đọc, số nét, Unicode, part/partial/variant hoặc cạnh graph.",
+      "reviewStatus": "separate-llm-source-review-human-review-pending",
+      "independentHumanReview": false
+    },
+    {
+      "target": "component-4EA9",
+      "character": "亩",
+      "status": "dictionary-backed-candidate",
+      "candidateVi": "Luống ruộng; đơn vị diện tích đất (nghĩa chữ độc lập)",
+      "meaningRole": "dictionary-character-meaning",
+      "factsVi": "Mục chữ U+4EA9 ghi luống ruộng và đơn vị diện tích; ghi nghĩa Nhật せ riêng.",
+      "gapVi": "Không đồng nhất trị số của đơn vị Nhật せ với đơn vị Trung Quốc chỉ dựa vào dị thể.",
+      "evidence": [
+        {
+          "url": "https://kanji.jitenon.jp/kanjiy/24548",
+          "locator": "基本情報 > 意味; Unicode identity",
+          "accessDate": "2026-12-03",
+          "version": "Undated online entry, consulted 2026-12-03",
+          "rights": "Bibliographic reference and project paraphrase of facts only; no dictionary text or images redistributed",
+          "title": "漢字「亩」の部首・画数・読み方・意味など — 漢字辞典オンライン",
+          "checkedFactVi": "Mục chữ U+4EA9 ghi luống ruộng và đơn vị diện tích; ghi nghĩa Nhật せ riêng."
+        }
+      ],
+      "scopeVi": "Nghĩa này chỉ mô tả literal của mục từ điển Nhật được dẫn. Không xác nhận vai trò ngữ nghĩa/ghi âm, lịch sử cấu tạo hay tương đương glyph cho occurrence trong KanjiVG. Không chuyển cách đọc, số nét, Unicode, part/partial/variant hoặc cạnh graph.",
+      "reviewStatus": "separate-llm-source-review-human-review-pending",
+      "independentHumanReview": false
+    },
+    {
+      "target": "component-342B",
+      "character": "㐫",
+      "status": "dictionary-backed-candidate",
+      "candidateVi": "Xấu; bất tường; sợ hãi (nghĩa chữ độc lập)",
+      "meaningRole": "dictionary-character-meaning",
+      "factsVi": "Mục đúng U+342B ghi sợ hãi, điềm xấu, tà ác và mất mùa; liệt kê 凶 là dị thể.",
+      "gapVi": null,
+      "evidence": [
+        {
+          "url": "https://kanji.jitenon.jp/kanjiy/18674",
+          "title": "漢字「㐫」の読み・意味 — 漢字辞典オンライン",
+          "locator": "基本情報 > 意味; Unicode U+342B",
+          "accessDate": "2026-12-03",
+          "version": "Undated online entry; consulted 2026-12-03",
+          "rights": "Bibliographic reference, identity/terminology facts and short Vietnamese project paraphrases only; no dictionary text/images redistributed",
+          "checkedFactVi": "Mục đúng U+342B ghi sợ hãi, điềm xấu, tà ác và mất mùa; liệt kê 凶 là dị thể."
+        }
+      ],
+      "scopeVi": "Nghĩa này chỉ mô tả literal của mục từ điển Nhật được dẫn. Không xác nhận vai trò ngữ nghĩa/ghi âm, lịch sử cấu tạo hay tương đương glyph cho occurrence trong KanjiVG. Không chuyển cách đọc, số nét, Unicode, part/partial/variant hoặc cạnh graph.",
+      "reviewStatus": "separate-llm-source-review-human-review-pending",
+      "independentHumanReview": false
+    },
+    {
+      "target": "component-4E60",
+      "character": "习",
+      "status": "dictionary-backed-candidate",
+      "candidateVi": "Học; luyện tập (nghĩa chữ độc lập)",
+      "meaningRole": "dictionary-character-meaning",
+      "factsVi": "Nguồn xác nhận U+4E60, âm シュウ/ジュウ và huấn ならう; dị thể 習.",
+      "gapVi": null,
+      "evidence": [
+        {
+          "url": "https://kanji.jitenon.jp/kanjiy/24537",
+          "locator": "基本情報 > 意味; Unicode identity",
+          "accessDate": "2026-12-03",
+          "version": "Undated online entry, consulted 2026-12-03",
+          "rights": "Bibliographic reference and project paraphrase of facts only; no dictionary text or images redistributed",
+          "title": "漢字「习」の部首・画数・読み方・意味など — 漢字辞典オンライン",
+          "checkedFactVi": "Nguồn xác nhận U+4E60, âm シュウ/ジュウ và huấn ならう; dị thể 習."
+        }
+      ],
+      "scopeVi": "Nghĩa này chỉ mô tả literal của mục từ điển Nhật được dẫn. Không xác nhận vai trò ngữ nghĩa/ghi âm, lịch sử cấu tạo hay tương đương glyph cho occurrence trong KanjiVG. Không chuyển cách đọc, số nét, Unicode, part/partial/variant hoặc cạnh graph.",
+      "reviewStatus": "separate-llm-source-review-human-review-pending",
+      "independentHumanReview": false
+    },
+    {
+      "target": "component-29D4B",
+      "character": "𩵋",
+      "status": "dictionary-backed-candidate",
+      "candidateVi": "Cá (nghĩa chữ độc lập)",
+      "meaningRole": "dictionary-character-meaning",
+      "factsVi": "Mục exact literal U+29D4B nêu nghĩa cá và ghi dị thể của 魚; chỉ dùng nghĩa chữ độc lập, không gán vai trò cho occurrence.",
+      "gapVi": null,
+      "evidence": [
+        {
+          "url": "https://kanjitisiki.com/kanji1/0008.html",
+          "title": "「𩵋」の漢字‐読み・意味・部首・画数・成り立ち — 漢字辞典",
+          "locator": "U+29D4B; 意味 first item; 成り立ち",
+          "version": "Undated online entry; consulted 2026-12-04",
+          "rights": "Bibliographic facts and Vietnamese project paraphrase only; no dictionary text/images redistributed",
+          "checkedFactVi": "Mục exact literal U+29D4B nêu nghĩa cá và ghi dị thể của 魚; chỉ dùng nghĩa chữ độc lập, không gán vai trò cho occurrence."
+        }
+      ],
+      "scopeVi": "Nghĩa này chỉ mô tả literal của mục từ điển Nhật được dẫn. Không xác nhận vai trò ngữ nghĩa/ghi âm, lịch sử cấu tạo hay tương đương glyph cho occurrence trong KanjiVG. Không chuyển cách đọc, số nét, Unicode, part/partial/variant hoặc cạnh graph.",
+      "reviewStatus": "separate-llm-source-review-human-review-pending",
+      "independentHumanReview": false,
+      "followupReview": {
+        "reviewedOn": "2026-12-04",
+        "previous": {
+          "target": "component-29D4B",
+          "character": "𩵋",
+          "status": "explicit-gap",
+          "candidateVi": null,
+          "meaningRole": null,
+          "factsVi": "Mục từ điển Nhật Jigen liệt kê cách đọc và 魚 là dị thể; không có phần định nghĩa nghĩa độc lập trong mục đã tra.",
+          "gapVi": "Cần nguồn Nhật xác nhận nghĩa trực tiếp hoặc dẫn chiếu nghĩa theo đúng literal. Không dùng nguồn Trung Quốc hoặc suy từ hình để tự gán nghĩa cá; giữ gap cho lần đối chiếu tiếp.",
+          "evidence": [
+            {
+              "url": "https://jigen.net/kanji/171339",
+              "title": "𩵋の漢字情報 — 字源",
+              "locator": "𩵋 U+29D4B / readings; 異体字",
+              "accessDate": "2026-12-03",
+              "version": "Undated online entry; consulted 2026-12-03",
+              "rights": "Bibliographic reference, identity/terminology facts and short Vietnamese project paraphrases only; no dictionary text/images redistributed",
+              "checkedFactVi": "Mục từ điển Nhật Jigen liệt kê cách đọc và 魚 là dị thể; không có phần định nghĩa nghĩa độc lập trong mục đã tra."
+            }
+          ],
+          "scopeVi": "Nghĩa này chỉ mô tả literal của mục từ điển Nhật được dẫn. Không xác nhận vai trò ngữ nghĩa/ghi âm, lịch sử cấu tạo hay tương đương glyph cho occurrence trong KanjiVG. Không chuyển cách đọc, số nét, Unicode, part/partial/variant hoặc cạnh graph.",
+          "reviewStatus": "separate-llm-source-review-human-review-pending",
+          "independentHumanReview": false
+        },
+        "independentHumanReview": false
+      }
+    },
+    {
+      "target": "component-4A57",
+      "character": "䩗",
+      "status": "explicit-gap",
+      "candidateVi": null,
+      "meaningRole": null,
+      "factsVi": "Mục U+4A57, cập nhật 2020-03-04, ghi âm và nghĩa chưa rõ, trích các từ điển cổ.",
+      "gapVi": "Giữ thiếu nghĩa có căn cứ: từ điển Nhật được tra cũng ghi 未詳. Không biến bộ 革 thành nghĩa da cho cả chữ.",
+      "evidence": [
+        {
+          "url": "https://ksbookshelf.com/DW/Kanjirin/Kanjirin92.html",
+          "locator": "革部 > U+4A57, last updated 2020-03-04",
+          "accessDate": "2026-12-03",
+          "version": "Undated online entry, consulted 2026-12-03",
+          "rights": "Bibliographic reference and project paraphrase of facts only; no dictionary text or images redistributed",
+          "title": "漢字「䩗」の部首・画数・読み方・意味など — 日本語漢字辞典",
+          "checkedFactVi": "Mục U+4A57, cập nhật 2020-03-04, ghi âm và nghĩa chưa rõ, trích các từ điển cổ."
+        }
+      ],
+      "scopeVi": "Nghĩa này chỉ mô tả literal của mục từ điển Nhật được dẫn. Không xác nhận vai trò ngữ nghĩa/ghi âm, lịch sử cấu tạo hay tương đương glyph cho occurrence trong KanjiVG. Không chuyển cách đọc, số nét, Unicode, part/partial/variant hoặc cạnh graph.",
+      "reviewStatus": "separate-llm-source-review-human-review-pending",
+      "independentHumanReview": false
+    },
+    {
+      "target": "component-5807",
+      "character": "堇",
+      "status": "dictionary-backed-candidate",
+      "candidateVi": "Đất sét; ít ỏi",
+      "meaningRole": "dictionary-character-meaning",
+      "factsVi": "粘りのある土の義と、ぬる・わずかの義が別項で示される。",
+      "gapVi": null,
+      "evidence": [
+        {
+          "url": "https://kanji.jitenon.jp/kanjiy/13773",
+          "title": "漢字「堇」の部首・画数・読み方・意味など — 漢字辞典オンライン",
+          "locator": "基本情報 > 意味; Unicode U+5807",
+          "accessDate": "2026-12-03",
+          "version": "Online undated entry, consulted 2026-12-03",
+          "rights": "All rights reserved; bibliographic reference and short terminology facts/paraphrase only, no bulk source text redistributed",
+          "checkedFactVi": "粘りのある土の義と、ぬる・わずかの義が別項で示される。"
+        }
+      ],
+      "scopeVi": "Nghĩa này chỉ mô tả literal của mục từ điển Nhật được dẫn. Không xác nhận vai trò ngữ nghĩa/ghi âm, lịch sử cấu tạo hay tương đương glyph cho occurrence trong KanjiVG. Không chuyển cách đọc, số nét, Unicode, part/partial/variant hoặc cạnh graph.",
+      "reviewStatus": "separate-llm-source-review-human-review-pending",
+      "independentHumanReview": false
+    },
+    {
+      "target": "component-5020",
+      "character": "倠",
+      "status": "dictionary-backed-candidate",
+      "candidateVi": "Xấu xí về dung mạo",
+      "meaningRole": "dictionary-character-meaning",
+      "factsVi": "人の容姿が醜い意味が示される。",
+      "gapVi": null,
+      "evidence": [
+        {
+          "url": "https://kanji.jitenon.jp/kanjiy/12502",
+          "title": "漢字「倠」の部首・画数・読み方・意味など — 漢字辞典オンライン",
+          "locator": "基本情報 > 意味; Unicode U+5020",
+          "accessDate": "2026-12-03",
+          "version": "Online undated entry, consulted 2026-12-03",
+          "rights": "All rights reserved; bibliographic reference and short terminology facts/paraphrase only, no bulk source text redistributed",
+          "checkedFactVi": "人の容姿が醜い意味が示される。"
+        }
+      ],
+      "scopeVi": "Nghĩa này chỉ mô tả literal của mục từ điển Nhật được dẫn. Không xác nhận vai trò ngữ nghĩa/ghi âm, lịch sử cấu tạo hay tương đương glyph cho occurrence trong KanjiVG. Không chuyển cách đọc, số nét, Unicode, part/partial/variant hoặc cạnh graph.",
+      "reviewStatus": "separate-llm-source-review-human-review-pending",
+      "independentHumanReview": false
+    },
+    {
+      "target": "component-663E",
+      "character": "显",
+      "status": "dictionary-backed-candidate",
+      "candidateVi": "Rõ ràng; hiện ra; biểu lộ (nghĩa chữ độc lập)",
+      "meaningRole": "dictionary-character-meaning",
+      "factsVi": "Nguồn xác nhận U+663E, âm ケン, huấn あきらか/あらわす/あらわれる; thuộc nhóm dị thể 顯.",
+      "gapVi": null,
+      "evidence": [
+        {
+          "url": "https://kanji.jitenon.jp/kanjiy/25359",
+          "locator": "基本情報 > 意味; Unicode identity",
+          "accessDate": "2026-12-03",
+          "version": "Undated online entry, consulted 2026-12-03",
+          "rights": "Bibliographic reference and project paraphrase of facts only; no dictionary text or images redistributed",
+          "title": "漢字「显」の部首・画数・読み方・意味など — 漢字辞典オンライン",
+          "checkedFactVi": "Nguồn xác nhận U+663E, âm ケン, huấn あきらか/あらわす/あらわれる; thuộc nhóm dị thể 顯."
+        }
+      ],
+      "scopeVi": "Nghĩa này chỉ mô tả literal của mục từ điển Nhật được dẫn. Không xác nhận vai trò ngữ nghĩa/ghi âm, lịch sử cấu tạo hay tương đương glyph cho occurrence trong KanjiVG. Không chuyển cách đọc, số nét, Unicode, part/partial/variant hoặc cạnh graph.",
+      "reviewStatus": "separate-llm-source-review-human-review-pending",
+      "independentHumanReview": false
+    },
+    {
+      "target": "component-6BB8",
+      "character": "殸",
+      "status": "dictionary-backed-candidate",
+      "candidateVi": "Nhạc khí khánh; tiếng nói (nghĩa chữ độc lập)",
+      "meaningRole": "dictionary-character-meaning",
+      "factsVi": "ケイの項は古代中国の楽器で磬と同じ、セイの項は声と同じとされる。",
+      "gapVi": null,
+      "evidence": [
+        {
+          "url": "https://kanji.jitenon.jp/kanjiy/12937",
+          "title": "漢字「殸」の部首・画数・読み方・意味など — 漢字辞典オンライン",
+          "locator": "基本情報 > 意味; Unicode U+6BB8",
+          "accessDate": "2026-12-03",
+          "version": "Online undated entry, consulted 2026-12-03",
+          "rights": "All rights reserved; bibliographic reference and short terminology facts/paraphrase only, no bulk source text redistributed",
+          "checkedFactVi": "ケイの項は古代中国の楽器で磬と同じ、セイの項は声と同じとされる。"
+        }
+      ],
+      "scopeVi": "Nghĩa này chỉ mô tả literal của mục từ điển Nhật được dẫn. Không xác nhận vai trò ngữ nghĩa/ghi âm, lịch sử cấu tạo hay tương đương glyph cho occurrence trong KanjiVG. Không chuyển cách đọc, số nét, Unicode, part/partial/variant hoặc cạnh graph.",
+      "reviewStatus": "separate-llm-source-review-human-review-pending",
+      "independentHumanReview": false
+    },
+    {
+      "target": "component-99E6",
+      "character": "駦",
+      "status": "dictionary-backed-candidate",
+      "candidateVi": "Lên cao; ngựa nhảy hoặc phi nhanh (nghĩa chữ độc lập)",
+      "meaningRole": "dictionary-character-meaning",
+      "factsVi": "Nguồn U+99E6 ghi bay lên, lên cao; ngựa nhảy cao hoặc phi nhanh; dị thể 騰.",
+      "gapVi": null,
+      "evidence": [
+        {
+          "url": "https://kanji.jitenon.jp/kanjiy/18349",
+          "locator": "基本情報 > 意味; Unicode identity",
+          "accessDate": "2026-12-03",
+          "version": "Undated online entry, consulted 2026-12-03",
+          "rights": "Bibliographic reference and project paraphrase of facts only; no dictionary text or images redistributed",
+          "title": "漢字「駦」の部首・画数・読み方・意味など — 漢字辞典オンライン",
+          "checkedFactVi": "Nguồn U+99E6 ghi bay lên, lên cao; ngựa nhảy cao hoặc phi nhanh; dị thể 騰."
+        }
+      ],
+      "scopeVi": "Nghĩa này chỉ mô tả literal của mục từ điển Nhật được dẫn. Không xác nhận vai trò ngữ nghĩa/ghi âm, lịch sử cấu tạo hay tương đương glyph cho occurrence trong KanjiVG. Không chuyển cách đọc, số nét, Unicode, part/partial/variant hoặc cạnh graph.",
+      "reviewStatus": "separate-llm-source-review-human-review-pending",
+      "independentHumanReview": false
+    },
+    {
+      "target": "component-9FB9",
+      "character": "龹",
+      "status": "explicit-gap",
+      "candidateVi": null,
+      "meaningRole": null,
+      "factsVi": "Nguồn ghi không có cách đọc; thành phần cấu tạo Kanji.",
+      "gapVi": "Không có nghĩa từ vựng độc lập; không tự suy nắm đấm từ 拳 hoặc cuộn từ 巻.",
+      "evidence": [
+        {
+          "url": "https://kanji.jitenon.jp/kanjiy/18622",
+          "locator": "基本情報 > 意味; Unicode identity",
+          "accessDate": "2026-12-03",
+          "version": "Undated online entry, consulted 2026-12-03",
+          "rights": "Bibliographic reference and project paraphrase of facts only; no dictionary text or images redistributed",
+          "title": "漢字「龹」の部首・画数・読み方・意味など — 漢字辞典オンライン",
+          "checkedFactVi": "Nguồn ghi không có cách đọc; thành phần cấu tạo Kanji."
+        }
+      ],
+      "scopeVi": "Nghĩa này chỉ mô tả literal của mục từ điển Nhật được dẫn. Không xác nhận vai trò ngữ nghĩa/ghi âm, lịch sử cấu tạo hay tương đương glyph cho occurrence trong KanjiVG. Không chuyển cách đọc, số nét, Unicode, part/partial/variant hoặc cạnh graph.",
+      "reviewStatus": "separate-llm-source-review-human-review-pending",
+      "independentHumanReview": false
+    },
+    {
+      "target": "component-29F8F",
+      "character": "𩾏",
+      "status": "dictionary-backed-candidate",
+      "candidateVi": "Sao; vì sao; đây; ở đây (chức năng chữ trong Hán văn)",
+      "meaningRole": "dictionary-character-meaning",
+      "factsVi": "Mục U+29F8F, cập nhật 2018-09-12, nhóm dị thể 焉; ghi các chức năng nghi vấn/phản vấn, đây/này, ở đây; tên loài chim chưa rõ.",
+      "gapVi": "Không biên soạn tên loài chim cụ thể; nguồn ghi chưa rõ.",
+      "evidence": [
+        {
+          "url": "https://ksbookshelf.com/DW/Kanjirin/Kanjirinb2.html",
+          "locator": "鳥部 > U+29F8F, last updated 2018-09-12",
+          "accessDate": "2026-12-03",
+          "version": "Undated online entry, consulted 2026-12-03",
+          "rights": "Bibliographic reference and project paraphrase of facts only; no dictionary text or images redistributed",
+          "title": "漢字「𩾏」の部首・画数・読み方・意味など — 日本語漢字辞典",
+          "checkedFactVi": "Mục U+29F8F, cập nhật 2018-09-12, nhóm dị thể 焉; ghi các chức năng nghi vấn/phản vấn, đây/này, ở đây; tên loài chim chưa rõ."
+        }
+      ],
+      "scopeVi": "Nghĩa này chỉ mô tả literal của mục từ điển Nhật được dẫn. Không xác nhận vai trò ngữ nghĩa/ghi âm, lịch sử cấu tạo hay tương đương glyph cho occurrence trong KanjiVG. Không chuyển cách đọc, số nét, Unicode, part/partial/variant hoặc cạnh graph.",
+      "reviewStatus": "separate-llm-source-review-human-review-pending",
+      "independentHumanReview": false
+    },
+    {
+      "target": "component-25762",
+      "character": "𥝢",
+      "status": "dictionary-backed-candidate",
+      "candidateVi": "Sắc bén; thuận lợi; có lợi (nghĩa chữ độc lập)",
+      "meaningRole": "dictionary-character-meaning",
+      "factsVi": "Mục U+25762, cập nhật 2021-04-17, nhóm dị thể 利; ghi sắc nhọn, cắt tốt, thuận lợi và được lợi.",
+      "gapVi": "Dữ kiện nghĩa chữ độc lập không chứng minh nghĩa hoặc quan hệ thay thế trong occurrence 黎.",
+      "evidence": [
+        {
+          "url": "https://ksbookshelf.com/DW/Kanjirin/Kanjirin5l.html",
+          "locator": "禾部 > U+25762, last updated 2021-04-17",
+          "accessDate": "2026-12-03",
+          "version": "Undated online entry, consulted 2026-12-03",
+          "rights": "Bibliographic reference and project paraphrase of facts only; no dictionary text or images redistributed",
+          "title": "漢字「𥝢」の部首・画数・読み方・意味など — 日本語漢字辞典",
+          "checkedFactVi": "Mục U+25762, cập nhật 2021-04-17, nhóm dị thể 利; ghi sắc nhọn, cắt tốt, thuận lợi và được lợi."
+        }
+      ],
+      "scopeVi": "Nghĩa này chỉ mô tả literal của mục từ điển Nhật được dẫn. Không xác nhận vai trò ngữ nghĩa/ghi âm, lịch sử cấu tạo hay tương đương glyph cho occurrence trong KanjiVG. Không chuyển cách đọc, số nét, Unicode, part/partial/variant hoặc cạnh graph.",
+      "reviewStatus": "separate-llm-source-review-human-review-pending",
+      "independentHumanReview": false
+    },
+    {
+      "target": "component-382F",
+      "character": "㠯",
+      "status": "dictionary-backed-candidate",
+      "candidateVi": "Dùng; bằng, nhờ",
+      "meaningRole": "dictionary-character-meaning",
+      "factsVi": "使用する意味や手段を示す意味があり、以が異体字欄に載る。",
+      "gapVi": null,
+      "evidence": [
+        {
+          "url": "https://kanji.jitenon.jp/kanjiy/12368",
+          "title": "漢字「㠯」の部首・画数・読み方・意味など — 漢字辞典オンライン",
+          "locator": "基本情報 > 意味; Unicode U+382F",
+          "accessDate": "2026-12-03",
+          "version": "Online undated entry, consulted 2026-12-03",
+          "rights": "All rights reserved; bibliographic reference and short terminology facts/paraphrase only, no bulk source text redistributed",
+          "checkedFactVi": "使用する意味や手段を示す意味があり、以が異体字欄に載る。"
+        }
+      ],
+      "scopeVi": "Nghĩa này chỉ mô tả literal của mục từ điển Nhật được dẫn. Không xác nhận vai trò ngữ nghĩa/ghi âm, lịch sử cấu tạo hay tương đương glyph cho occurrence trong KanjiVG. Không chuyển cách đọc, số nét, Unicode, part/partial/variant hoặc cạnh graph.",
+      "reviewStatus": "separate-llm-source-review-human-review-pending",
+      "independentHumanReview": false
+    }
+  ],
+  "summary": {
+    "reviewed": 58,
+    "candidateLabels": 37,
+    "explicitGaps": 21
+  },
+  "recordsSha256": "a93664f85635133c3e0236df8a6f510d3ac12efb95bb268165ebf4c8a645239c"
+}

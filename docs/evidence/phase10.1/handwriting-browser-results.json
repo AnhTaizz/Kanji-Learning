@@ -1,0 +1,69 @@
+{
+  "results": [
+    {
+      "name": "Pen button opens a blank DPI-aware canvas without initializing recognition",
+      "status": "PASS"
+    },
+    {
+      "name": "Empty canvas and too-short marks are explained without candidates",
+      "status": "PASS"
+    },
+    {
+      "name": "Mouse drawing, undo, redo and clear preserve whole-stroke units",
+      "status": "PASS"
+    },
+    {
+      "name": "Pointer cancel discards the unfinished stroke",
+      "status": "PASS"
+    },
+    {
+      "name": "Emulated pen Pointer Events use the same complete-stroke pipeline",
+      "status": "PASS"
+    },
+    {
+      "name": "Recognition returns Top 10 ranked alternatives without auto-selecting",
+      "status": "PASS"
+    },
+    {
+      "name": "Recognition Lab records a labelled local trial and exports separately from progress",
+      "status": "PASS"
+    },
+    {
+      "name": "Selecting a full-character candidate opens its canonical details and graph",
+      "status": "PASS"
+    },
+    {
+      "name": "Component recognition uses its own pool and confirmation feeds reverse search",
+      "status": "PASS"
+    },
+    {
+      "name": "Candidates outside JLPT remain explicit and open their exact component node",
+      "status": "PASS"
+    },
+    {
+      "name": "Clearing or closing invalidates pending repeated recognition requests",
+      "status": "PASS"
+    },
+    {
+      "name": "Light/dark desktop screenshots and keyboard close retain focus",
+      "status": "PASS"
+    },
+    {
+      "name": "Tablet/mobile canvas remains usable without horizontal overflow",
+      "status": "PASS"
+    },
+    {
+      "name": "Emulated touch draws strokes without scrolling the page",
+      "status": "PASS"
+    },
+    {
+      "name": "No runtime HTTP and no console/page errors",
+      "status": "PASS"
+    }
+  ],
+  "summary": {
+    "pass": 15,
+    "fail": 0
+  },
+  "note": "Automated mouse/touch; recognition input drawn from source SVG is template integration, not real handwriting. Physical stylus NOT RUN."
+}

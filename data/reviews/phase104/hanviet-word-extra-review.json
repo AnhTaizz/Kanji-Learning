@@ -1,0 +1,472 @@
+{
+  "version": 1,
+  "reviewedOn": "2026-12-04",
+  "reviewStatus": "llm-word-context-review-human-review-pending",
+  "independentHumanReview": false,
+  "inputPath": "hanviet-word-extra-input.json",
+  "inputFileSha256": "b10e2f1fdc64053a270cdb7c12fa90e594e1802c7e177249b54f742f2dade7cf",
+  "inputRowsSha256": "c367e971b9610e8c88f09c929185e5d63843b2281604f08ff2df972b9c061d7d",
+  "method": "Directly read all 12 supplied entries, 14 exact forms and all supplied Japanese whole-word senses; dictionary checks for every affected polyphonic literal. No spelling-wide propagation and no inferred kana alignment.",
+  "reviewedFormIds": [
+    "lex-jmdict-1245290:form:19bd7db9d5d0ca67",
+    "lex-jmdict-1245290:form:bbb8ef41a15dd9d1",
+    "lex-jmdict-1250220:form:71682854bedeacb8",
+    "lex-jmdict-1308305:form:c2728b91d3a814ff",
+    "lex-jmdict-1352570:form:b0a6475686ea22e5",
+    "lex-jmdict-1358760:form:acd4db0dc58980ab",
+    "lex-jmdict-1443990:form:33187c08459414f1",
+    "lex-jmdict-1444050:form:bba4579c7974422e",
+    "lex-jmdict-1457730:form:02fba40b78c00027",
+    "lex-jmdict-1522150:form:0ac038632611f11f",
+    "lex-jmdict-1590440:form:5fbd93a8d8324177",
+    "lex-jmdict-1611090:form:87127f9df48646bc",
+    "lex-jmdict-2006560:form:08edb76ff037ef61",
+    "lex-jmdict-2006560:form:9b5eae0135f110b3"
+  ],
+  "reviewedEntries": [
+    {
+      "entryId": "lex-jmdict-1245290",
+      "inputEntrySha256": "99f5aafc4a5c2413bafb4fa02d69895d4a5278cfd1153ee7dd66a0ac5e4f1d14",
+      "forms": [
+        {
+          "id": "lex-jmdict-1245290:form:19bd7db9d5d0ca67",
+          "spelling": "空",
+          "reading": "そら"
+        },
+        {
+          "id": "lex-jmdict-1245290:form:bbb8ef41a15dd9d1",
+          "spelling": "虚",
+          "reading": "そら"
+        }
+      ],
+      "senseIds": [
+        "jmdict-1245290:sense:1@b73d8e46647f",
+        "jmdict-1245290:sense:2@b73d8e46647f",
+        "jmdict-1245290:sense:3@b73d8e46647f",
+        "jmdict-1245290:sense:4@b73d8e46647f",
+        "jmdict-1245290:sense:5@b73d8e46647f",
+        "jmdict-1245290:sense:6@b73d8e46647f",
+        "jmdict-1245290:sense:7@b73d8e46647f",
+        "jmdict-1245290:sense:8@b73d8e46647f"
+      ],
+      "reviewStatus": "retained-valid-primary",
+      "noteVi": "空/そら giữ Không (trời, không gian); 虚/そら giữ Hư (trống, giả). Mục Nhật có nhiều nghĩa mở rộng; không chọn Khống hoặc Khư chỉ theo kana. Giữ riêng cách viết 虚, không chuyển âm theo 空.",
+      "evidence": [
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E7%A9%BA",
+          "title": "Từ điển Hán Nôm — 空",
+          "locator": "空 / mục âm Hán Việt và phân nghĩa tương ứng",
+          "version": "undated entry; consulted 2026-12-04",
+          "rights": "Bibliographic reading/context facts only; no dictionary definitions redistributed"
+        },
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E8%99%9A",
+          "title": "Từ điển Hán Nôm — 虚",
+          "locator": "虚 / mục âm Hán Việt và phân nghĩa tương ứng",
+          "version": "undated entry; consulted 2026-12-04",
+          "rights": "Bibliographic reading/context facts only; no dictionary definitions redistributed"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1250220",
+      "inputEntrySha256": "4af198d70cb43f4ac36286e53d54b8f41c7180deb3a30e8cb556537b56b91605",
+      "forms": [
+        {
+          "id": "lex-jmdict-1250220:form:71682854bedeacb8",
+          "spelling": "貌",
+          "reading": "かたち"
+        }
+      ],
+      "senseIds": [
+        "jmdict-1250220:sense:1@b73d8e46647f",
+        "jmdict-1250220:sense:2@b73d8e46647f",
+        "jmdict-1250220:sense:3@b73d8e46647f",
+        "jmdict-1250220:sense:4@b73d8e46647f",
+        "jmdict-1250220:sense:5@b73d8e46647f",
+        "jmdict-1250220:sense:6@b73d8e46647f"
+      ],
+      "reviewStatus": "retained-valid-primary",
+      "noteVi": "貌/かたち giữ Mạo cho hình dáng, dung mạo và bề ngoài; không chọn Mộc. Không nhầm với mục có kana khác chỉ vì cùng spelling.",
+      "evidence": [
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E8%B2%8C",
+          "title": "Từ điển Hán Nôm — 貌",
+          "locator": "貌 / mục âm Hán Việt và phân nghĩa tương ứng",
+          "version": "undated entry; consulted 2026-12-04",
+          "rights": "Bibliographic reading/context facts only; no dictionary definitions redistributed"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1308305",
+      "inputEntrySha256": "4ba41cb6ad8c7e0a42e4c65be28ef2e412fa6859f2d74dcd51222b19c021d356",
+      "forms": [
+        {
+          "id": "lex-jmdict-1308305:form:c2728b91d3a814ff",
+          "spelling": "市場",
+          "reading": "しじょう"
+        }
+      ],
+      "senseIds": [
+        "jmdict-1308305:sense:1@b73d8e46647f",
+        "jmdict-1308305:sense:2@b73d8e46647f"
+      ],
+      "reviewStatus": "retained-valid-primary",
+      "noteVi": "市場/しじょう giữ Thị Trường. 場 có Tràng/Trường và nguồn ghi tập quán Việt đọc Trường; không ép đổi thành Tràng. Đọc しじょう này phân biệt exact entry với いちば.",
+      "evidence": [
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E5%A0%B4",
+          "title": "Từ điển Hán Nôm — 場",
+          "locator": "場 / mục âm Hán Việt và phân nghĩa tương ứng",
+          "version": "undated entry; consulted 2026-12-04",
+          "rights": "Bibliographic reading/context facts only; no dictionary definitions redistributed"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1352570",
+      "inputEntrySha256": "cee7556c2b751397e949750f8e76bfe868d60171050dc6d5f38fb1a4b908d2b4",
+      "forms": [
+        {
+          "id": "lex-jmdict-1352570:form:b0a6475686ea22e5",
+          "spelling": "上る",
+          "reading": "のぼる"
+        }
+      ],
+      "senseIds": [
+        "jmdict-1352570:sense:1@b73d8e46647f",
+        "jmdict-1352570:sense:2@b73d8e46647f",
+        "jmdict-1352570:sense:3@b73d8e46647f",
+        "jmdict-1352570:sense:4@b73d8e46647f",
+        "jmdict-1352570:sense:5@b73d8e46647f",
+        "jmdict-1352570:sense:6@b73d8e46647f",
+        "jmdict-1352570:sense:7@b73d8e46647f",
+        "jmdict-1352570:sense:8@b73d8e46647f"
+      ],
+      "reviewStatus": "proposed-context-selection",
+      "noteVi": "上る/のぼる là động từ đi lên/leo lên/tăng lên. Chọn Thướng theo nhánh động từ đi lên được Thiều Chửu và Nguyễn Quốc Hùng ghi rõ; chỉ áp dụng exact form này, không áp dụng mọi 上 hoặc mọi 上る.",
+      "evidence": [
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E4%B8%8A",
+          "title": "Từ điển Hán Nôm — 上",
+          "locator": "上 / mục âm Hán Việt và phân nghĩa tương ứng",
+          "version": "undated entry; consulted 2026-12-04",
+          "rights": "Bibliographic reading/context facts only; no dictionary definitions redistributed"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1358760",
+      "inputEntrySha256": "5d4ded5d55f8c71ce301fa121868f1e5e2634455213f4c469bafa1905e029123",
+      "forms": [
+        {
+          "id": "lex-jmdict-1358760:form:acd4db0dc58980ab",
+          "spelling": "後",
+          "reading": "しり"
+        }
+      ],
+      "senseIds": [
+        "jmdict-1358760:sense:1@b73d8e46647f",
+        "jmdict-1358760:sense:2@b73d8e46647f",
+        "jmdict-1358760:sense:3@b73d8e46647f",
+        "jmdict-1358760:sense:4@b73d8e46647f"
+      ],
+      "reviewStatus": "retained-valid-primary",
+      "noteVi": "後/しり giữ Hậu cho phần sau, phần cuối, hậu quả; Hấu là nhánh động từ đi sau/ở lại sau, không phù hợp cả entry này. Nghĩa Nhật phần mông không phải bằng chứng phải thay literal Hậu.",
+      "evidence": [
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E5%BE%8C",
+          "title": "Từ điển Hán Nôm — 後",
+          "locator": "後 / mục âm Hán Việt và phân nghĩa tương ứng",
+          "version": "undated entry; consulted 2026-12-04",
+          "rights": "Bibliographic reading/context facts only; no dictionary definitions redistributed"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1443990",
+      "inputEntrySha256": "365e4c2ec7c3d54468fb508ce26b1a5f08ba80a5c3605af3e2b30589a33237e4",
+      "forms": [
+        {
+          "id": "lex-jmdict-1443990:form:33187c08459414f1",
+          "spelling": "左右",
+          "reading": "とにかく"
+        }
+      ],
+      "senseIds": [
+        "jmdict-1443990:sense:1@b73d8e46647f",
+        "jmdict-1443990:sense:2@b73d8e46647f",
+        "jmdict-1443990:sense:3@b73d8e46647f"
+      ],
+      "reviewStatus": "retained-literal-separate-from-japanese-meaning",
+      "noteVi": "左右/とにかく giữ Tả Hữu ở cấp chữ. Đây là cách viết riêng của từ có nghĩa Nhật dù sao/bất luận; không ghép nghĩa trái-phải thành nghĩa cả từ và không suy kana từng chữ.",
+      "evidence": [
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E5%B7%A6",
+          "title": "Từ điển Hán Nôm — 左",
+          "locator": "左 / mục âm Hán Việt và phân nghĩa tương ứng",
+          "version": "undated entry; consulted 2026-12-04",
+          "rights": "Bibliographic reading/context facts only; no dictionary definitions redistributed"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1444050",
+      "inputEntrySha256": "aea604ba86c588f71dc28a23b26fea35f938c57db88ad241fddb9a89a8c27acc",
+      "forms": [
+        {
+          "id": "lex-jmdict-1444050:form:bba4579c7974422e",
+          "spelling": "左右",
+          "reading": "とかく"
+        }
+      ],
+      "senseIds": [
+        "jmdict-1444050:sense:1@b73d8e46647f",
+        "jmdict-1444050:sense:2@b73d8e46647f",
+        "jmdict-1444050:sense:3@b73d8e46647f",
+        "jmdict-1444050:sense:4@b73d8e46647f",
+        "jmdict-1444050:sense:5@b73d8e46647f"
+      ],
+      "reviewStatus": "retained-literal-separate-from-japanese-meaning",
+      "noteVi": "左右/とかく giữ Tả Hữu ở cấp chữ. Các nghĩa Nhật làm việc này việc kia/có xu hướng/dù sao được lấy nguyên entry; không suy từ nghĩa chữ, không đổi Tả thành Tá vì cách đọc đặc biệt.",
+      "evidence": [
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E5%B7%A6",
+          "title": "Từ điển Hán Nôm — 左",
+          "locator": "左 / mục âm Hán Việt và phân nghĩa tương ứng",
+          "version": "undated entry; consulted 2026-12-04",
+          "rights": "Bibliographic reading/context facts only; no dictionary definitions redistributed"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1457730",
+      "inputEntrySha256": "c3c3d351db168ed5c32f7a209aafa02a49c10bae87b87b076c408f2782ef464f",
+      "forms": [
+        {
+          "id": "lex-jmdict-1457730:form:02fba40b78c00027",
+          "spelling": "中",
+          "reading": "うち"
+        }
+      ],
+      "senseIds": [
+        "jmdict-1457730:sense:1@b73d8e46647f",
+        "jmdict-1457730:sense:2@b73d8e46647f",
+        "jmdict-1457730:sense:3@b73d8e46647f",
+        "jmdict-1457730:sense:4@b73d8e46647f",
+        "jmdict-1457730:sense:5@b73d8e46647f",
+        "jmdict-1457730:sense:6@b73d8e46647f",
+        "jmdict-1457730:sense:7@b73d8e46647f",
+        "jmdict-1457730:sense:8@b73d8e46647f",
+        "jmdict-1457730:sense:9@b73d8e46647f",
+        "jmdict-1457730:sense:10@b73d8e46647f",
+        "jmdict-1457730:sense:11@b73d8e46647f",
+        "jmdict-1457730:sense:12@b73d8e46647f"
+      ],
+      "reviewStatus": "retained-valid-primary",
+      "noteVi": "中/うち giữ Trung cho trong, trong số, nội tâm. Không chọn Trúng (đúng, trúng phải) từ các nghĩa mở rộng đại từ/gia đình; không nhầm với những entry 中 đọc khác.",
+      "evidence": [
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E4%B8%AD",
+          "title": "Từ điển Hán Nôm — 中",
+          "locator": "中 / mục âm Hán Việt và phân nghĩa tương ứng",
+          "version": "undated entry; consulted 2026-12-04",
+          "rights": "Bibliographic reading/context facts only; no dictionary definitions redistributed"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1522150",
+      "inputEntrySha256": "8439a5a6c92d05535877373c3b76c3f4fb3df3697dd901823be1f93911daeefb",
+      "forms": [
+        {
+          "id": "lex-jmdict-1522150:form:0ac038632611f11f",
+          "spelling": "本",
+          "reading": "ほん"
+        }
+      ],
+      "senseIds": [
+        "jmdict-1522150:sense:1@b73d8e46647f",
+        "jmdict-1522150:sense:2@b73d8e46647f",
+        "jmdict-1522150:sense:3@b73d8e46647f",
+        "jmdict-1522150:sense:4@b73d8e46647f",
+        "jmdict-1522150:sense:5@b73d8e46647f",
+        "jmdict-1522150:sense:6@b73d8e46647f",
+        "jmdict-1522150:sense:7@b73d8e46647f",
+        "jmdict-1522150:sense:8@b73d8e46647f",
+        "jmdict-1522150:sense:9@b73d8e46647f"
+      ],
+      "reviewStatus": "retained-valid-primary",
+      "noteVi": "本/ほん giữ Bản; nguồn xác nhận Bản/Bổn cùng nhánh sách, gốc, chính, này. Lượng từ Nhật cho vật dài và các phạm vi đếm khác không buộc chọn âm Hán Việt mới.",
+      "evidence": [
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E6%9C%AC",
+          "title": "Từ điển Hán Nôm — 本",
+          "locator": "本 / mục âm Hán Việt và phân nghĩa tương ứng",
+          "version": "undated entry; consulted 2026-12-04",
+          "rights": "Bibliographic reading/context facts only; no dictionary definitions redistributed"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1590440",
+      "inputEntrySha256": "4c3b9214da32cfcc68dad5efaad11a006a960a58e72e37f3dec5e3bbbe439fcd",
+      "forms": [
+        {
+          "id": "lex-jmdict-1590440:form:5fbd93a8d8324177",
+          "spelling": "傍",
+          "reading": "かたわら"
+        }
+      ],
+      "senseIds": [
+        "jmdict-1590440:sense:1@b73d8e46647f",
+        "jmdict-1590440:sense:2@b73d8e46647f"
+      ],
+      "reviewStatus": "retained-valid-primary",
+      "noteVi": "傍/かたわら giữ Bàng cho bên cạnh và sự mở rộng đồng thời/bên cạnh việc. Không chọn Bạng nhánh nương dựa/chống lại.",
+      "evidence": [
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E5%82%8D",
+          "title": "Từ điển Hán Nôm — 傍",
+          "locator": "傍 / mục âm Hán Việt và phân nghĩa tương ứng",
+          "version": "undated entry; consulted 2026-12-04",
+          "rights": "Bibliographic reading/context facts only; no dictionary definitions redistributed"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-1611090",
+      "inputEntrySha256": "16815731cb4c0715d95a09fa5c1f6d412ba95f7b463ff91f8a993de52fad115c",
+      "forms": [
+        {
+          "id": "lex-jmdict-1611090:form:87127f9df48646bc",
+          "spelling": "捻る",
+          "reading": "ねじる"
+        }
+      ],
+      "senseIds": [
+        "jmdict-1611090:sense:1@b73d8e46647f",
+        "jmdict-1611090:sense:2@b73d8e46647f"
+      ],
+      "reviewStatus": "retained-valid-primary",
+      "noteVi": "捻る/ねじる giữ Niệp; nguồn xác nhận Niệp cho xoắn/vặn/xe và Nguyễn Quốc Hùng cho vo/vê/cuốn. Niệm có phần nghĩa giao nhau nên không coi Niệp là sai. Không áp đề xuất từ entry ひねる sang entry này.",
+      "evidence": [
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E6%8D%BB",
+          "title": "Từ điển Hán Nôm — 捻",
+          "locator": "捻 / mục âm Hán Việt và phân nghĩa tương ứng",
+          "version": "undated entry; consulted 2026-12-04",
+          "rights": "Bibliographic reading/context facts only; no dictionary definitions redistributed"
+        }
+      ]
+    },
+    {
+      "entryId": "lex-jmdict-2006560",
+      "inputEntrySha256": "129bc15a8b29a60a7935dddaf8da00882ecbaf54bd65a3c905e536a3fa27d9be",
+      "forms": [
+        {
+          "id": "lex-jmdict-2006560:form:08edb76ff037ef61",
+          "spelling": "宛",
+          "reading": "ずつ"
+        },
+        {
+          "id": "lex-jmdict-2006560:form:9b5eae0135f110b3",
+          "spelling": "宛",
+          "reading": "づつ"
+        }
+      ],
+      "senseIds": [
+        "jmdict-2006560:sense:1@b73d8e46647f",
+        "jmdict-2006560:sense:2@b73d8e46647f"
+      ],
+      "reviewStatus": "retained-literal-separate-from-japanese-meaning",
+      "noteVi": "宛/ずつ và づつ giữ Uyển ở cấp chữ. Nghĩa Nhật mỗi/mỗi lần không có căn cứ chọn Uyên, vốn có nhánh tên đất; không ghép nghĩa Hán của Uyển thành nghĩa hậu tố Nhật.",
+      "evidence": [
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E5%AE%9B",
+          "title": "Từ điển Hán Nôm — 宛",
+          "locator": "宛 / mục âm Hán Việt và phân nghĩa tương ứng",
+          "version": "undated entry; consulted 2026-12-04",
+          "rights": "Bibliographic reading/context facts only; no dictionary definitions redistributed"
+        }
+      ]
+    }
+  ],
+  "proposedOverrides": [
+    {
+      "spelling": "上る",
+      "inputReading": "のぼる",
+      "formIds": [
+        "lex-jmdict-1352570:form:b0a6475686ea22e5"
+      ],
+      "character": "上",
+      "characterIndex": 0,
+      "previousPrimary": "Thượng",
+      "hanViet": "Thướng",
+      "reasonVi": "上る/のぼる là động từ đi lên/leo lên/tăng lên. Chọn Thướng theo nhánh động từ đi lên được Thiều Chửu và Nguyễn Quốc Hùng ghi rõ; chỉ áp dụng exact form này, không áp dụng mọi 上 hoặc mọi 上る.",
+      "evidence": [
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E4%B8%8A",
+          "title": "Từ điển Hán Nôm — 上",
+          "locator": "上 / Thiều Chửu: một âm Thướng, lên; Nguyễn Quốc Hùng: lên, bước lên, tiến lên, lên cao",
+          "version": "undated entry; consulted 2026-12-04",
+          "rights": "Bibliographic reading/context facts only; no dictionary definitions redistributed"
+        },
+        {
+          "sourceId": "jmdict",
+          "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+          "version": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417",
+          "locator": "JMdict#1352570",
+          "formId": "lex-jmdict-1352570:form:b0a6475686ea22e5",
+          "spelling": "上る",
+          "reading": "のぼる",
+          "senseIds": [
+            "jmdict-1352570:sense:1@b73d8e46647f",
+            "jmdict-1352570:sense:2@b73d8e46647f",
+            "jmdict-1352570:sense:3@b73d8e46647f",
+            "jmdict-1352570:sense:4@b73d8e46647f",
+            "jmdict-1352570:sense:5@b73d8e46647f",
+            "jmdict-1352570:sense:6@b73d8e46647f",
+            "jmdict-1352570:sense:7@b73d8e46647f",
+            "jmdict-1352570:sense:8@b73d8e46647f"
+          ],
+          "scope": "Pinned whole-word Japanese senses/restrictions; no per-character kana alignment inferred"
+        }
+      ],
+      "status": "proposal-not-applied"
+    }
+  ],
+  "summary": {
+    "reviewedEntries": 12,
+    "reviewedForms": 14,
+    "proposedContexts": 1,
+    "independentHumanLinguisticReview": "NOT RUN",
+    "sharedInputsModified": false
+  },
+  "validation": {
+    "status": "PASS",
+    "checks": [
+      "all 14 exact forms reviewed once",
+      "all 12 entries recorded with source hash",
+      "override references only its supplied exact form ID and literal character",
+      "dictionary URLs/versions/locators recorded",
+      "Japanese whole-word meanings kept separate from literal Hán Việt",
+      "no inferred kana alignment or shared input edits"
+    ]
+  }
+}

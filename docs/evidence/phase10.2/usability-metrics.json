@@ -1,0 +1,26 @@
+{
+  "before": {
+    "label": "phase-10.1",
+    "coldStartMs": 1929,
+    "graphSwitchMs": 151,
+    "visibleWords": 1,
+    "techTerms": 0,
+    "svgWidth": 902,
+    "svgHeight": 318,
+    "workWidth": 1366,
+    "workHeight": 626,
+    "canvasAreaRatio": 0.336
+  },
+  "after": {
+    "label": "phase-10.2",
+    "coldStartMs": 1211,
+    "graphSwitchMs": 105,
+    "visibleWords": 5,
+    "techTerms": 0,
+    "svgWidth": 1340,
+    "svgHeight": 555,
+    "workWidth": 1366,
+    "workHeight": 626,
+    "canvasAreaRatio": 0.87
+  }
+}

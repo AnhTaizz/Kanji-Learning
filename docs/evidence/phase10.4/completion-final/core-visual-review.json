@@ -1,0 +1,849 @@
+{
+  "version": 1,
+  "reviewedOn": "2026-12-04",
+  "status": "REVIEWED_PASS",
+  "htmlSha256": "44954f37438e189fe80337f87fa623be970795cddbd762ea66e2ce9e6ab30cc8",
+  "htmlArtifact": ".work/html-before-stable.html",
+  "captureDirectory": ".work/final-gates-3",
+  "method": "Inspected all 60 freshly generated core screenshots from the actual offline HTML in isolated Playwright contexts: ten workspaces × two themes × 1366×768, 1920×1080, 390×844. Used in-memory labeled contact sheets, then opened 1920-light-library and 1366-dark-focus at original pixels to check kana, Vietnamese and mnemonic readability. Also inspected 24 additional current-run responsive/tool captures. No Phase 6 or previous-build approval reused. Pending gates-3 captures must be compared by SHA256 and changed files opened before final approval.",
+  "coreImageCount": 60,
+  "additionalImageCount": 24,
+  "blockingFindings": [],
+  "observations": {
+    "library": "授 overview shows separate large On/Kun areas and five useful translated vocabulary items. Mobile uses a scrollable detail column with discoverable navigation.",
+    "word": "動物園 shows どうぶつえん, Vườn thú, Hán Việt Động vật viên, and verified per-character kana. Other words containing the selected Kanji are readable.",
+    "graph": "Depth-four 語 root remains visible. Normal-size nodes show glyph, Hán Việt and Vietnamese meaning; center and Fit All are separate. Mobile clips branches only within the intended pan/zoom canvas.",
+    "dna": "Depth-four DNA tree keeps 語 root visible and full-size contextual nodes. Deeper nodes use workspace scrolling; mobile permits deliberate horizontal scrolling within graph.",
+    "explorer": "言 and 吾 are visibly selected and return 語. Multi-component controls stack on mobile without page overflow.",
+    "handwriting": "Large drawing canvas, clear recognition action, Top 10 heading and compact candidates. Mobile puts candidate list below canvas in the scrollable panel.",
+    "compare": "未/末 comparison emphasizes large glyphs and differing horizontal strokes, with Hán Việt and meanings below. Mobile is a single scrollable column.",
+    "focus": "Sidebar hidden; 授 readings, visual parts, authored mnemonic and vocabulary take priority. Mobile mnemonic and kana remain legible.",
+    "reading": "Sentence furigana and Vietnamese translation are separate from the word lookup. Mobile stacks sentence and lookup; whole-word kana is not conflated with Hán Việt.",
+    "practice": "Large 会 prompt and reveal-answer button dominate the session, with secondary hint actions collapsed. Mobile controls wrap within the viewport."
+  },
+  "images": [
+    {
+      "file": "1366-light-library.png",
+      "sha256": "1f26b21248986b170fc9a4508ce9e5da2ba0d7e0468a2964891627671ffb1a83",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection in 1100/1200-pixel contact-sheet cells; original-size spot checks for text readability",
+      "observation": "授 overview shows separate large On/Kun areas and five useful translated vocabulary items. Mobile uses a scrollable detail column with discoverable navigation.",
+      "originalSizeInspected": false,
+      "previousSha256": "1f26b21248986b170fc9a4508ce9e5da2ba0d7e0468a2964891627671ffb1a83",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "1366-light-word.png",
+      "sha256": "0fa6aea52dd2f98e53f04494f645bb9b66eed907c91da7136fdaede6f5407109",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection in 1100/1200-pixel contact-sheet cells; original-size spot checks for text readability",
+      "observation": "動物園 shows どうぶつえん, Vườn thú, Hán Việt Động vật viên, and verified per-character kana. Other words containing the selected Kanji are readable.",
+      "originalSizeInspected": false,
+      "previousSha256": "0fa6aea52dd2f98e53f04494f645bb9b66eed907c91da7136fdaede6f5407109",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "1366-light-graph.png",
+      "sha256": "27374e460821f4eb5a0bef61970cb6a1157b7a0ccf3390d5384d1eb4d91c06af",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection in 1100/1200-pixel contact-sheet cells; original-size spot checks for text readability",
+      "observation": "Depth-four 語 root remains visible. Normal-size nodes show glyph, Hán Việt and Vietnamese meaning; center and Fit All are separate. Mobile clips branches only within the intended pan/zoom canvas.",
+      "originalSizeInspected": false,
+      "previousSha256": "27374e460821f4eb5a0bef61970cb6a1157b7a0ccf3390d5384d1eb4d91c06af",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "1366-light-dna.png",
+      "sha256": "acd959d6b6d88179d4fcac4ffb70c6c0abd126e688e31347467d9ce1e620e938",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection in 1100/1200-pixel contact-sheet cells; original-size spot checks for text readability",
+      "observation": "Depth-four DNA tree keeps 語 root visible and full-size contextual nodes. Deeper nodes use workspace scrolling; mobile permits deliberate horizontal scrolling within graph.",
+      "originalSizeInspected": false,
+      "previousSha256": "acd959d6b6d88179d4fcac4ffb70c6c0abd126e688e31347467d9ce1e620e938",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "1366-light-explorer.png",
+      "sha256": "9a162f51e03a0b6ed0d992bf68a9375b7fc18aa248d70bc20f8c768914e36bfb",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection in 1100/1200-pixel contact-sheet cells; original-size spot checks for text readability",
+      "observation": "言 and 吾 are visibly selected and return 語. Multi-component controls stack on mobile without page overflow.",
+      "originalSizeInspected": false,
+      "previousSha256": "9a162f51e03a0b6ed0d992bf68a9375b7fc18aa248d70bc20f8c768914e36bfb",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "1366-light-handwriting.png",
+      "sha256": "a06e54b217dcde5c5250bdd9c64962815538c7db98ae8401fddff6a0ef42a721",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection in 1100/1200-pixel contact-sheet cells; original-size spot checks for text readability",
+      "observation": "Large drawing canvas, clear recognition action, Top 10 heading and compact candidates. Mobile puts candidate list below canvas in the scrollable panel.",
+      "originalSizeInspected": false,
+      "previousSha256": "a06e54b217dcde5c5250bdd9c64962815538c7db98ae8401fddff6a0ef42a721",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "1366-light-compare.png",
+      "sha256": "a705c6bef0e941f5363c87b9c1d306ce4c6e97c607f4c7f82d980d0886857c4c",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection in 1100/1200-pixel contact-sheet cells; original-size spot checks for text readability",
+      "observation": "未/末 comparison emphasizes large glyphs and differing horizontal strokes, with Hán Việt and meanings below. Mobile is a single scrollable column.",
+      "originalSizeInspected": false,
+      "previousSha256": "a705c6bef0e941f5363c87b9c1d306ce4c6e97c607f4c7f82d980d0886857c4c",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "1366-light-focus.png",
+      "sha256": "c208e7344d880d14e618c719b2655f703752f08fb6fd745839eab14695201ddf",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection in 1100/1200-pixel contact-sheet cells; original-size spot checks for text readability",
+      "observation": "Sidebar hidden; 授 readings, visual parts, authored mnemonic and vocabulary take priority. Mobile mnemonic and kana remain legible.",
+      "originalSizeInspected": false,
+      "previousSha256": "c208e7344d880d14e618c719b2655f703752f08fb6fd745839eab14695201ddf",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "1366-light-reading.png",
+      "sha256": "4f133fb06e25f288b111821d337b2d669d6fe12b585b9d5001f9b98efcb43ca1",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection in 1100/1200-pixel contact-sheet cells; original-size spot checks for text readability",
+      "observation": "Sentence furigana and Vietnamese translation are separate from the word lookup. Mobile stacks sentence and lookup; whole-word kana is not conflated with Hán Việt.",
+      "originalSizeInspected": false,
+      "previousSha256": "4f133fb06e25f288b111821d337b2d669d6fe12b585b9d5001f9b98efcb43ca1",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "1366-light-practice.png",
+      "sha256": "f588ceada9596c1ac20f2478a739ce16029745f56f6db142ca5cc3fe23595f2f",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection in 1100/1200-pixel contact-sheet cells; original-size spot checks for text readability",
+      "observation": "Large 会 prompt and reveal-answer button dominate the session, with secondary hint actions collapsed. Mobile controls wrap within the viewport.",
+      "originalSizeInspected": false,
+      "previousSha256": "f588ceada9596c1ac20f2478a739ce16029745f56f6db142ca5cc3fe23595f2f",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "1366-dark-library.png",
+      "sha256": "c48bfc507791f11b763742b8328acdeff6e18ddfc584c0d80cca8cfc6c40f86a",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection in 1100/1200-pixel contact-sheet cells; original-size spot checks for text readability",
+      "observation": "授 overview shows separate large On/Kun areas and five useful translated vocabulary items. Mobile uses a scrollable detail column with discoverable navigation.",
+      "originalSizeInspected": false,
+      "previousSha256": "5981f9212bfdf7189b0b6d178a515fcc2fadf22cb367b4c1cf13aec18f399594",
+      "finalInspection": "Original PNG directly viewed by root; readable learning content, no blocking clipping or overlap. Practice timestamps and input focus states are synthetic capture differences."
+    },
+    {
+      "file": "1366-dark-word.png",
+      "sha256": "fcd6f54fe44cdd2845141ef4fcc62756783f33f70ccfe78fbc737f8f61a85e8c",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection in 1100/1200-pixel contact-sheet cells; original-size spot checks for text readability",
+      "observation": "動物園 shows どうぶつえん, Vườn thú, Hán Việt Động vật viên, and verified per-character kana. Other words containing the selected Kanji are readable.",
+      "originalSizeInspected": false,
+      "previousSha256": "fcd6f54fe44cdd2845141ef4fcc62756783f33f70ccfe78fbc737f8f61a85e8c",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "1366-dark-graph.png",
+      "sha256": "0dbb8a8bace0516f6f55a3bbfe52e543a6ddc3d9127fcf38716d10ade706c9da",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection in 1100/1200-pixel contact-sheet cells; original-size spot checks for text readability",
+      "observation": "Depth-four 語 root remains visible. Normal-size nodes show glyph, Hán Việt and Vietnamese meaning; center and Fit All are separate. Mobile clips branches only within the intended pan/zoom canvas.",
+      "originalSizeInspected": false,
+      "previousSha256": "0dbb8a8bace0516f6f55a3bbfe52e543a6ddc3d9127fcf38716d10ade706c9da",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "1366-dark-dna.png",
+      "sha256": "510ac310cb6ef03a3b349d818e9827dc8816d3eb0a60a694b2e08f6a53c4c3e1",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection in 1100/1200-pixel contact-sheet cells; original-size spot checks for text readability",
+      "observation": "Depth-four DNA tree keeps 語 root visible and full-size contextual nodes. Deeper nodes use workspace scrolling; mobile permits deliberate horizontal scrolling within graph.",
+      "originalSizeInspected": false,
+      "previousSha256": "510ac310cb6ef03a3b349d818e9827dc8816d3eb0a60a694b2e08f6a53c4c3e1",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "1366-dark-explorer.png",
+      "sha256": "df1dc351098d8f847e4034cf2b2fe8a03057c935608a15ed413f31f5858b92b1",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection in 1100/1200-pixel contact-sheet cells; original-size spot checks for text readability",
+      "observation": "言 and 吾 are visibly selected and return 語. Multi-component controls stack on mobile without page overflow.",
+      "originalSizeInspected": false,
+      "previousSha256": "df1dc351098d8f847e4034cf2b2fe8a03057c935608a15ed413f31f5858b92b1",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "1366-dark-handwriting.png",
+      "sha256": "d60d0b979ceacc7fe967b2c648c9bb11ed1803a76d5d43132169b7b5c9885e8b",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection in 1100/1200-pixel contact-sheet cells; original-size spot checks for text readability",
+      "observation": "Large drawing canvas, clear recognition action, Top 10 heading and compact candidates. Mobile puts candidate list below canvas in the scrollable panel.",
+      "originalSizeInspected": false,
+      "previousSha256": "d60d0b979ceacc7fe967b2c648c9bb11ed1803a76d5d43132169b7b5c9885e8b",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "1366-dark-compare.png",
+      "sha256": "96490d3e656f27a95b12754c766b40258d1cb97dd14c9de37312c73ab599720d",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection in 1100/1200-pixel contact-sheet cells; original-size spot checks for text readability",
+      "observation": "未/末 comparison emphasizes large glyphs and differing horizontal strokes, with Hán Việt and meanings below. Mobile is a single scrollable column.",
+      "originalSizeInspected": false,
+      "previousSha256": "96490d3e656f27a95b12754c766b40258d1cb97dd14c9de37312c73ab599720d",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "1366-dark-focus.png",
+      "sha256": "0a033a5bae689df9fb9af910199deb4a928040ffaab2638c94bb505ce2e94abf",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection in 1100/1200-pixel contact-sheet cells; original-size spot checks for text readability",
+      "observation": "Sidebar hidden; 授 readings, visual parts, authored mnemonic and vocabulary take priority. Mobile mnemonic and kana remain legible.",
+      "originalSizeInspected": true,
+      "previousSha256": "0a033a5bae689df9fb9af910199deb4a928040ffaab2638c94bb505ce2e94abf",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "1366-dark-reading.png",
+      "sha256": "ea72070b5a2bd33596a0f1cbf876582e441814fc4f86c09a37ee77fa3d9752db",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection in 1100/1200-pixel contact-sheet cells; original-size spot checks for text readability",
+      "observation": "Sentence furigana and Vietnamese translation are separate from the word lookup. Mobile stacks sentence and lookup; whole-word kana is not conflated with Hán Việt.",
+      "originalSizeInspected": false,
+      "previousSha256": "ea72070b5a2bd33596a0f1cbf876582e441814fc4f86c09a37ee77fa3d9752db",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "1366-dark-practice.png",
+      "sha256": "79b51c8b97c09f91139104d3f9f63521776654d859fc5c46cc09f33a8f365c80",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection in 1100/1200-pixel contact-sheet cells; original-size spot checks for text readability",
+      "observation": "Large 会 prompt and reveal-answer button dominate the session, with secondary hint actions collapsed. Mobile controls wrap within the viewport.",
+      "originalSizeInspected": false,
+      "previousSha256": "79b51c8b97c09f91139104d3f9f63521776654d859fc5c46cc09f33a8f365c80",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "1920-light-library.png",
+      "sha256": "a3f7d033e113a0f5bd9d638874de8ed085a7a673b672a4c13721b5e1dc918962",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection in 1100/1200-pixel contact-sheet cells; original-size spot checks for text readability",
+      "observation": "授 overview shows separate large On/Kun areas and five useful translated vocabulary items. Mobile uses a scrollable detail column with discoverable navigation.",
+      "originalSizeInspected": true,
+      "previousSha256": "5230fe53bf685117a89993662aadea17de3b0162a2206d48a8bbfc291b291f69",
+      "finalInspection": "Original PNG directly viewed by root; readable learning content, no blocking clipping or overlap. Practice timestamps and input focus states are synthetic capture differences."
+    },
+    {
+      "file": "1920-light-word.png",
+      "sha256": "c67bb264c2e3ade16b3475c057e007d40b9b4889bf880de50adff87e7feeadb4",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection in 1100/1200-pixel contact-sheet cells; original-size spot checks for text readability",
+      "observation": "動物園 shows どうぶつえん, Vườn thú, Hán Việt Động vật viên, and verified per-character kana. Other words containing the selected Kanji are readable.",
+      "originalSizeInspected": false,
+      "previousSha256": "c67bb264c2e3ade16b3475c057e007d40b9b4889bf880de50adff87e7feeadb4",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "1920-light-graph.png",
+      "sha256": "d2ca5824cf5ded5797fbebdf7e4c5103d7da674a85570dd21289428bf1f68e44",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection in 1100/1200-pixel contact-sheet cells; original-size spot checks for text readability",
+      "observation": "Depth-four 語 root remains visible. Normal-size nodes show glyph, Hán Việt and Vietnamese meaning; center and Fit All are separate. Mobile clips branches only within the intended pan/zoom canvas.",
+      "originalSizeInspected": false,
+      "previousSha256": "d2ca5824cf5ded5797fbebdf7e4c5103d7da674a85570dd21289428bf1f68e44",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "1920-light-dna.png",
+      "sha256": "45b934a657fffccca81ce7874ad7d25648f8e895b48dad81ed964ed85fc3ecc6",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection in 1100/1200-pixel contact-sheet cells; original-size spot checks for text readability",
+      "observation": "Depth-four DNA tree keeps 語 root visible and full-size contextual nodes. Deeper nodes use workspace scrolling; mobile permits deliberate horizontal scrolling within graph.",
+      "originalSizeInspected": false,
+      "previousSha256": "45b934a657fffccca81ce7874ad7d25648f8e895b48dad81ed964ed85fc3ecc6",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "1920-light-explorer.png",
+      "sha256": "793f58b8bf34f5f037358cecf8dc01976645d328dca1930821081c70284a8b18",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection in 1100/1200-pixel contact-sheet cells; original-size spot checks for text readability",
+      "observation": "言 and 吾 are visibly selected and return 語. Multi-component controls stack on mobile without page overflow.",
+      "originalSizeInspected": false,
+      "previousSha256": "793f58b8bf34f5f037358cecf8dc01976645d328dca1930821081c70284a8b18",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "1920-light-handwriting.png",
+      "sha256": "61d7b09a07f0dca499db98376cf20e46dc82cfbcd7706fcc56e2e6be21e1089f",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection in 1100/1200-pixel contact-sheet cells; original-size spot checks for text readability",
+      "observation": "Large drawing canvas, clear recognition action, Top 10 heading and compact candidates. Mobile puts candidate list below canvas in the scrollable panel.",
+      "originalSizeInspected": false,
+      "previousSha256": "61d7b09a07f0dca499db98376cf20e46dc82cfbcd7706fcc56e2e6be21e1089f",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "1920-light-compare.png",
+      "sha256": "173a4e786bf13d2c251ca8aaed7b92bbe09925598dcfe6632f679df43c722bea",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection in 1100/1200-pixel contact-sheet cells; original-size spot checks for text readability",
+      "observation": "未/末 comparison emphasizes large glyphs and differing horizontal strokes, with Hán Việt and meanings below. Mobile is a single scrollable column.",
+      "originalSizeInspected": false,
+      "previousSha256": "173a4e786bf13d2c251ca8aaed7b92bbe09925598dcfe6632f679df43c722bea",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "1920-light-focus.png",
+      "sha256": "d540f6d4a16e35940bea1150f79be7d27710c51c28d14a2763de503ab0e58d02",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection in 1100/1200-pixel contact-sheet cells; original-size spot checks for text readability",
+      "observation": "Sidebar hidden; 授 readings, visual parts, authored mnemonic and vocabulary take priority. Mobile mnemonic and kana remain legible.",
+      "originalSizeInspected": false,
+      "previousSha256": "d540f6d4a16e35940bea1150f79be7d27710c51c28d14a2763de503ab0e58d02",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "1920-light-reading.png",
+      "sha256": "b16d0bf7827eba2599c14ad2164e2327750055638a0ec1af6b9aaee9807fbaa9",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection in 1100/1200-pixel contact-sheet cells; original-size spot checks for text readability",
+      "observation": "Sentence furigana and Vietnamese translation are separate from the word lookup. Mobile stacks sentence and lookup; whole-word kana is not conflated with Hán Việt.",
+      "originalSizeInspected": false,
+      "previousSha256": "b16d0bf7827eba2599c14ad2164e2327750055638a0ec1af6b9aaee9807fbaa9",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "1920-light-practice.png",
+      "sha256": "31cb20f9798a8c3f7ca2c0e93ffb67b7fa06c9ed50af8c0f373b5f35346234c9",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection in 1100/1200-pixel contact-sheet cells; original-size spot checks for text readability",
+      "observation": "Large 会 prompt and reveal-answer button dominate the session, with secondary hint actions collapsed. Mobile controls wrap within the viewport.",
+      "originalSizeInspected": false,
+      "previousSha256": "31cb20f9798a8c3f7ca2c0e93ffb67b7fa06c9ed50af8c0f373b5f35346234c9",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "1920-dark-library.png",
+      "sha256": "da64f1df9004264679f4131e03754f4f0db6c92abe3e52fa6aedad87a27cbc85",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection in 1100/1200-pixel contact-sheet cells; original-size spot checks for text readability",
+      "observation": "授 overview shows separate large On/Kun areas and five useful translated vocabulary items. Mobile uses a scrollable detail column with discoverable navigation.",
+      "originalSizeInspected": false,
+      "previousSha256": "4556d40e92dd072c82376486f1fb021d437cefa392195f055c63877be3381e06",
+      "finalInspection": "Original PNG directly viewed by root; readable learning content, no blocking clipping or overlap. Practice timestamps and input focus states are synthetic capture differences."
+    },
+    {
+      "file": "1920-dark-word.png",
+      "sha256": "b595a97b062b34da8b5cddd905655d158f84a6c5be31a28815c8a3fe778f286b",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection in 1100/1200-pixel contact-sheet cells; original-size spot checks for text readability",
+      "observation": "動物園 shows どうぶつえん, Vườn thú, Hán Việt Động vật viên, and verified per-character kana. Other words containing the selected Kanji are readable.",
+      "originalSizeInspected": false,
+      "previousSha256": "b595a97b062b34da8b5cddd905655d158f84a6c5be31a28815c8a3fe778f286b",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "1920-dark-graph.png",
+      "sha256": "554c84c77884aafb6740fa6ab24d26e3005429a610676783f556127418dc1cde",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection in 1100/1200-pixel contact-sheet cells; original-size spot checks for text readability",
+      "observation": "Depth-four 語 root remains visible. Normal-size nodes show glyph, Hán Việt and Vietnamese meaning; center and Fit All are separate. Mobile clips branches only within the intended pan/zoom canvas.",
+      "originalSizeInspected": false,
+      "previousSha256": "554c84c77884aafb6740fa6ab24d26e3005429a610676783f556127418dc1cde",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "1920-dark-dna.png",
+      "sha256": "916dd28f5ddb47a6c555ae7e18fdfeb1fa5525cf6dfca7b7a65a2d3ad16caf29",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection in 1100/1200-pixel contact-sheet cells; original-size spot checks for text readability",
+      "observation": "Depth-four DNA tree keeps 語 root visible and full-size contextual nodes. Deeper nodes use workspace scrolling; mobile permits deliberate horizontal scrolling within graph.",
+      "originalSizeInspected": false,
+      "previousSha256": "916dd28f5ddb47a6c555ae7e18fdfeb1fa5525cf6dfca7b7a65a2d3ad16caf29",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "1920-dark-explorer.png",
+      "sha256": "266c0d841463de4cec4a0e96593f9d7d561bd8ce424b234797c51225bf7d988c",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection in 1100/1200-pixel contact-sheet cells; original-size spot checks for text readability",
+      "observation": "言 and 吾 are visibly selected and return 語. Multi-component controls stack on mobile without page overflow.",
+      "originalSizeInspected": false,
+      "previousSha256": "266c0d841463de4cec4a0e96593f9d7d561bd8ce424b234797c51225bf7d988c",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "1920-dark-handwriting.png",
+      "sha256": "74398d61a1e455d20ee6a240906099606a425745d6092671090d91c8f2f21306",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection in 1100/1200-pixel contact-sheet cells; original-size spot checks for text readability",
+      "observation": "Large drawing canvas, clear recognition action, Top 10 heading and compact candidates. Mobile puts candidate list below canvas in the scrollable panel.",
+      "originalSizeInspected": false,
+      "previousSha256": "74398d61a1e455d20ee6a240906099606a425745d6092671090d91c8f2f21306",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "1920-dark-compare.png",
+      "sha256": "a4a79facbfca85969dbaab3332db52a4b553a303aa49dee25f49124fc50af5e7",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection in 1100/1200-pixel contact-sheet cells; original-size spot checks for text readability",
+      "observation": "未/末 comparison emphasizes large glyphs and differing horizontal strokes, with Hán Việt and meanings below. Mobile is a single scrollable column.",
+      "originalSizeInspected": false,
+      "previousSha256": "a4a79facbfca85969dbaab3332db52a4b553a303aa49dee25f49124fc50af5e7",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "1920-dark-focus.png",
+      "sha256": "2baf07500c2b08d2eea56bc4b612696d9ec2a2aef0022b60fb99b8dae9f9b9d7",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection in 1100/1200-pixel contact-sheet cells; original-size spot checks for text readability",
+      "observation": "Sidebar hidden; 授 readings, visual parts, authored mnemonic and vocabulary take priority. Mobile mnemonic and kana remain legible.",
+      "originalSizeInspected": false,
+      "previousSha256": "2baf07500c2b08d2eea56bc4b612696d9ec2a2aef0022b60fb99b8dae9f9b9d7",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "1920-dark-reading.png",
+      "sha256": "d8b1f33d89b05bb8485c5f5b803fb0e1b73f85f81c7c3023c6a5ae5a0920925f",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection in 1100/1200-pixel contact-sheet cells; original-size spot checks for text readability",
+      "observation": "Sentence furigana and Vietnamese translation are separate from the word lookup. Mobile stacks sentence and lookup; whole-word kana is not conflated with Hán Việt.",
+      "originalSizeInspected": false,
+      "previousSha256": "d8b1f33d89b05bb8485c5f5b803fb0e1b73f85f81c7c3023c6a5ae5a0920925f",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "1920-dark-practice.png",
+      "sha256": "a60ed36bfaf6f12631ae28127ef071f66be1a8eedc4b24a7df4d187d1592d7e2",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection in 1100/1200-pixel contact-sheet cells; original-size spot checks for text readability",
+      "observation": "Large 会 prompt and reveal-answer button dominate the session, with secondary hint actions collapsed. Mobile controls wrap within the viewport.",
+      "originalSizeInspected": false,
+      "previousSha256": "a60ed36bfaf6f12631ae28127ef071f66be1a8eedc4b24a7df4d187d1592d7e2",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "390-light-library.png",
+      "sha256": "535a387e344f50627a27fc4c33f4b2f2456dc7d5d950b66e5007d063eac26817",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection in 420-pixel-wide contact-sheet cell; source width 390 retained without downscaling",
+      "observation": "授 overview shows separate large On/Kun areas and five useful translated vocabulary items. Mobile uses a scrollable detail column with discoverable navigation.",
+      "originalSizeInspected": false,
+      "previousSha256": "535a387e344f50627a27fc4c33f4b2f2456dc7d5d950b66e5007d063eac26817",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "390-light-word.png",
+      "sha256": "6a0c6ac2a797a09fb0bbefc4c181505450326ac4e80c91512993a815f5256ad1",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection in 420-pixel-wide contact-sheet cell; source width 390 retained without downscaling",
+      "observation": "動物園 shows どうぶつえん, Vườn thú, Hán Việt Động vật viên, and verified per-character kana. Other words containing the selected Kanji are readable.",
+      "originalSizeInspected": false,
+      "previousSha256": "6a0c6ac2a797a09fb0bbefc4c181505450326ac4e80c91512993a815f5256ad1",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "390-light-graph.png",
+      "sha256": "a40030b64378ff39414ae5edaac4a3f0e3e39304edc2c105b1f3b2e739ff3c19",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection in 420-pixel-wide contact-sheet cell; source width 390 retained without downscaling",
+      "observation": "Depth-four 語 root remains visible. Normal-size nodes show glyph, Hán Việt and Vietnamese meaning; center and Fit All are separate. Mobile clips branches only within the intended pan/zoom canvas.",
+      "originalSizeInspected": false,
+      "previousSha256": "a40030b64378ff39414ae5edaac4a3f0e3e39304edc2c105b1f3b2e739ff3c19",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "390-light-dna.png",
+      "sha256": "9463e80cf28b869c479d97ebab1d2581b2102a8a4f1241b7e029a54446ecf251",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection in 420-pixel-wide contact-sheet cell; source width 390 retained without downscaling",
+      "observation": "Depth-four DNA tree keeps 語 root visible and full-size contextual nodes. Deeper nodes use workspace scrolling; mobile permits deliberate horizontal scrolling within graph.",
+      "originalSizeInspected": false,
+      "previousSha256": "9463e80cf28b869c479d97ebab1d2581b2102a8a4f1241b7e029a54446ecf251",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "390-light-explorer.png",
+      "sha256": "9f9239cf479a599f289950e4d2fa5c6cbc22a41af7c49261aa4515ef4cc1b3c6",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection in 420-pixel-wide contact-sheet cell; source width 390 retained without downscaling",
+      "observation": "言 and 吾 are visibly selected and return 語. Multi-component controls stack on mobile without page overflow.",
+      "originalSizeInspected": false,
+      "previousSha256": "9f9239cf479a599f289950e4d2fa5c6cbc22a41af7c49261aa4515ef4cc1b3c6",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "390-light-handwriting.png",
+      "sha256": "c69b05c77b432caaf1634053a038bb105b986dbcdf43ca85097e137eb24f5ec4",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection in 420-pixel-wide contact-sheet cell; source width 390 retained without downscaling",
+      "observation": "Large drawing canvas, clear recognition action, Top 10 heading and compact candidates. Mobile puts candidate list below canvas in the scrollable panel.",
+      "originalSizeInspected": false,
+      "previousSha256": "c69b05c77b432caaf1634053a038bb105b986dbcdf43ca85097e137eb24f5ec4",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "390-light-compare.png",
+      "sha256": "4fb431230059b8352357bbb4064bab515dc299cdf8695256d0ccda536393d8ae",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection in 420-pixel-wide contact-sheet cell; source width 390 retained without downscaling",
+      "observation": "未/末 comparison emphasizes large glyphs and differing horizontal strokes, with Hán Việt and meanings below. Mobile is a single scrollable column.",
+      "originalSizeInspected": false,
+      "previousSha256": "4fb431230059b8352357bbb4064bab515dc299cdf8695256d0ccda536393d8ae",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "390-light-focus.png",
+      "sha256": "676d33d1dd455785bbcff94860ab641894e90a42d5e751da0e13f6799dd4794b",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection in 420-pixel-wide contact-sheet cell; source width 390 retained without downscaling",
+      "observation": "Sidebar hidden; 授 readings, visual parts, authored mnemonic and vocabulary take priority. Mobile mnemonic and kana remain legible.",
+      "originalSizeInspected": false,
+      "previousSha256": "676d33d1dd455785bbcff94860ab641894e90a42d5e751da0e13f6799dd4794b",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "390-light-reading.png",
+      "sha256": "b821dfd03ef3afa3bbb02340f4dd1fd935f08bae149c03d7de34f170875661d0",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection in 420-pixel-wide contact-sheet cell; source width 390 retained without downscaling",
+      "observation": "Sentence furigana and Vietnamese translation are separate from the word lookup. Mobile stacks sentence and lookup; whole-word kana is not conflated with Hán Việt.",
+      "originalSizeInspected": false,
+      "previousSha256": "b821dfd03ef3afa3bbb02340f4dd1fd935f08bae149c03d7de34f170875661d0",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "390-light-practice.png",
+      "sha256": "8bf7c0d374c90e7ba6c45d56fcdf518f2ffd06c415abdae8c3f1315b21485a4a",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection in 420-pixel-wide contact-sheet cell; source width 390 retained without downscaling",
+      "observation": "Large 会 prompt and reveal-answer button dominate the session, with secondary hint actions collapsed. Mobile controls wrap within the viewport.",
+      "originalSizeInspected": false,
+      "previousSha256": "8bf7c0d374c90e7ba6c45d56fcdf518f2ffd06c415abdae8c3f1315b21485a4a",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "390-dark-library.png",
+      "sha256": "eb69860537444e29f3edb1ee775d9d65b947344a8753c88ab27ec9b52723b99a",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection in 420-pixel-wide contact-sheet cell; source width 390 retained without downscaling",
+      "observation": "授 overview shows separate large On/Kun areas and five useful translated vocabulary items. Mobile uses a scrollable detail column with discoverable navigation.",
+      "originalSizeInspected": false,
+      "previousSha256": "eb69860537444e29f3edb1ee775d9d65b947344a8753c88ab27ec9b52723b99a",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "390-dark-word.png",
+      "sha256": "efe13742619157dbbc78b5f3de491914dfe3f5698f5e772ac22c6b0a82aa172b",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection in 420-pixel-wide contact-sheet cell; source width 390 retained without downscaling",
+      "observation": "動物園 shows どうぶつえん, Vườn thú, Hán Việt Động vật viên, and verified per-character kana. Other words containing the selected Kanji are readable.",
+      "originalSizeInspected": false,
+      "previousSha256": "efe13742619157dbbc78b5f3de491914dfe3f5698f5e772ac22c6b0a82aa172b",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "390-dark-graph.png",
+      "sha256": "503e4172c573242c5dc1be923934776bda168440621505ae42978a963d216b00",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection in 420-pixel-wide contact-sheet cell; source width 390 retained without downscaling",
+      "observation": "Depth-four 語 root remains visible. Normal-size nodes show glyph, Hán Việt and Vietnamese meaning; center and Fit All are separate. Mobile clips branches only within the intended pan/zoom canvas.",
+      "originalSizeInspected": false,
+      "previousSha256": "503e4172c573242c5dc1be923934776bda168440621505ae42978a963d216b00",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "390-dark-dna.png",
+      "sha256": "b44d95530a3d449b424be27ed7dd82e9f64da362ff770489a424290ae5d81415",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection in 420-pixel-wide contact-sheet cell; source width 390 retained without downscaling",
+      "observation": "Depth-four DNA tree keeps 語 root visible and full-size contextual nodes. Deeper nodes use workspace scrolling; mobile permits deliberate horizontal scrolling within graph.",
+      "originalSizeInspected": false,
+      "previousSha256": "b44d95530a3d449b424be27ed7dd82e9f64da362ff770489a424290ae5d81415",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "390-dark-explorer.png",
+      "sha256": "91869a708fe91fa675f2713783a7c46a122d281777e60288e3c98744720a57f3",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection in 420-pixel-wide contact-sheet cell; source width 390 retained without downscaling",
+      "observation": "言 and 吾 are visibly selected and return 語. Multi-component controls stack on mobile without page overflow.",
+      "originalSizeInspected": false,
+      "previousSha256": "91869a708fe91fa675f2713783a7c46a122d281777e60288e3c98744720a57f3",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "390-dark-handwriting.png",
+      "sha256": "c6f8a7673ab66e0f47288af750268fb29f50baa9cb16eb0ce744259ebd05b683",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection in 420-pixel-wide contact-sheet cell; source width 390 retained without downscaling",
+      "observation": "Large drawing canvas, clear recognition action, Top 10 heading and compact candidates. Mobile puts candidate list below canvas in the scrollable panel.",
+      "originalSizeInspected": false,
+      "previousSha256": "c6f8a7673ab66e0f47288af750268fb29f50baa9cb16eb0ce744259ebd05b683",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "390-dark-compare.png",
+      "sha256": "6b4528183587f713db26e1d4088088fd2e66b3d7fb9d442670404e0bfce63deb",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection in 420-pixel-wide contact-sheet cell; source width 390 retained without downscaling",
+      "observation": "未/末 comparison emphasizes large glyphs and differing horizontal strokes, with Hán Việt and meanings below. Mobile is a single scrollable column.",
+      "originalSizeInspected": false,
+      "previousSha256": "6b4528183587f713db26e1d4088088fd2e66b3d7fb9d442670404e0bfce63deb",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "390-dark-focus.png",
+      "sha256": "68a39a73dd11fa7d89e5612638ca4ec1d3063172a5783fd20d00fc3809e152b0",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection in 420-pixel-wide contact-sheet cell; source width 390 retained without downscaling",
+      "observation": "Sidebar hidden; 授 readings, visual parts, authored mnemonic and vocabulary take priority. Mobile mnemonic and kana remain legible.",
+      "originalSizeInspected": false,
+      "previousSha256": "68a39a73dd11fa7d89e5612638ca4ec1d3063172a5783fd20d00fc3809e152b0",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "390-dark-reading.png",
+      "sha256": "738f77bd11f860794d671e4dd301f6823853a405f49bc14ea2576256c7eac82d",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection in 420-pixel-wide contact-sheet cell; source width 390 retained without downscaling",
+      "observation": "Sentence furigana and Vietnamese translation are separate from the word lookup. Mobile stacks sentence and lookup; whole-word kana is not conflated with Hán Việt.",
+      "originalSizeInspected": false,
+      "previousSha256": "738f77bd11f860794d671e4dd301f6823853a405f49bc14ea2576256c7eac82d",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "390-dark-practice.png",
+      "sha256": "facb6605e0314a4c1d9a629f7692a1b7d980e8a905bedd21cc1363cff8b31f3b",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection in 420-pixel-wide contact-sheet cell; source width 390 retained without downscaling",
+      "observation": "Large 会 prompt and reveal-answer button dominate the session, with secondary hint actions collapsed. Mobile controls wrap within the viewport.",
+      "originalSizeInspected": false,
+      "previousSha256": "facb6605e0314a4c1d9a629f7692a1b7d980e8a905bedd21cc1363cff8b31f3b",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "graph-desktop.png",
+      "sha256": "5c6c656f9ed46590819499f350169d771171f9732b548cf97a31080aa23328a8",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection of in-memory contact sheet",
+      "observation": "Reviewed responsive layout and learning-content hierarchy. Negative-test import toasts and escaped HTML-looking text are intentional fixture outcomes. No blocking visual finding.",
+      "previousSha256": "5c6c656f9ed46590819499f350169d771171f9732b548cf97a31080aa23328a8",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "graph-mobile.png",
+      "sha256": "f18547e34c49455e6d93c4b4347f2840dc4d9a139547afec7a2fb1928d73b8a4",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection of in-memory contact sheet",
+      "observation": "Reviewed responsive layout and learning-content hierarchy. Negative-test import toasts and escaped HTML-looking text are intentional fixture outcomes. No blocking visual finding.",
+      "previousSha256": "f18547e34c49455e6d93c4b4347f2840dc4d9a139547afec7a2fb1928d73b8a4",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "graph-dark.png",
+      "sha256": "92a87f4b9c0b3385f8c2fd10edc51ae9762657fef855e46d82bb5e79742c743d",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection of in-memory contact sheet",
+      "observation": "Reviewed responsive layout and learning-content hierarchy. Negative-test import toasts and escaped HTML-looking text are intentional fixture outcomes. No blocking visual finding.",
+      "previousSha256": "92a87f4b9c0b3385f8c2fd10edc51ae9762657fef855e46d82bb5e79742c743d",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "graph-tablet.png",
+      "sha256": "daf598c21d366fdf5a08b4a00ed546ee540a02a3d30ba549685d03a0e509b093",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection of in-memory contact sheet",
+      "observation": "Reviewed responsive layout and learning-content hierarchy. Negative-test import toasts and escaped HTML-looking text are intentional fixture outcomes. No blocking visual finding.",
+      "previousSha256": "daf598c21d366fdf5a08b4a00ed546ee540a02a3d30ba549685d03a0e509b093",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "workspace-1366x768-light.png",
+      "sha256": "203515af446f6816f39ccad67a7462b9b1972387fc4acc9814d4a0dc411f2f53",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection of in-memory contact sheet",
+      "observation": "Reviewed responsive layout and learning-content hierarchy. Negative-test import toasts and escaped HTML-looking text are intentional fixture outcomes. No blocking visual finding.",
+      "previousSha256": "203515af446f6816f39ccad67a7462b9b1972387fc4acc9814d4a0dc411f2f53",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "workspace-1920x1080-light.png",
+      "sha256": "77bd521201529ba444b75189a669b7a0d477af74b4bdf4c7c8bab9d31028c474",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection of in-memory contact sheet",
+      "observation": "Reviewed responsive layout and learning-content hierarchy. Negative-test import toasts and escaped HTML-looking text are intentional fixture outcomes. No blocking visual finding.",
+      "previousSha256": "77bd521201529ba444b75189a669b7a0d477af74b4bdf4c7c8bab9d31028c474",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "workspace-1440x900-light.png",
+      "sha256": "ea2168ac6bb4cb1d14b34091937edaca0f6cf9f815380ef59d31d5d1487aee47",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection of in-memory contact sheet",
+      "observation": "Reviewed responsive layout and learning-content hierarchy. Negative-test import toasts and escaped HTML-looking text are intentional fixture outcomes. No blocking visual finding.",
+      "previousSha256": "ea2168ac6bb4cb1d14b34091937edaca0f6cf9f815380ef59d31d5d1487aee47",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "workspace-1366x768-dark.png",
+      "sha256": "de62aea430ac46191c4d25ae0634957b89c44d2c7f5424b9110a86c1ec5bda2d",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection of in-memory contact sheet",
+      "observation": "Reviewed responsive layout and learning-content hierarchy. Negative-test import toasts and escaped HTML-looking text are intentional fixture outcomes. No blocking visual finding.",
+      "previousSha256": "de62aea430ac46191c4d25ae0634957b89c44d2c7f5424b9110a86c1ec5bda2d",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "workspace-390x844-light.png",
+      "sha256": "d475c2f2d69e81ca6c5d8867a645aa553fdbc905fe0daf83a4e318e9ee295e78",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection of in-memory contact sheet",
+      "observation": "Reviewed responsive layout and learning-content hierarchy. Negative-test import toasts and escaped HTML-looking text are intentional fixture outcomes. No blocking visual finding.",
+      "previousSha256": "d475c2f2d69e81ca6c5d8867a645aa553fdbc905fe0daf83a4e318e9ee295e78",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "workspace-844x390-light.png",
+      "sha256": "cd157b404b09190f339ea8733e32700a82ee4948548ebdfcaa755fe93578ce6f",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection of in-memory contact sheet",
+      "observation": "Reviewed responsive layout and learning-content hierarchy. Negative-test import toasts and escaped HTML-looking text are intentional fixture outcomes. No blocking visual finding.",
+      "previousSha256": "cd157b404b09190f339ea8733e32700a82ee4948548ebdfcaa755fe93578ce6f",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "workspace-900x1100-light.png",
+      "sha256": "17bf072cc300d9cde09677a867e996e0e627442c9259d7ff6b67009ce21dcbf2",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection of in-memory contact sheet",
+      "observation": "Reviewed responsive layout and learning-content hierarchy. Negative-test import toasts and escaped HTML-looking text are intentional fixture outcomes. No blocking visual finding.",
+      "previousSha256": "17bf072cc300d9cde09677a867e996e0e627442c9259d7ff6b67009ce21dcbf2",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "workspace-zoom-200.png",
+      "sha256": "0f60ade0fbe80fc1878c8df65fc255c5e1b964a6519cfc4067191b94f41e0b79",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection of in-memory contact sheet",
+      "observation": "Reviewed responsive layout and learning-content hierarchy. Negative-test import toasts and escaped HTML-looking text are intentional fixture outcomes. No blocking visual finding.",
+      "previousSha256": "0f60ade0fbe80fc1878c8df65fc255c5e1b964a6519cfc4067191b94f41e0b79",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "handwriting-desktop.png",
+      "sha256": "5bff641ddec39b3ede98c2d1146b0e8db58663185e289a826011201cc9cb81b9",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection of in-memory contact sheet",
+      "observation": "Reviewed responsive layout and learning-content hierarchy. Negative-test import toasts and escaped HTML-looking text are intentional fixture outcomes. No blocking visual finding.",
+      "previousSha256": "5bff641ddec39b3ede98c2d1146b0e8db58663185e289a826011201cc9cb81b9",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "handwriting-mobile.png",
+      "sha256": "89fd71c83c249ab392ac5ec293ce3ba40313e44e35e57f84da20dbc7679ef1f7",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection of in-memory contact sheet",
+      "observation": "Reviewed responsive layout and learning-content hierarchy. Negative-test import toasts and escaped HTML-looking text are intentional fixture outcomes. No blocking visual finding.",
+      "previousSha256": "89fd71c83c249ab392ac5ec293ce3ba40313e44e35e57f84da20dbc7679ef1f7",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "comparison-desktop.png",
+      "sha256": "4902fcbf3c4dcfbe82f3eb60404e083eb06425c766ae4226261d776e569d3ff2",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection of in-memory contact sheet",
+      "observation": "Reviewed responsive layout and learning-content hierarchy. Negative-test import toasts and escaped HTML-looking text are intentional fixture outcomes. No blocking visual finding.",
+      "previousSha256": "4902fcbf3c4dcfbe82f3eb60404e083eb06425c766ae4226261d776e569d3ff2",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "comparison-mobile.png",
+      "sha256": "2fd944fb92828480782847347329d45b7bd9671407547c79ad5c21525e27d97d",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection of in-memory contact sheet",
+      "observation": "Reviewed responsive layout and learning-content hierarchy. Negative-test import toasts and escaped HTML-looking text are intentional fixture outcomes. No blocking visual finding.",
+      "previousSha256": "2fd944fb92828480782847347329d45b7bd9671407547c79ad5c21525e27d97d",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "reading-desktop.png",
+      "sha256": "a3411fd5eac7f8844c04b210ed867d63c87b6c848ad936e5b2f4bacf57e529e5",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection of in-memory contact sheet",
+      "observation": "Reviewed responsive layout and learning-content hierarchy. Negative-test import toasts and escaped HTML-looking text are intentional fixture outcomes. No blocking visual finding.",
+      "previousSha256": "a3411fd5eac7f8844c04b210ed867d63c87b6c848ad936e5b2f4bacf57e529e5",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "reading-mobile.png",
+      "sha256": "d36aef0d90e76ab24ea30e740133b3e26a533f28e413ed9d416039a1951d4a98",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection of in-memory contact sheet",
+      "observation": "Reviewed responsive layout and learning-content hierarchy. Negative-test import toasts and escaped HTML-looking text are intentional fixture outcomes. No blocking visual finding.",
+      "previousSha256": "d36aef0d90e76ab24ea30e740133b3e26a533f28e413ed9d416039a1951d4a98",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "reading-wide.png",
+      "sha256": "50dc792e4d61d3722d93cba09d2f916f18e9b29d539e4afe3c1773de1c398903",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection of in-memory contact sheet",
+      "observation": "Reviewed responsive layout and learning-content hierarchy. Negative-test import toasts and escaped HTML-looking text are intentional fixture outcomes. No blocking visual finding.",
+      "previousSha256": "50dc792e4d61d3722d93cba09d2f916f18e9b29d539e4afe3c1773de1c398903",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "reading-landscape.png",
+      "sha256": "0487e14ee2cc99b9026af5a3d6eb520baabde298fc0d95f4bd0c0ade0a367232",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection of in-memory contact sheet",
+      "observation": "Reviewed responsive layout and learning-content hierarchy. Negative-test import toasts and escaped HTML-looking text are intentional fixture outcomes. No blocking visual finding.",
+      "previousSha256": "0487e14ee2cc99b9026af5a3d6eb520baabde298fc0d95f4bd0c0ade0a367232",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "explorer-desktop.png",
+      "sha256": "260fd3f5077c787a64e2c4d81c73c562c1dc259428ccb7d56ff0f254617541ed",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection of in-memory contact sheet",
+      "observation": "Reviewed responsive layout and learning-content hierarchy. Negative-test import toasts and escaped HTML-looking text are intentional fixture outcomes. No blocking visual finding.",
+      "previousSha256": "260fd3f5077c787a64e2c4d81c73c562c1dc259428ccb7d56ff0f254617541ed",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "explorer-mobile.png",
+      "sha256": "2bf5915a1c3212b4eef0cee5a35a58e6dcc3849e802332a353afec146ab9e996",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection of in-memory contact sheet",
+      "observation": "Reviewed responsive layout and learning-content hierarchy. Negative-test import toasts and escaped HTML-looking text are intentional fixture outcomes. No blocking visual finding.",
+      "previousSha256": "2bf5915a1c3212b4eef0cee5a35a58e6dcc3849e802332a353afec146ab9e996",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "focus-desktop.png",
+      "sha256": "3ef9e4c78a110a6778f2876ca85a1b78dbdc99da9f911dc8d3dd396c384545e7",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection of in-memory contact sheet",
+      "observation": "Reviewed responsive layout and learning-content hierarchy. Negative-test import toasts and escaped HTML-looking text are intentional fixture outcomes. No blocking visual finding.",
+      "previousSha256": "3ef9e4c78a110a6778f2876ca85a1b78dbdc99da9f911dc8d3dd396c384545e7",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "comparison-4-mobile.png",
+      "sha256": "b8b964d40c50dfbd85c27454103e8b91546d6cd17f2e291caf500d13c1e36589",
+      "status": "REVIEWED",
+      "method": "Direct visual inspection of in-memory contact sheet",
+      "observation": "Reviewed responsive layout and learning-content hierarchy. Negative-test import toasts and escaped HTML-looking text are intentional fixture outcomes. No blocking visual finding.",
+      "previousSha256": "b8b964d40c50dfbd85c27454103e8b91546d6cd17f2e291caf500d13c1e36589",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    }
+  ],
+  "previousHtmlSha256": "daddbb415e4764b07a5d8ad2ccbfb37757eec1f27b7f2201303c3e8afb6f1129",
+  "finalRefresh": {
+    "images": 84,
+    "changedOriginalsDirectlyViewed": 3,
+    "unchangedHashes": 81,
+    "blockingFindings": []
+  }
+}

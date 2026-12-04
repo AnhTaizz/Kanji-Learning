@@ -1,0 +1,24 @@
+{
+  "results": [
+    {
+      "name": "Validation returns isolated copies and every changed known field is revalidated",
+      "status": "PASS"
+    },
+    {
+      "name": "Missing, wrong-order and damaged archive files cannot partially replace schedules or notes",
+      "status": "PASS"
+    },
+    {
+      "name": "Retired signatures and unknown metadata remain intact across archive codec and current backup merge",
+      "status": "PASS"
+    },
+    {
+      "name": "Import file guard is applied to both progress and archive UI before parsing",
+      "status": "PASS"
+    },
+    {
+      "name": "Rendering source has no raw metadata panels and provenance survives in canonical data",
+      "status": "PASS"
+    }
+  ]
+}

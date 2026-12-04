@@ -1,0 +1,72 @@
+{
+  "results": [
+    {
+      "name": "Detail opens cross-level comparison without changing library filters",
+      "status": "PASS"
+    },
+    {
+      "name": "Curated length difference highlights real authored stroke IDs",
+      "status": "PASS"
+    },
+    {
+      "name": "Comparison supports two to four selected glyphs and a hard maximum",
+      "status": "PASS"
+    },
+    {
+      "name": "Self-selection search handles Han Viet and explicit missing data",
+      "status": "PASS"
+    },
+    {
+      "name": "Algorithmic suggestions are separate, bounded, and exclude the current node",
+      "status": "PASS"
+    },
+    {
+      "name": "Shared components highlight source occurrences; uncurated pairs have no invented diff map",
+      "status": "PASS"
+    },
+    {
+      "name": "Outside-JLPT component compares without fake canonical progress",
+      "status": "PASS"
+    },
+    {
+      "name": "Graph navigation and return preserve comparison and N5 filters",
+      "status": "PASS"
+    },
+    {
+      "name": "Graph occurrence context is kept instead of substituted by standalone glyph",
+      "status": "PASS"
+    },
+    {
+      "name": "Project mnemonic is labelled as authored association with source evidence",
+      "status": "PASS"
+    },
+    {
+      "name": "Personal mnemonic persists, clears and restores without changing project text",
+      "status": "PASS"
+    },
+    {
+      "name": "Bridge uses verified whole-word kana and qualified false friends",
+      "status": "PASS"
+    },
+    {
+      "name": "Missing bridge and Vietnamese fields stay explicit",
+      "status": "PASS"
+    },
+    {
+      "name": "Personal mnemonic export/import preserves legacy values and rejects bad input atomically",
+      "status": "PASS"
+    },
+    {
+      "name": "Desktop tablet mobile and light/dark comparisons fit the viewport",
+      "status": "PASS"
+    },
+    {
+      "name": "Offline runtime has no browser errors or network requests",
+      "status": "PASS"
+    }
+  ],
+  "summary": {
+    "pass": 16,
+    "fail": 0
+  }
+}

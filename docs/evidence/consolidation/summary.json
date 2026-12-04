@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "baseline": "ec76126f99c509738602f58463f5d55a796ee45e",
+  "htmlSha256": "44954f37438e189fe80337f87fa623be970795cddbd762ea66e2ce9e6ab30cc8",
+  "qualityGates": {
+    "pass": 48,
+    "fail": 0
+  },
+  "groups": {
+    "data": 9,
+    "api": 17,
+    "browser": 17,
+    "enrichment": 5
+  },
+  "coverage": {
+    "kanji": 2383,
+    "vietnameseSenses": 6892,
+    "mnemonicVariants": 7149
+  },
+  "originalDirtyFilesPreserved": 112,
+  "postMergeVerification": {
+    "status": "NOT RUN",
+    "reason": "Awaiting owner approval and merge of the Integration PR"
+  },
+  "mainModified": false,
+  "oldPrsClosed": false,
+  "branchesDeleted": false,
+  "forcePush": false,
+  "knowledgeEdited": false,
+  "learnerStorageAccessed": false,
+  "deployed": false
+}

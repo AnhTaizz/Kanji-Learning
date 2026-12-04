@@ -1,0 +1,71 @@
+{
+  "results": [
+    {
+      "suite": "validate_data.py",
+      "group": "data",
+      "status": "PASS",
+      "exitCode": 0,
+      "elapsedMs": 7597,
+      "stdout": "PASS: exact KANJIDIC2 source concordance for all readings/Han Viet/strokes/radical numbers; source meanings and vocabulary retained.\r\nPASS: schema, duplicates, Vietnamese gaps, readings, strokes/radicals, references, provenance, coverage, embedded data/runtime, offline runtime; 2,383 unique records, 84 N5 complete fields.\r\n",
+      "stderr": ""
+    },
+    {
+      "suite": "classification_data.py",
+      "group": "data",
+      "status": "PASS",
+      "exitCode": 0,
+      "elapsedMs": 12807,
+      "stdout": "PASS: taxonomy ids/parents/cycles/references, N5 evidence, negative mutations, 214 Unicode radical mappings and source hash.\r\n",
+      "stderr": ""
+    },
+    {
+      "suite": "graph_data.py",
+      "group": "data",
+      "status": "PASS",
+      "exitCode": 0,
+      "elapsedMs": 968,
+      "stdout": "PASS: pinned real parser fixtures (11 glyphs), part/number/partial/variant/wrappers, contextual subtrees, repeated occurrences, graph mutations, all graph references/evidence, coverage and 84 N5 source reviews.\r\n",
+      "stderr": ""
+    },
+    {
+      "suite": "recognition_data.py",
+      "group": "data",
+      "status": "PASS",
+      "exitCode": 0,
+      "elapsedMs": 7230,
+      "stdout": "PASS: 2,650 deterministic derived glyph templates, byte counts/hash/source identity, cubic/smooth sampling; not a handwriting accuracy test.\r\n",
+      "stderr": ""
+    },
+    {
+      "suite": "learning_data.py",
+      "group": "data",
+      "status": "PASS",
+      "exitCode": 0,
+      "elapsedMs": 4211,
+      "stdout": "PASS: 34 source-backed comparison groups, 88 authored mnemonics, 18 JMdict entries, 50 exact dictionary paraphrase sources, negative mutations; all Phase 4 graph/evidence and original record fields preserved.\r\n",
+      "stderr": ""
+    },
+    {
+      "suite": "workspace-source.py",
+      "group": "data",
+      "status": "PASS",
+      "exitCode": 0,
+      "elapsedMs": 2845,
+      "stdout": "PASS: canonical knowledge, recognition templates, editorial inputs and all data/recognition engines deeply match Phase 5; source shell contains no generated dataset.\r\n",
+      "stderr": ""
+    },
+    {
+      "suite": "rebuild.py",
+      "group": "data",
+      "status": "PASS",
+      "exitCode": 0,
+      "elapsedMs": 65480,
+      "stdout": "PASS: fresh rebuild and packaging without network/cache; deterministic output; curation survives repeated normalization; unsupported fields rejected; snapshot extraction/promotion/history/hash protection.\r\n",
+      "stderr": ""
+    }
+  ],
+  "summary": {
+    "pass": 7,
+    "fail": 0
+  }
+}

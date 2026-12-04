@@ -1,0 +1,112 @@
+{
+  "levels": {
+    "N5": {
+      "total": 84,
+      "glyphs": 84,
+      "decomposed": 62,
+      "sourceLeaves": 22,
+      "structures": 37,
+      "strokes": 84
+    },
+    "N4": {
+      "total": 169,
+      "glyphs": 169,
+      "decomposed": 158,
+      "sourceLeaves": 11,
+      "structures": 136,
+      "strokes": 169
+    },
+    "N3": {
+      "total": 387,
+      "glyphs": 387,
+      "decomposed": 382,
+      "sourceLeaves": 5,
+      "structures": 335,
+      "strokes": 387
+    },
+    "N2": {
+      "total": 398,
+      "glyphs": 398,
+      "decomposed": 388,
+      "sourceLeaves": 10,
+      "structures": 347,
+      "strokes": 398
+    },
+    "N1": {
+      "total": 1345,
+      "glyphs": 1345,
+      "decomposed": 1335,
+      "sourceLeaves": 10,
+      "structures": 1229,
+      "strokes": 1345
+    }
+  },
+  "glyphContexts": 2650,
+  "canonicalNodes": 2383,
+  "extraNodes": 4001,
+  "externalNamedComponents": 383,
+  "radicalNodes": 214,
+  "totalNodes": 6598,
+  "occurrences": 16460,
+  "componentEdges": 13810,
+  "radicalEdges": 2383,
+  "radicalVariantEdges": 3,
+  "partialOccurrences": 198,
+  "variantOccurrences": 1906,
+  "splitOccurrences": 633,
+  "strokePaths": 27027,
+  "strokeCountDifferences": [
+    {
+      "character": "謎",
+      "dictionary": 16,
+      "kanjivg": 17
+    },
+    {
+      "character": "餌",
+      "dictionary": 14,
+      "kanjivg": 15
+    },
+    {
+      "character": "僅",
+      "dictionary": 12,
+      "kanjivg": 13
+    },
+    {
+      "character": "餅",
+      "dictionary": 14,
+      "kanjivg": 15
+    },
+    {
+      "character": "遜",
+      "dictionary": 13,
+      "kanjivg": 14
+    },
+    {
+      "character": "遡",
+      "dictionary": 13,
+      "kanjivg": 14
+    },
+    {
+      "character": "葛",
+      "dictionary": 11,
+      "kanjivg": 12
+    },
+    {
+      "character": "賭",
+      "dictionary": 15,
+      "kanjivg": 16
+    },
+    {
+      "character": "牙",
+      "dictionary": 5,
+      "kanjivg": 4
+    }
+  ],
+  "issues": {
+    "overlapping-sibling-strokes": 252,
+    "coextensive-wrapper": 6,
+    "unresolved-split-parts": 9
+  },
+  "quarantined": [],
+  "missing": []
+}

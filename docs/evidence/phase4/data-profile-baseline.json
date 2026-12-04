@@ -1,0 +1,73 @@
+{
+  "canonicalJsonBytes": 24597272,
+  "exclusiveBytes": {
+    "canonicalCore": 2610196,
+    "legacyReferences": 877445,
+    "canonicalEvidence": 1211400,
+    "canonicalComponentProjections": 866487,
+    "componentNodes": 1018565,
+    "rawGroups": 3302275,
+    "occurrences": 9963009,
+    "strokePaths": 3649108,
+    "glyphMetadata": 713839,
+    "otherBundleMetadata": 208152,
+    "containerPunctuationResidual": 176796
+  },
+  "runtimeSourceBytes": 68148,
+  "gzipCanonicalBytes": 3065269,
+  "overlappingDiagnostics": {
+    "objectKeyBytesIncludingQuotes": 9258981,
+    "repeatedLongStringBytes": 636906,
+    "topRepeatedStrings": [
+      {
+        "value": "kanjivg",
+        "count": 27516
+      },
+      {
+        "value": "openjlpt",
+        "count": 10042
+      },
+      {
+        "value": "bottom",
+        "count": 9666
+      },
+      {
+        "value": "top",
+        "count": 9657
+      },
+      {
+        "value": "right",
+        "count": 8533
+      },
+      {
+        "value": "left",
+        "count": 8519
+      },
+      {
+        "value": "0",
+        "count": 5300
+      },
+      {
+        "value": "0/0",
+        "count": 4996
+      },
+      {
+        "value": "0/1",
+        "count": 4948
+      },
+      {
+        "value": "decomposed",
+        "count": 4860
+      },
+      {
+        "value": "㇐",
+        "count": 4445
+      },
+      {
+        "value": "true",
+        "count": 4444
+      }
+    ]
+  },
+  "note": "Categories sum exactly; diagnostics overlap categories and are not additive. Raw groups/segments/strokeIds/evidence retain different audit purposes."
+}

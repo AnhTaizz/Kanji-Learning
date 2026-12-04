@@ -1,0 +1,60 @@
+{
+  "results": [
+    {
+      "name": "Component library opens with actual types and keeps library filters",
+      "status": "PASS"
+    },
+    {
+      "name": "AND search and count controls use real matches",
+      "status": "PASS"
+    },
+    {
+      "name": "OR and current-filter scope change search results",
+      "status": "PASS"
+    },
+    {
+      "name": "Results open graph and highlight union of matched stroke IDs",
+      "status": "PASS"
+    },
+    {
+      "name": "Repeated components distinguish 林 and 森, direct vs all levels",
+      "status": "PASS"
+    },
+    {
+      "name": "Dynamic family exposes readings, positions, remainder and progress",
+      "status": "PASS"
+    },
+    {
+      "name": "Radical explorer separates dictionary and physical shape, with sourced variants",
+      "status": "PASS"
+    },
+    {
+      "name": "Radicals browse by source stroke count and number",
+      "status": "PASS"
+    },
+    {
+      "name": "Unknown component input has an explicit empty state",
+      "status": "PASS"
+    },
+    {
+      "name": "Desktop and dark layouts fit the viewport",
+      "status": "PASS"
+    },
+    {
+      "name": "Tablet and mobile search remains reachable and responsive",
+      "status": "PASS"
+    },
+    {
+      "name": "Closing explorer preserves N5 library and existing note/status behavior",
+      "status": "PASS"
+    },
+    {
+      "name": "No runtime HTTP or browser errors",
+      "status": "PASS"
+    }
+  ],
+  "summary": {
+    "pass": 13,
+    "fail": 0
+  }
+}

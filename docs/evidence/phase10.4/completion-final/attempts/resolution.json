@@ -1,0 +1,34 @@
+{
+  "attempts": [
+    {
+      "status": "FAIL",
+      "scope": "Earlier mixed-workspace preflight, excluded from final acceptance",
+      "issue": "Non-null Han Viet corrections left stale hanViet missingFields flags.",
+      "resolution": "Overlay now removes the resolved gap and preserves prior validation metadata."
+    },
+    {
+      "status": "FAIL",
+      "scope": "Earlier validate_data preflight; tool-reported assertion",
+      "issue": "Some sourceReadings evidence retained raw decomposed Unicode where NFC inventory was required.",
+      "resolution": "80 evidence arrays normalized and de-duplicated in exact XML order; original raw arrays and transformation retained. Exact concordance passes."
+    },
+    {
+      "status": "STOPPED",
+      "scope": "Isolated full run after eight data suites passed",
+      "issue": "Separate visual review found all DNA nodes offscreen after same-depth redraw.",
+      "resolution": "Preserve scroll and root anchor on redraw. Explicit failed screenshot/report retained; final 48 suites run on the corrected artifact."
+    },
+    {
+      "status": "FAIL",
+      "scope": "First new targeted mobile pan fixture",
+      "issue": "The chosen pointer point hit graph zoom controls outside the DNA background.",
+      "resolution": "Hit-test an actual DNA background point; retain free-camera and root-anchor assertions. Verified targeted and full runs are separate."
+    },
+    {
+      "status": "FAIL",
+      "scope": "Second full run: 46 passed, 2 failed",
+      "issue": "Fresh rebuild exposed nondeterministic semanticCorrection.previousFields key ordering from set iteration. Phase 10.2 could not find its ignored historical baseline HTML.",
+      "resolution": "Use explicit ordered keys and a four-hash-seed regression. The next full run passed 47 suites; the baseline test now materializes exact pinned Git bytes and passes an isolated rerun. No product assertions were relaxed."
+    }
+  ]
+}

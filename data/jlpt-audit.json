@@ -1,0 +1,111 @@
+{
+  "baseline": "5bb2d2030038591e21356316d8d351cd106efa86",
+  "policyVi": "Giữ nguyên cấp JLPT nguồn; đề xuất thứ tự học độc lập, không phải cấp thi chính thức.",
+  "references": [
+    {
+      "sourceId": "openjlpt",
+      "purposeVi": "Phân cấp hiện tại và dữ liệu grade KANJIDIC2."
+    },
+    {
+      "sourceId": "jpf-body-reference",
+      "purposeVi": "Giáo trình/hoạt động nhập môn về cơ thể; không suy thành danh sách N5 chính thức."
+    }
+  ],
+  "unavailableReferences": [
+    {
+      "url": "https://www.tanos.co.uk/jlpt/jlpt5/kanji/KanjiList.N5.pdf",
+      "status": "download-unavailable-dns"
+    },
+    {
+      "url": "https://www.jlpt.jp/e/faq/index.html",
+      "status": "site-maintenance-or-timeout"
+    },
+    {
+      "url": "https://www.irodori.jpf.go.jp/assets/data/elementary01/pdf/Z_L16.pdf",
+      "status": "http-403"
+    }
+  ],
+  "records": [
+    {
+      "character": "目",
+      "sourceJlptLevel": "N4",
+      "suggestedJlptLevel": null,
+      "suggestedStage": "foundation",
+      "sourceIds": [
+        "learning-path-editorial",
+        "kanjidic2",
+        "jpf-body-reference"
+      ],
+      "reasonVi": "Từ chỉ bộ phận cơ thể có trong hoạt động nhập môn của Japan Foundation; grade 1 trong nguồn Nhật. Đề xuất học sớm dù cấp nguồn cao hơn."
+    },
+    {
+      "character": "耳",
+      "sourceJlptLevel": "N3",
+      "suggestedJlptLevel": null,
+      "suggestedStage": "foundation",
+      "sourceIds": [
+        "learning-path-editorial",
+        "kanjidic2",
+        "jpf-body-reference"
+      ],
+      "reasonVi": "Từ chỉ bộ phận cơ thể có trong hoạt động nhập môn của Japan Foundation; grade 1 trong nguồn Nhật. Đề xuất học sớm dù cấp nguồn cao hơn."
+    },
+    {
+      "character": "手",
+      "sourceJlptLevel": "N4",
+      "suggestedJlptLevel": null,
+      "suggestedStage": "foundation",
+      "sourceIds": [
+        "learning-path-editorial",
+        "kanjidic2",
+        "jpf-body-reference"
+      ],
+      "reasonVi": "Từ chỉ bộ phận cơ thể có trong hoạt động nhập môn của Japan Foundation; grade 1 trong nguồn Nhật. Đề xuất học sớm dù cấp nguồn cao hơn."
+    },
+    {
+      "character": "足",
+      "sourceJlptLevel": "N4",
+      "suggestedJlptLevel": null,
+      "suggestedStage": "foundation",
+      "sourceIds": [
+        "learning-path-editorial",
+        "kanjidic2",
+        "jpf-body-reference"
+      ],
+      "reasonVi": "Từ chỉ bộ phận cơ thể có trong hoạt động nhập môn của Japan Foundation; grade 1 trong nguồn Nhật. Đề xuất học sớm dù cấp nguồn cao hơn."
+    },
+    {
+      "character": "丈",
+      "sourceJlptLevel": "N5",
+      "suggestedJlptLevel": null,
+      "suggestedStage": "after-foundation",
+      "sourceIds": [
+        "learning-path-editorial",
+        "kanjidic2"
+      ],
+      "reasonVi": "Chữ grade 8 trong nguồn; giữ N5 nhưng có thể học sau các chữ cơ thể, số và phương hướng để giảm tải nhập môn."
+    },
+    {
+      "character": "貼",
+      "sourceJlptLevel": "N5",
+      "suggestedJlptLevel": null,
+      "suggestedStage": "after-foundation",
+      "sourceIds": [
+        "learning-path-editorial",
+        "kanjidic2"
+      ],
+      "reasonVi": "Chữ grade 8 trong nguồn; giữ N5 nhưng có thể học sau các chữ cơ thể, số và phương hướng để giảm tải nhập môn."
+    },
+    {
+      "character": "誰",
+      "sourceJlptLevel": "N5",
+      "suggestedJlptLevel": null,
+      "suggestedStage": "recognition-first",
+      "sourceIds": [
+        "learning-path-editorial",
+        "kanjidic2"
+      ],
+      "reasonVi": "Từ hỏi ai hữu ích sớm; ưu tiên nhận diện và đọc trước khi luyện viết chữ grade 8."
+    }
+  ]
+}

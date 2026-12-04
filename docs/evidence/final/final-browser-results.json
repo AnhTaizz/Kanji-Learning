@@ -1,0 +1,119 @@
+{
+  "results": [
+    {
+      "browser": "Chrome",
+      "name": "Offline library shows learning content, no Sources tab/raw JSON/legacy HSK; all meanings Vietnamese",
+      "status": "PASS"
+    },
+    {
+      "browser": "Chrome",
+      "name": "Offline About accessible from menu, full license and attribution, pending review, focus returns",
+      "status": "PASS"
+    },
+    {
+      "browser": "Chrome",
+      "name": "Graph/component context and comparison work without raw locators or stroke IDs",
+      "status": "PASS"
+    },
+    {
+      "browser": "Chrome",
+      "name": "Explorer keeps source relations/evidence internally, shows readable shapes without IDs",
+      "status": "PASS"
+    },
+    {
+      "browser": "Chrome",
+      "name": "Lexical inspector and sentences show kana/meaning, no evidence JSON; pasted payload remains literal",
+      "status": "PASS"
+    },
+    {
+      "browser": "Chrome",
+      "name": "Plan → session → assisted undo → reload retains notes and scheduler without technical answers",
+      "status": "PASS"
+    },
+    {
+      "browser": "Chrome",
+      "name": "Data dashboard keeps warnings, archive consent and readable archive list; no raw manifest JSON",
+      "status": "PASS"
+    },
+    {
+      "browser": "Chrome",
+      "name": "Oversized JSON rejected before text read; malformed/prototype keys never execute or corrupt state",
+      "status": "PASS"
+    },
+    {
+      "browser": "Chrome",
+      "name": "Move HTML to another path, import old backup, preserve current history/notes and unknown keys",
+      "status": "PASS"
+    },
+    {
+      "browser": "Chrome",
+      "name": "Responsive dark/light keyboard IME and reduced motion keep independent scroll/no overflow",
+      "status": "PASS"
+    },
+    {
+      "browser": "Chrome",
+      "name": "No runtime HTTP/CDN, console/page errors or outgoing personal content in journeys",
+      "status": "PASS"
+    },
+    {
+      "browser": "Edge",
+      "name": "Offline library shows learning content, no Sources tab/raw JSON/legacy HSK; all meanings Vietnamese",
+      "status": "PASS"
+    },
+    {
+      "browser": "Edge",
+      "name": "Offline About accessible from menu, full license and attribution, pending review, focus returns",
+      "status": "PASS"
+    },
+    {
+      "browser": "Edge",
+      "name": "Graph/component context and comparison work without raw locators or stroke IDs",
+      "status": "PASS"
+    },
+    {
+      "browser": "Edge",
+      "name": "Explorer keeps source relations/evidence internally, shows readable shapes without IDs",
+      "status": "PASS"
+    },
+    {
+      "browser": "Edge",
+      "name": "Lexical inspector and sentences show kana/meaning, no evidence JSON; pasted payload remains literal",
+      "status": "PASS"
+    },
+    {
+      "browser": "Edge",
+      "name": "Plan → session → assisted undo → reload retains notes and scheduler without technical answers",
+      "status": "PASS"
+    },
+    {
+      "browser": "Edge",
+      "name": "Data dashboard keeps warnings, archive consent and readable archive list; no raw manifest JSON",
+      "status": "PASS"
+    },
+    {
+      "browser": "Edge",
+      "name": "Oversized JSON rejected before text read; malformed/prototype keys never execute or corrupt state",
+      "status": "PASS"
+    },
+    {
+      "browser": "Edge",
+      "name": "Move HTML to another path, import old backup, preserve current history/notes and unknown keys",
+      "status": "PASS"
+    },
+    {
+      "browser": "Edge",
+      "name": "Responsive dark/light keyboard IME and reduced motion keep independent scroll/no overflow",
+      "status": "PASS"
+    },
+    {
+      "browser": "Edge",
+      "name": "No runtime HTTP/CDN, console/page errors or outgoing personal content in journeys",
+      "status": "PASS"
+    }
+  ],
+  "summary": {
+    "pass": 22,
+    "fail": 0
+  },
+  "note": "Chrome and Edge fresh isolated offline contexts, synthetic progress only. Physical touch/stylus, screen reader, Firefox/WebKit and independent linguistic review NOT RUN."
+}

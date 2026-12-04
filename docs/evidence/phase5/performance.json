@@ -1,0 +1,149 @@
+{
+  "browser": "158.0.8127.38",
+  "platform": "win32",
+  "viewport": "1440x1000",
+  "results": [
+    {
+      "filename": ".work/phase4-baseline.html",
+      "bytes": 16944937,
+      "samples": [
+        {
+          "readyMs": 1792,
+          "initial": {
+            "dataParseMs": 267.59999990463257,
+            "decodeMs": 134.29999995231628,
+            "indexMs": 80.60000002384186
+          },
+          "learning": null,
+          "heapAfterGCBytes": 35779004,
+          "errors": [],
+          "http": []
+        },
+        {
+          "readyMs": 1470,
+          "initial": {
+            "dataParseMs": 295.60000002384186,
+            "decodeMs": 183.60000002384186,
+            "indexMs": 135.79999995231628
+          },
+          "learning": null,
+          "heapAfterGCBytes": 35778944,
+          "errors": [],
+          "http": []
+        },
+        {
+          "readyMs": 1172,
+          "initial": {
+            "dataParseMs": 167.70000004768372,
+            "decodeMs": 73.79999995231628,
+            "indexMs": 57.89999997615814
+          },
+          "learning": null,
+          "heapAfterGCBytes": 35779356,
+          "errors": [],
+          "http": []
+        }
+      ]
+    },
+    {
+      "filename": "Kanji_N5-N1_Workspace.html",
+      "bytes": 17064670,
+      "samples": [
+        {
+          "readyMs": 1057,
+          "initial": {
+            "dataParseMs": 192.60000002384186,
+            "decodeMs": 91.10000002384186,
+            "indexMs": 48.59999990463257
+          },
+          "learning": {
+            "openMs": [
+              28.899999976158142,
+              2.100000023841858,
+              1.6999999284744263,
+              1.5,
+              1.100000023841858
+            ],
+            "firstSuggestionMs": 427.60000002384186,
+            "indexInitializationMs": 416.2999999523163,
+            "suggestionMs": [
+              3.399999976158142,
+              3.5,
+              2,
+              6.299999952316284,
+              2.299999952316284
+            ],
+            "renderedColumns": 2,
+            "suggestionButtons": 8
+          },
+          "heapAfterGCBytes": 40065608,
+          "errors": [],
+          "http": []
+        },
+        {
+          "readyMs": 953,
+          "initial": {
+            "dataParseMs": 187.5,
+            "decodeMs": 85.79999995231628,
+            "indexMs": 47.5
+          },
+          "learning": {
+            "openMs": [
+              22,
+              0.9000000953674316,
+              0.5999999046325684,
+              0.40000009536743164,
+              1.399999976158142
+            ],
+            "firstSuggestionMs": 311.10000002384186,
+            "indexInitializationMs": 297.39999997615814,
+            "suggestionMs": [
+              4.699999928474426,
+              4.700000047683716,
+              3.1999999284744263,
+              8.700000047683716,
+              4.699999928474426
+            ],
+            "renderedColumns": 2,
+            "suggestionButtons": 8
+          },
+          "heapAfterGCBytes": 40064916,
+          "errors": [],
+          "http": []
+        },
+        {
+          "readyMs": 930,
+          "initial": {
+            "dataParseMs": 181.20000004768372,
+            "decodeMs": 83.10000002384186,
+            "indexMs": 46.5
+          },
+          "learning": {
+            "openMs": [
+              26.5,
+              1.2000000476837158,
+              0.7999999523162842,
+              0.5,
+              1.600000023841858
+            ],
+            "firstSuggestionMs": 421.5,
+            "indexInitializationMs": 407.10000002384186,
+            "suggestionMs": [
+              3,
+              2.799999952316284,
+              2.8000000715255737,
+              9.199999928474426,
+              4.100000023841858
+            ],
+            "renderedColumns": 2,
+            "suggestionButtons": 8
+          },
+          "heapAfterGCBytes": 40065156,
+          "errors": [],
+          "http": []
+        }
+      ]
+    }
+  ],
+  "note": "Three fresh offline Chrome contexts/file; warm OS cache possible. JS+DOM elapsed times, not complete paint latency. Phase 5 heap includes initialized recognition/shared similarity index; Phase 4 startup heap has no recognition index, so they represent different feature states."
+}

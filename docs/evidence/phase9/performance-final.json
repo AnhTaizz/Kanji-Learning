@@ -1,0 +1,190 @@
+{
+  "browser": "158.0.8127.38",
+  "viewport": "1366x768",
+  "results": [
+    {
+      "file": ".work/phase8-baseline.html",
+      "bytes": 20754375,
+      "samples": [
+        {
+          "coldMs": 883.7444,
+          "startupHeap": 43427028,
+          "afterHeap": 72515136,
+          "initializedAtStartup": {
+            "practice": false,
+            "learner": false
+          },
+          "practice": {
+            "firstOpenMs": 293.5,
+            "catalogMs": 212.60000002384186,
+            "queueMs": 6.299999952316284,
+            "ratingSaveRenderMs": 17.100000023841858,
+            "learner": null
+          },
+          "errors": [],
+          "http": []
+        },
+        {
+          "coldMs": 1284.8109999999997,
+          "startupHeap": 43427108,
+          "afterHeap": 72515504,
+          "initializedAtStartup": {
+            "practice": false,
+            "learner": false
+          },
+          "practice": {
+            "firstOpenMs": 323.10000002384186,
+            "catalogMs": 226.5,
+            "queueMs": 7,
+            "ratingSaveRenderMs": 14.199999928474426,
+            "learner": null
+          },
+          "errors": [],
+          "http": []
+        },
+        {
+          "coldMs": 1341.9345999999996,
+          "startupHeap": 43427760,
+          "afterHeap": 72520616,
+          "initializedAtStartup": {
+            "practice": false,
+            "learner": false
+          },
+          "practice": {
+            "firstOpenMs": 242.5,
+            "catalogMs": 167,
+            "queueMs": 6.200000047683716,
+            "ratingSaveRenderMs": 13,
+            "learner": null
+          },
+          "errors": [],
+          "http": []
+        }
+      ]
+    },
+    {
+      "file": "Kanji_N5-N1_Workspace.html",
+      "bytes": 20810361,
+      "samples": [
+        {
+          "coldMs": 1446.2246999999988,
+          "startupHeap": 43440156,
+          "afterHeap": 73605444,
+          "initializedAtStartup": {
+            "practice": false,
+            "learner": false
+          },
+          "practice": {
+            "firstOpenMs": 301.7999999523163,
+            "catalogMs": 179.20000004768372,
+            "queueMs": 9.600000023841858,
+            "ratingSaveRenderMs": 14.699999928474426,
+            "learner": {
+              "indexMs": 8.600000023841858,
+              "planMs": 42.5,
+              "mapProjectionMs": 72.30000007152557,
+              "mapRenderMs": 173.89999997615814,
+              "newKanji": 3,
+              "newCards": 9
+            }
+          },
+          "errors": [],
+          "http": []
+        },
+        {
+          "coldMs": 1327.9636999999984,
+          "startupHeap": 43439468,
+          "afterHeap": 73608144,
+          "initializedAtStartup": {
+            "practice": false,
+            "learner": false
+          },
+          "practice": {
+            "firstOpenMs": 314.5,
+            "catalogMs": 194,
+            "queueMs": 7.799999952316284,
+            "ratingSaveRenderMs": 16.399999976158142,
+            "learner": {
+              "indexMs": 8.399999976158142,
+              "planMs": 68.89999997615814,
+              "mapProjectionMs": 63.300000071525574,
+              "mapRenderMs": 101.09999990463257,
+              "newKanji": 3,
+              "newCards": 9
+            }
+          },
+          "errors": [],
+          "http": []
+        },
+        {
+          "coldMs": 1140.3360999999986,
+          "startupHeap": 43439516,
+          "afterHeap": 73601120,
+          "initializedAtStartup": {
+            "practice": false,
+            "learner": false
+          },
+          "practice": {
+            "firstOpenMs": 425.5,
+            "catalogMs": 237.29999995231628,
+            "queueMs": 7.300000071525574,
+            "ratingSaveRenderMs": 14.299999952316284,
+            "learner": {
+              "indexMs": 22.399999976158142,
+              "planMs": 41.700000047683716,
+              "mapProjectionMs": 63.5,
+              "mapRenderMs": 81.59999990463257,
+              "newKanji": 3,
+              "newCards": 9
+            }
+          },
+          "errors": [],
+          "http": []
+        }
+      ]
+    }
+  ],
+  "growth": [
+    {
+      "n": 100,
+      "importPersistMs": 75,
+      "dashboardRefreshMs": 227.89999997615814,
+      "ratingSaveMs": 16.299999952316284,
+      "afterRatingDashboardMs": 147.39999997615814,
+      "postArchiveDashboardMs": 140.10000002384186,
+      "bytes": 60350,
+      "compactBytes": 32830,
+      "lossless": true
+    },
+    {
+      "n": 1000,
+      "importPersistMs": 164.59999990463257,
+      "dashboardRefreshMs": 663.3000000715256,
+      "ratingSaveMs": 443.2999999523163,
+      "afterRatingDashboardMs": 911.0999999046326,
+      "postArchiveDashboardMs": 385.60000002384186,
+      "bytes": 391728,
+      "compactBytes": 33209,
+      "lossless": true
+    },
+    {
+      "n": 5000,
+      "importPersistMs": 1454.8999999761581,
+      "dashboardRefreshMs": 2429.7000000476837,
+      "ratingSaveMs": 2288.7000000476837,
+      "afterRatingDashboardMs": 2775.9000000953674,
+      "postArchiveDashboardMs": 263,
+      "bytes": 1862535,
+      "compactBytes": 33272,
+      "lossless": true
+    },
+    {
+      "n": 10000,
+      "blocked": true,
+      "error": "Dữ liệu SRS vượt ngưỡng 3 MiB sau mã hóa không mất dữ liệu. Lịch sử được giữ; hãy xuất backup để quản lý, ứng dụng không tự xóa.",
+      "attemptMs": 960.3999999761581,
+      "priorUnchanged": true
+    }
+  ],
+  "note": "Three fresh offline contexts per file. OS cache may be warm. JS/DOM timing excludes full paint; heap after GC is not RSS. Seeded synthetic long history in disposable contexts; production 3 MiB cap and actual localStorage used. No human memory efficacy or handwriting accuracy study."
+}

@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "baseline": "2d7d7c9e902f2f3950be2b8ec603d49bd2324472",
+  "reviewStatus": "editorial-self-review-independent-pending",
+  "sources": {
+    "kanjidic2": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+    "jmdict": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417"
+  },
+  "inputs": {
+    "data/vocabulary-curated.tsv": "a00495906b68d6584560dd78b4532348be914215d66201d9789d16bb6e34267f",
+    "data/reading-curated.json": "daa63b8079f13d34271a5076cbb71aa307a4257e23fafc8fd2ed3125799cf3d7",
+    "data/sentences-curated.json": "a3ee9f234864fc5cfd633037b8e0d65d709ff7a36c35593e18a3d602563b3bde",
+    "data/knowledge-completion-review.json": "8b54d91f91395c5e659b98e76b975e642a44d66e6d52b483de6148332b33bb2d"
+  },
+  "counts": {
+    "newKanjiMeanings": 1563,
+    "newLexicalEditorialRows": 192,
+    "newSentences": 67,
+    "newManualForms": 14
+  },
+  "issues": "data/knowledge-completion-review.json"
+}

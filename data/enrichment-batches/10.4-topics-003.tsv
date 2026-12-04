@@ -1,0 +1,101 @@
+character	topicIds	reasonVi
+進	topic:movement	Chỉ tiến lên và tiến triển.
+数	topic:quantity;topic:measurement	Chỉ số và số lượng.
+記	topic:reading;topic:language	Chỉ ghi chép, tường thuật.
+初	topic:time	Chỉ lần đầu và bắt đầu.
+指	topic:body;topic:language	Chỉ ngón tay và động tác chỉ ra.
+権	topic:society	Chỉ quyền, quyền lực và thẩm quyền.
+支	topic:work;topic:plants	Có nghĩa nhánh và hỗ trợ.
+産	topic:work;topic:body;topic:economy	Có nghĩa sản phẩm, sinh đẻ và tài sản.
+点	topic:measurement;topic:reading	Chỉ điểm, dấu chấm và dấu ghi.
+報	topic:language;topic:society	Chỉ báo tin, thông tin và đền đáp.
+済	topic:economy;topic:time	Chỉ thanh toán, giải quyết xong và kết thúc.
+活	topic:body;topic:qualities	Chỉ sống, phục hồi và sinh động.
+原	topic:land-water;topic:abstract	Có nghĩa đồng bằng và nguồn gốc.
+共	topic:people;topic:abstract	Chỉ cùng nhau hoặc chung.
+得	topic:economy;topic:abstract	Chỉ có được, kiếm được và lợi ích.
+解	topic:language;topic:movement	Có nghĩa giải thích, hiểu và tháo gỡ.
+交	topic:people;topic:movement	Chỉ giao lưu, trộn lẫn và qua lại.
+資	topic:economy;topic:work	Chỉ tài sản, nguồn vốn và nguồn lực.
+予	topic:time;topic:abstract	Có nghĩa trước, dự trước.
+向	topic:directions;topic:position	Chỉ hướng về, đối diện.
+際	topic:time;topic:position	Có nghĩa dịp và ranh giới, mép.
+勝	topic:society;topic:qualities	Chỉ chiến thắng và vượt trội.
+面	topic:body;topic:position	Chỉ mặt, diện mạo và bề mặt.
+告	topic:language	Chỉ báo, thông báo và cho biết.
+反	topic:abstract;topic:position	Chỉ ngược lại hoặc chống lại.
+判	topic:mind;topic:reading	Có nghĩa phán đoán, chữ ký và con dấu.
+認	topic:mind;topic:language	Chỉ nhận biết, thừa nhận và xác nhận.
+参	topic:people;topic:movement	Tham gia, đến thăm là nghĩa được chọn học.
+利	topic:economy;topic:abstract	Chỉ lợi ích và lợi nhuận.
+組	topic:people;topic:work	Chỉ nhóm, tổ chức hoặc lắp ghép.
+信	topic:mind;topic:language	Chỉ tin tưởng, lòng tin; có từ nguồn về truyền tin.
+在	topic:space;topic:abstract	Chỉ tồn tại và ở tại một nơi.
+件	topic:work;topic:abstract	Chỉ vụ việc, hạng mục.
+側	topic:position	Chỉ bên, phía.
+任	topic:work;topic:society	Chỉ trách nhiệm, giao phó và bổ nhiệm.
+引	topic:movement;topic:reading	Có nghĩa kéo, dẫn và trích dẫn.
+求	topic:mind;topic:language	Chỉ mong muốn, tìm cầu và yêu cầu.
+所	topic:places;topic:space	Chỉ nơi, chỗ và phạm vi.
+次	topic:time;topic:quantity	Chỉ thứ tự và tiếp theo.
+昨	topic:calendar;topic:time	Chỉ hôm qua hoặc trước đó.
+論	topic:language;topic:mind	Chỉ bàn luận và lập luận.
+官	topic:society;topic:work	Chỉ quan chức, chính quyền và cơ quan.
+増	topic:quantity	Chỉ tăng và thêm.
+係	topic:work;topic:abstract	Chỉ người phụ trách, nhiệm vụ và mối liên hệ.
+感	topic:mind;topic:body	Chỉ cảm giác và cảm xúc.
+情	topic:mind;topic:abstract	Chỉ tình cảm hoặc hoàn cảnh.
+投	topic:movement;topic:economy	Có nghĩa ném và đầu tư.
+示	topic:language	Chỉ ra, cho thấy, biểu đạt là nghĩa nguồn.
+変	topic:qualities	Chỉ thay đổi và khác thường.
+打	topic:movement	Chỉ đánh, gõ, đập.
+直	topic:qualities;topic:movement	Chỉ thẳng, trực tiếp và sửa lại.
+両	topic:quantity	Chỉ cả hai; còn là lượng từ và tên tiền cổ.
+式	topic:society;topic:abstract	Chỉ kiểu, nghi thức, phương pháp hoặc biểu thức.
+確	topic:qualities;topic:mind	Chỉ chắc chắn và xác nhận.
+果	topic:plants;topic:abstract	Có nghĩa quả và kết quả.
+容	topic:space;topic:qualities	Chỉ chứa và hình dáng, vẻ ngoài.
+必	topic:qualities;topic:abstract	Chỉ nhất định, tất yếu.
+演	topic:society;topic:language	Chỉ biểu diễn, diễn xuất.
+歳	topic:time	Chỉ tuổi và năm theo nghĩa nguồn.
+争	topic:society;topic:language	Chỉ tranh giành và tranh cãi.
+談	topic:language	Chỉ nói chuyện, bàn bạc.
+能	topic:qualities;topic:work	Chỉ năng lực, tài năng, kỹ năng.
+位	topic:position;topic:society	Chỉ vị trí, cấp bậc và ngôi vị.
+置	topic:position;topic:movement	Chỉ đặt, để một vật.
+流	topic:land-water;topic:movement	Chỉ chảy và dòng chảy.
+格	topic:society;topic:qualities	Chỉ địa vị, cấp bậc hoặc tính cách.
+疑	topic:mind	Chỉ nghi ngờ, không tin.
+過	topic:quantity;topic:qualities	Có nghĩa quá mức và lỗi.
+局	topic:work;topic:society	Chỉ cơ quan, cục và công việc.
+放	topic:movement	Chỉ thả ra, giải phóng và phát ra.
+常	topic:time;topic:qualities	Chỉ thường xuyên hoặc thông thường.
+状	topic:qualities	Chỉ tình trạng, hoàn cảnh và hình dạng.
+球	topic:space;topic:society	Chỉ hình cầu, quả bóng và có từ về thể thao.
+与	topic:movement;topic:people	Chỉ trao, cho và tham gia.
+供	topic:daily;topic:society	Chỉ cung cấp, dâng, phục vụ.
+可	topic:qualities;topic:abstract	Chỉ có thể hoặc chấp thuận.
+役	topic:work;topic:society	Chỉ vai trò, nhiệm vụ và phục vụ.
+構	topic:work;topic:qualities	Chỉ dựng, cấu tạo và tư thế.
+割	topic:quantity;topic:movement	Chỉ chia cắt và tỷ lệ.
+身	topic:body;topic:people	Chỉ bản thân, con người và thân phận.
+費	topic:economy	Chỉ chi phí và sự tiêu tốn.
+付	topic:movement	Chỉ gắn và thêm vào.
+由	topic:abstract	Chỉ lý do.
+説	topic:language;topic:mind	Chỉ giải thích, học thuyết hoặc ý kiến.
+難	topic:qualities	Chỉ khó khăn và không thể.
+優	topic:qualities;topic:mind	Có nghĩa ưu tú và dịu dàng.
+夫	topic:family;topic:people	Chỉ chồng và người đàn ông.
+収	topic:economy;topic:work	Chỉ thu, lấy và thu nhập.
+断	topic:movement;topic:language	Có nghĩa cắt đứt, từ chối và phán quyết.
+石	topic:nature;topic:land-water	Chỉ đá.
+違	topic:qualities	Chỉ khác hoặc khác biệt.
+消	topic:movement;topic:qualities	Chỉ tắt, xóa và tiêu tan.
+神	topic:society;topic:mind	Chỉ thần, tâm trí hoặc linh hồn.
+番	topic:quantity;topic:time	Chỉ lượt và số thứ tự.
+規	topic:measurement;topic:society	Chỉ tiêu chuẩn và quy tắc.
+術	topic:work;topic:society;topic:technology	Chỉ kỹ thuật, kỹ năng và phương thuật.
+備	topic:work;topic:daily	Chỉ chuẩn bị và trang bị.
+宅	topic:places;topic:daily	Chỉ nhà ở.
+害	topic:body;topic:society	Chỉ tác hại và thương tổn.
+配	topic:work;topic:movement	Chỉ phân phối, chia phần.

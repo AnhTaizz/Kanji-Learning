@@ -1,0 +1,419 @@
+{
+  "version": 1,
+  "records": [
+    {
+      "id": "bridge:1206900",
+      "text": "学生",
+      "reading": "がくせい",
+      "hanVietLiteral": "học sinh",
+      "meaningVi": "sinh viên, người đang học",
+      "familiarVi": [
+        "học tập",
+        "học thuật"
+      ],
+      "kind": "bridge",
+      "noteVi": "Trong mục thông dụng được chọn, 学生 đặc biệt dùng cho sinh viên; không ghép âm Hán Việt để suy cách đọc.",
+      "nodeIds": [
+        "kanji-5B66",
+        "kanji-751F"
+      ],
+      "sourceId": "jmdict-bridge",
+      "entryId": "1206900",
+      "senseIndices": [
+        1
+      ],
+      "reviewStatus": "project-translation-independent-review-pending"
+    },
+    {
+      "id": "bridge:1206730",
+      "text": "学校",
+      "reading": "がっこう",
+      "hanVietLiteral": "học hiệu",
+      "meaningVi": "trường học",
+      "familiarVi": [
+        "trường học",
+        "học đường"
+      ],
+      "kind": "bridge",
+      "noteVi": "Đọc cả từ がっこう; không đọc từng chữ theo âm Hán Việt.",
+      "nodeIds": [
+        "kanji-5B66",
+        "kanji-6821"
+      ],
+      "sourceId": "jmdict-bridge",
+      "entryId": "1206730",
+      "senseIndices": [
+        1
+      ],
+      "reviewStatus": "project-translation-independent-review-pending"
+    },
+    {
+      "id": "bridge:1207130",
+      "text": "学問",
+      "reading": "がくもん",
+      "hanVietLiteral": "học vấn",
+      "meaningVi": "việc học, học thuật",
+      "familiarVi": [
+        "học vấn",
+        "học thuật"
+      ],
+      "kind": "bridge",
+      "noteVi": "Chọn nghĩa học thuật của mục Nhật; đây không phải quy tắc chuyển âm tự động.",
+      "nodeIds": [
+        "kanji-5B66",
+        "kanji-554F"
+      ],
+      "sourceId": "jmdict-bridge",
+      "entryId": "1207130",
+      "senseIndices": [
+        1
+      ],
+      "reviewStatus": "project-translation-independent-review-pending"
+    },
+    {
+      "id": "bridge:1193910",
+      "text": "火山",
+      "reading": "かざん",
+      "hanVietLiteral": "hỏa sơn",
+      "meaningVi": "núi lửa",
+      "familiarVi": [
+        "hỏa sơn"
+      ],
+      "kind": "bridge",
+      "noteVi": "Hai cách diễn đạt có thể gợi cùng hiện tượng núi lửa; kana đã tra nguyên từ.",
+      "nodeIds": [
+        "kanji-706B",
+        "kanji-5C71"
+      ],
+      "sourceId": "jmdict-bridge",
+      "entryId": "1193910",
+      "senseIndices": [
+        1
+      ],
+      "reviewStatus": "project-translation-independent-review-pending"
+    },
+    {
+      "id": "bridge:1193950",
+      "text": "火事",
+      "reading": "かじ",
+      "hanVietLiteral": "hỏa sự",
+      "meaningVi": "hỏa hoạn, đám cháy",
+      "familiarVi": [
+        "hỏa hoạn"
+      ],
+      "kind": "bridge",
+      "noteVi": "火事 là đám cháy; không suy nghĩa từ cách ghép âm hỏa sự.",
+      "nodeIds": [
+        "kanji-706B",
+        "kanji-4E8B"
+      ],
+      "sourceId": "jmdict-bridge",
+      "entryId": "1193950",
+      "senseIndices": [
+        1
+      ],
+      "reviewStatus": "project-translation-independent-review-pending"
+    },
+    {
+      "id": "bridge:1582710",
+      "text": "日本",
+      "reading": "にほん",
+      "hanVietLiteral": "nhật bản",
+      "meaningVi": "Nhật Bản",
+      "familiarVi": [
+        "Nhật Bản"
+      ],
+      "kind": "bridge",
+      "noteVi": "Ngoài にほん nguồn còn có にっぽん; giữ cả mục nguồn, chọn một cách đọc thông dụng ở thẻ.",
+      "nodeIds": [
+        "kanji-65E5",
+        "kanji-672C"
+      ],
+      "sourceId": "jmdict-bridge",
+      "entryId": "1582710",
+      "senseIndices": [
+        1
+      ],
+      "reviewStatus": "project-translation-independent-review-pending"
+    },
+    {
+      "id": "bridge:1464700",
+      "text": "日本人",
+      "reading": "にほんじん",
+      "hanVietLiteral": "nhật bản nhân",
+      "meaningVi": "người Nhật",
+      "familiarVi": [
+        "người Nhật Bản"
+      ],
+      "kind": "bridge",
+      "noteVi": "Hậu tố 人 trong từ này đọc じん; không suy ra từ Nhân.",
+      "nodeIds": [
+        "kanji-65E5",
+        "kanji-672C",
+        "kanji-4EBA"
+      ],
+      "sourceId": "jmdict-bridge",
+      "entryId": "1464700",
+      "senseIndices": [
+        1
+      ],
+      "reviewStatus": "project-translation-independent-review-pending"
+    },
+    {
+      "id": "bridge:1456420",
+      "text": "読書",
+      "reading": "どくしょ",
+      "hanVietLiteral": "độc thư",
+      "meaningVi": "đọc sách",
+      "familiarVi": [
+        "đọc sách",
+        "độc giả"
+      ],
+      "kind": "bridge",
+      "noteVi": "Đọc sách là nghĩa nguyên từ đã tra, không ghép âm Độc và Thư để phát âm tiếng Nhật.",
+      "nodeIds": [
+        "kanji-8AAD",
+        "kanji-66F8"
+      ],
+      "sourceId": "jmdict-bridge",
+      "entryId": "1456420",
+      "senseIndices": [
+        1
+      ],
+      "reviewStatus": "project-translation-independent-review-pending"
+    },
+    {
+      "id": "bridge:1443530",
+      "text": "電車",
+      "reading": "でんしゃ",
+      "hanVietLiteral": "điện xa",
+      "meaningVi": "tàu điện",
+      "familiarVi": [
+        "tàu điện"
+      ],
+      "kind": "bridge",
+      "noteVi": "Đừng hiểu mọi 車 trong từ ghép là ô tô; 電車 ở đây là tàu điện.",
+      "nodeIds": [
+        "kanji-96FB",
+        "kanji-8ECA"
+      ],
+      "sourceId": "jmdict-bridge",
+      "entryId": "1443530",
+      "senseIndices": [
+        1
+      ],
+      "reviewStatus": "project-translation-independent-review-pending"
+    },
+    {
+      "id": "bridge:1228040",
+      "text": "休日",
+      "reading": "きゅうじつ",
+      "hanVietLiteral": "hưu nhật",
+      "meaningVi": "ngày nghỉ",
+      "familiarVi": [
+        "nghỉ hưu",
+        "ngày nghỉ"
+      ],
+      "kind": "bridge",
+      "noteVi": "Nghỉ hưu chỉ là liên tưởng Việt với chữ 休, không phải nghĩa của 休日.",
+      "nodeIds": [
+        "kanji-4F11",
+        "kanji-65E5"
+      ],
+      "sourceId": "jmdict-bridge",
+      "entryId": "1228040",
+      "senseIndices": [
+        1
+      ],
+      "reviewStatus": "project-translation-independent-review-pending"
+    },
+    {
+      "id": "bridge:1540150",
+      "text": "友人",
+      "reading": "ゆうじん",
+      "hanVietLiteral": "hữu nhân",
+      "meaningVi": "bạn bè, một người bạn",
+      "familiarVi": [
+        "bằng hữu",
+        "bạn hữu"
+      ],
+      "kind": "bridge",
+      "noteVi": "Chọn âm/kana và nghĩa của cả từ từ điển.",
+      "nodeIds": [
+        "kanji-53CB",
+        "kanji-4EBA"
+      ],
+      "sourceId": "jmdict-bridge",
+      "entryId": "1540150",
+      "senseIndices": [
+        1
+      ],
+      "reviewStatus": "project-translation-independent-review-pending"
+    },
+    {
+      "id": "bridge:1512670",
+      "text": "勉強",
+      "reading": "べんきょう",
+      "hanVietLiteral": "miễn cường",
+      "meaningVi": "học, việc học",
+      "familiarVi": [
+        "miễn cưỡng"
+      ],
+      "kind": "false-friend",
+      "noteVi": "Trong nghĩa học thông dụng, 勉強 không có nghĩa làm miễn cưỡng. Nguồn còn có nghĩa giảm giá và các sense khác; thẻ chỉ chọn sense học.",
+      "nodeIds": [
+        "kanji-52C9",
+        "kanji-5F37"
+      ],
+      "sourceId": "jmdict-bridge",
+      "entryId": "1512670",
+      "senseIndices": [
+        1
+      ],
+      "reviewStatus": "project-translation-independent-review-pending"
+    },
+    {
+      "id": "bridge:1327720",
+      "text": "手紙",
+      "reading": "てがみ",
+      "hanVietLiteral": "thủ chỉ",
+      "meaningVi": "thư, lá thư",
+      "familiarVi": [
+        "tay",
+        "giấy"
+      ],
+      "kind": "literal-reading-trap",
+      "noteVi": "Thủ chỉ là cách nối âm từng chữ, không phải một từ Việt quen thuộc tương đương. 手紙 nghĩa là lá thư, không chỉ tờ giấy.",
+      "nodeIds": [
+        "kanji-624B",
+        "kanji-7D19"
+      ],
+      "sourceId": "jmdict-bridge",
+      "entryId": "1327720",
+      "senseIndices": [
+        1
+      ],
+      "reviewStatus": "project-translation-independent-review-pending"
+    },
+    {
+      "id": "bridge:1414150",
+      "text": "大丈夫",
+      "reading": "だいじょうぶ",
+      "hanVietLiteral": "đại trượng phu",
+      "meaningVi": "ổn, không sao, an toàn",
+      "familiarVi": [
+        "đại trượng phu"
+      ],
+      "kind": "false-friend",
+      "noteVi": "Ở cách dùng だいじょうぶ thường gặp, nghĩa là ổn/không sao. Nguồn cũng có cách đọc だいじょうふ và nghĩa người đàn ông lớn lao; không phủ nhận sense đó.",
+      "nodeIds": [
+        "kanji-5927",
+        "kanji-4E08",
+        "kanji-592B"
+      ],
+      "sourceId": "jmdict-bridge",
+      "entryId": "1414150",
+      "senseIndices": [
+        1
+      ],
+      "reviewStatus": "project-translation-independent-review-pending"
+    },
+    {
+      "id": "bridge:1356370",
+      "text": "情報",
+      "reading": "じょうほう",
+      "hanVietLiteral": "tình báo",
+      "meaningVi": "thông tin, tin tức",
+      "familiarVi": [
+        "tình báo"
+      ],
+      "kind": "semantic-range",
+      "noteVi": "情報 bao gồm thông tin nói chung và cũng có sense intelligence. Không coi mọi trường hợp liên tưởng tình báo là sai.",
+      "nodeIds": [
+        "kanji-60C5",
+        "kanji-5831"
+      ],
+      "sourceId": "jmdict-bridge",
+      "entryId": "1356370",
+      "senseIndices": [
+        1
+      ],
+      "reviewStatus": "project-translation-independent-review-pending"
+    },
+    {
+      "id": "bridge:1530970",
+      "text": "無理",
+      "reading": "むり",
+      "hanVietLiteral": "vô lý",
+      "meaningVi": "không hợp lý; không thể; quá sức",
+      "familiarVi": [
+        "vô lý"
+      ],
+      "kind": "context-trap",
+      "noteVi": "無理 có thể là không hợp lý, nhưng trong ngữ cảnh khác là không thể hoặc quá sức. Chỉ học một nghĩa vô lý dễ bỏ sót.",
+      "nodeIds": [
+        "kanji-7121",
+        "kanji-7406"
+      ],
+      "sourceId": "jmdict-bridge",
+      "entryId": "1530970",
+      "senseIndices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "reviewStatus": "project-translation-independent-review-pending"
+    },
+    {
+      "id": "bridge:1362360",
+      "text": "新聞",
+      "reading": "しんぶん",
+      "hanVietLiteral": "tân văn",
+      "meaningVi": "báo, tờ báo",
+      "familiarVi": [
+        "tân",
+        "văn"
+      ],
+      "kind": "literal-reading-trap",
+      "noteVi": "Tân văn không phải tương đương Việt thông dụng được dùng ở đây. Tra nguyên từ 新聞: báo, không suy thành bài văn mới.",
+      "nodeIds": [
+        "kanji-65B0",
+        "kanji-805E"
+      ],
+      "sourceId": "jmdict-bridge",
+      "entryId": "1362360",
+      "senseIndices": [
+        1
+      ],
+      "reviewStatus": "project-translation-independent-review-pending"
+    },
+    {
+      "id": "bridge:1387990",
+      "text": "先生",
+      "reading": "せんせい",
+      "hanVietLiteral": "tiên sinh",
+      "meaningVi": "giáo viên; cách gọi kính trọng chuyên gia",
+      "familiarVi": [
+        "tiên sinh",
+        "thầy cô"
+      ],
+      "kind": "usage-difference",
+      "noteVi": "先生 có nghĩa giáo viên và danh xưng với người có chuyên môn; có chỗ chồng lấp với tiên sinh. Đây là khác phạm vi dùng, không tự gắn nhãn false friend.",
+      "nodeIds": [
+        "kanji-5148",
+        "kanji-751F"
+      ],
+      "sourceId": "jmdict-bridge",
+      "entryId": "1387990",
+      "senseIndices": [
+        1
+      ],
+      "reviewStatus": "project-translation-independent-review-pending"
+    }
+  ]
+}

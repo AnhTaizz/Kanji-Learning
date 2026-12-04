@@ -1,0 +1,54 @@
+{
+  "status": "PASS: supplemental captures inspected",
+  "reviewedOn": "2026-12-02",
+  "htmlSha256": "10663343e2607a602c83e822a0b320fadd87eba3930d0f04229ac06fcfc0b25f",
+  "method": "All eight images were inspected at the previous checkpoint. Re-inspected both newly translated Word views at full resolution; unchanged Related/Word views retain their previous inspected image bytes.",
+  "observationsVi": [
+    "Related hiển thị nhãn chung 言 hoặc 式; các node giữ cỡ chữ lớn, vùng cây được cuộn riêng trên mobile.",
+    "Bốn Word views giữ âm theo ngữ cảnh và kana nguyên từ; không tự tách kana khi chưa có alignment.",
+    "処理 và 容易 có nghĩa Việt dễ đọc trong Word workspace."
+  ],
+  "independentHumanReview": false,
+  "files": [
+    {
+      "file": "related-desktop-dark.png",
+      "sha256": "9d033a1bedc3ac76371462cfd07d08463a03666abba5cebd482a6039b1dd0258"
+    },
+    {
+      "file": "related-desktop-light.png",
+      "sha256": "a12148862249c2666cbcc4b1853d37419be847963b36771219cf681dc5b47a4e"
+    },
+    {
+      "file": "related-mobile-dark.png",
+      "sha256": "b5fefebc0777ab3c377abf9a14dbdeac98b6a0c7b6b04a7c854e6ee7f4a0df98"
+    },
+    {
+      "file": "related-mobile-light.png",
+      "sha256": "2f1291e23cc29a9f88507e847c494900cc0fb57825e54cfb554a0fc7fb03b86c"
+    },
+    {
+      "file": "related-results.json",
+      "sha256": "7ec69c2846ab0e4f78ab423ac4e9c845bb24140c867336afb2fb803875bbbccb"
+    },
+    {
+      "file": "hanviet-results.json",
+      "sha256": "82fab179b532263e86b6dbc70bd2456493ae6323fd1aa4cd3eb23dcc13c79e78"
+    },
+    {
+      "file": "hanviet-住処-390-dark.png",
+      "sha256": "aa035255563da0cb6fff1d0337551c4ab605ac961aac19bd8aa714d119cc2703"
+    },
+    {
+      "file": "hanviet-処理-1366-light.png",
+      "sha256": "622b664bf3f34aee550f663bd9a63bb55aa14a9fe6ddb71a03583d029235320d"
+    },
+    {
+      "file": "hanviet-容易-1366-light.png",
+      "sha256": "7dfd01d78d6939b17d634862bec850d586bb9ad16ffab9dd931ab55f449224ab"
+    },
+    {
+      "file": "hanviet-貿易-390-dark.png",
+      "sha256": "3c626ceef748edaef5e99948f4b0cac1d2adba97496ebb3a7fcf4d5a1b69eae5"
+    }
+  ]
+}

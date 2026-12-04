@@ -1,0 +1,3767 @@
+{
+  "version": 1,
+  "date": "2026-12-04",
+  "reviewStatus": "llm-cross-review-human-review-pending",
+  "independentHumanReview": false,
+  "scopeVi": "Đọc trực tiếp ba mẹo của từng chữ so với nghĩa, âm Hán Việt, occurrence và cờ partial/variant của nguồn. Mẹo là liên tưởng biên soạn, không phải nguồn lịch sử hay vai trò ghi âm/ngữ nghĩa. Không phải review ngôn ngữ độc lập bởi con người.",
+  "reviewedBatches": [
+    {
+      "batch": "10.4-mnemonics-001",
+      "path": "data/enrichment-batches/10.4-mnemonics-001.tsv",
+      "sha256": "6398a7941ad928ea7f2aabfa02a560f64cdf503a92d7f5b5c168c0ef0261c71c",
+      "characters": [
+        "会",
+        "同",
+        "事",
+        "自",
+        "社",
+        "発",
+        "者",
+        "地",
+        "業",
+        "方",
+        "新",
+        "場",
+        "員",
+        "立",
+        "開",
+        "手",
+        "力",
+        "問",
+        "代",
+        "明",
+        "京",
+        "目",
+        "通",
+        "言",
+        "理",
+        "体",
+        "田",
+        "主",
+        "題",
+        "意",
+        "不",
+        "作",
+        "用",
+        "度",
+        "強",
+        "公",
+        "持",
+        "野",
+        "以",
+        "思",
+        "家",
+        "世",
+        "多",
+        "正",
+        "安",
+        "院",
+        "心",
+        "界",
+        "教",
+        "文"
+      ]
+    },
+    {
+      "batch": "10.4-mnemonics-002",
+      "path": "data/enrichment-batches/10.4-mnemonics-002.tsv",
+      "sha256": "0d2cd99b9e50e11fabfbfc9a8305d86d286542809a7ec987971c4e996be49866",
+      "characters": [
+        "元",
+        "重",
+        "近",
+        "考",
+        "画",
+        "海",
+        "売",
+        "知",
+        "道",
+        "集",
+        "別",
+        "使",
+        "品",
+        "計",
+        "死",
+        "特",
+        "私",
+        "始",
+        "朝",
+        "運",
+        "終",
+        "台",
+        "広",
+        "住",
+        "真",
+        "有",
+        "口",
+        "少",
+        "町",
+        "料",
+        "工",
+        "建",
+        "空",
+        "急",
+        "止",
+        "送",
+        "切",
+        "転",
+        "研",
+        "足",
+        "究",
+        "楽",
+        "起",
+        "着",
+        "店",
+        "病",
+        "質",
+        "待",
+        "試",
+        "族"
+      ]
+    },
+    {
+      "batch": "10.4-mnemonics-003",
+      "path": "data/enrichment-batches/10.4-mnemonics-003.tsv",
+      "sha256": "3ad2db2900621e29397dedd41d2a1cf366ee63190cc6e2d6dcaf03262b190a54",
+      "characters": [
+        "銀",
+        "早",
+        "映",
+        "親",
+        "験",
+        "英",
+        "医",
+        "仕",
+        "去",
+        "味",
+        "写",
+        "字",
+        "答",
+        "夜",
+        "音",
+        "注",
+        "帰",
+        "歌",
+        "買",
+        "悪",
+        "図",
+        "週",
+        "室",
+        "歩",
+        "風",
+        "紙",
+        "黒",
+        "花",
+        "春",
+        "赤",
+        "青",
+        "館",
+        "屋",
+        "色",
+        "走",
+        "秋",
+        "夏",
+        "習",
+        "駅",
+        "洋",
+        "旅",
+        "服",
+        "夕",
+        "借",
+        "曜",
+        "飲",
+        "肉",
+        "貸",
+        "堂",
+        "鳥"
+      ]
+    },
+    {
+      "batch": "10.4-mnemonics-004",
+      "path": "data/enrichment-batches/10.4-mnemonics-004.tsv",
+      "sha256": "9463758343132c88b790062ae5fe6d5619d36c8ea4c587a5f339fb17b4e44a08",
+      "characters": [
+        "飯",
+        "勉",
+        "冬",
+        "昼",
+        "茶",
+        "弟",
+        "牛",
+        "魚",
+        "兄",
+        "犬",
+        "妹",
+        "姉",
+        "漢",
+        "坊",
+        "凄",
+        "痩",
+        "政",
+        "議",
+        "民",
+        "連",
+        "対",
+        "部",
+        "合",
+        "市",
+        "内",
+        "相",
+        "定",
+        "回",
+        "選",
+        "米",
+        "実",
+        "関",
+        "決",
+        "全",
+        "表",
+        "戦",
+        "経",
+        "最",
+        "現",
+        "調",
+        "化",
+        "当",
+        "約",
+        "首",
+        "法",
+        "性",
+        "的",
+        "要",
+        "制",
+        "治"
+      ]
+    },
+    {
+      "batch": "10.4-mnemonics-005",
+      "path": "data/enrichment-batches/10.4-mnemonics-005.tsv",
+      "sha256": "7990a13e32a0eaf3b455793bb7efd7cde2f33f5c6be0ae9b1ad68ae84fd95178",
+      "characters": [
+        "務",
+        "成",
+        "期",
+        "取",
+        "都",
+        "和",
+        "機",
+        "平",
+        "加",
+        "受",
+        "続",
+        "進",
+        "数",
+        "記",
+        "初",
+        "指",
+        "権",
+        "支",
+        "産",
+        "点",
+        "報",
+        "済",
+        "活",
+        "原",
+        "共",
+        "得",
+        "解",
+        "交",
+        "資",
+        "予",
+        "向",
+        "際",
+        "勝",
+        "面",
+        "告",
+        "反",
+        "判",
+        "認",
+        "参",
+        "利",
+        "組",
+        "信",
+        "在",
+        "件",
+        "側",
+        "任",
+        "引",
+        "求",
+        "所",
+        "次"
+      ]
+    },
+    {
+      "batch": "10.4-mnemonics-006",
+      "path": "data/enrichment-batches/10.4-mnemonics-006.tsv",
+      "sha256": "9e60d673346694bba387a486291307369f981177087e2012cef441ec19b481a5",
+      "characters": [
+        "昨",
+        "論",
+        "官",
+        "増",
+        "係",
+        "感",
+        "情",
+        "投",
+        "示",
+        "変",
+        "打",
+        "直",
+        "両",
+        "式",
+        "確",
+        "果",
+        "容",
+        "必",
+        "演",
+        "歳",
+        "争",
+        "談",
+        "能",
+        "位",
+        "置",
+        "流",
+        "格",
+        "疑",
+        "過",
+        "局",
+        "放",
+        "常",
+        "状",
+        "球",
+        "職",
+        "与",
+        "供",
+        "可",
+        "役",
+        "構",
+        "割",
+        "身",
+        "費",
+        "付",
+        "由",
+        "説",
+        "難",
+        "優",
+        "夫",
+        "収"
+      ]
+    },
+    {
+      "batch": "10.4-mnemonics-007",
+      "path": "data/enrichment-batches/10.4-mnemonics-007.tsv",
+      "sha256": "305502ad6ca9c4bf67b9158e0a5db5f4da9cad0b69b684e120d07a233594b6f4",
+      "characters": [
+        "断",
+        "石",
+        "違",
+        "消",
+        "神",
+        "番",
+        "規",
+        "術",
+        "備",
+        "宅",
+        "害",
+        "配",
+        "警",
+        "育",
+        "席",
+        "訪",
+        "乗",
+        "残",
+        "想",
+        "声",
+        "念",
+        "助",
+        "労",
+        "例",
+        "然",
+        "限",
+        "追",
+        "商",
+        "葉",
+        "伝",
+        "働",
+        "形",
+        "景",
+        "落",
+        "好",
+        "退",
+        "頭",
+        "負",
+        "渡",
+        "失",
+        "差",
+        "守",
+        "若",
+        "種",
+        "美",
+        "命",
+        "福",
+        "望",
+        "非",
+        "観"
+      ]
+    },
+    {
+      "batch": "10.4-mnemonics-008",
+      "path": "data/enrichment-batches/10.4-mnemonics-008.tsv",
+      "sha256": "3c986eb6a578e65658dbc6d7fba859d84f9f659a82dd7ce3939ff41400ed70a2",
+      "characters": [
+        "察",
+        "段",
+        "横",
+        "深",
+        "申",
+        "様",
+        "財",
+        "港",
+        "識",
+        "呼",
+        "達",
+        "良",
+        "候",
+        "程",
+        "満",
+        "敗",
+        "値",
+        "突",
+        "光",
+        "路",
+        "科",
+        "積",
+        "他",
+        "処",
+        "太",
+        "客",
+        "否",
+        "師",
+        "登",
+        "易",
+        "速",
+        "存",
+        "飛",
+        "殺",
+        "号",
+        "単",
+        "座",
+        "破",
+        "除",
+        "完",
+        "降",
+        "責",
+        "捕",
+        "危",
+        "給",
+        "苦",
+        "迎",
+        "具",
+        "辞",
+        "因"
+      ]
+    },
+    {
+      "batch": "10.4-mnemonics-009",
+      "path": "data/enrichment-batches/10.4-mnemonics-009.tsv",
+      "sha256": "5b4fb6ab7531463fcb31ef6fe126de7b8348a9d2ba96a8eda21de2619a82d898",
+      "characters": [
+        "馬",
+        "愛",
+        "富",
+        "彼",
+        "舞",
+        "亡",
+        "冷",
+        "適",
+        "婦",
+        "寄",
+        "込",
+        "顔",
+        "類",
+        "余",
+        "王",
+        "返",
+        "妻",
+        "背",
+        "熱",
+        "宿",
+        "薬",
+        "険",
+        "頼",
+        "覚",
+        "船",
+        "途",
+        "許",
+        "抜",
+        "便",
+        "留",
+        "罪",
+        "努",
+        "精",
+        "散",
+        "静",
+        "婚",
+        "喜",
+        "浮",
+        "絶",
+        "幸",
+        "押",
+        "倒",
+        "等",
+        "老",
+        "曲",
+        "払",
+        "庭",
+        "徒",
+        "勤",
+        "遅"
+      ]
+    },
+    {
+      "batch": "10.4-mnemonics-010",
+      "path": "data/enrichment-batches/10.4-mnemonics-010.tsv",
+      "sha256": "02ce3b6acf027bf2399b4e8ef749af51c22da1674124b17d8dfdf342371d4ca2",
+      "characters": [
+        "臓",
+        "律",
+        "殿",
+        "率",
+        "党",
+        "協",
+        "総",
+        "区",
+        "領",
+        "県",
+        "設",
+        "改",
+        "府",
+        "査",
+        "委",
+        "軍",
+        "団",
+        "各",
+        "島",
+        "革",
+        "村",
+        "勢",
+        "減",
+        "再",
+        "税",
+        "営",
+        "比",
+        "防",
+        "補",
+        "境",
+        "導",
+        "副",
+        "算",
+        "輸",
+        "述",
+        "線",
+        "農",
+        "州",
+        "武",
+        "象",
+        "域",
+        "額",
+        "欧",
+        "担",
+        "準",
+        "賞",
+        "辺",
+        "造",
+        "被",
+        "技"
+      ]
+    }
+  ],
+  "reviewedCharacters": [
+    {
+      "character": "会",
+      "batch": "10.4-mnemonics-001",
+      "sourceInputSha256": "516a5440c997171f1c1ab91eb1df0608a300948dd616be291c9f3748efbcc0d4",
+      "outputRowSha256": "3f3b41afe9686a852fd168109cb9ba86bb845cd39cae448038f8b02f50d315f6"
+    },
+    {
+      "character": "同",
+      "batch": "10.4-mnemonics-001",
+      "sourceInputSha256": "41cc4b1515fdb09f6f62ab14e07b1be610b6e73be47e44c0db68a66b51985f1c",
+      "outputRowSha256": "697a76f60e47af288331efa06468ecb106e5f481eb3aee2850eff6dad7414acc"
+    },
+    {
+      "character": "事",
+      "batch": "10.4-mnemonics-001",
+      "sourceInputSha256": "de5e430a481d40f70513c34c7b06ceda13f525bb9c73910667852b84ae58c08e",
+      "outputRowSha256": "ddebe183ad4cb47c3646f2b598dd1f78c880a2b683778542d18d394e061591b1"
+    },
+    {
+      "character": "自",
+      "batch": "10.4-mnemonics-001",
+      "sourceInputSha256": "fc72d1cacd49ccb21ea36810dc45681dcf0a83a5fe877e81610a01ccd0205e36",
+      "outputRowSha256": "68726fd2b5253e106df359f8c78c68c9d625ec73f2227e4bd8d9ada82e60d0d6"
+    },
+    {
+      "character": "社",
+      "batch": "10.4-mnemonics-001",
+      "sourceInputSha256": "7d31c005d5a8aeaecaecaa9f6d46283480ba89cca2bb0ee0218be0c7d0296b53",
+      "outputRowSha256": "b36f1a66e7a6873e243f01dc9affaf688e4140745db8c4e78465ae3e7a976fac"
+    },
+    {
+      "character": "発",
+      "batch": "10.4-mnemonics-001",
+      "sourceInputSha256": "617bd48bae2898b762592721edb0c0d294adc57a3d84c8b0dba23a48ccecdb7d",
+      "outputRowSha256": "8ed8f5a97b68a0479d446071a1b762c2393b46fb8112e74e59b22e613bfbddfe"
+    },
+    {
+      "character": "者",
+      "batch": "10.4-mnemonics-001",
+      "sourceInputSha256": "90ada31c456d9e3f9e49f48247607a06d0c6db30162cec17ded858a9a07a94db",
+      "outputRowSha256": "a0b122d52ec9ee629fe1e748578d7f2e1e89b946bc3f7b2f944880c160a60588"
+    },
+    {
+      "character": "地",
+      "batch": "10.4-mnemonics-001",
+      "sourceInputSha256": "a305d38c7061736ee487523ff410c640510a49ab4bc886e04f4034c933b0de72",
+      "outputRowSha256": "b2796df87c68514f112f469b0d74b5aa284199d9725adf45505bd74f2f4ce98c"
+    },
+    {
+      "character": "業",
+      "batch": "10.4-mnemonics-001",
+      "sourceInputSha256": "01d6d7c0735fc7ec63ebd12f61a9dc6d1a9512bdac5d8b1a40813e62343b0245",
+      "outputRowSha256": "90db4bcf93579bfc933b8346eb0a3a91270b01e17485d16dd53252d934ff898d"
+    },
+    {
+      "character": "方",
+      "batch": "10.4-mnemonics-001",
+      "sourceInputSha256": "da4b737c0fa35d8f348a8131c7b0df413b115d88be9bb01592491bdcc9d2b0f6",
+      "outputRowSha256": "eb28e31f0e3bba8c2e5332c704def3eb33e95c158c3e4e3624e6d1f3ad82a48d"
+    },
+    {
+      "character": "新",
+      "batch": "10.4-mnemonics-001",
+      "sourceInputSha256": "96579dc0bf72994d995bc359965549760503fd56ca0cc5e8de54ffbf644ea6d4",
+      "outputRowSha256": "b3f9fbf6d36077a2b7e637e49c9e7fb6e1332eb2af4368f74fe6c9c7c0c75df3"
+    },
+    {
+      "character": "場",
+      "batch": "10.4-mnemonics-001",
+      "sourceInputSha256": "f7123d5caf81a01a7f50c8e9a7ad3ec8bb704d96c9844fa5c0b32169f8b01876",
+      "outputRowSha256": "28c4e5d664c393d24e72beed2f56f8a3624507ead16d11aa8822b3754468b303"
+    },
+    {
+      "character": "員",
+      "batch": "10.4-mnemonics-001",
+      "sourceInputSha256": "9bcbd6a110e9422415a52fb596bf0f4358a1bb72fa22eb970a0b3b27296eeda4",
+      "outputRowSha256": "34e1b1a1198027c53b031462fed520c6f12b52a3a3ec98472cfdd72c23af69b8"
+    },
+    {
+      "character": "立",
+      "batch": "10.4-mnemonics-001",
+      "sourceInputSha256": "5c0a552dace8fe41a69c03533c0e200fb80b4d07ad85809e347b25f4940eb70a",
+      "outputRowSha256": "67e8534457147b8350d319b65e5aea6d2debd9a2fda8e2dee2d1f7889d0b0c46"
+    },
+    {
+      "character": "開",
+      "batch": "10.4-mnemonics-001",
+      "sourceInputSha256": "c926e45eb9da0cfb95617ecb3ac25ee0b73a7da5788537f09b13e21a55f7f665",
+      "outputRowSha256": "b3a5e54230954c33edf39fb5a1be873ffa7bd1b7ae85813f9210b45b3626aaee"
+    },
+    {
+      "character": "手",
+      "batch": "10.4-mnemonics-001",
+      "sourceInputSha256": "1d91c837934baf66fd9f2bd494ab412e1c56ee6c9b319da7e6e1e4f400454e75",
+      "outputRowSha256": "0119cfb201cf2fa3f549a8b31e224d386633192e22497a09ee165e9c0c39c02f"
+    },
+    {
+      "character": "力",
+      "batch": "10.4-mnemonics-001",
+      "sourceInputSha256": "d1b4384f8e86a84dac9e94cedd2dbac44636a43087dafa0e8304c088b10a0fb3",
+      "outputRowSha256": "79a7ab7de4d7ea33de99fa65f601d82e0e4bb5b5038d5037528b04e132efef5b"
+    },
+    {
+      "character": "問",
+      "batch": "10.4-mnemonics-001",
+      "sourceInputSha256": "0dba640961fba2b77ef066c7f7f79488d7941ecb58d6eb6eaa48cb5100ae93aa",
+      "outputRowSha256": "03fbb085f1412290783216c1e6f172d5cdc0da61c5bca39b95efc286276c6811"
+    },
+    {
+      "character": "代",
+      "batch": "10.4-mnemonics-001",
+      "sourceInputSha256": "5e4fc84445530f5a4f18edc94f96c266d90788f264c8ed51b5bf5f3b2fe500e4",
+      "outputRowSha256": "ba452258282e445a2771d6be0cfd5e3ee8e6520aef64c8f39cdc555492096bd2"
+    },
+    {
+      "character": "明",
+      "batch": "10.4-mnemonics-001",
+      "sourceInputSha256": "f00b5581e59cfd2bedb0a4b10573ae49053a82032f9ae3b734a7e4e26ffd4901",
+      "outputRowSha256": "78f74819f10bf948018fdb67101d2b43880a0d3de2601f76686a30473f051c86"
+    },
+    {
+      "character": "京",
+      "batch": "10.4-mnemonics-001",
+      "sourceInputSha256": "2998336149fb92d6ea1514895e687688a987a5b451ff8c201387921b51dfecf7",
+      "outputRowSha256": "6b754b816c77106a94c718ffb31ecb9dbee314ebde09c47621ca620c774db10b"
+    },
+    {
+      "character": "目",
+      "batch": "10.4-mnemonics-001",
+      "sourceInputSha256": "20f730f297fb3ccb8039a5b6f46a07a8d54db55f3aeeae2eaea779cee3543c63",
+      "outputRowSha256": "1d898488c27333531a35706232b73b884bd1fd44c331d67dd2aaf40ba0cc09e3"
+    },
+    {
+      "character": "通",
+      "batch": "10.4-mnemonics-001",
+      "sourceInputSha256": "4409f37710e87c681a24dca91195a1cfacb208dd425892f8e4d3b35d0a5b9db4",
+      "outputRowSha256": "292296d1d023e98642625c20dc1f7f48f2b6c7a8b1e90a2fe86dfd3d71efa60c"
+    },
+    {
+      "character": "言",
+      "batch": "10.4-mnemonics-001",
+      "sourceInputSha256": "2436a4c8e95fb75dbf1e2ea25ba3ec2ee6c4188e4375192a6e7d00324169955a",
+      "outputRowSha256": "6a9cb4404483080d147974c1dc587273005a7ccf6b2a63d4ccefcac04febace1"
+    },
+    {
+      "character": "理",
+      "batch": "10.4-mnemonics-001",
+      "sourceInputSha256": "e21aea36a91d179252e85e49af443c8bbd9271c719f85b23ca8b3ce715abab81",
+      "outputRowSha256": "c9dd5436ccf4e5814268c3765718e23d37a43ae739a27e4a7c2bdcfdee71f22d"
+    },
+    {
+      "character": "体",
+      "batch": "10.4-mnemonics-001",
+      "sourceInputSha256": "01887f312a4fd4b7d027274eef65c5a409d45b2c87a4c2dc3aa8d6c5973da195",
+      "outputRowSha256": "d1da7b429a94b86639f9ea85ad20e800e56b36d16ece655e51ffb9b9c19db86d"
+    },
+    {
+      "character": "田",
+      "batch": "10.4-mnemonics-001",
+      "sourceInputSha256": "fd61b350675ec85d060b0de51c34b2361095715d13ccbcd3c2717fee06d9a5d0",
+      "outputRowSha256": "6052b9c638a3021d11aeef4b364f7687b8c991f73cc38c101dc4028ceaa01bab"
+    },
+    {
+      "character": "主",
+      "batch": "10.4-mnemonics-001",
+      "sourceInputSha256": "1835297aa4753d0b3f138e08902fd9cb2a68c1552d6f42d066813da02c228add",
+      "outputRowSha256": "9e3e8f2a87126e2f4789af26ea054736f6a090d80b0dd5c0f23c27e539227101"
+    },
+    {
+      "character": "題",
+      "batch": "10.4-mnemonics-001",
+      "sourceInputSha256": "ade465ecfa7ca09267955ca6eebf79752cbd263c5a2358f375df1a92fea86ba1",
+      "outputRowSha256": "56fe13da062f584d94931f507c97ed1ba6a08df332675969edaad186cf47b04f"
+    },
+    {
+      "character": "意",
+      "batch": "10.4-mnemonics-001",
+      "sourceInputSha256": "0fcf4ca3bd3328d202d711c07f80e3b2456bceaf47bfe3dde9cf7d6db2d0630e",
+      "outputRowSha256": "f78f7da4016dab28088cb88c3afc88b28a9c960c8098a6a15c3615bde3c8f3d3"
+    },
+    {
+      "character": "不",
+      "batch": "10.4-mnemonics-001",
+      "sourceInputSha256": "51402c6224bfe6445ccff37301cfa30a9d20e20e9c3e697ea0ed6854f4ac10f6",
+      "outputRowSha256": "41b06897f98ae92552de064ba1b2ebe8d7f387779d189653c7a302c25fb773d4"
+    },
+    {
+      "character": "作",
+      "batch": "10.4-mnemonics-001",
+      "sourceInputSha256": "82a07bbe974446a9aae7f37030b120f73f9a85c60d27f223709df6091fb23255",
+      "outputRowSha256": "81ace941e6b2c7584b9d33f4e1ce55968ee720637e04d595754ae56bd802771f"
+    },
+    {
+      "character": "用",
+      "batch": "10.4-mnemonics-001",
+      "sourceInputSha256": "795dcab4e127332dc823e79a9cf0201d279c990ef4c8f8144df3e34363babea5",
+      "outputRowSha256": "f7796958a0d2acbca6bd3e0940cf01c0bf4290949462ed41e747e20a1e99efa7"
+    },
+    {
+      "character": "度",
+      "batch": "10.4-mnemonics-001",
+      "sourceInputSha256": "3a6b00633619d7e59477adb645844762d81a36b6a0f0141b19b2d8af3646f772",
+      "outputRowSha256": "93137f3db60e9c40bc4cc63ad1929f6d508f738524a654043eb55d5b17994a6e"
+    },
+    {
+      "character": "強",
+      "batch": "10.4-mnemonics-001",
+      "sourceInputSha256": "8217e747760fea933f4fdbc5d73dbb32d5c345b7f7107fb9bf87887dc8eb6dea",
+      "outputRowSha256": "a2255a26a6105364df785567e87bdd784fb0b1723583dd5840c8643530bb69e7"
+    },
+    {
+      "character": "公",
+      "batch": "10.4-mnemonics-001",
+      "sourceInputSha256": "ea5e601482b6263711f7a070ace050ddee8dac07e493e3ea041e50bca65c673b",
+      "outputRowSha256": "b06d2debfce670aab597266c7544d9bd026755481e9f3fe58c7c101ec9397288"
+    },
+    {
+      "character": "持",
+      "batch": "10.4-mnemonics-001",
+      "sourceInputSha256": "d55a73ae9375c506a4cd0340752f60b5ba4a2e363c2dd272fada369f256a1c6a",
+      "outputRowSha256": "eacaeade6219dd291c5aab95b26cc03dc72382a11b92b7315890dc98064811f8"
+    },
+    {
+      "character": "野",
+      "batch": "10.4-mnemonics-001",
+      "sourceInputSha256": "0ecb5a025692f4ee720059efe2c1c7a047ac41baaf5f98b705533604ddd0a19b",
+      "outputRowSha256": "a4364baf54544c595426c3a73b7c8df1e7f40faa15c2b067df4061a6fb6f28eb"
+    },
+    {
+      "character": "以",
+      "batch": "10.4-mnemonics-001",
+      "sourceInputSha256": "b0821a01d5b83751b996abe1daa578df48388cea56dbd63ba4db62c4b7466233",
+      "outputRowSha256": "b8453737e07b2e38537444ee0a50edf446149273d750aa1ff62934d7a00e1e13"
+    },
+    {
+      "character": "思",
+      "batch": "10.4-mnemonics-001",
+      "sourceInputSha256": "63e48b563819f737796dfdf8c8d13f845e982f3cccd7d3b56c8e17d572d30fc2",
+      "outputRowSha256": "b95f994f3f0babf42a5c67a00e754329c0f20904bc309a70628d0c06c6ed7be3"
+    },
+    {
+      "character": "家",
+      "batch": "10.4-mnemonics-001",
+      "sourceInputSha256": "8967e9613683b98e4e38ce67f5e0de03475b1555993491612340a5c3ddf05426",
+      "outputRowSha256": "f6b9d067a05399be59d88ce2620520cf808f0a1f805653d849582dd18c2eeae6"
+    },
+    {
+      "character": "世",
+      "batch": "10.4-mnemonics-001",
+      "sourceInputSha256": "9058d0b287986595c47bad2dbd18cd9d5ec77969eeea26b76887d7004ff8fcfd",
+      "outputRowSha256": "5fecc24fe540dadce546757d86e4a20a1b7c81eada7eb234d5550b7ef3401e19"
+    },
+    {
+      "character": "多",
+      "batch": "10.4-mnemonics-001",
+      "sourceInputSha256": "acedb4bc83bccf3509579e0ebad4d2af95aae0d9fd0831ef96fbc51c3c9e97e9",
+      "outputRowSha256": "60fd7984b78cdc3aeccb608addacdda62732e56b5eadc88e6097d3fd5a4d702b"
+    },
+    {
+      "character": "正",
+      "batch": "10.4-mnemonics-001",
+      "sourceInputSha256": "79574848b146c82785fca4bd79f464424692835eb5577b49f5a8af0344bc85a6",
+      "outputRowSha256": "1de205756500f1e7b20677abbbdb66418872194f9102fdb5a7ee9ffbb51e6f1d"
+    },
+    {
+      "character": "安",
+      "batch": "10.4-mnemonics-001",
+      "sourceInputSha256": "c4fa125f8facec30edd4fdde8153a4f046f58dd9d5f2835740cf8b19173cfa00",
+      "outputRowSha256": "4cda914324191b2fb2da723da49bd03a2f169e305c642754470c89c20d1c2730"
+    },
+    {
+      "character": "院",
+      "batch": "10.4-mnemonics-001",
+      "sourceInputSha256": "dd4dc18d1b336d3b1bd3f9f67800422a61377850244caf52857e83e487a1659d",
+      "outputRowSha256": "4de162312c2181042fe694e06219aba400af046b5dd327afeb6adf53b6089489"
+    },
+    {
+      "character": "心",
+      "batch": "10.4-mnemonics-001",
+      "sourceInputSha256": "196c514de6d0cfce95749973e50009886d95f2479e0004c890c5ae6cc76ec3c0",
+      "outputRowSha256": "d0849345ddc0050cb86e33303d175d38f7edd15e108647b2d6072a1d76da5c8c"
+    },
+    {
+      "character": "界",
+      "batch": "10.4-mnemonics-001",
+      "sourceInputSha256": "7edd1f92ebf227e0b6338b115e5fc6325c5f5fdc7de1d50402a3f8296190656f",
+      "outputRowSha256": "94768a8f073cf8e02b185edd331252831c69b5258b93067e274736bb6e29ac87"
+    },
+    {
+      "character": "教",
+      "batch": "10.4-mnemonics-001",
+      "sourceInputSha256": "683026e037fdde49e9c93201d53640370af40471ed123a48f20a1e79da8a8fd7",
+      "outputRowSha256": "7c8573309895bac1c7346b104b7cdd3a096769ea5d79f59a79ba4453973e426a"
+    },
+    {
+      "character": "文",
+      "batch": "10.4-mnemonics-001",
+      "sourceInputSha256": "069e9b97bf1926a10b6063bfd86a2a76b6c9c742bb17726d77f7b5624122b50c",
+      "outputRowSha256": "2f7a2b493c2fb59b02b319ad7b4b3b3f5cde6770f01cd9dcaca19d63b6aea722"
+    },
+    {
+      "character": "元",
+      "batch": "10.4-mnemonics-002",
+      "sourceInputSha256": "27e41fd6e7c1ee080d4d42bfe8e71f94ebdcb03e767738387a673734f5215a9e",
+      "outputRowSha256": "521b26de5647dc535a073b1fb525423f9698f120435e2e78546252ada4a84899"
+    },
+    {
+      "character": "重",
+      "batch": "10.4-mnemonics-002",
+      "sourceInputSha256": "9c3923c4dc30429d07a1fa87b8f09bca451ff6c50693a7667c75823835a9e2a9",
+      "outputRowSha256": "687e99333205166acebde6b96efdcbafe2f122da413772d5acec880591760eeb"
+    },
+    {
+      "character": "近",
+      "batch": "10.4-mnemonics-002",
+      "sourceInputSha256": "90af9288901f0ebb145d7d51718ce2966bf92b89d92f6726592af6079c26f3ec",
+      "outputRowSha256": "908e23a5d4be9a30c7ad4fdf7a91a32589c5fdc69c4a0229ef5bbe4b5e9e40b8"
+    },
+    {
+      "character": "考",
+      "batch": "10.4-mnemonics-002",
+      "sourceInputSha256": "8c8c1137fb016a4bd3eadc51470b89fee539efa90bf0a419923016e01ad548d1",
+      "outputRowSha256": "08e3e35a4ddbbd5276b0b02093d91b1e9b70e6af0aae88f23e3bb20efded4d60"
+    },
+    {
+      "character": "画",
+      "batch": "10.4-mnemonics-002",
+      "sourceInputSha256": "bb75e01ce7ad3ebc14d5f664bf99de3e724a0c65dc8b504da0b5b5097d1aa5ef",
+      "outputRowSha256": "252d528aca4fd2244180366bd4325037a5819995ac7014a00c5272c0af020c9e"
+    },
+    {
+      "character": "海",
+      "batch": "10.4-mnemonics-002",
+      "sourceInputSha256": "f66df179d064708d62a0e1ee4b81535a087a3d42338a25f34f7a277cf12b5516",
+      "outputRowSha256": "b1dde9351bdf28a118113466a1daae750d978845a1a5038358df9a0627e7e880"
+    },
+    {
+      "character": "売",
+      "batch": "10.4-mnemonics-002",
+      "sourceInputSha256": "4a9db43591a617b3c8ab299b8bc4988e4257d378f0f20f3123c5cfd7c4c2e801",
+      "outputRowSha256": "c5caa9a87a3f14c57421180f851ed66d5820e1340d73193e41285d661014a0cf"
+    },
+    {
+      "character": "知",
+      "batch": "10.4-mnemonics-002",
+      "sourceInputSha256": "f925d8e6290c246ffcc3719f0f783976972e1e992ccb7ae37af139d226e5e1a8",
+      "outputRowSha256": "3483bb280939b39488e0253f4ccbc89fa0c1aae33c2734cfaf5ad8da0755aa87"
+    },
+    {
+      "character": "道",
+      "batch": "10.4-mnemonics-002",
+      "sourceInputSha256": "b58911062aa5b195356ab00aeeab2bd79c214c2b7aed3bc03897bb67fcc97353",
+      "outputRowSha256": "84e28efbfce045ccdfc452c833e71e20be47977847cf29433932a4f208d10582"
+    },
+    {
+      "character": "集",
+      "batch": "10.4-mnemonics-002",
+      "sourceInputSha256": "291727bb35840da0be9548f9dcbbbb3294decfc35461be85185f355815d9b3be",
+      "outputRowSha256": "988bb861474ca3066d416a8a8fb8e07db34f47b9c136e55e8996e44fefd63106"
+    },
+    {
+      "character": "別",
+      "batch": "10.4-mnemonics-002",
+      "sourceInputSha256": "ca7d9b8912f6568152a8fa4a76bf0a68706762f41582d30b2f79b72c9b824640",
+      "outputRowSha256": "bce3533740d12661745e2344dda0f08aeb42100a617208539e86df9206320815"
+    },
+    {
+      "character": "使",
+      "batch": "10.4-mnemonics-002",
+      "sourceInputSha256": "48b3f62758b55fb7678b9b227d0d71b009b59342cdd7bb1cca51ce884efff28d",
+      "outputRowSha256": "a539c7fd7a2c898c6d0739b11987eab092c3d0e6b69e49ac80064824d55b1da9"
+    },
+    {
+      "character": "品",
+      "batch": "10.4-mnemonics-002",
+      "sourceInputSha256": "40080622f4b7077f4c4882e0bee9310c6bea2fdbc77160eae1e757589bbd016f",
+      "outputRowSha256": "34f83b11df8aa0a4e1b81cfb696de7f8eec4dc3c2decb264f715bdad5148ab6d"
+    },
+    {
+      "character": "計",
+      "batch": "10.4-mnemonics-002",
+      "sourceInputSha256": "772eedf1f48447723080882b8cc101d591e66f6caaf92f3189915e9cc4f3dcc6",
+      "outputRowSha256": "7aa4e35865762f39cf66f1efb6b1fde7a515806f40b05f55eddbcfd5b34bca33"
+    },
+    {
+      "character": "死",
+      "batch": "10.4-mnemonics-002",
+      "sourceInputSha256": "33f0171da7b398ae9c1ea0e72873d3c93f13aa1722dbf3c67f6b4d9c0d05b706",
+      "outputRowSha256": "33e1e4d7f1ccff9dd56a05728d720a940542080196475e7003755eb304e27970"
+    },
+    {
+      "character": "特",
+      "batch": "10.4-mnemonics-002",
+      "sourceInputSha256": "c52c77a313e7521cf6f87173b66cc4def0e700104b9187cb9cebb76fc8f372ab",
+      "outputRowSha256": "92cf84c974cf57765a371e0b760d77575dfa4dc4695c55516d23e1be756c249a"
+    },
+    {
+      "character": "私",
+      "batch": "10.4-mnemonics-002",
+      "sourceInputSha256": "7011af07324ce44aa37aeabd76a04b6c3e4919269ae1116ab1e373b7b6413801",
+      "outputRowSha256": "6e99d109969b781fa0f072dcf67002a4ac7d8989f113b43e5010e059802bbc4f"
+    },
+    {
+      "character": "始",
+      "batch": "10.4-mnemonics-002",
+      "sourceInputSha256": "796b104bff3810bed7291a3531148b5830e81cfd85673ec31c6de0f3b50f1751",
+      "outputRowSha256": "49dc3eb97bb5199a46d33c00bde42d0d02f1989f5c660fc1f7df40b12ba3ce1a"
+    },
+    {
+      "character": "朝",
+      "batch": "10.4-mnemonics-002",
+      "sourceInputSha256": "cf45f8fa4721cce861114fb0d25e6f94fbf2029b0d8054ff719d92cb115a7745",
+      "outputRowSha256": "d85c1465043501b6478e728a5e7db1c802d907d4335001b645c5d6f3483af614"
+    },
+    {
+      "character": "運",
+      "batch": "10.4-mnemonics-002",
+      "sourceInputSha256": "8cb05fbe96bef4be06aa0debe016497c5097b8abd08b04172b91a75349bdd2da",
+      "outputRowSha256": "0f1661cf1d6562da5ce17e9a9e2760c89aa189dc264abd5d3f0e709e82adc80d"
+    },
+    {
+      "character": "終",
+      "batch": "10.4-mnemonics-002",
+      "sourceInputSha256": "72c789dcb8371df1f53af6e9000acf8da27aa0310ed69b8fe231569d512d9221",
+      "outputRowSha256": "7c4bf37fb5d29fa07512b854b1e438c45e53dfb71bb65ae70a3986142c4076d2"
+    },
+    {
+      "character": "台",
+      "batch": "10.4-mnemonics-002",
+      "sourceInputSha256": "9a37dc4b52e507380616fe8edbc5207dc0d71af41a5a8dd086ecfa5b5e7e0a77",
+      "outputRowSha256": "ec944f8b13f9d3bd921069fc77e067a0ab2d88957137ae9e5a4427b151147fa6"
+    },
+    {
+      "character": "広",
+      "batch": "10.4-mnemonics-002",
+      "sourceInputSha256": "7a6e9e422aa7090d71d629eb12941a3210703bea08f2ecb681bb207ba3ba5a40",
+      "outputRowSha256": "a49d2e9e28e06ff7aacf9c55c0ab010850427ee4959f64f6499c57284e30be7a"
+    },
+    {
+      "character": "住",
+      "batch": "10.4-mnemonics-002",
+      "sourceInputSha256": "fcaf0667133afc009b787fee97031a6275214171b942d6d16ef63dd9b0463cb4",
+      "outputRowSha256": "f35d7363ecb4c236cba1cbab3158cc0db9c2a6a1038f5c5d8a6b14d02c2a0303"
+    },
+    {
+      "character": "真",
+      "batch": "10.4-mnemonics-002",
+      "sourceInputSha256": "dfd3ab5762911cad5638c3a1f6bc2ed9239dc59dfbc06c108735f4d995939b06",
+      "outputRowSha256": "828fdea65b3f25329b574cdc09783481f7c8a66ed11f8810cd9984abe1384a19"
+    },
+    {
+      "character": "有",
+      "batch": "10.4-mnemonics-002",
+      "sourceInputSha256": "2ec9b849cd37fa640ef00d1dd8c0964c1f72810f438284db8815e183e3c341fa",
+      "outputRowSha256": "7d4f48f08174bd8b0a332b9c66a3a1f9dd9018df000cfb10f38023ca6b1750c4"
+    },
+    {
+      "character": "口",
+      "batch": "10.4-mnemonics-002",
+      "sourceInputSha256": "a792124a37813c0c3124f33d8a7b34a80470f992fc578903dcd2398cacbc8f6f",
+      "outputRowSha256": "5af177281a3868db8a21f39dcb0546e10513ecf8c2fce537b1a7c5313a316cbb"
+    },
+    {
+      "character": "少",
+      "batch": "10.4-mnemonics-002",
+      "sourceInputSha256": "f834c39a4c0125bbc3aae204e4491ab6aba4d43359d3ce7985bd28228e05974e",
+      "outputRowSha256": "1cb1fc8135b1ca2ad297d4e8bf80ca00a882a1d891a57073cb6ade565e06e832"
+    },
+    {
+      "character": "町",
+      "batch": "10.4-mnemonics-002",
+      "sourceInputSha256": "273a39111a4eca36e6bd29762c01bf1be062f3788f774fef4d6cc771036250f8",
+      "outputRowSha256": "768a00bbe4b4ce3dc2da9e8f8d2fe6ac7223c140f91d9b52e47678f6c8381ae4"
+    },
+    {
+      "character": "料",
+      "batch": "10.4-mnemonics-002",
+      "sourceInputSha256": "66176e5f38a1a19cd5a00942165eb31998b071ee21e704cdd033577d1d3e86b6",
+      "outputRowSha256": "6f05b4dd040b14680676388166568e007dc2513f148b6d17d3fbebed250cb4c0"
+    },
+    {
+      "character": "工",
+      "batch": "10.4-mnemonics-002",
+      "sourceInputSha256": "7ad14887d9ce00ddf9d547d938bef24fd504b58b9568b24f42777a3667faefc7",
+      "outputRowSha256": "b3bf5e9fc036caed44e1bb165e869ad2d1e995a7e659fc08ee4c1697738a006c"
+    },
+    {
+      "character": "建",
+      "batch": "10.4-mnemonics-002",
+      "sourceInputSha256": "302418b1c34f513e517bd0ab713513036d5dd06c6bbd2073ca9f74bc391c2014",
+      "outputRowSha256": "132235bcb3005a1d2b9bdd3eb87b62dcf979a6417c2dba479ae50be5af51b6b1"
+    },
+    {
+      "character": "空",
+      "batch": "10.4-mnemonics-002",
+      "sourceInputSha256": "2da659c98a989b0a727bff1b6512543bfc3627be9b7a927f31f87ed628061c2f",
+      "outputRowSha256": "25221183f4b36bb6c18c40bdcfd7978d8ca454564e925c80e4adddc3de69a966"
+    },
+    {
+      "character": "急",
+      "batch": "10.4-mnemonics-002",
+      "sourceInputSha256": "8cd82f46e8755011ae2b7a68e23974d41482420d5683e7f9bc0803858bde6fdf",
+      "outputRowSha256": "22a2680c87d3f771eb0b23c8e0e409b2038115a4a59203021f802a9c8e356cc7"
+    },
+    {
+      "character": "止",
+      "batch": "10.4-mnemonics-002",
+      "sourceInputSha256": "4f5f38e78f20653926b5d9aff9c23901e331d9bd30420541ab973f43d5777649",
+      "outputRowSha256": "186cf18b21590b23aca10827b71b3e91919dea037bae58b4dbdbb3fd028bb113"
+    },
+    {
+      "character": "送",
+      "batch": "10.4-mnemonics-002",
+      "sourceInputSha256": "251cfa942cb7a7840747df811a82f330a35b9b923c19423a2df49f931f3f22ea",
+      "outputRowSha256": "091e8c3ba0b67507f08b2cc76b8ad2bb37fc33d0eac595ccccb55dfe023060ff"
+    },
+    {
+      "character": "切",
+      "batch": "10.4-mnemonics-002",
+      "sourceInputSha256": "3a6d1165008f1f0dc67dcfdc964bd841c3810e12a68ff0c124e0040a50557eb8",
+      "outputRowSha256": "cbee6468d6c1286c2f3b3d7ede044b877e416f8fa6f3c67088e647359d8f3aa0"
+    },
+    {
+      "character": "転",
+      "batch": "10.4-mnemonics-002",
+      "sourceInputSha256": "f1390bfc03bbaad610accb7609354deebbb2e3e3d70139cd288c2468a5c5c1be",
+      "outputRowSha256": "448f617b567a7947952e2cf000fdb1ad4020186bda60af91f7ed2b8c1e000e79"
+    },
+    {
+      "character": "研",
+      "batch": "10.4-mnemonics-002",
+      "sourceInputSha256": "b61eba3ad52e0472ab48423046622ff13bd5dab2aca3c4096d0d9c76d24d1e7b",
+      "outputRowSha256": "eb0efe98cfb37b9f08c997f7a76c6f9325e05202829cbf36f655f29b5b548787"
+    },
+    {
+      "character": "足",
+      "batch": "10.4-mnemonics-002",
+      "sourceInputSha256": "3492022bff28194855ac1fb78bbe565838fc6be9e3c8ff57de72cf02e4986a26",
+      "outputRowSha256": "bdbca94ee00991a943f6b3958085a8c8fdb37b4a90f4431d607395f4dcdcdaef"
+    },
+    {
+      "character": "究",
+      "batch": "10.4-mnemonics-002",
+      "sourceInputSha256": "55af759ed4cded3ec1f79e07326983962d447d564a972b4fccc174e5f4883043",
+      "outputRowSha256": "52e10c70ec670facd1a71b1323e5bf521de31c27b7a0102654b8a8c304369d31"
+    },
+    {
+      "character": "楽",
+      "batch": "10.4-mnemonics-002",
+      "sourceInputSha256": "b1b189f19eb04c5aea47c3f6b0d0e8f9352351e8ef5027f30ef885ee5afe5d11",
+      "outputRowSha256": "d2cf03c60b5173c9b23c032b989a5dcce9dce3c80c7468f672d02565f3f28fb6"
+    },
+    {
+      "character": "起",
+      "batch": "10.4-mnemonics-002",
+      "sourceInputSha256": "c5eff7d92f71fb75340adb1bafdfa7950648e113af3cec22da2c4a8da1eb42a3",
+      "outputRowSha256": "993b2ac2b1d5af4aab2be38f798da8d4dd5f8363932ee9a241d94ee1d26cc804"
+    },
+    {
+      "character": "着",
+      "batch": "10.4-mnemonics-002",
+      "sourceInputSha256": "ecdddc28c0bd14894d2d5dfd2caaa863fbade32457e81d31d81f7e0bb117899b",
+      "outputRowSha256": "29fe47df8e09aa6f779e857e57eac463e79ca10ab70fe66e22c5e40645ce97d7"
+    },
+    {
+      "character": "店",
+      "batch": "10.4-mnemonics-002",
+      "sourceInputSha256": "0e3d4dea365e7fb89bf14154149f9905f0cf2af0c65df2fc17c2d39409db2f1c",
+      "outputRowSha256": "5d2b681540a67f130e9d365493e688c1b2c79602af3c12dc4c12375f3408e5ef"
+    },
+    {
+      "character": "病",
+      "batch": "10.4-mnemonics-002",
+      "sourceInputSha256": "626031c9f634ce76c803af2ce887f886cb0518a580cb5410dff55302d75c22a8",
+      "outputRowSha256": "d74c3bbb83ab1ba8b17d8bd814e5514268a7d0474d661dde52aac014af2d9905"
+    },
+    {
+      "character": "質",
+      "batch": "10.4-mnemonics-002",
+      "sourceInputSha256": "8ea13de7007e0efecefce49e58cfa760c7aa2950715e7f3567d02781cd6de67a",
+      "outputRowSha256": "7c6b0a42cc330264ab5f8fbf719276705e3d5a67ed13f57fbb51bc31c6cc6e4b"
+    },
+    {
+      "character": "待",
+      "batch": "10.4-mnemonics-002",
+      "sourceInputSha256": "774232e262d85748b79bf77780ccfd3c19158506d3b49ff751af63c763051151",
+      "outputRowSha256": "654cc42892570a4c08ab1d17d66e0d89f92eb5130100eec25cb2dd14b196dc60"
+    },
+    {
+      "character": "試",
+      "batch": "10.4-mnemonics-002",
+      "sourceInputSha256": "155aaf8bcc8717d2423145c6350bd255a762450fd3f183c975abe166679b706b",
+      "outputRowSha256": "7a5e6aa0187be02dc742c1f68fb6da52263d06fb2adf4b8ad31a19bd3d5b5645"
+    },
+    {
+      "character": "族",
+      "batch": "10.4-mnemonics-002",
+      "sourceInputSha256": "830e97a7949ecaeac4896b9abb7edca0c2bc2195251bdc75e0c547a67042ccee",
+      "outputRowSha256": "b028f86f6233f7eb04afa925d7bc9c0ea1854ddeb801546bedea731c258d432b"
+    },
+    {
+      "character": "銀",
+      "batch": "10.4-mnemonics-003",
+      "sourceInputSha256": "2b5318f7d41d49bc04c1aaf0703045e55ed794696bcca457649da9e497b26214",
+      "outputRowSha256": "9ee78ee2901e9ddb19fcb3fe5e5831736b4435e696d66ac003f1a8c36e6e8138"
+    },
+    {
+      "character": "早",
+      "batch": "10.4-mnemonics-003",
+      "sourceInputSha256": "e5784d53c62afa779f4b5c61ffc6b5a71fbcd311b0641b6f4e58c52e3084419b",
+      "outputRowSha256": "e834ea8b51393a1f9f45d36d0ac98a11fde88deadcbce3523f7698f1f958632d"
+    },
+    {
+      "character": "映",
+      "batch": "10.4-mnemonics-003",
+      "sourceInputSha256": "595254d1be0cb2406870238a61444dca92704315b4151c47bc4b6d1cdb30bc06",
+      "outputRowSha256": "9c4f2d99628eea5bdb45d1a6e03984be3a99ac18188cb8728dd68437e2bc1d3b"
+    },
+    {
+      "character": "親",
+      "batch": "10.4-mnemonics-003",
+      "sourceInputSha256": "8e19094ad1b77601ea30aedb0545cf5d43710f83622a1b04e8dce434a4509b6b",
+      "outputRowSha256": "7349abb9d8ca8a4e6327cf0ad780c07f3aa504a2603ffd3be3925bc3ee857311"
+    },
+    {
+      "character": "験",
+      "batch": "10.4-mnemonics-003",
+      "sourceInputSha256": "e0a76c5681b52062a487604692413e23ff0756c0a8bcddc6c6b26378f32e3c15",
+      "outputRowSha256": "62db3d998e00aeee954eedea010e75201b7d601a7a3b37d42fa0854f1453e780"
+    },
+    {
+      "character": "英",
+      "batch": "10.4-mnemonics-003",
+      "sourceInputSha256": "963533fc92c415d4b55bca1ef49e38d740ac98da743b6b5feb962be45eba5842",
+      "outputRowSha256": "c7efeac4e8d7d1c60540cc330d5591dd0ee69f0f42a8083dd90be7c1e95ed8d1"
+    },
+    {
+      "character": "医",
+      "batch": "10.4-mnemonics-003",
+      "sourceInputSha256": "076648a3cc04ce66b60501a1f139f369679518c14f955b5f968689e9a9de74a4",
+      "outputRowSha256": "d36587ac06c1ddffc513e7488e6cd26b0b3fd5aec720936d00860564c46f5b39"
+    },
+    {
+      "character": "仕",
+      "batch": "10.4-mnemonics-003",
+      "sourceInputSha256": "c5d995272f138ee21347af05cb0c46a2c0ce4fbbf6564ccf813aa33def67eab1",
+      "outputRowSha256": "b1a60abfe0bfe2f13502be3d0cc8d999878f718d944b9875c7d6ecf1afed8b99"
+    },
+    {
+      "character": "去",
+      "batch": "10.4-mnemonics-003",
+      "sourceInputSha256": "b462198f218fc8c3023ad088c630117e5d12d6def569e07f0bb4728f2716854d",
+      "outputRowSha256": "f4c61ca9f791fd08eee1f2e77502a5bcf1eac209c1080575bcfbcfd0197bd52f"
+    },
+    {
+      "character": "味",
+      "batch": "10.4-mnemonics-003",
+      "sourceInputSha256": "3e1f29e471e5adf510472209d540916d70c86ca1392ea78192e855d62cd410ff",
+      "outputRowSha256": "1b4896005472eec189e5db050b17b3eedc9107a92ab49b3808dab2163fae754d"
+    },
+    {
+      "character": "写",
+      "batch": "10.4-mnemonics-003",
+      "sourceInputSha256": "e463b612693c7273b403a6d85dae4f2f426d05993a693a943b6bfbc88ee378a6",
+      "outputRowSha256": "d794dfb216fb161339fb1e2f82276f94b2a1d5b33feb3cdd1517b9d181d4d131"
+    },
+    {
+      "character": "字",
+      "batch": "10.4-mnemonics-003",
+      "sourceInputSha256": "b54bfb0985b87a6cc31c80b773214507856d86f1716763a899a9dcd396b9632c",
+      "outputRowSha256": "f62c5b9816cf69e0bcfd0b4509332b40b25f6adf9552418b3f8718b973689d15"
+    },
+    {
+      "character": "答",
+      "batch": "10.4-mnemonics-003",
+      "sourceInputSha256": "17ad7d9b4b995c90e659f60ce673011e35add947d245a0082dcb04e25c0b4609",
+      "outputRowSha256": "7f31db5db7d4fd8860a4ac3093d7f40df1642e229a9d2bfcb050ce2d4da5d303"
+    },
+    {
+      "character": "夜",
+      "batch": "10.4-mnemonics-003",
+      "sourceInputSha256": "e283f45b420df0347cc5c4ac61416161ebc3417da0432b6a70abcfd732865c91",
+      "outputRowSha256": "5ab74a21e3af59476acc66d6c676d7e35a54e592b51708f6d18d811335474f68"
+    },
+    {
+      "character": "音",
+      "batch": "10.4-mnemonics-003",
+      "sourceInputSha256": "13aa5a9a4707a1d980ab3ae46087ce014b177136d0f144bb033ea3ffcdaaee10",
+      "outputRowSha256": "99c96a5e40ee08aa3a045b4228d9d748ed10c08e992c031679bbe3177e138f78"
+    },
+    {
+      "character": "注",
+      "batch": "10.4-mnemonics-003",
+      "sourceInputSha256": "350bea4b654f0328c64e18c2b003ff8dbf75117e2fc337f846c36117cb6231e6",
+      "outputRowSha256": "90b868b109225a0445afe512464c981e0264ee7f001051d25d511dd7514eab94"
+    },
+    {
+      "character": "帰",
+      "batch": "10.4-mnemonics-003",
+      "sourceInputSha256": "d1175ed9fbbdcabbf6b1fe07e1f11e95177b1efbe64839a7dc45871d01d8e221",
+      "outputRowSha256": "59feee53f01185ba5f665784e85e06c3ae3fe62227fe3485f61a7102cea22948"
+    },
+    {
+      "character": "歌",
+      "batch": "10.4-mnemonics-003",
+      "sourceInputSha256": "9446fc55543f325a410346f7d5e32d058afb8f5dcb1c98098e8fc3b91a837bd9",
+      "outputRowSha256": "a539fc4df4500c5eba36bf740af44296d87dceec53e643394403d213829c1ca0"
+    },
+    {
+      "character": "買",
+      "batch": "10.4-mnemonics-003",
+      "sourceInputSha256": "febbe38b38d1e465e9cf4addf1909f85f7bcb2651f15e4f29345325c86994a80",
+      "outputRowSha256": "abfe30e182e939c2e7cc84ebb5dcbd101610bff3941a2cb24e1919aeedc610ae"
+    },
+    {
+      "character": "悪",
+      "batch": "10.4-mnemonics-003",
+      "sourceInputSha256": "d2ccf08e1bc974f54009932992f5964004218636a58a2f69b08c41e953de3a97",
+      "outputRowSha256": "0be3feef59a139944e631d459b6ac5edbe84f158a612f90655c31b30ac2836e5"
+    },
+    {
+      "character": "図",
+      "batch": "10.4-mnemonics-003",
+      "sourceInputSha256": "6d2478fec69c7665dfd9f28054622d285ddb2c7854856d95aad7a46103478792",
+      "outputRowSha256": "9b94b890e1370f05f88514763e9da085421762aa6f1e86653939a2a696393f33"
+    },
+    {
+      "character": "週",
+      "batch": "10.4-mnemonics-003",
+      "sourceInputSha256": "ab7f6d17af0e9f5775ec7af63b4489066ca598e2f1b18a28677855569d4a0290",
+      "outputRowSha256": "5039340a4e0986cb5bd1d578f53df8710129ae49a3e38e6a4c06f2250d0d3185"
+    },
+    {
+      "character": "室",
+      "batch": "10.4-mnemonics-003",
+      "sourceInputSha256": "2f70772a0076261c06d68eb829caa67ce8c662510b38ed658ab36e74fc6c668b",
+      "outputRowSha256": "ddfad48ecc366a73f68dd5ce0773a1213a31781d4f5b28baa165bb430ef47d63"
+    },
+    {
+      "character": "歩",
+      "batch": "10.4-mnemonics-003",
+      "sourceInputSha256": "cb58d2f980bdf098df3b1448479fc935a6b35398c40f73bf4527146fb455bc84",
+      "outputRowSha256": "acff744a96931a68dbde27bd882e3877c7c6a840b73f7006ff577452e000c8c7"
+    },
+    {
+      "character": "風",
+      "batch": "10.4-mnemonics-003",
+      "sourceInputSha256": "5571a3de4b9088bdc3075327c6a2bfc3165c315175deedb4b615d69655b36f56",
+      "outputRowSha256": "793b1edf71431de08844dec1898d1b9aba6396b1bb05ba40269de0406c220869"
+    },
+    {
+      "character": "紙",
+      "batch": "10.4-mnemonics-003",
+      "sourceInputSha256": "292abf1fe70b74f82465cc16ba09a4f219259efc1f916fabdd9fc9cf416bee02",
+      "outputRowSha256": "3f1cfa11df98ffb3296e4f3eeb79758b0396120bf5d1675abdcae387884edd04"
+    },
+    {
+      "character": "黒",
+      "batch": "10.4-mnemonics-003",
+      "sourceInputSha256": "30bf1f792688edc765aba21e3a5b74e0d92b996a4f58068690e2891f5b37cf11",
+      "outputRowSha256": "c38c26abaac2460b8bc3306b912aed2b7b0ed553e1c85f1004b7e2b435c62e0c"
+    },
+    {
+      "character": "花",
+      "batch": "10.4-mnemonics-003",
+      "sourceInputSha256": "630edd0786e69f66dd0c1d16f6924294d8f20b4462e460b2fefe4bcb9eb80694",
+      "outputRowSha256": "d4feaf906cf7e3ffbdb3b68e0ab65de544cfefc457428c5d81aeff5311f2bd52"
+    },
+    {
+      "character": "春",
+      "batch": "10.4-mnemonics-003",
+      "sourceInputSha256": "4c240e67382bda9bd9263b22dfc01b51ea20409a67583c1abd2edcc41f673074",
+      "outputRowSha256": "e94bb6763b74eefcfa3f19db50b92388051fc7626c79dd1062a5bd483a9ad8f8"
+    },
+    {
+      "character": "赤",
+      "batch": "10.4-mnemonics-003",
+      "sourceInputSha256": "1d08a77b7e6b08d9a43a42aaadad836197e7f86792125f3eda791f6037489e68",
+      "outputRowSha256": "47a1f1bdcdd9c3fa40b430bab550797db523db34ca2f4aff300a0c04fdd6e88a"
+    },
+    {
+      "character": "青",
+      "batch": "10.4-mnemonics-003",
+      "sourceInputSha256": "f7b094afc83840d7e0b8ab53ef400c9545295051060c8f084590b79203a29475",
+      "outputRowSha256": "9d41850b3a74231d00f99bfca4ee3f12cee6e4a4900168ddde31b52e00284951"
+    },
+    {
+      "character": "館",
+      "batch": "10.4-mnemonics-003",
+      "sourceInputSha256": "8889c5a0411ab3ae7882bc32f800364f68e1daa25f0bd27fd688138404c3cd40",
+      "outputRowSha256": "db88e0a6760e615962de66bcd6a5485aba5494a9187700fcb636becb81097c6e"
+    },
+    {
+      "character": "屋",
+      "batch": "10.4-mnemonics-003",
+      "sourceInputSha256": "11b2c82b67109de985fa705b5e1b3eca66e653429ccfd0d8b082b80ebf161e0d",
+      "outputRowSha256": "da545cf61ba771cbe6bdcda052d7232a94a23c61f1f4654387cf9e805760da20"
+    },
+    {
+      "character": "色",
+      "batch": "10.4-mnemonics-003",
+      "sourceInputSha256": "b45ab2ccf880a2db737bbf9e2a94b1a314c51da5bd3542cdcc138bf785fe2da4",
+      "outputRowSha256": "77931f559ab6f3e7d83127dcaca226b358a584e93c322f42a2a738652df38d66"
+    },
+    {
+      "character": "走",
+      "batch": "10.4-mnemonics-003",
+      "sourceInputSha256": "26c982862e8f95db524c0690568d7cf22a06dda4f658bda8d5841ab1f946247f",
+      "outputRowSha256": "83c345973cb0e115ec742bb0b752ec137af84b3c6745dc71117d6ed3a2d7537f"
+    },
+    {
+      "character": "秋",
+      "batch": "10.4-mnemonics-003",
+      "sourceInputSha256": "3bc115b6bb73437e2840cde04dc49917cbaa01a8a72b9e96678d1c420d738fd6",
+      "outputRowSha256": "4b70d26905f12d9054ea6ba6f696a6355b5d75f723d480639b7b352b81d2a488"
+    },
+    {
+      "character": "夏",
+      "batch": "10.4-mnemonics-003",
+      "sourceInputSha256": "7803fb65e4916780f54c3b29dd7cd6ea866ec077b52b642d0de9b5c1a93f0f54",
+      "outputRowSha256": "0e12794389c5926c222da31966d4dfb89c47f56386f97c5fa08e77e013b04d50"
+    },
+    {
+      "character": "習",
+      "batch": "10.4-mnemonics-003",
+      "sourceInputSha256": "0600d38e52c7d1d2a756362a7a7bff6d7b72318cf0940ee9905a86173771c03c",
+      "outputRowSha256": "755e3505e49da1eb6559b3d06eacd2a0d9ead0819e290f13e83edd77c1682c2a"
+    },
+    {
+      "character": "駅",
+      "batch": "10.4-mnemonics-003",
+      "sourceInputSha256": "7ef284cfb35f44b62694f94208b69965a623434e7bd219504bb03b5ee995e769",
+      "outputRowSha256": "7816191903227a26953b40a86c466888d2cfa82c86778be76bef2114d127a8dd"
+    },
+    {
+      "character": "洋",
+      "batch": "10.4-mnemonics-003",
+      "sourceInputSha256": "f49e672f1ff5bc0cfac3ec8525b1e9fb41b6c83c288b1fa000ca325a42321cd1",
+      "outputRowSha256": "9217240ceab714b292aaef555f6eebff4170b6c336122151968fa8d528ff73d9"
+    },
+    {
+      "character": "旅",
+      "batch": "10.4-mnemonics-003",
+      "sourceInputSha256": "403cae616eb044a842efa46603ee3bd53adfc3a57ba9a2465e23c9951e7b23c0",
+      "outputRowSha256": "991c7a55af1f4cbf4eaeede61e302b68ee69327e6dbea2ad692a5923735821c6"
+    },
+    {
+      "character": "服",
+      "batch": "10.4-mnemonics-003",
+      "sourceInputSha256": "3e4927b2c2855eb9f20a5958a5dfcbdca41b0c1cb24ccfde5980830ab03850fe",
+      "outputRowSha256": "e988128a712e27d0b454be6b2aba9fe875c3c6048110e08b8ce4c78a2a625803"
+    },
+    {
+      "character": "夕",
+      "batch": "10.4-mnemonics-003",
+      "sourceInputSha256": "17a95e4cf85057a3ea932e8ffa1a616e30f260790990fef2e9f9ae109d9ffe3d",
+      "outputRowSha256": "0589a665833b58b5dbb5784ff9228f83aec655b3c2b08368acb6f374f4ca0bb5"
+    },
+    {
+      "character": "借",
+      "batch": "10.4-mnemonics-003",
+      "sourceInputSha256": "5e54a67b61bc4122674bb6c944f177b6dd5bdf400dd8e5453076a613e03a59bd",
+      "outputRowSha256": "b7fab51ff7b606674220ee6093e181776266af818c8652616141672461659609"
+    },
+    {
+      "character": "曜",
+      "batch": "10.4-mnemonics-003",
+      "sourceInputSha256": "82610b108d7a361ad6b2c4314ddcda444f1fd690ad3c11740395f41e1585f9c7",
+      "outputRowSha256": "61168b02961995159a9f5ec223be730e6b94a0954d7497107e0c786bb2093a1c"
+    },
+    {
+      "character": "飲",
+      "batch": "10.4-mnemonics-003",
+      "sourceInputSha256": "c03db00b6b39c9f8939f802e659a4133029d33a019a545fd35969cbc785480a9",
+      "outputRowSha256": "6c08d3099699fae7ad47a4fe34ff7a3d107e747aaaeca5931dd1ac971c900e1f"
+    },
+    {
+      "character": "肉",
+      "batch": "10.4-mnemonics-003",
+      "sourceInputSha256": "f06322287e317d80ce7e4f3e15fe27d79f3d4091031f7777540a8ca44f483b41",
+      "outputRowSha256": "c75424ad8e4a3109bd5d9ae32d69e586a10218cca0c082322dec5b1872476e9a"
+    },
+    {
+      "character": "貸",
+      "batch": "10.4-mnemonics-003",
+      "sourceInputSha256": "88fae64de7788b86656a06b607b1d12d7f5590ceaf18c162230dfba52798a62a",
+      "outputRowSha256": "d21f1d719c1c16359cb9960ca60e1b9a4309fc44454eacf784602413c3badd64"
+    },
+    {
+      "character": "堂",
+      "batch": "10.4-mnemonics-003",
+      "sourceInputSha256": "92f913a4a60afce0e85e3062a5701e434fde953f3bbc6cd3c9cf3dcca2b1acf6",
+      "outputRowSha256": "371962998698804ae8861b6ff1e34c6f8412ea5b50f2297c0bce9a380ee0a747"
+    },
+    {
+      "character": "鳥",
+      "batch": "10.4-mnemonics-003",
+      "sourceInputSha256": "aa154995ef85c27910c1c8f8528e8196f709581c3ade67fe1b04dc070487d62b",
+      "outputRowSha256": "02c3b8992d2d62cda5b4f6a3a462640cc93a37d323bf463a0616beb62d87b05b"
+    },
+    {
+      "character": "飯",
+      "batch": "10.4-mnemonics-004",
+      "sourceInputSha256": "7048ab9f6eedba9b8ca721a0f2297cd6ec0b8704087d2a61f9568a3cdca679c5",
+      "outputRowSha256": "4e3b64d70a4c7949571717ad5877252c7bc470b93ad29232b6965a9028468d00"
+    },
+    {
+      "character": "勉",
+      "batch": "10.4-mnemonics-004",
+      "sourceInputSha256": "a136b0198892335c38921f9daf56092307205e49faf00c05555979ec69b7d993",
+      "outputRowSha256": "9c355ea2b2040eebb526ddc99ef8de4e8a63e2b36d9bfb884dc04b1951044b63"
+    },
+    {
+      "character": "冬",
+      "batch": "10.4-mnemonics-004",
+      "sourceInputSha256": "267143b7a2253a8328edbf317a947aa17da1f9abbd26d93168119a987c7a8eb8",
+      "outputRowSha256": "dfa59c1c297702a189f334b1d369d4324aa28a671ae697df51725e98cfaf6d00"
+    },
+    {
+      "character": "昼",
+      "batch": "10.4-mnemonics-004",
+      "sourceInputSha256": "328aa467a14d408848d9c1bda0178c074e89d3f57959ee2991b740abc0b1f0e7",
+      "outputRowSha256": "5e9d55281b8f02c04e570860063ec72ca4ef5e328eb571c94e062780157ba58f"
+    },
+    {
+      "character": "茶",
+      "batch": "10.4-mnemonics-004",
+      "sourceInputSha256": "d51fa112f0d36615f1d4bc6146231029f6d0149e5ed48fe02b2fa4d70dd6001b",
+      "outputRowSha256": "065543baf98b5629766868ac5457ab72f7296835e42270e4bdb68f5ba4e5c8de"
+    },
+    {
+      "character": "弟",
+      "batch": "10.4-mnemonics-004",
+      "sourceInputSha256": "5e60cce63d769079c65673ae2f97a14e028193aa116b2b42ab13530c8ad03c3f",
+      "outputRowSha256": "d0a34ec9a2c20c65d98bea99bed1e6eb1b456eadfc8da08eea16ba7e0860d6a9"
+    },
+    {
+      "character": "牛",
+      "batch": "10.4-mnemonics-004",
+      "sourceInputSha256": "fb4e426e97048ddb206f3941001b654849ac6ec95c85fff87a3d37214b96d531",
+      "outputRowSha256": "14eb37afaead73dbbc09c6afbbc74002f5049b77c1a1e7b1f88892d088656b90"
+    },
+    {
+      "character": "魚",
+      "batch": "10.4-mnemonics-004",
+      "sourceInputSha256": "15a07c88bd72f3026d8909e08f2149bc483e2d9bc3439982ed5e4fc5bce5abcd",
+      "outputRowSha256": "79a47d35547b043d9495c0914c8bd8e457ddf3d3de7a4c3d86a5ffcfe205576a"
+    },
+    {
+      "character": "兄",
+      "batch": "10.4-mnemonics-004",
+      "sourceInputSha256": "86cb1e581dd0577f4c31f0f8368ba6d0db1f35dd3fc94d66088428070777e52e",
+      "outputRowSha256": "292894ccbe559a85740299a16d40f998db63834faf96a054237845b864bb85e3"
+    },
+    {
+      "character": "犬",
+      "batch": "10.4-mnemonics-004",
+      "sourceInputSha256": "0db497d43e0888115c19d0adcbf797b3a0503ba4d95f8bf8d54bbd0f7e5a1b3a",
+      "outputRowSha256": "a5d8e7eb1ceb74811dffd23ee20695c72e0f9d2f7c21ba5e5cf5f3c2c09ebcd6"
+    },
+    {
+      "character": "妹",
+      "batch": "10.4-mnemonics-004",
+      "sourceInputSha256": "89e73a9e3ae18e20dd5b5028835be3e2584049c7119979d72d94ba1530c981d0",
+      "outputRowSha256": "9732b6d91e8699c80fdf965f6860009fcea2456f17ecd3dd48d624bcc92b1337"
+    },
+    {
+      "character": "姉",
+      "batch": "10.4-mnemonics-004",
+      "sourceInputSha256": "5930bef8a1794348ed53f988954cca4800d75ccbdde3f7dfc89ba95c7d45a02b",
+      "outputRowSha256": "0e16b2a0bbaabca144e430b93cde5472768e64b247572c097ffd93f8cdb75442"
+    },
+    {
+      "character": "漢",
+      "batch": "10.4-mnemonics-004",
+      "sourceInputSha256": "a8161b7beb8cdd00ed0bcbb6301111908e871a1175dde28fb084025e6e638e9f",
+      "outputRowSha256": "0e54246dc06a31ab31ab8605fac28373feb766d05de60563c02ca78f3899c061"
+    },
+    {
+      "character": "坊",
+      "batch": "10.4-mnemonics-004",
+      "sourceInputSha256": "d038096a70d9f64c23c882323f0b4becd9982863f1186a0c2a1a62a7d8b9e8d8",
+      "outputRowSha256": "0788b5eac4ce0416b0ffe252efd6178373f26cb292d76f2a5f56cb92ae37da6e"
+    },
+    {
+      "character": "凄",
+      "batch": "10.4-mnemonics-004",
+      "sourceInputSha256": "a1c54df06b082c5a4b52f9fc1566cd072f9c10abc762a05be067f7dcb5216708",
+      "outputRowSha256": "d8b031ccb01b237fc7a0341df1ec0a58ae3930cbd9e85d12a1fdc86f2fdea7a2"
+    },
+    {
+      "character": "痩",
+      "batch": "10.4-mnemonics-004",
+      "sourceInputSha256": "5b7e02f083c1bd71716ed22b83bd1103941849780ed97c0d173183506e011bd4",
+      "outputRowSha256": "b92398a0651fc4ada7f10425bf4bea96d42ba47b190d798aa9cdd456f26c48e7"
+    },
+    {
+      "character": "政",
+      "batch": "10.4-mnemonics-004",
+      "sourceInputSha256": "635a685b0bfa1703268198bba314688b863b304805c73c8659de4e353dc36983",
+      "outputRowSha256": "f923b0dc1d4088e4b97e18d8f37e330db6dd26c6284d9b768751d92ad41ac3a4"
+    },
+    {
+      "character": "議",
+      "batch": "10.4-mnemonics-004",
+      "sourceInputSha256": "cb93f2296e53c085785653e1a9587132622a695be97280ddba296558af1c9a0a",
+      "outputRowSha256": "5e021c0c0d54b752f789ba2c465a750b6edd54e9807552735b2dd2b982b1bfe4"
+    },
+    {
+      "character": "民",
+      "batch": "10.4-mnemonics-004",
+      "sourceInputSha256": "33eb3f9dc3234037b03f70c62cdb00eb0dd79d2c013f884c1201a0766fc50bd9",
+      "outputRowSha256": "683b9aec35bf5ff2b729b8fd36b899bbaa7a9befd9a747578dfa1d8893ad0baa"
+    },
+    {
+      "character": "連",
+      "batch": "10.4-mnemonics-004",
+      "sourceInputSha256": "d9aba0c26ad3acf7dc463358d9d09d82fd2c9ec59261b8fedb28a5696c563621",
+      "outputRowSha256": "ad6f1235108cbcbf3b48906037199e6901622ea4811eba7725bed0864b155bb1"
+    },
+    {
+      "character": "対",
+      "batch": "10.4-mnemonics-004",
+      "sourceInputSha256": "0ed8de19a0bd64b0439b6b61763a8623f47bb636ffeafa603c8a4b32a53d05a7",
+      "outputRowSha256": "f5ca49a82f9543fff26cfb3d199e28822c50d1dfdf047d27686585c95b090660"
+    },
+    {
+      "character": "部",
+      "batch": "10.4-mnemonics-004",
+      "sourceInputSha256": "6e11c4ae5f14bed0d9b9f1657996142d1b2ff728838197463cc70dfcd40b9fc9",
+      "outputRowSha256": "44980dabddc0666c63a0338f45bfb766f7adedb7c6a6679bae4cfe96dfe6cf9f"
+    },
+    {
+      "character": "合",
+      "batch": "10.4-mnemonics-004",
+      "sourceInputSha256": "805714188fb4c52a69f4405883f0ab4af5e72047b90a100589a1773f14b58055",
+      "outputRowSha256": "c1044a38ed6da3460be931252a2b460cd917b95a5df62a623aa9dc45f09ecfe6"
+    },
+    {
+      "character": "市",
+      "batch": "10.4-mnemonics-004",
+      "sourceInputSha256": "e2c61833a2a7912ec88099d01056f8d343794fc2b43592123ed2281f94d58427",
+      "outputRowSha256": "82fa981fc84a33a3de00597a6e428f3289c7b42054c07e14c1d4f6afa7760fbe"
+    },
+    {
+      "character": "内",
+      "batch": "10.4-mnemonics-004",
+      "sourceInputSha256": "7d8987f765f85e56b3823d3630a27df225c9889e2776a6e0b87387e099fd93bd",
+      "outputRowSha256": "f33eb0037f8ce92433cd9fb7e7a17909c3431968f33ee0fba86300724f4977d1"
+    },
+    {
+      "character": "相",
+      "batch": "10.4-mnemonics-004",
+      "sourceInputSha256": "9f116f6d5d8bed45b765ea6ddf5a6b5c4b931b411e17cc126877d9f1b010ed17",
+      "outputRowSha256": "b3b56006a109dfcd1d73176a2a4e8581c690ec8b82508ce4a273d1f0dc902a15"
+    },
+    {
+      "character": "定",
+      "batch": "10.4-mnemonics-004",
+      "sourceInputSha256": "093d3cfd074ad9172573d5d966830994a4c5ef2cba3f6fdc2eeda24d3075c35d",
+      "outputRowSha256": "3788c651f757500f0c3b7b6655de2ea5924bbea7d1fdb97b4c4cde46338e4b22"
+    },
+    {
+      "character": "回",
+      "batch": "10.4-mnemonics-004",
+      "sourceInputSha256": "95f09390f90f57508f89cbd81565a09b1097755bc6f0cdc1f2be819b51baed41",
+      "outputRowSha256": "8dbebcdd93fc0378ccef812895bdc0137fa6cbe883e0d069e6cfa97c733c0eac"
+    },
+    {
+      "character": "選",
+      "batch": "10.4-mnemonics-004",
+      "sourceInputSha256": "5c85d102fe6cd1a2891535b855cc2728e961ed2619755d63b5332244e20d2007",
+      "outputRowSha256": "158c31ade94a15f4d9cb30a0e00d37f0073b939c911c6df35c79bd969d0b3ba4"
+    },
+    {
+      "character": "米",
+      "batch": "10.4-mnemonics-004",
+      "sourceInputSha256": "fd40c6c74ed16e501713dee9f0a559e0922b6a21eecfaac59d60159bdd98886f",
+      "outputRowSha256": "a03945db905bc047b92a49a9a3e58212701d164718e1ec635c43b32686bb0831"
+    },
+    {
+      "character": "実",
+      "batch": "10.4-mnemonics-004",
+      "sourceInputSha256": "95ea29a1812664504aa6a5c21e65d3f81613e41019da2f9b857ad3afd227ff01",
+      "outputRowSha256": "f510c3187d0c9f200c9ecff84e2a5c07937b264496f8347762300dd5ecea5ebd"
+    },
+    {
+      "character": "関",
+      "batch": "10.4-mnemonics-004",
+      "sourceInputSha256": "8cbef7f79493b6c7d132ceaa00457eea6bd84b867721a9e7cb31de329579a92c",
+      "outputRowSha256": "a217c7b0bec3da107f773e6c6715cdcd25269c4b583c567da8baba8d397868c8"
+    },
+    {
+      "character": "決",
+      "batch": "10.4-mnemonics-004",
+      "sourceInputSha256": "43288576b073693f1dab56c041bd0fc793432147ed525cff4c8a12de12447535",
+      "outputRowSha256": "8e45ff81e9018dc4f16e392198073fc5d645bce081dae66b817cde9740918d50"
+    },
+    {
+      "character": "全",
+      "batch": "10.4-mnemonics-004",
+      "sourceInputSha256": "def10395c50e6a10a21c259a2d0c610506f79277972b6f580d8a2c2b5c6c62db",
+      "outputRowSha256": "801e04316d773d0661ec36d266730373e05ccef68829935aa0e9acf371562117"
+    },
+    {
+      "character": "表",
+      "batch": "10.4-mnemonics-004",
+      "sourceInputSha256": "54f6e728122b8742a903a5bc0644da64de2b8275924b0d2c136bc8c9c7a711fa",
+      "outputRowSha256": "bf4c10c222d69bc432bae349ae1ad8616304f78c041f7b7ec903e91f13b0cf8f"
+    },
+    {
+      "character": "戦",
+      "batch": "10.4-mnemonics-004",
+      "sourceInputSha256": "b07225a6bd41a84b3b049b92bc4c0dc60eca8a3871c92c4ec018c162cfd85a60",
+      "outputRowSha256": "ae5e0adea59a34e326d1509bb9649aa6c635ae5af734ac07964d54fab6013e22"
+    },
+    {
+      "character": "経",
+      "batch": "10.4-mnemonics-004",
+      "sourceInputSha256": "bce731d448e36f844f4148c05e17f4481ff67bf5146141d8202295c912b359f8",
+      "outputRowSha256": "d8d8b9a92f634f872c789e06387202a843bb3e9d3a31d24a610c5c53204e295b"
+    },
+    {
+      "character": "最",
+      "batch": "10.4-mnemonics-004",
+      "sourceInputSha256": "785639745900f4eee84a574967e6d66ff4827202203b7304786a87654c848f74",
+      "outputRowSha256": "2a968ae7cb0a44e15155f7054242f9e28dbd9442c8f62aea6029f73f8c23ea59"
+    },
+    {
+      "character": "現",
+      "batch": "10.4-mnemonics-004",
+      "sourceInputSha256": "39ea4bc679d4dd59ba03b5b2f523f6423e1785284fcd3ad52fe794f8138de518",
+      "outputRowSha256": "e64b35f4c1ebbd2b57f319645ae8a053ed56f9361d7a4e9ab5fa709fc51a320c"
+    },
+    {
+      "character": "調",
+      "batch": "10.4-mnemonics-004",
+      "sourceInputSha256": "60ab184cdb2fc86b54bd50a0484e35e0a2234fc2397737fb2ccaac2c133f8892",
+      "outputRowSha256": "9f182ffce1b1bb9ae92c3c3470b6bf8acfcdd41493ce08a01d958f71a4ccd27c"
+    },
+    {
+      "character": "化",
+      "batch": "10.4-mnemonics-004",
+      "sourceInputSha256": "2f1e24e70e4451ae46a5d148aacdc4f88f9e82516c838e74d8efef83282422f3",
+      "outputRowSha256": "76d3d5ee5ee246151a9d4e823a4bb0e27d702b248d3da28f2eea976eb87c257b"
+    },
+    {
+      "character": "当",
+      "batch": "10.4-mnemonics-004",
+      "sourceInputSha256": "ef98dc4ea0c578aa9103939687eccfee181a15678cf7d581027c1e747a8b9a76",
+      "outputRowSha256": "8bc0154a88c7e45cf4444137c31241b12884e828383af58da761ce0cc45b68fa"
+    },
+    {
+      "character": "約",
+      "batch": "10.4-mnemonics-004",
+      "sourceInputSha256": "464c6790c44e8026f0e14972297150505bbceaac0b38b0270870e3f932821909",
+      "outputRowSha256": "d46e985422ed0b4b8c8f8dc854150399c6d31eb6d6e565c4082062b221bb6b0a"
+    },
+    {
+      "character": "首",
+      "batch": "10.4-mnemonics-004",
+      "sourceInputSha256": "7217742c797ab59845c500394534130e796a2ae97c5b91d230fbc70fa54a001a",
+      "outputRowSha256": "e195ea5598c718e90c278123a996bfc47254cbea458f2c71745e1f58d49190a7"
+    },
+    {
+      "character": "法",
+      "batch": "10.4-mnemonics-004",
+      "sourceInputSha256": "7907779061f08f2517dba4a0e59afecec31d1aaf8e9de966143e74cda030c8ab",
+      "outputRowSha256": "a3123d1ac66d59a2b7f96d2f93ef3e5d753fdafed14a8e2484f80a7266639369"
+    },
+    {
+      "character": "性",
+      "batch": "10.4-mnemonics-004",
+      "sourceInputSha256": "f442c751fdd7f923279995695a80e89102b5507c4e3aadcc3f5eb615636b901f",
+      "outputRowSha256": "37bc00e264750b636508710f5316b8689fde5692658e2ce8088262474eb22b3e"
+    },
+    {
+      "character": "的",
+      "batch": "10.4-mnemonics-004",
+      "sourceInputSha256": "c38d7e9fe28227d6b4b4ee73e347c83842d96df1515cd8a1f99ffd654bafc370",
+      "outputRowSha256": "bcaf8ea844c7321a91d3c4d27a24f7eeb8ec728e06df46530607c06a1c98cb6b"
+    },
+    {
+      "character": "要",
+      "batch": "10.4-mnemonics-004",
+      "sourceInputSha256": "020865c5cc435bbc7743901e7a281518a8832dc7fa5d45371d60641223b8eddf",
+      "outputRowSha256": "90a29909f1f818b42c02f680b5b585af8bb3b26be6c8d8c4b69fda864aad1257"
+    },
+    {
+      "character": "制",
+      "batch": "10.4-mnemonics-004",
+      "sourceInputSha256": "d5307c6d647637e797b41dfa648196982a2de8ddfae32c4584c191c3c89365c6",
+      "outputRowSha256": "f26fdac6480e7db21842a2c1c93d30002c760062f1ab42a91c9f3b81af9f06b0"
+    },
+    {
+      "character": "治",
+      "batch": "10.4-mnemonics-004",
+      "sourceInputSha256": "bd288492984e440431d2ff063985b904d267becd88612405ba6a8fb74c06bcfe",
+      "outputRowSha256": "1ff61ee022dc1a2e7b145f0ff8e882d6b9839c522e1d9dd6335ce8af5554b4ae"
+    },
+    {
+      "character": "務",
+      "batch": "10.4-mnemonics-005",
+      "sourceInputSha256": "4fb1240681000f3744c2898c54b769f41e13b139ddd7067c9019d45a92fedcb8",
+      "outputRowSha256": "98949b5e159b1afc58e5e97495816df463c357e5b7daa90b6586c799327efcdb"
+    },
+    {
+      "character": "成",
+      "batch": "10.4-mnemonics-005",
+      "sourceInputSha256": "35cf601bc6496373ac0241580fa85ebe562fed5bf1de3c766d44a27b731d456c",
+      "outputRowSha256": "5d0f8bbd72618dcf1ddd2f130c0548f345a7dc5e0ab0d0b2bcec589d2f64637a"
+    },
+    {
+      "character": "期",
+      "batch": "10.4-mnemonics-005",
+      "sourceInputSha256": "99e1d1767744ddee69fcbde0eb2f0a1fbea0e5090ad0cfebfa64abc4baf554c4",
+      "outputRowSha256": "3392d7ac64e1bbc15e92f2992865cceadb71208a947eb0f9e1e04d64b95b9b61"
+    },
+    {
+      "character": "取",
+      "batch": "10.4-mnemonics-005",
+      "sourceInputSha256": "809aaa0f21b86740ecbeeeb40a39e618a56a0d8134e01c3f96bc926cfc5198f8",
+      "outputRowSha256": "0f3550a1b705a4e1c63bbe639ff0e32269afa2a756f245ed75e2f8f692dcb27a"
+    },
+    {
+      "character": "都",
+      "batch": "10.4-mnemonics-005",
+      "sourceInputSha256": "53c63bb4fd190c8593b9284df49d2a23ea78a4100d75ca032a5f838f5de445d9",
+      "outputRowSha256": "291f031180dc4f5cfd23bfbc51ea99aacbce11de4090f78bc9ed216abb282eac"
+    },
+    {
+      "character": "和",
+      "batch": "10.4-mnemonics-005",
+      "sourceInputSha256": "e52fe1220b8171baa803cdea3d9e9e447369a88b2ee4186e493d2b3381029e00",
+      "outputRowSha256": "37e4ec42fb00bc5451e07cf706c5e140e08a344cbf930ed002fbe89c7209df0b"
+    },
+    {
+      "character": "機",
+      "batch": "10.4-mnemonics-005",
+      "sourceInputSha256": "8008773c71b9cc8a01f1e4e861545dc75bc477dd606c00d99f1430da33b4353d",
+      "outputRowSha256": "203b2c3b2ae261b094692f83ff566f725265cc92125ffbbb8702ffc347a49aaa"
+    },
+    {
+      "character": "平",
+      "batch": "10.4-mnemonics-005",
+      "sourceInputSha256": "d3fb379c7cfb189e15066aeed37cb109f9391b835847cb5d85a18ad3a1168bea",
+      "outputRowSha256": "00d467710c7346982a15e9fc42a2ea4658054217beda6cd9d6c5c9c9ff63b29b"
+    },
+    {
+      "character": "加",
+      "batch": "10.4-mnemonics-005",
+      "sourceInputSha256": "130c5bb31ba06fc51b0fe0df095f717f5e4420cc98ce44412d60fdb23c74b2f4",
+      "outputRowSha256": "35ad679d229d17d5b379bebdb771d851d225170e21b7e6683f67ea4b68a277db"
+    },
+    {
+      "character": "受",
+      "batch": "10.4-mnemonics-005",
+      "sourceInputSha256": "9c419ae73687844611e705e9425dc1c1048518bc7ec2f0ac3b6204c294d24051",
+      "outputRowSha256": "99c8ea0850db36dcc5f7677c6d534dbb3ad59bff8bf0fb697c7834a168cdef6a"
+    },
+    {
+      "character": "続",
+      "batch": "10.4-mnemonics-005",
+      "sourceInputSha256": "ff73d9a02c00e00ddb61e6d641e681a59fe47b6e0d5b1d373881a590ac7123a8",
+      "outputRowSha256": "739c44958b51bc833547c3f3b5218d728bc530dab6dd26ae922579e3e56204b5"
+    },
+    {
+      "character": "進",
+      "batch": "10.4-mnemonics-005",
+      "sourceInputSha256": "cc30711b146da6d644e85311a7a657f00456388af35e97cc78043057b1470dd1",
+      "outputRowSha256": "92230fb7a92226f8503892ae94e0c375f39b9727315caad16123763f5a8b8d6a"
+    },
+    {
+      "character": "数",
+      "batch": "10.4-mnemonics-005",
+      "sourceInputSha256": "de2a2e17c0db870c23628f7d61c1c365bbc469a536efca588deccf08df9ae20a",
+      "outputRowSha256": "4b0dd704a6d301bddc3b69a29f9ba083d6f716d61d94ad62a77ee29c8cc8602d"
+    },
+    {
+      "character": "記",
+      "batch": "10.4-mnemonics-005",
+      "sourceInputSha256": "def8b16465f4721b3d62f906f08b166cfc85f44fb0ccd53dffbec78b3c5aab19",
+      "outputRowSha256": "763b564bbe9e17dcfcee931e9ef91ab98ea3b2ca298fbccff0d53051a4532af1"
+    },
+    {
+      "character": "初",
+      "batch": "10.4-mnemonics-005",
+      "sourceInputSha256": "58d1fa55059d99a3ed987714a20bc2bec21a656a4353f873187113531668ae9b",
+      "outputRowSha256": "8119a94da8b6e92a425ccfb1858eb0c732d1e1d02ae7b3feee0456ff1a88c980"
+    },
+    {
+      "character": "指",
+      "batch": "10.4-mnemonics-005",
+      "sourceInputSha256": "aa56579d25e1958e7d302ff631f507a1a42b0b7eff9caf706a9db2787a45c9e6",
+      "outputRowSha256": "1ef9db7f72e8712d4ab5826b022ad29cc89704a55a3966ee562913fa67f00c49"
+    },
+    {
+      "character": "権",
+      "batch": "10.4-mnemonics-005",
+      "sourceInputSha256": "66f5ea917a17ac0bd5ab89ae61bb28277600421d4a05ad6fc521143bef44b8c2",
+      "outputRowSha256": "6b804e1e6db7b43a810c003bd48dbfd51df7db67fc5f7fd89710712f92f5e94a"
+    },
+    {
+      "character": "支",
+      "batch": "10.4-mnemonics-005",
+      "sourceInputSha256": "bf5a9a6972b561b55e72fdbea92788811534b4e8fbb0887c11019ef3f6d15fd3",
+      "outputRowSha256": "7f499a621bdc3b9cb12a50911b38d498d43f0fa89a20d5c0e26698473c279396"
+    },
+    {
+      "character": "産",
+      "batch": "10.4-mnemonics-005",
+      "sourceInputSha256": "90c1697f360b1dedecee73dfe6fdb379b75a2b759e2d9712114bc0cdb90f5b47",
+      "outputRowSha256": "6d0d975b003999e6e11591c7c20c68a6e1bcab9fca7c63c51897369b1ca749d2"
+    },
+    {
+      "character": "点",
+      "batch": "10.4-mnemonics-005",
+      "sourceInputSha256": "ab5436920696f0e422e81eb0f840131c2915d3c033b851565f7bd2ee878362d4",
+      "outputRowSha256": "4d824545a484748566ad18ae7f1e48e4513defbce68ed327a6b5c9d582e60100"
+    },
+    {
+      "character": "報",
+      "batch": "10.4-mnemonics-005",
+      "sourceInputSha256": "630491ba715bcab01d28e1f74522265cf893ac407c58705704fc96f4282d7ab8",
+      "outputRowSha256": "f4ee97591615d157cecf25050e748d2dd834ff1421d3ab24f236171a31b59fd6"
+    },
+    {
+      "character": "済",
+      "batch": "10.4-mnemonics-005",
+      "sourceInputSha256": "4b0dad22cc93f9f5592cab8c8859e26f568504f7882897353b084548e86593e4",
+      "outputRowSha256": "c5818667c84650a71ffaf0c4193a5df262d6ccaf28f7110a41713ff73a7f0a8b"
+    },
+    {
+      "character": "活",
+      "batch": "10.4-mnemonics-005",
+      "sourceInputSha256": "9ef0ff09b6b8e80618fa7b8467f6b30f91ae6f7491b2148f5bd043c897e67d8b",
+      "outputRowSha256": "943e03252ab94805cb7f3aa8ee75d5fb6f05d47111fa0d1c3eeaaeb92e3de76d"
+    },
+    {
+      "character": "原",
+      "batch": "10.4-mnemonics-005",
+      "sourceInputSha256": "72cda0aa4815986a002f3e65d5c848450f3a6687686a5ddd61dd45db69eb0fb6",
+      "outputRowSha256": "af24b8f81ee1bdcee81773cfe3818667d83abaf0d3e795eb8f5eab99ea518614"
+    },
+    {
+      "character": "共",
+      "batch": "10.4-mnemonics-005",
+      "sourceInputSha256": "749cdb0b0a3477841370ebf23bd4d08f26560a18ba3b3dbb920c5e0f2a36d1f8",
+      "outputRowSha256": "f0fc2b69355d912831efdc601cd60b7e777c49fb7d40021ddb28006f6472cb22"
+    },
+    {
+      "character": "得",
+      "batch": "10.4-mnemonics-005",
+      "sourceInputSha256": "99d540ca1255177bdc5d51cca09ae287570ba8106517edd66ce3243389241f4f",
+      "outputRowSha256": "ec00d29539ccae8ffb984fc4835ad55573ad2405598590c05a58fedb39650b46"
+    },
+    {
+      "character": "解",
+      "batch": "10.4-mnemonics-005",
+      "sourceInputSha256": "ec6058904e5c6b662b0d02a3c659675eadd952eeb5ca303bde282f7ee772466e",
+      "outputRowSha256": "ebb7b4d6410ce33a828fdc5ae0347717ebd15fd5acb9fe15451eaaa8e817bb00"
+    },
+    {
+      "character": "交",
+      "batch": "10.4-mnemonics-005",
+      "sourceInputSha256": "901be2e96885af62a21f3bdee223888d12a2a04bc3444307aee93ae35688f074",
+      "outputRowSha256": "929e3856184be72f53439469b2d3f65b4139f08ba05133f7c2ecefd15d219fec"
+    },
+    {
+      "character": "資",
+      "batch": "10.4-mnemonics-005",
+      "sourceInputSha256": "99409a90785bde64ae9bec028db386c4f0377cf91f116c4a00df64dd004d3a3c",
+      "outputRowSha256": "b1145cc25edbd3e14d37d1cbd549a618ba6f3d18908317867634c6ab7adb2e46"
+    },
+    {
+      "character": "予",
+      "batch": "10.4-mnemonics-005",
+      "sourceInputSha256": "36e04edbfece1f679ca77f52364350c565124816f0e5dbb5e4babb34a813c250",
+      "outputRowSha256": "327097b35b1ec4db2a437effce5d2188ad53ea9b062574761d50674193d33718"
+    },
+    {
+      "character": "向",
+      "batch": "10.4-mnemonics-005",
+      "sourceInputSha256": "db97ff24e13053703dd8853718d5b1ad86a6a4a2525e8a71eb3efdecb40317fc",
+      "outputRowSha256": "400749d8eda1df45cf3816fe5a76e7bddee7d220acb4c9827b896b7c8384a9ea"
+    },
+    {
+      "character": "際",
+      "batch": "10.4-mnemonics-005",
+      "sourceInputSha256": "54a4c997dcee228489a74ad562d7511d1d5a36ca5701d8a9b5e3839314ef02a4",
+      "outputRowSha256": "85cf6d97ad743d02525ed5ed5b2f04f1f3392db37f7ad30a2a2a57097cc44ae3"
+    },
+    {
+      "character": "勝",
+      "batch": "10.4-mnemonics-005",
+      "sourceInputSha256": "88ad7f87ab826787c396c5cc5d881734fff4353e350f06a5ca2169b2c8e77a7a",
+      "outputRowSha256": "23b1d078dc27293c065ee9fc7d01434e12f8a53237d144e5b7ed2619cbd543f3"
+    },
+    {
+      "character": "面",
+      "batch": "10.4-mnemonics-005",
+      "sourceInputSha256": "abc3c8422bb0828d0678eb30171e59ec00a2a4db8c67d8d32628418844dc920b",
+      "outputRowSha256": "54e99e4b70d34d663cd8a872b9db24b0aa419f086019ff1fdf219ae44d5c5d00"
+    },
+    {
+      "character": "告",
+      "batch": "10.4-mnemonics-005",
+      "sourceInputSha256": "05ae68caea9a15e985b68d55e34ba27a76138a43ec2632d4a5e23f7e5382d110",
+      "outputRowSha256": "28e9e65158f62b7ed3261cf6df8bc259811e0b47cbc72a6fb5922ee411084e99"
+    },
+    {
+      "character": "反",
+      "batch": "10.4-mnemonics-005",
+      "sourceInputSha256": "547bcb8301c0067c69a113a53f240d07d89b84677ef2bc43a52170fadcefc289",
+      "outputRowSha256": "4427df7b0609f6fc1afa7bce837f50338fbb1b7c0ae4647b541bbbdb3c47d5b8"
+    },
+    {
+      "character": "判",
+      "batch": "10.4-mnemonics-005",
+      "sourceInputSha256": "664d97a08ad834f015548d971d3fb1cdf4a2c8559568245a347572db0dda0b0b",
+      "outputRowSha256": "3c70e3395e92022352462e69f440afa0b38728aaf9bba9a5678c929cdf1b5caf"
+    },
+    {
+      "character": "認",
+      "batch": "10.4-mnemonics-005",
+      "sourceInputSha256": "6fd3f75d3e0029525e5955180757e1e9106c875178a7570fd263db946db8c8b1",
+      "outputRowSha256": "fe4bbc16e275b80a94e5b92fb4a15959a45795efcf4b3adfe86fefc1c4d95de3"
+    },
+    {
+      "character": "参",
+      "batch": "10.4-mnemonics-005",
+      "sourceInputSha256": "d56a233a8d95d7b39331abfd07198b7e8115ebe1e77a25495283772d57ab8500",
+      "outputRowSha256": "8185106b11f521c9be8c28059f12dc609c1dd91096a42eddaa2f68e7b16c366d"
+    },
+    {
+      "character": "利",
+      "batch": "10.4-mnemonics-005",
+      "sourceInputSha256": "e4ca670fbcf861a61aacad6b5b83b9432aa73f80da919149b6c41c419612479f",
+      "outputRowSha256": "40164149806133728a803703563e54bb0d810738cb304ca224addb9aaa0ed89b"
+    },
+    {
+      "character": "組",
+      "batch": "10.4-mnemonics-005",
+      "sourceInputSha256": "ea2f5f124e51b6e9db9c636a811ba601c571797552bb3a29c682a2ee8c3e425d",
+      "outputRowSha256": "122f77f063f2bf1ac623f00aedd893abb6868becfa7336e98d02780061e502d3"
+    },
+    {
+      "character": "信",
+      "batch": "10.4-mnemonics-005",
+      "sourceInputSha256": "80997bd8a5c32445aa2b016c090aaa45910ed9644b3d0794509833f74b490928",
+      "outputRowSha256": "e3746b1dd9c688f2418e37591fc744312b3ffd965ab2ccd7f359adea3b8d73ff"
+    },
+    {
+      "character": "在",
+      "batch": "10.4-mnemonics-005",
+      "sourceInputSha256": "b2f9bc05c7c9d8a2bc8dce01cd27e4948f962fa2b1bb2f742e8a09a14a9f864d",
+      "outputRowSha256": "99a499bc2aafd81bf86b191e20b940480a98befcfd336f7c5d03ff01ff73e78e"
+    },
+    {
+      "character": "件",
+      "batch": "10.4-mnemonics-005",
+      "sourceInputSha256": "70982868899ca55b0f05c2fc38d4cc5ef694faf4aeb9316258697bf35a8e7971",
+      "outputRowSha256": "b5589dea3285d04c3d0c6f0cd756bfd229dfb15aa3ccdf453af9da9c9d578278"
+    },
+    {
+      "character": "側",
+      "batch": "10.4-mnemonics-005",
+      "sourceInputSha256": "258a1d53070a08aa21bd92f9e034fe3a8204bc803d433818ae8311382ba6b356",
+      "outputRowSha256": "f0c7f27fede72730646293352bff2e0048efac5bf081befc0de3e46e05b1054a"
+    },
+    {
+      "character": "任",
+      "batch": "10.4-mnemonics-005",
+      "sourceInputSha256": "7328d1200d4fb8635ec1e6f62a02e537bab5e99efcbd96551b47bb287604b3ac",
+      "outputRowSha256": "0b2c866829a02f3d9c4f2901d20f4e2f5ddc5001ce8b2cbe6d603b6ba30ec262"
+    },
+    {
+      "character": "引",
+      "batch": "10.4-mnemonics-005",
+      "sourceInputSha256": "5edb60bc8b526b1e2cb68900e4d3c2769a3c4add7de2fb257d29b7ccd72b43fd",
+      "outputRowSha256": "62f64038a9418b5f0778f44d12c69925b3f15473784ae29754e66399a4a65302"
+    },
+    {
+      "character": "求",
+      "batch": "10.4-mnemonics-005",
+      "sourceInputSha256": "e9b7cffd0049176a1cadea21e0220a7787c33bfcab5cca60f881bbf821c12e64",
+      "outputRowSha256": "c7099b125c07f02e2576fad113de114944e7ab31d61b5e1adca75970e338ca5f"
+    },
+    {
+      "character": "所",
+      "batch": "10.4-mnemonics-005",
+      "sourceInputSha256": "e52a6ed612b4148d57ee7e6a5a3e678452b318c3a11bf2135a068b47cd601fd5",
+      "outputRowSha256": "051af4d1f26a831124243e492a022da348e4fe10e55243d56d8a55f64a801f4a"
+    },
+    {
+      "character": "次",
+      "batch": "10.4-mnemonics-005",
+      "sourceInputSha256": "a95e91f94ee29211dbadfb2ee4d0616b800732730789f06b0ed6545dc67e4184",
+      "outputRowSha256": "dc90858429a63a0aa08d4e679412e9c3084f45ff9f38c6b112791b190d4214d3"
+    },
+    {
+      "character": "昨",
+      "batch": "10.4-mnemonics-006",
+      "sourceInputSha256": "3da07fc0aed98f42edb3c5ebe063009472e54d3f9dbdb8054edd523b7553c935",
+      "outputRowSha256": "613530465823a9201f2f9abd5ebf1e51b4de195daafeeb13bad28edcdbc529d9"
+    },
+    {
+      "character": "論",
+      "batch": "10.4-mnemonics-006",
+      "sourceInputSha256": "8529d83304f2010708a9cd81692a4bbb53cc6a37ffd1c96c10cec56adb36177b",
+      "outputRowSha256": "cc28c092ff35863af57e1a57376503bb59c142f01daae26e155a097aaab2b158"
+    },
+    {
+      "character": "官",
+      "batch": "10.4-mnemonics-006",
+      "sourceInputSha256": "6fb70239366218f946cd79225e84af94c2713d14390af8c9cc5669d79076730b",
+      "outputRowSha256": "bd9986df7324f17cbe6ed187e27b842166ce647be6097ca06d0efc1ed7690736"
+    },
+    {
+      "character": "増",
+      "batch": "10.4-mnemonics-006",
+      "sourceInputSha256": "e940f3dd59f3765a70cb6d051f303b56cdf40aab5d38f20d2973a496eae16501",
+      "outputRowSha256": "9ba2f34a27824ec99b28f18bbc8867805ed91ca80aa848f4bd1f04e265968b5b"
+    },
+    {
+      "character": "係",
+      "batch": "10.4-mnemonics-006",
+      "sourceInputSha256": "407a5bdb09afa6085f11835a563c6828553e5f84f9eb185d773f64f0faf6bf4c",
+      "outputRowSha256": "5cb0d3522615336c0da689f6759292d287fb0da755de377b8d773abfb397d5db"
+    },
+    {
+      "character": "感",
+      "batch": "10.4-mnemonics-006",
+      "sourceInputSha256": "b3e7536607e97ad3f5399c9aac5ca0dd8e786cae1ac0f0ec38292d91e7241745",
+      "outputRowSha256": "44709b75ed4c0b07c4d9b701cc0f1eea66b0170851913258741174278bddaef1"
+    },
+    {
+      "character": "情",
+      "batch": "10.4-mnemonics-006",
+      "sourceInputSha256": "f21ba89c046da5822d541d15e0fcbb68b72c7ea9ef17cecc910d81facf219c0b",
+      "outputRowSha256": "9cd6ab6f2df0d8b3eda710d1eafd372c3b0db88d598b2ba311162dd9c2758844"
+    },
+    {
+      "character": "投",
+      "batch": "10.4-mnemonics-006",
+      "sourceInputSha256": "dbb8c532d62cf6dc958b6ecaacbf0419fdad4600c953cd8b61910b36a1cf80a9",
+      "outputRowSha256": "584b559bafa1f4091e4211bb91b5e208a7297b1cd484daa036213e76da3dd8c1"
+    },
+    {
+      "character": "示",
+      "batch": "10.4-mnemonics-006",
+      "sourceInputSha256": "6007a030030b8a7a77bcb25a65f7dbf1e43461910b212101174df2a1f7f76fdf",
+      "outputRowSha256": "ad8569637942c6b206f29cb0d8dcfee3bbb17fb4d0adf3de8d894a9132af7697"
+    },
+    {
+      "character": "変",
+      "batch": "10.4-mnemonics-006",
+      "sourceInputSha256": "d1eb33520bc418f49c54e25d2a909a85ecef2c7be1843c9eb2b19129dceaaebf",
+      "outputRowSha256": "894646cc0893d7d95bd0e1fe4f583e25e0344fbf73b2db72f66fd655a6c60312"
+    },
+    {
+      "character": "打",
+      "batch": "10.4-mnemonics-006",
+      "sourceInputSha256": "cca119e3e87dfa0013ef38f8a37eef211e07dc505130273d8da42b61de7fa23e",
+      "outputRowSha256": "9ffbc1e1ef43f47d5b7fb5001514a4b8afe0d4b538a50eeeb02fb02f4f0e41af"
+    },
+    {
+      "character": "直",
+      "batch": "10.4-mnemonics-006",
+      "sourceInputSha256": "425f663a061e0b7e4b3aa39ff737a9ea8eddc5f0421d85251c302b4a324450b0",
+      "outputRowSha256": "fc776a50246c1f427fd6f217e93ee4b070b94d8b5b7136480d1caf7e2d410a76"
+    },
+    {
+      "character": "両",
+      "batch": "10.4-mnemonics-006",
+      "sourceInputSha256": "2eb88d9f4d85a9f146f5d2fa187b96a8c63bc95a573e1dbc9b635c9d3224dadb",
+      "outputRowSha256": "1338d24ba4c118700c47fec6d82ffcf4def243db34fb91cc021e8eff2a1339d8"
+    },
+    {
+      "character": "式",
+      "batch": "10.4-mnemonics-006",
+      "sourceInputSha256": "213ee642aa4ce484279348191b75a50ea4058ddc8f7d6b9997e28b6c0e972f66",
+      "outputRowSha256": "0514da9b79434613f3a78aa7749a64d1747742b966150a4881641cfd06abe72c"
+    },
+    {
+      "character": "確",
+      "batch": "10.4-mnemonics-006",
+      "sourceInputSha256": "a3eec9aa7a0811d55b2a8dc05e1af541cf3e7f391e335fef35deabae4ba6d32f",
+      "outputRowSha256": "3b3a7bb5d6169aad3ccfcc3ba8ce1589c301b0d4d42be33f7a303a8e628c20f9"
+    },
+    {
+      "character": "果",
+      "batch": "10.4-mnemonics-006",
+      "sourceInputSha256": "fcd44e3f923da6b7c8c7144d57081a13c208c325a5d1a63d10ba0ae1e232dae5",
+      "outputRowSha256": "26ed146c81deed24540cd339e62dd8a21532667cd772e06da1f273f88323ce66"
+    },
+    {
+      "character": "容",
+      "batch": "10.4-mnemonics-006",
+      "sourceInputSha256": "2bb4ea9ed0db1a3031ce17c5d622d3efa1685918d62d40a315920134e3b5804f",
+      "outputRowSha256": "9149fc8aed4bb145b5e88d3c37f2c94884b1d807fd4d44b43966fe51bfe9ed01"
+    },
+    {
+      "character": "必",
+      "batch": "10.4-mnemonics-006",
+      "sourceInputSha256": "5d7c282c3e8110908098f8d1c5a92cce64d0319ba860d5746ca269a6a715b59c",
+      "outputRowSha256": "8b11e1d00e5f067a425aab34ce3799994815c45e18f7ddca4c574775a1d6b9d5"
+    },
+    {
+      "character": "演",
+      "batch": "10.4-mnemonics-006",
+      "sourceInputSha256": "3d26602305685e95f2ed88d94d27964d1121984a14bfaa0022514f69427ec62d",
+      "outputRowSha256": "bd1b1ec7d2080d4119e39f3ff844245009b675d2bd48b7546981b512ea7b517a"
+    },
+    {
+      "character": "歳",
+      "batch": "10.4-mnemonics-006",
+      "sourceInputSha256": "373c8b47687fa5bc9a5de0a61126e84c77e443bc1e11a75078ad323ead56556b",
+      "outputRowSha256": "83a38ea8652aad638d43800477c1b22a5868370cc3266686d47775fa46996c87"
+    },
+    {
+      "character": "争",
+      "batch": "10.4-mnemonics-006",
+      "sourceInputSha256": "0226e2440bcb73dd8ac024a65c48b458432a57810be814ead42c4e91f9e01b50",
+      "outputRowSha256": "1be344a58a7fe2af99c7fa358387bb5675c4e7f70affd8272946b537bb918c8a"
+    },
+    {
+      "character": "談",
+      "batch": "10.4-mnemonics-006",
+      "sourceInputSha256": "1cbf560177080cddccde377472a3f186cbda1d7f7b06b5d3aa0f51fb70cfbe19",
+      "outputRowSha256": "e0a55c0d4e7392e127c62c01ff1adaa7da9a6112ea1aeba9a96558f28ce0fe76"
+    },
+    {
+      "character": "能",
+      "batch": "10.4-mnemonics-006",
+      "sourceInputSha256": "38859779877596b333650abe9c889c7f28dcd0737e0f5d12fd08c5b0f48b181a",
+      "outputRowSha256": "272e48018701e31bc98a8a1bf8a360ab1c59e1d252b0781d4ad00a7fc4aa84b0"
+    },
+    {
+      "character": "位",
+      "batch": "10.4-mnemonics-006",
+      "sourceInputSha256": "fced375a14c7fd3e660fa76d596bb8989d3bbd287e98fdc55386aa3ff8c7401a",
+      "outputRowSha256": "05efced2eba40342b927ab25acdaf0dd4d545001256c5b570c608f72ccb56ff7"
+    },
+    {
+      "character": "置",
+      "batch": "10.4-mnemonics-006",
+      "sourceInputSha256": "6cb85c9fcab3d0bf457e61d1ad2ab6c8537e5dc1010214d9acd3e8776c9f8ff7",
+      "outputRowSha256": "f71ead7fea50be6e5508ac3c0be3b2be2734ef24778f29016b7a60548320f607"
+    },
+    {
+      "character": "流",
+      "batch": "10.4-mnemonics-006",
+      "sourceInputSha256": "e59f2c02ede8c5fe1353295c7f783455bd293cfebe69fb79e9c145a494911a09",
+      "outputRowSha256": "00da2db820615650ad2b87107f7cf608200208f216069b66f1281f0fafd51a01"
+    },
+    {
+      "character": "格",
+      "batch": "10.4-mnemonics-006",
+      "sourceInputSha256": "d72eeff36cb753e6c1bc01d3b9f62462c99fef63345a033619553d57d75c9424",
+      "outputRowSha256": "2ccd91018b3cbba75bbc757ec71a1bc3938aa66bc6966b3753493276606e3114"
+    },
+    {
+      "character": "疑",
+      "batch": "10.4-mnemonics-006",
+      "sourceInputSha256": "86c8c7f11e1239c4f5db1903ab7e9523ee403bd46c2c1847b7bcb386958596c7",
+      "outputRowSha256": "49b57009e20d5635b5b24eda91ad14b58201b3ef1d2b67c52bf11221733fe366"
+    },
+    {
+      "character": "過",
+      "batch": "10.4-mnemonics-006",
+      "sourceInputSha256": "6501a1172da874b8684b3d49910c2c32217d4150541585fcbf3b631c2cd0b197",
+      "outputRowSha256": "1c5ce69469fd16f607e54d2c9908c5eae1039308842ba771231a9243aa5fb5fe"
+    },
+    {
+      "character": "局",
+      "batch": "10.4-mnemonics-006",
+      "sourceInputSha256": "1cefa22e8152bfc116fc5d4a44165b33d46857694680975a1fe8b7335b26242c",
+      "outputRowSha256": "a5e1f57820ac78663acd030cb4b44e9fd485c91a2c89f5dafb8f4b0d0bb0b151"
+    },
+    {
+      "character": "放",
+      "batch": "10.4-mnemonics-006",
+      "sourceInputSha256": "c18992be293689bb86cc8b0c746940e8e20f4da683ef5f2e920cc470a0003cda",
+      "outputRowSha256": "98be3c33d19c1bb4e44c68bd2ceb6804ce092e562b208aadd3d816d55b4c6624"
+    },
+    {
+      "character": "常",
+      "batch": "10.4-mnemonics-006",
+      "sourceInputSha256": "a54106be3ae6f2aa0bff763dd1652ddf1ba4490e984f26775496c43679d8f7ed",
+      "outputRowSha256": "ea53f6e4615537955841e51efc252c9982b51941f521c51bfc4e179266710917"
+    },
+    {
+      "character": "状",
+      "batch": "10.4-mnemonics-006",
+      "sourceInputSha256": "8e11aa5ffeb05ecfd68875b61a785e4eb8c2d3d2576541652832b35daa401889",
+      "outputRowSha256": "5c633da1dfefc2b61901aef44813696105c44ca46f47376ba82e15d30bb51dd6"
+    },
+    {
+      "character": "球",
+      "batch": "10.4-mnemonics-006",
+      "sourceInputSha256": "6d193953cdbcfb203cad96c75d96bd371fc611d4632e23378635fc6440a8062a",
+      "outputRowSha256": "f88eee40b369daa5526e443053a1676212153b8a374f92dfa3ef752cb4b79ddc"
+    },
+    {
+      "character": "職",
+      "batch": "10.4-mnemonics-006",
+      "sourceInputSha256": "68122de2879f832f923c03778a0e75b42f5926e192c1868993d83e49277c92b5",
+      "outputRowSha256": "4b888d46056ae51904c9a7c4d2f5040cc9ee9a5a26d552bc28c66fcfb3806a56"
+    },
+    {
+      "character": "与",
+      "batch": "10.4-mnemonics-006",
+      "sourceInputSha256": "46f2742db4f71d9acc1d2c76ac104d56f8362d7ab629c2040be426f0f5bcc0b8",
+      "outputRowSha256": "67ca3d24c468800e5617164d49cca6acd3ed82db07d681e889536d98eb256e1c"
+    },
+    {
+      "character": "供",
+      "batch": "10.4-mnemonics-006",
+      "sourceInputSha256": "f7730c935586daf83efad337c6acf4aadb4e2fe5c15cc72d37e5994e0fe9eccf",
+      "outputRowSha256": "8117f27880dd4a7958ce2ac0843ce26d44113752bcba4db03e5ffc1bfbb6951d"
+    },
+    {
+      "character": "可",
+      "batch": "10.4-mnemonics-006",
+      "sourceInputSha256": "a10f15609b55d3e3709ee9a234a031b481a86c092134893f8b4f77e05b5b206b",
+      "outputRowSha256": "c91544f35eea6e0b0c7cd2f47bd92c8e2d1b1c6179bba24a97ce07c720449ee2"
+    },
+    {
+      "character": "役",
+      "batch": "10.4-mnemonics-006",
+      "sourceInputSha256": "9ad87fd10ccaced8571479fc3f734bb221b4ea3b47af6dacd2a9773dd85b487b",
+      "outputRowSha256": "7470de4c855446ae51d3715019d246583f3218d0df20cd74f2f754a9f6cfc05f"
+    },
+    {
+      "character": "構",
+      "batch": "10.4-mnemonics-006",
+      "sourceInputSha256": "197a4689111a0a2569a9acd66e2fe686b172e5c76b86cc3430cf454dbe379ef3",
+      "outputRowSha256": "376348d9d81ab0392ab9fe69e576fde99eea0fe662a5e136c6681bf4fcbaa4c8"
+    },
+    {
+      "character": "割",
+      "batch": "10.4-mnemonics-006",
+      "sourceInputSha256": "986c0732d9256d5785662e54ea386041176573ebdc7a0ef4eb9777ed8cb6b594",
+      "outputRowSha256": "5205b5bb863812d07bc6221dd7b2dde26e1008b0f904bc6bd3e93ee4664ac386"
+    },
+    {
+      "character": "身",
+      "batch": "10.4-mnemonics-006",
+      "sourceInputSha256": "7f4369963ee6b91e7e1330fdd7cc1c6bc3933f2d5861d0791236792c696d1884",
+      "outputRowSha256": "e46e7b64623ddcbfcd369ce92247b9f211b9573466a5ae6d07d3db5e0f9b1f49"
+    },
+    {
+      "character": "費",
+      "batch": "10.4-mnemonics-006",
+      "sourceInputSha256": "15b8a23602f6c45b99e85f598f79c20858df980d04958dac52374fc51cd724a5",
+      "outputRowSha256": "27a0167cf5eb2a9593a09537cbd62c42d245b7b13c40f7959e5cf0173b6d21a4"
+    },
+    {
+      "character": "付",
+      "batch": "10.4-mnemonics-006",
+      "sourceInputSha256": "3b75769a1a801244712f4de461b042658017f4baa58611be471e082253b9094d",
+      "outputRowSha256": "ed3d866ac76a0dc8423354bd47dfa18aba76b8e08bf8c73e0b93bd7b6383bf9e"
+    },
+    {
+      "character": "由",
+      "batch": "10.4-mnemonics-006",
+      "sourceInputSha256": "aadbda4cc883b9c52d8092ddba872d9aedea755b7192b4c54953b8d529e9a508",
+      "outputRowSha256": "a947b380d204e2dac507227ecb407a8cfdea65236c88aedff99545f5411d7b9a"
+    },
+    {
+      "character": "説",
+      "batch": "10.4-mnemonics-006",
+      "sourceInputSha256": "15300d45a0e099c9d296e6e3af2e4d5598adcac8b82b8dd327ce189ce226983f",
+      "outputRowSha256": "bfaca31b362cdd4872b7e275add352c076f0e74ce734faf97a0184a0327e1aeb"
+    },
+    {
+      "character": "難",
+      "batch": "10.4-mnemonics-006",
+      "sourceInputSha256": "b955e1411733db5627b50440b29aa7ac0a459d14e1fa156363bbfc2162c26961",
+      "outputRowSha256": "7b2edf919f516a68dc44fa36d7ba087a313c5bcdee960f98902e15cb80b821aa"
+    },
+    {
+      "character": "優",
+      "batch": "10.4-mnemonics-006",
+      "sourceInputSha256": "5081a8671773ee876b09466ee8b7a5d0787e8cd0c78391bc37b358d081236eaa",
+      "outputRowSha256": "71c9b47a7c74c238bdd2d6ba9009f9cd162e1a0d45ef323715ce37e21421444d"
+    },
+    {
+      "character": "夫",
+      "batch": "10.4-mnemonics-006",
+      "sourceInputSha256": "aaa94cc1821f08014e4e78248cc2b677b59751c5c08154c20272af7363c0236b",
+      "outputRowSha256": "39b87e394628749eaa68600ebd85ded908e64cbd1d2cff2ad954298bf8c29d58"
+    },
+    {
+      "character": "収",
+      "batch": "10.4-mnemonics-006",
+      "sourceInputSha256": "5e509c36e8ab29c320740be7be8252dd551725a4ae2bf2bd681540d350f79c34",
+      "outputRowSha256": "bc3ea387355f48d33fde68f364cb1a61ac63b2cc46ab0f7f7ce3f2bfc1b1fcc1"
+    },
+    {
+      "character": "断",
+      "batch": "10.4-mnemonics-007",
+      "sourceInputSha256": "3556c81bd662de92e75c54eda6da49821fec29fc4bc3be379d5ef712d776cee0",
+      "outputRowSha256": "dd65b3bcb57a180bb37dbadbac579b41120ae97529fdda7c414704ba8461901a"
+    },
+    {
+      "character": "石",
+      "batch": "10.4-mnemonics-007",
+      "sourceInputSha256": "10054a4c67aca39860178464b04630fff47da824d08911d1c6ac79acb1cedbab",
+      "outputRowSha256": "171dfc616055c7d612133e06ff8c87fce2c42de656bf73859eb2ef131e73a2c3"
+    },
+    {
+      "character": "違",
+      "batch": "10.4-mnemonics-007",
+      "sourceInputSha256": "42ab47f1b9dbe1a4fe431c21e0d24c9ca33cf048ff5f1cd9c6f4141db69cf1da",
+      "outputRowSha256": "d0476104ff94ef61dc595d7e01fdcc40b7355399ec95b29918821c0916424631"
+    },
+    {
+      "character": "消",
+      "batch": "10.4-mnemonics-007",
+      "sourceInputSha256": "5e05cd3d398214b75b3ac47ee855f2eea653e989dfb31319bdf5488e05147e21",
+      "outputRowSha256": "f874d3f55ea8c6df53141df2412a8e32559bf4ac4d006123ea3b6a098de4fddf"
+    },
+    {
+      "character": "神",
+      "batch": "10.4-mnemonics-007",
+      "sourceInputSha256": "11954997d156150e1827e255a5a9723fd2ec0ce0ffdfb1704f36913e0c9a2ad3",
+      "outputRowSha256": "1ad6611c3bd7d848a0f4bf4e0747664e75afa256ce3359ac4b055861b2027ef6"
+    },
+    {
+      "character": "番",
+      "batch": "10.4-mnemonics-007",
+      "sourceInputSha256": "31a0730869f185a92c06e001bfe5d3974d811311debda158747c93e807460ccc",
+      "outputRowSha256": "11b5fce20d66f43b412a25accce8e70606bfcabf48d66689e019c56334890f01"
+    },
+    {
+      "character": "規",
+      "batch": "10.4-mnemonics-007",
+      "sourceInputSha256": "7e1d3ae4fad0d760c986ba4468c8017af4128891a9827f523215542477eb6b05",
+      "outputRowSha256": "deaa83878809d182228160e1291dcd8ba98f2b695e93f5572d3f3b7415c0d8b3"
+    },
+    {
+      "character": "術",
+      "batch": "10.4-mnemonics-007",
+      "sourceInputSha256": "ed9d89fe82f1bf5720cf0aac7249194c3c345feb998f52b489644ddf459da29b",
+      "outputRowSha256": "d9af28cb3b70a54b15b806eef89f6464bc04e0333c1c792693a0a975a27c54f1"
+    },
+    {
+      "character": "備",
+      "batch": "10.4-mnemonics-007",
+      "sourceInputSha256": "f520a9ab73f1f32f9e8082d8a294350c28054cb157294619db23ceefc753cd16",
+      "outputRowSha256": "21a77cc9eb6b214352d88acfb41fff3ca72fb1b9f1b0735abddb7d1f22ba861a"
+    },
+    {
+      "character": "宅",
+      "batch": "10.4-mnemonics-007",
+      "sourceInputSha256": "8ce9e00405b3f7c84c8979ae7a2eb26d03ae3cd53da45fa564fb03f25cf5d79d",
+      "outputRowSha256": "1c18b41645ad894a1541ba79d564c2ea75c14f2310c5ae8bdd55edf384df298e"
+    },
+    {
+      "character": "害",
+      "batch": "10.4-mnemonics-007",
+      "sourceInputSha256": "d2975dbfab9f3a2ff50867cddb8edf8cdbec0b0cf5c0dbe0dc77b67e01fd03de",
+      "outputRowSha256": "e44a20bb02145f384da71d920743ad673bb202eebe9d0239ec1f06734d36b474"
+    },
+    {
+      "character": "配",
+      "batch": "10.4-mnemonics-007",
+      "sourceInputSha256": "6232ec1dac9ca5e497788ab6c2f6a251c33e47b02504b5c32b4e48a6811018e0",
+      "outputRowSha256": "8a950ef123ab28547974453e4184f5f11971a9be26f3e500f58354f3a8c5b02a"
+    },
+    {
+      "character": "警",
+      "batch": "10.4-mnemonics-007",
+      "sourceInputSha256": "c2eed7a955706056428188290246285886193af2141a3d25faa4a2b330a140d8",
+      "outputRowSha256": "b25ed73e85b803da10207153c191b01fbb1e7e93befa0f125acd7ab083561a51"
+    },
+    {
+      "character": "育",
+      "batch": "10.4-mnemonics-007",
+      "sourceInputSha256": "56ad4a65863eff83d01a440d71e1ce0d1f1ad00ae82889ab25465c20714b513c",
+      "outputRowSha256": "b23081212e981c6418e64d88f1fed517d01bce8e89fac05c6c4e2e61819bc929"
+    },
+    {
+      "character": "席",
+      "batch": "10.4-mnemonics-007",
+      "sourceInputSha256": "b95492c6c4fe5d9e4d941ac9fa9bf7744b8af1316aab983dd35620c1a35a951e",
+      "outputRowSha256": "59cb6a5a6d723908bc05a43f0cb37ed782e847769ff05abbd9501afe343fc499"
+    },
+    {
+      "character": "訪",
+      "batch": "10.4-mnemonics-007",
+      "sourceInputSha256": "93011d08388b64b66bc149578e680c2abd13057555e6bb1df29cf8f0685054b5",
+      "outputRowSha256": "159e6996aa46dc5063cd1c140362b9c51e35ce43ca23a5f025be9145615bb996"
+    },
+    {
+      "character": "乗",
+      "batch": "10.4-mnemonics-007",
+      "sourceInputSha256": "b7c0f648e56b39d45b77f99dd32dd5d906c131d5c9303339bd15b57e0d48bd9e",
+      "outputRowSha256": "3cf401198f8d8983a0fa7483e139a91805163812dbd0de6d0ad9407f6772d7e2"
+    },
+    {
+      "character": "残",
+      "batch": "10.4-mnemonics-007",
+      "sourceInputSha256": "12284bd4061c855edcc1d8bea53dddc954b2d40f310cdd26cac74bd19073da26",
+      "outputRowSha256": "0285e36695ada4ced5341e5983af3bad628e866bc88813597dea6479da4e6fdf"
+    },
+    {
+      "character": "想",
+      "batch": "10.4-mnemonics-007",
+      "sourceInputSha256": "f069998f00baeecc2d2cb462da37774d94212e2665df2db231888a8211a0901e",
+      "outputRowSha256": "80da7065d3a1fd390878fb5bda18b91afa9379f9839041a5005a10648f2ea1db"
+    },
+    {
+      "character": "声",
+      "batch": "10.4-mnemonics-007",
+      "sourceInputSha256": "8f0dd3ad2dd26109aa5c655c1676f6edb1fd6af51f27198240480ae622a9ecea",
+      "outputRowSha256": "bc2b0eb9cb19b8373b5d19564aac746b833297d473d5bad37b67eb8bf1d096a4"
+    },
+    {
+      "character": "念",
+      "batch": "10.4-mnemonics-007",
+      "sourceInputSha256": "2bd8680d65e99f78294e37363ae282a57346b957ef3754330eb675b89fcbbba4",
+      "outputRowSha256": "65e789f1f4caece4a8dc486f1c142ff4bcced94bcf8f66787bdb681d9e76adba"
+    },
+    {
+      "character": "助",
+      "batch": "10.4-mnemonics-007",
+      "sourceInputSha256": "869df1d39c3f6123869d038f247a6311156cd810cb36fdc5a7dfbebefc55216e",
+      "outputRowSha256": "37ffc37334c787809cc7cc111aebf107856adf488bf90a85f7a54ac431bbbe48"
+    },
+    {
+      "character": "労",
+      "batch": "10.4-mnemonics-007",
+      "sourceInputSha256": "5154813da72328cd43061243f8fa48104fbd6546f434802a86af60a487b787b3",
+      "outputRowSha256": "58cf02916097a578174aaf1162925aa1625c8fa1cc94bd634e9a3c3231e9ad09"
+    },
+    {
+      "character": "例",
+      "batch": "10.4-mnemonics-007",
+      "sourceInputSha256": "759672b838e173ff939bcc4cc2a04079ec17532c737c1bc0d3d6939c54158550",
+      "outputRowSha256": "565e4a435e33d08509fa1f81291c9826fdd292244353ec557b1945f8d31b3ff6"
+    },
+    {
+      "character": "然",
+      "batch": "10.4-mnemonics-007",
+      "sourceInputSha256": "4d3d179efee1d1b1ea1968d49729bdb8777f5a723acccd6ec0c1bef7f0e06392",
+      "outputRowSha256": "93303b97b57beeda983fc06c5b322b8fe614032fd069af96ab1e3a49408a01f1"
+    },
+    {
+      "character": "限",
+      "batch": "10.4-mnemonics-007",
+      "sourceInputSha256": "877f8a7a848ea95a98e9231e48762fa819cecdbc3172e275630ec2ba928cba7b",
+      "outputRowSha256": "991371f569a5d7b6d8d3c1518eb06c7e7a35e1e1289762b9ce1c6931e935830d"
+    },
+    {
+      "character": "追",
+      "batch": "10.4-mnemonics-007",
+      "sourceInputSha256": "921403eeb5bf8426439870d47aa56762471279717c7fd3a0b8975229f1199cdb",
+      "outputRowSha256": "8c761f4ebad65d394995c6873bae0eec6b606ccdf7d891cffc117a560a7afe27"
+    },
+    {
+      "character": "商",
+      "batch": "10.4-mnemonics-007",
+      "sourceInputSha256": "7e66d60c63c75109fadb3b56c53b5685d10aecc4082ba19aaa9a8e26d4f4e874",
+      "outputRowSha256": "98a1ea2c68807b9194b875905666bde69cbfe25ddb3196c497a4b6fa151c2970"
+    },
+    {
+      "character": "葉",
+      "batch": "10.4-mnemonics-007",
+      "sourceInputSha256": "6a1a4f0607ca2c5835d3109bd6f764e2063f4e049836bb6fefc276d4d2128661",
+      "outputRowSha256": "94132bc1396e4c7948f84dadef3898ec3260e0f928ea5587b055cc7ea6911086"
+    },
+    {
+      "character": "伝",
+      "batch": "10.4-mnemonics-007",
+      "sourceInputSha256": "46c84677b6e2028c827a8b090d59a3fad6983ea93b4dc6790b7af444fd3b68f8",
+      "outputRowSha256": "d8b917ff380bda9018efd8d12eb7cb5136d7d6396e6193e256c1ddd3808b1ade"
+    },
+    {
+      "character": "働",
+      "batch": "10.4-mnemonics-007",
+      "sourceInputSha256": "77caa766f3420c8812f87da0424a95b172c7a11e53a66571cf92dd927979b4ea",
+      "outputRowSha256": "214fa2e7cae2fe831dec08d6abce73c3707508f02ccf6810895a6750b8bd7610"
+    },
+    {
+      "character": "形",
+      "batch": "10.4-mnemonics-007",
+      "sourceInputSha256": "56054e51a1d94714fbd1d58c3d2a0fbf78d400e764c473f630e1cf3f99d690ea",
+      "outputRowSha256": "c9f2800919bb90c07b4867ab87ec34b8c3684045ed8e59f63f56675eb65a0244"
+    },
+    {
+      "character": "景",
+      "batch": "10.4-mnemonics-007",
+      "sourceInputSha256": "7da7758735bfafe41c5e5e07513b40e244dbd80846042bae1a56ece299671f7b",
+      "outputRowSha256": "d78716aa63c0f581598304492d9fae0ae983ff29ee751cfc711fb1dff4dcb0aa"
+    },
+    {
+      "character": "落",
+      "batch": "10.4-mnemonics-007",
+      "sourceInputSha256": "7700b93e7b09dcd2a6a7aeb29e8a774ffea56ee4f49a8c54405524e062e54198",
+      "outputRowSha256": "6691a444380db024cec014338104fc63ebd093a47af0329472f6f2d41cfb4413"
+    },
+    {
+      "character": "好",
+      "batch": "10.4-mnemonics-007",
+      "sourceInputSha256": "4cbfb8c56e7fb9b857c0b3adcfb7fcb6c4981f730df4604ce1a678a81dc1343b",
+      "outputRowSha256": "bed5963508d10aee7beb5afd101f877df025846fe90dcc90f1e61f9590b4cb00"
+    },
+    {
+      "character": "退",
+      "batch": "10.4-mnemonics-007",
+      "sourceInputSha256": "4b44a73ecf83258807b08960e0974259820822cbd0307d578a9ba0ff3b4972f8",
+      "outputRowSha256": "b6e342da484b40ae99b4545f7a372abfcdd037510971d9d31546da81d0932604"
+    },
+    {
+      "character": "頭",
+      "batch": "10.4-mnemonics-007",
+      "sourceInputSha256": "406145144073ce6d8e25e9a2c0a8a1baa2505e93e43f6db9992f6af4983c0583",
+      "outputRowSha256": "ede38fa3b9c38e167796f3d36a56a05ebdbf5f9c26f751e7de4baac70289baa5"
+    },
+    {
+      "character": "負",
+      "batch": "10.4-mnemonics-007",
+      "sourceInputSha256": "b6f474ec1f19a952b733b6d9e4f8b68cffbe748e994a72c08c397144ee5268dc",
+      "outputRowSha256": "1492c81a58c6c41827bebf51ce2c2c4a80477b2af36d53b81a60e4edb798a023"
+    },
+    {
+      "character": "渡",
+      "batch": "10.4-mnemonics-007",
+      "sourceInputSha256": "b548516dd8a6f69cbb8f5a8ffd82ca6a87a9f045811ba5699c707946dfbde644",
+      "outputRowSha256": "338356214f79bc841597aa924de479de37730d82e9801eee3f4b226ee0b31f41"
+    },
+    {
+      "character": "失",
+      "batch": "10.4-mnemonics-007",
+      "sourceInputSha256": "f7d82a8d2a865f1ef5a5b433830418ddd78f903d7e36e7c6900e06df07a1a1d1",
+      "outputRowSha256": "b4479f5574e62cfabfafe4926670b3da6c2709343a3598d71b4ae6b3e1bc4acb"
+    },
+    {
+      "character": "差",
+      "batch": "10.4-mnemonics-007",
+      "sourceInputSha256": "a6ade79ee2687081d12800d792e0c485bc07f9c2bed833bc2ec25d22d4de24a4",
+      "outputRowSha256": "7615c3887b16fea91f09e066cc7880918f26b5c52fe4191b9833746a63ac7a0d"
+    },
+    {
+      "character": "守",
+      "batch": "10.4-mnemonics-007",
+      "sourceInputSha256": "667156ca711f9d1414fc7c02bbcff881c9bd291f32c376c35ce90eda69ab0cf9",
+      "outputRowSha256": "578eb8eadbd5e853e5026a2b5488d5f877819503d2a2142e601dc8e6d9ec72f8"
+    },
+    {
+      "character": "若",
+      "batch": "10.4-mnemonics-007",
+      "sourceInputSha256": "273a4b059047c65df3f66051cb1ba649109e7b5d9c077cb7e8e28d4d887ab44f",
+      "outputRowSha256": "d213adf256ae41f970ada3e68b68e6d7a6aec8e8152f0040795a5abac817aca6"
+    },
+    {
+      "character": "種",
+      "batch": "10.4-mnemonics-007",
+      "sourceInputSha256": "2ee6f6eca2057eb8dc59bbca40c1f280f8e78544e996b618c0e41b4d095b1067",
+      "outputRowSha256": "d2e2ab647c86df532744096150fd3b7b1134f17bdf20a97804f41e9ae8810a7e"
+    },
+    {
+      "character": "美",
+      "batch": "10.4-mnemonics-007",
+      "sourceInputSha256": "a448903ceeb24a956b978dce07357832e56075e47e29e550b546b04245a15dde",
+      "outputRowSha256": "6da88abc304324fefe64d5397720833e9206cd968c8937d4a7ad7a1108f1773e"
+    },
+    {
+      "character": "命",
+      "batch": "10.4-mnemonics-007",
+      "sourceInputSha256": "d62d6dac2f7844be5adb53bd5d315b3b0cc8515dc77092db6ac8de1fb1c9209f",
+      "outputRowSha256": "42519ca806daed768f48e7c40f4f9571dcf9ee26d307f11912bc3dca4702b7cd"
+    },
+    {
+      "character": "福",
+      "batch": "10.4-mnemonics-007",
+      "sourceInputSha256": "d2a87714ad96b24176bf4049afbaf1c0f5456d081c7c5c43306a2cf6a3775dd3",
+      "outputRowSha256": "4522e3c5b350f47d4dda47c4e1d8916f0ac5a0c3d3b060d35917b274ed459f14"
+    },
+    {
+      "character": "望",
+      "batch": "10.4-mnemonics-007",
+      "sourceInputSha256": "b0aca7d82d0e9ea96c5ad50fde05835898dfa2549a83cfe6617247916d0f7ef6",
+      "outputRowSha256": "819827a6282b89516a8746e5926b6d85fdefd7bf3d4fe415222f16c1aaf9a5b0"
+    },
+    {
+      "character": "非",
+      "batch": "10.4-mnemonics-007",
+      "sourceInputSha256": "ba102028ee17ba7e2335afb7ad41888f1a3d68ab8f0a69e46a7a4af0498b2b17",
+      "outputRowSha256": "bc6c6a21ba194a4d9ef8d338ec07cd178956d26aec8de603b391468853c30d11"
+    },
+    {
+      "character": "観",
+      "batch": "10.4-mnemonics-007",
+      "sourceInputSha256": "9ed93a356007609984f13151d9aaa154a997f36bbc15f8a8b81241ba8d53b438",
+      "outputRowSha256": "ba7f6fd7ad6977925f6d85bba9630b4e03fdbeb79d6d78b0fc07797afa505997"
+    },
+    {
+      "character": "察",
+      "batch": "10.4-mnemonics-008",
+      "sourceInputSha256": "ac174a2f356c1b3dcd39a63bb32df16a325f3abedc14b825cecad09bb380d86f",
+      "outputRowSha256": "a2ccc26f880f1d2cecbd1f271819f76f3014d3be4429136c745e3488315391b7"
+    },
+    {
+      "character": "段",
+      "batch": "10.4-mnemonics-008",
+      "sourceInputSha256": "c8d208b5c5eda7097d74bb088f02685b0dd67cda9a264b92393fefb7bb99aa8c",
+      "outputRowSha256": "64cba46c4585457e3a10d01a670ae83b9bd0401166f0953901a7a3d798b02b45"
+    },
+    {
+      "character": "横",
+      "batch": "10.4-mnemonics-008",
+      "sourceInputSha256": "acf479d8dbba9bdb4b5767484161f6c56a6010a1244510def87836924a8373d7",
+      "outputRowSha256": "69bde6fc6a8bc031040b5ca742c67fc3cba46db4fb5c8c6cee30d8c3d80ace20"
+    },
+    {
+      "character": "深",
+      "batch": "10.4-mnemonics-008",
+      "sourceInputSha256": "047cecf0e485af6574e6dfe5d86226b7c2661cd0aa52e3960629d13497d99f6e",
+      "outputRowSha256": "d02cf4b8cbe9b68e868d14dedff54c329e83cdd8e919d0f9b5d3db74128691d4"
+    },
+    {
+      "character": "申",
+      "batch": "10.4-mnemonics-008",
+      "sourceInputSha256": "a555c1c0c7fd745422bf5656efa9cd17f419a0b6fb2afda674d888b4b30854b4",
+      "outputRowSha256": "664556a1192f98caf62a66592824ac7522056fdf752bf94126d43299c6763737"
+    },
+    {
+      "character": "様",
+      "batch": "10.4-mnemonics-008",
+      "sourceInputSha256": "366a8f9ababd9dd7e2718d058ab699965827cb6602d2cd7281b3d1256d71400d",
+      "outputRowSha256": "ca7c6916ad8686e1d9342663bd33524a86f02f5f42cad29701d71fb7789f2318"
+    },
+    {
+      "character": "財",
+      "batch": "10.4-mnemonics-008",
+      "sourceInputSha256": "4b3866f507a8c6da7bfab0fbc596bc373a0d912a5fd1f44253e20ac5fc73ae74",
+      "outputRowSha256": "b0007ed64887592b7f1b50b0402b9421ea524951c89cec46e253da1f7b40e10b"
+    },
+    {
+      "character": "港",
+      "batch": "10.4-mnemonics-008",
+      "sourceInputSha256": "3c8224473e78bd80cc5f7ebd3d287db7f5076946ed48bea1243ead484f6c3806",
+      "outputRowSha256": "5fa41e75073682e2244951732bdfe5870a94411d458d7ea4ecc4b017c5c11bfa"
+    },
+    {
+      "character": "識",
+      "batch": "10.4-mnemonics-008",
+      "sourceInputSha256": "60a2fda59598d033af50f8f7fd8408845320f6d356f9433a180b8005e86bb015",
+      "outputRowSha256": "a2bb24e3ccbd39b3bf874e870331f1b8c90ae94a602080ff9c07ca0ac4974a4d"
+    },
+    {
+      "character": "呼",
+      "batch": "10.4-mnemonics-008",
+      "sourceInputSha256": "6cc216afa4c2bebc2f07746c6d752a4ba0d671f5f7553abf0dbd1254b177532f",
+      "outputRowSha256": "4396651c21c7bb1f3793e93a57693cf9b388c22d6de50a3960f2719bf0c472b9"
+    },
+    {
+      "character": "達",
+      "batch": "10.4-mnemonics-008",
+      "sourceInputSha256": "137cd0fed0381b9f03fe7998f15f4449b610b4b8ad9aec92608f99503b250826",
+      "outputRowSha256": "6d248a7adb73e0865d2e13bb440f4c5dfa4ba08a7ec0c7a1e7645c882ed55561"
+    },
+    {
+      "character": "良",
+      "batch": "10.4-mnemonics-008",
+      "sourceInputSha256": "295cdd21f208a69757d1bb1b89ed4deb4586819abb9689d2af73285cb6198608",
+      "outputRowSha256": "963664fecff6266553be6f6d805c5fbb0f86147676d45b74aaff1c8c8c1878b2"
+    },
+    {
+      "character": "候",
+      "batch": "10.4-mnemonics-008",
+      "sourceInputSha256": "abd2e91cad4158eea6324a82e4e52b3047f7824ec208e8ddcd9a06b74dbc279a",
+      "outputRowSha256": "614263f604908f0bdc020a3b37315939731b2fc96a8f079689281e163f71ec62"
+    },
+    {
+      "character": "程",
+      "batch": "10.4-mnemonics-008",
+      "sourceInputSha256": "6dec57cefb85aac46db192e0a008d572d5674979007c14a74ad77a4fc87f00df",
+      "outputRowSha256": "28781ef83ff653e90429c8c51701c75ba3100440d44640ec79e67063d8659246"
+    },
+    {
+      "character": "満",
+      "batch": "10.4-mnemonics-008",
+      "sourceInputSha256": "8bd34fdbad8b05ed673b9088e7be29fe54b785c1e01a3a6826ab2dce77528116",
+      "outputRowSha256": "60b8171c245056ccfa83b3927fd73e24b76b9595446debe8ba6dd278ca616925"
+    },
+    {
+      "character": "敗",
+      "batch": "10.4-mnemonics-008",
+      "sourceInputSha256": "f2840f7a5b4c51f19d0124bccc8bb3584e1e3e23c87564ea9d9039aafa46308f",
+      "outputRowSha256": "88e1188a32334aa1643bdb9bcc4470189915a77eef383ca187deb5c6761c5e87"
+    },
+    {
+      "character": "値",
+      "batch": "10.4-mnemonics-008",
+      "sourceInputSha256": "df3d5e2a9f10e3d5c313fe603a04ca2051f0528902049a816633de2f770ecf24",
+      "outputRowSha256": "0d08616fdf96e6809546fbaf9cfe897eec6c40d62eef2e0188615443b5abf07c"
+    },
+    {
+      "character": "突",
+      "batch": "10.4-mnemonics-008",
+      "sourceInputSha256": "d6b5fbe18bef06b1f84bbcc33da174215751d6f1200fed5cd52e8c9aa431bf61",
+      "outputRowSha256": "89397faa4fbdfa1c999772df1e548840daff70181137fd73c2598b8655bbf8e0"
+    },
+    {
+      "character": "光",
+      "batch": "10.4-mnemonics-008",
+      "sourceInputSha256": "67db50f1afec7c1fe0321ba87031f8b115ffa218f165feb5e26009916041174e",
+      "outputRowSha256": "625286da9e5bbf4bafe5d374f50e22f5998f0b2af08410307322f91dcf4866ff"
+    },
+    {
+      "character": "路",
+      "batch": "10.4-mnemonics-008",
+      "sourceInputSha256": "e610f88aed64df564edfa981b2b83146f2a2fa4fcbaa95b25e8802df11b8ac64",
+      "outputRowSha256": "090fc11dc81d22856ca2850b3a76602b9bd188aa3b10250687a1d50750be4ee2"
+    },
+    {
+      "character": "科",
+      "batch": "10.4-mnemonics-008",
+      "sourceInputSha256": "c350ca3113e111ae47b4dff2a38045310bb6a9971d2a24933819380f50fb8d4e",
+      "outputRowSha256": "0ee712679464bd3de302f8a3c2d04395f1cbe90e2ccb91f685d29dcf40ffe2ff"
+    },
+    {
+      "character": "積",
+      "batch": "10.4-mnemonics-008",
+      "sourceInputSha256": "7ccd991849954fd8f02b9fc2aa3aeee68a12178a5ebb5dc6e0b8616238f45993",
+      "outputRowSha256": "22856234bc36666f034f7c577b7e9d20d0dce3388beab2c503956c9697f9f236"
+    },
+    {
+      "character": "他",
+      "batch": "10.4-mnemonics-008",
+      "sourceInputSha256": "de6ab1fbb0ff96486a25d3ce60407afd6a9d1fcf9c71ef3e8e8c3b0aef7bcfae",
+      "outputRowSha256": "1694014d49b917ab253ccaabe9aa092a894796fe114362090d7be91c2c366a4f"
+    },
+    {
+      "character": "処",
+      "batch": "10.4-mnemonics-008",
+      "sourceInputSha256": "97b17575bf925e47206681d91acb7be65adc85d7e4181166106fa7523b039e6f",
+      "outputRowSha256": "b34921061523d01d411c3ff4b68007e0fb9c62b2a888bbeca95554b398051e8a"
+    },
+    {
+      "character": "太",
+      "batch": "10.4-mnemonics-008",
+      "sourceInputSha256": "5f4bd12877b4e18866083608414ffafc1327da959f053370739304efd6a18fa3",
+      "outputRowSha256": "3fc7085151a5a71cd1532b43ef8c3c13f2a994fc4b01d04aa42b7d50535b2320"
+    },
+    {
+      "character": "客",
+      "batch": "10.4-mnemonics-008",
+      "sourceInputSha256": "a244a7f06cef4e24f922c2f472f44c7972291e30aed891f413624cf3057fd200",
+      "outputRowSha256": "c1fefc5247d821b293a36a2ed7efa40159ba0d4d1e5b77ce1a6622cf9283545c"
+    },
+    {
+      "character": "否",
+      "batch": "10.4-mnemonics-008",
+      "sourceInputSha256": "c3633767ee82433d05693c0f4e25fb5272dd27bd80b295fb3374ebe0fa02f428",
+      "outputRowSha256": "2dbb6d1096f462eae73b24dba3c3f2a0c19694d7c48a58eb296f59f17f0ed8e9"
+    },
+    {
+      "character": "師",
+      "batch": "10.4-mnemonics-008",
+      "sourceInputSha256": "6f184f95a88ee3c0dbcec539f661c0a41762c2c854e96a28f367d308f7967406",
+      "outputRowSha256": "83b5e245f686aa502ee8c8925dc0a63c26974e1a9a2b0262b487bfda68a09cb8"
+    },
+    {
+      "character": "登",
+      "batch": "10.4-mnemonics-008",
+      "sourceInputSha256": "32fa15fcda64ec4b6b0e7f702e361d4c4f03f608092cda405c1356ebd80470a9",
+      "outputRowSha256": "c30588294404ed3544a622029b3c887b14fa4b7b62d8bbc07157eb5928a3d788"
+    },
+    {
+      "character": "易",
+      "batch": "10.4-mnemonics-008",
+      "sourceInputSha256": "dc999deea260e4baae44bd2b5e9e5be9074f508b02738626dd0b5afb662ee085",
+      "outputRowSha256": "8775886c0307b36b78a465a56c9955e73fc9dbb42f30b035f7afb4b8796bfa67"
+    },
+    {
+      "character": "速",
+      "batch": "10.4-mnemonics-008",
+      "sourceInputSha256": "7e7fe1b9529599b1a421c1370035021d7903b202219ad36cc7fd1b6b86ffe2e0",
+      "outputRowSha256": "280085ae8cd63a2ce4c720c593698b7ea40911b0093da47f6311c14a18bd9154"
+    },
+    {
+      "character": "存",
+      "batch": "10.4-mnemonics-008",
+      "sourceInputSha256": "6987018dd2669f4a71330b25af8597774a231c9089282b8f6e15a7dc8326e7c1",
+      "outputRowSha256": "a0524a2934fd59991096b6c26563058e6994a8389d42e103bb086122f0dcd083"
+    },
+    {
+      "character": "飛",
+      "batch": "10.4-mnemonics-008",
+      "sourceInputSha256": "82123364696ed8921a1f441c8bdd191341898da50b82ab84f5618b4a54376dde",
+      "outputRowSha256": "c806a9fc41776ec0417e51c1c11fadfa3eb65a90268a9dc7116a902dabf7addf"
+    },
+    {
+      "character": "殺",
+      "batch": "10.4-mnemonics-008",
+      "sourceInputSha256": "971b7f018c9f37cda1cf5ebbb94ba2b931967bfa45dcb3639e5c9d56f06664fe",
+      "outputRowSha256": "aa66a13f613c1bbfa81d50d8618b258887a2f7191aef8316b45636c864f921b8"
+    },
+    {
+      "character": "号",
+      "batch": "10.4-mnemonics-008",
+      "sourceInputSha256": "fa6e0daf519beb436f818bf1fa559781503cfebe22646c0abb2fe0db80b0a5c9",
+      "outputRowSha256": "44a755a12124f2c7ca9fb934dbf706c3d251a2f65b3f1d15be8ca3de5b35bfcf"
+    },
+    {
+      "character": "単",
+      "batch": "10.4-mnemonics-008",
+      "sourceInputSha256": "9da3beae0d6a079069e3719b0cf9d9b20f2d2f6f43e97dc47b5607d1d5038c6e",
+      "outputRowSha256": "10dfcb236e980b1850a2119b037218e9ad752a9459aa8c2684b84a556bd52add"
+    },
+    {
+      "character": "座",
+      "batch": "10.4-mnemonics-008",
+      "sourceInputSha256": "d6933fe8cba1382d1c4aca1119e1322c567e86fe0bce2ab75970b8d280f7d5cb",
+      "outputRowSha256": "85f432b24cdf562cea4a00bd165b33665421e0be930a0cb59f35762f17f2739d"
+    },
+    {
+      "character": "破",
+      "batch": "10.4-mnemonics-008",
+      "sourceInputSha256": "dabb47f228f3682c9b4a24ddca00174184b1ecd94fa259608ff33f91e447879a",
+      "outputRowSha256": "c2076f5abd643e819f756ebd7434db023461f5ecbec0fd4e33bf4fee565f2a42"
+    },
+    {
+      "character": "除",
+      "batch": "10.4-mnemonics-008",
+      "sourceInputSha256": "2ae3efbaeb20971a12d23eede239efde28321c163cf36c04ddb7b1c270edbe98",
+      "outputRowSha256": "2fe248cbacc3263245d0f5a1f163a3d2b7b8e972ce299ef04e727b2089225dea"
+    },
+    {
+      "character": "完",
+      "batch": "10.4-mnemonics-008",
+      "sourceInputSha256": "859650d3d996a354130638b2b4534a46eac5bc38fac473961dd2d7145b75ac7f",
+      "outputRowSha256": "44f2750f619995adffd74109939c2b4085e8b85320c8f90544f4f98856ee49b6"
+    },
+    {
+      "character": "降",
+      "batch": "10.4-mnemonics-008",
+      "sourceInputSha256": "3aa41932d2a493751baed527155bcd07ca023298e029a31bbbdc7b081ea2ac4f",
+      "outputRowSha256": "21ddfd907bb8783590408305980a13ba7e3a752534891178711c15fa2682fc04"
+    },
+    {
+      "character": "責",
+      "batch": "10.4-mnemonics-008",
+      "sourceInputSha256": "feb7d8f300e61e4f21e1293049947acf73fd3c54c7f0c048e8b46f9299cc4fe1",
+      "outputRowSha256": "511e3b4f23e0a846c847a5864923776ae1d01985ef6d230516f8da3b351be4c6"
+    },
+    {
+      "character": "捕",
+      "batch": "10.4-mnemonics-008",
+      "sourceInputSha256": "25744118103c15cf79d1f14c4516ac7ae38e5eae777a79cc468053a08b22da61",
+      "outputRowSha256": "a83aa2821a4e16564973f133da8a11ea441b4139b0f35f4412e41205d0479e03"
+    },
+    {
+      "character": "危",
+      "batch": "10.4-mnemonics-008",
+      "sourceInputSha256": "c14231933e5728489c73f770e8dc728dc31cc495067c2663a64e29dbb6443815",
+      "outputRowSha256": "e6cf3316dcc9f64bb1c87eb60de5fb6814f39b85bf18963859bf12b74e0837e4"
+    },
+    {
+      "character": "給",
+      "batch": "10.4-mnemonics-008",
+      "sourceInputSha256": "a3a4356c8b540761e5b027c64c18ec74ca5584c989c484c6c05deb8158cb7ca8",
+      "outputRowSha256": "71f741729d5c33d1aff05410d951603ec65742d2dc606aad6c12c38e8e48b73d"
+    },
+    {
+      "character": "苦",
+      "batch": "10.4-mnemonics-008",
+      "sourceInputSha256": "767435103696a76213f82849b13a26d0804f370e1070a91a47d18208d29b58f2",
+      "outputRowSha256": "ee902e260a0d15be3ef57e405343e418a863223ada7b50ba3c94ce45b93588a1"
+    },
+    {
+      "character": "迎",
+      "batch": "10.4-mnemonics-008",
+      "sourceInputSha256": "3ba377da64024a7976000632d8f989273335076daa0eac128111a8fd31dcae6f",
+      "outputRowSha256": "088fb3d99b8ec3010c2f87697efffa49090892c040448ddf86a2a9785d406c91"
+    },
+    {
+      "character": "具",
+      "batch": "10.4-mnemonics-008",
+      "sourceInputSha256": "fa685d5f54c949f7787c2467287c304ee91fc96be030b8358394f1b713d8410a",
+      "outputRowSha256": "7e8bd3ca0dbd2d5b4a8e4dd47c592219f1f8e5352ec43d91818a496a56932c0f"
+    },
+    {
+      "character": "辞",
+      "batch": "10.4-mnemonics-008",
+      "sourceInputSha256": "8b88088fd91ddafbcfb1f9048a9afbf9c55788a144ef643f392c0a3828b272e7",
+      "outputRowSha256": "0f48881b49ba163f700de17712ee8f34987b65e9b91695f65179390741f44f83"
+    },
+    {
+      "character": "因",
+      "batch": "10.4-mnemonics-008",
+      "sourceInputSha256": "dddf5628c2b2014d5372373f7842b3dcee4a42aa07b4fc430311ff0766f4a578",
+      "outputRowSha256": "ef7fa96e13540e8bd10e4e9b6cf6d65cd65c65d445b3eae87cec8ef6c9d6eb25"
+    },
+    {
+      "character": "馬",
+      "batch": "10.4-mnemonics-009",
+      "sourceInputSha256": "141f36144f1ff44c1d1e6a92441cfbacab3987e1a298d97840e48bae9ec2e9f4",
+      "outputRowSha256": "79d23b103f4e73c225082205bed2d26eed94a1b2e0a3f8423cb5c735bc0a94a3"
+    },
+    {
+      "character": "愛",
+      "batch": "10.4-mnemonics-009",
+      "sourceInputSha256": "7e3b891ed3fd0c5efd1e6034a632d045a9da2183101f3d0e813117120e4bb94e",
+      "outputRowSha256": "3dca1408c72b1c8f4846dcff5fdba75e7e0411e9522c3f629aa399227c6b89d0"
+    },
+    {
+      "character": "富",
+      "batch": "10.4-mnemonics-009",
+      "sourceInputSha256": "99f4fcf97d1005949020bcb8683b2b576700abbd10487ed0b2d7260efba8f944",
+      "outputRowSha256": "90a752b5cecebfe0f4331cc023bf06b19e8e64c5ca8ea824d44f52a219d1769d"
+    },
+    {
+      "character": "彼",
+      "batch": "10.4-mnemonics-009",
+      "sourceInputSha256": "3dd4364a9569682d6b76537192199ad853d437c0d68cae8f5822ba18d4ec860a",
+      "outputRowSha256": "1361f387074c624fa23d85f951a4fa19e95957d995ac708bb9a07642df521137"
+    },
+    {
+      "character": "舞",
+      "batch": "10.4-mnemonics-009",
+      "sourceInputSha256": "890efd4a3756550a495a836edeeb7276dd0d56660afa59021980ec88103d92fc",
+      "outputRowSha256": "ea8b7b8584f68e1834e08dd7c4001a90bb978215c3f252ee392e9d64c9d8d6e9"
+    },
+    {
+      "character": "亡",
+      "batch": "10.4-mnemonics-009",
+      "sourceInputSha256": "f479856f31eacd00ee2700406c637d7129129034f78b6a16315cb9a50835a976",
+      "outputRowSha256": "66a89c9f6c3b9ca0c8dbbed737c4dee29abf1ead04d81e0753484c83a1ebde4b"
+    },
+    {
+      "character": "冷",
+      "batch": "10.4-mnemonics-009",
+      "sourceInputSha256": "d5cfcb27959ff0c6578b42f64997d4932ba2aa140bc34342ba8dbc71fbfba32b",
+      "outputRowSha256": "84e5c85523a27ffb6a7bf3193ed8ae670bcfd6f90ff317d8a987205c2b389a85"
+    },
+    {
+      "character": "適",
+      "batch": "10.4-mnemonics-009",
+      "sourceInputSha256": "687a17e7b3c26cc7e83f54545a56a6a7898622cdc0470b2e8fd757d8846a03bb",
+      "outputRowSha256": "2011fcedce05e2567ae83d3370166194a08c9001b90f483e915428cef9248da9"
+    },
+    {
+      "character": "婦",
+      "batch": "10.4-mnemonics-009",
+      "sourceInputSha256": "675227d6b3c5778a6f9096e748c38845c28dd0e22775aa57786f281b12adf140",
+      "outputRowSha256": "2bee41cf75ae4c8b168756b78cb4131a64db19a4a6d32269e86951310c00bd38"
+    },
+    {
+      "character": "寄",
+      "batch": "10.4-mnemonics-009",
+      "sourceInputSha256": "206e810c934e970e0bd1f5748bb5fafe5d50dc2630ba3f0786c51c6adf6d0fe7",
+      "outputRowSha256": "41f43592105defa7041554e3f75fe20a7f2037f3a2547c406537a1e3ae9f733c"
+    },
+    {
+      "character": "込",
+      "batch": "10.4-mnemonics-009",
+      "sourceInputSha256": "2861a71b768895f0efbf7582f112cf46835706596e177ea3f83c3593eb9716c3",
+      "outputRowSha256": "cd65f5c97f08b78bc8f1b3ec445fc7f5cad011463c7028078ab537c1a9d5a2ae"
+    },
+    {
+      "character": "顔",
+      "batch": "10.4-mnemonics-009",
+      "sourceInputSha256": "092e394517d5c87634794a7e54d640425ae3ae8d940bf583f63f937da18c9f8b",
+      "outputRowSha256": "9d1d0abc92ed76b45c3092655005b833f1754cd809825c90942b64807a297b3a"
+    },
+    {
+      "character": "類",
+      "batch": "10.4-mnemonics-009",
+      "sourceInputSha256": "844aa177999c1f72a85b56af51023420cf602627428dc398d678382e1ad63dce",
+      "outputRowSha256": "3c7ba00a8fea4caccaa983fcf022fd0fd1d325cbd3c52618dab7ec68587d7ae2"
+    },
+    {
+      "character": "余",
+      "batch": "10.4-mnemonics-009",
+      "sourceInputSha256": "5655bb1da52ec4fabe44e420d015149d510eaa3f045db28528b04bc558fe23c2",
+      "outputRowSha256": "d479a128ccbcf7690aa21eaa7f9e1b4805a4a6ec9df8838ba70ffa3c29861eed"
+    },
+    {
+      "character": "王",
+      "batch": "10.4-mnemonics-009",
+      "sourceInputSha256": "923c3807bf409675685bd368f1a7996fbc2321ff62eb1571cb134c5ceb83fbdf",
+      "outputRowSha256": "6735dfe24cf1cabf8be1304e3f279efbd4bb8fa20416a805ab9347783396df7c"
+    },
+    {
+      "character": "返",
+      "batch": "10.4-mnemonics-009",
+      "sourceInputSha256": "192086ed84462a049a9dcbc52979efe4c225232a662bb97c2c92e1b3c3eb9a4c",
+      "outputRowSha256": "a46ae6a8449362a090bd7e646cdd58e3705382eef9ef34f6a097fba526297387"
+    },
+    {
+      "character": "妻",
+      "batch": "10.4-mnemonics-009",
+      "sourceInputSha256": "218853893ef02325c0e9fcb4ef819c8b9634889b8415fa2a518cc96d0a3645cc",
+      "outputRowSha256": "73f3465f635591fd232211392bb4d2ef9600ed9cdb7fc84bd6d3910917e4c7e8"
+    },
+    {
+      "character": "背",
+      "batch": "10.4-mnemonics-009",
+      "sourceInputSha256": "38760553c389c1460c54da77fa945c977490078cc75c67c7ed17744082a044b5",
+      "outputRowSha256": "2eab7b3ab5b2088b6b1a8ac234dfded24fa7ed1e240a5fbc180e58e8dddc4820"
+    },
+    {
+      "character": "熱",
+      "batch": "10.4-mnemonics-009",
+      "sourceInputSha256": "91353480756d962f628aa211f9c19288bead7c7598c5c54427873b5b9257909c",
+      "outputRowSha256": "effa737889aac426b445245bcb7ec8a6b0dd7552b7fb4581d14b4e2980bb3f94"
+    },
+    {
+      "character": "宿",
+      "batch": "10.4-mnemonics-009",
+      "sourceInputSha256": "3875efedc5ec33e16ca45a61c1cf90d8bb2cf0de202264a7f1d89964e82fa5dd",
+      "outputRowSha256": "c892c313bf2fac7697991369ce4e6364a8da8451e4ff29a790f7830af47db13c"
+    },
+    {
+      "character": "薬",
+      "batch": "10.4-mnemonics-009",
+      "sourceInputSha256": "42f76f31d420a36bfa86e8ee66733efad568d260442b36166d61ff26b9279c48",
+      "outputRowSha256": "670d5ef38b85031180782509b3be95d013913ab4c282d702c63f42596dc40945"
+    },
+    {
+      "character": "険",
+      "batch": "10.4-mnemonics-009",
+      "sourceInputSha256": "c81e2f1e459adf9861bef5f29e0b33782607af8ad4b01472d51ffb5b524d0018",
+      "outputRowSha256": "103f16765de04e3f0f4c7657f37588dd7894e8470094274b434639492f041f59"
+    },
+    {
+      "character": "頼",
+      "batch": "10.4-mnemonics-009",
+      "sourceInputSha256": "ec647222a66c8960af77e5ea45daaba02f08233e7aa8f8f2f4396aa30bf1e1c0",
+      "outputRowSha256": "15acf6da8d6e141c1151b12e4dc861df77b171f1a6fa7ed0d0703b0917f57f7b"
+    },
+    {
+      "character": "覚",
+      "batch": "10.4-mnemonics-009",
+      "sourceInputSha256": "5c67fb7721ff6708789717077a129c394549d07b333a49e15cd92abc72cda4e7",
+      "outputRowSha256": "8b81f42d02b7a320939aa2c6791048803f45eac3728091214f789895553ad859"
+    },
+    {
+      "character": "船",
+      "batch": "10.4-mnemonics-009",
+      "sourceInputSha256": "1b27685b63b3392d2dfaaa4525aea20cbcfd46ea59edb164bbd18fa4d07b203c",
+      "outputRowSha256": "15b8adc015c7778eeb28e21088cba4de00801aca65f2e49e4bbdb8430b7ca6d4"
+    },
+    {
+      "character": "途",
+      "batch": "10.4-mnemonics-009",
+      "sourceInputSha256": "43f572ed76ce39306995b50d3648d5e934f3ad7f336de1b313c8fb1eb12488c3",
+      "outputRowSha256": "05d4c1081a1ec2bc05181f2a9f9ab4ac26c7aa0ea58511518cede2a5fa7308d3"
+    },
+    {
+      "character": "許",
+      "batch": "10.4-mnemonics-009",
+      "sourceInputSha256": "e88dc77f4b71fb42017df73c576642381801da9931d0445a74028dc195ec5ba1",
+      "outputRowSha256": "dcf7f008e47c6b713ebc779374c64eeb575dac3ad46b9298f4f86a431ab4c574"
+    },
+    {
+      "character": "抜",
+      "batch": "10.4-mnemonics-009",
+      "sourceInputSha256": "41015e5d6941ec796f9823c2248a3a612428a66ccf0c661432e13a85383f5d8e",
+      "outputRowSha256": "b396e61840f5bc2adeddc8796429941084caf5e5bfc7eeac11adcf848fa76f80"
+    },
+    {
+      "character": "便",
+      "batch": "10.4-mnemonics-009",
+      "sourceInputSha256": "66b642ca109cfc0717c53dff655edbdf8b5f2732fcea575975ebc1bdd516fff4",
+      "outputRowSha256": "c38e658052c1035eada67f1b07fc185584fed2201b3de2b27d465c71f3951d92"
+    },
+    {
+      "character": "留",
+      "batch": "10.4-mnemonics-009",
+      "sourceInputSha256": "0a4adc9d2a3eb0bd43471badcb093958286a6caabb5dd8eab548953e93cd7fc0",
+      "outputRowSha256": "17a3e68c54152ec53c48e008772af5cefbfdad832c01356c02539419a1d7e35a"
+    },
+    {
+      "character": "罪",
+      "batch": "10.4-mnemonics-009",
+      "sourceInputSha256": "9f99909337f3f0503ac4e7e9650c48aab9e698f73be1f15eb1128c40e2a278f3",
+      "outputRowSha256": "f71b6083f0dc60548703a0ac04bbaa25048faf219c3d633132f910d8a4ad9450"
+    },
+    {
+      "character": "努",
+      "batch": "10.4-mnemonics-009",
+      "sourceInputSha256": "68be4541a5b056b08711862d69d69952b036e2f48c093725d64987ecad9a2d9c",
+      "outputRowSha256": "3132e3332fb2072f7331ed3dc9c163d6c105a607f0978f489d2f5012fbc1ef0d"
+    },
+    {
+      "character": "精",
+      "batch": "10.4-mnemonics-009",
+      "sourceInputSha256": "38dd03699c3b5603d0e6b170c00566f23a42f85ccb3247374425ae4689885c9d",
+      "outputRowSha256": "5e2cba391c7cbdbd25becb051fb029b21f39c018342232372b5b1163e1138969"
+    },
+    {
+      "character": "散",
+      "batch": "10.4-mnemonics-009",
+      "sourceInputSha256": "1a27ed699ba3802125e673ac70bb36a81d8dd1b3721abd6be32ef5d6f592aa7f",
+      "outputRowSha256": "c6608e80ffae381d04837a68255bc8a9f973d7e31457e257b8dc85aaf1ca61fe"
+    },
+    {
+      "character": "静",
+      "batch": "10.4-mnemonics-009",
+      "sourceInputSha256": "0913359d5e642e2330584b7ad039b51cb8ff348bf1328b51bdff182817b9daa6",
+      "outputRowSha256": "b0bb5667bad52376aa9202af1ca62bfd358ae46a1d2c7940911c6cd9837058ff"
+    },
+    {
+      "character": "婚",
+      "batch": "10.4-mnemonics-009",
+      "sourceInputSha256": "09a131b55dfc36e62bf3c573386fde771eea7c55bcf24a8f13d16cc5ff318df4",
+      "outputRowSha256": "8381157556a4e84032ed82f2fa746405a8850bdb53f2deef967d734863423b43"
+    },
+    {
+      "character": "喜",
+      "batch": "10.4-mnemonics-009",
+      "sourceInputSha256": "1d15f6be1e1b945cc97032ba9d60c255a4d04a7c982d855fa84f1f201a573fc6",
+      "outputRowSha256": "127ac31eb59edfdf0d1a928ca67dd6c702922821b2ca5e8f882d67aad063ad2b"
+    },
+    {
+      "character": "浮",
+      "batch": "10.4-mnemonics-009",
+      "sourceInputSha256": "6691b9bbdcf9fe7e87931bbdee560dace58353b9bf14df3ba5c0b464e9e11bca",
+      "outputRowSha256": "509dd49a91811054b3b2e64062c7f4f5d7aaa76f2a889db4ad54679a2de9a616"
+    },
+    {
+      "character": "絶",
+      "batch": "10.4-mnemonics-009",
+      "sourceInputSha256": "ab04fc4e0dec471587dfb01a15de1c4c8000e2e886cbd3bc27b37f9d99f589a1",
+      "outputRowSha256": "84f6bfda84589a5b576517aae5419442f9d6a6566bfa253601601c266d1ed5c0"
+    },
+    {
+      "character": "幸",
+      "batch": "10.4-mnemonics-009",
+      "sourceInputSha256": "89a1854be3aafd8fb0123986e6c9b7ced1bfaa7e68e966863cb24c9b58779e4b",
+      "outputRowSha256": "c34749a343df0dcd4e3d8a7ad4db44677338b7eeb107a23d235f98dbd751deac"
+    },
+    {
+      "character": "押",
+      "batch": "10.4-mnemonics-009",
+      "sourceInputSha256": "c73acd614f2da393d775c28a1ec1c0d3dd5302c7e1ac5c43794229ca711db453",
+      "outputRowSha256": "b012551fed17f3ada7dd0379aa390f715c90e14dd854a62acfe969c811dccc9b"
+    },
+    {
+      "character": "倒",
+      "batch": "10.4-mnemonics-009",
+      "sourceInputSha256": "610ace85db4651e8041c9b54fac15bf8781c3ee01a043e8cd13d027842972e83",
+      "outputRowSha256": "f5038c151d313a9276e3d4337481d22413fee2fa2f6462f88612a27b53aa700d"
+    },
+    {
+      "character": "等",
+      "batch": "10.4-mnemonics-009",
+      "sourceInputSha256": "afe4b9ce4c90520329a0678d2b84c1fe2e265321c780d6ece250e4ba4a6310ab",
+      "outputRowSha256": "60320b3a44705bac02255d73d782ac806eac4d70682a9e2db8539e56a4d5ed11"
+    },
+    {
+      "character": "老",
+      "batch": "10.4-mnemonics-009",
+      "sourceInputSha256": "dded48297a89baa166d29921240c83752cd1fdb1512d6545c766a1fa6aa60e38",
+      "outputRowSha256": "567dc9c62ca9fe03e9de4ffdc41b899015c3e18c17fb3a85860b6b1aea39dab7"
+    },
+    {
+      "character": "曲",
+      "batch": "10.4-mnemonics-009",
+      "sourceInputSha256": "4646707b109661ff3a9be871c30a831da7cb3a6cda8775efc661de84c73951b5",
+      "outputRowSha256": "7acc178dbe7af9953a2a21c93a5cb7383441e9fe2b642d5e9c69cd3e5601ba14"
+    },
+    {
+      "character": "払",
+      "batch": "10.4-mnemonics-009",
+      "sourceInputSha256": "bea3002b06a73d20507c9fae0b810cc52c36f928f2785e4e600fdc0a02de3a6b",
+      "outputRowSha256": "1505825e376c8e302d06b0185baa38c519d13e27ccb1c8570b1b35b1b8ffa875"
+    },
+    {
+      "character": "庭",
+      "batch": "10.4-mnemonics-009",
+      "sourceInputSha256": "c1fe028c6d3dabb461b60dcf9a088fa5de410d5cdfbb2e02a068590ad6809db4",
+      "outputRowSha256": "371324550146be17b76da019374d016e7516aba2b3e2250ff1fffd5b92d0d4fa"
+    },
+    {
+      "character": "徒",
+      "batch": "10.4-mnemonics-009",
+      "sourceInputSha256": "bed21d9c93fbbd66aa4c58643ef20676a014e84c706ebd1206709ac48f043e3b",
+      "outputRowSha256": "e04bf2a9b793fd2abf74883bdc06ac9fa246d0b601582a7340b963ce2f49e713"
+    },
+    {
+      "character": "勤",
+      "batch": "10.4-mnemonics-009",
+      "sourceInputSha256": "a5041957b65bae171121748dfea3950b540a75e0048f37b17741ace2f12ffe24",
+      "outputRowSha256": "532f96ea7d6cfb327396cb3c73777e163c5d08b0410668cb5746f623d30d504b"
+    },
+    {
+      "character": "遅",
+      "batch": "10.4-mnemonics-009",
+      "sourceInputSha256": "8842008390215b839f861f91510cface38140026158a13d98f92d621d147ba4d",
+      "outputRowSha256": "20e3ea2202c653b8985ef6e0a55a28203c68590b4c88c94cd8707ad3b3834857"
+    },
+    {
+      "character": "臓",
+      "batch": "10.4-mnemonics-010",
+      "sourceInputSha256": "5e93f4d3210ce25ca7fa3bc0a67b99bd5f2166631b5394762113baf586faeebf",
+      "outputRowSha256": "60da4e3ae26f810cdcb4f5f355792e7ec28ca3ce98e1afc0b41511c59eb46ac0"
+    },
+    {
+      "character": "律",
+      "batch": "10.4-mnemonics-010",
+      "sourceInputSha256": "2cf81b92ebc788bb36799ffc26490efb3c860f7a1bf7433b9ee74cf34e8ce618",
+      "outputRowSha256": "8dcd7dbf9f0da329ac9f0b555c449ff306869da4a9f81bba5932006082412d4e"
+    },
+    {
+      "character": "殿",
+      "batch": "10.4-mnemonics-010",
+      "sourceInputSha256": "4bf61e61c147cec34f0af709e55a08691b0911e5e002d15cbf014a33151f25ef",
+      "outputRowSha256": "775c1eae460d9de6ea474664e5973f04ce37eb2b4785fbda188177a90748eb9b"
+    },
+    {
+      "character": "率",
+      "batch": "10.4-mnemonics-010",
+      "sourceInputSha256": "8908d78802e9a2ef5fc26538347e9fb9e220af3e235e5ed936ad563ab52428a2",
+      "outputRowSha256": "f8f98a920cdfa34e78045a1624980effd1837ed9bd7843dd162a86d4cd89eb2d"
+    },
+    {
+      "character": "党",
+      "batch": "10.4-mnemonics-010",
+      "sourceInputSha256": "298498eba349c62db4c4c571be926fbeade1e69ed8bf533dbf3383c3d1946e73",
+      "outputRowSha256": "7383d8b091b591fdd60e4f0459b74509ce993f29d26b6d1521ea5a42ad672bb2"
+    },
+    {
+      "character": "協",
+      "batch": "10.4-mnemonics-010",
+      "sourceInputSha256": "5ed02f707acd65724686656df4de5dbef6303b8aeb832f1577e5867ca002bc02",
+      "outputRowSha256": "00e048cc9190ae1ee53f75e4b73215ac12a4c5801e3116c7d3e9f175a2890fbb"
+    },
+    {
+      "character": "総",
+      "batch": "10.4-mnemonics-010",
+      "sourceInputSha256": "7b339d795c1d9f276284c74bebad5022c4184690229c436926faa868fb958140",
+      "outputRowSha256": "c71c189e5973395a801298bfc6a52d08ac776e9b9265cb54a613b7b0ce0579d7"
+    },
+    {
+      "character": "区",
+      "batch": "10.4-mnemonics-010",
+      "sourceInputSha256": "b2b488d7f6af8fc35e40d7d544d8cd80666dc261c8263fcfa1fa685767de8aef",
+      "outputRowSha256": "2951e7956d3a0eb6f8ffe3d27cbe83b9a2a3ea47db754d760f3bea270939452d"
+    },
+    {
+      "character": "領",
+      "batch": "10.4-mnemonics-010",
+      "sourceInputSha256": "7acc3125236a45e8881c46bea29ac2f10297b101a0a9f7805a103ecb020dfe79",
+      "outputRowSha256": "e072ed3502892739751e48a4abc3fb04a70d372e56400665194e6caf3a6e2f7d"
+    },
+    {
+      "character": "県",
+      "batch": "10.4-mnemonics-010",
+      "sourceInputSha256": "60e90d0ece6402d3832d33e2985c0f41f0d55d467c5e18f1e85ae655787fa4a4",
+      "outputRowSha256": "193e214b8140d655e32ff323a8007ce15b84fc20a195f65a61f00becb357d03d"
+    },
+    {
+      "character": "設",
+      "batch": "10.4-mnemonics-010",
+      "sourceInputSha256": "624a59654f232a5344f6bf30ab44e53f5367e811aea9f80d703f5051c6f8c7dd",
+      "outputRowSha256": "2b4efbb32932665b3b1fca296cf9b9c84ac1719bab2266a217585fb485e470db"
+    },
+    {
+      "character": "改",
+      "batch": "10.4-mnemonics-010",
+      "sourceInputSha256": "6e672e2a259e76fde004ba64a78efba1a76f2388e9b322c8ebc248cece881517",
+      "outputRowSha256": "27b54f3050098d8d8caaac583bbdd27e2e7df693356ec739b9c0bc0dab3d7209"
+    },
+    {
+      "character": "府",
+      "batch": "10.4-mnemonics-010",
+      "sourceInputSha256": "48b7771d18e271a0d72e9081ab316b44c150dd2ea846288501e1b5850887ea64",
+      "outputRowSha256": "36a7826489ef99655fbc2c5efe3e274b88b9a12368879a4d15d8cea05ac023ec"
+    },
+    {
+      "character": "査",
+      "batch": "10.4-mnemonics-010",
+      "sourceInputSha256": "a6e6c3c80f50b05e6b7a95e466384af8eef1078b6941cc60dddcf6089e4b7b0c",
+      "outputRowSha256": "6a20d44411e15b3c0d535b1dc8ec5611858387f9c12772884b67b18fe2ca6dbd"
+    },
+    {
+      "character": "委",
+      "batch": "10.4-mnemonics-010",
+      "sourceInputSha256": "b9b149739a2a6cf59fcc70a6c0b8d090bcaaae110026ba333a16e4e5691f705f",
+      "outputRowSha256": "140927a42c684731110ced61a20dc657ddf77fb5db1fba7823456749a6a433db"
+    },
+    {
+      "character": "軍",
+      "batch": "10.4-mnemonics-010",
+      "sourceInputSha256": "e245789c74d71ab117a5af9170ded51e708b60a0263f9d8fb283b09063e3daa3",
+      "outputRowSha256": "76da6b088c1e7a524a3afdee3414741e837728085fdfb44f54113a1a41c5d5fd"
+    },
+    {
+      "character": "団",
+      "batch": "10.4-mnemonics-010",
+      "sourceInputSha256": "2315f7d68b7662aacd746af3224b962b6089424f0567ea446c7431d08317937e",
+      "outputRowSha256": "82801138d5ff53a5be34960113e0bd8066dfc7b5f0f1bfec9cf3f142e78f6b95"
+    },
+    {
+      "character": "各",
+      "batch": "10.4-mnemonics-010",
+      "sourceInputSha256": "838c15ce3754b539589b8eb2fdd5c70c61a971ad75a8474cce709412b5d34900",
+      "outputRowSha256": "02326f0c5901cf239c663aa3b37e49d4ecfe0544fb31ba6a1ede0c43db9b4fe5"
+    },
+    {
+      "character": "島",
+      "batch": "10.4-mnemonics-010",
+      "sourceInputSha256": "74f721428bb8c7d2c45c580ec09eb4451c178cc119b1216c1a276c1dd79d920a",
+      "outputRowSha256": "2bd4ed8a3f11ad24f797aebd2eb3e4c306f76b0d7f71503156728a55b001710e"
+    },
+    {
+      "character": "革",
+      "batch": "10.4-mnemonics-010",
+      "sourceInputSha256": "42ddc8dae0f9102ab47402960858ad220a56f7df4dd86d446c34691660ef293b",
+      "outputRowSha256": "7a8035fb078dc0b35a359b57e89a3a64cf63f39e663ba410270131fda4988ecd"
+    },
+    {
+      "character": "村",
+      "batch": "10.4-mnemonics-010",
+      "sourceInputSha256": "10ff52d8befaa0924522e4d5721a5f2a183b83dd5190f18cbd0761e8155f0e8e",
+      "outputRowSha256": "c176e37352433c3af95149811d2ce71b2df84f2eba5c61dd2e8ec2d3575b04b7"
+    },
+    {
+      "character": "勢",
+      "batch": "10.4-mnemonics-010",
+      "sourceInputSha256": "466043fa7ca3eada0316a6d7ccf7e5add66b1cbaa9e09a3095e3c9f9042ff477",
+      "outputRowSha256": "28cb37370ce03b39896fc87eb9cc0b0fb29e34b2704eb78469889addb7ec9d41"
+    },
+    {
+      "character": "減",
+      "batch": "10.4-mnemonics-010",
+      "sourceInputSha256": "17f5a00dcfcc0413348c3e001748075244ff52af19adf6eb6438ba54aec31fb3",
+      "outputRowSha256": "e03742dcf66e22c2bbde751094588fe0bd9eb69fede22fceaca6d8f6eba805e2"
+    },
+    {
+      "character": "再",
+      "batch": "10.4-mnemonics-010",
+      "sourceInputSha256": "bdb0e136d682a72472774f4c53ba7c578212b51999c47942ad9ae6a4299f316b",
+      "outputRowSha256": "a312caef4226638b38d4f87dc7eb4faa916a979d5d8500f1800f2dc8b7baa745"
+    },
+    {
+      "character": "税",
+      "batch": "10.4-mnemonics-010",
+      "sourceInputSha256": "7b13775905a936f7ce6af7d8bbd911ba80f34b6a73da20ac33fe32c772f540b8",
+      "outputRowSha256": "d72871aea928c1c4a3993679e2242c01c4376ba299e07b30dedd393389ab6665"
+    },
+    {
+      "character": "営",
+      "batch": "10.4-mnemonics-010",
+      "sourceInputSha256": "63e3da9240f4a807d6ab88c1cd518be5533ffe6b01a6c745b55273618b73f40c",
+      "outputRowSha256": "a4123fb4e34ff0280408b2a9c0d15eaa05a8ead8d717c4b87c0d88c8ed1d8ba4"
+    },
+    {
+      "character": "比",
+      "batch": "10.4-mnemonics-010",
+      "sourceInputSha256": "679cacf54f106f556ca51926dc3998aa593aab035f0dd655e473e31c5b258385",
+      "outputRowSha256": "911f9b1048dedf175950dc02e0036e8ba18eb259e14f9316a106f9037d39b65f"
+    },
+    {
+      "character": "防",
+      "batch": "10.4-mnemonics-010",
+      "sourceInputSha256": "baae488f689cc1cad8eabdd11719a7bf8be9c0e1fa34537e887cdcceb214d727",
+      "outputRowSha256": "8ffa013ceba78b294a73a3274b602176c0318c333e767f7d42e0e05a4315befc"
+    },
+    {
+      "character": "補",
+      "batch": "10.4-mnemonics-010",
+      "sourceInputSha256": "117b82ff018f4036de7544f902d713ea9f1cdd259a6749ce1336a895a4a6e6bc",
+      "outputRowSha256": "b70c2511bb30ddbf8607c4467a617271df36d95257e363138b769164ac633702"
+    },
+    {
+      "character": "境",
+      "batch": "10.4-mnemonics-010",
+      "sourceInputSha256": "bca7ddc6f8c964efa87100428ce42587876881ee1dd2b4ad2a2ee15cc375eb71",
+      "outputRowSha256": "4a9d181770c1c26abe01395f64ef00d46c15f35124293d0ad1510681428773c6"
+    },
+    {
+      "character": "導",
+      "batch": "10.4-mnemonics-010",
+      "sourceInputSha256": "0c0963890878001734461745370ffd90207fec22e455a34769fc201f66948534",
+      "outputRowSha256": "1bf8dd73d09fe756583633d796bed9f0fd8c63aac81797026dfdbf7e88de483f"
+    },
+    {
+      "character": "副",
+      "batch": "10.4-mnemonics-010",
+      "sourceInputSha256": "256f7ab01276b098b3f5fa568cfabc80a7d7a1fcfa5322e45aee08084dab782c",
+      "outputRowSha256": "a6297dae72f8ae7cbc85b2fb9b5a879534bf096914d85c877042ea6ba9402e4e"
+    },
+    {
+      "character": "算",
+      "batch": "10.4-mnemonics-010",
+      "sourceInputSha256": "fe06864bed44f3f9f4025b628c1cd637e7f0da3637ed6b24cfbdb81f63722ef3",
+      "outputRowSha256": "40888d4ac376080ac445a0a6b1269bdddc0b40ee445f2e6656709b24674318e4"
+    },
+    {
+      "character": "輸",
+      "batch": "10.4-mnemonics-010",
+      "sourceInputSha256": "cff20ba0ce874e1eda9a343852c0e081eb89820ecfb9c30dc62c7a8b1cfd6631",
+      "outputRowSha256": "cf189095b7e199847b6d104ff7a0d1189f9205fbc019caa6a22c87b9178e383f"
+    },
+    {
+      "character": "述",
+      "batch": "10.4-mnemonics-010",
+      "sourceInputSha256": "d80422b88d79a1c0646dd919275486d79e046158f20ef98454f44618ebcb234c",
+      "outputRowSha256": "58ae4c94443646f3c3aa75e7fca38a39da3af7f6c21f2c5d642cb6d77614479b"
+    },
+    {
+      "character": "線",
+      "batch": "10.4-mnemonics-010",
+      "sourceInputSha256": "dcfb8bea180468680b2a9874cc9f98e38352288cf7c80455cd4e98febd0ac174",
+      "outputRowSha256": "113bb3d97f42f992b242fca35be65b731c612bf4f9fa0ab4af6288e75057b9c3"
+    },
+    {
+      "character": "農",
+      "batch": "10.4-mnemonics-010",
+      "sourceInputSha256": "c565717edf56771c58260f3135f0e78d7729c18d71a1e5cc7938e0f05d13c242",
+      "outputRowSha256": "7a3a5b8b99987eeb1b221cc53ef9a78afab8c82f3ae680cb9ae3caf1175b4be9"
+    },
+    {
+      "character": "州",
+      "batch": "10.4-mnemonics-010",
+      "sourceInputSha256": "d255aec3402bec51c1b28ed1ece1aee7d63df1ab1d7978d0140cd5d5c7adbb8f",
+      "outputRowSha256": "6a495bed525601ad14b857d8fa585404859cf27841bc0de62c5437162038a1ca"
+    },
+    {
+      "character": "武",
+      "batch": "10.4-mnemonics-010",
+      "sourceInputSha256": "4909b0343ad226f3be0948bc5776fe223f491fa96feefa7b1d4863f5e283688e",
+      "outputRowSha256": "52171117e9e94635938aa2e42e3c453857f3bcf3176cdf9a1cda70db6b38c145"
+    },
+    {
+      "character": "象",
+      "batch": "10.4-mnemonics-010",
+      "sourceInputSha256": "1d16e0a6da339d9f463472cae27a3428073cba1d1fdc3e7f2f2f344b8822771b",
+      "outputRowSha256": "808b71d59ed9ab7cc290cc9daca25a4e979973a738dd5eebd9ade32d2e6f7b20"
+    },
+    {
+      "character": "域",
+      "batch": "10.4-mnemonics-010",
+      "sourceInputSha256": "63c34b27b7e0c67294d8c75070b6b8941708618b57293fb586866f3df21fada0",
+      "outputRowSha256": "50610314984418a3cb37ea8f5efc13056762ceb935c5527ecf6c15308c01283b"
+    },
+    {
+      "character": "額",
+      "batch": "10.4-mnemonics-010",
+      "sourceInputSha256": "88d2fbd28b984c48b85ac6b451b39f1bee51e01eddce3fbe9fe1234c3ca0455f",
+      "outputRowSha256": "60a35d9679d6ed490ef8f103ee670a68d93cd36df40f250d0cd4e9402ad58efc"
+    },
+    {
+      "character": "欧",
+      "batch": "10.4-mnemonics-010",
+      "sourceInputSha256": "f7645f1a8c0995c0ba8c881cf5e007deceaff89b2fb7fd2807d81ab312cee31f",
+      "outputRowSha256": "755e46be3efebc91cd4d2fb912ca81b9fa5fccaf17f5f111246bcc20322b7e4c"
+    },
+    {
+      "character": "担",
+      "batch": "10.4-mnemonics-010",
+      "sourceInputSha256": "3b83ef981b92f7b80fac9971cf274006b18d4fe7d83f6609e13aed8400a04de7",
+      "outputRowSha256": "0a643b0bf73d20030490bbc3610d3a69b8b26bec6ae083e7933ec7ac67c90931"
+    },
+    {
+      "character": "準",
+      "batch": "10.4-mnemonics-010",
+      "sourceInputSha256": "458b2b041b86cfa0829879ae59fe0e8d111e6be7fd88f523115b27001b3abb12",
+      "outputRowSha256": "f1dce8c04a61ce46883cae0881eb0df03df2c5c66d959608af35d449c447c3de"
+    },
+    {
+      "character": "賞",
+      "batch": "10.4-mnemonics-010",
+      "sourceInputSha256": "b39392302dc1b38773692e937a2d15f2da4a5adbefbc70bc0f6c603b990f28c2",
+      "outputRowSha256": "f660d79ff1c847c20caa11bc86e9fee41202a65b8097fdbafe477115dda7eabe"
+    },
+    {
+      "character": "辺",
+      "batch": "10.4-mnemonics-010",
+      "sourceInputSha256": "7926e4bfee03ed323ba48f1fe9b313a0ce4a0217ae65a899ce2725a442fcefb0",
+      "outputRowSha256": "03ff2b35d74efaa03b75e8a7b1555c9ca21349a202e8ee440cff62ded7ece792"
+    },
+    {
+      "character": "造",
+      "batch": "10.4-mnemonics-010",
+      "sourceInputSha256": "f22a4a2fa576417f5258b731e5c316e4a6c1cb031bbc3fbf035fa29b29bda012",
+      "outputRowSha256": "640ff593d17078cf62eae4ad0e3921833ec127601cb6cdcb589b8b709f7fee6c"
+    },
+    {
+      "character": "被",
+      "batch": "10.4-mnemonics-010",
+      "sourceInputSha256": "7012df21cf65a3d0fdf7b72f60d4f6001e40814a5c65bc40094a99d3eda1d8db",
+      "outputRowSha256": "b660b0002840d8bf8f10b3fedf7177a4e94b683d9e76b9ce27667ec835124e4d"
+    },
+    {
+      "character": "技",
+      "batch": "10.4-mnemonics-010",
+      "sourceInputSha256": "5fc801001b805d70679078b66d56e9b774d1ca4b050e95a4450112b183e29564",
+      "outputRowSha256": "c74951d611c4814b11511da3ee5a86307fae116b774d5f8444c0dad617b91069"
+    }
+  ],
+  "flags": [
+    {
+      "batch": "10.4-mnemonics-001",
+      "character": "者",
+      "field": "componentStory",
+      "previousTextVi": "耂 ở trên 日: tưởng tượng một người ngồi làm việc dưới nắng.",
+      "proposedTextVi": "Các nét phía trên 日 gợi một người đang cúi làm việc dưới nắng.",
+      "reasonVi": "Occurrence 耂 có partial:true; mô tả nét gợi hình, không gọi như chữ đầy đủ.",
+      "kind": "partial-identity",
+      "status": "proposal-not-applied"
+    },
+    {
+      "batch": "10.4-mnemonics-001",
+      "character": "手",
+      "field": "hanvietVocab",
+      "previousTextVi": "Thủ trong thủ đoạn; 手紙 là thư viết bằng tay, không phải khăn giấy.",
+      "proposedTextVi": "Thủ là âm Hán Việt của 手; 手紙 là thư, hãy nhớ bằng hình ảnh viết thư bằng tay.",
+      "reasonVi": "Thư 手紙 không bắt buộc được viết bằng tay; giữ nghĩa từ nguyên vẹn và tách liên tưởng nhớ.",
+      "kind": "lexical-cue-clarification",
+      "status": "proposal-not-applied"
+    },
+    {
+      "batch": "10.4-mnemonics-001",
+      "character": "理",
+      "field": "componentStory",
+      "previousTextVi": "王 ở trái, 里 ở phải: hình dung người quản lý sắp xếp một xóm cho có trật tự.",
+      "proposedTextVi": "Các nét ngang và nét dọc ở trái, 里 ở phải: hình dung người quản lý sắp xếp một xóm cho có trật tự.",
+      "reasonVi": "Occurrence 王 có partial:true; không trình bày như chữ 王 độc lập.",
+      "kind": "partial-identity",
+      "status": "proposal-not-applied"
+    },
+    {
+      "batch": "10.4-mnemonics-001",
+      "character": "主",
+      "field": "componentStory",
+      "previousTextVi": "Một chấm trên 王 như dấu đánh trên người đang giữ vai trò chính.",
+      "proposedTextVi": "Một chấm trên các nét ngang và nét dọc như dấu đánh trên người giữ vai trò chính.",
+      "reasonVi": "Occurrence 王 có partial:true; dùng mô tả nét thay tên chữ đầy đủ.",
+      "kind": "partial-identity",
+      "status": "proposal-not-applied"
+    },
+    {
+      "batch": "10.4-mnemonics-002",
+      "character": "画",
+      "field": "hanvietVocab",
+      "previousTextVi": "Hoạch trong kế hoạch gắn với 計画; khi nói về tranh, âm Họa giúp liên tưởng tới 絵画.",
+      "proposedTextVi": "Hoạch trong kế hoạch gắn với 計画; 絵画 là tranh, hội họa, cần học nghĩa của nguyên từ.",
+      "reasonVi": "Không trình bày âm Họa chưa nằm trong inventory đang chọn như một cách đọc đã xác nhận; liên tưởng hội họa được giữ theo nghĩa từ.",
+      "kind": "reading-qualification",
+      "status": "proposal-not-applied"
+    },
+    {
+      "batch": "10.4-mnemonics-002",
+      "character": "住",
+      "field": "hanvietVocab",
+      "previousTextVi": "Trụ trong cư trú nối với 居住; 住所 là địa chỉ nơi ở.",
+      "proposedTextVi": "Trụ là âm Hán Việt trong dữ liệu; 居住 gợi việc cư trú, 住所 là địa chỉ nơi ở.",
+      "reasonVi": "Cư trú không chứa đúng cách đọc Trụ trong cách viết Việt; không nói trực tiếp Trụ trong cư trú.",
+      "kind": "lexical-cue-clarification",
+      "status": "proposal-not-applied"
+    },
+    {
+      "batch": "10.4-mnemonics-004",
+      "character": "米",
+      "field": "hanvietVocab",
+      "previousTextVi": "Mễ trong mễ cốc gợi gạo; 米 còn viết tắt Hoa Kỳ trong 南米, 欧米 nên phải đọc theo từ.",
+      "proposedTextVi": "Mễ gợi gạo; 米 còn viết tắt Mỹ theo từ. 南米 là Nam Mỹ; 欧米 là châu Âu và Hoa Kỳ hoặc Âu–Mỹ theo nghĩa nguồn, không phải riêng Hoa Kỳ.",
+      "reasonVi": "南米 là Nam Mỹ; không thể gọi 米 trong 南米 là Hoa Kỳ. Gloss 欧米 riêng có Europe and the United States, nên giữ cách dịch ấy cho đúng từ.",
+      "kind": "lexical-meaning-clarification",
+      "status": "proposal-not-applied",
+      "evidence": [
+        {
+          "sourceId": "jmdict",
+          "locator": "JMdict#1460570/sense[1]",
+          "form": "南米",
+          "sourceVersion": "b73d8e46647f",
+          "sourceGlosses": [
+            "South America"
+          ],
+          "meaningFactVi": "Nam Mỹ, không phải Hoa Kỳ"
+        },
+        {
+          "sourceId": "jmdict",
+          "locator": "JMdict#1609390/sense[1]",
+          "form": "欧米",
+          "sourceVersion": "b73d8e46647f",
+          "sourceGlosses": [
+            "Europe and the United States",
+            "Europe and America",
+            "the West"
+          ],
+          "meaningFactVi": "Giữ nghĩa châu Âu và Hoa Kỳ / Âu–Mỹ theo đúng nguyên từ"
+        }
+      ]
+    },
+    {
+      "batch": "10.4-mnemonics-005",
+      "character": "予",
+      "field": "hanvietVocab",
+      "previousTextVi": "Âm Dư trong 予 không đủ để đoán nghĩa; 予定 là dự định và 予算 là ngân sách, đều gợi chuẩn bị trước.",
+      "proposedTextVi": "Dự gợi chuẩn bị trước; 予定 là dự định và 予算 là ngân sách. Cách chọn âm theo nhánh chữ 豫 đã được đối chiếu riêng.",
+      "reasonVi": "Root đã đối chiếu Kanjipedia 予 có nhánh chữ 豫 chỉ trước/dự trước và nguồn Hán Việt 豫 Dự; tip cũ Dư sẽ lỗi thời sau chỉnh canonical.",
+      "kind": "stale-reading",
+      "status": "proposal-not-applied"
+    },
+    {
+      "batch": "10.4-mnemonics-006",
+      "character": "常",
+      "field": "componentStory",
+      "previousTextVi": "尚 ở trên 巾: tưởng tượng chiếc khăn vẫn treo ở đúng chỗ quen thuộc mỗi ngày.",
+      "proposedTextVi": "Các nét phía trên 巾 gợi chỗ treo quen thuộc: tưởng tượng chiếc khăn vẫn ở đúng vị trí ấy mỗi ngày.",
+      "reasonVi": "Occurrence 尚 có partial:true; dùng hình nét thay vì gọi thành chữ đầy đủ.",
+      "kind": "partial-identity",
+      "status": "proposal-not-applied"
+    },
+    {
+      "batch": "10.4-mnemonics-006",
+      "character": "与",
+      "field": "hanvietVocab",
+      "previousTextVi": "Dữ trong tham dự gợi sự tham gia ở 関与; 給与 là tiền lương được trả.",
+      "proposedTextVi": "Dữ là âm Hán Việt trong dữ liệu; 関与 gợi sự liên quan, tham gia, còn 給与 là tiền lương được trả.",
+      "reasonVi": "Không nói Dữ nằm trong cách đọc Việt tham dự; tách âm của dữ liệu và nghĩa nguyên từ Nhật.",
+      "kind": "lexical-cue-clarification",
+      "status": "proposal-not-applied"
+    },
+    {
+      "batch": "10.4-mnemonics-008",
+      "character": "横",
+      "field": "hanvietVocab",
+      "previousTextVi": "Hoành trong hoành hành gợi chuyển động ngang; 横断 là băng ngang.",
+      "proposedTextVi": "Hoành là âm Hán Việt gợi hướng ngang; 横断 là băng ngang, cần nhớ nghĩa của cả từ Nhật.",
+      "reasonVi": "Hoành hành thường chỉ hành động ngang ngược, không nên giải thích chính từ Việt này là chuyển động ngang. Dùng âm và từ Nhật trực tiếp.",
+      "kind": "lexical-cue-clarification",
+      "status": "proposal-not-applied"
+    },
+    {
+      "batch": "10.4-mnemonics-008",
+      "character": "否",
+      "field": "componentStory",
+      "previousTextVi": "不 ở trên 口: tưởng tượng miệng nói một lời không thật rõ ràng.",
+      "proposedTextVi": "不 ở trên 口: tưởng tượng miệng nói rõ lời “không”.",
+      "reasonVi": "Câu cũ không đặt lời không trong dấu trích, nên có thể bị đọc thành nói không rõ ràng thay vì phủ định.",
+      "kind": "story-clarity",
+      "status": "proposal-not-applied"
+    },
+    {
+      "batch": "10.4-mnemonics-010",
+      "character": "武",
+      "field": "hanvietVocab",
+      "previousTextVi": "Vũ trong võ thuật gợi việc quân sự; 武器 là vũ khí, 武装 là vũ trang. Không coi liên tưởng này là chiết tự lịch sử.",
+      "proposedTextVi": "Vũ, cũng đọc Võ trong võ thuật, gợi việc quân sự; 武器 là vũ khí, 武装 là vũ trang. Đây là liên tưởng, không phải chiết tự lịch sử.",
+      "reasonVi": "Inventory ghi cả Vũ và Võ; nêu rõ biến thể cách đọc để không nói nguyên âm Vũ nằm trong từ Việt võ thuật.",
+      "kind": "reading-qualification",
+      "status": "proposal-not-applied",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "locator": "KANJIDIC2#武",
+          "sourceReadings": [
+            "Vũ",
+            "Võ"
+          ],
+          "scopeVi": "Đã xác nhận hai cách ghi đều trong inventory dự án hiện tại; không thêm cách đọc mới."
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "reviewedKanji": 500,
+    "reviewedTips": 1500,
+    "completeBatches": 10,
+    "flags": 13,
+    "scopeComplete": true
+  },
+  "status": "COMPLETE_PROPOSALS_NOT_APPLIED",
+  "sourceInputSnapshotSha256": "51365c75063e1cb1e1893573c5d1dff08eb1e23fc7af41bdccd57ebb67576557",
+  "validation": {
+    "kanji": 500,
+    "tips": 1500,
+    "batches": 10,
+    "orderedTargetAndUniqueness": "PASS",
+    "batchOutputHashBinding": "PASS",
+    "sourceAndOutputRowBindings": "PASS",
+    "previousFlagTextBinding": "PASS",
+    "independentHumanReview": false
+  }
+}

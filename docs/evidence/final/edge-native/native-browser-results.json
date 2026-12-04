@@ -1,0 +1,21 @@
+{
+  "browserName": "Edge",
+  "results": [
+    {
+      "name": "Native fullscreen in visible Edge",
+      "status": "PASS",
+      "reason": "Actual fullscreenElement confirmed after trusted click"
+    },
+    {
+      "name": "Native fullscreen exit",
+      "status": "PASS"
+    },
+    {
+      "name": "Native browser Ctrl+plus zoom",
+      "status": "NOT RUN",
+      "before": 1344,
+      "after": 1344,
+      "reason": "Playwright keyboard did not invoke browser chrome zoom; CDP 200% viewport test is separate"
+    }
+  ]
+}

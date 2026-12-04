@@ -1,0 +1,40 @@
+{
+  "results": [
+    {
+      "name": "Personal mnemonic is separate and preserves existing unknown record fields",
+      "status": "PASS"
+    },
+    {
+      "name": "Explicit clear keeps an import-safe empty value and restore history",
+      "status": "PASS"
+    },
+    {
+      "name": "Old records need no new fields and wrong reserved types are rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "Learner confusion is recorded only by an explicit call, with its own kind",
+      "status": "PASS"
+    },
+    {
+      "name": "Confusion import merge is idempotent for export round trips",
+      "status": "PASS"
+    },
+    {
+      "name": "Malformed pairs are rejected without rewriting existing learner records",
+      "status": "PASS"
+    },
+    {
+      "name": "Outside-dataset characters remain exportable learner reports",
+      "status": "PASS"
+    },
+    {
+      "name": "Capacity checks cannot create an envelope that fails on the next load",
+      "status": "PASS"
+    }
+  ],
+  "summary": {
+    "pass": 8,
+    "fail": 0
+  }
+}

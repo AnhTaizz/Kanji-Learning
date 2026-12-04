@@ -1,0 +1,29 @@
+{
+  "browserName": "Chrome",
+  "results": [
+    {
+      "name": "Native fullscreen in visible Chrome",
+      "status": "PASS",
+      "reason": "Actual fullscreenElement confirmed after trusted click"
+    },
+    {
+      "name": "DNA depth 4 Fit in actual native fullscreen",
+      "status": "PASS"
+    },
+    {
+      "name": "Native fullscreen exit",
+      "status": "PASS"
+    },
+    {
+      "name": "DNA refits after native fullscreen exit",
+      "status": "PASS"
+    },
+    {
+      "name": "Native browser Ctrl+plus zoom",
+      "status": "NOT RUN",
+      "before": 1352,
+      "after": 1352,
+      "reason": "Playwright keyboard did not invoke browser chrome zoom; CDP 200% viewport test is separate"
+    }
+  ]
+}

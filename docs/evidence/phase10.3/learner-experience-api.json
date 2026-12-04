@@ -1,0 +1,57 @@
+{
+  "results": [
+    {
+      "name": "Phase 10 canonical Kanji, graph, physical identities, learning/Bridge and sentences are unchanged",
+      "status": "PASS"
+    },
+    {
+      "name": "Every earlier lexical source form/sense and translation survives the append-only extension",
+      "status": "PASS"
+    },
+    {
+      "name": "Three source-pinned whole entries are appended for 授 without replacing the selected inventory",
+      "status": "PASS"
+    },
+    {
+      "name": "動物園 and requested words have exact whole-word meanings and authored per-character mappings",
+      "status": "PASS"
+    },
+    {
+      "name": "Kana and Vietnamese word meaning never derive from concatenated Han Viet or candidate alignment",
+      "status": "PASS"
+    },
+    {
+      "name": "Overview gives at most five distinct entries, Vietnamese before untranslated and source-priority ranking",
+      "status": "PASS"
+    },
+    {
+      "name": "Click-to-filter vocabulary uses only exact authored dictionary reading links, preserving Kun okurigana",
+      "status": "PASS"
+    },
+    {
+      "name": "Missing Vietnamese and unknown character data stay explicit, no English fallback or invented bridge",
+      "status": "PASS"
+    },
+    {
+      "name": "All Phase 10 practice keys stay identical; added meanings/mappings create new eligible tasks without fake review",
+      "status": "PASS"
+    },
+    {
+      "name": "Scheduler, progress codec, archives and recognition remain byte-identical to Phase 10",
+      "status": "PASS"
+    },
+    {
+      "name": "Phase 10.1 review ledger pins every translation/mapping input and exact dictionary sense",
+      "status": "PASS"
+    }
+  ],
+  "catalogCounts": {
+    "old": 23239,
+    "current": 23427
+  },
+  "summary": {
+    "pass": 11,
+    "fail": 0
+  },
+  "review": "Source concordance/editorial self-review only; independent linguistic review NOT RUN."
+}

@@ -1,0 +1,12 @@
+# Preserve bytes of the Unicode table checked by SHA-256 on every platform.
+/data/upstream/CJKRadicals.txt -text
+*.zip binary
+/tests/fixtures/kanjivg/*.svg -text
+/data/upstream/bridge-jmdict.xml -text
+/Kanji_N5-N1_Workspace.html text eol=lf
+/scripts/vendor/* -text
+/docs/licenses/ts-fsrs-MIT.txt -text
+/data/upstream/ts-fsrs-reference.test.ts -text
+*.tgz binary
+# Review ledgers are cited by exact byte hashes, including their authored newlines.
+/data/reviews/phase104/*.json -text whitespace=trailing-space,space-before-tab,cr-at-eol

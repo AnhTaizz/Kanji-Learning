@@ -1,0 +1,24 @@
+{
+  "results": [
+    {
+      "name": "Every canonical, radical, component and variant resolves without mutating physical evidence",
+      "status": "PASS"
+    },
+    {
+      "name": "禾, 米, 艸, 竹 and 厶 distinguish radical meaning, independent meaning and shape descriptions",
+      "status": "PASS"
+    },
+    {
+      "name": "Polyphonic primary readings remain contextual; resolver never substitutes a radical homophone",
+      "status": "PASS"
+    },
+    {
+      "name": "Both old-form radical labels have exact source packets and checksums; glyph facts remain absent",
+      "status": "PASS"
+    }
+  ],
+  "summary": {
+    "pass": 4,
+    "fail": 0
+  }
+}

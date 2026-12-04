@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "baseline": "0f56f68c55d1cc6c083788c0b931e3c91f71db26",
+  "vocabulary": {
+    "senses": 6892,
+    "withVietnamese": 6892,
+    "missingVietnamese": [],
+    "newAuthored": 6325
+  },
+  "mnemonics": {
+    "targetKanji": 2383,
+    "coveredKanji": 2383,
+    "variants": 7149,
+    "missingKanji": []
+  },
+  "topics": {
+    "N5": {
+      "total": 84,
+      "withTopic": 84
+    },
+    "N4": {
+      "total": 169,
+      "withTopic": 169
+    },
+    "N3": {
+      "total": 387,
+      "withTopic": 387
+    },
+    "N2": {
+      "total": 398,
+      "withTopic": 398
+    },
+    "N1": {
+      "total": 1345,
+      "withTopic": 1345
+    }
+  },
+  "labels": {
+    "radicalsWithVietnamese": 214,
+    "radicals": 214,
+    "namedComponents": 383,
+    "namedComponentsWithVietnamese": 361
+  },
+  "independentHumanLinguisticReview": false,
+  "status": "AUTHORING COMPLETE; SOURCE GAPS DOCUMENTED; HUMAN REVIEW PENDING"
+}

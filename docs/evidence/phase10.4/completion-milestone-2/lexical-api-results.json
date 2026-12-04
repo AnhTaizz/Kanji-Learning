@@ -1,0 +1,56 @@
+{
+  "results": [
+    {
+      "name": "Vocabulary indexes initialize lazily",
+      "status": "PASS"
+    },
+    {
+      "name": "One school entry links 学 and 校 without duplicated lexical records",
+      "status": "PASS"
+    },
+    {
+      "name": "Search accepts spelling kana accented and unaccented Vietnamese",
+      "status": "PASS"
+    },
+    {
+      "name": "Restrictions keep 今日 きょう separate from こんにち sense 2",
+      "status": "PASS"
+    },
+    {
+      "name": "Homographs use entry/form IDs and source-versioned senses",
+      "status": "PASS"
+    },
+    {
+      "name": "Missing Vietnamese does not become an English primary gloss",
+      "status": "PASS"
+    },
+    {
+      "name": "Reading Map 生 preserves dictionary readings and compound changes",
+      "status": "PASS"
+    },
+    {
+      "name": "Jukujikun remains unresolved at whole-word scope",
+      "status": "PASS"
+    },
+    {
+      "name": "Pagination has deterministic non-overlapping pages",
+      "status": "PASS"
+    },
+    {
+      "name": "Sentence links point to exact form and selected sense",
+      "status": "PASS"
+    },
+    {
+      "name": "Phase 8 references have stable IDs without progress/SRS changes",
+      "status": "PASS"
+    },
+    {
+      "name": "Unknown IDs and impossible queries are explicit",
+      "status": "PASS"
+    }
+  ],
+  "summary": {
+    "pass": 12,
+    "fail": 0
+  }
+}

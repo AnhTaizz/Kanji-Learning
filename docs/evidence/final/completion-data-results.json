@@ -1,0 +1,36 @@
+{
+  "results": [
+    {
+      "name": "All 1563 added Vietnamese meanings have exact source evidence and explicit pending review",
+      "status": "PASS"
+    },
+    {
+      "name": "Prior translations, meanings, readings, graphs, physical occurrence evidence and recognition remain intact",
+      "status": "PASS"
+    },
+    {
+      "name": "Japanese spelling/readings/sense restrictions unchanged; earlier Vietnamese senses preserved",
+      "status": "PASS"
+    },
+    {
+      "name": "N5/N4 exact linked targets complete, original sentences preserved, new sentences remain original/pending",
+      "status": "PASS"
+    },
+    {
+      "name": "New alignment only single-Kanji literal okurigana, no guessed jukujikun splits",
+      "status": "PASS"
+    },
+    {
+      "name": "Unchanged card content keeps exact key/signature; changed answer/evidence retires schedule instead of transferring",
+      "status": "PASS"
+    },
+    {
+      "name": "Adding meaning never retires unchanged tracing stroke-order or copy-Builder tasks",
+      "status": "PASS"
+    }
+  ],
+  "compatibilityCounts": {
+    "unchanged": 18783,
+    "changed": 567
+  }
+}

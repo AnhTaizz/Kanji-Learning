@@ -1,0 +1,1503 @@
+{
+  "version": 1,
+  "baseline": "0f56f68c55d1cc6c083788c0b931e3c91f71db26",
+  "reviewStatus": "separate-llm-self-review-human-review-pending",
+  "independentHumanReview": false,
+  "beforeSha256": "4c830e771e90a5261bfa9ff8c7cea74ac731ff96be842c42ebd1e6cd84039bc0",
+  "afterSha256": "7be299d7bcfd9a41cc182caa00a79cd5e94f77e826542f8c19925c583f6e3f4d",
+  "reviewedVariants": [
+    {
+      "id": "kanji-65E5:mnemonic:component-story",
+      "character": "日",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-65E5:mnemonic:visual-image",
+      "character": "日",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-65E5:mnemonic:hanviet-vocab",
+      "character": "日",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-4E00:mnemonic:component-story",
+      "character": "一",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-4E00:mnemonic:visual-image",
+      "character": "一",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-4E00:mnemonic:hanviet-vocab",
+      "character": "一",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-56FD:mnemonic:component-story",
+      "character": "国",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-56FD:mnemonic:visual-image",
+      "character": "国",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-56FD:mnemonic:hanviet-vocab",
+      "character": "国",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-4EBA:mnemonic:component-story",
+      "character": "人",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-4EBA:mnemonic:visual-image",
+      "character": "人",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-4EBA:mnemonic:hanviet-vocab",
+      "character": "人",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-5E74:mnemonic:component-story",
+      "character": "年",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-5E74:mnemonic:visual-image",
+      "character": "年",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-5E74:mnemonic:hanviet-vocab",
+      "character": "年",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-5927:mnemonic:component-story",
+      "character": "大",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-5927:mnemonic:visual-image",
+      "character": "大",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-5927:mnemonic:hanviet-vocab",
+      "character": "大",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-5341:mnemonic:component-story",
+      "character": "十",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-5341:mnemonic:visual-image",
+      "character": "十",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-5341:mnemonic:hanviet-vocab",
+      "character": "十",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-4E8C:mnemonic:component-story",
+      "character": "二",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-4E8C:mnemonic:visual-image",
+      "character": "二",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-4E8C:mnemonic:hanviet-vocab",
+      "character": "二",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-672C:mnemonic:component-story",
+      "character": "本",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-672C:mnemonic:visual-image",
+      "character": "本",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-672C:mnemonic:hanviet-vocab",
+      "character": "本",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-4E2D:mnemonic:component-story",
+      "character": "中",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-4E2D:mnemonic:visual-image",
+      "character": "中",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-4E2D:mnemonic:hanviet-vocab",
+      "character": "中",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-9577:mnemonic:component-story",
+      "character": "長",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-9577:mnemonic:visual-image",
+      "character": "長",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-9577:mnemonic:hanviet-vocab",
+      "character": "長",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-51FA:mnemonic:component-story",
+      "character": "出",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-51FA:mnemonic:visual-image",
+      "character": "出",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-51FA:mnemonic:hanviet-vocab",
+      "character": "出",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-4E09:mnemonic:component-story",
+      "character": "三",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-4E09:mnemonic:visual-image",
+      "character": "三",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-4E09:mnemonic:hanviet-vocab",
+      "character": "三",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-6642:mnemonic:component-story",
+      "character": "時",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-6642:mnemonic:visual-image",
+      "character": "時",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-6642:mnemonic:hanviet-vocab",
+      "character": "時",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-884C:mnemonic:component-story",
+      "character": "行",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-884C:mnemonic:visual-image",
+      "character": "行",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-884C:mnemonic:hanviet-vocab",
+      "character": "行",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-898B:mnemonic:component-story",
+      "character": "見",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-898B:mnemonic:visual-image",
+      "character": "見",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-898B:mnemonic:hanviet-vocab",
+      "character": "見",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-6708:mnemonic:component-story",
+      "character": "月",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-6708:mnemonic:visual-image",
+      "character": "月",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-6708:mnemonic:hanviet-vocab",
+      "character": "月",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-5206:mnemonic:component-story",
+      "character": "分",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-5206:mnemonic:visual-image",
+      "character": "分",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-5206:mnemonic:hanviet-vocab",
+      "character": "分",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-5F8C:mnemonic:component-story",
+      "character": "後",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-5F8C:mnemonic:visual-image",
+      "character": "後",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-5F8C:mnemonic:hanviet-vocab",
+      "character": "後",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-524D:mnemonic:component-story",
+      "character": "前",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-524D:mnemonic:visual-image",
+      "character": "前",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-524D:mnemonic:hanviet-vocab",
+      "character": "前",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-751F:mnemonic:component-story",
+      "character": "生",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-751F:mnemonic:visual-image",
+      "character": "生",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-751F:mnemonic:hanviet-vocab",
+      "character": "生",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-4E94:mnemonic:component-story",
+      "character": "五",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-4E94:mnemonic:visual-image",
+      "character": "五",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-4E94:mnemonic:hanviet-vocab",
+      "character": "五",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-9593:mnemonic:component-story",
+      "character": "間",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-9593:mnemonic:visual-image",
+      "character": "間",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-9593:mnemonic:hanviet-vocab",
+      "character": "間",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-4E0A:mnemonic:component-story",
+      "character": "上",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-4E0A:mnemonic:visual-image",
+      "character": "上",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-4E0A:mnemonic:hanviet-vocab",
+      "character": "上",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-6771:mnemonic:component-story",
+      "character": "東",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-6771:mnemonic:visual-image",
+      "character": "東",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-6771:mnemonic:hanviet-vocab",
+      "character": "東",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-56DB:mnemonic:component-story",
+      "character": "四",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-56DB:mnemonic:visual-image",
+      "character": "四",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-56DB:mnemonic:hanviet-vocab",
+      "character": "四",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-4ECA:mnemonic:component-story",
+      "character": "今",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-4ECA:mnemonic:visual-image",
+      "character": "今",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-4ECA:mnemonic:hanviet-vocab",
+      "character": "今",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-91D1:mnemonic:component-story",
+      "character": "金",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-91D1:mnemonic:visual-image",
+      "character": "金",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-91D1:mnemonic:hanviet-vocab",
+      "character": "金",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-4E5D:mnemonic:component-story",
+      "character": "九",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-4E5D:mnemonic:visual-image",
+      "character": "九",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-4E5D:mnemonic:hanviet-vocab",
+      "character": "九",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-5165:mnemonic:component-story",
+      "character": "入",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-5165:mnemonic:visual-image",
+      "character": "入",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-5165:mnemonic:hanviet-vocab",
+      "character": "入",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-5B66:mnemonic:component-story",
+      "character": "学",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-5B66:mnemonic:visual-image",
+      "character": "学",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-5B66:mnemonic:hanviet-vocab",
+      "character": "学",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-9AD8:mnemonic:component-story",
+      "character": "高",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-9AD8:mnemonic:visual-image",
+      "character": "高",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-9AD8:mnemonic:hanviet-vocab",
+      "character": "高",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-5186:mnemonic:component-story",
+      "character": "円",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-5186:mnemonic:visual-image",
+      "character": "円",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-5186:mnemonic:hanviet-vocab",
+      "character": "円",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-5B50:mnemonic:component-story",
+      "character": "子",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-5B50:mnemonic:visual-image",
+      "character": "子",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-5B50:mnemonic:hanviet-vocab",
+      "character": "子",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-5916:mnemonic:component-story",
+      "character": "外",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-5916:mnemonic:visual-image",
+      "character": "外",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-5916:mnemonic:hanviet-vocab",
+      "character": "外",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-516B:mnemonic:component-story",
+      "character": "八",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-516B:mnemonic:visual-image",
+      "character": "八",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-516B:mnemonic:hanviet-vocab",
+      "character": "八",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-516D:mnemonic:component-story",
+      "character": "六",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-516D:mnemonic:visual-image",
+      "character": "六",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-516D:mnemonic:hanviet-vocab",
+      "character": "六",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-4E0B:mnemonic:component-story",
+      "character": "下",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-4E0B:mnemonic:visual-image",
+      "character": "下",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-4E0B:mnemonic:hanviet-vocab",
+      "character": "下",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-6765:mnemonic:component-story",
+      "character": "来",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-6765:mnemonic:visual-image",
+      "character": "来",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-6765:mnemonic:hanviet-vocab",
+      "character": "来",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-6C17:mnemonic:component-story",
+      "character": "気",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-6C17:mnemonic:visual-image",
+      "character": "気",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-6C17:mnemonic:hanviet-vocab",
+      "character": "気",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-5C0F:mnemonic:component-story",
+      "character": "小",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-5C0F:mnemonic:visual-image",
+      "character": "小",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-5C0F:mnemonic:hanviet-vocab",
+      "character": "小",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-4E03:mnemonic:component-story",
+      "character": "七",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-4E03:mnemonic:visual-image",
+      "character": "七",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-4E03:mnemonic:hanviet-vocab",
+      "character": "七",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-5C71:mnemonic:component-story",
+      "character": "山",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-5C71:mnemonic:visual-image",
+      "character": "山",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-5C71:mnemonic:hanviet-vocab",
+      "character": "山",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-8A71:mnemonic:component-story",
+      "character": "話",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-8A71:mnemonic:visual-image",
+      "character": "話",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-8A71:mnemonic:hanviet-vocab",
+      "character": "話",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-5973:mnemonic:component-story",
+      "character": "女",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-5973:mnemonic:visual-image",
+      "character": "女",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-5973:mnemonic:hanviet-vocab",
+      "character": "女",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-5317:mnemonic:component-story",
+      "character": "北",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-5317:mnemonic:visual-image",
+      "character": "北",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-5317:mnemonic:hanviet-vocab",
+      "character": "北",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-5348:mnemonic:component-story",
+      "character": "午",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-5348:mnemonic:visual-image",
+      "character": "午",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-5348:mnemonic:hanviet-vocab",
+      "character": "午",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-767E:mnemonic:component-story",
+      "character": "百",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-767E:mnemonic:visual-image",
+      "character": "百",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-767E:mnemonic:hanviet-vocab",
+      "character": "百",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-66F8:mnemonic:component-story",
+      "character": "書",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-66F8:mnemonic:visual-image",
+      "character": "書",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-66F8:mnemonic:hanviet-vocab",
+      "character": "書",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-5148:mnemonic:component-story",
+      "character": "先",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-5148:mnemonic:visual-image",
+      "character": "先",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-5148:mnemonic:hanviet-vocab",
+      "character": "先",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-540D:mnemonic:component-story",
+      "character": "名",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-540D:mnemonic:visual-image",
+      "character": "名",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-540D:mnemonic:hanviet-vocab",
+      "character": "名",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-5DDD:mnemonic:component-story",
+      "character": "川",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-5DDD:mnemonic:visual-image",
+      "character": "川",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-5DDD:mnemonic:hanviet-vocab",
+      "character": "川",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-5343:mnemonic:component-story",
+      "character": "千",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-5343:mnemonic:visual-image",
+      "character": "千",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-5343:mnemonic:hanviet-vocab",
+      "character": "千",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-6C34:mnemonic:component-story",
+      "character": "水",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-6C34:mnemonic:visual-image",
+      "character": "水",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-6C34:mnemonic:hanviet-vocab",
+      "character": "水",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-534A:mnemonic:component-story",
+      "character": "半",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-534A:mnemonic:visual-image",
+      "character": "半",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-534A:mnemonic:hanviet-vocab",
+      "character": "半",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-7537:mnemonic:component-story",
+      "character": "男",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-7537:mnemonic:visual-image",
+      "character": "男",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-7537:mnemonic:hanviet-vocab",
+      "character": "男",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-897F:mnemonic:component-story",
+      "character": "西",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-897F:mnemonic:visual-image",
+      "character": "西",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-897F:mnemonic:hanviet-vocab",
+      "character": "西",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-96FB:mnemonic:component-story",
+      "character": "電",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-96FB:mnemonic:visual-image",
+      "character": "電",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-96FB:mnemonic:hanviet-vocab",
+      "character": "電",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-7121:mnemonic:component-story",
+      "character": "無",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-7121:mnemonic:visual-image",
+      "character": "無",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-7121:mnemonic:hanviet-vocab",
+      "character": "無",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-6821:mnemonic:component-story",
+      "character": "校",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-6821:mnemonic:visual-image",
+      "character": "校",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-6821:mnemonic:hanviet-vocab",
+      "character": "校",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-8A9E:mnemonic:component-story",
+      "character": "語",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-8A9E:mnemonic:visual-image",
+      "character": "語",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-8A9E:mnemonic:hanviet-vocab",
+      "character": "語",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-571F:mnemonic:component-story",
+      "character": "土",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-571F:mnemonic:visual-image",
+      "character": "土",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-571F:mnemonic:hanviet-vocab",
+      "character": "土",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-6728:mnemonic:component-story",
+      "character": "木",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-6728:mnemonic:visual-image",
+      "character": "木",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-6728:mnemonic:hanviet-vocab",
+      "character": "木",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-805E:mnemonic:component-story",
+      "character": "聞",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-805E:mnemonic:visual-image",
+      "character": "聞",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-805E:mnemonic:hanviet-vocab",
+      "character": "聞",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-98DF:mnemonic:component-story",
+      "character": "食",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-98DF:mnemonic:visual-image",
+      "character": "食",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-98DF:mnemonic:hanviet-vocab",
+      "character": "食",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-8ECA:mnemonic:component-story",
+      "character": "車",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-8ECA:mnemonic:visual-image",
+      "character": "車",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-8ECA:mnemonic:hanviet-vocab",
+      "character": "車",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-4F55:mnemonic:component-story",
+      "character": "何",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-4F55:mnemonic:visual-image",
+      "character": "何",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-4F55:mnemonic:hanviet-vocab",
+      "character": "何",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-5357:mnemonic:component-story",
+      "character": "南",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-5357:mnemonic:visual-image",
+      "character": "南",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-5357:mnemonic:hanviet-vocab",
+      "character": "南",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-4E07:mnemonic:component-story",
+      "character": "万",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-4E07:mnemonic:visual-image",
+      "character": "万",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-4E07:mnemonic:hanviet-vocab",
+      "character": "万",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-6BCE:mnemonic:component-story",
+      "character": "毎",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-6BCE:mnemonic:visual-image",
+      "character": "毎",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-6BCE:mnemonic:hanviet-vocab",
+      "character": "毎",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-767D:mnemonic:component-story",
+      "character": "白",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-767D:mnemonic:visual-image",
+      "character": "白",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-767D:mnemonic:hanviet-vocab",
+      "character": "白",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-5929:mnemonic:component-story",
+      "character": "天",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-5929:mnemonic:visual-image",
+      "character": "天",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-5929:mnemonic:hanviet-vocab",
+      "character": "天",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-6BCD:mnemonic:component-story",
+      "character": "母",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-6BCD:mnemonic:visual-image",
+      "character": "母",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-6BCD:mnemonic:hanviet-vocab",
+      "character": "母",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-706B:mnemonic:component-story",
+      "character": "火",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-706B:mnemonic:visual-image",
+      "character": "火",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-706B:mnemonic:hanviet-vocab",
+      "character": "火",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-53F3:mnemonic:component-story",
+      "character": "右",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-53F3:mnemonic:visual-image",
+      "character": "右",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-53F3:mnemonic:hanviet-vocab",
+      "character": "右",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-8AAD:mnemonic:component-story",
+      "character": "読",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-8AAD:mnemonic:visual-image",
+      "character": "読",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-8AAD:mnemonic:hanviet-vocab",
+      "character": "読",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-53CB:mnemonic:component-story",
+      "character": "友",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-53CB:mnemonic:visual-image",
+      "character": "友",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-53CB:mnemonic:hanviet-vocab",
+      "character": "友",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-5DE6:mnemonic:component-story",
+      "character": "左",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-5DE6:mnemonic:visual-image",
+      "character": "左",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-5DE6:mnemonic:hanviet-vocab",
+      "character": "左",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-4F11:mnemonic:component-story",
+      "character": "休",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-4F11:mnemonic:visual-image",
+      "character": "休",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-4F11:mnemonic:hanviet-vocab",
+      "character": "休",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-7236:mnemonic:component-story",
+      "character": "父",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-7236:mnemonic:visual-image",
+      "character": "父",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-7236:mnemonic:hanviet-vocab",
+      "character": "父",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-96E8:mnemonic:component-story",
+      "character": "雨",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-96E8:mnemonic:visual-image",
+      "character": "雨",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-96E8:mnemonic:hanviet-vocab",
+      "character": "雨",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-4E08:mnemonic:component-story",
+      "character": "丈",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-4E08:mnemonic:visual-image",
+      "character": "丈",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-4E08:mnemonic:hanviet-vocab",
+      "character": "丈",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-8AB0:mnemonic:component-story",
+      "character": "誰",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-8AB0:mnemonic:visual-image",
+      "character": "誰",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-8AB0:mnemonic:hanviet-vocab",
+      "character": "誰",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-8CBC:mnemonic:component-story",
+      "character": "貼",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-8CBC:mnemonic:visual-image",
+      "character": "貼",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-8CBC:mnemonic:hanviet-vocab",
+      "character": "貼",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-52D5:mnemonic:component-story",
+      "character": "動",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-52D5:mnemonic:visual-image",
+      "character": "動",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-52D5:mnemonic:hanviet-vocab",
+      "character": "動",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-7269:mnemonic:component-story",
+      "character": "物",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-7269:mnemonic:visual-image",
+      "character": "物",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-7269:mnemonic:hanviet-vocab",
+      "character": "物",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-53E4:mnemonic:component-story",
+      "character": "古",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-53E4:mnemonic:visual-image",
+      "character": "古",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-53E4:mnemonic:hanviet-vocab",
+      "character": "古",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-672B:mnemonic:component-story",
+      "character": "末",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-672B:mnemonic:visual-image",
+      "character": "末",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-672B:mnemonic:hanviet-vocab",
+      "character": "末",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-5712:mnemonic:component-story",
+      "character": "園",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-5712:mnemonic:visual-image",
+      "character": "園",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-5712:mnemonic:hanviet-vocab",
+      "character": "園",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-672A:mnemonic:component-story",
+      "character": "未",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-672A:mnemonic:visual-image",
+      "character": "未",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-672A:mnemonic:hanviet-vocab",
+      "character": "未",
+      "kind": "hanviet-vocab"
+    },
+    {
+      "id": "kanji-6388:mnemonic:component-story",
+      "character": "授",
+      "kind": "component-story"
+    },
+    {
+      "id": "kanji-6388:mnemonic:visual-image",
+      "character": "授",
+      "kind": "visual-image"
+    },
+    {
+      "id": "kanji-6388:mnemonic:hanviet-vocab",
+      "character": "授",
+      "kind": "hanviet-vocab"
+    }
+  ],
+  "changes": [
+    {
+      "character": "一",
+      "kind": "hanviet-vocab",
+      "previousTextVi": "Hán Việt là Nhất — quen thuộc trong \"nhất định\", \"đệ nhất\", \"thứ nhất\" đều chỉ số một.",
+      "textVi": "Nhất trong đệ nhất và nhất thể gợi số một hoặc sự thống nhất; 一 là số một.",
+      "reason": "Separate LLM self-review: remove misleading homographs, unsupported history or component semantics"
+    },
+    {
+      "character": "時",
+      "kind": "component-story",
+      "previousTextVi": "Mặt trời 日 đi cùng ngôi chùa 寺: ngày xưa nghe tiếng chuông chùa và nhìn bóng nắng để biết giờ.",
+      "textVi": "日 cạnh 寺: hãy tưởng tượng bóng nắng đi qua sân chùa, tiếng chuông đánh dấu từng giờ.",
+      "reason": "Separate LLM self-review: remove misleading homographs, unsupported history or component semantics"
+    },
+    {
+      "character": "行",
+      "kind": "component-story",
+      "previousTextVi": "Bên trái là bước chân 彳, bên phải là ngã tư đường: bước chân đi ra đường là hành động đi.",
+      "textVi": "Nhìn 彳 bên trái như bước chân, phần bên phải như mép đường: tưởng tượng đang bước đi.",
+      "reason": "Separate LLM self-review: remove misleading homographs, unsupported history or component semantics"
+    },
+    {
+      "character": "行",
+      "kind": "hanviet-vocab",
+      "previousTextVi": "Hán Việt là Hành — gặp trong \"du hành\", \"hành động\", \"ngân hàng\" (lối đi, vận hành).",
+      "textVi": "Hành trong hành động, du hành gợi việc đi; riêng 銀行 dùng âm Hàng như ngân hàng, cần học theo ngữ cảnh.",
+      "reason": "Separate LLM self-review: remove misleading homographs, unsupported history or component semantics"
+    },
+    {
+      "character": "金",
+      "kind": "hanviet-vocab",
+      "previousTextVi": "Hán Việt là Kim — nhớ \"kim loại\", \"hoàng kim\", \"ngân kim\" (tiền, vàng).",
+      "textVi": "Kim trong kim loại, hoàng kim giúp nhớ chất kim loại và vàng; 金 còn gắn với tiền trong từ Nhật.",
+      "reason": "Separate LLM self-review: remove misleading homographs, unsupported history or component semantics"
+    },
+    {
+      "character": "六",
+      "kind": "hanviet-vocab",
+      "previousTextVi": "Hán Việt là Lục — quen thuộc trong \"lục giác\", \"lục địa\" (6 châu lục).",
+      "textVi": "Lục trong lục giác chỉ sáu cạnh; 六 là số sáu. Lục địa dùng chữ 陸 khác, không lấy làm ví dụ cho 六.",
+      "reason": "Separate LLM self-review: remove misleading homographs, unsupported history or component semantics"
+    },
+    {
+      "character": "書",
+      "kind": "hanviet-vocab",
+      "previousTextVi": "Hán Việt là Thư — quen thuộc trong \"thư viện\", \"thư pháp\", \"tiểu thư\", \"sách vở\".",
+      "textVi": "Thư trong thư pháp và thư viện gắn với viết, sách vở; 書く là viết.",
+      "reason": "Separate LLM self-review: remove misleading homographs, unsupported history or component semantics"
+    },
+    {
+      "character": "川",
+      "kind": "hanviet-vocab",
+      "previousTextVi": "Hán Việt là Xuyên — nhớ \"sơn xuyên\" (núi sông), \"xuyên qua\" như dòng nước chảy.",
+      "textVi": "Xuyên trong sơn xuyên gắn với sông; 川 là dòng sông. Xuyên trong xuyên qua thuộc chữ khác, không dùng để đoán nghĩa chữ này.",
+      "reason": "Separate LLM self-review: remove misleading homographs, unsupported history or component semantics"
+    },
+    {
+      "character": "男",
+      "kind": "component-story",
+      "previousTextVi": "Trên là ruộng đồng 田, dưới là sức lực 力: người dùng sức cày ruộng ngày xưa gắn với nam giới.",
+      "textVi": "田 ở trên 力: tưởng tượng một người đàn ông dùng sức chăm ruộng; đây là câu chuyện để nhớ hình chữ.",
+      "reason": "Separate LLM self-review: remove misleading homographs, unsupported history or component semantics"
+    },
+    {
+      "character": "北",
+      "kind": "component-story",
+      "previousTextVi": "Hai hình người quay lưng vào nhau (phải là 匕): tránh gió lạnh phương bắc thổi tới.",
+      "textVi": "Phần bên phải có 匕; hãy nhìn hai phía như hai người quay lưng tựa nhau tránh gió bắc.",
+      "reason": "Separate LLM self-review: remove misleading homographs, unsupported history or component semantics"
+    },
+    {
+      "character": "無",
+      "kind": "component-story",
+      "previousTextVi": "Phía trên là giàn củi rậm, bên dưới là bốn đốm lửa 灬 cháy rụi sạch chẳng còn gì.",
+      "textVi": "Bốn chấm 灬 nằm dưới phần nét dày phía trên: tưởng tượng lửa cháy hết một giàn đồ, cuối cùng chẳng còn gì.",
+      "reason": "Separate LLM self-review: remove misleading homographs, unsupported history or component semantics"
+    },
+    {
+      "character": "毎",
+      "kind": "component-story",
+      "previousTextVi": "Nét mũ 𠂉 đặt trên chữ mẹ 毋: mỗi ngày mẹ đều chăm lo đều đặn không sót hôm nào.",
+      "textVi": "Nhóm 𠂉 đặt trên nhóm 毋 trong nét nguồn: tưởng tượng một chiếc mũ được đội đều đặn mỗi ngày; 毋 không phải chữ mẹ 母.",
+      "reason": "Separate LLM self-review: remove misleading homographs, unsupported history or component semantics"
+    },
+    {
+      "character": "母",
+      "kind": "component-story",
+      "previousTextVi": "Khung mềm mại 毋 với hai chấm ấm áp bên trong như bầu sữa mẹ nuôi con.",
+      "textVi": "Khung chữ ôm hai chấm ở trong: hãy tưởng tượng vòng tay người mẹ che chở đứa con.",
+      "reason": "Separate LLM self-review: remove misleading homographs, unsupported history or component semantics"
+    },
+    {
+      "character": "貼",
+      "kind": "hanviet-vocab",
+      "previousTextVi": "Hán Việt là Thiếp — nhớ \"thiếp mời\", \"dán thiếp\" (giấy dán).",
+      "textVi": "Thiếp là âm của 貼 trong nghĩa dán; hãy nhớ nhãn dán trên hàng hóa. Thiếp mời dùng chữ 帖 khác, không lấy làm nghĩa của 貼.",
+      "reason": "Separate LLM self-review: remove misleading homographs, unsupported history or component semantics"
+    },
+    {
+      "character": "物",
+      "kind": "component-story",
+      "previousTextVi": "Con trâu 牛 bên trái kết hợp 勿 bên phải: ngày xưa gia súc và đồ dùng đều gọi chung là vật.",
+      "textVi": "牛 ở trái, 勿 ở phải: tưởng tượng một con bò đứng cạnh nhiều món đồ, mỗi thứ là một vật riêng.",
+      "reason": "Separate LLM self-review: remove misleading homographs, unsupported history or component semantics"
+    },
+    {
+      "character": "園",
+      "kind": "component-story",
+      "previousTextVi": "Khung tường rào 囗 bao bọc khu đất trồng trọt 袁 rộng rãi bên trong: khu vườn, công viên.",
+      "textVi": "囗 bao quanh 袁: hãy tưởng tượng khung ngoài là hàng rào vườn, phần nét trong là những lối đi; không gán nghĩa vườn cho 袁.",
+      "reason": "Separate LLM self-review: remove misleading homographs, unsupported history or component semantics"
+    },
+    {
+      "character": "出",
+      "kind": "component-story",
+      "previousTextVi": "Hai dáng chữ núi 山 chồng lên nhau vươn cao thoát hẳn ra ngoài.",
+      "textVi": "Hình chữ có hai tầng nét vươn lên: tưởng tượng mầm cây nhô khỏi lớp đất để đi ra ngoài.",
+      "reason": "Separate LLM self-review: remove misleading homographs, unsupported history or component semantics"
+    },
+    {
+      "character": "右",
+      "kind": "component-story",
+      "previousTextVi": "Bàn tay 丆 đưa đồ ăn lên miệng 口: phần lớn mọi người dùng tay phải để cầm đũa ăn.",
+      "textVi": "Phần nét phía trên đặt gần 口: tưởng tượng tay phải đưa thìa lên miệng; đây là liên tưởng hình ảnh.",
+      "reason": "Separate LLM self-review: remove misleading homographs, unsupported history or component semantics"
+    }
+  ]
+}

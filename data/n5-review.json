@@ -1,0 +1,2292 @@
+{
+  "version": 1,
+  "reviewType": "agent-self-review",
+  "independentReview": false,
+  "records": {
+    "日": {
+      "commonVi": [
+        "Ngày",
+        "Mặt trời"
+      ],
+      "extendedVi": [
+        "Nhật Bản",
+        "Đơn vị đếm ngày"
+      ],
+      "rareVi": [],
+      "rationaleVi": "Ưu tiên nghĩa dùng khi học nhập môn; tách nghĩa phụ khỏi mặt thẻ.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "日"
+      ],
+      "previousTranslation": {
+        "character": "日",
+        "hanViet": "Nhật",
+        "shortMeaningVi": "Ngày, mặt trời",
+        "meaningVi": "Ngày; mặt trời; Nhật Bản; đơn vị đếm ngày."
+      },
+      "hanVietNotes": []
+    },
+    "一": {
+      "commonVi": [
+        "Một"
+      ],
+      "extendedVi": [
+        "Tên bộ Nhất (bộ số 1)"
+      ],
+      "rareVi": [],
+      "rationaleVi": "Ưu tiên nghĩa dùng khi học nhập môn; tách nghĩa phụ khỏi mặt thẻ.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "一"
+      ],
+      "previousTranslation": {
+        "character": "一",
+        "hanViet": "Nhất",
+        "shortMeaningVi": "Một",
+        "meaningVi": "Một; bộ Nhất (bộ số 1)."
+      },
+      "hanVietNotes": []
+    },
+    "国": {
+      "commonVi": [
+        "Đất nước",
+        "quốc gia"
+      ],
+      "extendedVi": [],
+      "rareVi": [],
+      "rationaleVi": "Nghĩa trực tiếp phù hợp thẻ học; giữ cách diễn đạt ngắn gọn.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "国"
+      ],
+      "previousTranslation": {
+        "character": "国",
+        "hanViet": "Quốc",
+        "shortMeaningVi": "Đất nước",
+        "meaningVi": "Đất nước; quốc gia."
+      },
+      "hanVietNotes": [
+        {
+          "reading": "Cuốc",
+          "status": "source-listed-unranked",
+          "noteVi": "Âm khác do nguồn liệt kê; chưa xác minh mức phổ biến."
+        }
+      ]
+    },
+    "人": {
+      "commonVi": [
+        "Người",
+        "con người"
+      ],
+      "extendedVi": [],
+      "rareVi": [],
+      "rationaleVi": "Nghĩa trực tiếp phù hợp thẻ học; giữ cách diễn đạt ngắn gọn.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "人"
+      ],
+      "previousTranslation": {
+        "character": "人",
+        "hanViet": "Nhân",
+        "shortMeaningVi": "Người",
+        "meaningVi": "Người; con người."
+      },
+      "hanVietNotes": []
+    },
+    "年": {
+      "commonVi": [
+        "Năm"
+      ],
+      "extendedVi": [
+        "Đơn vị đếm năm"
+      ],
+      "rareVi": [],
+      "rationaleVi": "Ưu tiên nghĩa dùng khi học nhập môn; tách nghĩa phụ khỏi mặt thẻ.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "年"
+      ],
+      "previousTranslation": {
+        "character": "年",
+        "hanViet": "Niên",
+        "shortMeaningVi": "Năm",
+        "meaningVi": "Năm; đơn vị đếm năm."
+      },
+      "hanVietNotes": []
+    },
+    "大": {
+      "commonVi": [
+        "To",
+        "lớn"
+      ],
+      "extendedVi": [],
+      "rareVi": [],
+      "rationaleVi": "Nghĩa trực tiếp phù hợp thẻ học; giữ cách diễn đạt ngắn gọn.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "大"
+      ],
+      "previousTranslation": {
+        "character": "大",
+        "hanViet": "Đại",
+        "shortMeaningVi": "To, lớn",
+        "meaningVi": "To; lớn."
+      },
+      "hanVietNotes": [
+        {
+          "reading": "Thái",
+          "status": "source-listed-unranked",
+          "noteVi": "Âm khác do nguồn liệt kê; chưa xác minh mức phổ biến."
+        }
+      ]
+    },
+    "十": {
+      "commonVi": [
+        "Mười"
+      ],
+      "extendedVi": [],
+      "rareVi": [],
+      "rationaleVi": "Nghĩa trực tiếp phù hợp thẻ học; giữ cách diễn đạt ngắn gọn.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "十"
+      ],
+      "previousTranslation": {
+        "character": "十",
+        "hanViet": "Thập",
+        "shortMeaningVi": "Mười",
+        "meaningVi": "Mười."
+      },
+      "hanVietNotes": []
+    },
+    "二": {
+      "commonVi": [
+        "Hai"
+      ],
+      "extendedVi": [
+        "Tên bộ Nhị (bộ số 7)"
+      ],
+      "rareVi": [],
+      "rationaleVi": "Ưu tiên nghĩa dùng khi học nhập môn; tách nghĩa phụ khỏi mặt thẻ.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "二"
+      ],
+      "previousTranslation": {
+        "character": "二",
+        "hanViet": "Nhị",
+        "shortMeaningVi": "Hai",
+        "meaningVi": "Hai; bộ Nhị (bộ số 7)."
+      },
+      "hanVietNotes": []
+    },
+    "本": {
+      "commonVi": [
+        "Sách",
+        "Gốc"
+      ],
+      "extendedVi": [
+        "Chính",
+        "Thật",
+        "Đơn vị đếm vật dài"
+      ],
+      "rareVi": [
+        "Hiện tại (trong từ ghép)"
+      ],
+      "rationaleVi": "Không dịch present thành một nghĩa độc lập ưu tiên; phân biệt sách, gốc và lượng từ theo ngữ cảnh.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "本"
+      ],
+      "previousTranslation": {
+        "character": "本",
+        "hanViet": "Bản",
+        "shortMeaningVi": "Sách, gốc",
+        "meaningVi": "Sách; hiện tại; chính; nguồn gốc; thật; thực; đơn vị đếm vật dài hình trụ."
+      },
+      "hanVietNotes": [
+        {
+          "reading": "Bổn",
+          "status": "source-listed-unranked",
+          "noteVi": "Âm khác do nguồn liệt kê; chưa xác minh mức phổ biến."
+        }
+      ]
+    },
+    "中": {
+      "commonVi": [
+        "Trong",
+        "Ở giữa",
+        "Trung tâm"
+      ],
+      "extendedVi": [
+        "Trung bình"
+      ],
+      "rareVi": [],
+      "rationaleVi": "Ưu tiên nghĩa dùng khi học nhập môn; tách nghĩa phụ khỏi mặt thẻ.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "中"
+      ],
+      "previousTranslation": {
+        "character": "中",
+        "hanViet": "Trung",
+        "shortMeaningVi": "Trong, ở giữa",
+        "meaningVi": "Trong; bên trong; ở giữa; trung bình; trung tâm."
+      },
+      "hanVietNotes": [
+        {
+          "reading": "Trúng",
+          "status": "source-listed-unranked",
+          "noteVi": "Âm khác do nguồn liệt kê; chưa xác minh mức phổ biến."
+        }
+      ]
+    },
+    "長": {
+      "commonVi": [
+        "Dài",
+        "Người đứng đầu"
+      ],
+      "extendedVi": [
+        "Cấp trên",
+        "Người có thâm niên"
+      ],
+      "rareVi": [],
+      "rationaleVi": "Ưu tiên nghĩa dùng khi học nhập môn; tách nghĩa phụ khỏi mặt thẻ.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "長"
+      ],
+      "previousTranslation": {
+        "character": "長",
+        "hanViet": "Trường",
+        "shortMeaningVi": "Dài, người đứng đầu",
+        "meaningVi": "Dài; người đứng đầu; cấp trên; người có thâm niên."
+      },
+      "hanVietNotes": [
+        {
+          "reading": "Trưởng",
+          "status": "source-listed-unranked",
+          "noteVi": "Âm khác do nguồn liệt kê; chưa xác minh mức phổ biến."
+        },
+        {
+          "reading": "Trướng",
+          "status": "source-listed-unranked",
+          "noteVi": "Âm khác do nguồn liệt kê; chưa xác minh mức phổ biến."
+        }
+      ]
+    },
+    "出": {
+      "commonVi": [
+        "Ra",
+        "Đi ra",
+        "Đưa ra"
+      ],
+      "extendedVi": [
+        "Rời đi",
+        "Xuất hiện",
+        "Nhô ra"
+      ],
+      "rareVi": [],
+      "rationaleVi": "Ưu tiên nghĩa dùng khi học nhập môn; tách nghĩa phụ khỏi mặt thẻ.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "出"
+      ],
+      "previousTranslation": {
+        "character": "出",
+        "hanViet": "Xuất",
+        "shortMeaningVi": "Ra, đưa ra",
+        "meaningVi": "Ra; rời đi; đi ra; xuất hiện; đưa ra; nhô ra."
+      },
+      "hanVietNotes": [
+        {
+          "reading": "Xúy",
+          "status": "source-listed-unranked",
+          "noteVi": "Âm khác do nguồn liệt kê; chưa xác minh mức phổ biến."
+        }
+      ]
+    },
+    "三": {
+      "commonVi": [
+        "Ba"
+      ],
+      "extendedVi": [],
+      "rareVi": [],
+      "rationaleVi": "Nghĩa trực tiếp phù hợp thẻ học; giữ cách diễn đạt ngắn gọn.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "三"
+      ],
+      "previousTranslation": {
+        "character": "三",
+        "hanViet": "Tam",
+        "shortMeaningVi": "Ba",
+        "meaningVi": "Ba."
+      },
+      "hanVietNotes": [
+        {
+          "reading": "Tám",
+          "status": "needs-review",
+          "noteVi": "Âm khác do nguồn liệt kê; chưa xác minh mức phổ biến."
+        }
+      ]
+    },
+    "時": {
+      "commonVi": [
+        "Thời gian",
+        "giờ"
+      ],
+      "extendedVi": [],
+      "rareVi": [],
+      "rationaleVi": "Nghĩa trực tiếp phù hợp thẻ học; giữ cách diễn đạt ngắn gọn.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "時"
+      ],
+      "previousTranslation": {
+        "character": "時",
+        "hanViet": "Thời",
+        "shortMeaningVi": "Thời gian, giờ",
+        "meaningVi": "Thời gian; giờ."
+      },
+      "hanVietNotes": [
+        {
+          "reading": "Thì",
+          "status": "source-listed-unranked",
+          "noteVi": "Âm khác do nguồn liệt kê; chưa xác minh mức phổ biến."
+        }
+      ]
+    },
+    "行": {
+      "commonVi": [
+        "Đi",
+        "Thực hiện"
+      ],
+      "extendedVi": [
+        "Hành trình",
+        "Hành động",
+        "Hàng, dãy"
+      ],
+      "rareVi": [
+        "Ngân hàng (trong từ ghép)"
+      ],
+      "rationaleVi": "Ngân hàng không phải nghĩa dùng độc lập phổ biến của 行; giữ trong mở rộng theo từ ghép.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "行"
+      ],
+      "previousTranslation": {
+        "character": "行",
+        "hanViet": "Hành",
+        "shortMeaningVi": "Đi, thực hiện",
+        "meaningVi": "Đi; hành trình; thực hiện; tiến hành; hành động; hàng; dãy; ngân hàng."
+      },
+      "hanVietNotes": [
+        {
+          "reading": "Hạnh",
+          "status": "source-listed-unranked",
+          "noteVi": "Âm khác do nguồn liệt kê; chưa xác minh mức phổ biến."
+        },
+        {
+          "reading": "Hàng",
+          "status": "source-listed-unranked",
+          "noteVi": "Âm khác do nguồn liệt kê; chưa xác minh mức phổ biến."
+        },
+        {
+          "reading": "Hạng",
+          "status": "source-listed-unranked",
+          "noteVi": "Âm khác do nguồn liệt kê; chưa xác minh mức phổ biến."
+        }
+      ]
+    },
+    "見": {
+      "commonVi": [
+        "Nhìn",
+        "Thấy"
+      ],
+      "extendedVi": [
+        "Ý kiến",
+        "Cách nhìn"
+      ],
+      "rareVi": [
+        "Hy vọng, cơ hội (tùy từ ghép)"
+      ],
+      "rationaleVi": "Không đưa hopes/chances lên cùng hàng nghĩa nhìn thấy cho người mới.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "見"
+      ],
+      "previousTranslation": {
+        "character": "見",
+        "hanViet": "Kiến",
+        "shortMeaningVi": "Nhìn, thấy",
+        "meaningVi": "Thấy; nhìn; hy vọng; cơ hội; ý tưởng; ý kiến; có thể nhìn thấy."
+      },
+      "hanVietNotes": [
+        {
+          "reading": "Hiện",
+          "status": "source-listed-unranked",
+          "noteVi": "Âm khác do nguồn liệt kê; chưa xác minh mức phổ biến."
+        }
+      ]
+    },
+    "月": {
+      "commonVi": [
+        "Tháng",
+        "mặt trăng"
+      ],
+      "extendedVi": [],
+      "rareVi": [],
+      "rationaleVi": "Nghĩa trực tiếp phù hợp thẻ học; giữ cách diễn đạt ngắn gọn.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "月"
+      ],
+      "previousTranslation": {
+        "character": "月",
+        "hanViet": "Nguyệt",
+        "shortMeaningVi": "Tháng, mặt trăng",
+        "meaningVi": "Tháng; mặt trăng."
+      },
+      "hanVietNotes": []
+    },
+    "分": {
+      "commonVi": [
+        "Phần",
+        "Phút",
+        "Chia",
+        "Hiểu"
+      ],
+      "extendedVi": [
+        "Phần chia",
+        "Mức độ",
+        "Bổn phận",
+        "Tỷ lệ"
+      ],
+      "rareVi": [
+        "Số phận",
+        "Một phần trăm",
+        "Đơn vị đo cổ (một phần trăm thước shaku)"
+      ],
+      "rationaleVi": "Ưu tiên phần, phút, chia và hiểu; đơn vị cổ chỉ là tham khảo, không làm nghĩa chính.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt",
+        "kanjipedia-reference"
+      ],
+      "sourceLocators": [
+        "分",
+        "https://www.kanjipedia.jp/kanji/0006175200"
+      ],
+      "previousTranslation": {
+        "character": "分",
+        "hanViet": "Phân",
+        "shortMeaningVi": "Phần, phút, hiểu",
+        "meaningVi": "Phần; phút; đoạn; phần chia; mức độ; số phận; bổn phận; hiểu; biết; tỷ lệ; một phần trăm; khả năng; một phần trăm thước shaku."
+      },
+      "hanVietNotes": [
+        {
+          "reading": "Phận",
+          "status": "source-listed-unranked",
+          "noteVi": "Âm khác do nguồn liệt kê; chưa xác minh mức phổ biến."
+        }
+      ]
+    },
+    "後": {
+      "commonVi": [
+        "Phía sau",
+        "sau",
+        "về sau"
+      ],
+      "extendedVi": [],
+      "rareVi": [],
+      "rationaleVi": "Nghĩa trực tiếp phù hợp thẻ học; giữ cách diễn đạt ngắn gọn.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "後"
+      ],
+      "previousTranslation": {
+        "character": "後",
+        "hanViet": "Hậu",
+        "shortMeaningVi": "Sau, phía sau",
+        "meaningVi": "Phía sau; sau; về sau."
+      },
+      "hanVietNotes": [
+        {
+          "reading": "Hấu",
+          "status": "source-listed-unranked",
+          "noteVi": "Âm khác do nguồn liệt kê; chưa xác minh mức phổ biến."
+        }
+      ]
+    },
+    "前": {
+      "commonVi": [
+        "Phía trước",
+        "trước"
+      ],
+      "extendedVi": [],
+      "rareVi": [],
+      "rationaleVi": "Nghĩa trực tiếp phù hợp thẻ học; giữ cách diễn đạt ngắn gọn.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "前"
+      ],
+      "previousTranslation": {
+        "character": "前",
+        "hanViet": "Tiền",
+        "shortMeaningVi": "Trước, phía trước",
+        "meaningVi": "Phía trước; trước."
+      },
+      "hanVietNotes": []
+    },
+    "生": {
+      "commonVi": [
+        "Sống",
+        "Sinh ra",
+        "Sự sống"
+      ],
+      "extendedVi": [
+        "Nguyên, chưa qua chế biến (tùy từ ghép)"
+      ],
+      "rareVi": [],
+      "rationaleVi": "Ưu tiên nghĩa dùng khi học nhập môn; tách nghĩa phụ khỏi mặt thẻ.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "生"
+      ],
+      "previousTranslation": {
+        "character": "生",
+        "hanViet": "Sinh",
+        "shortMeaningVi": "Sống, sinh ra",
+        "meaningVi": "Sự sống; nguyên, chưa qua chế biến; sinh ra."
+      },
+      "hanVietNotes": [
+        {
+          "reading": "Sanh",
+          "status": "source-listed-unranked",
+          "noteVi": "Âm khác do nguồn liệt kê; chưa xác minh mức phổ biến."
+        }
+      ]
+    },
+    "五": {
+      "commonVi": [
+        "Năm (số 5)"
+      ],
+      "extendedVi": [],
+      "rareVi": [],
+      "rationaleVi": "Nghĩa trực tiếp phù hợp thẻ học; giữ cách diễn đạt ngắn gọn.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "五"
+      ],
+      "previousTranslation": {
+        "character": "五",
+        "hanViet": "Ngũ",
+        "shortMeaningVi": "Năm (số)",
+        "meaningVi": "Năm (số 5)."
+      },
+      "hanVietNotes": []
+    },
+    "間": {
+      "commonVi": [
+        "Khoảng thời gian",
+        "khoảng không gian"
+      ],
+      "extendedVi": [],
+      "rareVi": [],
+      "rationaleVi": "Nghĩa trực tiếp phù hợp thẻ học; giữ cách diễn đạt ngắn gọn.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "間"
+      ],
+      "previousTranslation": {
+        "character": "間",
+        "hanViet": "Gian",
+        "shortMeaningVi": "Khoảng, ở giữa",
+        "meaningVi": "Khoảng thời gian; khoảng không gian."
+      },
+      "hanVietNotes": []
+    },
+    "上": {
+      "commonVi": [
+        "Phía trên",
+        "lên"
+      ],
+      "extendedVi": [],
+      "rareVi": [],
+      "rationaleVi": "Nghĩa trực tiếp phù hợp thẻ học; giữ cách diễn đạt ngắn gọn.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "上"
+      ],
+      "previousTranslation": {
+        "character": "上",
+        "hanViet": "Thượng",
+        "shortMeaningVi": "Trên, lên",
+        "meaningVi": "Phía trên; lên."
+      },
+      "hanVietNotes": [
+        {
+          "reading": "Thướng",
+          "status": "source-listed-unranked",
+          "noteVi": "Âm khác do nguồn liệt kê; chưa xác minh mức phổ biến."
+        }
+      ]
+    },
+    "東": {
+      "commonVi": [
+        "Phía đông"
+      ],
+      "extendedVi": [],
+      "rareVi": [],
+      "rationaleVi": "Nghĩa trực tiếp phù hợp thẻ học; giữ cách diễn đạt ngắn gọn.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "東"
+      ],
+      "previousTranslation": {
+        "character": "東",
+        "hanViet": "Đông",
+        "shortMeaningVi": "Phía đông",
+        "meaningVi": "Phía đông."
+      },
+      "hanVietNotes": []
+    },
+    "四": {
+      "commonVi": [
+        "Bốn"
+      ],
+      "extendedVi": [],
+      "rareVi": [],
+      "rationaleVi": "Nghĩa trực tiếp phù hợp thẻ học; giữ cách diễn đạt ngắn gọn.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "四"
+      ],
+      "previousTranslation": {
+        "character": "四",
+        "hanViet": "Tứ",
+        "shortMeaningVi": "Bốn",
+        "meaningVi": "Bốn."
+      },
+      "hanVietNotes": []
+    },
+    "今": {
+      "commonVi": [
+        "Bây giờ",
+        "hiện tại"
+      ],
+      "extendedVi": [],
+      "rareVi": [],
+      "rationaleVi": "Nghĩa trực tiếp phù hợp thẻ học; giữ cách diễn đạt ngắn gọn.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "今"
+      ],
+      "previousTranslation": {
+        "character": "今",
+        "hanViet": "Kim",
+        "shortMeaningVi": "Bây giờ",
+        "meaningVi": "Bây giờ; hiện tại."
+      },
+      "hanVietNotes": []
+    },
+    "金": {
+      "commonVi": [
+        "Vàng"
+      ],
+      "extendedVi": [],
+      "rareVi": [],
+      "rationaleVi": "Nghĩa trực tiếp phù hợp thẻ học; giữ cách diễn đạt ngắn gọn.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "金"
+      ],
+      "previousTranslation": {
+        "character": "金",
+        "hanViet": "Kim",
+        "shortMeaningVi": "Vàng",
+        "meaningVi": "Vàng."
+      },
+      "hanVietNotes": []
+    },
+    "九": {
+      "commonVi": [
+        "Chín"
+      ],
+      "extendedVi": [],
+      "rareVi": [],
+      "rationaleVi": "Nghĩa trực tiếp phù hợp thẻ học; giữ cách diễn đạt ngắn gọn.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "九"
+      ],
+      "previousTranslation": {
+        "character": "九",
+        "hanViet": "Cửu",
+        "shortMeaningVi": "Chín",
+        "meaningVi": "Chín."
+      },
+      "hanVietNotes": [
+        {
+          "reading": "Cưu",
+          "status": "source-listed-unranked",
+          "noteVi": "Âm khác do nguồn liệt kê; chưa xác minh mức phổ biến."
+        }
+      ]
+    },
+    "入": {
+      "commonVi": [
+        "Đi vào",
+        "đưa vào"
+      ],
+      "extendedVi": [],
+      "rareVi": [],
+      "rationaleVi": "Nghĩa trực tiếp phù hợp thẻ học; giữ cách diễn đạt ngắn gọn.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "入"
+      ],
+      "previousTranslation": {
+        "character": "入",
+        "hanViet": "Nhập",
+        "shortMeaningVi": "Vào, đưa vào",
+        "meaningVi": "Đi vào; đưa vào."
+      },
+      "hanVietNotes": []
+    },
+    "学": {
+      "commonVi": [
+        "Học",
+        "việc học",
+        "khoa học"
+      ],
+      "extendedVi": [],
+      "rareVi": [],
+      "rationaleVi": "Nghĩa trực tiếp phù hợp thẻ học; giữ cách diễn đạt ngắn gọn.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "学"
+      ],
+      "previousTranslation": {
+        "character": "学",
+        "hanViet": "Học",
+        "shortMeaningVi": "Học, khoa học",
+        "meaningVi": "Học; việc học; khoa học."
+      },
+      "hanVietNotes": []
+    },
+    "高": {
+      "commonVi": [
+        "Cao",
+        "cao lớn",
+        "đắt"
+      ],
+      "extendedVi": [],
+      "rareVi": [],
+      "rationaleVi": "Nghĩa trực tiếp phù hợp thẻ học; giữ cách diễn đạt ngắn gọn.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "高"
+      ],
+      "previousTranslation": {
+        "character": "高",
+        "hanViet": "Cao",
+        "shortMeaningVi": "Cao, đắt",
+        "meaningVi": "Cao; cao lớn; đắt."
+      },
+      "hanVietNotes": []
+    },
+    "円": {
+      "commonVi": [
+        "Hình tròn",
+        "đồng yên",
+        "tròn"
+      ],
+      "extendedVi": [],
+      "rareVi": [],
+      "rationaleVi": "Nghĩa trực tiếp phù hợp thẻ học; giữ cách diễn đạt ngắn gọn.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "円"
+      ],
+      "previousTranslation": {
+        "character": "円",
+        "hanViet": "Viên",
+        "shortMeaningVi": "Tròn, đồng yên",
+        "meaningVi": "Hình tròn; đồng yên; tròn."
+      },
+      "hanVietNotes": []
+    },
+    "子": {
+      "commonVi": [
+        "Con",
+        "Trẻ em"
+      ],
+      "extendedVi": [
+        "Chi Tý",
+        "Giờ Tý (23 giờ–1 giờ)"
+      ],
+      "rareVi": [],
+      "rationaleVi": "Ưu tiên nghĩa dùng khi học nhập môn; tách nghĩa phụ khỏi mặt thẻ.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "子"
+      ],
+      "previousTranslation": {
+        "character": "子",
+        "hanViet": "Tử",
+        "shortMeaningVi": "Con, trẻ em",
+        "meaningVi": "Con; trẻ em; chi Tý; giờ Tý (23 giờ–1 giờ); chi đầu tiên trong mười hai địa chi."
+      },
+      "hanVietNotes": [
+        {
+          "reading": "Tý",
+          "status": "source-listed-unranked",
+          "noteVi": "Âm khác do nguồn liệt kê; chưa xác minh mức phổ biến."
+        }
+      ]
+    },
+    "外": {
+      "commonVi": [
+        "Bên ngoài"
+      ],
+      "extendedVi": [],
+      "rareVi": [],
+      "rationaleVi": "Nghĩa trực tiếp phù hợp thẻ học; giữ cách diễn đạt ngắn gọn.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "外"
+      ],
+      "previousTranslation": {
+        "character": "外",
+        "hanViet": "Ngoại",
+        "shortMeaningVi": "Bên ngoài",
+        "meaningVi": "Bên ngoài."
+      },
+      "hanVietNotes": []
+    },
+    "八": {
+      "commonVi": [
+        "Tám"
+      ],
+      "extendedVi": [
+        "Tên bộ Bát (bộ số 12)"
+      ],
+      "rareVi": [],
+      "rationaleVi": "Ưu tiên nghĩa dùng khi học nhập môn; tách nghĩa phụ khỏi mặt thẻ.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "八"
+      ],
+      "previousTranslation": {
+        "character": "八",
+        "hanViet": "Bát",
+        "shortMeaningVi": "Tám",
+        "meaningVi": "Tám; bộ Bát (bộ số 12)."
+      },
+      "hanVietNotes": []
+    },
+    "六": {
+      "commonVi": [
+        "Sáu"
+      ],
+      "extendedVi": [],
+      "rareVi": [],
+      "rationaleVi": "Nghĩa trực tiếp phù hợp thẻ học; giữ cách diễn đạt ngắn gọn.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "六"
+      ],
+      "previousTranslation": {
+        "character": "六",
+        "hanViet": "Lục",
+        "shortMeaningVi": "Sáu",
+        "meaningVi": "Sáu."
+      },
+      "hanVietNotes": []
+    },
+    "下": {
+      "commonVi": [
+        "Dưới",
+        "Xuống"
+      ],
+      "extendedVi": [
+        "Hạ xuống",
+        "Thấp",
+        "Kém hơn"
+      ],
+      "rareVi": [
+        "Cho (trong cách dùng như 下さる)"
+      ],
+      "rationaleVi": "Ưu tiên nghĩa dùng khi học nhập môn; tách nghĩa phụ khỏi mặt thẻ.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "下"
+      ],
+      "previousTranslation": {
+        "character": "下",
+        "hanViet": "Hạ",
+        "shortMeaningVi": "Dưới, xuống",
+        "meaningVi": "Dưới; xuống; đi xuống; cho; thấp; kém hơn."
+      },
+      "hanVietNotes": [
+        {
+          "reading": "Há",
+          "status": "source-listed-unranked",
+          "noteVi": "Âm khác do nguồn liệt kê; chưa xác minh mức phổ biến."
+        }
+      ]
+    },
+    "来": {
+      "commonVi": [
+        "Đến",
+        "Sắp tới"
+      ],
+      "extendedVi": [
+        "Đến hạn",
+        "Tiếp theo"
+      ],
+      "rareVi": [
+        "Gây ra, trở thành (tùy từ ghép)"
+      ],
+      "rationaleVi": "Ưu tiên nghĩa dùng khi học nhập môn; tách nghĩa phụ khỏi mặt thẻ.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "来"
+      ],
+      "previousTranslation": {
+        "character": "来",
+        "hanViet": "Lai",
+        "shortMeaningVi": "Đến, sắp tới",
+        "meaningVi": "Đến; đến hạn; tiếp theo; gây ra; trở thành."
+      },
+      "hanVietNotes": [
+        {
+          "reading": "Lãi",
+          "status": "source-listed-unranked",
+          "noteVi": "Âm khác do nguồn liệt kê; chưa xác minh mức phổ biến."
+        },
+        {
+          "reading": "Lay",
+          "status": "needs-review",
+          "noteVi": "Âm khác do nguồn liệt kê; chưa xác minh mức phổ biến."
+        },
+        {
+          "reading": "Lơi",
+          "status": "needs-review",
+          "noteVi": "Âm khác do nguồn liệt kê; chưa xác minh mức phổ biến."
+        },
+        {
+          "reading": "Ray",
+          "status": "needs-review",
+          "noteVi": "Âm khác do nguồn liệt kê; chưa xác minh mức phổ biến."
+        },
+        {
+          "reading": "Rơi",
+          "status": "needs-review",
+          "noteVi": "Âm khác do nguồn liệt kê; chưa xác minh mức phổ biến."
+        }
+      ]
+    },
+    "気": {
+      "commonVi": [
+        "Tinh thần",
+        "Tâm trạng",
+        "Không khí"
+      ],
+      "extendedVi": [
+        "Tâm trí",
+        "Bầu không khí"
+      ],
+      "rareVi": [],
+      "rationaleVi": "Ưu tiên nghĩa dùng khi học nhập môn; tách nghĩa phụ khỏi mặt thẻ.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "気"
+      ],
+      "previousTranslation": {
+        "character": "気",
+        "hanViet": "Khí",
+        "shortMeaningVi": "Tinh thần, khí",
+        "meaningVi": "Tinh thần; tâm trí; không khí; bầu không khí; tâm trạng."
+      },
+      "hanVietNotes": []
+    },
+    "小": {
+      "commonVi": [
+        "Nhỏ",
+        "bé"
+      ],
+      "extendedVi": [],
+      "rareVi": [],
+      "rationaleVi": "Nghĩa trực tiếp phù hợp thẻ học; giữ cách diễn đạt ngắn gọn.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "小"
+      ],
+      "previousTranslation": {
+        "character": "小",
+        "hanViet": "Tiểu",
+        "shortMeaningVi": "Nhỏ, bé",
+        "meaningVi": "Nhỏ; bé."
+      },
+      "hanVietNotes": []
+    },
+    "七": {
+      "commonVi": [
+        "Bảy"
+      ],
+      "extendedVi": [],
+      "rareVi": [],
+      "rationaleVi": "Nghĩa trực tiếp phù hợp thẻ học; giữ cách diễn đạt ngắn gọn.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "七"
+      ],
+      "previousTranslation": {
+        "character": "七",
+        "hanViet": "Thất",
+        "shortMeaningVi": "Bảy",
+        "meaningVi": "Bảy."
+      },
+      "hanVietNotes": []
+    },
+    "山": {
+      "commonVi": [
+        "Núi"
+      ],
+      "extendedVi": [],
+      "rareVi": [],
+      "rationaleVi": "Nghĩa trực tiếp phù hợp thẻ học; giữ cách diễn đạt ngắn gọn.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "山"
+      ],
+      "previousTranslation": {
+        "character": "山",
+        "hanViet": "Sơn",
+        "shortMeaningVi": "Núi",
+        "meaningVi": "Núi."
+      },
+      "hanVietNotes": [
+        {
+          "reading": "San",
+          "status": "source-listed-unranked",
+          "noteVi": "Âm khác do nguồn liệt kê; chưa xác minh mức phổ biến."
+        }
+      ]
+    },
+    "話": {
+      "commonVi": [
+        "Câu chuyện",
+        "nói chuyện"
+      ],
+      "extendedVi": [],
+      "rareVi": [],
+      "rationaleVi": "Nghĩa trực tiếp phù hợp thẻ học; giữ cách diễn đạt ngắn gọn.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "話"
+      ],
+      "previousTranslation": {
+        "character": "話",
+        "hanViet": "Thoại",
+        "shortMeaningVi": "Nói, câu chuyện",
+        "meaningVi": "Câu chuyện; nói chuyện."
+      },
+      "hanVietNotes": []
+    },
+    "女": {
+      "commonVi": [
+        "Phụ nữ",
+        "nữ giới"
+      ],
+      "extendedVi": [],
+      "rareVi": [],
+      "rationaleVi": "Nghĩa trực tiếp phù hợp thẻ học; giữ cách diễn đạt ngắn gọn.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "女"
+      ],
+      "previousTranslation": {
+        "character": "女",
+        "hanViet": "Nữ",
+        "shortMeaningVi": "Phụ nữ, nữ giới",
+        "meaningVi": "Phụ nữ; nữ giới."
+      },
+      "hanVietNotes": [
+        {
+          "reading": "Nứ",
+          "status": "source-listed-unranked",
+          "noteVi": "Âm khác do nguồn liệt kê; chưa xác minh mức phổ biến."
+        },
+        {
+          "reading": "Nhữ",
+          "status": "source-listed-unranked",
+          "noteVi": "Âm khác do nguồn liệt kê; chưa xác minh mức phổ biến."
+        }
+      ]
+    },
+    "北": {
+      "commonVi": [
+        "Phía bắc"
+      ],
+      "extendedVi": [],
+      "rareVi": [],
+      "rationaleVi": "Nghĩa trực tiếp phù hợp thẻ học; giữ cách diễn đạt ngắn gọn.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "北"
+      ],
+      "previousTranslation": {
+        "character": "北",
+        "hanViet": "Bắc",
+        "shortMeaningVi": "Phía bắc",
+        "meaningVi": "Phía bắc."
+      },
+      "hanVietNotes": []
+    },
+    "午": {
+      "commonVi": [
+        "Buổi trưa"
+      ],
+      "extendedVi": [
+        "Chi Ngọ",
+        "Giờ Ngọ (11 giờ–13 giờ)"
+      ],
+      "rareVi": [],
+      "rationaleVi": "Ưu tiên nghĩa dùng khi học nhập môn; tách nghĩa phụ khỏi mặt thẻ.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "午"
+      ],
+      "previousTranslation": {
+        "character": "午",
+        "hanViet": "Ngọ",
+        "shortMeaningVi": "Buổi trưa, chi Ngọ",
+        "meaningVi": "Buổi trưa; chi Ngọ; giờ Ngọ (11 giờ–13 giờ); chi thứ bảy trong mười hai địa chi."
+      },
+      "hanVietNotes": []
+    },
+    "百": {
+      "commonVi": [
+        "Một trăm"
+      ],
+      "extendedVi": [],
+      "rareVi": [],
+      "rationaleVi": "Nghĩa trực tiếp phù hợp thẻ học; giữ cách diễn đạt ngắn gọn.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "百"
+      ],
+      "previousTranslation": {
+        "character": "百",
+        "hanViet": "Bách",
+        "shortMeaningVi": "Một trăm",
+        "meaningVi": "Một trăm."
+      },
+      "hanVietNotes": [
+        {
+          "reading": "Bá",
+          "status": "source-listed-unranked",
+          "noteVi": "Âm khác do nguồn liệt kê; chưa xác minh mức phổ biến."
+        },
+        {
+          "reading": "Mạch",
+          "status": "source-listed-unranked",
+          "noteVi": "Âm khác do nguồn liệt kê; chưa xác minh mức phổ biến."
+        }
+      ]
+    },
+    "書": {
+      "commonVi": [
+        "Viết"
+      ],
+      "extendedVi": [],
+      "rareVi": [],
+      "rationaleVi": "Nghĩa trực tiếp phù hợp thẻ học; giữ cách diễn đạt ngắn gọn.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "書"
+      ],
+      "previousTranslation": {
+        "character": "書",
+        "hanViet": "Thư",
+        "shortMeaningVi": "Viết",
+        "meaningVi": "Viết."
+      },
+      "hanVietNotes": []
+    },
+    "先": {
+      "commonVi": [
+        "Trước",
+        "Đi trước"
+      ],
+      "extendedVi": [
+        "Phía trước",
+        "Trước đó",
+        "Sự ưu tiên"
+      ],
+      "rareVi": [
+        "Tương lai (tùy ngữ cảnh)"
+      ],
+      "rationaleVi": "Ưu tiên nghĩa dùng khi học nhập môn; tách nghĩa phụ khỏi mặt thẻ.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "先"
+      ],
+      "previousTranslation": {
+        "character": "先",
+        "hanViet": "Tiên",
+        "shortMeaningVi": "Trước, đi trước",
+        "meaningVi": "Trước; phía trước; trước đó; tương lai; sự ưu tiên."
+      },
+      "hanVietNotes": [
+        {
+          "reading": "Tiến",
+          "status": "source-listed-unranked",
+          "noteVi": "Âm khác do nguồn liệt kê; chưa xác minh mức phổ biến."
+        }
+      ]
+    },
+    "名": {
+      "commonVi": [
+        "Tên",
+        "Danh tiếng"
+      ],
+      "extendedVi": [
+        "Nổi tiếng",
+        "Xuất chúng"
+      ],
+      "rareVi": [],
+      "rationaleVi": "Ưu tiên nghĩa dùng khi học nhập môn; tách nghĩa phụ khỏi mặt thẻ.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "名"
+      ],
+      "previousTranslation": {
+        "character": "名",
+        "hanViet": "Danh",
+        "shortMeaningVi": "Tên, danh tiếng",
+        "meaningVi": "Tên; nổi tiếng; xuất chúng; danh tiếng."
+      },
+      "hanVietNotes": []
+    },
+    "川": {
+      "commonVi": [
+        "Sông",
+        "Dòng nước"
+      ],
+      "extendedVi": [
+        "Tên bộ Xuyên (bộ số 47)"
+      ],
+      "rareVi": [],
+      "rationaleVi": "Ưu tiên nghĩa dùng khi học nhập môn; tách nghĩa phụ khỏi mặt thẻ.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "川"
+      ],
+      "previousTranslation": {
+        "character": "川",
+        "hanViet": "Xuyên",
+        "shortMeaningVi": "Sông, dòng nước",
+        "meaningVi": "Dòng nước; sông; bộ Xuyên (bộ số 47)."
+      },
+      "hanVietNotes": []
+    },
+    "千": {
+      "commonVi": [
+        "Một nghìn"
+      ],
+      "extendedVi": [],
+      "rareVi": [],
+      "rationaleVi": "Nghĩa trực tiếp phù hợp thẻ học; giữ cách diễn đạt ngắn gọn.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "千"
+      ],
+      "previousTranslation": {
+        "character": "千",
+        "hanViet": "Thiên",
+        "shortMeaningVi": "Một nghìn",
+        "meaningVi": "Một nghìn."
+      },
+      "hanVietNotes": []
+    },
+    "水": {
+      "commonVi": [
+        "Nước"
+      ],
+      "extendedVi": [],
+      "rareVi": [],
+      "rationaleVi": "Nghĩa trực tiếp phù hợp thẻ học; giữ cách diễn đạt ngắn gọn.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "水"
+      ],
+      "previousTranslation": {
+        "character": "水",
+        "hanViet": "Thủy",
+        "shortMeaningVi": "Nước",
+        "meaningVi": "Nước."
+      },
+      "hanVietNotes": []
+    },
+    "半": {
+      "commonVi": [
+        "Một nửa",
+        "Nửa"
+      ],
+      "extendedVi": [
+        "Giữa",
+        "Một phần"
+      ],
+      "rareVi": [
+        "Số lẻ (trong ngữ cảnh đối với số chẵn)"
+      ],
+      "rationaleVi": "Ưu tiên nghĩa dùng khi học nhập môn; tách nghĩa phụ khỏi mặt thẻ.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "半"
+      ],
+      "previousTranslation": {
+        "character": "半",
+        "hanViet": "Bán",
+        "shortMeaningVi": "Nửa, một phần",
+        "meaningVi": "Nửa; giữa; số lẻ; bán phần; một phần."
+      },
+      "hanVietNotes": []
+    },
+    "男": {
+      "commonVi": [
+        "Đàn ông",
+        "nam giới"
+      ],
+      "extendedVi": [],
+      "rareVi": [],
+      "rationaleVi": "Nghĩa trực tiếp phù hợp thẻ học; giữ cách diễn đạt ngắn gọn.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "男"
+      ],
+      "previousTranslation": {
+        "character": "男",
+        "hanViet": "Nam",
+        "shortMeaningVi": "Đàn ông, nam giới",
+        "meaningVi": "Đàn ông; nam giới."
+      },
+      "hanVietNotes": []
+    },
+    "西": {
+      "commonVi": [
+        "Phía tây"
+      ],
+      "extendedVi": [],
+      "rareVi": [
+        "Tây Ban Nha (cách viết tắt)"
+      ],
+      "rationaleVi": "Ưu tiên nghĩa dùng khi học nhập môn; tách nghĩa phụ khỏi mặt thẻ.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "西"
+      ],
+      "previousTranslation": {
+        "character": "西",
+        "hanViet": "Tây",
+        "shortMeaningVi": "Phía tây",
+        "meaningVi": "Phía tây; Tây Ban Nha (trong cách viết tắt)."
+      },
+      "hanVietNotes": [
+        {
+          "reading": "Tê",
+          "status": "source-listed-unranked",
+          "noteVi": "Âm khác do nguồn liệt kê; chưa xác minh mức phổ biến."
+        }
+      ]
+    },
+    "電": {
+      "commonVi": [
+        "Điện"
+      ],
+      "extendedVi": [],
+      "rareVi": [],
+      "rationaleVi": "Nghĩa trực tiếp phù hợp thẻ học; giữ cách diễn đạt ngắn gọn.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "電"
+      ],
+      "previousTranslation": {
+        "character": "電",
+        "hanViet": "Điện",
+        "shortMeaningVi": "Điện",
+        "meaningVi": "Điện."
+      },
+      "hanVietNotes": []
+    },
+    "無": {
+      "commonVi": [
+        "Không có",
+        "không",
+        "sự không tồn tại"
+      ],
+      "extendedVi": [],
+      "rareVi": [],
+      "rationaleVi": "Nghĩa trực tiếp phù hợp thẻ học; giữ cách diễn đạt ngắn gọn.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "無"
+      ],
+      "previousTranslation": {
+        "character": "無",
+        "hanViet": "Vô",
+        "shortMeaningVi": "Không có",
+        "meaningVi": "Không có; không; sự không tồn tại."
+      },
+      "hanVietNotes": [
+        {
+          "reading": "Mô",
+          "status": "source-listed-unranked",
+          "noteVi": "Âm khác do nguồn liệt kê; chưa xác minh mức phổ biến."
+        }
+      ]
+    },
+    "校": {
+      "commonVi": [
+        "Trường học"
+      ],
+      "extendedVi": [
+        "Hiệu đính",
+        "Bản in thử"
+      ],
+      "rareVi": [
+        "Thi cử",
+        "In ấn"
+      ],
+      "rationaleVi": "Trường học là nghĩa cần nhận diện trước; không ưu tiên exam chỉ vì đứng đầu gloss Anh.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "校"
+      ],
+      "previousTranslation": {
+        "character": "校",
+        "hanViet": "Hiệu",
+        "shortMeaningVi": "Trường học, hiệu đính",
+        "meaningVi": "Kỳ thi; trường học; in ấn; bản in thử; hiệu đính."
+      },
+      "hanVietNotes": [
+        {
+          "reading": "Giáo",
+          "status": "source-listed-unranked",
+          "noteVi": "Âm khác do nguồn liệt kê; chưa xác minh mức phổ biến."
+        },
+        {
+          "reading": "Hào",
+          "status": "source-listed-unranked",
+          "noteVi": "Âm khác do nguồn liệt kê; chưa xác minh mức phổ biến."
+        }
+      ]
+    },
+    "語": {
+      "commonVi": [
+        "Từ",
+        "lời nói",
+        "ngôn ngữ"
+      ],
+      "extendedVi": [],
+      "rareVi": [],
+      "rationaleVi": "Nghĩa trực tiếp phù hợp thẻ học; giữ cách diễn đạt ngắn gọn.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "語"
+      ],
+      "previousTranslation": {
+        "character": "語",
+        "hanViet": "Ngữ",
+        "shortMeaningVi": "Từ, ngôn ngữ",
+        "meaningVi": "Từ; lời nói; ngôn ngữ."
+      },
+      "hanVietNotes": [
+        {
+          "reading": "Ngứ",
+          "status": "source-listed-unranked",
+          "noteVi": "Âm khác do nguồn liệt kê; chưa xác minh mức phổ biến."
+        }
+      ]
+    },
+    "土": {
+      "commonVi": [
+        "Đất",
+        "Mặt đất"
+      ],
+      "extendedVi": [],
+      "rareVi": [
+        "Thổ Nhĩ Kỳ (cách viết tắt)"
+      ],
+      "rationaleVi": "Ưu tiên nghĩa dùng khi học nhập môn; tách nghĩa phụ khỏi mặt thẻ.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "土"
+      ],
+      "previousTranslation": {
+        "character": "土",
+        "hanViet": "Thổ",
+        "shortMeaningVi": "Đất",
+        "meaningVi": "Đất; mặt đất; Thổ Nhĩ Kỳ (trong cách viết tắt)."
+      },
+      "hanVietNotes": [
+        {
+          "reading": "Độ",
+          "status": "source-listed-unranked",
+          "noteVi": "Âm khác do nguồn liệt kê; chưa xác minh mức phổ biến."
+        },
+        {
+          "reading": "Đỗ",
+          "status": "source-listed-unranked",
+          "noteVi": "Âm khác do nguồn liệt kê; chưa xác minh mức phổ biến."
+        }
+      ]
+    },
+    "木": {
+      "commonVi": [
+        "Cây",
+        "gỗ"
+      ],
+      "extendedVi": [],
+      "rareVi": [],
+      "rationaleVi": "Nghĩa trực tiếp phù hợp thẻ học; giữ cách diễn đạt ngắn gọn.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "木"
+      ],
+      "previousTranslation": {
+        "character": "木",
+        "hanViet": "Mộc",
+        "shortMeaningVi": "Cây, gỗ",
+        "meaningVi": "Cây; gỗ."
+      },
+      "hanVietNotes": []
+    },
+    "聞": {
+      "commonVi": [
+        "Nghe",
+        "hỏi",
+        "lắng nghe"
+      ],
+      "extendedVi": [],
+      "rareVi": [],
+      "rationaleVi": "Nghĩa trực tiếp phù hợp thẻ học; giữ cách diễn đạt ngắn gọn.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "聞"
+      ],
+      "previousTranslation": {
+        "character": "聞",
+        "hanViet": "Văn",
+        "shortMeaningVi": "Nghe, hỏi",
+        "meaningVi": "Nghe; hỏi; lắng nghe."
+      },
+      "hanVietNotes": [
+        {
+          "reading": "Vấn",
+          "status": "source-listed-unranked",
+          "noteVi": "Âm khác do nguồn liệt kê; chưa xác minh mức phổ biến."
+        },
+        {
+          "reading": "Vặn",
+          "status": "needs-review",
+          "noteVi": "Âm khác do nguồn liệt kê; chưa xác minh mức phổ biến."
+        }
+      ]
+    },
+    "食": {
+      "commonVi": [
+        "Ăn",
+        "thức ăn"
+      ],
+      "extendedVi": [],
+      "rareVi": [],
+      "rationaleVi": "Nghĩa trực tiếp phù hợp thẻ học; giữ cách diễn đạt ngắn gọn.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "食"
+      ],
+      "previousTranslation": {
+        "character": "食",
+        "hanViet": "Thực",
+        "shortMeaningVi": "Ăn, thức ăn",
+        "meaningVi": "Ăn; thức ăn."
+      },
+      "hanVietNotes": [
+        {
+          "reading": "Tự",
+          "status": "source-listed-unranked",
+          "noteVi": "Âm khác do nguồn liệt kê; chưa xác minh mức phổ biến."
+        }
+      ]
+    },
+    "車": {
+      "commonVi": [
+        "Xe",
+        "ô tô"
+      ],
+      "extendedVi": [],
+      "rareVi": [],
+      "rationaleVi": "Nghĩa trực tiếp phù hợp thẻ học; giữ cách diễn đạt ngắn gọn.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "車"
+      ],
+      "previousTranslation": {
+        "character": "車",
+        "hanViet": "Xa",
+        "shortMeaningVi": "Xe",
+        "meaningVi": "Xe; ô tô."
+      },
+      "hanVietNotes": []
+    },
+    "何": {
+      "commonVi": [
+        "Cái gì",
+        "gì"
+      ],
+      "extendedVi": [],
+      "rareVi": [],
+      "rationaleVi": "Nghĩa trực tiếp phù hợp thẻ học; giữ cách diễn đạt ngắn gọn.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "何"
+      ],
+      "previousTranslation": {
+        "character": "何",
+        "hanViet": "Hà",
+        "shortMeaningVi": "Cái gì",
+        "meaningVi": "Cái gì; gì."
+      },
+      "hanVietNotes": []
+    },
+    "南": {
+      "commonVi": [
+        "Phía nam"
+      ],
+      "extendedVi": [],
+      "rareVi": [],
+      "rationaleVi": "Nghĩa trực tiếp phù hợp thẻ học; giữ cách diễn đạt ngắn gọn.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "南"
+      ],
+      "previousTranslation": {
+        "character": "南",
+        "hanViet": "Nam",
+        "shortMeaningVi": "Phía nam",
+        "meaningVi": "Phía nam."
+      },
+      "hanVietNotes": []
+    },
+    "万": {
+      "commonVi": [
+        "Mười nghìn (10.000)"
+      ],
+      "extendedVi": [],
+      "rareVi": [],
+      "rationaleVi": "Nghĩa trực tiếp phù hợp thẻ học; giữ cách diễn đạt ngắn gọn.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "万"
+      ],
+      "previousTranslation": {
+        "character": "万",
+        "hanViet": "Vạn",
+        "shortMeaningVi": "Mười nghìn",
+        "meaningVi": "Mười nghìn (10.000)."
+      },
+      "hanVietNotes": [
+        {
+          "reading": "Mặc",
+          "status": "source-listed-unranked",
+          "noteVi": "Âm khác do nguồn liệt kê; chưa xác minh mức phổ biến."
+        }
+      ]
+    },
+    "毎": {
+      "commonVi": [
+        "Mỗi",
+        "mọi"
+      ],
+      "extendedVi": [],
+      "rareVi": [],
+      "rationaleVi": "Nghĩa trực tiếp phù hợp thẻ học; giữ cách diễn đạt ngắn gọn.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "毎"
+      ],
+      "previousTranslation": {
+        "character": "毎",
+        "hanViet": "Mỗi",
+        "shortMeaningVi": "Mỗi, mọi",
+        "meaningVi": "Mỗi; mọi."
+      },
+      "hanVietNotes": []
+    },
+    "白": {
+      "commonVi": [
+        "Trắng"
+      ],
+      "extendedVi": [],
+      "rareVi": [],
+      "rationaleVi": "Nghĩa trực tiếp phù hợp thẻ học; giữ cách diễn đạt ngắn gọn.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "白"
+      ],
+      "previousTranslation": {
+        "character": "白",
+        "hanViet": "Bạch",
+        "shortMeaningVi": "Trắng",
+        "meaningVi": "Trắng."
+      },
+      "hanVietNotes": []
+    },
+    "天": {
+      "commonVi": [
+        "Trời",
+        "Bầu trời"
+      ],
+      "extendedVi": [
+        "Thuộc hoàng gia (trong từ ghép)"
+      ],
+      "rareVi": [],
+      "rationaleVi": "Ưu tiên nghĩa dùng khi học nhập môn; tách nghĩa phụ khỏi mặt thẻ.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "天"
+      ],
+      "previousTranslation": {
+        "character": "天",
+        "hanViet": "Thiên",
+        "shortMeaningVi": "Trời",
+        "meaningVi": "Trời; bầu trời; thuộc hoàng gia."
+      },
+      "hanVietNotes": []
+    },
+    "母": {
+      "commonVi": [
+        "Mẹ"
+      ],
+      "extendedVi": [],
+      "rareVi": [],
+      "rationaleVi": "Nghĩa trực tiếp phù hợp thẻ học; giữ cách diễn đạt ngắn gọn.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "母"
+      ],
+      "previousTranslation": {
+        "character": "母",
+        "hanViet": "Mẫu",
+        "shortMeaningVi": "Mẹ",
+        "meaningVi": "Mẹ."
+      },
+      "hanVietNotes": []
+    },
+    "火": {
+      "commonVi": [
+        "Lửa"
+      ],
+      "extendedVi": [],
+      "rareVi": [],
+      "rationaleVi": "Nghĩa trực tiếp phù hợp thẻ học; giữ cách diễn đạt ngắn gọn.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "火"
+      ],
+      "previousTranslation": {
+        "character": "火",
+        "hanViet": "Hỏa",
+        "shortMeaningVi": "Lửa",
+        "meaningVi": "Lửa."
+      },
+      "hanVietNotes": []
+    },
+    "右": {
+      "commonVi": [
+        "Bên phải"
+      ],
+      "extendedVi": [],
+      "rareVi": [],
+      "rationaleVi": "Nghĩa trực tiếp phù hợp thẻ học; giữ cách diễn đạt ngắn gọn.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "右"
+      ],
+      "previousTranslation": {
+        "character": "右",
+        "hanViet": "Hữu",
+        "shortMeaningVi": "Bên phải",
+        "meaningVi": "Bên phải."
+      },
+      "hanVietNotes": []
+    },
+    "読": {
+      "commonVi": [
+        "Đọc"
+      ],
+      "extendedVi": [],
+      "rareVi": [],
+      "rationaleVi": "Nghĩa trực tiếp phù hợp thẻ học; giữ cách diễn đạt ngắn gọn.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "読"
+      ],
+      "previousTranslation": {
+        "character": "読",
+        "hanViet": "Độc",
+        "shortMeaningVi": "Đọc",
+        "meaningVi": "Đọc."
+      },
+      "hanVietNotes": [
+        {
+          "reading": "Đậu",
+          "status": "source-listed-unranked",
+          "noteVi": "Âm khác do nguồn liệt kê; chưa xác minh mức phổ biến."
+        }
+      ]
+    },
+    "友": {
+      "commonVi": [
+        "Bạn",
+        "bạn bè"
+      ],
+      "extendedVi": [],
+      "rareVi": [],
+      "rationaleVi": "Nghĩa trực tiếp phù hợp thẻ học; giữ cách diễn đạt ngắn gọn.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "友"
+      ],
+      "previousTranslation": {
+        "character": "友",
+        "hanViet": "Hữu",
+        "shortMeaningVi": "Bạn bè",
+        "meaningVi": "Bạn; bạn bè."
+      },
+      "hanVietNotes": []
+    },
+    "左": {
+      "commonVi": [
+        "Bên trái"
+      ],
+      "extendedVi": [],
+      "rareVi": [],
+      "rationaleVi": "Nghĩa trực tiếp phù hợp thẻ học; giữ cách diễn đạt ngắn gọn.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "左"
+      ],
+      "previousTranslation": {
+        "character": "左",
+        "hanViet": "Tả",
+        "shortMeaningVi": "Bên trái",
+        "meaningVi": "Bên trái."
+      },
+      "hanVietNotes": [
+        {
+          "reading": "Tá",
+          "status": "source-listed-unranked",
+          "noteVi": "Âm khác do nguồn liệt kê; chưa xác minh mức phổ biến."
+        }
+      ]
+    },
+    "休": {
+      "commonVi": [
+        "Nghỉ",
+        "Ngày nghỉ"
+      ],
+      "extendedVi": [
+        "Nghỉ hưu",
+        "Ngủ"
+      ],
+      "rareVi": [],
+      "rationaleVi": "Ưu tiên nghĩa dùng khi học nhập môn; tách nghĩa phụ khỏi mặt thẻ.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "休"
+      ],
+      "previousTranslation": {
+        "character": "休",
+        "hanViet": "Hưu",
+        "shortMeaningVi": "Nghỉ, ngày nghỉ",
+        "meaningVi": "Nghỉ; ngày nghỉ; nghỉ hưu; ngủ."
+      },
+      "hanVietNotes": []
+    },
+    "父": {
+      "commonVi": [
+        "Cha",
+        "bố"
+      ],
+      "extendedVi": [],
+      "rareVi": [],
+      "rationaleVi": "Nghĩa trực tiếp phù hợp thẻ học; giữ cách diễn đạt ngắn gọn.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "父"
+      ],
+      "previousTranslation": {
+        "character": "父",
+        "hanViet": "Phụ",
+        "shortMeaningVi": "Cha",
+        "meaningVi": "Cha; bố."
+      },
+      "hanVietNotes": [
+        {
+          "reading": "Phủ",
+          "status": "source-listed-unranked",
+          "noteVi": "Âm khác do nguồn liệt kê; chưa xác minh mức phổ biến."
+        }
+      ]
+    },
+    "雨": {
+      "commonVi": [
+        "Mưa"
+      ],
+      "extendedVi": [],
+      "rareVi": [],
+      "rationaleVi": "Nghĩa trực tiếp phù hợp thẻ học; giữ cách diễn đạt ngắn gọn.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "雨"
+      ],
+      "previousTranslation": {
+        "character": "雨",
+        "hanViet": "Vũ",
+        "shortMeaningVi": "Mưa",
+        "meaningVi": "Mưa."
+      },
+      "hanVietNotes": [
+        {
+          "reading": "Vú",
+          "status": "needs-review",
+          "noteVi": "Âm khác do nguồn liệt kê; chưa xác minh mức phổ biến."
+        }
+      ]
+    },
+    "丈": {
+      "commonVi": [
+        "Chiều cao",
+        "Độ dài"
+      ],
+      "extendedVi": [
+        "Vóc dáng",
+        "Tất cả",
+        "Chỉ"
+      ],
+      "rareVi": [
+        "Mười thước shaku",
+        "Lối xưng gọi ông, bà trong từ cổ"
+      ],
+      "rationaleVi": "Chữ thuộc danh sách nguồn N5 nhưng nghĩa đơn vị cổ và xưng gọi không nên dồn vào nghĩa nhập môn.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "丈"
+      ],
+      "previousTranslation": {
+        "character": "丈",
+        "hanViet": "Trượng",
+        "shortMeaningVi": "Chiều cao, độ dài",
+        "meaningVi": "Độ dài; mười thước shaku; đo; ông; bà; chiều cao; vóc dáng; tất cả những gì có; chỉ; chỉ thế thôi."
+      },
+      "hanVietNotes": []
+    },
+    "誰": {
+      "commonVi": [
+        "Ai",
+        "người nào đó"
+      ],
+      "extendedVi": [],
+      "rareVi": [],
+      "rationaleVi": "Nghĩa trực tiếp phù hợp thẻ học; giữ cách diễn đạt ngắn gọn.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "誰"
+      ],
+      "previousTranslation": {
+        "character": "誰",
+        "hanViet": "Thùy",
+        "shortMeaningVi": "Ai",
+        "meaningVi": "Ai; người nào đó."
+      },
+      "hanVietNotes": []
+    },
+    "貼": {
+      "commonVi": [
+        "Dán",
+        "dán lên",
+        "áp lên"
+      ],
+      "extendedVi": [],
+      "rareVi": [],
+      "rationaleVi": "Nghĩa trực tiếp phù hợp thẻ học; giữ cách diễn đạt ngắn gọn.",
+      "sourceIds": [
+        "kanjidic2",
+        "openjlpt"
+      ],
+      "sourceLocators": [
+        "貼"
+      ],
+      "previousTranslation": {
+        "character": "貼",
+        "hanViet": "Thiếp",
+        "shortMeaningVi": "Dán",
+        "meaningVi": "Dán; dán lên; áp lên."
+      },
+      "hanVietNotes": []
+    }
+  }
+}

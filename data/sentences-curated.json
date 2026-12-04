@@ -1,0 +1,4059 @@
+{
+  "version": 1,
+  "records": [
+    {
+      "id": "sentence:phase7:001",
+      "text": "私は学生です。",
+      "meaningVi": "Tôi là sinh viên.",
+      "words": [
+        {
+          "spelling": "私",
+          "reading": "わたし",
+          "sense": 1
+        },
+        {
+          "spelling": "学生",
+          "reading": "がくせい",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:002",
+      "text": "学校で日本語を勉強します。",
+      "meaningVi": "Tôi học tiếng Nhật ở trường.",
+      "words": [
+        {
+          "spelling": "学校",
+          "reading": "がっこう",
+          "sense": 1
+        },
+        {
+          "spelling": "日本語",
+          "reading": "にほんご",
+          "sense": 1
+        },
+        {
+          "spelling": "勉強",
+          "reading": "べんきょう",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:003",
+      "text": "先生は教室にいます。",
+      "meaningVi": "Thầy cô đang ở phòng học.",
+      "words": [
+        {
+          "spelling": "先生",
+          "reading": "せんせい",
+          "sense": 1
+        },
+        {
+          "spelling": "教室",
+          "reading": "きょうしつ",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:004",
+      "text": "毎日、本を読みます。",
+      "meaningVi": "Tôi đọc sách mỗi ngày.",
+      "words": [
+        {
+          "spelling": "毎日",
+          "reading": "まいにち",
+          "sense": 1
+        },
+        {
+          "spelling": "本",
+          "reading": "ほん",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:005",
+      "text": "母は銀行で働いています。",
+      "meaningVi": "Mẹ đang làm việc ở ngân hàng.",
+      "words": [
+        {
+          "spelling": "母",
+          "reading": "はは",
+          "sense": 1
+        },
+        {
+          "spelling": "銀行",
+          "reading": "ぎんこう",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:006",
+      "text": "父は会社に行きます。",
+      "meaningVi": "Bố đi đến công ty.",
+      "words": [
+        {
+          "spelling": "父",
+          "reading": "ちち",
+          "sense": 1
+        },
+        {
+          "spelling": "会社",
+          "reading": "かいしゃ",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:007",
+      "text": "兄は大学で研究しています。",
+      "meaningVi": "Anh trai nghiên cứu ở đại học.",
+      "words": [
+        {
+          "spelling": "兄",
+          "reading": "あに",
+          "sense": 1
+        },
+        {
+          "spelling": "大学",
+          "reading": "だいがく",
+          "sense": 1
+        },
+        {
+          "spelling": "研究",
+          "reading": "けんきゅう",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:008",
+      "text": "姉は英語を教えています。",
+      "meaningVi": "Chị gái dạy tiếng Anh.",
+      "words": [
+        {
+          "spelling": "姉",
+          "reading": "あね",
+          "sense": 1
+        },
+        {
+          "spelling": "英語",
+          "reading": "えいご",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:009",
+      "text": "弟は高校の学生です。",
+      "meaningVi": "Em trai là học sinh trung học phổ thông.",
+      "words": [
+        {
+          "spelling": "弟",
+          "reading": "おとうと",
+          "sense": 1
+        },
+        {
+          "spelling": "高校",
+          "reading": "こうこう",
+          "sense": 1
+        },
+        {
+          "spelling": "学生",
+          "reading": "がくせい",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:010",
+      "text": "妹は音楽が好きです。",
+      "meaningVi": "Em gái thích âm nhạc.",
+      "words": [
+        {
+          "spelling": "妹",
+          "reading": "いもうと",
+          "sense": 1
+        },
+        {
+          "spelling": "音楽",
+          "reading": "おんがく",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:011",
+      "text": "家族で旅行に行きます。",
+      "meaningVi": "Cả gia đình cùng đi du lịch.",
+      "words": [
+        {
+          "spelling": "家族",
+          "reading": "かぞく",
+          "sense": 1
+        },
+        {
+          "spelling": "旅行",
+          "reading": "りょこう",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:012",
+      "text": "友達に手紙を書きます。",
+      "meaningVi": "Tôi viết thư cho bạn.",
+      "words": [
+        {
+          "spelling": "友達",
+          "reading": "ともだち",
+          "sense": 1
+        },
+        {
+          "spelling": "手紙",
+          "reading": "てがみ",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:013",
+      "text": "切手を貼ります。",
+      "meaningVi": "Tôi dán tem thư.",
+      "words": [
+        {
+          "spelling": "切手",
+          "reading": "きって",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:014",
+      "text": "駅で電車を待ちます。",
+      "meaningVi": "Tôi chờ tàu điện ở ga.",
+      "words": [
+        {
+          "spelling": "駅",
+          "reading": "えき",
+          "sense": 1
+        },
+        {
+          "spelling": "電車",
+          "reading": "でんしゃ",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:015",
+      "text": "この自動車は新しいです。",
+      "meaningVi": "Chiếc ô tô này còn mới.",
+      "words": [
+        {
+          "spelling": "自動車",
+          "reading": "じどうしゃ",
+          "sense": 1
+        },
+        {
+          "spelling": "新しい",
+          "reading": "あたらしい",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:016",
+      "text": "毎朝、自転車で学校に行きます。",
+      "meaningVi": "Mỗi sáng tôi đi xe đạp đến trường.",
+      "words": [
+        {
+          "spelling": "自転車",
+          "reading": "じてんしゃ",
+          "sense": 1
+        },
+        {
+          "spelling": "学校",
+          "reading": "がっこう",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:017",
+      "text": "今日は雨です。",
+      "meaningVi": "Hôm nay trời mưa.",
+      "words": [
+        {
+          "spelling": "今日",
+          "reading": "きょう",
+          "sense": 1
+        },
+        {
+          "spelling": "雨",
+          "reading": "あめ",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:018",
+      "text": "明日は日曜日です。",
+      "meaningVi": "Ngày mai là chủ nhật.",
+      "words": [
+        {
+          "spelling": "明日",
+          "reading": "あした",
+          "sense": 1
+        },
+        {
+          "spelling": "日曜日",
+          "reading": "にちようび",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:019",
+      "text": "月曜日に試験があります。",
+      "meaningVi": "Thứ Hai có một kỳ thi.",
+      "words": [
+        {
+          "spelling": "月曜日",
+          "reading": "げつようび",
+          "sense": 1
+        },
+        {
+          "spelling": "試験",
+          "reading": "しけん",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:020",
+      "text": "火曜日は仕事が休みです。",
+      "meaningVi": "Thứ Ba tôi được nghỉ làm.",
+      "words": [
+        {
+          "spelling": "火曜日",
+          "reading": "かようび",
+          "sense": 1
+        },
+        {
+          "spelling": "仕事",
+          "reading": "しごと",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:021",
+      "text": "水曜日に友人と会います。",
+      "meaningVi": "Thứ Tư tôi gặp một người bạn.",
+      "words": [
+        {
+          "spelling": "水曜日",
+          "reading": "すいようび",
+          "sense": 1
+        },
+        {
+          "spelling": "友人",
+          "reading": "ゆうじん",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:022",
+      "text": "木曜日の午後に電話します。",
+      "meaningVi": "Tôi sẽ gọi điện vào chiều thứ Năm.",
+      "words": [
+        {
+          "spelling": "木曜日",
+          "reading": "もくようび",
+          "sense": 1
+        },
+        {
+          "spelling": "午後",
+          "reading": "ごご",
+          "sense": 1
+        },
+        {
+          "spelling": "電話",
+          "reading": "でんわ",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:023",
+      "text": "金曜日の夜に映画を見ます。",
+      "meaningVi": "Tối thứ Sáu tôi xem phim.",
+      "words": [
+        {
+          "spelling": "金曜日",
+          "reading": "きんようび",
+          "sense": 1
+        },
+        {
+          "spelling": "夜",
+          "reading": "よる",
+          "sense": 1
+        },
+        {
+          "spelling": "映画",
+          "reading": "えいが",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:024",
+      "text": "土曜日に図書館で読書をします。",
+      "meaningVi": "Thứ Bảy tôi đọc sách ở thư viện.",
+      "words": [
+        {
+          "spelling": "土曜日",
+          "reading": "どようび",
+          "sense": 1
+        },
+        {
+          "spelling": "図書館",
+          "reading": "としょかん",
+          "sense": 1
+        },
+        {
+          "spelling": "読書",
+          "reading": "どくしょ",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:025",
+      "text": "今週の宿題は漢字です。",
+      "meaningVi": "Bài tập tuần này là chữ Kanji.",
+      "words": [
+        {
+          "spelling": "今週",
+          "reading": "こんしゅう",
+          "sense": 1
+        },
+        {
+          "spelling": "宿題",
+          "reading": "しゅくだい",
+          "sense": 1
+        },
+        {
+          "spelling": "漢字",
+          "reading": "かんじ",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:026",
+      "text": "来週、学校で試験があります。",
+      "meaningVi": "Tuần sau có kỳ thi ở trường.",
+      "words": [
+        {
+          "spelling": "来週",
+          "reading": "らいしゅう",
+          "sense": 1
+        },
+        {
+          "spelling": "学校",
+          "reading": "がっこう",
+          "sense": 1
+        },
+        {
+          "spelling": "試験",
+          "reading": "しけん",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:027",
+      "text": "先週、京都へ旅行しました。",
+      "meaningVi": "Tuần trước tôi đã đi du lịch Kyoto.",
+      "words": [
+        {
+          "spelling": "先週",
+          "reading": "せんしゅう",
+          "sense": 1
+        },
+        {
+          "spelling": "旅行",
+          "reading": "りょこう",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:028",
+      "text": "今月は忙しいです。",
+      "meaningVi": "Tháng này tôi bận.",
+      "words": [
+        {
+          "spelling": "今月",
+          "reading": "こんげつ",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:029",
+      "text": "来月、日本に帰ります。",
+      "meaningVi": "Tháng sau tôi trở về Nhật Bản.",
+      "words": [
+        {
+          "spelling": "来月",
+          "reading": "らいげつ",
+          "sense": 1
+        },
+        {
+          "spelling": "日本",
+          "reading": "にほん",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:030",
+      "text": "先月、新しい仕事を始めました。",
+      "meaningVi": "Tháng trước tôi bắt đầu một công việc mới.",
+      "words": [
+        {
+          "spelling": "先月",
+          "reading": "せんげつ",
+          "sense": 1
+        },
+        {
+          "spelling": "新しい",
+          "reading": "あたらしい",
+          "sense": 1
+        },
+        {
+          "spelling": "仕事",
+          "reading": "しごと",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:031",
+      "text": "今年は雨が多いです。",
+      "meaningVi": "Năm nay mưa nhiều.",
+      "words": [
+        {
+          "spelling": "今年",
+          "reading": "ことし",
+          "sense": 1
+        },
+        {
+          "spelling": "雨",
+          "reading": "あめ",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:032",
+      "text": "去年は日本語を勉強しました。",
+      "meaningVi": "Năm ngoái tôi đã học tiếng Nhật.",
+      "words": [
+        {
+          "spelling": "去年",
+          "reading": "きょねん",
+          "sense": 1
+        },
+        {
+          "spelling": "日本語",
+          "reading": "にほんご",
+          "sense": 1
+        },
+        {
+          "spelling": "勉強",
+          "reading": "べんきょう",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:033",
+      "text": "来年、大学に入ります。",
+      "meaningVi": "Năm sau tôi sẽ vào đại học.",
+      "words": [
+        {
+          "spelling": "来年",
+          "reading": "らいねん",
+          "sense": 1
+        },
+        {
+          "spelling": "大学",
+          "reading": "だいがく",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:034",
+      "text": "午前は学校、午後は仕事です。",
+      "meaningVi": "Buổi sáng tôi đi học, buổi chiều đi làm.",
+      "words": [
+        {
+          "spelling": "午前",
+          "reading": "ごぜん",
+          "sense": 1
+        },
+        {
+          "spelling": "学校",
+          "reading": "がっこう",
+          "sense": 1
+        },
+        {
+          "spelling": "午後",
+          "reading": "ごご",
+          "sense": 1
+        },
+        {
+          "spelling": "仕事",
+          "reading": "しごと",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:035",
+      "text": "朝はご飯と魚を食べます。",
+      "meaningVi": "Buổi sáng tôi ăn cơm với cá.",
+      "words": [
+        {
+          "spelling": "朝",
+          "reading": "あさ",
+          "sense": 1
+        },
+        {
+          "spelling": "ご飯",
+          "reading": "ごはん",
+          "sense": 1
+        },
+        {
+          "spelling": "魚",
+          "reading": "さかな",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:036",
+      "text": "昼は店で料理を食べます。",
+      "meaningVi": "Buổi trưa tôi ăn ở quán.",
+      "words": [
+        {
+          "spelling": "昼",
+          "reading": "ひる",
+          "sense": 1
+        },
+        {
+          "spelling": "店",
+          "reading": "みせ",
+          "sense": 1
+        },
+        {
+          "spelling": "料理",
+          "reading": "りょうり",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:037",
+      "text": "夜はお茶を飲みます。",
+      "meaningVi": "Buổi tối tôi uống trà.",
+      "words": [
+        {
+          "spelling": "夜",
+          "reading": "よる",
+          "sense": 1
+        },
+        {
+          "spelling": "お茶",
+          "reading": "おちゃ",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:038",
+      "text": "水を飲んで休みましょう。",
+      "meaningVi": "Hãy uống nước rồi nghỉ một chút.",
+      "words": [
+        {
+          "spelling": "水",
+          "reading": "みず",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:039",
+      "text": "この牛肉は安いです。",
+      "meaningVi": "Thịt bò này rẻ.",
+      "words": [
+        {
+          "spelling": "牛肉",
+          "reading": "ぎゅうにく",
+          "sense": 1
+        },
+        {
+          "spelling": "安い",
+          "reading": "やすい",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:040",
+      "text": "母は花が好きです。",
+      "meaningVi": "Mẹ thích hoa.",
+      "words": [
+        {
+          "spelling": "母",
+          "reading": "はは",
+          "sense": 1
+        },
+        {
+          "spelling": "花",
+          "reading": "はな",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:041",
+      "text": "春は暖かいです。",
+      "meaningVi": "Mùa xuân ấm áp.",
+      "words": [
+        {
+          "spelling": "春",
+          "reading": "はる",
+          "sense": 1
+        },
+        {
+          "spelling": "暖かい",
+          "reading": "あたたかい",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:042",
+      "text": "夏は海で泳ぎます。",
+      "meaningVi": "Mùa hè tôi bơi ở biển.",
+      "words": [
+        {
+          "spelling": "夏",
+          "reading": "なつ",
+          "sense": 1
+        },
+        {
+          "spelling": "海",
+          "reading": "うみ",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:043",
+      "text": "秋は山へ行きます。",
+      "meaningVi": "Mùa thu tôi đi lên núi.",
+      "words": [
+        {
+          "spelling": "秋",
+          "reading": "あき",
+          "sense": 1
+        },
+        {
+          "spelling": "山",
+          "reading": "やま",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:044",
+      "text": "冬は雪が降ります。",
+      "meaningVi": "Mùa đông tuyết rơi.",
+      "words": [
+        {
+          "spelling": "冬",
+          "reading": "ふゆ",
+          "sense": 1
+        },
+        {
+          "spelling": "雪",
+          "reading": "ゆき",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:045",
+      "text": "この川の水は冷たいです。",
+      "meaningVi": "Nước sông này lạnh.",
+      "words": [
+        {
+          "spelling": "川",
+          "reading": "かわ",
+          "sense": 1
+        },
+        {
+          "spelling": "水",
+          "reading": "みず",
+          "sense": 1
+        },
+        {
+          "spelling": "冷たい",
+          "reading": "つめたい",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:046",
+      "text": "空は青いです。",
+      "meaningVi": "Bầu trời xanh lam.",
+      "words": [
+        {
+          "spelling": "空",
+          "reading": "そら",
+          "sense": 1
+        },
+        {
+          "spelling": "青い",
+          "reading": "あおい",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:047",
+      "text": "赤い花と白い花があります。",
+      "meaningVi": "Có hoa đỏ và hoa trắng.",
+      "words": [
+        {
+          "spelling": "赤い",
+          "reading": "あかい",
+          "sense": 1
+        },
+        {
+          "spelling": "白い",
+          "reading": "しろい",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:048",
+      "text": "黒い犬が走っています。",
+      "meaningVi": "Con chó đen đang chạy.",
+      "words": [
+        {
+          "spelling": "黒い",
+          "reading": "くろい",
+          "sense": 1
+        },
+        {
+          "spelling": "犬",
+          "reading": "いぬ",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:049",
+      "text": "猫は小さいです。",
+      "meaningVi": "Con mèo nhỏ.",
+      "words": [
+        {
+          "spelling": "猫",
+          "reading": "ねこ",
+          "sense": 1
+        },
+        {
+          "spelling": "小さい",
+          "reading": "ちいさい",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:050",
+      "text": "大きい鳥が空を飛んでいます。",
+      "meaningVi": "Một con chim lớn đang bay trên trời.",
+      "words": [
+        {
+          "spelling": "大きい",
+          "reading": "おおきい",
+          "sense": 1
+        },
+        {
+          "spelling": "鳥",
+          "reading": "とり",
+          "sense": 1
+        },
+        {
+          "spelling": "空",
+          "reading": "そら",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:051",
+      "text": "足の指を洗う。",
+      "meaningVi": "Rửa các ngón chân.",
+      "words": [
+        {
+          "spelling": "足",
+          "reading": "あし",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:052",
+      "text": "この病院には医者が三人います。",
+      "meaningVi": "Bệnh viện này có ba bác sĩ.",
+      "words": [
+        {
+          "spelling": "病院",
+          "reading": "びょういん",
+          "sense": 1
+        },
+        {
+          "spelling": "医者",
+          "reading": "いしゃ",
+          "sense": 1
+        },
+        {
+          "spelling": "三人",
+          "reading": "さんにん",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:053",
+      "text": "仕事の後、体を休めます。",
+      "meaningVi": "Sau giờ làm tôi nghỉ ngơi cho cơ thể hồi sức.",
+      "words": [
+        {
+          "spelling": "仕事",
+          "reading": "しごと",
+          "sense": 1
+        },
+        {
+          "spelling": "体",
+          "reading": "からだ",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:054",
+      "text": "大人と子供が公園にいます。",
+      "meaningVi": "Người lớn và trẻ em đang ở công viên.",
+      "words": [
+        {
+          "spelling": "大人",
+          "reading": "おとな",
+          "sense": 1
+        },
+        {
+          "spelling": "子供",
+          "reading": "こども",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:055",
+      "text": "この町には古い家があります。",
+      "meaningVi": "Thị trấn này có những ngôi nhà cũ.",
+      "words": [
+        {
+          "spelling": "町",
+          "reading": "まち",
+          "sense": 1
+        },
+        {
+          "spelling": "古い",
+          "reading": "ふるい",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:056",
+      "text": "町の名前を地図で調べます。",
+      "meaningVi": "Tôi tra tên thị trấn trên bản đồ.",
+      "words": [
+        {
+          "spelling": "町",
+          "reading": "まち",
+          "sense": 1
+        },
+        {
+          "spelling": "名前",
+          "reading": "なまえ",
+          "sense": 1
+        },
+        {
+          "spelling": "地図",
+          "reading": "ちず",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:057",
+      "text": "図書館の住所を教えてください。",
+      "meaningVi": "Xin cho tôi biết địa chỉ thư viện.",
+      "words": [
+        {
+          "spelling": "図書館",
+          "reading": "としょかん",
+          "sense": 1
+        },
+        {
+          "spelling": "住所",
+          "reading": "じゅうしょ",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:058",
+      "text": "この道は長くて広いです。",
+      "meaningVi": "Con đường này dài và rộng.",
+      "words": [
+        {
+          "spelling": "道",
+          "reading": "みち",
+          "sense": 1
+        },
+        {
+          "spelling": "広い",
+          "reading": "ひろい",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:059",
+      "text": "荷物が重いので、車で運びます。",
+      "meaningVi": "Hành lý nặng nên tôi vận chuyển bằng ô tô.",
+      "words": [
+        {
+          "spelling": "重い",
+          "reading": "おもい",
+          "sense": 1
+        },
+        {
+          "spelling": "車",
+          "reading": "くるま",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:060",
+      "text": "店の前で写真を撮ります。",
+      "meaningVi": "Tôi chụp ảnh trước cửa hàng.",
+      "words": [
+        {
+          "spelling": "店",
+          "reading": "みせ",
+          "sense": 1
+        },
+        {
+          "spelling": "写真",
+          "reading": "しゃしん",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:061",
+      "text": "大学で日本の歴史を学びます。",
+      "meaningVi": "Tôi học lịch sử Nhật Bản ở đại học.",
+      "words": [
+        {
+          "spelling": "大学",
+          "reading": "だいがく",
+          "sense": 1
+        },
+        {
+          "spelling": "日本",
+          "reading": "にほん",
+          "sense": 1
+        },
+        {
+          "spelling": "歴史",
+          "reading": "れきし",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:062",
+      "text": "学校で科学を学びます。",
+      "meaningVi": "Tôi học khoa học ở trường.",
+      "words": [
+        {
+          "spelling": "学校",
+          "reading": "がっこう",
+          "sense": 1
+        },
+        {
+          "spelling": "科学",
+          "reading": "かがく",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:063",
+      "text": "この技術は生活に役立ちます。",
+      "meaningVi": "Công nghệ này có ích cho cuộc sống.",
+      "words": [
+        {
+          "spelling": "技術",
+          "reading": "ぎじゅつ",
+          "sense": 1
+        },
+        {
+          "spelling": "生活",
+          "reading": "せいかつ",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:064",
+      "text": "私たちは環境を守ります。",
+      "meaningVi": "Chúng tôi bảo vệ môi trường.",
+      "words": [
+        {
+          "spelling": "環境",
+          "reading": "かんきょう",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:065",
+      "text": "健康のために、毎日歩きます。",
+      "meaningVi": "Tôi đi bộ mỗi ngày vì sức khỏe.",
+      "words": [
+        {
+          "spelling": "健康",
+          "reading": "けんこう",
+          "sense": 1
+        },
+        {
+          "spelling": "毎日",
+          "reading": "まいにち",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:066",
+      "text": "安全を確認してから出発します。",
+      "meaningVi": "Chúng tôi xác nhận an toàn rồi mới khởi hành.",
+      "words": [
+        {
+          "spelling": "安全",
+          "reading": "あんぜん",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:067",
+      "text": "危険な場所には行かないでください。",
+      "meaningVi": "Xin đừng đến nơi nguy hiểm.",
+      "words": [
+        {
+          "spelling": "危険",
+          "reading": "きけん",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:068",
+      "text": "理由を説明してください。",
+      "meaningVi": "Xin hãy giải thích lý do.",
+      "words": [
+        {
+          "spelling": "理由",
+          "reading": "りゆう",
+          "sense": 1
+        },
+        {
+          "spelling": "説明",
+          "reading": "せつめい",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:069",
+      "text": "自分の意見を話してください。",
+      "meaningVi": "Hãy nói ý kiến của mình.",
+      "words": [
+        {
+          "spelling": "意見",
+          "reading": "いけん",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:070",
+      "text": "約束の時間を守りましょう。",
+      "meaningVi": "Hãy giữ đúng giờ đã hẹn.",
+      "words": [
+        {
+          "spelling": "約束",
+          "reading": "やくそく",
+          "sense": 1
+        },
+        {
+          "spelling": "時間",
+          "reading": "じかん",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:071",
+      "text": "旅行の準備をしています。",
+      "meaningVi": "Tôi đang chuẩn bị cho chuyến đi.",
+      "words": [
+        {
+          "spelling": "旅行",
+          "reading": "りょこう",
+          "sense": 1
+        },
+        {
+          "spelling": "準備",
+          "reading": "じゅんび",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:072",
+      "text": "来月の予定を教えてください。",
+      "meaningVi": "Xin cho tôi biết lịch dự kiến tháng sau.",
+      "words": [
+        {
+          "spelling": "来月",
+          "reading": "らいげつ",
+          "sense": 1
+        },
+        {
+          "spelling": "予定",
+          "reading": "よてい",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:073",
+      "text": "この計画には協力が必要です。",
+      "meaningVi": "Kế hoạch này cần sự hợp tác.",
+      "words": [
+        {
+          "spelling": "計画",
+          "reading": "けいかく",
+          "sense": 1
+        },
+        {
+          "spelling": "協力",
+          "reading": "きょうりょく",
+          "sense": 1
+        },
+        {
+          "spelling": "必要",
+          "reading": "ひつよう",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:074",
+      "text": "経験から多くを学びました。",
+      "meaningVi": "Tôi đã học được nhiều điều từ trải nghiệm.",
+      "words": [
+        {
+          "spelling": "経験",
+          "reading": "けいけん",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:075",
+      "text": "成功するまで努力を続けます。",
+      "meaningVi": "Tôi sẽ tiếp tục nỗ lực cho đến khi thành công.",
+      "words": [
+        {
+          "spelling": "成功",
+          "reading": "せいこう",
+          "sense": 1
+        },
+        {
+          "spelling": "努力",
+          "reading": "どりょく",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:076",
+      "text": "失敗しても、もう一度挑戦します。",
+      "meaningVi": "Dù thất bại, tôi vẫn thử thách bản thân lần nữa.",
+      "words": [
+        {
+          "spelling": "失敗",
+          "reading": "しっぱい",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:077",
+      "text": "この仕事には責任があります。",
+      "meaningVi": "Công việc này đi kèm trách nhiệm.",
+      "words": [
+        {
+          "spelling": "仕事",
+          "reading": "しごと",
+          "sense": 1
+        },
+        {
+          "spelling": "責任",
+          "reading": "せきにん",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:078",
+      "text": "国際貿易について研究しています。",
+      "meaningVi": "Tôi đang nghiên cứu về thương mại quốc tế.",
+      "words": [
+        {
+          "spelling": "国際",
+          "reading": "こくさい",
+          "sense": 1
+        },
+        {
+          "spelling": "貿易",
+          "reading": "ぼうえき",
+          "sense": 1
+        },
+        {
+          "spelling": "研究",
+          "reading": "けんきゅう",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:079",
+      "text": "社会と法律の関係を学びます。",
+      "meaningVi": "Tôi học về mối quan hệ giữa xã hội và luật pháp.",
+      "words": [
+        {
+          "spelling": "社会",
+          "reading": "しゃかい",
+          "sense": 1
+        },
+        {
+          "spelling": "法律",
+          "reading": "ほうりつ",
+          "sense": 1
+        },
+        {
+          "spelling": "関係",
+          "reading": "かんけい",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:080",
+      "text": "世界の文化について話します。",
+      "meaningVi": "Chúng tôi nói về văn hóa trên thế giới.",
+      "words": [
+        {
+          "spelling": "世界",
+          "reading": "せかい",
+          "sense": 1
+        },
+        {
+          "spelling": "文化",
+          "reading": "ぶんか",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:081",
+      "text": "経済の情報を新聞で読みます。",
+      "meaningVi": "Tôi đọc thông tin kinh tế trên báo.",
+      "words": [
+        {
+          "spelling": "経済",
+          "reading": "けいざい",
+          "sense": 1
+        },
+        {
+          "spelling": "情報",
+          "reading": "じょうほう",
+          "sense": 1
+        },
+        {
+          "spelling": "新聞",
+          "reading": "しんぶん",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:082",
+      "text": "説明の意味が分かりません。",
+      "meaningVi": "Tôi chưa hiểu ý nghĩa của phần giải thích.",
+      "words": [
+        {
+          "spelling": "説明",
+          "reading": "せつめい",
+          "sense": 1
+        },
+        {
+          "spelling": "意味",
+          "reading": "いみ",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:083",
+      "text": "この本は重要です。",
+      "meaningVi": "Cuốn sách này quan trọng.",
+      "words": [
+        {
+          "spelling": "本",
+          "reading": "ほん",
+          "sense": 1
+        },
+        {
+          "spelling": "重要",
+          "reading": "じゅうよう",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:084",
+      "text": "一生、学び続けたいです。",
+      "meaningVi": "Tôi muốn tiếp tục học suốt đời.",
+      "words": [
+        {
+          "spelling": "一生",
+          "reading": "いっしょう",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:085",
+      "text": "生魚を食べるときは、新鮮さに気をつけます。",
+      "meaningVi": "Khi ăn cá sống, tôi chú ý đến độ tươi.",
+      "words": [
+        {
+          "spelling": "生魚",
+          "reading": "なまざかな",
+          "sense": 1
+        },
+        {
+          "spelling": "食べる",
+          "reading": "たべる",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:086",
+      "text": "子供が生まれました。",
+      "meaningVi": "Một em bé đã chào đời.",
+      "words": [
+        {
+          "spelling": "子供",
+          "reading": "こども",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:087",
+      "text": "私は今、ここで生きています。",
+      "meaningVi": "Bây giờ tôi đang sống ở đây.",
+      "words": [
+        {
+          "spelling": "私",
+          "reading": "わたし",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:088",
+      "text": "「生まれる」は新しい命が始まることです。",
+      "meaningVi": "“Được sinh ra” là một cuộc sống mới bắt đầu.",
+      "words": [
+        {
+          "spelling": "生まれる",
+          "reading": "うまれる",
+          "sense": 1
+        },
+        {
+          "spelling": "新しい",
+          "reading": "あたらしい",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:089",
+      "text": "私は寝る前に本を読む。",
+      "meaningVi": "Tôi đọc sách trước khi ngủ.",
+      "words": [
+        {
+          "spelling": "寝る",
+          "reading": "ねる",
+          "sense": 1
+        },
+        {
+          "spelling": "本",
+          "reading": "ほん",
+          "sense": 1
+        },
+        {
+          "spelling": "読む",
+          "reading": "よむ",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:090",
+      "text": "私は山で鳥の声を聞く。",
+      "meaningVi": "Tôi nghe tiếng chim trên núi.",
+      "words": [
+        {
+          "spelling": "私",
+          "reading": "わたし",
+          "sense": 1
+        },
+        {
+          "spelling": "山",
+          "reading": "やま",
+          "sense": 1
+        },
+        {
+          "spelling": "鳥",
+          "reading": "とり",
+          "sense": 1
+        },
+        {
+          "spelling": "聞く",
+          "reading": "きく",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:091",
+      "text": "友達と日本語で話す。",
+      "meaningVi": "Tôi nói tiếng Nhật với bạn.",
+      "words": [
+        {
+          "spelling": "友達",
+          "reading": "ともだち",
+          "sense": 1
+        },
+        {
+          "spelling": "日本語",
+          "reading": "にほんご",
+          "sense": 1
+        },
+        {
+          "spelling": "話す",
+          "reading": "はなす",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:092",
+      "text": "毎日、手で字を書く。",
+      "meaningVi": "Mỗi ngày tôi viết chữ bằng tay.",
+      "words": [
+        {
+          "spelling": "毎日",
+          "reading": "まいにち",
+          "sense": 1
+        },
+        {
+          "spelling": "手",
+          "reading": "て",
+          "sense": 1
+        },
+        {
+          "spelling": "書く",
+          "reading": "かく",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:093",
+      "text": "新しい服を買う。",
+      "meaningVi": "Tôi mua quần áo mới.",
+      "words": [
+        {
+          "spelling": "新しい",
+          "reading": "あたらしい",
+          "sense": 1
+        },
+        {
+          "spelling": "買う",
+          "reading": "かう",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:094",
+      "text": "この紙を半分に切る。",
+      "meaningVi": "Tôi cắt tờ giấy này làm đôi.",
+      "words": [
+        {
+          "spelling": "切る",
+          "reading": "きる",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:095",
+      "text": "窓を開けると、明るい光が入る。",
+      "meaningVi": "Khi mở cửa sổ, ánh sáng tràn vào.",
+      "words": [
+        {
+          "spelling": "明るい",
+          "reading": "あかるい",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:096",
+      "text": "病気なので、今日は会社を休む。",
+      "meaningVi": "Vì bị ốm nên hôm nay tôi nghỉ làm.",
+      "words": [
+        {
+          "spelling": "病気",
+          "reading": "びょうき",
+          "sense": 1
+        },
+        {
+          "spelling": "今日",
+          "reading": "きょう",
+          "sense": 1
+        },
+        {
+          "spelling": "会社",
+          "reading": "かいしゃ",
+          "sense": 1
+        },
+        {
+          "spelling": "休む",
+          "reading": "やすむ",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:097",
+      "text": "疲れたので、少し休む。",
+      "meaningVi": "Tôi mệt nên nghỉ ngơi một chút.",
+      "words": [
+        {
+          "spelling": "休む",
+          "reading": "やすむ",
+          "sense": 2
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:098",
+      "text": "友達から本を借りる。",
+      "meaningVi": "Tôi mượn sách của bạn.",
+      "words": [
+        {
+          "spelling": "友達",
+          "reading": "ともだち",
+          "sense": 1
+        },
+        {
+          "spelling": "本",
+          "reading": "ほん",
+          "sense": 1
+        },
+        {
+          "spelling": "借りる",
+          "reading": "かりる",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:099",
+      "text": "駅の近くで部屋を借りる。",
+      "meaningVi": "Tôi thuê một phòng gần ga.",
+      "words": [
+        {
+          "spelling": "駅",
+          "reading": "えき",
+          "sense": 1
+        },
+        {
+          "spelling": "借りる",
+          "reading": "かりる",
+          "sense": 2
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:100",
+      "text": "友達に本を貸す。",
+      "meaningVi": "Tôi cho bạn mượn sách.",
+      "words": [
+        {
+          "spelling": "友達",
+          "reading": "ともだち",
+          "sense": 1
+        },
+        {
+          "spelling": "本",
+          "reading": "ほん",
+          "sense": 1
+        },
+        {
+          "spelling": "貸す",
+          "reading": "かす",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:101",
+      "text": "旅行者に部屋を貸す。",
+      "meaningVi": "Tôi cho khách du lịch thuê phòng.",
+      "words": [
+        {
+          "spelling": "貸す",
+          "reading": "かす",
+          "sense": 2
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:102",
+      "text": "電話が鳴っています。",
+      "meaningVi": "Điện thoại đang reo.",
+      "words": [
+        {
+          "spelling": "電話",
+          "reading": "でんわ",
+          "sense": 2
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:103",
+      "text": "友人に電話する。",
+      "meaningVi": "Tôi gọi điện cho bạn.",
+      "words": [
+        {
+          "spelling": "友人",
+          "reading": "ゆうじん",
+          "sense": 1
+        },
+        {
+          "spelling": "電話",
+          "reading": "でんわ",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:104",
+      "text": "草の上に青い葉があります。",
+      "meaningVi": "Trên cỏ có những chiếc lá xanh lục.",
+      "words": [
+        {
+          "spelling": "青い",
+          "reading": "あおい",
+          "sense": 2
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:105",
+      "text": "夜明け前に早い電車で出発した。",
+      "meaningVi": "Tôi khởi hành bằng chuyến tàu sớm trước lúc rạng đông.",
+      "words": [
+        {
+          "spelling": "早い",
+          "reading": "はやい",
+          "sense": 2
+        },
+        {
+          "spelling": "電車",
+          "reading": "でんしゃ",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:106",
+      "text": "この車は速い。",
+      "meaningVi": "Chiếc xe này nhanh.",
+      "words": [
+        {
+          "spelling": "車",
+          "reading": "くるま",
+          "sense": 1
+        },
+        {
+          "spelling": "速い",
+          "reading": "はやい",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:107",
+      "text": "椅子に座って足を組む。",
+      "meaningVi": "Tôi ngồi trên ghế và bắt chéo chân.",
+      "words": [
+        {
+          "spelling": "足",
+          "reading": "あし",
+          "sense": 2
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:108",
+      "text": "私は毎朝六時に起きる。",
+      "meaningVi": "Mỗi sáng tôi thức dậy lúc sáu giờ.",
+      "words": [
+        {
+          "spelling": "私",
+          "reading": "わたし",
+          "sense": 1
+        },
+        {
+          "spelling": "起きる",
+          "reading": "おきる",
+          "sense": 2
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:109",
+      "text": "床から起きる。",
+      "meaningVi": "Tôi đứng dậy từ sàn nhà.",
+      "words": [
+        {
+          "spelling": "起きる",
+          "reading": "おきる",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:110",
+      "text": "空には月と星が見えます。",
+      "meaningVi": "Trên trời có thể nhìn thấy trăng và sao.",
+      "words": [
+        {
+          "spelling": "空",
+          "reading": "そら",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:111",
+      "text": "山の東から日が昇ります。",
+      "meaningVi": "Mặt trời mọc từ phía đông ngọn núi.",
+      "words": [
+        {
+          "spelling": "山",
+          "reading": "やま",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:112",
+      "text": "西の空が赤いです。",
+      "meaningVi": "Bầu trời phía tây đỏ rực.",
+      "words": [
+        {
+          "spelling": "空",
+          "reading": "そら",
+          "sense": 1
+        },
+        {
+          "spelling": "赤い",
+          "reading": "あかい",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:113",
+      "text": "南の町は暖かいです。",
+      "meaningVi": "Thị trấn phía nam ấm áp.",
+      "words": [
+        {
+          "spelling": "町",
+          "reading": "まち",
+          "sense": 1
+        },
+        {
+          "spelling": "暖かい",
+          "reading": "あたたかい",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:114",
+      "text": "北の山に雪が積もっています。",
+      "meaningVi": "Tuyết phủ trên núi phía bắc.",
+      "words": [
+        {
+          "spelling": "山",
+          "reading": "やま",
+          "sense": 1
+        },
+        {
+          "spelling": "雪",
+          "reading": "ゆき",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:115",
+      "text": "駅は学校の右にあります。",
+      "meaningVi": "Ga nằm bên phải trường học.",
+      "words": [
+        {
+          "spelling": "駅",
+          "reading": "えき",
+          "sense": 1
+        },
+        {
+          "spelling": "学校",
+          "reading": "がっこう",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:116",
+      "text": "銀行は店の左にあります。",
+      "meaningVi": "Ngân hàng nằm bên trái cửa hàng.",
+      "words": [
+        {
+          "spelling": "銀行",
+          "reading": "ぎんこう",
+          "sense": 1
+        },
+        {
+          "spelling": "店",
+          "reading": "みせ",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:117",
+      "text": "机の上に本を置く。",
+      "meaningVi": "Tôi đặt sách lên bàn.",
+      "words": [
+        {
+          "spelling": "本",
+          "reading": "ほん",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:118",
+      "text": "机の下に本と箱があります。",
+      "meaningVi": "Có sách và một chiếc hộp dưới bàn.",
+      "words": [
+        {
+          "spelling": "本",
+          "reading": "ほん",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:119",
+      "text": "母は赤ん坊の写真を見ています。",
+      "meaningVi": "Mẹ đang xem ảnh em bé.",
+      "words": [
+        {
+          "spelling": "母",
+          "reading": "はは",
+          "sense": 1
+        },
+        {
+          "spelling": "写真",
+          "reading": "しゃしん",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:120",
+      "text": "凄い風が吹いています。",
+      "meaningVi": "Gió đang thổi dữ dội.",
+      "words": [
+        {
+          "spelling": "風",
+          "reading": "かぜ",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:121",
+      "text": "私は最近、少し痩せました。",
+      "meaningVi": "Gần đây tôi gầy đi một chút.",
+      "words": [
+        {
+          "spelling": "私",
+          "reading": "わたし",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:122",
+      "text": "心配しなくても大丈夫です。",
+      "meaningVi": "Không cần lo lắng, mọi chuyện ổn.",
+      "words": [
+        {
+          "spelling": "大丈夫",
+          "reading": "だいじょうぶ",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:123",
+      "text": "あの人は誰ですか。",
+      "meaningVi": "Người kia là ai?",
+      "words": [
+        {
+          "spelling": "人",
+          "reading": "ひと",
+          "sense": 1
+        },
+        {
+          "spelling": "誰",
+          "reading": "だれ",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:124",
+      "text": "何を読みますか。",
+      "meaningVi": "Bạn đọc gì?",
+      "words": [
+        {
+          "spelling": "何",
+          "reading": "なに",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:125",
+      "text": "一人で本を読みます。",
+      "meaningVi": "Tôi đọc sách một mình.",
+      "words": [
+        {
+          "spelling": "一人",
+          "reading": "ひとり",
+          "sense": 1
+        },
+        {
+          "spelling": "本",
+          "reading": "ほん",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:126",
+      "text": "この本は八百九十円です。",
+      "meaningVi": "Cuốn sách này giá 890 yên.",
+      "words": [
+        {
+          "spelling": "本",
+          "reading": "ほん",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:127",
+      "text": "この自転車は二万円です。",
+      "meaningVi": "Xe đạp này giá hai mươi nghìn yên.",
+      "words": [
+        {
+          "spelling": "自転車",
+          "reading": "じてんしゃ",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:128",
+      "text": "私は七時に起きます。",
+      "meaningVi": "Tôi thức dậy lúc bảy giờ.",
+      "words": [
+        {
+          "spelling": "私",
+          "reading": "わたし",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:129",
+      "text": "五人の学生が教室にいます。",
+      "meaningVi": "Có năm sinh viên trong phòng học.",
+      "words": [
+        {
+          "spelling": "学生",
+          "reading": "がくせい",
+          "sense": 1
+        },
+        {
+          "spelling": "教室",
+          "reading": "きょうしつ",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:130",
+      "text": "私はこの服を千円で買いました。",
+      "meaningVi": "Tôi mua bộ quần áo này với giá một nghìn yên.",
+      "words": [
+        {
+          "spelling": "私",
+          "reading": "わたし",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:131",
+      "text": "四月に学校が始まります。",
+      "meaningVi": "Việc học ở trường bắt đầu vào tháng Tư.",
+      "words": [
+        {
+          "spelling": "学校",
+          "reading": "がっこう",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:132",
+      "text": "あの男の人は先生です。",
+      "meaningVi": "Người đàn ông kia là giáo viên.",
+      "words": [
+        {
+          "spelling": "男",
+          "reading": "おとこ",
+          "sense": 1
+        },
+        {
+          "spelling": "人",
+          "reading": "ひと",
+          "sense": 1
+        },
+        {
+          "spelling": "先生",
+          "reading": "せんせい",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:133",
+      "text": "あの女の人は医者です。",
+      "meaningVi": "Người phụ nữ kia là bác sĩ.",
+      "words": [
+        {
+          "spelling": "女",
+          "reading": "おんな",
+          "sense": 1
+        },
+        {
+          "spelling": "人",
+          "reading": "ひと",
+          "sense": 1
+        },
+        {
+          "spelling": "医者",
+          "reading": "いしゃ",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:134",
+      "text": "雨の中で友達を待ちます。",
+      "meaningVi": "Tôi đợi bạn trong mưa.",
+      "words": [
+        {
+          "spelling": "雨",
+          "reading": "あめ",
+          "sense": 1
+        },
+        {
+          "spelling": "友達",
+          "reading": "ともだち",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:135",
+      "text": "店の外で友人を待ちます。",
+      "meaningVi": "Tôi đợi bạn ở ngoài cửa hàng.",
+      "words": [
+        {
+          "spelling": "店",
+          "reading": "みせ",
+          "sense": 1
+        },
+        {
+          "spelling": "友人",
+          "reading": "ゆうじん",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:136",
+      "text": "この建物は高いです。",
+      "meaningVi": "Tòa nhà này cao.",
+      "words": [
+        {
+          "spelling": "高い",
+          "reading": "たかい",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:137",
+      "text": "今日は天気が良いです。",
+      "meaningVi": "Hôm nay thời tiết đẹp.",
+      "words": [
+        {
+          "spelling": "今日",
+          "reading": "きょう",
+          "sense": 1
+        },
+        {
+          "spelling": "天気",
+          "reading": "てんき",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:138",
+      "text": "その説明には無理があります。",
+      "meaningVi": "Phần giải thích đó có điểm không hợp lý.",
+      "words": [
+        {
+          "spelling": "説明",
+          "reading": "せつめい",
+          "sense": 1
+        },
+        {
+          "spelling": "無理",
+          "reading": "むり",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:139",
+      "text": "同じ会社の社員が会場に集まります。",
+      "meaningVi": "Các nhân viên cùng công ty tập trung ở địa điểm tổ chức.",
+      "words": [
+        {
+          "spelling": "同じ",
+          "reading": "おなじ",
+          "sense": 1
+        },
+        {
+          "spelling": "会社",
+          "reading": "かいしゃ",
+          "sense": 1
+        },
+        {
+          "spelling": "社員",
+          "reading": "しゃいん",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:140",
+      "text": "この工場の商品は特別な技術で作られています。",
+      "meaningVi": "Sản phẩm của nhà máy này được làm bằng công nghệ đặc biệt.",
+      "words": [
+        {
+          "spelling": "工場",
+          "reading": "こうじょう",
+          "sense": 1
+        },
+        {
+          "spelling": "商品",
+          "reading": "しょうひん",
+          "sense": 1
+        },
+        {
+          "spelling": "特別",
+          "reading": "とくべつ",
+          "sense": 1
+        },
+        {
+          "spelling": "技術",
+          "reading": "ぎじゅつ",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:141",
+      "text": "正しい言葉の使い方を考えます。",
+      "meaningVi": "Tôi suy nghĩ về cách sử dụng từ ngữ cho đúng.",
+      "words": [
+        {
+          "spelling": "正しい",
+          "reading": "ただしい",
+          "sense": 1
+        },
+        {
+          "spelling": "言葉",
+          "reading": "ことば",
+          "sense": 2
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:142",
+      "text": "あの人は私の親です。",
+      "meaningVi": "Người kia là cha/mẹ của tôi.",
+      "words": [
+        {
+          "spelling": "人",
+          "reading": "ひと",
+          "sense": 1
+        },
+        {
+          "spelling": "私",
+          "reading": "わたし",
+          "sense": 1
+        },
+        {
+          "spelling": "親",
+          "reading": "おや",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:143",
+      "text": "田んぼの近くに野菜の店があります。",
+      "meaningVi": "Gần ruộng lúa có một cửa hàng rau.",
+      "words": [
+        {
+          "spelling": "野菜",
+          "reading": "やさい",
+          "sense": 1
+        },
+        {
+          "spelling": "店",
+          "reading": "みせ",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:144",
+      "text": "質問の答えを教えてください。",
+      "meaningVi": "Xin hãy cho tôi biết câu trả lời của câu hỏi.",
+      "words": [
+        {
+          "spelling": "質問",
+          "reading": "しつもん",
+          "sense": 1
+        },
+        {
+          "spelling": "答え",
+          "reading": "こたえ",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:145",
+      "text": "台の上に品物を置きます。",
+      "meaningVi": "Tôi đặt đồ vật lên bệ.",
+      "words": [
+        {
+          "spelling": "上",
+          "reading": "うえ",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:146",
+      "text": "新しい物を注文して、古い物を売ります。",
+      "meaningVi": "Tôi đặt mua đồ mới rồi bán đồ cũ.",
+      "words": [
+        {
+          "spelling": "新しい",
+          "reading": "あたらしい",
+          "sense": 1
+        },
+        {
+          "spelling": "物",
+          "reading": "もの",
+          "sense": 1
+        },
+        {
+          "spelling": "注文",
+          "reading": "ちゅうもん",
+          "sense": 1
+        },
+        {
+          "spelling": "古い",
+          "reading": "ふるい",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:147",
+      "text": "注文した服は夕方に届きます。",
+      "meaningVi": "Quần áo đã đặt sẽ được giao vào chiều tối.",
+      "words": [
+        {
+          "spelling": "注文",
+          "reading": "ちゅうもん",
+          "sense": 1
+        },
+        {
+          "spelling": "服",
+          "reading": "ふく",
+          "sense": 1
+        },
+        {
+          "spelling": "夕方",
+          "reading": "ゆうがた",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:148",
+      "text": "夕方、食堂で洋食を食べます。",
+      "meaningVi": "Chiều tối tôi ăn món kiểu Tây ở nhà ăn.",
+      "words": [
+        {
+          "spelling": "夕方",
+          "reading": "ゆうがた",
+          "sense": 1
+        },
+        {
+          "spelling": "食堂",
+          "reading": "しょくどう",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:149",
+      "text": "新しい仕事に不安を感じます。",
+      "meaningVi": "Tôi cảm thấy lo lắng về công việc mới.",
+      "words": [
+        {
+          "spelling": "新しい",
+          "reading": "あたらしい",
+          "sense": 1
+        },
+        {
+          "spelling": "仕事",
+          "reading": "しごと",
+          "sense": 1
+        },
+        {
+          "spelling": "不安",
+          "reading": "ふあん",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:150",
+      "text": "仕事が終わったら、音楽を聞きます。",
+      "meaningVi": "Khi xong việc, tôi nghe nhạc.",
+      "words": [
+        {
+          "spelling": "仕事",
+          "reading": "しごと",
+          "sense": 1
+        },
+        {
+          "spelling": "音楽",
+          "reading": "おんがく",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:151",
+      "text": "十八歳以上の人が利用できます。",
+      "meaningVi": "Người từ mười tám tuổi trở lên có thể sử dụng.",
+      "words": [
+        {
+          "spelling": "以上",
+          "reading": "いじょう",
+          "sense": 1
+        },
+        {
+          "spelling": "人",
+          "reading": "ひと",
+          "sense": 1
+        },
+        {
+          "spelling": "利用",
+          "reading": "りよう",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:152",
+      "text": "この色は青と赤を混ぜて作ります。",
+      "meaningVi": "Màu này được tạo bằng cách pha xanh lam với đỏ.",
+      "words": [
+        {
+          "spelling": "色",
+          "reading": "いろ",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:153",
+      "text": "毎日、歌を歌って日本語を習います。",
+      "meaningVi": "Mỗi ngày tôi hát và học tiếng Nhật.",
+      "words": [
+        {
+          "spelling": "毎日",
+          "reading": "まいにち",
+          "sense": 1
+        },
+        {
+          "spelling": "歌",
+          "reading": "うた",
+          "sense": 1
+        },
+        {
+          "spelling": "日本語",
+          "reading": "にほんご",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:154",
+      "text": "目で見たことを言葉で伝えます。",
+      "meaningVi": "Tôi dùng lời nói để truyền đạt điều mắt đã thấy.",
+      "words": [
+        {
+          "spelling": "目",
+          "reading": "め",
+          "sense": 1
+        },
+        {
+          "spelling": "言葉",
+          "reading": "ことば",
+          "sense": 2
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:155",
+      "text": "大きく口を開けてください。",
+      "meaningVi": "Xin hãy mở miệng rộng ra.",
+      "words": [
+        {
+          "spelling": "口",
+          "reading": "くち",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:156",
+      "text": "急いで駅に行って、友人を待ちます。",
+      "meaningVi": "Tôi vội đến ga rồi đợi bạn.",
+      "words": [
+        {
+          "spelling": "駅",
+          "reading": "えき",
+          "sense": 1
+        },
+        {
+          "spelling": "友人",
+          "reading": "ゆうじん",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:157",
+      "text": "電車が駅に止まりました。",
+      "meaningVi": "Tàu điện đã dừng ở ga.",
+      "words": [
+        {
+          "spelling": "電車",
+          "reading": "でんしゃ",
+          "sense": 1
+        },
+        {
+          "spelling": "駅",
+          "reading": "えき",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:158",
+      "text": "友人にこの紙を送ります。",
+      "meaningVi": "Tôi gửi tờ giấy này cho bạn.",
+      "words": [
+        {
+          "spelling": "友人",
+          "reading": "ゆうじん",
+          "sense": 1
+        },
+        {
+          "spelling": "紙",
+          "reading": "かみ",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:159",
+      "text": "新しい服を着て、写真を撮ります。",
+      "meaningVi": "Tôi mặc đồ mới rồi chụp ảnh.",
+      "words": [
+        {
+          "spelling": "新しい",
+          "reading": "あたらしい",
+          "sense": 1
+        },
+        {
+          "spelling": "服",
+          "reading": "ふく",
+          "sense": 1
+        },
+        {
+          "spelling": "写真",
+          "reading": "しゃしん",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:160",
+      "text": "好きな本を持ってきてください。",
+      "meaningVi": "Xin hãy mang theo cuốn sách bạn thích.",
+      "words": [
+        {
+          "spelling": "本",
+          "reading": "ほん",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:161",
+      "text": "この紙の質は良いです。",
+      "meaningVi": "Chất lượng giấy này tốt.",
+      "words": [
+        {
+          "spelling": "紙",
+          "reading": "かみ",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:162",
+      "text": "私はそう思います。",
+      "meaningVi": "Tôi nghĩ như vậy.",
+      "words": [
+        {
+          "spelling": "私",
+          "reading": "わたし",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:163",
+      "text": "私はそのことを知っています。",
+      "meaningVi": "Tôi biết việc đó.",
+      "words": [
+        {
+          "spelling": "私",
+          "reading": "わたし",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:164",
+      "text": "この道と別の道を比べます。",
+      "meaningVi": "Tôi so sánh con đường này với một con đường khác.",
+      "words": [
+        {
+          "spelling": "道",
+          "reading": "みち",
+          "sense": 1
+        },
+        {
+          "spelling": "別",
+          "reading": "べつ",
+          "sense": 2
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:165",
+      "text": "この自転車の使い方を教えてください。",
+      "meaningVi": "Xin hãy chỉ cách sử dụng chiếc xe đạp này.",
+      "words": [
+        {
+          "spelling": "自転車",
+          "reading": "じてんしゃ",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:166",
+      "text": "この会社は有名です。",
+      "meaningVi": "Công ty này nổi tiếng.",
+      "words": [
+        {
+          "spelling": "会社",
+          "reading": "かいしゃ",
+          "sense": 1
+        },
+        {
+          "spelling": "有名",
+          "reading": "ゆうめい",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:167",
+      "text": "これを元の場所に戻します。",
+      "meaningVi": "Tôi trả thứ này về chỗ cũ.",
+      "words": [
+        {
+          "spelling": "場所",
+          "reading": "ばしょ",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:168",
+      "text": "映画の主人公は最後まで正義を守ります。",
+      "meaningVi": "Nhân vật chính của bộ phim giữ lẽ phải đến cùng.",
+      "words": [
+        {
+          "spelling": "映画",
+          "reading": "えいが",
+          "sense": 1
+        },
+        {
+          "spelling": "主人公",
+          "reading": "しゅじんこう",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:169",
+      "text": "知りたいことを質問してください。",
+      "meaningVi": "Hãy hỏi điều bạn muốn biết.",
+      "words": [
+        {
+          "spelling": "質問",
+          "reading": "しつもん",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:170",
+      "text": "この場所は大勢の人が集まる場所です。",
+      "meaningVi": "Đây là nơi nhiều người tụ họp.",
+      "words": [
+        {
+          "spelling": "場所",
+          "reading": "ばしょ",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:171",
+      "text": "戦争で多くの人が死にました。",
+      "meaningVi": "Nhiều người đã chết trong chiến tranh.",
+      "words": [
+        {
+          "spelling": "人",
+          "reading": "ひと",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:172",
+      "text": "この店は特別な商品を売っています。",
+      "meaningVi": "Cửa hàng này bán các mặt hàng đặc biệt.",
+      "words": [
+        {
+          "spelling": "店",
+          "reading": "みせ",
+          "sense": 1
+        },
+        {
+          "spelling": "特別",
+          "reading": "とくべつ",
+          "sense": 1
+        },
+        {
+          "spelling": "商品",
+          "reading": "しょうひん",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:173",
+      "text": "卒業した後、新しい仕事を始めます。",
+      "meaningVi": "Sau khi tốt nghiệp, tôi bắt đầu công việc mới.",
+      "words": [
+        {
+          "spelling": "卒業",
+          "reading": "そつぎょう",
+          "sense": 1
+        },
+        {
+          "spelling": "新しい",
+          "reading": "あたらしい",
+          "sense": 1
+        },
+        {
+          "spelling": "仕事",
+          "reading": "しごと",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:174",
+      "text": "この時代には新しい技術が必要です。",
+      "meaningVi": "Thời đại này cần công nghệ mới.",
+      "words": [
+        {
+          "spelling": "時代",
+          "reading": "じだい",
+          "sense": 1
+        },
+        {
+          "spelling": "新しい",
+          "reading": "あたらしい",
+          "sense": 1
+        },
+        {
+          "spelling": "技術",
+          "reading": "ぎじゅつ",
+          "sense": 1
+        },
+        {
+          "spelling": "必要",
+          "reading": "ひつよう",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:175",
+      "text": "交通の便が良い町に住んでいます。",
+      "meaningVi": "Tôi sống ở một thị trấn thuận tiện đi lại.",
+      "words": [
+        {
+          "spelling": "交通",
+          "reading": "こうつう",
+          "sense": 1
+        },
+        {
+          "spelling": "町",
+          "reading": "まち",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:phase7:176",
+      "text": "今日は天気が悪いです。",
+      "meaningVi": "Hôm nay thời tiết xấu.",
+      "words": [
+        {
+          "spelling": "今日",
+          "reading": "きょう",
+          "sense": 1
+        },
+        {
+          "spelling": "天気",
+          "reading": "てんき",
+          "sense": 1
+        },
+        {
+          "spelling": "悪い",
+          "reading": "わるい",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác do dự án/AI biên soạn và tự rà soát; sense đích được chọn theo ý định câu, không phải tự lấy nghĩa đầu. Chưa thẩm định tiếng Nhật/Việt độc lập."
+    },
+    {
+      "id": "sentence:completion:5341",
+      "text": "十は九の次の数です。",
+      "meaningVi": "Mười là số liền sau chín.",
+      "words": [
+        {
+          "spelling": "十",
+          "reading": "じゅう",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:4e8c",
+      "text": "二と三を足すと五です。",
+      "meaningVi": "Hai cộng ba bằng năm.",
+      "words": [
+        {
+          "spelling": "二",
+          "reading": "に",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:4e2d",
+      "text": "箱の中を見てください。",
+      "meaningVi": "Hãy nhìn vào bên trong hộp.",
+      "words": [
+        {
+          "spelling": "中",
+          "reading": "なか",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:9577",
+      "text": "これは長い道です。",
+      "meaningVi": "Đây là một con đường dài.",
+      "words": [
+        {
+          "spelling": "長い",
+          "reading": "ながい",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:51fa",
+      "text": "私は朝八時に家を出る。",
+      "meaningVi": "Tôi ra khỏi nhà lúc tám giờ sáng.",
+      "words": [
+        {
+          "spelling": "出る",
+          "reading": "でる",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:5206",
+      "text": "パンを半分に切ります。",
+      "meaningVi": "Tôi cắt bánh mì làm đôi.",
+      "words": [
+        {
+          "spelling": "半分",
+          "reading": "はんぶん",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:4e94",
+      "text": "五は四の次の数です。",
+      "meaningVi": "Năm là số liền sau bốn.",
+      "words": [
+        {
+          "spelling": "五",
+          "reading": "ご",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:6771",
+      "text": "太陽は東から昇ります。",
+      "meaningVi": "Mặt trời mọc từ phía đông.",
+      "words": [
+        {
+          "spelling": "東",
+          "reading": "ひがし",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:56db",
+      "text": "四と一を足すと五です。",
+      "meaningVi": "Bốn cộng một bằng năm.",
+      "words": [
+        {
+          "spelling": "四",
+          "reading": "し",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:4e5d",
+      "text": "九は十より一つ小さい数です。",
+      "meaningVi": "Chín là số nhỏ hơn mười một đơn vị.",
+      "words": [
+        {
+          "spelling": "九",
+          "reading": "きゅう",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:5165",
+      "text": "次の角で右の道に入る。",
+      "meaningVi": "Ở góc tiếp theo, đi vào con đường bên phải.",
+      "words": [
+        {
+          "spelling": "入る",
+          "reading": "はいる",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:5186",
+      "text": "これは百円です。",
+      "meaningVi": "Cái này giá một trăm yên.",
+      "words": [
+        {
+          "spelling": "円",
+          "reading": "えん",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:5916",
+      "text": "外は雨です。",
+      "meaningVi": "Bên ngoài trời đang mưa.",
+      "words": [
+        {
+          "spelling": "外",
+          "reading": "そと",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:516b",
+      "text": "八は七の次の数です。",
+      "meaningVi": "Tám là số liền sau bảy.",
+      "words": [
+        {
+          "spelling": "八",
+          "reading": "はち",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:516d",
+      "text": "六は三の二倍です。",
+      "meaningVi": "Sáu gấp hai lần ba.",
+      "words": [
+        {
+          "spelling": "六",
+          "reading": "ろく",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:4e0b",
+      "text": "机の下に猫がいます。",
+      "meaningVi": "Có một con mèo dưới bàn.",
+      "words": [
+        {
+          "spelling": "下",
+          "reading": "した",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:4e03",
+      "text": "七と一を足すと八です。",
+      "meaningVi": "Bảy cộng một bằng tám.",
+      "words": [
+        {
+          "spelling": "七",
+          "reading": "しち",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:5317",
+      "text": "この地図では上が北です。",
+      "meaningVi": "Trên bản đồ này, phía trên là hướng bắc.",
+      "words": [
+        {
+          "spelling": "北",
+          "reading": "きた",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:767e",
+      "text": "百は十の十倍です。",
+      "meaningVi": "Một trăm gấp mười lần mười.",
+      "words": [
+        {
+          "spelling": "百",
+          "reading": "ひゃく",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:5343",
+      "text": "千は百の十倍です。",
+      "meaningVi": "Một nghìn gấp mười lần một trăm.",
+      "words": [
+        {
+          "spelling": "千",
+          "reading": "せん",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:534a",
+      "text": "半という字には、二分の一という意味があります。",
+      "meaningVi": "Chữ 半 có nghĩa là một phần hai.",
+      "words": [
+        {
+          "spelling": "半",
+          "reading": "はん",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:897f",
+      "text": "窓は西を向いています。",
+      "meaningVi": "Cửa sổ hướng về phía tây.",
+      "words": [
+        {
+          "spelling": "西",
+          "reading": "にし",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:5357",
+      "text": "駅の南に公園があります。",
+      "meaningVi": "Có một công viên phía nam nhà ga.",
+      "words": [
+        {
+          "spelling": "南",
+          "reading": "みなみ",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:4e07",
+      "text": "万は千の十倍です。",
+      "meaningVi": "Mười nghìn gấp mười lần một nghìn.",
+      "words": [
+        {
+          "spelling": "万",
+          "reading": "まん",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:53f3",
+      "text": "右を見てください。",
+      "meaningVi": "Hãy nhìn sang phải.",
+      "words": [
+        {
+          "spelling": "右",
+          "reading": "みぎ",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:5de6",
+      "text": "左に曲がってください。",
+      "meaningVi": "Hãy rẽ trái.",
+      "words": [
+        {
+          "spelling": "左",
+          "reading": "ひだり",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:8cbc",
+      "text": "この写真をノートに貼る。",
+      "meaningVi": "Tôi dán tấm ảnh này vào vở.",
+      "words": [
+        {
+          "spelling": "貼る",
+          "reading": "はる",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:767a",
+      "text": "子どもたちは活発に遊んでいます。",
+      "meaningVi": "Bọn trẻ đang chơi rất sôi nổi.",
+      "words": [
+        {
+          "spelling": "活発",
+          "reading": "かっぱつ",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:7acb",
+      "text": "姉は国立大学で学んでいます。",
+      "meaningVi": "Chị tôi đang học tại một đại học quốc lập.",
+      "words": [
+        {
+          "spelling": "国立",
+          "reading": "こくりつ",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:958b",
+      "text": "窓を開けると、涼しい風が入ってきます。",
+      "meaningVi": "Khi mở cửa sổ, gió mát lùa vào.",
+      "words": [
+        {
+          "spelling": "開ける",
+          "reading": "あける",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:4eac",
+      "text": "明日の午後に帰京します。",
+      "meaningVi": "Chiều mai tôi sẽ trở về Tokyo.",
+      "words": [
+        {
+          "spelling": "帰京",
+          "reading": "ききょう",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:7530",
+      "text": "田には水が入っています。",
+      "meaningVi": "Trong ruộng lúa có nước.",
+      "words": [
+        {
+          "spelling": "田",
+          "reading": "た",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:4f5c",
+      "text": "私は夕食を作る。",
+      "meaningVi": "Tôi nấu bữa tối.",
+      "words": [
+        {
+          "spelling": "作る",
+          "reading": "つくる",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:5ea6",
+      "text": "今度は電車で行きます。",
+      "meaningVi": "Lần này tôi sẽ đi bằng tàu điện.",
+      "words": [
+        {
+          "spelling": "今度",
+          "reading": "こんど",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:6301",
+      "text": "部屋を清潔に維持することが大切です。",
+      "meaningVi": "Giữ phòng sạch sẽ là điều quan trọng.",
+      "words": [
+        {
+          "spelling": "維持",
+          "reading": "いじ",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:601d",
+      "text": "この本は思考の整理に役立ちます。",
+      "meaningVi": "Cuốn sách này giúp sắp xếp suy nghĩ.",
+      "words": [
+        {
+          "spelling": "思考",
+          "reading": "しこう",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:591a",
+      "text": "この公園は木が多い。",
+      "meaningVi": "Công viên này có nhiều cây.",
+      "words": [
+        {
+          "spelling": "多い",
+          "reading": "おおい",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:5fc3",
+      "text": "その言葉が心に残っています。",
+      "meaningVi": "Những lời ấy vẫn đọng lại trong lòng tôi.",
+      "words": [
+        {
+          "spelling": "心",
+          "reading": "こころ",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:5143",
+      "text": "弟は朝から元気です。",
+      "meaningVi": "Em trai tôi tràn đầy sức sống từ sáng.",
+      "words": [
+        {
+          "spelling": "元気",
+          "reading": "げんき",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:8fd1",
+      "text": "駅はここから近い。",
+      "meaningVi": "Nhà ga ở gần đây.",
+      "words": [
+        {
+          "spelling": "近い",
+          "reading": "ちかい",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:8003",
+      "text": "あなたの考えを聞かせてください。",
+      "meaningVi": "Hãy cho tôi nghe ý kiến của bạn.",
+      "words": [
+        {
+          "spelling": "考え",
+          "reading": "かんがえ",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:58f2",
+      "text": "祖父は小さな店で商売をしています。",
+      "meaningVi": "Ông tôi kinh doanh ở một cửa hàng nhỏ.",
+      "words": [
+        {
+          "spelling": "商売",
+          "reading": "しょうばい",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:77e5",
+      "text": "私は新聞でその事実を知る。",
+      "meaningVi": "Tôi biết sự việc đó qua báo.",
+      "words": [
+        {
+          "spelling": "知る",
+          "reading": "しる",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:96c6",
+      "text": "午後から学校で集会があります。",
+      "meaningVi": "Chiều nay có buổi họp tại trường.",
+      "words": [
+        {
+          "spelling": "集会",
+          "reading": "しゅうかい",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:4f7f",
+      "text": "私は料理にこの鍋を使う。",
+      "meaningVi": "Tôi dùng chiếc nồi này để nấu ăn.",
+      "words": [
+        {
+          "spelling": "使う",
+          "reading": "つかう",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:6b7b",
+      "text": "生き物はいつか死ぬ。",
+      "meaningVi": "Sinh vật rồi sẽ có lúc chết.",
+      "words": [
+        {
+          "spelling": "死ぬ",
+          "reading": "しぬ",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:59cb",
+      "text": "授業の開始は九時です。",
+      "meaningVi": "Giờ bắt đầu tiết học là chín giờ.",
+      "words": [
+        {
+          "spelling": "開始",
+          "reading": "かいし",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:904b",
+      "text": "この図書館の運営には多くの人が関わっています。",
+      "meaningVi": "Nhiều người tham gia điều hành thư viện này.",
+      "words": [
+        {
+          "spelling": "運営",
+          "reading": "うんえい",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:7d42",
+      "text": "映画の終わりまで見ました。",
+      "meaningVi": "Tôi đã xem đến cuối bộ phim.",
+      "words": [
+        {
+          "spelling": "終わり",
+          "reading": "おわり",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:53f0",
+      "text": "母は台所で料理をしています。",
+      "meaningVi": "Mẹ tôi đang nấu ăn trong bếp.",
+      "words": [
+        {
+          "spelling": "台所",
+          "reading": "だいどころ",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:5c11",
+      "text": "この町では人口の減少が続いています。",
+      "meaningVi": "Dân số thị trấn này tiếp tục giảm.",
+      "words": [
+        {
+          "spelling": "減少",
+          "reading": "げんしょう",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:5efa",
+      "text": "新しい橋の建設が始まりました。",
+      "meaningVi": "Việc xây cây cầu mới đã bắt đầu.",
+      "words": [
+        {
+          "spelling": "建設",
+          "reading": "けんせつ",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:6025",
+      "text": "時間がないので、駅へ急ぐ。",
+      "meaningVi": "Vì không còn thời gian, tôi vội đến ga.",
+      "words": [
+        {
+          "spelling": "急ぐ",
+          "reading": "いそぐ",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:6b62",
+      "text": "このバスは次の駅で止まる。",
+      "meaningVi": "Xe buýt này dừng ở ga tiếp theo.",
+      "words": [
+        {
+          "spelling": "止まる",
+          "reading": "とまる",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:9001",
+      "text": "友達に手紙を送る。",
+      "meaningVi": "Tôi gửi thư cho bạn.",
+      "words": [
+        {
+          "spelling": "送る",
+          "reading": "おくる",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:7740",
+      "text": "寒い日はこの上着を着る。",
+      "meaningVi": "Vào ngày lạnh, tôi mặc chiếc áo khoác này.",
+      "words": [
+        {
+          "spelling": "着る",
+          "reading": "きる",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:5f85",
+      "text": "新しい本に期待しています。",
+      "meaningVi": "Tôi đang mong đợi cuốn sách mới.",
+      "words": [
+        {
+          "spelling": "期待",
+          "reading": "きたい",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:5e30",
+      "text": "帰りにパンを買いました。",
+      "meaningVi": "Trên đường về, tôi mua bánh mì.",
+      "words": [
+        {
+          "spelling": "帰り",
+          "reading": "かえり",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:6b69",
+      "text": "私は毎朝この道を歩く。",
+      "meaningVi": "Mỗi sáng tôi đi bộ trên con đường này.",
+      "words": [
+        {
+          "spelling": "歩く",
+          "reading": "あるく",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:5c4b",
+      "text": "雨が屋根に当たっています。",
+      "meaningVi": "Mưa đang rơi lên mái nhà.",
+      "words": [
+        {
+          "spelling": "屋根",
+          "reading": "やね",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:8d70",
+      "text": "犬が公園を走る。",
+      "meaningVi": "Con chó chạy trong công viên.",
+      "words": [
+        {
+          "spelling": "走る",
+          "reading": "はしる",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:7fd2",
+      "text": "授業の後で演習問題を解きます。",
+      "meaningVi": "Sau giờ học, tôi giải bài luyện tập.",
+      "words": [
+        {
+          "spelling": "演習",
+          "reading": "えんしゅう",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:6d0b",
+      "text": "この本で海洋の生き物を学びます。",
+      "meaningVi": "Tôi học về sinh vật đại dương qua cuốn sách này.",
+      "words": [
+        {
+          "spelling": "海洋",
+          "reading": "かいよう",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:98f2",
+      "text": "朝は水を飲む。",
+      "meaningVi": "Buổi sáng tôi uống nước.",
+      "words": [
+        {
+          "spelling": "飲む",
+          "reading": "のむ",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:574a",
+      "text": "赤ん坊が静かに眠っています。",
+      "meaningVi": "Em bé đang ngủ yên.",
+      "words": [
+        {
+          "spelling": "赤ん坊",
+          "reading": "あかんぼう",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:51c4",
+      "text": "外では凄い音がしています。",
+      "meaningVi": "Bên ngoài đang có tiếng động ghê gớm.",
+      "words": [
+        {
+          "spelling": "凄い",
+          "reading": "すごい",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    },
+    {
+      "id": "sentence:completion:75e9",
+      "text": "辞書で「痩せる」という動詞を調べました。",
+      "meaningVi": "Tôi đã tra động từ “gầy đi” trong từ điển.",
+      "words": [
+        {
+          "spelling": "痩せる",
+          "reading": "やせる",
+          "sense": 1
+        }
+      ],
+      "teachingNoteVi": "Câu nguyên tác dự án/AI, tự rà soát nghĩa và dạng từ với JMdict; chưa thẩm định ngôn ngữ độc lập. Không gán kana cho phần chưa liên kết."
+    }
+  ]
+}

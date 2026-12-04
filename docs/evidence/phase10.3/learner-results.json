@@ -1,0 +1,68 @@
+{
+  "results": [
+    {
+      "name": "Cold start is deterministic, explainable, does not mutate state or fabricate history",
+      "status": "PASS"
+    },
+    {
+      "name": "JLPT target and missing meaning gates only recommend eligible source cards",
+      "status": "PASS"
+    },
+    {
+      "name": "No ready scope or zero card/Kanji limits gives no fabricated fallback",
+      "status": "PASS"
+    },
+    {
+      "name": "Due precedence includes out-of-target due and preserves FSRS dates",
+      "status": "PASS"
+    },
+    {
+      "name": "Daily card and distinct Kanji budgets use effective events and timezone calendar",
+      "status": "PASS"
+    },
+    {
+      "name": "Explicit mastered remains separate from observed skills and never creates a schedule",
+      "status": "PASS"
+    },
+    {
+      "name": "Assisted, MC, recall, Builder, self and writing evidence stay distinct; no combined accuracy",
+      "status": "PASS"
+    },
+    {
+      "name": "Retired content contributes no current skill recall or schedule readiness",
+      "status": "PASS"
+    },
+    {
+      "name": "Personal confusions have explicit reasons; algorithmic similarity is not a personal report",
+      "status": "PASS"
+    },
+    {
+      "name": "Unknown skills remain unassessed, weak results separate from no data",
+      "status": "PASS"
+    },
+    {
+      "name": "Knowledge Map bounded at 32, overlay cannot mutate canonical nodes or edges",
+      "status": "PASS"
+    },
+    {
+      "name": "Invalid settings fail before replacing configuration and default metadata survives",
+      "status": "PASS"
+    },
+    {
+      "name": "Three successful independent days and long Review interval are required for stable skill",
+      "status": "PASS"
+    },
+    {
+      "name": "Planned session enforces Kanji limit even if pending plan is changed or daily rollover occurs",
+      "status": "PASS"
+    },
+    {
+      "name": "Map pagination exposes later nodes with stable bounded ordering",
+      "status": "PASS"
+    },
+    {
+      "name": "Manual known status does not bypass first-SRS-Kanji daily budget",
+      "status": "PASS"
+    }
+  ]
+}

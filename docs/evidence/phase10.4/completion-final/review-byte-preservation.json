@@ -1,0 +1,85 @@
+{
+  "coreAutocrlf": true,
+  "results": [
+    {
+      "path": "data/reviews/phase104/component-final-review.json",
+      "sha256": "fb5a2851e2ee3090c0fccf8893c8f6135ee48cb682f76f5cb8a58192e3751f02",
+      "status": "PASS"
+    },
+    {
+      "path": "data/reviews/phase104/global-review.json",
+      "sha256": "494d48a208a20cf8886ccac098af2055836104baf58bc787eac2bcfbf569ecba",
+      "status": "PASS"
+    },
+    {
+      "path": "data/reviews/phase104/hanviet-corrections.review.json",
+      "sha256": "e0a29fae1cdd22549741f7e73b2415424d58ab5b187c9f6c28db7bd7c28c4c78",
+      "status": "PASS"
+    },
+    {
+      "path": "data/reviews/phase104/hanviet-risk-0-review.json",
+      "sha256": "83e25a6167e2c2b9286c7f1852c8c9512914a01c065e4833c6e19ea71b42b6f3",
+      "status": "PASS"
+    },
+    {
+      "path": "data/reviews/phase104/hanviet-risk-1-review.json",
+      "sha256": "414f7f2584b51fc5cdd9e6717eef44184afd1af0047fe8ced17ecdf6743619e4",
+      "status": "PASS"
+    },
+    {
+      "path": "data/reviews/phase104/hanviet-word-even-review.json",
+      "sha256": "1a54ef483fa54c91ca3ab355b56bd379fb9212d1f2bddd0e6a691215970fe234",
+      "status": "PASS"
+    },
+    {
+      "path": "data/reviews/phase104/hanviet-word-extra-review.json",
+      "sha256": "d6b2da76b560dc23e377599b8f6b2964e61051d334f4b19b1f68f7cb6867a457",
+      "status": "PASS"
+    },
+    {
+      "path": "data/reviews/phase104/hanviet-word-odd-review.json",
+      "sha256": "c986550183e7df814bc3587ea4b69b8c4f72f4554a33e5434458bb8d6a4c29eb",
+      "status": "PASS"
+    },
+    {
+      "path": "data/reviews/phase104/hanviet-word-root-review.json",
+      "sha256": "9e927d3cc3852cc436168485980eed70eda86b09e5aa4f2d32716c7059fc1f96",
+      "status": "PASS"
+    },
+    {
+      "path": "data/reviews/phase104/hv-risk0-fetched-facts.json",
+      "sha256": "cc8e815626877c1b0f5539ba8dea2d1182a7fd807c1129505b2eff9e219fc18e",
+      "status": "PASS"
+    },
+    {
+      "path": "data/reviews/phase104/hv-risk0-web-facts.json",
+      "sha256": "e1cdcfe7eee188698d536b16b92b9568f8ab11d520f6f0e26a8bbad5899ff3bf",
+      "status": "PASS"
+    },
+    {
+      "path": "data/reviews/phase104/hv-risk1-web-facts.json",
+      "sha256": "fa38fbc00a34e3fed28f6c76591e35ea2fd8b752897d02b8f48e6a1cd1a0685e",
+      "status": "PASS"
+    },
+    {
+      "path": "data/reviews/phase104/mnemonic-baseline-cross-review.json",
+      "sha256": "f78f45de76cb7c386e4184f317fd9873778d97af5c8e347eb96ab20ca50d6f9e",
+      "status": "PASS"
+    },
+    {
+      "path": "data/reviews/phase104/mnemonic-cross-review.json",
+      "sha256": "92f7268037e1fafbb644c730dbdc105ab849a6634833723619d720995395eff8",
+      "status": "PASS"
+    },
+    {
+      "path": "data/reviews/phase104/quality-lexical-review.json",
+      "sha256": "f075176ea706d5f1fb8c22c484501e1e2eb395eab71ad20b59154c00556a9dc4",
+      "status": "PASS"
+    },
+    {
+      "path": "data/reviews/phase104/vocab-even-cross-review.json",
+      "sha256": "7879d01321a9651af1480c6ec42f996153f6237da2c110f654cd42285717825e",
+      "status": "PASS"
+    }
+  ]
+}

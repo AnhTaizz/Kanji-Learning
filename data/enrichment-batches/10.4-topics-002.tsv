@@ -1,0 +1,101 @@
+character	topicIds	reasonVi
+切	topic:movement;topic:qualities	Chỉ cắt, cắt đứt và tính sắc.
+転	topic:movement	Chỉ quay, chuyển và thay đổi.
+楽	topic:mind;topic:society	Bao gồm thoải mái, vui và âm nhạc.
+起	topic:daily;topic:movement	Thức dậy, đứng dậy là hoạt động thường ngày.
+着	topic:daily;topic:movement	Có nghĩa mặc quần áo và đến nơi.
+店	topic:places;topic:economy	Chỉ nơi bán hàng.
+質	topic:qualities;topic:mind	Chỉ chất lượng, bản chất và tính khí.
+待	topic:time;topic:mind	Chờ đợi và trông cậy là nghĩa nguồn.
+族	topic:family;topic:society	Chỉ gia đình và tộc người.
+早	topic:time;topic:qualities	Chỉ sớm hoặc nhanh.
+映	topic:technology;topic:society	Phản chiếu và chiếu hình gắn với hình ảnh, phim.
+親	topic:family;topic:mind	Chỉ cha mẹ, người thân và quan hệ thân thiết.
+英	topic:language;topic:society;topic:qualities	Có nghĩa tiếng Anh, nước Anh và xuất sắc.
+去	topic:movement;topic:time	Chỉ rời đi, đã qua và loại bỏ.
+写	topic:reading;topic:technology	Chép, miêu tả và chụp ảnh là nghĩa trực tiếp.
+字	topic:reading;topic:language	Chỉ chữ viết và ký tự.
+夜	topic:dayparts	Chỉ đêm và buổi tối.
+音	topic:language;topic:society	Chỉ âm thanh, có từ vựng về ngôn ngữ và âm nhạc.
+注	topic:movement;topic:mind;topic:reading	Bao gồm rót, tập trung chú ý và chú thích.
+帰	topic:movement;topic:daily	Chỉ trở về, thường là về nhà.
+古	topic:time;topic:qualities	Chỉ cũ và xưa.
+歌	topic:society;topic:language	Chỉ bài hát và hoạt động hát.
+買	topic:economy;topic:daily	Chỉ hoạt động mua hàng.
+悪	topic:qualities;topic:mind	Chỉ xấu, ác và sai trái.
+図	topic:space;topic:reading	Chỉ bản đồ, hình vẽ và sơ đồ.
+週	topic:calendar	Chỉ đơn vị tuần.
+室	topic:places;topic:daily	Chỉ các gian phòng và nơi chứa trong nhà.
+歩	topic:movement;topic:transport	Chỉ đi bộ và bước chân.
+黒	topic:qualities	Chỉ màu đen.
+花	topic:plants	Chỉ hoa.
+赤	topic:qualities	Chỉ màu đỏ.
+青	topic:qualities	Chỉ sắc xanh lam hoặc xanh lục theo ngữ cảnh.
+館	topic:places;topic:society	Chỉ tòa nhà lớn, có từ về bảo tàng, thư viện và nhà trọ.
+屋	topic:places;topic:economy	Có nghĩa nhà, cửa hàng và người bán.
+色	topic:qualities	Chỉ màu sắc.
+走	topic:movement	Chỉ chạy.
+洋	topic:land-water;topic:society	Có nghĩa đại dương và phong cách phương Tây.
+旅	topic:transport;topic:daily	Chỉ chuyến đi và du lịch.
+服	topic:daily;topic:abstract	Bao gồm quần áo và sự vâng theo, chấp nhận.
+夕	topic:dayparts	Chỉ khoảng chiều tối.
+借	topic:economy;topic:daily	Chỉ mượn hoặc thuê.
+曜	topic:calendar	Dùng chỉ ngày trong tuần.
+貸	topic:economy;topic:daily	Chỉ cho mượn hoặc cho thuê trong từ nguồn.
+堂	topic:places;topic:society	Chỉ gian nhà lớn, hội trường, nhà ăn.
+鳥	topic:living	Chỉ chim và gà.
+勉	topic:education;topic:mind	Chỉ nỗ lực, gắng sức; có từ vựng về học tập.
+昼	topic:dayparts	Chỉ ban ngày và buổi trưa.
+弟	topic:family	Chỉ em trai.
+牛	topic:living	Chỉ bò.
+魚	topic:living	Chỉ cá.
+兄	topic:family	Chỉ anh trai.
+犬	topic:living	Chỉ chó.
+妹	topic:family	Chỉ em gái.
+姉	topic:family	Chỉ chị gái.
+漢	topic:language;topic:society	Chỉ Hán, Trung Quốc, có từ vựng về chữ viết.
+坊	topic:people;topic:society	Chỉ chú bé, nhà sư và nơi ở của nhà sư.
+凄	topic:mind;topic:qualities	Diễn tả ghê gớm, đáng sợ hoặc dữ dội.
+痩	topic:body	Chỉ sự gầy đi.
+連	topic:movement;topic:society	Chỉ nối liền, dẫn theo và các nhóm người.
+対	topic:position;topic:abstract	Chỉ đối diện, đối với và đối chiếu.
+部	topic:work;topic:abstract	Chỉ bộ phận và đơn vị tổ chức.
+合	topic:qualities;topic:movement	Chỉ vừa, hợp và ghép lại.
+市	topic:places;topic:economy	Chỉ thành phố và chợ.
+内	topic:position;topic:daily	Chỉ bên trong, trong nhà theo nghĩa nguồn.
+相	topic:people;topic:abstract;topic:society	Chỉ lẫn nhau, tướng trạng và chức tướng trong từ nguồn.
+定	topic:work;topic:abstract	Chỉ xác định, ấn định hoặc quyết định.
+回	topic:quantity;topic:movement	Chỉ số lần hoặc vòng quay.
+選	topic:society;topic:movement	Chỉ lựa chọn và bầu chọn.
+米	topic:food;topic:society;topic:measurement	Chỉ gạo; còn ghi Hoa Kỳ và đơn vị mét trong từ nguồn.
+実	topic:qualities;topic:plants	Có nghĩa thật, quả và hạt.
+関	topic:places;topic:abstract	Chỉ cửa ải và sự liên quan.
+決	topic:abstract;topic:work	Chỉ quyết định, giải quyết trong từ nguồn.
+全	topic:quantity;topic:qualities	Chỉ toàn bộ và đầy đủ.
+表	topic:position;topic:reading	Chỉ bề mặt, bảng và biểu đồ.
+戦	topic:society	Chỉ chiến tranh và trận đấu.
+経	topic:time;topic:society;topic:abstract	Có nghĩa trải qua, kinh điển và kinh tế trong từ nguồn.
+最	topic:quantity;topic:qualities	Chỉ mức nhất hoặc cao nhất.
+現	topic:time;topic:abstract	Chỉ hiện tại và hiện hữu.
+調	topic:work;topic:language;topic:society	Chỉ điều tra, điều chỉnh; có nghĩa nguồn về âm điệu.
+化	topic:qualities;topic:abstract	Chỉ biến đổi, hóa thành.
+当	topic:qualities;topic:abstract	Có nghĩa trúng, đúng và thích hợp.
+約	topic:time;topic:measurement;topic:language	Có nghĩa lời hẹn và khoảng chừng.
+首	topic:body;topic:society	Chỉ cổ; có từ về người đứng đầu và thủ đô.
+法	topic:society;topic:abstract	Chỉ luật, phương pháp và nguyên tắc.
+性	topic:qualities;topic:body	Chỉ tính chất và giới tính.
+的	topic:language;topic:abstract	Chỉ mục tiêu, còn làm hậu tố tạo tính từ.
+要	topic:abstract;topic:qualities	Chỉ điều cần, điểm chính và yếu tố quan trọng.
+制	topic:society;topic:work	Chỉ chế độ, luật và quy tắc.
+治	topic:society;topic:body	Có nghĩa cai trị, giữ yên và chữa trị.
+務	topic:work	Chỉ nhiệm vụ và bổn phận.
+成	topic:qualities;topic:time	Chỉ trở thành, lớn lên và đạt tới.
+期	topic:time	Chỉ thời kỳ và kỳ hạn.
+取	topic:movement	Chỉ lấy và đem về.
+都	topic:places;topic:society	Chỉ đô thị và kinh đô.
+和	topic:society;topic:mind	Chỉ hòa hợp, hòa bình và phong cách Nhật.
+機	topic:technology;topic:time	Chỉ máy móc và cơ hội, dịp.
+平	topic:qualities;topic:society	Chỉ bằng phẳng hoặc hòa bình.
+加	topic:quantity;topic:movement	Chỉ thêm, tăng và kết hợp.
+受	topic:movement;topic:abstract	Chỉ nhận, chấp nhận hoặc chịu một tác động.
+続	topic:time;topic:movement	Chỉ tiếp tục, nối tiếp.

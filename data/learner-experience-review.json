@@ -1,0 +1,1181 @@
+{
+  "version": 1,
+  "baseline": "18cc81f9dc5782a348450774994221362f53ada7",
+  "reviewStatus": "editorial-self-review-independent-pending",
+  "independentReview": false,
+  "source": {
+    "archiveSha256": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417",
+    "xmlSha256": "8e1c2077467b19554cfeb6def63a7bebfca0e81fe831a13706c24fe062f03d20",
+    "subsetSha256": "30d33d2eb666016519578f5d1eddc1d323056b90c314cb32242fde56b1a45d16",
+    "license": "CC-BY-SA-4.0 Japanese/English components",
+    "attribution": "JMdict: James William BREEN and the Electronic Dictionary Research and Development Group; Vietnamese paraphrases by Kanji-Learning"
+  },
+  "inputs": {
+    "data/vocabulary-curated.tsv": "a00495906b68d6584560dd78b4532348be914215d66201d9789d16bb6e34267f",
+    "data/reading-curated.json": "daa63b8079f13d34271a5076cbb71aa307a4257e23fafc8fd2ed3125799cf3d7"
+  },
+  "extension": {
+    "entryIds": [
+      "1330270",
+      "1330280",
+      "1330290"
+    ],
+    "method": "prepare_lexical_snapshot.py --extend: verify full accepted archive/XML pins, preserve every selected entry and reason; append explicit forms; no sentence elements"
+  },
+  "records": [
+    {
+      "spelling": "動物園",
+      "reading": "どうぶつえん",
+      "sense": 1,
+      "meaningVi": "Vườn thú",
+      "entryId": "1451490",
+      "sourceVersion": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417",
+      "locator": "JMdict#1451490/sense/1",
+      "sourceGlosses": [
+        "zoo",
+        "zoological gardens"
+      ],
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "spelling": "動物",
+      "reading": "どうぶつ",
+      "sense": 1,
+      "meaningVi": "Động vật",
+      "entryId": "1451470",
+      "sourceVersion": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417",
+      "locator": "JMdict#1451470/sense/1",
+      "sourceGlosses": [
+        "animal",
+        "living creature",
+        "beast",
+        "fauna"
+      ],
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "spelling": "植物",
+      "reading": "しょくぶつ",
+      "sense": 1,
+      "meaningVi": "Thực vật; cây cối",
+      "entryId": "1357300",
+      "sourceVersion": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417",
+      "locator": "JMdict#1357300/sense/1",
+      "sourceGlosses": [
+        "plant",
+        "vegetation",
+        "flora"
+      ],
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "spelling": "教授",
+      "reading": "きょうじゅ",
+      "sense": 1,
+      "meaningVi": "Giáo sư",
+      "entryId": "1237160",
+      "sourceVersion": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417",
+      "locator": "JMdict#1237160/sense/1",
+      "sourceGlosses": [
+        "professor"
+      ],
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "spelling": "教授",
+      "reading": "きょうじゅ",
+      "sense": 2,
+      "meaningVi": "Giảng dạy; truyền dạy",
+      "entryId": "1237160",
+      "sourceVersion": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417",
+      "locator": "JMdict#1237160/sense/2",
+      "sourceGlosses": [
+        "teaching",
+        "instruction"
+      ],
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "spelling": "助教授",
+      "reading": "じょきょうじゅ",
+      "sense": 1,
+      "meaningVi": "Trợ giáo sư; phó giáo sư (tùy hệ thống chức danh)",
+      "entryId": "1344550",
+      "sourceVersion": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417",
+      "locator": "JMdict#1344550/sense/1",
+      "sourceGlosses": [
+        "assistant professor",
+        "associate professor"
+      ],
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "spelling": "授業",
+      "reading": "じゅぎょう",
+      "sense": 1,
+      "meaningVi": "Giờ học; buổi học; việc giảng dạy",
+      "entryId": "1330290",
+      "sourceVersion": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417",
+      "locator": "JMdict#1330290/sense/1",
+      "sourceGlosses": [
+        "lesson",
+        "class",
+        "teaching",
+        "instruction",
+        "classwork",
+        "schoolwork"
+      ],
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "spelling": "授ける",
+      "reading": "さずける",
+      "sense": 1,
+      "meaningVi": "Trao; ban; tặng",
+      "entryId": "1330280",
+      "sourceVersion": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417",
+      "locator": "JMdict#1330280/sense/1",
+      "sourceGlosses": [
+        "to grant",
+        "to give",
+        "to confer",
+        "to award"
+      ],
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "spelling": "授ける",
+      "reading": "さずける",
+      "sense": 2,
+      "meaningVi": "Truyền dạy; chỉ bảo",
+      "entryId": "1330280",
+      "sourceVersion": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417",
+      "locator": "JMdict#1330280/sense/2",
+      "sourceGlosses": [
+        "to teach",
+        "to instruct",
+        "to impart (knowledge)"
+      ],
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "spelling": "授かる",
+      "reading": "さずかる",
+      "sense": 1,
+      "meaningVi": "Được ban; được trao; được trời phú",
+      "entryId": "1330270",
+      "sourceVersion": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417",
+      "locator": "JMdict#1330270/sense/1",
+      "sourceGlosses": [
+        "to be granted (e.g. a title)",
+        "to be awarded (e.g. a prize)",
+        "to be gifted with (a talent)",
+        "to be blessed with (a child)",
+        "to be endowed with"
+      ],
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "spelling": "授かる",
+      "reading": "さずかる",
+      "sense": 2,
+      "meaningVi": "Được truyền dạy; được chỉ bảo",
+      "entryId": "1330270",
+      "sourceVersion": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417",
+      "locator": "JMdict#1330270/sense/2",
+      "sourceGlosses": [
+        "to be taught (e.g. a secret technique)",
+        "to be instructed",
+        "to be initiated"
+      ],
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "spelling": "言語",
+      "reading": "げんご",
+      "sense": 1,
+      "meaningVi": "Ngôn ngữ",
+      "entryId": "1264420",
+      "sourceVersion": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417",
+      "locator": "JMdict#1264420/sense/1",
+      "sourceGlosses": [
+        "language"
+      ],
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "spelling": "語る",
+      "reading": "かたる",
+      "sense": 1,
+      "meaningVi": "Kể; nói về; thuật lại",
+      "entryId": "1270990",
+      "sourceVersion": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417",
+      "locator": "JMdict#1270990/sense/1",
+      "sourceGlosses": [
+        "to talk about",
+        "to speak of",
+        "to tell",
+        "to narrate"
+      ],
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "spelling": "自動",
+      "reading": "じどう",
+      "sense": 1,
+      "meaningVi": "Tự động",
+      "entryId": "1318340",
+      "sourceVersion": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417",
+      "locator": "JMdict#1318340/sense/1",
+      "sourceGlosses": [
+        "automatic"
+      ],
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "spelling": "水泳",
+      "reading": "すいえい",
+      "sense": 1,
+      "meaningVi": "Bơi lội",
+      "entryId": "1371320",
+      "sourceVersion": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417",
+      "locator": "JMdict#1371320/sense/1",
+      "sourceGlosses": [
+        "swimming"
+      ],
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "spelling": "香水",
+      "reading": "こうすい",
+      "sense": 1,
+      "meaningVi": "Nước hoa",
+      "entryId": "1283060",
+      "sourceVersion": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417",
+      "locator": "JMdict#1283060/sense/1",
+      "sourceGlosses": [
+        "perfume",
+        "scent"
+      ],
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "spelling": "洪水",
+      "reading": "こうずい",
+      "sense": 1,
+      "meaningVi": "Lũ lụt",
+      "entryId": "1279930",
+      "sourceVersion": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417",
+      "locator": "JMdict#1279930/sense/1",
+      "sourceGlosses": [
+        "flood",
+        "flooding"
+      ],
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "spelling": "小鳥",
+      "reading": "ことり",
+      "sense": 1,
+      "meaningVi": "Chim nhỏ",
+      "entryId": "1348530",
+      "sourceVersion": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417",
+      "locator": "JMdict#1348530/sense/1",
+      "sourceGlosses": [
+        "small bird",
+        "little bird"
+      ],
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "spelling": "小説",
+      "reading": "しょうせつ",
+      "sense": 1,
+      "meaningVi": "Tiểu thuyết; truyện hư cấu",
+      "entryId": "1348430",
+      "sourceVersion": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417",
+      "locator": "JMdict#1348430/sense/1",
+      "sourceGlosses": [
+        "novel",
+        "story",
+        "(work of) fiction"
+      ],
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "spelling": "小屋",
+      "reading": "こや",
+      "sense": 1,
+      "meaningVi": "Lều; túp nhà; chuồng nhỏ",
+      "entryId": "1347830",
+      "sourceVersion": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417",
+      "locator": "JMdict#1347830/sense/1",
+      "sourceGlosses": [
+        "hut",
+        "cabin",
+        "shed",
+        "(animal) pen"
+      ],
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "spelling": "縮小",
+      "reading": "しゅくしょう",
+      "sense": 1,
+      "meaningVi": "Thu nhỏ; cắt giảm",
+      "entryId": "1337630",
+      "sourceVersion": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417",
+      "locator": "JMdict#1337630/sense/1",
+      "sourceGlosses": [
+        "reduction",
+        "curtailment",
+        "cut",
+        "cutback",
+        "scaling down",
+        "contraction",
+        "shrinkage"
+      ],
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "spelling": "生活",
+      "reading": "せいかつ",
+      "sense": 2,
+      "meaningVi": "Sinh kế; kế sinh nhai",
+      "entryId": "1378860",
+      "sourceVersion": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417",
+      "locator": "JMdict#1378860/sense/2",
+      "sourceGlosses": [
+        "livelihood",
+        "(one's) living"
+      ],
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "spelling": "運動",
+      "reading": "うんどう",
+      "sense": 2,
+      "meaningVi": "Cuộc vận động; phong trào; vận động hành lang",
+      "entryId": "1172910",
+      "sourceVersion": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417",
+      "locator": "JMdict#1172910/sense/2",
+      "sourceGlosses": [
+        "appeal",
+        "campaign",
+        "drive",
+        "crusade",
+        "movement",
+        "lobbying"
+      ],
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "spelling": "運動",
+      "reading": "うんどう",
+      "sense": 3,
+      "meaningVi": "Chuyển động",
+      "entryId": "1172910",
+      "sourceVersion": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417",
+      "locator": "JMdict#1172910/sense/3",
+      "sourceGlosses": [
+        "motion",
+        "movement"
+      ],
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "spelling": "大丈夫",
+      "reading": "だいじょうぶ",
+      "sense": 3,
+      "meaningVi": "Không, cảm ơn; tôi không cần",
+      "entryId": "1414150",
+      "sourceVersion": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417",
+      "locator": "JMdict#1414150/sense/3",
+      "sourceGlosses": [
+        "no thanks",
+        "I'm good",
+        "that's alright"
+      ],
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "spelling": "生きる",
+      "reading": "いきる",
+      "sense": 2,
+      "meaningVi": "Kiếm sống; sinh tồn",
+      "entryId": "1378520",
+      "sourceVersion": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417",
+      "locator": "JMdict#1378520/sense/2",
+      "sourceGlosses": [
+        "to make a living",
+        "to subsist"
+      ],
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "spelling": "国",
+      "reading": "くに",
+      "sense": 1,
+      "meaningVi": "Đất nước; quốc gia",
+      "entryId": "1592250",
+      "sourceVersion": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417",
+      "locator": "JMdict#1592250/sense/1",
+      "sourceGlosses": [
+        "country",
+        "state"
+      ],
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "spelling": "十日",
+      "reading": "とおか",
+      "sense": 1,
+      "meaningVi": "Ngày mùng mười trong tháng",
+      "entryId": "1335000",
+      "sourceVersion": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417",
+      "locator": "JMdict#1335000/sense/1",
+      "sourceGlosses": [
+        "10th day of the month"
+      ],
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "spelling": "十分",
+      "reading": "じゅうぶん",
+      "sense": 1,
+      "meaningVi": "Đủ; đầy đủ",
+      "entryId": "1335080",
+      "sourceVersion": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417",
+      "locator": "JMdict#1335080/sense/1",
+      "sourceGlosses": [
+        "enough",
+        "sufficient",
+        "plenty",
+        "adequate",
+        "satisfactory"
+      ],
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "spelling": "九十",
+      "reading": "きゅうじゅう",
+      "sense": 1,
+      "meaningVi": "Chín mươi",
+      "entryId": "1578160",
+      "sourceVersion": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417",
+      "locator": "JMdict#1578160/sense/1",
+      "sourceGlosses": [
+        "ninety",
+        "90"
+      ],
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "spelling": "集中",
+      "reading": "しゅうちゅう",
+      "sense": 1,
+      "meaningVi": "Tập trung chú ý",
+      "entryId": "1333750",
+      "sourceVersion": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417",
+      "locator": "JMdict#1333750/sense/1",
+      "sourceGlosses": [
+        "concentration (on a task)",
+        "focusing one's attention"
+      ],
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "spelling": "中央",
+      "reading": "ちゅうおう",
+      "sense": 1,
+      "meaningVi": "Trung tâm; chính giữa",
+      "entryId": "1423430",
+      "sourceVersion": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417",
+      "locator": "JMdict#1423430/sense/1",
+      "sourceGlosses": [
+        "centre",
+        "center",
+        "middle",
+        "heart"
+      ],
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "spelling": "中古",
+      "reading": "ちゅうこ",
+      "sense": 1,
+      "meaningVi": "Đã qua sử dụng; đồ cũ",
+      "entryId": "1424150",
+      "sourceVersion": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417",
+      "locator": "JMdict#1424150/sense/1",
+      "sourceGlosses": [
+        "used",
+        "second-hand",
+        "old"
+      ],
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "spelling": "中止",
+      "reading": "ちゅうし",
+      "sense": 1,
+      "meaningVi": "Dừng; đình chỉ; ngừng lại",
+      "entryId": "1424410",
+      "sourceVersion": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417",
+      "locator": "JMdict#1424410/sense/1",
+      "sourceGlosses": [
+        "interruption",
+        "discontinuance",
+        "suspension",
+        "stoppage"
+      ],
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "spelling": "出身",
+      "reading": "しゅっしん",
+      "sense": 1,
+      "meaningVi": "Xuất thân; quê quán; nơi từng theo học",
+      "entryId": "1339260",
+      "sourceVersion": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417",
+      "locator": "JMdict#1339260/sense/1",
+      "sourceGlosses": [
+        "one's origin (e.g. city, country, parentage, school)"
+      ],
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "spelling": "出席",
+      "reading": "しゅっせき",
+      "sense": 1,
+      "meaningVi": "Có mặt; tham dự",
+      "entryId": "1339460",
+      "sourceVersion": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417",
+      "locator": "JMdict#1339460/sense/1",
+      "sourceGlosses": [
+        "attendance",
+        "presence",
+        "appearance"
+      ],
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "spelling": "出版",
+      "reading": "しゅっぱん",
+      "sense": 1,
+      "meaningVi": "Xuất bản",
+      "entryId": "1340030",
+      "sourceVersion": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417",
+      "locator": "JMdict#1340030/sense/1",
+      "sourceGlosses": [
+        "publication"
+      ],
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "spelling": "三",
+      "reading": "さん",
+      "sense": 1,
+      "meaningVi": "Ba",
+      "entryId": "1579350",
+      "sourceVersion": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417",
+      "locator": "JMdict#1579350/sense/1",
+      "sourceGlosses": [
+        "three",
+        "3"
+      ],
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "spelling": "三つ",
+      "reading": "みっつ",
+      "sense": 1,
+      "meaningVi": "Ba cái",
+      "entryId": "1299740",
+      "sourceVersion": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417",
+      "locator": "JMdict#1299740/sense/1",
+      "sourceGlosses": [
+        "three"
+      ],
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "spelling": "時",
+      "reading": "とき",
+      "sense": 1,
+      "meaningVi": "Thời gian; lúc; thời điểm",
+      "entryId": "1315840",
+      "sourceVersion": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417",
+      "locator": "JMdict#1315840/sense/1",
+      "sourceGlosses": [
+        "time",
+        "hour",
+        "moment"
+      ],
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "spelling": "時計",
+      "reading": "とけい",
+      "sense": 1,
+      "meaningVi": "Đồng hồ",
+      "entryId": "1316140",
+      "sourceVersion": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417",
+      "locator": "JMdict#1316140/sense/1",
+      "sourceGlosses": [
+        "clock",
+        "watch",
+        "timepiece"
+      ],
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "spelling": "自分",
+      "reading": "じぶん",
+      "sense": 1,
+      "meaningVi": "Bản thân; chính mình",
+      "entryId": "1318610",
+      "sourceVersion": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417",
+      "locator": "JMdict#1318610/sense/1",
+      "sourceGlosses": [
+        "myself",
+        "yourself",
+        "oneself",
+        "himself",
+        "herself"
+      ],
+      "reviewStatus": "editorial-self-review-independent-pending"
+    }
+  ],
+  "mappings": [
+    {
+      "spelling": "動物園",
+      "reading": "どうぶつえん",
+      "wholeWordSource": {
+        "sourceId": "jmdict-lexical",
+        "version": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417",
+        "locator": "JMdict#1451490",
+        "combinationId": "lex-jmdict-1451490:form:c468e0cfe679bf68"
+      },
+      "characterSource": {
+        "sourceId": "kanjidic2",
+        "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+        "components": [
+          {
+            "character": "動",
+            "locator": "KANJIDIC2#動",
+            "kanjiId": "kanji-52D5",
+            "characterIndex": 0,
+            "dictionaryReading": "ドウ",
+            "surfaceReading": "どう",
+            "kind": "exact-dictionary-reading",
+            "method": "editorial-whole-word-and-dictionary-concordance-phase10.1",
+            "reviewStatus": "editorial-self-review-independent-pending"
+          },
+          {
+            "character": "物",
+            "locator": "KANJIDIC2#物",
+            "kanjiId": "kanji-7269",
+            "characterIndex": 1,
+            "dictionaryReading": "ブツ",
+            "surfaceReading": "ぶつ",
+            "kind": "exact-dictionary-reading",
+            "method": "editorial-whole-word-and-dictionary-concordance-phase10.1",
+            "reviewStatus": "editorial-self-review-independent-pending"
+          },
+          {
+            "character": "園",
+            "locator": "KANJIDIC2#園",
+            "kanjiId": "kanji-5712",
+            "characterIndex": 2,
+            "dictionaryReading": "エン",
+            "surfaceReading": "えん",
+            "kind": "exact-dictionary-reading",
+            "method": "editorial-whole-word-and-dictionary-concordance-phase10.1",
+            "reviewStatus": "editorial-self-review-independent-pending"
+          }
+        ]
+      },
+      "method": "Authored positional mapping checked against whole-word kana and dictionary inventory; not an inferred segmenter",
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "spelling": "動物",
+      "reading": "どうぶつ",
+      "wholeWordSource": {
+        "sourceId": "jmdict-lexical",
+        "version": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417",
+        "locator": "JMdict#1451470",
+        "combinationId": "lex-jmdict-1451470:form:a3374580d8567295"
+      },
+      "characterSource": {
+        "sourceId": "kanjidic2",
+        "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+        "components": [
+          {
+            "character": "動",
+            "locator": "KANJIDIC2#動",
+            "kanjiId": "kanji-52D5",
+            "characterIndex": 0,
+            "dictionaryReading": "ドウ",
+            "surfaceReading": "どう",
+            "kind": "exact-dictionary-reading",
+            "method": "editorial-whole-word-and-dictionary-concordance-phase10.1",
+            "reviewStatus": "editorial-self-review-independent-pending"
+          },
+          {
+            "character": "物",
+            "locator": "KANJIDIC2#物",
+            "kanjiId": "kanji-7269",
+            "characterIndex": 1,
+            "dictionaryReading": "ブツ",
+            "surfaceReading": "ぶつ",
+            "kind": "exact-dictionary-reading",
+            "method": "editorial-whole-word-and-dictionary-concordance-phase10.1",
+            "reviewStatus": "editorial-self-review-independent-pending"
+          }
+        ]
+      },
+      "method": "Authored positional mapping checked against whole-word kana and dictionary inventory; not an inferred segmenter",
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "spelling": "運動",
+      "reading": "うんどう",
+      "wholeWordSource": {
+        "sourceId": "jmdict-lexical",
+        "version": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417",
+        "locator": "JMdict#1172910",
+        "combinationId": "lex-jmdict-1172910:form:8502a9e6483c49e4"
+      },
+      "characterSource": {
+        "sourceId": "kanjidic2",
+        "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+        "components": [
+          {
+            "character": "運",
+            "locator": "KANJIDIC2#運",
+            "kanjiId": "kanji-904B",
+            "characterIndex": 0,
+            "dictionaryReading": "ウン",
+            "surfaceReading": "うん",
+            "kind": "exact-dictionary-reading",
+            "method": "editorial-whole-word-and-dictionary-concordance-phase10.1",
+            "reviewStatus": "editorial-self-review-independent-pending"
+          },
+          {
+            "character": "動",
+            "locator": "KANJIDIC2#動",
+            "kanjiId": "kanji-52D5",
+            "characterIndex": 1,
+            "dictionaryReading": "ドウ",
+            "surfaceReading": "どう",
+            "kind": "exact-dictionary-reading",
+            "method": "editorial-whole-word-and-dictionary-concordance-phase10.1",
+            "reviewStatus": "editorial-self-review-independent-pending"
+          }
+        ]
+      },
+      "method": "Authored positional mapping checked against whole-word kana and dictionary inventory; not an inferred segmenter",
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "spelling": "植物",
+      "reading": "しょくぶつ",
+      "wholeWordSource": {
+        "sourceId": "jmdict-lexical",
+        "version": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417",
+        "locator": "JMdict#1357300",
+        "combinationId": "lex-jmdict-1357300:form:4be6b2b5cc832628"
+      },
+      "characterSource": {
+        "sourceId": "kanjidic2",
+        "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+        "components": [
+          {
+            "character": "植",
+            "locator": "KANJIDIC2#植",
+            "kanjiId": "kanji-690D",
+            "characterIndex": 0,
+            "dictionaryReading": "ショク",
+            "surfaceReading": "しょく",
+            "kind": "exact-dictionary-reading",
+            "method": "editorial-whole-word-and-dictionary-concordance-phase10.1",
+            "reviewStatus": "editorial-self-review-independent-pending"
+          },
+          {
+            "character": "物",
+            "locator": "KANJIDIC2#物",
+            "kanjiId": "kanji-7269",
+            "characterIndex": 1,
+            "dictionaryReading": "ブツ",
+            "surfaceReading": "ぶつ",
+            "kind": "exact-dictionary-reading",
+            "method": "editorial-whole-word-and-dictionary-concordance-phase10.1",
+            "reviewStatus": "editorial-self-review-independent-pending"
+          }
+        ]
+      },
+      "method": "Authored positional mapping checked against whole-word kana and dictionary inventory; not an inferred segmenter",
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "spelling": "公園",
+      "reading": "こうえん",
+      "wholeWordSource": {
+        "sourceId": "jmdict-lexical",
+        "version": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417",
+        "locator": "JMdict#1273270",
+        "combinationId": "lex-jmdict-1273270:form:c3f997ee44baf62d"
+      },
+      "characterSource": {
+        "sourceId": "kanjidic2",
+        "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+        "components": [
+          {
+            "character": "公",
+            "locator": "KANJIDIC2#公",
+            "kanjiId": "kanji-516C",
+            "characterIndex": 0,
+            "dictionaryReading": "コウ",
+            "surfaceReading": "こう",
+            "kind": "exact-dictionary-reading",
+            "method": "editorial-whole-word-and-dictionary-concordance-phase10.1",
+            "reviewStatus": "editorial-self-review-independent-pending"
+          },
+          {
+            "character": "園",
+            "locator": "KANJIDIC2#園",
+            "kanjiId": "kanji-5712",
+            "characterIndex": 1,
+            "dictionaryReading": "エン",
+            "surfaceReading": "えん",
+            "kind": "exact-dictionary-reading",
+            "method": "editorial-whole-word-and-dictionary-concordance-phase10.1",
+            "reviewStatus": "editorial-self-review-independent-pending"
+          }
+        ]
+      },
+      "method": "Authored positional mapping checked against whole-word kana and dictionary inventory; not an inferred segmenter",
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "spelling": "教授",
+      "reading": "きょうじゅ",
+      "wholeWordSource": {
+        "sourceId": "jmdict-lexical",
+        "version": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417",
+        "locator": "JMdict#1237160",
+        "combinationId": "lex-jmdict-1237160:form:9703b6e785e2101e"
+      },
+      "characterSource": {
+        "sourceId": "kanjidic2",
+        "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+        "components": [
+          {
+            "character": "教",
+            "locator": "KANJIDIC2#教",
+            "kanjiId": "kanji-6559",
+            "characterIndex": 0,
+            "dictionaryReading": "キョウ",
+            "surfaceReading": "きょう",
+            "kind": "exact-dictionary-reading",
+            "method": "editorial-whole-word-and-dictionary-concordance-phase10.1",
+            "reviewStatus": "editorial-self-review-independent-pending"
+          },
+          {
+            "character": "授",
+            "locator": "KANJIDIC2#授",
+            "kanjiId": "kanji-6388",
+            "characterIndex": 1,
+            "dictionaryReading": "ジュ",
+            "surfaceReading": "じゅ",
+            "kind": "exact-dictionary-reading",
+            "method": "editorial-whole-word-and-dictionary-concordance-phase10.1",
+            "reviewStatus": "editorial-self-review-independent-pending"
+          }
+        ]
+      },
+      "method": "Authored positional mapping checked against whole-word kana and dictionary inventory; not an inferred segmenter",
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "spelling": "助教授",
+      "reading": "じょきょうじゅ",
+      "wholeWordSource": {
+        "sourceId": "jmdict-lexical",
+        "version": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417",
+        "locator": "JMdict#1344550",
+        "combinationId": "lex-jmdict-1344550:form:77a1ab44bdd3fb2a"
+      },
+      "characterSource": {
+        "sourceId": "kanjidic2",
+        "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+        "components": [
+          {
+            "character": "助",
+            "locator": "KANJIDIC2#助",
+            "kanjiId": "kanji-52A9",
+            "characterIndex": 0,
+            "dictionaryReading": "ジョ",
+            "surfaceReading": "じょ",
+            "kind": "exact-dictionary-reading",
+            "method": "editorial-whole-word-and-dictionary-concordance-phase10.1",
+            "reviewStatus": "editorial-self-review-independent-pending"
+          },
+          {
+            "character": "教",
+            "locator": "KANJIDIC2#教",
+            "kanjiId": "kanji-6559",
+            "characterIndex": 1,
+            "dictionaryReading": "キョウ",
+            "surfaceReading": "きょう",
+            "kind": "exact-dictionary-reading",
+            "method": "editorial-whole-word-and-dictionary-concordance-phase10.1",
+            "reviewStatus": "editorial-self-review-independent-pending"
+          },
+          {
+            "character": "授",
+            "locator": "KANJIDIC2#授",
+            "kanjiId": "kanji-6388",
+            "characterIndex": 2,
+            "dictionaryReading": "ジュ",
+            "surfaceReading": "じゅ",
+            "kind": "exact-dictionary-reading",
+            "method": "editorial-whole-word-and-dictionary-concordance-phase10.1",
+            "reviewStatus": "editorial-self-review-independent-pending"
+          }
+        ]
+      },
+      "method": "Authored positional mapping checked against whole-word kana and dictionary inventory; not an inferred segmenter",
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "spelling": "言語",
+      "reading": "げんご",
+      "wholeWordSource": {
+        "sourceId": "jmdict-lexical",
+        "version": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417",
+        "locator": "JMdict#1264420",
+        "combinationId": "lex-jmdict-1264420:form:17edbb29f394d42a"
+      },
+      "characterSource": {
+        "sourceId": "kanjidic2",
+        "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+        "components": [
+          {
+            "character": "言",
+            "locator": "KANJIDIC2#言",
+            "kanjiId": "kanji-8A00",
+            "characterIndex": 0,
+            "dictionaryReading": "ゲン",
+            "surfaceReading": "げん",
+            "kind": "exact-dictionary-reading",
+            "method": "editorial-whole-word-and-dictionary-concordance-phase10.1",
+            "reviewStatus": "editorial-self-review-independent-pending"
+          },
+          {
+            "character": "語",
+            "locator": "KANJIDIC2#語",
+            "kanjiId": "kanji-8A9E",
+            "characterIndex": 1,
+            "dictionaryReading": "ゴ",
+            "surfaceReading": "ご",
+            "kind": "exact-dictionary-reading",
+            "method": "editorial-whole-word-and-dictionary-concordance-phase10.1",
+            "reviewStatus": "editorial-self-review-independent-pending"
+          }
+        ]
+      },
+      "method": "Authored positional mapping checked against whole-word kana and dictionary inventory; not an inferred segmenter",
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "spelling": "英語",
+      "reading": "えいご",
+      "wholeWordSource": {
+        "sourceId": "jmdict-lexical",
+        "version": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417",
+        "locator": "JMdict#1174420",
+        "combinationId": "lex-jmdict-1174420:form:0f7ce836ef7aae9b"
+      },
+      "characterSource": {
+        "sourceId": "kanjidic2",
+        "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+        "components": [
+          {
+            "character": "英",
+            "locator": "KANJIDIC2#英",
+            "kanjiId": "kanji-82F1",
+            "characterIndex": 0,
+            "dictionaryReading": "エイ",
+            "surfaceReading": "えい",
+            "kind": "exact-dictionary-reading",
+            "method": "editorial-whole-word-and-dictionary-concordance-phase10.1",
+            "reviewStatus": "editorial-self-review-independent-pending"
+          },
+          {
+            "character": "語",
+            "locator": "KANJIDIC2#語",
+            "kanjiId": "kanji-8A9E",
+            "characterIndex": 1,
+            "dictionaryReading": "ゴ",
+            "surfaceReading": "ご",
+            "kind": "exact-dictionary-reading",
+            "method": "editorial-whole-word-and-dictionary-concordance-phase10.1",
+            "reviewStatus": "editorial-self-review-independent-pending"
+          }
+        ]
+      },
+      "method": "Authored positional mapping checked against whole-word kana and dictionary inventory; not an inferred segmenter",
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "spelling": "語る",
+      "reading": "かたる",
+      "wholeWordSource": {
+        "sourceId": "jmdict-lexical",
+        "version": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417",
+        "locator": "JMdict#1270990",
+        "combinationId": "lex-jmdict-1270990:form:0898bb13cb2b50c9"
+      },
+      "characterSource": {
+        "sourceId": "kanjidic2",
+        "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+        "components": [
+          {
+            "character": "語",
+            "locator": "KANJIDIC2#語",
+            "kanjiId": "kanji-8A9E",
+            "characterIndex": 0,
+            "dictionaryReading": "かた.る",
+            "surfaceReading": "かた",
+            "kind": "exact-dictionary-reading",
+            "method": "editorial-whole-word-and-dictionary-concordance-phase10.1",
+            "reviewStatus": "editorial-self-review-independent-pending"
+          }
+        ]
+      },
+      "method": "Authored positional mapping checked against whole-word kana and dictionary inventory; not an inferred segmenter",
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "spelling": "授業",
+      "reading": "じゅぎょう",
+      "wholeWordSource": {
+        "sourceId": "jmdict-lexical",
+        "version": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417",
+        "locator": "JMdict#1330290",
+        "combinationId": "lex-jmdict-1330290:form:4c99b14fe21cecbb"
+      },
+      "characterSource": {
+        "sourceId": "kanjidic2",
+        "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+        "components": [
+          {
+            "character": "授",
+            "locator": "KANJIDIC2#授",
+            "kanjiId": "kanji-6388",
+            "characterIndex": 0,
+            "dictionaryReading": "ジュ",
+            "surfaceReading": "じゅ",
+            "kind": "exact-dictionary-reading",
+            "method": "editorial-whole-word-and-dictionary-concordance-phase10.1",
+            "reviewStatus": "editorial-self-review-independent-pending"
+          },
+          {
+            "character": "業",
+            "locator": "KANJIDIC2#業",
+            "kanjiId": "kanji-696D",
+            "characterIndex": 1,
+            "dictionaryReading": "ギョウ",
+            "surfaceReading": "ぎょう",
+            "kind": "exact-dictionary-reading",
+            "method": "editorial-whole-word-and-dictionary-concordance-phase10.1",
+            "reviewStatus": "editorial-self-review-independent-pending"
+          }
+        ]
+      },
+      "method": "Authored positional mapping checked against whole-word kana and dictionary inventory; not an inferred segmenter",
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "spelling": "授ける",
+      "reading": "さずける",
+      "wholeWordSource": {
+        "sourceId": "jmdict-lexical",
+        "version": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417",
+        "locator": "JMdict#1330280",
+        "combinationId": "lex-jmdict-1330280:form:76ac6e27448b1337"
+      },
+      "characterSource": {
+        "sourceId": "kanjidic2",
+        "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+        "components": [
+          {
+            "character": "授",
+            "locator": "KANJIDIC2#授",
+            "kanjiId": "kanji-6388",
+            "characterIndex": 0,
+            "dictionaryReading": "さず.ける",
+            "surfaceReading": "さず",
+            "kind": "exact-dictionary-reading",
+            "method": "editorial-whole-word-and-dictionary-concordance-phase10.1",
+            "reviewStatus": "editorial-self-review-independent-pending"
+          }
+        ]
+      },
+      "method": "Authored positional mapping checked against whole-word kana and dictionary inventory; not an inferred segmenter",
+      "reviewStatus": "editorial-self-review-independent-pending"
+    },
+    {
+      "spelling": "授かる",
+      "reading": "さずかる",
+      "wholeWordSource": {
+        "sourceId": "jmdict-lexical",
+        "version": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417",
+        "locator": "JMdict#1330270",
+        "combinationId": "lex-jmdict-1330270:form:2b5becd95a867c40"
+      },
+      "characterSource": {
+        "sourceId": "kanjidic2",
+        "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+        "components": [
+          {
+            "character": "授",
+            "locator": "KANJIDIC2#授",
+            "kanjiId": "kanji-6388",
+            "characterIndex": 0,
+            "dictionaryReading": "さず.かる",
+            "surfaceReading": "さず",
+            "kind": "exact-dictionary-reading",
+            "method": "editorial-whole-word-and-dictionary-concordance-phase10.1",
+            "reviewStatus": "editorial-self-review-independent-pending"
+          }
+        ]
+      },
+      "method": "Authored positional mapping checked against whole-word kana and dictionary inventory; not an inferred segmenter",
+      "reviewStatus": "editorial-self-review-independent-pending"
+    }
+  ],
+  "issues": [
+    {
+      "words": [
+        "教授",
+        "助教授"
+      ],
+      "noteVi": "Chức danh phụ thuộc thời kỳ và hệ thống giáo dục; không đồng nhất danh xưng hoặc chức danh Việt chỉ vì Hán Việt giống nhau."
+    },
+    {
+      "words": [
+        "今日",
+        "大人",
+        "明日"
+      ],
+      "noteVi": "Giữ kana nguyên từ và trạng thái unresolved; không ghép âm từng chữ."
+    },
+    {
+      "noteVi": "42 dòng nghĩa được tự rà soát từ gloss ở đúng sense nguồn; không phải thẩm định ngôn ngữ độc lập, không tuyên bố đầy đủ mọi sense."
+    }
+  ]
+}

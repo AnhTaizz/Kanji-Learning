@@ -1,0 +1,1572 @@
+{
+  "seed": 901,
+  "scope": {
+    "kanji": 24,
+    "cards": 48,
+    "types": [
+      "kanji-meaning",
+      "kanji-hanviet"
+    ],
+    "source": "N5 first 24 canonical records; exact source cards unchanged"
+  },
+  "results": [
+    {
+      "profile": {
+        "name": "steady",
+        "days": 90,
+        "minutes": 15,
+        "maxNewKanji": 3,
+        "maxNewCards": 6,
+        "again": 0.15,
+        "miss": 0
+      },
+      "days": [
+        {
+          "day": 0,
+          "newCards": 6,
+          "newKanji": 3,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 6,
+          "bytes": 6366
+        },
+        {
+          "day": 1,
+          "newCards": 6,
+          "newKanji": 3,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 13,
+          "bytes": 14423
+        },
+        {
+          "day": 2,
+          "newCards": 6,
+          "newKanji": 3,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 12,
+          "bytes": 21996
+        },
+        {
+          "day": 3,
+          "newCards": 6,
+          "newKanji": 3,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 19,
+          "bytes": 32152
+        },
+        {
+          "day": 4,
+          "newCards": 6,
+          "newKanji": 3,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 19,
+          "bytes": 42287
+        },
+        {
+          "day": 5,
+          "newCards": 6,
+          "newKanji": 3,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 20,
+          "bytes": 52727
+        },
+        {
+          "day": 6,
+          "newCards": 6,
+          "newKanji": 3,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 21,
+          "bytes": 63632
+        },
+        {
+          "day": 7,
+          "newCards": 6,
+          "newKanji": 3,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 21,
+          "bytes": 74784
+        },
+        {
+          "day": 8,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 16,
+          "bytes": 80624
+        },
+        {
+          "day": 9,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 3,
+          "bytes": 81581
+        },
+        {
+          "day": 10,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 16,
+          "bytes": 87719
+        },
+        {
+          "day": 11,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 0,
+          "bytes": 87719
+        },
+        {
+          "day": 12,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 1,
+          "bytes": 87907
+        },
+        {
+          "day": 13,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 7,
+          "bytes": 90739
+        },
+        {
+          "day": 14,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 8,
+          "bytes": 93844
+        },
+        {
+          "day": 15,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 3,
+          "bytes": 94884
+        },
+        {
+          "day": 16,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 6,
+          "bytes": 97309
+        },
+        {
+          "day": 17,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 8,
+          "bytes": 100365
+        },
+        {
+          "day": 18,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 8,
+          "bytes": 103390
+        },
+        {
+          "day": 19,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 2,
+          "bytes": 39391
+        },
+        {
+          "day": 20,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 8,
+          "bytes": 42772
+        },
+        {
+          "day": 21,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 7,
+          "bytes": 45344
+        },
+        {
+          "day": 22,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 6,
+          "bytes": 47613
+        },
+        {
+          "day": 23,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 3,
+          "bytes": 48695
+        },
+        {
+          "day": 24,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 3,
+          "bytes": 49855
+        },
+        {
+          "day": 25,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 11,
+          "bytes": 54197
+        },
+        {
+          "day": 26,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 1,
+          "bytes": 54411
+        },
+        {
+          "day": 27,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 3,
+          "bytes": 55641
+        },
+        {
+          "day": 28,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 7,
+          "bytes": 58320
+        },
+        {
+          "day": 29,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 3,
+          "bytes": 59446
+        },
+        {
+          "day": 30,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 5,
+          "bytes": 61444
+        },
+        {
+          "day": 31,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 3,
+          "bytes": 62542
+        },
+        {
+          "day": 32,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 3,
+          "bytes": 63660
+        },
+        {
+          "day": 33,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 5,
+          "bytes": 65502
+        },
+        {
+          "day": 34,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 3,
+          "bytes": 66627
+        },
+        {
+          "day": 35,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 1,
+          "bytes": 67039
+        },
+        {
+          "day": 36,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 4,
+          "bytes": 68521
+        },
+        {
+          "day": 37,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 0,
+          "bytes": 68521
+        },
+        {
+          "day": 38,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 5,
+          "bytes": 70473
+        },
+        {
+          "day": 39,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 0,
+          "bytes": 70473
+        },
+        {
+          "day": 40,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 6,
+          "bytes": 72792
+        },
+        {
+          "day": 41,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 3,
+          "bytes": 73900
+        },
+        {
+          "day": 42,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 2,
+          "bytes": 74648
+        },
+        {
+          "day": 43,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 2,
+          "bytes": 75458
+        },
+        {
+          "day": 44,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 2,
+          "bytes": 76217
+        },
+        {
+          "day": 45,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 2,
+          "bytes": 76937
+        },
+        {
+          "day": 46,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 0,
+          "bytes": 76937
+        },
+        {
+          "day": 47,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 1,
+          "bytes": 77288
+        },
+        {
+          "day": 48,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 1,
+          "bytes": 77601
+        },
+        {
+          "day": 49,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 0,
+          "bytes": 77601
+        },
+        {
+          "day": 50,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 3,
+          "bytes": 78813
+        },
+        {
+          "day": 51,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 2,
+          "bytes": 79517
+        },
+        {
+          "day": 52,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 3,
+          "bytes": 80637
+        },
+        {
+          "day": 53,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 0,
+          "bytes": 80637
+        },
+        {
+          "day": 54,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 3,
+          "bytes": 81767
+        },
+        {
+          "day": 55,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 0,
+          "bytes": 81767
+        },
+        {
+          "day": 56,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 7,
+          "bytes": 84544
+        },
+        {
+          "day": 57,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 3,
+          "bytes": 85662
+        },
+        {
+          "day": 58,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 2,
+          "bytes": 86407
+        },
+        {
+          "day": 59,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 6,
+          "bytes": 88689
+        },
+        {
+          "day": 60,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 2,
+          "bytes": 89419
+        },
+        {
+          "day": 61,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 5,
+          "bytes": 91529
+        },
+        {
+          "day": 62,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 0,
+          "bytes": 91529
+        },
+        {
+          "day": 63,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 1,
+          "bytes": 91834
+        },
+        {
+          "day": 64,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 1,
+          "bytes": 92218
+        },
+        {
+          "day": 65,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 5,
+          "bytes": 94204
+        },
+        {
+          "day": 66,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 0,
+          "bytes": 94204
+        },
+        {
+          "day": 67,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 3,
+          "bytes": 95389
+        },
+        {
+          "day": 68,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 8,
+          "bytes": 98548
+        },
+        {
+          "day": 69,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 2,
+          "bytes": 99189
+        },
+        {
+          "day": 70,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 2,
+          "bytes": 99970
+        },
+        {
+          "day": 71,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 2,
+          "bytes": 100685
+        },
+        {
+          "day": 72,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 1,
+          "bytes": 101072
+        },
+        {
+          "day": 73,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 0,
+          "bytes": 101072
+        },
+        {
+          "day": 74,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 0,
+          "bytes": 101072
+        },
+        {
+          "day": 75,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 0,
+          "bytes": 101072
+        },
+        {
+          "day": 76,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 3,
+          "bytes": 102273
+        },
+        {
+          "day": 77,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 1,
+          "bytes": 102563
+        },
+        {
+          "day": 78,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 0,
+          "bytes": 102563
+        },
+        {
+          "day": 79,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 0,
+          "bytes": 102563
+        },
+        {
+          "day": 80,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 1,
+          "bytes": 102969
+        },
+        {
+          "day": 81,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 0,
+          "bytes": 102969
+        },
+        {
+          "day": 82,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 4,
+          "bytes": 104510
+        },
+        {
+          "day": 83,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 0,
+          "bytes": 104510
+        },
+        {
+          "day": 84,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 0,
+          "bytes": 104510
+        },
+        {
+          "day": 85,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 3,
+          "bytes": 105676
+        },
+        {
+          "day": 86,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 1,
+          "bytes": 106002
+        },
+        {
+          "day": 87,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 2,
+          "bytes": 106747
+        },
+        {
+          "day": 88,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 0,
+          "bytes": 106747
+        },
+        {
+          "day": 89,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 1,
+          "bytes": 107139
+        }
+      ],
+      "totalReviews": 386,
+      "archives": 1,
+      "peakPackedBytes": 107139,
+      "restoredAll": true,
+      "finalDue": 0,
+      "knownCards": 48
+    },
+    {
+      "profile": {
+        "name": "interrupted",
+        "days": 60,
+        "minutes": 10,
+        "maxNewKanji": 2,
+        "maxNewCards": 4,
+        "again": 0.35,
+        "miss": 4
+      },
+      "days": [
+        {
+          "day": 0,
+          "skippedDay": true,
+          "due": 0
+        },
+        {
+          "day": 1,
+          "newCards": 4,
+          "newKanji": 2,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 4,
+          "bytes": 4596
+        },
+        {
+          "day": 2,
+          "newCards": 4,
+          "newKanji": 2,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 8,
+          "bytes": 9787
+        },
+        {
+          "day": 3,
+          "newCards": 4,
+          "newKanji": 2,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 13,
+          "bytes": 16596
+        },
+        {
+          "day": 4,
+          "skippedDay": true,
+          "due": 4
+        },
+        {
+          "day": 5,
+          "newCards": 4,
+          "newKanji": 2,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 19,
+          "bytes": 25798
+        },
+        {
+          "day": 6,
+          "newCards": 4,
+          "newKanji": 2,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 20,
+          "bytes": 35512
+        },
+        {
+          "day": 7,
+          "newCards": 4,
+          "newKanji": 2,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 22,
+          "bytes": 45699
+        },
+        {
+          "day": 8,
+          "skippedDay": true,
+          "due": 11
+        },
+        {
+          "day": 9,
+          "newCards": 4,
+          "newKanji": 2,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 26,
+          "bytes": 57742
+        },
+        {
+          "day": 10,
+          "newCards": 4,
+          "newKanji": 2,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 24,
+          "bytes": 68945
+        },
+        {
+          "day": 11,
+          "newCards": 4,
+          "newKanji": 2,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 17,
+          "bytes": 77345
+        },
+        {
+          "day": 12,
+          "skippedDay": true,
+          "due": 9
+        },
+        {
+          "day": 13,
+          "newCards": 2,
+          "newKanji": 2,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 30,
+          "bytes": 90460
+        },
+        {
+          "day": 14,
+          "newCards": 4,
+          "newKanji": 2,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 18,
+          "bytes": 98828
+        },
+        {
+          "day": 15,
+          "newCards": 4,
+          "newKanji": 2,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 27,
+          "bytes": 48959
+        },
+        {
+          "day": 16,
+          "skippedDay": true,
+          "due": 11
+        },
+        {
+          "day": 17,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 30,
+          "bytes": 61193
+        },
+        {
+          "day": 18,
+          "newCards": 2,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 19,
+          "bytes": 68904
+        },
+        {
+          "day": 19,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 20,
+          "bytes": 76633
+        },
+        {
+          "day": 20,
+          "skippedDay": true,
+          "due": 11
+        },
+        {
+          "day": 21,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 24,
+          "bytes": 86078
+        },
+        {
+          "day": 22,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 14,
+          "bytes": 91258
+        },
+        {
+          "day": 23,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 8,
+          "bytes": 94234
+        },
+        {
+          "day": 24,
+          "skippedDay": true,
+          "due": 13
+        },
+        {
+          "day": 25,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 25,
+          "bytes": 104239
+        },
+        {
+          "day": 26,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 7,
+          "bytes": 106587
+        },
+        {
+          "day": 27,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 17,
+          "bytes": 113253
+        },
+        {
+          "day": 28,
+          "skippedDay": true,
+          "due": 8
+        },
+        {
+          "day": 29,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 18,
+          "bytes": 120397
+        },
+        {
+          "day": 30,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 17,
+          "bytes": 46228
+        },
+        {
+          "day": 31,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 10,
+          "bytes": 49788
+        },
+        {
+          "day": 32,
+          "skippedDay": true,
+          "due": 4
+        },
+        {
+          "day": 33,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 17,
+          "bytes": 56699
+        },
+        {
+          "day": 34,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 11,
+          "bytes": 60723
+        },
+        {
+          "day": 35,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 18,
+          "bytes": 67693
+        },
+        {
+          "day": 36,
+          "skippedDay": true,
+          "due": 5
+        },
+        {
+          "day": 37,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 18,
+          "bytes": 74860
+        },
+        {
+          "day": 38,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 13,
+          "bytes": 79726
+        },
+        {
+          "day": 39,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 14,
+          "bytes": 85120
+        },
+        {
+          "day": 40,
+          "skippedDay": true,
+          "due": 7
+        },
+        {
+          "day": 41,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 15,
+          "bytes": 91177
+        },
+        {
+          "day": 42,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 12,
+          "bytes": 95655
+        },
+        {
+          "day": 43,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 7,
+          "bytes": 98258
+        },
+        {
+          "day": 44,
+          "skippedDay": true,
+          "due": 9
+        },
+        {
+          "day": 45,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 18,
+          "bytes": 105581
+        },
+        {
+          "day": 46,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 12,
+          "bytes": 110015
+        },
+        {
+          "day": 47,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 14,
+          "bytes": 115359
+        },
+        {
+          "day": 48,
+          "skippedDay": true,
+          "due": 2
+        },
+        {
+          "day": 49,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 15,
+          "bytes": 121199
+        },
+        {
+          "day": 50,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 14,
+          "bytes": 45354
+        },
+        {
+          "day": 51,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 12,
+          "bytes": 49613
+        },
+        {
+          "day": 52,
+          "skippedDay": true,
+          "due": 9
+        },
+        {
+          "day": 53,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 21,
+          "bytes": 58244
+        },
+        {
+          "day": 54,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 11,
+          "bytes": 62189
+        },
+        {
+          "day": 55,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 15,
+          "bytes": 67976
+        },
+        {
+          "day": 56,
+          "skippedDay": true,
+          "due": 5
+        },
+        {
+          "day": 57,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 17,
+          "bytes": 74936
+        },
+        {
+          "day": 58,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 13,
+          "bytes": 79748
+        },
+        {
+          "day": 59,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 8,
+          "bytes": 82643
+        }
+      ],
+      "totalReviews": 732,
+      "archives": 3,
+      "peakPackedBytes": 121199,
+      "restoredAll": true,
+      "finalDue": 0,
+      "knownCards": 48
+    },
+    {
+      "profile": {
+        "name": "small-session",
+        "days": 30,
+        "minutes": 5,
+        "maxNewKanji": 1,
+        "maxNewCards": 2,
+        "again": 0.5,
+        "miss": 2
+      },
+      "days": [
+        {
+          "day": 0,
+          "skippedDay": true,
+          "due": 0
+        },
+        {
+          "day": 1,
+          "newCards": 2,
+          "newKanji": 1,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 2,
+          "bytes": 2841
+        },
+        {
+          "day": 2,
+          "skippedDay": true,
+          "due": 2
+        },
+        {
+          "day": 3,
+          "newCards": 2,
+          "newKanji": 1,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 4,
+          "bytes": 5448
+        },
+        {
+          "day": 4,
+          "skippedDay": true,
+          "due": 2
+        },
+        {
+          "day": 5,
+          "newCards": 2,
+          "newKanji": 1,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 6,
+          "bytes": 8669
+        },
+        {
+          "day": 6,
+          "skippedDay": true,
+          "due": 3
+        },
+        {
+          "day": 7,
+          "newCards": 2,
+          "newKanji": 1,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 10,
+          "bytes": 13382
+        },
+        {
+          "day": 8,
+          "skippedDay": true,
+          "due": 4
+        },
+        {
+          "day": 9,
+          "newCards": 2,
+          "newKanji": 1,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 8,
+          "bytes": 17445
+        },
+        {
+          "day": 10,
+          "skippedDay": true,
+          "due": 5
+        },
+        {
+          "day": 11,
+          "newCards": 2,
+          "newKanji": 1,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 10,
+          "bytes": 22262
+        },
+        {
+          "day": 12,
+          "skippedDay": true,
+          "due": 6
+        },
+        {
+          "day": 13,
+          "newCards": 2,
+          "newKanji": 1,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 11,
+          "bytes": 27638
+        },
+        {
+          "day": 14,
+          "skippedDay": true,
+          "due": 6
+        },
+        {
+          "day": 15,
+          "newCards": 2,
+          "newKanji": 1,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 13,
+          "bytes": 33601
+        },
+        {
+          "day": 16,
+          "skippedDay": true,
+          "due": 7
+        },
+        {
+          "day": 17,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 1,
+          "overdue": 0,
+          "reviews": 15,
+          "bytes": 39647
+        },
+        {
+          "day": 18,
+          "skippedDay": true,
+          "due": 8
+        },
+        {
+          "day": 19,
+          "newCards": 1,
+          "newKanji": 1,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 15,
+          "bytes": 45932
+        },
+        {
+          "day": 20,
+          "skippedDay": true,
+          "due": 8
+        },
+        {
+          "day": 21,
+          "newCards": 2,
+          "newKanji": 1,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 14,
+          "bytes": 52341
+        },
+        {
+          "day": 22,
+          "skippedDay": true,
+          "due": 9
+        },
+        {
+          "day": 23,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 1,
+          "overdue": 0,
+          "reviews": 15,
+          "bytes": 58499
+        },
+        {
+          "day": 24,
+          "skippedDay": true,
+          "due": 7
+        },
+        {
+          "day": 25,
+          "newCards": 2,
+          "newKanji": 1,
+          "due": 0,
+          "overdue": 0,
+          "reviews": 15,
+          "bytes": 64998
+        },
+        {
+          "day": 26,
+          "skippedDay": true,
+          "due": 6
+        },
+        {
+          "day": 27,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 6,
+          "overdue": 4,
+          "reviews": 15,
+          "bytes": 71058
+        },
+        {
+          "day": 28,
+          "skippedDay": true,
+          "due": 10
+        },
+        {
+          "day": 29,
+          "newCards": 0,
+          "newKanji": 0,
+          "due": 2,
+          "overdue": 1,
+          "reviews": 15,
+          "bytes": 76826
+        }
+      ],
+      "totalReviews": 168,
+      "archives": 0,
+      "peakPackedBytes": 76826,
+      "restoredAll": true,
+      "finalDue": 2,
+      "knownCards": 21
+    }
+  ],
+  "note": "Deterministic software simulation with fake clock, 30/60/90 days. Synthetic ratings and interruptions exercise queues/budgets/archive recovery; not a learning efficacy or human memory study."
+}

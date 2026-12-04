@@ -1,0 +1,91 @@
+{
+  "results": [
+    {
+      "name": "Offline startup decodes complete bundle with vocabulary index still lazy",
+      "status": "PASS"
+    },
+    {
+      "name": "All N4/N3 and selected N2/N1 meanings appear in Vietnamese with review labels",
+      "status": "PASS"
+    },
+    {
+      "name": "Vocabulary tab initializes once, paginates and preserves separate OpenJLPT references",
+      "status": "PASS"
+    },
+    {
+      "name": "Per-Kanji word query and translated filter survive Graph and Compare navigation",
+      "status": "PASS"
+    },
+    {
+      "name": "Reading Map 生 includes source readings, actual vocabulary and labelled changes",
+      "status": "PASS"
+    },
+    {
+      "name": "Global lexical search supports spelling kana and accent-insensitive Vietnamese",
+      "status": "PASS"
+    },
+    {
+      "name": "One school lexical record is reachable from both Kanji",
+      "status": "PASS"
+    },
+    {
+      "name": "Exact spelling/reading/sense changes keep 今日 きょう separate from modern-day こんにち",
+      "status": "PASS"
+    },
+    {
+      "name": "Jukujikun/ateji examples remain whole-word without fake individual assignments",
+      "status": "PASS"
+    },
+    {
+      "name": "Missing Vietnamese is an explicit gap, English remains inside source evidence",
+      "status": "PASS"
+    },
+    {
+      "name": "Reading Mode toggles whole-word furigana and Vietnamese translation",
+      "status": "PASS"
+    },
+    {
+      "name": "Sentence Kanji navigation opens exact graph and returns to same sentence/toggles",
+      "status": "PASS"
+    },
+    {
+      "name": "Clicking a target word opens linked lexical form/sense without changing sentence",
+      "status": "PASS"
+    },
+    {
+      "name": "Pasted text stays literal/private, with exact canonical character lookup only",
+      "status": "PASS"
+    },
+    {
+      "name": "Existing 18 Bridge records navigate to exact canonical lexical record",
+      "status": "PASS"
+    },
+    {
+      "name": "Review queue export has batch/source/review data without personal progress",
+      "status": "PASS"
+    },
+    {
+      "name": "Progress/notes/personal mnemonic remain atomic and round-trip while reading",
+      "status": "PASS"
+    },
+    {
+      "name": "Desktop tablet mobile and light/dark Reading Mode fit with reachable tools",
+      "status": "PASS"
+    },
+    {
+      "name": "Reading shortcuts ignore Japanese IME and text entry",
+      "status": "PASS"
+    },
+    {
+      "name": "No HTTP runtime or browser console/page errors across Phase 7 journeys",
+      "status": "PASS"
+    }
+  ],
+  "summary": {
+    "pass": 20,
+    "fail": 0
+  },
+  "browser": "158.0.8127.38",
+  "independentLinguisticReview": "NOT RUN",
+  "note": "Source concordance and UI integration, not native-speaker review, sentence accuracy certification or handwriting evaluation."
+}

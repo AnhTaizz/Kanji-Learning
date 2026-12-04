@@ -1,0 +1,24 @@
+{
+  "results": [
+    {
+      "name": "Curated 3-variant mnemonics validate cleanly via mnemonic_data.py",
+      "status": "PASS"
+    },
+    {
+      "name": "Every curated mnemonic has 3 substantively distinct Vietnamese variants and historicalEtymology=false",
+      "status": "PASS"
+    },
+    {
+      "name": "Offline HTML embeds mnemonicVariantsDataset and ux-redesign styles",
+      "status": "PASS"
+    },
+    {
+      "name": "Phase 10.2 UX redesign does not mutate protected Phase 7 data or engines",
+      "status": "PASS"
+    }
+  ],
+  "summary": {
+    "pass": 4,
+    "fail": 0
+  }
+}

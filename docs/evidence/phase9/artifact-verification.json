@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "baseline": "344daeace5087a02587c81da72f2b89b370f5d6b",
+  "artifact": {
+    "path": "Kanji_N5-N1_Workspace.html",
+    "bytes": 20810361,
+    "sha256": "b1ad1c77840b1b4c8e46b68a8a3170d0aaa16394b8526dbc672f31da55f17d56"
+  },
+  "dataPathsChangedSinceBaseline": [],
+  "protectedEnginesChanged": [],
+  "gates": {
+    "data": {
+      "pass": 9,
+      "fail": 0
+    },
+    "api": {
+      "pass": 13,
+      "fail": 0
+    },
+    "browser": {
+      "pass": 13,
+      "fail": 0
+    }
+  },
+  "browserChecks": 230,
+  "apiChecks": 165,
+  "syntaxFiles": 72,
+  "buildPython": "MinGW Python 3.9.13, baseline interpreter",
+  "note": "LF-normalized tracked data equality; not linguistic or real handwriting review."
+}

@@ -1,0 +1,21 @@
+{
+  "htmlBytes": 20584362,
+  "embeddedExclusiveBytes": {
+    "kanjiDataset": 18954358,
+    "recognitionDataset": 1375943,
+    "runtimeCode": 166929,
+    "styles": 58247,
+    "shellAndRemainingBytes": 28885
+  },
+  "canonicalJsonBytes": 34425401,
+  "canonicalCategoryBytes": {
+    "graph": 17726358,
+    "sentences": 195573,
+    "editorialVietnameseKanjiFields": 834385,
+    "editorialVietnameseSenseFields": 131073,
+    "vocabularyRemaining": 8526651,
+    "kanjiCoreLegacyLearningAndSourceMetadata": 7011361
+  },
+  "recognitionSeparateJsonBytes": 1375880,
+  "note": "Canonical categories are successive serialized byte differences and sum exactly to compact canonical JSON. Editorial field categories include their evidence/previous values/empty-field overhead; remaining core includes older learning/legacy/source metadata. Embedded exclusive blocks sum exactly to HTML. No data/evidence removed; lexical indexes initialize lazily."
+}

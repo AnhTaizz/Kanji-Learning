@@ -1,0 +1,47 @@
+<section id="practicePanel" class="panel practice-panel" hidden aria-labelledby="practiceTitle">
+ <header class="practice-heading"><div><span class="eyebrow">HỌC VÀ ÔN MỖI NGÀY</span><h2 id="practiceTitle">Từng thẻ, một điều nhớ.</h2><p class="hint">Nghĩa, cách đọc và viết có lịch riêng. Tiến độ Kanji cũ vẫn do bạn đánh dấu.</p></div></header>
+ <p id="practiceNotice" role="status" aria-live="polite"></p>
+ <div id="practiceDashboard">
+  <section id="practiceSimpleHero" class="practice-simple-hero" aria-label="Ôn tập hôm nay">
+   <div id="practiceHeroCounts" class="practice-hero-counts"></div>
+   <div class="practice-hero-cta">
+    <button class="btn primary" id="practicePrimaryStart">Bắt đầu ôn</button>
+    <button class="btn" id="practiceFreeBtn">Luyện tự do (không đổi SRS)</button>
+   </div>
+  </section>
+  <div id="practicePresets" class="practice-presets" role="group" aria-label="Chọn nhanh dạng luyện">
+   <button class="practice-preset-btn" data-practice-preset="kanji-meaning" aria-pressed="true"><strong>1. Nghĩa &amp; Hán Việt</strong><small>Nhìn chữ nhớ nghĩa</small></button>
+   <button class="practice-preset-btn" data-practice-preset="kanji-reading" aria-pressed="false"><strong>2. Nhớ cách đọc</strong><small>Âm On &amp; Kun</small></button>
+   <button class="practice-preset-btn" data-practice-preset="hanviet-kanji" aria-pressed="false"><strong>3. Nhìn nghĩa nhớ Kanji</strong><small>Hồi tưởng mặt chữ</small></button>
+   <button class="practice-preset-btn" data-practice-preset="guided-trace" aria-pressed="false"><strong>4. Luyện viết</strong><small>Tập viết theo nét</small></button>
+   <button class="practice-preset-btn" data-practice-preset="confusion" aria-pressed="false"><strong>5. Phân biệt chữ</strong><small>Các cặp dễ nhầm</small></button>
+   <button class="practice-preset-btn" data-practice-preset="builder-recall" aria-pressed="false"><strong>6. Ghép chữ</strong><small>Lắp thành phần cấu tạo</small></button>
+  </div>
+  <section id="learnerPanel" class="learner-panel" aria-label="Lộ trình cá nhân"><nav id="learnerNav" class="learner-nav" aria-label="Vùng học cá nhân"></nav><div id="learnerBody"></div></section>
+  <div id="practiceStats" class="practice-stats"></div>
+  <div class="practice-actions"><button class="btn primary" id="practiceDue">Ôn thẻ đến hạn</button><button class="btn" id="practiceNew">Học thẻ mới</button><button class="btn" id="practiceResume" hidden>Tiếp tục phiên</button></div>
+  <div class="practice-dashboard-grid">
+   <section class="practice-box"><h3>Chọn phần muốn luyện</h3>
+    <fieldset id="practiceLevels"><legend>Cấp nguồn của Kanji</legend><label><input type="checkbox" value="N5" checked>N5</label><label><input type="checkbox" value="N4">N4</label><label><input type="checkbox" value="N3">N3</label><label><input type="checkbox" value="N2">N2</label><label><input type="checkbox" value="N1">N1</label></fieldset><p class="hint">Chọn cả 5 cấp để bỏ giới hạn cấp, gồm cả dạng từ không có chữ trong bộ 2.383 Kanji. Không tự gán cấp JLPT cho từ.</p>
+    <div class="practice-filters"><label>Dạng bài<select id="practiceType"></select></label><label>Chủ đề<select id="practiceTopic"><option value="">Mọi chủ đề</option></select></label><label>Bộ thủ<select id="practiceRadical"><option value="">Mọi bộ thủ</option></select></label><label>Họ chứa thành phần<input id="practiceFamily" placeholder="Ví dụ 木" lang="ja"></label></div>
+    <label class="practice-check"><input type="checkbox" id="practiceLibraryScope">Giao với bộ lọc và tìm kiếm thư viện hiện tại</label><p class="hint" id="practiceScope"></p>
+    <p class="hint">Thẻ đến hạn luôn đứng trước thẻ mới trong phạm vi chọn. Tối đa 200 thẻ mỗi phiên; thống kê vẫn tính toàn bộ thẻ quá hạn.</p>
+   </section>
+   <section class="practice-box"><h3>Nhịp học của bạn</h3><div class="practice-filters"><label>Thẻ mới / ngày<input id="practiceDailyLimit" type="number" min="0" max="200" value="10"></label><label>Mức ghi nhớ mục tiêu<select id="practiceRetention"><option value="0.8">80%</option><option value="0.85">85%</option><option value="0.9" selected>90%</option><option value="0.95">95%</option></select></label><label>Múi giờ ngày học<input id="practiceTimezone" aria-label="Múi giờ ngày học"></label></div><button class="btn" id="practiceSaveSettings">Lưu cấu hình</button><p class="hint">10 thẻ mới có thể thuộc ít hơn 10 Kanji. Múi giờ dùng cho giới hạn ngày; hạn ôn lưu theo thời điểm UTC.</p><div id="practiceUpcoming"></div></section>
+  </div>
+  <details class="practice-box"><summary>Thống kê theo cách trả lời và cấp</summary><div id="practiceAnalytics"></div></details>
+  <details class="practice-box"><summary>Lưu và sao lưu tiến độ</summary><p>Lịch sử được giữ trên thiết bị. Ngưỡng an toàn là 3 MiB cho phần ôn tập; nếu đầy, lượt mới chưa được ghi. Vào Dữ liệu và backup để xuất và kiểm chứng archive trước khi thu gọn lịch sử.</p><button class="btn" id="practiceExport">Xuất đầy đủ tiến độ và lịch ôn</button><p class="hint">Lịch nội dung cũ được giữ riêng khi đáp án thay đổi. Không tự xóa lịch sử. Dữ liệu phụ thuộc trình duyệt và đường dẫn file; hãy sao lưu định kỳ.</p></details>
+  <div class="practice-legacy"><button class="btn" id="flashBtn">Flashcard trạng thái cũ</button><span class="hint">Giữ thao tác cũ, không ghi review SRS.</span></div>
+ </div>
+ <section id="practiceSession" hidden aria-labelledby="practiceQuestionTitle">
+  <div class="practice-session-toolbar"><span id="practiceSessionCount"></span><button class="btn" id="practiceHome">Hôm nay</button><button class="btn" id="practicePause">Tạm dừng</button><button class="btn" id="practiceSkip">Bỏ qua</button><button class="btn" id="practiceUndo">Hoàn tác đánh giá cuối</button></div>
+  <div id="practicePaused" class="practice-box" hidden><h3>Phiên đang tạm dừng</h3><p>Đáp án đang nhập được giữ. Mở lại để tiếp tục.</p><button class="btn primary" id="practiceContinue">Tiếp tục</button></div>
+  <div id="practiceQuestionArea"><p id="practiceTypeLabel" class="eyebrow"></p><h3 id="practiceQuestionTitle"></h3><div id="practicePrompt" class="practice-prompt" lang="ja"></div>
+   <div id="practiceResponse"></div><div id="practiceBuilder" hidden></div><div id="practiceWriting" hidden></div>
+   <div class="practice-actions"><button class="btn" id="practiceCheck">Kiểm tra câu trả lời</button><button class="btn primary" id="practiceReveal">Hiện đáp án · tự đánh giá</button></div>
+   <div id="practiceAnswer" class="practice-answer" hidden></div><div id="practiceRatings" class="practice-ratings" hidden></div>
+   <details class="practice-extra-tools"><summary>Tra cứu và gợi ý</summary><div class="practice-actions practice-study-tools"><button class="btn" id="practiceWord" hidden>Tra nguyên từ</button><button class="btn" id="practiceGraph">Tra chi tiết / đồ thị</button><button class="btn" id="practiceCompare">Mở so sánh</button></div><p class="hint" id="practiceHintLabel">Tra cứu hoặc dùng gợi ý chuyển lượt này sang tự đánh giá có trợ giúp.</p></details>
+  </div>
+  <div id="practiceResults" class="practice-box" hidden></div>
+ </section>
+</section>

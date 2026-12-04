@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "reviewStatus": "llm-source-review-human-review-pending",
+  "sha256": "7e6874544674d027c92a8c1fe2dabea1e7c582e13efcc3201fbbff8cefd51f97",
+  "records": [
+    {
+      "nodeId": "radical-63",
+      "character": "戶",
+      "dictionaryLiteral": "戸",
+      "sourceVersion": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+      "sourceGlossesEn": [
+        "door",
+        "counter for houses",
+        "door radical (no. 63)"
+      ],
+      "meaningVi": "Cửa",
+      "identityReference": "https://crd.ndl.go.jp/reference/entry/reference/show?asc=desc&fi=3_%E6%96%87%E7%8C%AE%E7%B4%B9%E4%BB%8B+6_0+8_23+4_%E8%A8%80%E8%91%89&id=1000347804&lsmp=1&mcbt=200&mcmd=200&mcup=200&oldasc=desc&oldmc=25&oldst=update&page=ref_view&rnk=1&st=update",
+      "meaningReference": "https://www.kanjipedia.jp/kanji/0002022000",
+      "version": "undated dictionary page; consulted 2026-12-03; NDL record 1000347804 for 戶",
+      "transformation": "Đối chiếu quan hệ dạng cũ/mới Nhật rồi biên soạn nhãn nghĩa ngắn từ nghĩa nguồn. Chỉ áp dụng nhãn cho đúng bộ thủ; không chuyển số nét, cách đọc, Unicode hay cạnh cấu tạo. Xanh chỉ màu あお, không ép thành xanh lam hoặc xanh lá.",
+      "rights": "Bibliographic references and identity facts only; no external definitions copied. Vietnamese project paraphrase CC-BY-SA-4.0; independent human review pending."
+    },
+    {
+      "nodeId": "radical-174",
+      "character": "靑",
+      "dictionaryLiteral": "青",
+      "sourceVersion": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+      "sourceGlossesEn": [
+        "blue",
+        "green"
+      ],
+      "meaningVi": "Xanh",
+      "identityReference": "https://www.kanjipedia.jp/kanji/0003865600",
+      "meaningReference": "https://www.kanjipedia.jp/kanji/0003865600",
+      "version": "undated dictionary page; consulted 2026-12-03; NDL record 1000347804 for 戶",
+      "transformation": "Đối chiếu quan hệ dạng cũ/mới Nhật rồi biên soạn nhãn nghĩa ngắn từ nghĩa nguồn. Chỉ áp dụng nhãn cho đúng bộ thủ; không chuyển số nét, cách đọc, Unicode hay cạnh cấu tạo. Xanh chỉ màu あお, không ép thành xanh lam hoặc xanh lá.",
+      "rights": "Bibliographic references and identity facts only; no external definitions copied. Vietnamese project paraphrase CC-BY-SA-4.0; independent human review pending."
+    }
+  ]
+}

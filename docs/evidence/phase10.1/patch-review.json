@@ -1,0 +1,25 @@
+{
+  "baseline": "18cc81f9dc5782a348450774994221362f53ada7",
+  "anchors": "PASS",
+  "syntax": "PASS",
+  "files": [
+    "workspace.js",
+    "lexical-engine.js",
+    "lexical-ui.js",
+    "workspace-shell.js",
+    "graph-ui.js",
+    "app-shell.html",
+    "polish.css",
+    "handwriting-ui.js"
+  ],
+  "proposalAppliedToWorkingTree": false,
+  "proposalBrowserTests": "NOT RUN; adapted implementation is tested separately",
+  "review": [
+    "Proposal uses source-based Han Viet, distinct from Japanese word meaning.",
+    "No deletion of progress/storage in proposal.",
+    "Add click-to-filter readings, per-Kanji other words and source curation.",
+    "Keep candidate-only alignment out of per-character cues.",
+    "Retain missing-data labels rather than blank graph text.",
+    "Center on root and Fit All must remain separate; prevent SVG keyboard focus from scrolling layout."
+  ]
+}
