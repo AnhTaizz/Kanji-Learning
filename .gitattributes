@@ -9,4 +9,4 @@
 /data/upstream/ts-fsrs-reference.test.ts -text
 *.tgz binary
 # Review ledgers are cited by exact byte hashes, including their authored newlines.
-/data/reviews/phase104/*.json -text
+/data/reviews/phase104/*.json -text whitespace=trailing-space,space-before-tab,cr-at-eol

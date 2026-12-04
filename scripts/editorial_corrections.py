@@ -26,7 +26,8 @@ def apply(root,bundle):
             if kind=='kanji' and (not isinstance(row['after']['shortMeaningVi'],str) or not row['after']['shortMeaningVi'].strip()):raise ValueError('Missing/non-string corrected summary')
             for ref in row['evidence']:
                 if set(ref)!={'url','title','locator','version','rights','checkedFactVi'} or not ref['url'].startswith('https://') or not all(isinstance(v,str) and v.strip() for v in ref.values()):raise ValueError('Invalid correction reference')
-            previous={k:copy.deepcopy(n[k]) for k in fields|({'meaningNotes'} if kind=='kanji' else set())}
+            previous_keys=('meaningVi','shortMeaningVi','meaningNotes') if kind=='kanji' else ('meaningVi',)
+            previous={k:copy.deepcopy(n[k]) for k in previous_keys}
             n.update(copy.deepcopy(row['after']))
             if kind=='kanji':
                 # The previous interpretation and pinned gloss remain visible in

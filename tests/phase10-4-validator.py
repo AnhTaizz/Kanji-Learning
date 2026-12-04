@@ -7,9 +7,11 @@ learner storage is read or modified by these tests.
 import copy
 import hashlib
 import json
+import os
 from pathlib import Path
 import shutil
 import sys
+import subprocess
 import tempfile
 import unittest
 
@@ -141,6 +143,27 @@ class ValidatorFixtures(unittest.TestCase):
                 bundle, _ = self.semantic_fixture(summary)
                 with self.assertRaises(ValueError):
                     editorial_corrections.apply(self.folder, bundle)
+
+    def test_semantic_serialization_is_identical_across_python_hash_seeds(self):
+        bundle, _ = self.semantic_fixture()
+        self.write_json('bundle.json', bundle)
+        code = (
+            'import json,sys;from pathlib import Path;'
+            'sys.path.insert(0,sys.argv[1]);import editorial_corrections;'
+            'bundle=json.loads(Path(sys.argv[2]).read_text(encoding="utf8"));'
+            'editorial_corrections.apply(Path(sys.argv[3]),bundle);'
+            'print(json.dumps(bundle,ensure_ascii=False,separators=(",",":")))'
+        )
+        outputs = []
+        for seed in ('1', '2', '3', '42'):
+            outputs.append(subprocess.check_output(
+                [sys.executable, '-c', code, str(ROOT / 'scripts'),
+                 str(self.folder / 'bundle.json'), str(self.folder)],
+                env={**os.environ, 'PYTHONHASHSEED': seed,
+                     'PYTHONIOENCODING': 'utf-8'}, cwd=str(self.folder)))
+        for output in outputs[1:]:
+            self.assertEqual(output, outputs[0],
+                             'Semantic correction bytes depend on Python hash seed')
 
     def test_valid_source_revision_passes(self):
         bundle, _ = self.revision_fixture()
