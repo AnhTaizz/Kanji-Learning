@@ -88,8 +88,23 @@ function applyTheme(){document.documentElement.dataset.theme=theme;$('themeBtn')
 function currentList(){
  let list=classificationIndex?classificationIndex.query(classificationFilters()):[];
  list=currentSearch(list);
+ const direct=hanVietKanjiMatches(),directIds=new Set(direct.map(k=>k.id)),directOrder=new Map(direct.map((k,i)=>[k.id,i]));
+ list=[...direct,...list.filter(k=>!directIds.has(k.id))];
  const frequency=k=>k.frequency??999999;
- return list.sort(sortMode==='char'?(a,b)=>a.character.localeCompare(b.character,'ja'):sortMode==='strokes'?(a,b)=>a.strokeCount-b.strokeCount||frequency(a)-frequency(b):(a,b)=>frequency(a)-frequency(b));
+ const normalOrder=sortMode==='char'?(a,b)=>a.character.localeCompare(b.character,'ja'):sortMode==='strokes'?(a,b)=>a.strokeCount-b.strokeCount||frequency(a)-frequency(b):(a,b)=>frequency(a)-frequency(b);
+ return list.sort((a,b)=>(directOrder.get(a.id)??99999)-(directOrder.get(b.id)??99999)||normalOrder(a,b));
+}
+function hanVietKanjiMatches(){
+ const clean=s=>String(s??'').normalize('NFC').toLowerCase().trim().replace(/\s+/g,' '),query=clean(searchQuery);
+ if(!query)return [];
+ const unaccented=query===norm(query),score=k=>{
+  if(clean(k.hanViet)===query)return 0;
+  if(k.hanVietAlternatives.some(v=>clean(v)===query))return 1;
+  if(unaccented&&norm(k.hanViet)===query)return 2;
+  if(unaccented&&k.hanVietAlternatives.some(v=>norm(v)===query))return 3;
+  return Infinity;
+ };
+ return allKanji.filter(k=>Number.isFinite(score(k))).sort((a,b)=>score(a)-score(b)||(a.frequency??999999)-(b.frequency??999999)||a.id.localeCompare(b.id));
 }
 function reconcileSelection(){if(window.KanjiGraphUI?.active)return;const list=currentList();if(!list.some(k=>k===selected))selected=list[0]||null}
 function updateProgress(){
@@ -103,13 +118,19 @@ function updateProgress(){
 }
 function renderList(){
  const list=currentList();$('resultCount').textContent=`${list.length.toLocaleString('vi')} chữ`;if($('filterApply'))$('filterApply').textContent=`Xem ${list.length.toLocaleString('vi')} kết quả`;if($('clearSearch'))$('clearSearch').hidden=!searchQuery.trim();document.querySelectorAll('[data-quick-level]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.quickLevel==='ALL'?!levelScope.length:levelScope.length===1&&levelScope[0]===b.dataset.quickLevel)));updateProgress();
- if(!list.length){$('charList').innerHTML='<div class="empty-list">Không có chữ phù hợp với bộ lọc.</div>';return}
+ const direct=hanVietKanjiMatches(),directIds=new Set(direct.map(k=>k.id)),scopeIds=new Set(classificationIndex.query(classificationFilters()).map(k=>k.id));
+ $('charList').parentElement.classList.toggle('hanviet-lookup',direct.length>0);
+ if(direct.length)$('resultCount').textContent=`${direct.length} Kanji khớp Hán Việt · tra toàn bộ cấp`;
+ window.KanjiLexiconUI?.renderQuickSearch?.(searchQuery,list.length);
+ if(!list.length){$('charList').innerHTML=`<div class="empty-list">${searchQuery.trim()&&!$('quickWordResults')?.hidden?'Không có Kanji đơn khớp; xem kết quả từ điển phía trên.':'Không có chữ phù hợp với bộ lọc.'}</div>`;return}
  const grid=document.createElement('div');grid.className='char-grid';
  list.forEach(k=>{
   const button=document.createElement('button'),status=statusOf(k.character),hv=k.hanViet||'Thiếu Hán Việt',meaning=k.shortMeaningVi||'Thiếu nghĩa Việt';
   button.type='button';button.className=`tile ${status}`;button.dataset.char=k.character;
   button.setAttribute('aria-pressed',String(selected===k));button.title=`${k.character} — ${hv} — ${meaning} — ${STATUS_LABELS[status]}`;button.setAttribute('aria-label',button.title);
-  button.innerHTML=`<span class="status-dot" aria-hidden="true"></span><span class="glyph" lang="ja">${esc(k.character)}</span><strong class="tile-hv">${esc(hv)}</strong><small>${esc(meaning)}</small><span class="tile-status">${STATUS_LABELS[status]}</span>`;grid.appendChild(button);
+  button.dataset.hanvietMatch=String(directIds.has(k.id));
+  const outside=directIds.has(k.id)&&!scopeIds.has(k.id);
+  button.innerHTML=`<span class="status-dot" aria-hidden="true"></span><span class="glyph" lang="ja">${esc(k.character)}</span><strong class="tile-hv">${esc(hv)}</strong><small>${esc(meaning)}</small>${outside?`<small class="lookup-outside">${esc(k.jlptLevel)} · ngoài bộ lọc</small>`:''}<span class="tile-status">${STATUS_LABELS[status]}</span>`;grid.appendChild(button);
  });$('charList').replaceChildren(grid);
 }
 function renderDetail(){
@@ -280,7 +301,8 @@ $('gradeFilter').addEventListener('change',event=>{gradeFilter=event.target.valu
 $('structureFilter').addEventListener('change',event=>{structureFilter=event.target.value||null;refresh()});
 $('statusFilters').addEventListener('click',event=>{const b=event.target.closest('[data-filter]');if(!b)return;statusFilter=b.dataset.filter;document.querySelectorAll('[data-filter]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));refresh()});
 $('charList').addEventListener('click',event=>{const b=event.target.closest('[data-char]');if(b)selectChar(b.dataset.char)});
-$('searchInput').addEventListener('input',event=>{searchQuery=event.target.value;refresh()});
+$('searchInput').addEventListener('input',event=>{searchQuery=event.target.value;const direct=hanVietKanjiMatches();if(direct.length&&(!window.KanjiWorkspace||KanjiWorkspace.mode==='library'))selected=direct[0];refresh()});
+$('searchInput').addEventListener('keydown',event=>{if(event.key==='Enter'&&!event.isComposing&&!currentList().length){const first=$('quickWordResults')?.querySelector('[data-open-lexical]');if(first){event.preventDefault();first.click()}}});
 $('clearSearch').addEventListener('click',()=>{$('searchInput').value='';searchQuery='';refresh();$('searchInput').focus()});
 $('sortSelect').addEventListener('change',event=>{sortMode=event.target.value;renderList()});
 document.querySelectorAll('.status-btn').forEach(b=>b.addEventListener('click',()=>{if(selected)setStatus(selected.character,b.dataset.status)}));

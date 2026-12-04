@@ -39,8 +39,8 @@
 .explorer-panel [hidden]{display:none!important}
 .search #clearSearch{position:static;transform:none;flex-shrink:0}.search input{flex:1;padding-right:4px}.search #handwritingBtn{margin-right:3px}
 @media(max-width:640px){.classification-bar{flex-wrap:wrap;align-items:center;gap:6px}.classification-bar #dimensionModes{flex:0 0 100%;width:100%;display:flex;overflow:auto;white-space:nowrap}.classification-bar #dimensionModes button{flex:0 0 auto;white-space:nowrap}.classification-bar>.btn{flex:1}}
-.handwriting-dialog{width:min(980px,calc(100vw - 28px));max-height:94dvh;padding:22px;border:1px solid var(--line);border-radius:16px;background:var(--panel);color:var(--ink);box-shadow:0 20px 90px #0004;overflow:auto}.handwriting-dialog::backdrop{background:#0d1729a8;backdrop-filter:blur(2px)}.handwriting-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:16px}.handwriting-heading h2{font-size:21px;margin:0}.handwriting-dialog h3{font-size:15px;margin:0 0 5px}.handwriting-dialog>label{display:flex;align-items:center;gap:10px;margin:10px 0 18px;font-size:12px}.handwriting-dialog select,.handwriting-dialog input{border:1px solid var(--line);background:var(--bg);border-radius:7px;padding:8px;color:var(--ink);max-width:100%}.handwriting-layout{display:grid;grid-template-columns:minmax(260px,380px) minmax(0,1fr);gap:24px}.handwriting-drawing{min-width:0}#handwritingCanvas{display:block;width:100%;aspect-ratio:1;height:auto;touch-action:none;user-select:none;-webkit-user-select:none;background:var(--bg);border:1px solid var(--line);border-radius:10px;cursor:crosshair}.handwriting-toolbar{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin-top:10px}.handwriting-toolbar label{display:flex;flex-direction:column;gap:4px;font-size:12px}.handwriting-toolbar strong{font-size:12px;margin-left:auto}.handwriting-recognize{width:100%;margin-top:12px}.handwriting-candidates{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;max-height:510px;overflow:auto;padding:2px}.handwriting-candidate{display:flex;flex-direction:column;align-items:stretch;gap:4px;border:1px solid var(--line);border-radius:9px;background:var(--bg);padding:10px;min-width:0}.handwriting-candidate p{margin:0;font-size:11px;overflow-wrap:anywhere}.handwriting-candidate-head{display:flex;align-items:center;gap:9px}.handwriting-candidate-head span{font-size:30px;font-family:var(--jp)}.handwriting-candidate-head strong{font-size:12px}.handwriting-candidate .btn{font-size:11px;padding:6px}.recognition-lab{margin-top:15px;padding-top:12px;border-top:1px solid var(--line)}.recognition-lab summary{font-weight:650;font-size:13px;cursor:pointer}.handwriting-dialog .hint{font-size:11px;line-height:1.55}.handwriting-candidate small{font-size:10px;color:var(--muted)}
-@media(max-width:650px){.handwriting-dialog{padding:14px;width:calc(100vw - 16px);max-height:96dvh}.handwriting-layout{grid-template-columns:1fr;gap:16px}.handwriting-heading h2{font-size:18px}.handwriting-candidates{max-height:420px}.handwriting-drawing{width:min(100%,380px);margin:auto}.handwriting-dialog>label{align-items:flex-start;flex-direction:column}}
+.handwriting-dialog{width:min(980px,calc(100vw - 28px));max-height:94dvh;padding:22px;border:1px solid var(--line);border-radius:16px;background:var(--panel);color:var(--ink);box-shadow:0 20px 90px #0004;overflow:auto}.handwriting-dialog::backdrop{background:#0d1729a8;backdrop-filter:blur(2px)}.handwriting-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:16px}.handwriting-heading h2{font-size:21px;margin:0}.handwriting-dialog h3{font-size:15px;margin:0 0 5px}.handwriting-dialog>label{display:flex;align-items:center;gap:10px;margin:10px 0 18px;font-size:12px}.handwriting-dialog select,.handwriting-dialog input{border:1px solid var(--line);background:var(--bg);border-radius:7px;padding:8px;color:var(--ink);max-width:100%}.handwriting-word-bar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:12px 0 14px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--soft)}.handwriting-word-bar input{flex:1 1 200px;min-width:140px;font-size:18px;font-family:var(--jp);padding:7px 10px}.handwriting-layout{display:grid;grid-template-columns:minmax(260px,380px) minmax(0,1fr);gap:24px}.handwriting-drawing{min-width:0}#handwritingCanvas{display:block;width:100%;aspect-ratio:1;height:auto;touch-action:none;user-select:none;-webkit-user-select:none;background:var(--bg);border:1px solid var(--line);border-radius:10px;cursor:crosshair}.handwriting-toolbar{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin-top:10px}.handwriting-toolbar label{display:flex;flex-direction:column;gap:4px;font-size:12px}.handwriting-toolbar strong{font-size:12px;margin-left:auto}.handwriting-recognize{width:100%;margin-top:12px}.handwriting-candidates{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;max-height:510px;overflow:auto;padding:2px}.handwriting-candidate{display:flex;flex-direction:column;align-items:stretch;gap:4px;border:1px solid var(--line);border-radius:9px;background:var(--bg);padding:10px;min-width:0}.handwriting-candidate p{margin:0;font-size:11px;overflow-wrap:anywhere}.handwriting-candidate-head{display:flex;align-items:center;gap:9px}.handwriting-candidate-head span{font-size:30px;font-family:var(--jp)}.handwriting-candidate-head strong{font-size:12px}.handwriting-candidate-actions{display:flex;gap:4px;flex-wrap:wrap;margin-top:auto}.handwriting-candidate-actions .btn{flex:1 1 auto;font-size:11px;padding:6px}.handwriting-word-matches{margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}.handwriting-word-results{display:grid;gap:7px;max-height:240px;overflow:auto}.handwriting-word-card{display:flex;flex-direction:column;align-items:flex-start;gap:3px;width:100%;text-align:left;padding:9px 11px;border:1px solid var(--line);border-radius:9px;background:var(--bg);color:var(--ink);cursor:pointer}.handwriting-word-card:hover{border-color:var(--accent);background:var(--soft)}.handwriting-word-top{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}.handwriting-word-top strong{font-size:18px;font-family:var(--jp)}.handwriting-word-vi{font-size:12.5px}.recognition-lab{margin-top:15px;padding-top:12px;border-top:1px solid var(--line)}.recognition-lab summary{font-weight:650;font-size:13px;cursor:pointer}.handwriting-dialog .hint{font-size:11px;line-height:1.55}.handwriting-candidate small{font-size:10px;color:var(--muted)}
+@media(max-width:650px){.handwriting-dialog{padding:14px;width:calc(100vw - 16px);max-height:96dvh}.handwriting-layout{grid-template-columns:1fr;gap:16px}.handwriting-heading{flex-wrap:wrap;gap:10px}.handwriting-heading h2{font-size:18px}.handwriting-word-bar{padding:8px}.handwriting-candidates{max-height:420px}.handwriting-drawing{width:min(100%,380px);margin:auto}.handwriting-dialog>label{align-items:flex-start;flex-direction:column}}
 .comparison-dialog{width:min(1520px,calc(100vw - 24px));max-height:94dvh;border:1px solid var(--line);border-radius:15px;padding:20px;background:var(--panel);color:var(--ink);overflow:auto}.comparison-dialog::backdrop{background:#101b2ba3;backdrop-filter:blur(2px)}.comparison-heading{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}.comparison-heading h2{font-size:21px;margin:0}.comparison-dialog h3{font-size:15px}.comparison-toolbar{display:flex;gap:12px;align-items:end;flex-wrap:wrap;margin:15px 0}.comparison-toolbar label{display:flex;flex-direction:column;gap:4px;font-size:12px;min-width:160px}.comparison-dialog input,.comparison-dialog select,.comparison-dialog textarea{padding:8px;border:1px solid var(--line);border-radius:7px;background:var(--bg);color:var(--ink);max-width:100%}.comparison-board{display:grid;grid-template-columns:repeat(var(--compare-count,2),minmax(0,1fr));gap:12px}.comparison-column{border:1px solid var(--line);border-radius:12px;padding:14px;min-width:0;background:var(--bg)}.comparison-glyph{display:block;width:100%;height:190px;fill:none;stroke:var(--ink);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}.comparison-glyph .comparison-highlight{stroke:var(--accent);stroke-width:4;stroke-dasharray:6 2}.comparison-glyph .comparison-dim{opacity:.22}.comparison-column h3{margin:6px 0;font-size:24px}.comparison-column p{font-size:12px;line-height:1.6;margin:6px 0;overflow-wrap:anywhere}.comparison-node-meta{display:flex;gap:6px;flex-wrap:wrap;align-items:center}.comparison-node-meta .btn{font-size:11px;padding:5px 8px}.comparison-column details{font-size:11px;overflow-wrap:anywhere}.learning-chips{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}.learning-chips .btn{white-space:normal;text-align:left}.learning-chip-info{display:block;font-size:10px;font-weight:400;color:var(--muted)}.comparison-explanation{border-top:1px solid var(--line);margin:14px 0;padding-top:10px}.learning-mnemonic,.bridge-card{padding:14px;border:1px solid var(--line);border-radius:10px;margin:12px 0;background:var(--bg)}.learning-mnemonic blockquote{margin:10px 0;border-left:3px solid var(--accent);padding-left:12px;font-size:16px;line-height:1.7}.learning-mnemonic textarea{width:100%;min-height:95px}.learning-mnemonic .learning-chips{margin-bottom:0}.bridge-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.bridge-card h3{font-size:23px;margin:0}.bridge-card p{line-height:1.65;font-size:13px}.bridge-card details{font-size:11px}.learning-note{font-size:12px;color:var(--muted)}.comparison-dialog [hidden]{display:none!important}.comparison-dialog .hidden{display:none!important}#comparisonReturn{margin:6px 0}.mnemonic-personal-main{min-height:65px}.comparison-board .comparison-remove{float:right;padding:3px 8px}.comparison-glyph text{font-size:6px;fill:var(--ink);stroke:none}.learning-bridge-warning{border-left:3px solid var(--amber);padding-left:10px}.comparison-column .missing{font-size:12px;color:var(--muted)}
 @media(max-width:1050px){.comparison-board{grid-template-columns:repeat(2,minmax(0,1fr))}.comparison-glyph{height:160px}.bridge-grid{grid-template-columns:1fr}}
 @media(max-width:600px){.comparison-dialog{padding:12px;width:calc(100vw - 12px);max-height:96dvh}.comparison-heading h2{font-size:18px}.comparison-board{grid-template-columns:1fr}.comparison-glyph{height:180px}.comparison-toolbar label{min-width:0;flex:1 1 140px}.comparison-dialog #learningTabs{display:flex;flex-wrap:wrap}.comparison-dialog #learningTabs button{flex:1}.comparison-column{padding:12px}}
@@ -1189,6 +1189,56 @@ mark.kanji-hit, mark.kana-hit {
     grid-template-columns: 1fr;
   }
 }
+
+/* Unified top-bar dictionary quick results + deconjugation note */
+/* Graph dictionary isolation hotfix: start */
+/* Search results belong to the library. Keep them mounted for Back, but let
+   the graph use the entire library panel without a second results pane. */
+[data-workspace="graph"] .library-panel > #quickWordResults {
+  display: none;
+}
+/* In short/mobile viewports the inherited stage minimum must not extend
+   beneath the available canvas: Fit measures the actual visible viewport. */
+[data-workspace="graph"] .graph-stage {
+  min-height: 0;
+}
+/* Graph dictionary isolation hotfix: end */
+/* Han Viet Kanji lookup layout: start */
+/* Direct Hán Việt lookup presents Kanji cards before optional word results. */
+[data-workspace="library"] .library-panel.hanviet-lookup > #charList { order: 1; }
+[data-workspace="library"] .library-panel.hanviet-lookup > #quickWordResults { order: 2; }
+.lookup-outside { color: var(--muted); font-size: 10px; }
+/* Han Viet Kanji lookup layout: end */
+.quick-word-results {
+  border-bottom: 1px solid var(--line);
+  background: var(--soft);
+  padding: 8px 10px;
+  max-height: 240px;
+  overflow: auto;
+  flex-shrink: 0;
+}
+.quick-word-results.expanded-quick {
+  max-height: none;
+  flex: 0 1 auto;
+}
+.quick-word-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+.quick-word-head strong { font-size: 12px; color: var(--ink); }
+.quick-word-head .btn { padding: 3px 8px; font-size: 11px; }
+.deconjugation-note {
+  margin: 0 0 8px;
+  padding: 6px 9px;
+  border-radius: 8px;
+  border: 1px solid var(--accent);
+  background: var(--panel);
+  font-size: 12px;
+  color: var(--ink);
+}
 /* Semantic learning roles. Labels, borders and pressed states accompany color. */
 :root {
   --on-bg:#edf3ff; --on-ink:#244b84; --on-edge:#8ba9db;
@@ -1370,7 +1420,7 @@ mark.kanji-hit, mark.kana-hit {
 </div>
 <div class="search">
 <span class="glass" aria-hidden="true">⌕</span>
-<input id="searchInput" aria-label="Tìm Kanji, Hán Việt hoặc nghĩa tiếng Việt" type="search" placeholder="Tìm Kanji / Hán Việt / nghĩa / cách đọc..." autocomplete="off">
+<input id="searchInput" aria-label="Tìm Kanji, Hán Việt hoặc nghĩa tiếng Việt" type="search" placeholder="Tìm Kanji, từ vựng, chia thể, Hán Việt, nghĩa..." autocomplete="off">
 <button id="handwritingBtn" aria-label="Viết tay để tìm Kanji" title="Viết tay để tìm Kanji">✎</button>
 <button id="clearSearch" aria-label="Xóa tìm kiếm" hidden="">×</button>
 </div>
@@ -1692,6 +1742,7 @@ mark.kanji-hit, mark.kana-hit {
 <span id="levelProgress">0 đã thuộc</span>
 </div>
 </div>
+<section id="quickWordResults" class="quick-word-results" aria-label="Kết quả từ điển" hidden=""></section>
 <div class="char-list" id="charList" aria-label="Danh sách Kanji" tabindex="0">
 <div class="empty-list">Đang tải...</div>
 </div>
@@ -1738,8 +1789,9 @@ mark.kanji-hit, mark.kana-hit {
   <button class="btn" id="readingBack">← Quay lại</button>
  </header>
  <div class="lexical-tools">
-  <input id="readingWordQuery" type="search" placeholder="Tìm từ, kana hoặc nghĩa Việt (vd: 動物園, がっこう)…" aria-label="Tìm từ, kana hoặc nghĩa Việt">
+  <input id="readingWordQuery" type="search" placeholder="Tìm từ, thể chia, kana hoặc nghĩa Việt (vd: 動物園, 食べなかった)…" aria-label="Tìm từ, kana hoặc nghĩa Việt">
   <button class="btn primary" id="readingWordSearch">Tra từ</button>
+  <button class="btn" id="readingHandwritingBtn" type="button" title="Vẽ ghép nhiều chữ">✎ Vẽ ghép từ</button>
   <select id="readingSentenceSelect" aria-label="Chọn câu ví dụ"></select>
  </div>
  <div class="reading-layout">
@@ -1771,9 +1823,16 @@ mark.kanji-hit, mark.kana-hit {
    <p class="hint">Nhận diện thử nghiệm · gợi ý để bạn tự xác nhận chữ đúng.</p>
   </div>
   <div class="handwriting-head-actions">
-   <select id="handwritingMode" aria-label="Chế độ viết"><option value="kanji">Viết toàn bộ Kanji</option><option value="component">Vẽ thành phần</option></select>
+   <select id="handwritingMode" aria-label="Chế độ viết"><option value="kanji">Viết toàn bộ Kanji</option><option value="word">Vẽ ghép nhiều chữ (tra từ)</option><option value="component">Vẽ thành phần</option></select>
    <button id="handwritingClose" class="btn" aria-label="Đóng tra chữ viết tay">Đóng</button>
   </div>
+ </div>
+ <div id="handwritingWordBar" class="handwriting-word-bar">
+  <label class="sr-only" for="handwritingWordInput">Từ đang ghép</label>
+  <input id="handwritingWordInput" type="search" placeholder="Vẽ từng chữ rồi bấm + Ghép (vd: 動物園)…" autocomplete="off">
+  <button class="btn" id="handwritingWordBackspace" type="button" title="Xóa 1 ký tự cuối" aria-label="Xóa ký tự cuối">⌫</button>
+  <button class="btn" id="handwritingWordClear" type="button">Xóa từ</button>
+  <button class="btn primary" id="handwritingWordLookup" type="button">Tra trong Đọc câu</button>
  </div>
  <div class="handwriting-layout">
   <section class="handwriting-drawing">
@@ -1794,6 +1853,13 @@ mark.kanji-hit, mark.kana-hit {
    </div>
    <p class="hint" id="handwritingPool"></p>
    <div id="handwritingCandidates" class="handwriting-candidates"><p class="hint">Chưa có kết quả.</p></div>
+   <section id="handwritingWordMatches" class="handwriting-word-matches" aria-label="Từ điển khớp từ đang ghép" hidden>
+    <div class="section-head">
+     <h3>Từ điển khớp</h3>
+     <span id="handwritingWordCount" class="hint"></span>
+    </div>
+    <div id="handwritingWordResults" class="handwriting-word-results"></div>
+   </section>
    <details id="recognitionLab" class="recognition-lab">
     <summary>Nâng cao · Recognition Lab</summary>
     <p class="hint">Ghi cặp chữ dễ nhầm hoặc xuất lượt viết thử trong bộ nhớ phiên hiện tại.</p>
@@ -2383,16 +2449,181 @@ if(typeof module!=='undefined'&&module.exports)module.exports=KanjiLearningEngin
 'use strict';
 (function(root,factory){const api=factory();if(typeof module==='object'&&module.exports)module.exports=api;else root.KanjiLexicon=api})(typeof window!=='undefined'?window:globalThis,()=>{
  const norm=s=>String(s??'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d');
+ const accented=s=>String(s??'').normalize('NFC').toLowerCase().trim().replace(/\s+/g,' ');
+ const HAS_JA=/[ぁ-ゖァ-ヺ一-龯]/;
+ const GODAN_I={い:'う',き:'く',ぎ:'ぐ',し:'す',ち:'つ',に:'ぬ',び:'ぶ',み:'む',り:'る'};
+ const GODAN_A={わ:'う',か:'く',が:'ぐ',さ:'す',た:'つ',な:'ぬ',ば:'ぶ',ま:'む',ら:'る'};
+ const GODAN_E={え:'う',け:'く',げ:'ぐ',せ:'す',て:'つ',ね:'ぬ',べ:'ぶ',め:'む',れ:'る'};
+ const GODAN_O={お:'う',こ:'く',ご:'ぐ',そ:'す',と:'つ',の:'ぬ',ぼ:'ぶ',も:'む',ろ:'る'};
+ const TE_RULES=[
+  ['って',['う','つ','る']],['った',['う','つ','る']],['んで',['ぬ','ぶ','む']],['んだ',['ぬ','ぶ','む']],
+  ['いて',['く']],['いた',['く']],['いで',['ぐ']],['いだ',['ぐ']],['して',['す']],['した',['す']],
+ ];
+ const DECONJ_SUFFIXES=[
+  // Irregulars
+  ['しませんでした','する','thể lịch sự quá khứ phủ định',null],['しません','する','thể lịch sự phủ định',null],
+  ['しました','する','thể lịch sự quá khứ',null],['します','する','thể lịch sự',null],
+  ['している','する','thể đang diễn ra',null],['していた','する','thể đang diễn ra (quá khứ)',null],
+  ['してる','する','thể đang diễn ra',null],['してた','する','thể đang diễn ra (quá khứ)',null],
+  ['しない','する','thể phủ định',null],['しなかった','する','quá khứ phủ định',null],
+  ['して','する','thể て',null],['した','する','thể quá khứ',null],['すれば','する','thể điều kiện',null],
+  ['される','する','thể bị động',null],['させる','する','thể sai khiến',null],['できる','する','thể khả năng',null],
+  ['きませんでした','くる','thể lịch sự quá khứ phủ định',null],['きません','くる','thể lịch sự phủ định',null],
+  ['きました','くる','thể lịch sự quá khứ',null],['きます','くる','thể lịch sự',null],
+  ['来ませんでした','来る','thể lịch sự quá khứ phủ định',null],['来ません','来る','thể lịch sự phủ định',null],
+  ['来ました','来る','thể lịch sự quá khứ',null],['来ます','来る','thể lịch sự',null],
+  ['こない','くる','thể phủ định',null],['こなかった','くる','quá khứ phủ định',null],['こられる','くる','thể bị động/khả năng',null],
+  ['来ない','来る','thể phủ định',null],['来なかった','来る','quá khứ phủ định',null],['来られる','来る','thể bị động/khả năng',null],
+  ['きて','くる','thể て',null],['きた','くる','thể quá khứ',null],['来て','来る','thể て',null],['来た','来る','thể quá khứ',null],
+  ['よかった','いい','quá khứ (tính từ)',null],['よくない','いい','phủ định (tính từ)',null],['よくなかった','いい','quá khứ phủ định',null],
+  ['よかった','よい','quá khứ (tính từ)',null],['よくない','よい','phủ định (tính từ)',null],
+  // Polite
+  ['ませんでした','','thể lịch sự quá khứ phủ định','masu'],['ません','','thể lịch sự phủ định','masu'],
+  ['ました','','thể lịch sự quá khứ','masu'],['ます','','thể lịch sự','masu'],
+  // Progressive / completion
+  ['ていません','','đang không diễn ra','te'],['ていない','','đang không diễn ra','te'],
+  ['ていた','','đang diễn ra (quá khứ)','te'],['てた','','đang diễn ra (quá khứ)','te'],
+  ['ている','','thể đang diễn ra','te'],['てる','','thể đang diễn ra','te'],
+  ['てしまった','','đã hoàn tất/lỡ','te'],['てしまう','','hoàn tất/lỡ','te'],
+  ['でいません','','đang không diễn ra','de'],['でいない','','đang không diễn ra','de'],
+  ['でいた','','đang diễn ra (quá khứ)','de'],['でいる','','thể đang diễn ra','de'],
+  ['でしまった','','đã hoàn tất/lỡ','de'],['でしまう','','hoàn tất/lỡ','de'],
+  // Desiderative (たい)
+  ['たくなかった','','mong muốn quá khứ phủ định','masu'],['たくない','','mong muốn phủ định','masu'],
+  ['たかった','','mong muốn quá khứ','masu'],['たい','','thể mong muốn (〜たい)','masu'],
+  // Conditional
+  ['たら','','thể điều kiện (〜たら)','ta'],['だら','','thể điều kiện (〜だら)','da'],
+  ['れば','','thể điều kiện','eba'],['ば','','thể điều kiện','eba'],
+  // i-Adjective (before generic ない/なかった so 高くなかった prioritizes i-adj)
+  ['くなかった','','quá khứ phủ định (tính từ い)','iadj'],['くない','','phủ định (tính từ い)','iadj'],
+  ['かった','','quá khứ (tính từ い)','iadj'],['くて','','thể て (tính từ い)','iadj'],
+  ['く','','dạng phó từ (tính từ い)','iadj'],['さ','','danh từ hóa (tính từ い)','iadj'],
+  // Negative / Past negative
+  ['なかった','','quá khứ phủ định','nai'],['なくて','','thể phủ định (〜なくて)','nai'],
+  ['ない','','thể phủ định','nai'],['ずに','','không làm (〜ずに)','nai'],['ず','','không làm (〜ず)','nai'],
+  // Causative / Passive / Potential
+  ['させられる','','thể sai khiến bị động','passive'],
+  ['させる','','thể sai khiến','causative'],['させた','','thể sai khiến (quá khứ)','causative'],['させない','','thể sai khiến (phủ định)','causative'],
+  ['られる','','thể bị động/khả năng','passive'],['られた','','thể bị động/khả năng (quá khứ)','passive'],
+  ['られない','','thể bị động/khả năng (phủ định)','passive'],['られます','','thể bị động/khả năng (lịch sự)','passive'],
+  ['れて','','thể bị động/khả năng','passive'],['れた','','thể bị động/khả năng (quá khứ)','passive'],
+  ['れない','','thể bị động/khả năng (phủ định)','passive'],['れる','','thể bị động/khả năng','passive'],
+  ['せる','','thể sai khiến','causative'],
+  // Basic te/ta & volitional
+  ['て','','thể て','te'],['た','','thể quá khứ','ta'],['で','','thể て','de'],['だ','','thể quá khứ','da'],
+  ['よう','','thể ý chí','vol-ichi'],['おう','','thể ý chí','vol-go'],['こう','','thể ý chí','vol-go'],
+  ['ごう','','thể ý chí','vol-go'],['そう','','thể ý chí','vol-go'],['とう','','thể ý chí','vol-go'],
+  ['のう','','thể ý chí','vol-go'],['ぼう','','thể ý chí','vol-go'],['もう','','thể ý chí','vol-go'],
+  ['ろう','','thể ý chí','vol-go'],
+ ];
+ function deconjugateStep(word){
+  const out=[];const add=(base,reason)=>{if(base&&base!==word)out.push({base,reason})};
+  if(word==='行って'||word==='行った')add('行く',word==='行って'?'thể て':'thể quá khứ');
+  if(word==='いって'||word==='いった')add('いく',word==='いって'?'thể て':'thể quá khứ');
+  for(const [suf,fixed,reason,kind] of DECONJ_SUFFIXES){
+   if(!word.endsWith(suf))continue;
+   const stem=word.slice(0,word.length-suf.length);
+   if(kind===null){if(stem.length||word===suf)add(stem+fixed,reason);continue}
+   if(!stem.length)continue;
+   const last=stem.slice(-1),head=stem.slice(0,-1);
+   if(kind==='masu'){
+    add(stem+'る',reason);
+    if(GODAN_I[last])add(head+GODAN_I[last],reason);
+   }else if(kind==='nai'){
+    add(stem+'る',reason);
+    if(GODAN_A[last])add(head+GODAN_A[last],reason);
+    if(stem.endsWith('く')&&stem.length>=2)add(stem.slice(0,-1)+'い',reason);
+    if(last==='し')add(head+'する',reason);
+    if(last==='こ')add(head+'くる',reason);
+    if(last==='来')add(head+'来る',reason);
+   }else if(kind==='iadj'){
+    add(stem+'い',reason);
+   }else if(kind==='te'||kind==='ta'||kind==='de'||kind==='da'){
+    if(stem==='行っ'||stem==='いっ')add(stem.slice(0,-1)+'く',reason);
+    add(stem+'る',reason);
+    const full=stem+(kind==='te'?'て':kind==='ta'?'た':kind==='de'?'で':'だ');
+    for(const [tSuf,bases] of TE_RULES){
+     if(full.endsWith(tSuf)&&full.length>tSuf.length){const ts=full.slice(0,full.length-tSuf.length);for(const b of bases)add(ts+b,reason)}
+    }
+   }else if(kind==='passive'||kind==='causative'){
+    add(stem+'る',reason);
+    if(GODAN_A[last])add(head+GODAN_A[last],reason);
+    if(suf==='れる'&&GODAN_E[last])add(head+GODAN_E[last],'thể khả năng');
+    if(suf.startsWith('られ')){add(stem+'れる',reason);add(stem+'る',reason)}
+   }else if(kind==='eba'){
+    if(suf==='れば')add(stem+'る',reason);
+    if(GODAN_E[last])add(head+GODAN_E[last],reason);
+   }else if(kind==='vol-ichi'){
+    add(stem+'る',reason);
+   }else if(kind==='vol-go'){
+    const mapChar=GODAN_O[suf[0]];if(mapChar)add(stem+mapChar,reason);
+   }
+  }
+  // Potential godan e-row + る (e.g. 書ける -> 書く, 読める -> 読む)
+  if(word.length>=3&&word.endsWith('る')){
+   const pre=word.slice(-2,-1),head=word.slice(0,-2);
+   if(GODAN_E[pre])add(head+GODAN_E[pre],'thể khả năng');
+  }
+  return out;
+ }
+ function deconjugate(raw){
+  const q=String(raw??'').trim();
+  if(!q||!HAS_JA.test(q))return [];
+  const results=[],seen=new Set([q]);
+  const step1=deconjugateStep(q);
+  for(const item of step1){
+   if(!seen.has(item.base)){seen.add(item.base);results.push(item)}
+  }
+  // Chain step 2 for compound inflections (e.g. 食べられなかった -> 食べられる -> 食べる)
+  for(const item of step1){
+   if(!HAS_JA.test(item.base))continue;
+   for(const sub of deconjugateStep(item.base)){
+    if(!seen.has(sub.base)){seen.add(sub.base);results.push({base:sub.base,reason:`${item.reason} → ${sub.reason}`})}
+   }
+  }
+  return results;
+ }
  function create(bundle){
   const byChar=new Map(bundle.records.map(k=>[k.character,k]));
-  function searchHanViet(c){const overrides=new Map((c.hanVietContext?.readings||[]).map(r=>[r.characterIndex,r.hanViet]));return [...c.spelling].map((ch,i)=>overrides.get(i)||byChar.get(ch)?.hanViet||'').filter(Boolean).join(' ')+' '+(c.hanVietContext?.actualVietnamese||'')}
+  function hanVietReading(c){const overrides=new Map((c.hanVietContext?.readings||[]).map(r=>[r.characterIndex,r.hanViet]));return [...c.spelling].map((ch,i)=>overrides.get(i)||byChar.get(ch)?.hanViet||'').filter(Boolean).join(' ')}
+  function searchHanViet(c){return hanVietReading(c)+' '+(c.hanVietContext?.actualVietnamese||'')}
   let index=null;const data=bundle.lexicon||{entries:[],sentences:[]},metrics={initialized:false,indexMs:null};
   function ready(){if(index)return index;const start=performance.now(),entries=new Map(),forms=new Map(),byKanji=new Map(),sentences=new Map(data.sentences.map(s=>[s.id,s]));
-   for(const e of data.entries){entries.set(e.id,e);for(const c of e.combinations){const senses=e.senses.filter(s=>c.senseIds.includes(s.id)),vi=senses.flatMap(s=>s.meaningVi),sp=e.spellings.find(s=>s.text===c.spelling);const joint=c.priority.reading.filter(t=>c.priority.spelling.includes(t));const row={entry:e,form:c,senses,meaningVi:[...new Set(vi)],search:norm(c.spelling+' '+c.reading+' '+vi.join(' ')+' '+searchHanViet(c)),rank:[vi.length?0:1,sp?.labels.some(t=>/search-only|rarely/.test(t))?1:0,joint.length?0:1,c.spelling.length,c.id]};forms.set(c.id,row);for(const id of new Set(c.kanjiOccurrences.map(o=>o.kanjiId))){if(!byKanji.has(id))byKanji.set(id,[]);byKanji.get(id).push(row)}}}
+   for(const e of data.entries){entries.set(e.id,e);for(const c of e.combinations){const senses=e.senses.filter(s=>c.senseIds.includes(s.id)),vi=senses.flatMap(s=>s.meaningVi),sp=e.spellings.find(s=>s.text===c.spelling);const joint=c.priority.reading.filter(t=>c.priority.spelling.includes(t));const row={entry:e,form:c,senses,meaningVi:[...new Set(vi)],hanVietSearch:accented(hanVietReading(c)),search:norm(c.spelling+' '+c.reading+' '+vi.join(' ')+' '+searchHanViet(c)),rank:[vi.length?0:1,sp?.labels.some(t=>/search-only|rarely/.test(t))?1:0,joint.length?0:1,c.spelling.length,c.id]};forms.set(c.id,row);for(const id of new Set(c.kanjiOccurrences.map(o=>o.kanjiId))){if(!byKanji.has(id))byKanji.set(id,[]);byKanji.get(id).push(row)}}}
    index={entries,forms,byKanji,sentences};metrics.initialized=true;metrics.indexMs=performance.now()-start;return index;
   }
   function compare(a,b){for(let i=0;i<a.rank.length;i++){const x=a.rank[i],y=b.rank[i];if(x!==y)return typeof x==='number'?x-y:x<y?-1:1}return 0}
-  function search({kanjiId=null,query='',translatedOnly=false,offset=0,limit=12}={}){const i=ready(),q=norm(query.trim());const rows=(kanjiId?i.byKanji.get(kanjiId)||[]:[...i.forms.values()]).filter(r=>(!q||r.search.includes(q))&&(!translatedOnly||r.meaningVi.length)).sort(compare);return {total:rows.length,rows:rows.slice(Math.max(0,offset),Math.max(0,offset)+Math.max(1,Math.min(100,limit)))}}
+  function search({kanjiId=null,query='',translatedOnly=false,offset=0,limit=12}={}){
+   const i=ready(),raw=query.trim(),q=norm(raw);
+   const pool=kanjiId?i.byKanji.get(kanjiId)||[]:[...i.forms.values()];
+   const exact=accented(raw),phrase=(text,term)=>(' '+text+' ').includes(' '+term+' ');
+   // Keep accent-insensitive recall, but don't let Vietnamese gloss mentions
+   // or a different tone (bạch) bury an exact Hán Việt reading (bách).
+   const relevance=r=>{
+    if(accented(r.form.spelling)===exact||accented(r.form.reading)===exact)return 0;
+    if(r.hanVietSearch===exact)return 1;
+    if(phrase(r.hanVietSearch,exact))return 2;
+    const folded=norm(r.hanVietSearch);
+    if(folded===q)return 3;
+    if(phrase(folded,q))return 4;
+    return 5;
+   };
+   const direct=pool.filter(r=>(!q||r.search.includes(q))&&(!translatedOnly||r.meaningVi.length)).sort((a,b)=>(q?relevance(a)-relevance(b):0)||compare(a,b));
+   const seen=new Set(direct.map(r=>r.form.id)),extra=[],deconjugated=[];
+   if(raw&&HAS_JA.test(raw)){
+    const cands=deconjugate(raw);
+    for(const cand of cands){
+     const matched=pool.filter(r=>(r.form.spelling===cand.base||r.form.reading===cand.base)&&(!translatedOnly||r.meaningVi.length)&&!seen.has(r.form.id));
+     if(matched.length){
+      matched.sort(compare);
+      for(const m of matched){seen.add(m.form.id);extra.push(m)}
+      deconjugated.push({surface:raw,base:cand.base,reason:cand.reason,count:matched.length});
+     }
+    }
+   }
+   const rows=[...direct,...extra];
+   return {total:rows.length,rows:rows.slice(Math.max(0,offset),Math.max(0,offset)+Math.max(1,Math.min(100,limit))),deconjugated};
+  }
   function form(id){return ready().forms.get(id)||null}
   // Only authored, source-concordant assignments support per-character teaching.
   // Exact-anchor candidates remain available in Reading Map, never promoted here.
@@ -2440,9 +2671,9 @@ if(typeof module!=='undefined'&&module.exports)module.exports=KanjiLearningEngin
    if(sentenceId){const s=ready().sentences.get(sentenceId);for(const t of s?.targets||[])refs.push({id:'practice:cloze:'+sentenceId+':'+t.start+':'+t.combinationId,kind:'sentence-cloze',targetId:sentenceId,span:{start:t.start,end:t.end},combinationId:t.combinationId,senseId:t.senseId})}
    return refs;
   }
-  return {ready,search,form,entry,readingMap,sentences,practiceReferences,overview,readingExamples,wordLearning,metrics};
+  return {ready,search,form,entry,readingMap,sentences,practiceReferences,overview,readingExamples,wordLearning,deconjugate,metrics};
  }
- return {create};
+ return {create,deconjugate};
 });
 (function (global, factory) {
   typeof exports === 'object' && typeof module !== 'undefined' ? factory(exports) :
@@ -4913,8 +5144,23 @@ function applyTheme(){document.documentElement.dataset.theme=theme;$('themeBtn')
 function currentList(){
  let list=classificationIndex?classificationIndex.query(classificationFilters()):[];
  list=currentSearch(list);
+ const direct=hanVietKanjiMatches(),directIds=new Set(direct.map(k=>k.id)),directOrder=new Map(direct.map((k,i)=>[k.id,i]));
+ list=[...direct,...list.filter(k=>!directIds.has(k.id))];
  const frequency=k=>k.frequency??999999;
- return list.sort(sortMode==='char'?(a,b)=>a.character.localeCompare(b.character,'ja'):sortMode==='strokes'?(a,b)=>a.strokeCount-b.strokeCount||frequency(a)-frequency(b):(a,b)=>frequency(a)-frequency(b));
+ const normalOrder=sortMode==='char'?(a,b)=>a.character.localeCompare(b.character,'ja'):sortMode==='strokes'?(a,b)=>a.strokeCount-b.strokeCount||frequency(a)-frequency(b):(a,b)=>frequency(a)-frequency(b);
+ return list.sort((a,b)=>(directOrder.get(a.id)??99999)-(directOrder.get(b.id)??99999)||normalOrder(a,b));
+}
+function hanVietKanjiMatches(){
+ const clean=s=>String(s??'').normalize('NFC').toLowerCase().trim().replace(/\s+/g,' '),query=clean(searchQuery);
+ if(!query)return [];
+ const unaccented=query===norm(query),score=k=>{
+  if(clean(k.hanViet)===query)return 0;
+  if(k.hanVietAlternatives.some(v=>clean(v)===query))return 1;
+  if(unaccented&&norm(k.hanViet)===query)return 2;
+  if(unaccented&&k.hanVietAlternatives.some(v=>norm(v)===query))return 3;
+  return Infinity;
+ };
+ return allKanji.filter(k=>Number.isFinite(score(k))).sort((a,b)=>score(a)-score(b)||(a.frequency??999999)-(b.frequency??999999)||a.id.localeCompare(b.id));
 }
 function reconcileSelection(){if(window.KanjiGraphUI?.active)return;const list=currentList();if(!list.some(k=>k===selected))selected=list[0]||null}
 function updateProgress(){
@@ -4928,13 +5174,19 @@ function updateProgress(){
 }
 function renderList(){
  const list=currentList();$('resultCount').textContent=`${list.length.toLocaleString('vi')} chữ`;if($('filterApply'))$('filterApply').textContent=`Xem ${list.length.toLocaleString('vi')} kết quả`;if($('clearSearch'))$('clearSearch').hidden=!searchQuery.trim();document.querySelectorAll('[data-quick-level]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.quickLevel==='ALL'?!levelScope.length:levelScope.length===1&&levelScope[0]===b.dataset.quickLevel)));updateProgress();
- if(!list.length){$('charList').innerHTML='<div class="empty-list">Không có chữ phù hợp với bộ lọc.</div>';return}
+ const direct=hanVietKanjiMatches(),directIds=new Set(direct.map(k=>k.id)),scopeIds=new Set(classificationIndex.query(classificationFilters()).map(k=>k.id));
+ $('charList').parentElement.classList.toggle('hanviet-lookup',direct.length>0);
+ if(direct.length)$('resultCount').textContent=`${direct.length} Kanji khớp Hán Việt · tra toàn bộ cấp`;
+ window.KanjiLexiconUI?.renderQuickSearch?.(searchQuery,list.length);
+ if(!list.length){$('charList').innerHTML=`<div class="empty-list">${searchQuery.trim()&&!$('quickWordResults')?.hidden?'Không có Kanji đơn khớp; xem kết quả từ điển phía trên.':'Không có chữ phù hợp với bộ lọc.'}</div>`;return}
  const grid=document.createElement('div');grid.className='char-grid';
  list.forEach(k=>{
   const button=document.createElement('button'),status=statusOf(k.character),hv=k.hanViet||'Thiếu Hán Việt',meaning=k.shortMeaningVi||'Thiếu nghĩa Việt';
   button.type='button';button.className=`tile ${status}`;button.dataset.char=k.character;
   button.setAttribute('aria-pressed',String(selected===k));button.title=`${k.character} — ${hv} — ${meaning} — ${STATUS_LABELS[status]}`;button.setAttribute('aria-label',button.title);
-  button.innerHTML=`<span class="status-dot" aria-hidden="true"></span><span class="glyph" lang="ja">${esc(k.character)}</span><strong class="tile-hv">${esc(hv)}</strong><small>${esc(meaning)}</small><span class="tile-status">${STATUS_LABELS[status]}</span>`;grid.appendChild(button);
+  button.dataset.hanvietMatch=String(directIds.has(k.id));
+  const outside=directIds.has(k.id)&&!scopeIds.has(k.id);
+  button.innerHTML=`<span class="status-dot" aria-hidden="true"></span><span class="glyph" lang="ja">${esc(k.character)}</span><strong class="tile-hv">${esc(hv)}</strong><small>${esc(meaning)}</small>${outside?`<small class="lookup-outside">${esc(k.jlptLevel)} · ngoài bộ lọc</small>`:''}<span class="tile-status">${STATUS_LABELS[status]}</span>`;grid.appendChild(button);
  });$('charList').replaceChildren(grid);
 }
 function renderDetail(){
@@ -5105,7 +5357,8 @@ $('gradeFilter').addEventListener('change',event=>{gradeFilter=event.target.valu
 $('structureFilter').addEventListener('change',event=>{structureFilter=event.target.value||null;refresh()});
 $('statusFilters').addEventListener('click',event=>{const b=event.target.closest('[data-filter]');if(!b)return;statusFilter=b.dataset.filter;document.querySelectorAll('[data-filter]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));refresh()});
 $('charList').addEventListener('click',event=>{const b=event.target.closest('[data-char]');if(b)selectChar(b.dataset.char)});
-$('searchInput').addEventListener('input',event=>{searchQuery=event.target.value;refresh()});
+$('searchInput').addEventListener('input',event=>{searchQuery=event.target.value;const direct=hanVietKanjiMatches();if(direct.length&&(!window.KanjiWorkspace||KanjiWorkspace.mode==='library'))selected=direct[0];refresh()});
+$('searchInput').addEventListener('keydown',event=>{if(event.key==='Enter'&&!event.isComposing&&!currentList().length){const first=$('quickWordResults')?.querySelector('[data-open-lexical]');if(first){event.preventDefault();first.click()}}});
 $('clearSearch').addEventListener('click',()=>{$('searchInput').value='';searchQuery='';refresh();$('searchInput').focus()});
 $('sortSelect').addEventListener('change',event=>{sortMode=event.target.value;renderList()});
 document.querySelectorAll('.status-btn').forEach(b=>b.addEventListener('click',()=>{if(selected)setStatus(selected.character,b.dataset.status)}));
@@ -6402,6 +6655,9 @@ window.KanjiHandwritingUI=(()=>{
  const copy=value=>JSON.parse(JSON.stringify(value));
  function message(text){$('handwritingMessage').textContent=text}
  function invalidate(){requestId++;lastResult=null;lastInput=null;$('handwritingRecognize').removeAttribute('aria-busy');$('handwritingCandidates').innerHTML='<p class="hint">Nét đã thay đổi. Bấm Tìm ứng viên để cập nhật.</p>'}
+ function modeHint(mode){
+  return mode==='component'?'Gợi ý thành phần; chọn hình phù hợp để tìm chữ chứa nó.':mode==='word'?'Chế độ ghép nhiều chữ: vẽ từng chữ rồi bấm Ghép vào từ.':'Gợi ý theo hình dạng; chọn chữ để xem hoặc bấm + Ghép để tạo từ.';
+ }
  function draw(){
   const rect=canvas.getBoundingClientRect();if(!rect.width)return;const ratio=window.devicePixelRatio||1,width=rect.width,height=rect.height;
   if(canvas.width!==Math.round(width*ratio)||canvas.height!==Math.round(height*ratio)){canvas.width=Math.round(width*ratio);canvas.height=Math.round(height*ratio)}
@@ -6414,11 +6670,49 @@ window.KanjiHandwritingUI=(()=>{
  function point(event){const r=canvas.getBoundingClientRect();return [Math.min(1,Math.max(0,(event.clientX-r.left)/r.width)),Math.min(1,Math.max(0,(event.clientY-r.top)/r.height))]}
  function cancelPending(){pendingStroke=null;pointerId=null;draw()}
  function open(mode='kanji',{preserveResult=false}={}){
-  returnFocus=document.activeElement;const changed=$('handwritingMode').value!==mode;$('handwritingMode').value=mode;window.KanjiWorkspace?.go('handwriting',{fromEngine:true});dialog.hidden=false;if(changed){invalidate();message('Đã đổi tập ứng viên. Bấm Tìm ứng viên để tra lại.')}draw();requestAnimationFrame(()=>{draw();canvas.focus({preventScroll:true})});
+  returnFocus=document.activeElement;const changed=$('handwritingMode').value!==mode;$('handwritingMode').value=mode;window.KanjiWorkspace?.go('handwriting',{fromEngine:true});dialog.hidden=false;if(changed){invalidate();$('handwritingPool').textContent=modeHint(mode);message('Đã đổi tập ứng viên. Bấm Tìm ứng viên để tra lại.')}draw();if($('handwritingWordInput')?.value.trim())renderWordMatches();requestAnimationFrame(()=>{draw();canvas.focus({preventScroll:true})});
  }
  function close({navigate=true}={}){requestId++;cancelPending();dialog.hidden=true;if(navigate)window.KanjiWorkspace?.back();if(returnFocus?.getClientRects().length)returnFocus.focus()}
+ function renderWordMatches(){
+  const host=$('handwritingWordMatches'),results=$('handwritingWordResults'),count=$('handwritingWordCount');
+  if(!host||!results)return;
+  const query=$('handwritingWordInput').value.trim();
+  if(!query){host.hidden=true;results.replaceChildren();if(count)count.textContent='';return;}
+  host.hidden=false;
+  const lex=window.KanjiLexiconUI?.engine;
+  const res=lex?lex.search({query,limit:8}):{total:0,rows:[],deconjugated:[]};
+  if(count)count.textContent=res.total?`${res.total} từ`:'0 từ';
+  let html='';
+  if(res.deconjugated?.length){
+   const d=res.deconjugated[0];
+   html+=`<p class="deconjugation-note">Tách thể chia: 「${esc(d.surface)}」 → <b lang="ja">${esc(d.base)}</b> (${esc(d.reason)})</p>`;
+  }
+  if(res.rows.length){
+   html+=res.rows.map(r=>{
+    const wl=lex.wordLearning(r.form.id),hvText=wl?.hanViet||'';
+    const vi=r.meaningVi.slice(0,2).join('; ')||'Chưa có nghĩa Việt';
+    return `<button type="button" class="handwriting-word-card" data-hw-open-word="${esc(r.form.id)}"><div class="handwriting-word-top"><strong lang="ja">${esc(r.form.spelling)}</strong><span class="kana" lang="ja">${esc(r.form.reading)}</span>${hvText?`<span class="lexical-hanviet">${esc(hvText)}</span>`:''}</div><span class="handwriting-word-vi">${esc(vi)}</span></button>`;
+   }).join('');
+  }else{
+   const kanjis=[...new Set([...query].map(ch=>allKanji.find(k=>k.character===ch)).filter(Boolean))];
+   html+=`<p class="hint">Chưa có từ ghép khớp trong kho 3.293 mục từ.${kanjis.length?' Bấm vào từng chữ bên dưới để xem chi tiết:':''}</p>`;
+   if(kanjis.length){
+    html+=`<div class="learning-chips">${kanjis.map(k=>`<button type="button" class="btn" data-hw-open-kanji="${esc(k.id)}"><span lang="ja">${esc(k.character)}</span> · ${esc(k.hanViet||'—')}</button>`).join('')}</div>`;
+   }
+  }
+  results.innerHTML=html;
+ }
+ function appendWordChar(ch){
+  const input=$('handwritingWordInput');if(!input)return;
+  input.value+=ch;
+  strokes=[];redo=[];cancelPending();invalidate();draw();
+  message(`Đã ghép 「${ch}」. Vẽ chữ tiếp theo hoặc chọn từ bên dưới.`);
+  renderWordMatches();
+ }
  function renderCandidates(result){
-  $('handwritingCandidates').innerHTML=result.candidates.map((c,i)=>{const n=KanjiLearning.graph.findNode(c.id);return `<article class="handwriting-candidate"><div class="handwriting-candidate-head"><span lang="ja">${esc(c.character)}</span><strong>${i+1}. ${esc(n.hanViet||'Thiếu âm Hán Việt')}</strong></div><p>${esc(n.shortMeaningVi||'Thiếu nghĩa Việt')}</p><p>${n.jlptLevel||'Ngoài danh sách JLPT học tập'} · ${c.strokeCount} nét</p>${!n.jlptLevel?'<p class="hint">Có glyph tra cứu; metadata học tập còn hạn chế.</p>':''}<button class="btn" data-handwriting-candidate="${i}">${$('handwritingMode').value==='component'?'Chọn phần':'Chọn chữ'}</button><button class="btn" data-recognition-compare="${i}" aria-label="So sánh ứng viên">So sánh</button></article>`}).join('')||'<p class="hint">Không có mẫu phù hợp trong tập hỗ trợ. Có thể tìm bằng Component Explorer.</p>';
+  const mode=$('handwritingMode').value;
+  const primaryLabel=mode==='component'?'Chọn phần':mode==='word'?'Ghép vào từ':'Chọn chữ';
+  $('handwritingCandidates').innerHTML=result.candidates.map((c,i)=>{const n=KanjiLearning.graph.findNode(c.id);return `<article class="handwriting-candidate"><div class="handwriting-candidate-head"><span lang="ja">${esc(c.character)}</span><strong>${i+1}. ${esc(n.hanViet||'Thiếu âm Hán Việt')}</strong></div><p>${esc(n.shortMeaningVi||'Thiếu nghĩa Việt')}</p><p>${n.jlptLevel||'Ngoài danh sách JLPT học tập'} · ${c.strokeCount} nét</p>${!n.jlptLevel?'<p class="hint">Có glyph tra cứu; metadata học tập còn hạn chế.</p>':''}<div class="handwriting-candidate-actions"><button class="btn" data-handwriting-candidate="${i}">${primaryLabel}</button>${mode==='kanji'?`<button class="btn" data-handwriting-append="${i}" aria-label="Ghép ${esc(c.character)} vào từ">+ Ghép</button>`:''}<button class="btn" data-recognition-compare="${i}" aria-label="So sánh ứng viên">So sánh</button></div></article>`}).join('')||'<p class="hint">Không có mẫu phù hợp trong tập hỗ trợ. Có thể tìm bằng Component Explorer.</p>';
  }
  async function recognize(){
   if(pendingStroke){message('Hoàn tất hoặc hủy nét đang viết trước khi tra.');return}
@@ -6428,8 +6722,8 @@ window.KanjiHandwritingUI=(()=>{
    const engine=await KanjiRecognitionSource.ready(progress=>{if(id===requestId&&!dialog.hidden)message(`Đang tạo index nét: ${Math.round(progress*100)}%. Bạn vẫn có thể sửa hoặc xóa.`)});
    await new Promise(resolve=>setTimeout(resolve,0));if(id!==requestId||dialog.hidden)return;
    const result=engine.rank(input,{mode,topK:10});if(id!==requestId)return;lastResult=result;lastInput=input;renderCandidates(result);
-   $('handwritingPool').textContent=mode==='component'?'Gợi ý thành phần; chọn hình phù hợp để tìm chữ chứa nó.':'Gợi ý theo hình dạng; bạn chọn chữ phù hợp.';
-   message('Chọn chữ phù hợp. Kết quả còn thử nghiệm và có thể nhầm.');
+   $('handwritingPool').textContent=modeHint(mode);
+   message(mode==='word'?'Bấm "Ghép vào từ" để thêm chữ và tự xóa bảng viết cho chữ tiếp theo.':'Chọn chữ phù hợp. Kết quả còn thử nghiệm và có thể nhầm.');
   }catch(error){if(id===requestId)message('Chưa nhận diện được: '+error.message)}finally{if(id===requestId)$('handwritingRecognize').removeAttribute('aria-busy')}
  }
  canvas.addEventListener('pointerdown',event=>{
@@ -6444,8 +6738,29 @@ window.KanjiHandwritingUI=(()=>{
  for(const type of ['pointercancel','lostpointercapture'])canvas.addEventListener(type,event=>{if(event.pointerId===pointerId){cancelPending();message('Nét đang viết đã bị hủy và không được ghi lại.')}});
  $('handwritingUndo').addEventListener('click',()=>{if(strokes.length){redo.push(strokes.pop());invalidate();draw()}});$('handwritingRedo').addEventListener('click',()=>{if(redo.length){strokes.push(redo.pop());invalidate();draw()}});
  $('handwritingClear').addEventListener('click',()=>{strokes=[];redo=[];cancelPending();invalidate();message('Đã xóa nét. Ô viết đang trống.');draw()});
- $('handwritingRecognize').addEventListener('click',recognize);$('handwritingClose').addEventListener('click',close);$('handwritingBtn').addEventListener('click',()=>open());$('handwritingMode').addEventListener('change',()=>{invalidate();message('Đã đổi tập ứng viên. Bấm Tìm ứng viên để tra lại.')});
- $('handwritingCandidates').addEventListener('click',event=>{const b=event.target.closest('[data-handwriting-candidate]');if(!b||!lastResult)return;const candidate=lastResult.candidates[Number(b.dataset.handwritingCandidate)],mode=$('handwritingMode').value;close({navigate:false});if(mode==='component')KanjiExplorerUI.add(candidate.id);else{if(KanjiExplorerUI.active)KanjiExplorerUI.close();KanjiGraphUI.open(candidate.id)}});
+ $('handwritingRecognize').addEventListener('click',recognize);$('handwritingClose').addEventListener('click',close);$('handwritingBtn').addEventListener('click',()=>open());$('handwritingMode').addEventListener('change',()=>{invalidate();$('handwritingPool').textContent=modeHint($('handwritingMode').value);message('Đã đổi tập ứng viên. Bấm Tìm ứng viên để tra lại.')});
+ $('handwritingCandidates').addEventListener('click',event=>{
+  const appendBtn=event.target.closest('[data-handwriting-append]');
+  if(appendBtn&&lastResult){appendWordChar(lastResult.candidates[Number(appendBtn.dataset.handwritingAppend)].character);return}
+  const b=event.target.closest('[data-handwriting-candidate]');
+  if(!b||!lastResult)return;
+  const candidate=lastResult.candidates[Number(b.dataset.handwritingCandidate)],mode=$('handwritingMode').value;
+  if(mode==='word'){appendWordChar(candidate.character);return}
+  close({navigate:false});
+  if(mode==='component')KanjiExplorerUI.add(candidate.id);
+  else{if(KanjiExplorerUI.active)KanjiExplorerUI.close();KanjiGraphUI.open(candidate.id)}
+ });
+ $('handwritingWordInput')?.addEventListener('input',renderWordMatches);
+ $('handwritingWordInput')?.addEventListener('keydown',event=>{if(event.key==='Enter'&&!event.isComposing){event.preventDefault();$('handwritingWordLookup')?.click()}});
+ $('handwritingWordBackspace')?.addEventListener('click',()=>{const el=$('handwritingWordInput'),chars=[...el.value];if(!chars.length)return;chars.pop();el.value=chars.join('');renderWordMatches()});
+ $('handwritingWordClear')?.addEventListener('click',()=>{$('handwritingWordInput').value='';renderWordMatches();$('handwritingWordInput').focus()});
+ $('handwritingWordLookup')?.addEventListener('click',()=>{const q=$('handwritingWordInput').value.trim();if(!q){message('Hãy ghép hoặc nhập từ trước khi tra.');$('handwritingWordInput').focus();return}close({navigate:false});KanjiLexiconUI.openSearch(q)});
+ $('handwritingWordResults')?.addEventListener('click',event=>{
+  const wordBtn=event.target.closest('[data-hw-open-word]');
+  if(wordBtn){close({navigate:false});KanjiLexiconUI.openWord(wordBtn.dataset.hwOpenWord);return}
+  const kanjiBtn=event.target.closest('[data-hw-open-kanji]');
+  if(kanjiBtn){close({navigate:false});KanjiWorkspace.openKanji(kanjiBtn.dataset.hwOpenKanji)}
+ });
  dialog.addEventListener('cancel',event=>{event.preventDefault();close()});new ResizeObserver(()=>{if(!dialog.hidden)draw()}).observe(canvas);new MutationObserver(()=>{if(!dialog.hidden)draw()}).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
  dialog.addEventListener('keydown',event=>{if(event.key==='Escape')event.stopPropagation();if(event.target===canvas&&(event.ctrlKey||event.metaKey)&&event.key.toLowerCase()==='z'){event.preventDefault();$(event.shiftKey?'handwritingRedo':'handwritingUndo').click()}});
  $('handwritingCandidates').addEventListener('click',event=>{const button=event.target.closest('[data-recognition-compare]');if(!button||!lastResult)return;const choice=lastResult.candidates[Number(button.dataset.recognitionCompare)],first=lastResult.candidates[0],mode=$('handwritingMode').value;close({navigate:false});KanjiLearningUI.open([...new Set([first.id,choice.id])],{returnTo:()=>open(mode,{preserveResult:true})})});
@@ -6455,7 +6770,7 @@ window.KanjiHandwritingUI=(()=>{
  function labSummary(){const n=lab.length;if(!n){$('recognitionLabSummary').textContent='0 lượt có nhãn; chưa có đánh giá chữ viết tay thật.';return}const accuracy=k=>(100*lab.filter(t=>t.rank&&t.rank<=k).length/n).toFixed(1);$('recognitionLabSummary').textContent=`${n} lượt tự gắn nhãn, chưa thẩm định: Top-1 ${accuracy(1)}% · Top-5 ${accuracy(5)}% · Top-10 ${accuracy(10)}% · MRR ${(lab.reduce((s,t)=>s+(t.rank?1/t.rank:0),0)/n).toFixed(3)}. Không đại diện cho độ chính xác chung.`}
  $('recognitionRecord').addEventListener('click',()=>{const expected=$('recognitionExpected').value.trim();if([...expected].length!==1||!lastResult||!lastInput){message('Cần một ký tự nhãn đúng và kết quả nhận diện của nét hiện tại.');return}const index=lastResult.candidates.findIndex(c=>c.character===expected);lab.push({expected,rank:index<0?null:index+1,strokes:copy(lastInput),mode:$('handwritingMode').value,candidates:copy(lastResult.candidates),latencyMs:lastResult.latencyMs,pointerTypes:[...pointerTypes],provenance:'user-labelled-local-session-unverified',sourceVersion:dataset.sources.kanjivg.version});labSummary();message('Đã lưu lượt Lab trong bộ nhớ tab.')});
  $('recognitionReset').addEventListener('click',()=>{lab=[];labSummary()});$('recognitionExport').addEventListener('click',()=>{const blob=new Blob([JSON.stringify({schemaVersion:1,algorithm:'kanjivg-distance-v1',note:'User-labelled local sessions; not independently verified real handwriting.',trials:lab},null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='kanji-recognition-lab.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)});
- return {open,close,recognize,get active(){return !dialog.hidden},get strokes(){return copy(strokes)},get result(){return lastResult},get lab(){return copy(lab)}};
+ return {open,close,recognize,get active(){return !dialog.hidden},get strokes(){return copy(strokes)},get result(){return lastResult},get lab(){return copy(lab)},get word(){return $('handwritingWordInput')?.value||''}};
 })();
 'use strict';
 window.KanjiLearningUI=(()=>{
@@ -7179,19 +7494,56 @@ window.KanjiLexiconUI = (() => {
     return rows.length?'<section class="word-related"><h3>Từ cùng Kanji</h3>'+cards(rows.slice(0,12))+'</section>':'';
   }
 
+  function deconjHtml(deconjugated) {
+    if (!deconjugated?.length) return '';
+    return `<p class="deconjugation-note">Đã tách thể chia: ${deconjugated.slice(0, 3).map(d => `「${esc(d.surface)}」 → <b lang="ja">${esc(d.base)}</b> (${esc(d.reason)})`).join(' · ')}</p>`;
+  }
+
   function renderSearch() {
     if (!wordQuery.trim()) {
-      $('readingSearchResults').innerHTML = '<p class="lexical-gap">Nhập từ, kana hoặc nghĩa Việt để tra.</p>';
+      $('readingSearchResults').innerHTML = '<p class="lexical-gap">Nhập từ, thể chia, kana hoặc nghĩa Việt để tra.</p>';
       $('readingSearchCount').textContent = '';
       $('readingSearchPrevious').disabled = true;
       $('readingSearchNext').disabled = true;
       return;
     }
     const r = engine.search({ query: wordQuery, offset: wordPage * 12, limit: 12 });
-    $('readingSearchResults').innerHTML = cards(r.rows);
+    $('readingSearchResults').innerHTML = deconjHtml(r.deconjugated) + cards(r.rows);
     $('readingSearchCount').textContent = `${r.total} từ · trang ${wordPage + 1}`;
     $('readingSearchPrevious').disabled = !wordPage;
     $('readingSearchNext').disabled = (wordPage + 1) * 12 >= r.total;
+  }
+
+  function openSearch(query) {
+    wordQuery = String(query ?? '').trim();
+    wordPage = 0;
+    if ($('readingWordQuery')) $('readingWordQuery').value = wordQuery;
+    KanjiWorkspace.checkpoint();
+    KanjiWorkspace.go('reading', { fromEngine: true, back: true });
+    if (!$('readingSentence').children.length) renderSentence();
+    renderSearch();
+    $('readingSearchResults')?.scrollIntoView({ block: 'nearest' });
+  }
+
+  function renderQuickSearch(query, kanjiCount = 0) {
+    const host = $('quickWordResults');
+    if (!host) return;
+    const raw = String(query ?? '').trim();
+    if (!raw) {
+      host.hidden = true;
+      host.replaceChildren();
+      return;
+    }
+    const limit = kanjiCount === 0 ? 8 : 4;
+    const r = engine.search({ query: raw, limit });
+    if (!r.total) {
+      host.hidden = true;
+      host.replaceChildren();
+      return;
+    }
+    host.hidden = false;
+    host.classList.toggle('expanded-quick', kanjiCount === 0);
+    host.innerHTML = `<div class="quick-word-head"><strong>Từ điển (${r.total} từ)</strong><button type="button" class="btn" id="quickWordViewAll">Xem tất cả →</button></div>${deconjHtml(r.deconjugated)}${cards(r.rows, null, true)}`;
   }
 
   function openWord(id) {
@@ -7280,6 +7632,8 @@ window.KanjiLexiconUI = (() => {
   $('readingRuby').addEventListener('click', () => { showRuby = !showRuby; renderSentence(); });
   $('readingTranslation').addEventListener('click', () => { showTranslation = !showTranslation; renderSentence(); });
   $('readingWordSearch').addEventListener('click', () => { wordQuery = $('readingWordQuery').value; wordPage = 0; renderSearch(); });
+  $('readingHandwritingBtn')?.addEventListener('click', () => window.KanjiHandwritingUI?.open('word'));
+  document.addEventListener('click', e => { if (e.target.closest('#quickWordViewAll')) openSearch($('searchInput')?.value || ''); });
   $('readingWordQuery').addEventListener('keydown', e => { if (e.key === 'Enter' && !e.isComposing) { e.preventDefault(); $('readingWordSearch').click(); } });
   $('readingSearchPrevious').addEventListener('click', () => { wordPage--; renderSearch(); });
   $('readingSearchNext').addEventListener('click', () => { wordPage++; renderSearch(); });
@@ -7293,7 +7647,7 @@ window.KanjiLexiconUI = (() => {
 
   setTimeout(() => window.KanjiWorkspace?.detail(), 0);
   return {
-    engine, mount, openWord, openDrawer, closeDrawer, openSentence, resume, exportReview,
+    engine, mount, openWord, openDrawer, closeDrawer, openSentence, openSearch, renderQuickSearch, resume, exportReview,
     snapshot:()=>({wordId,sentenceId,wordPage,wordQuery,showRuby,showTranslation,pasted,overviewReading,overviewKanji,perKanji:[...perKanji].map(([id,state])=>[id,{...state}])}),
     restore(s){if(!s)return;({wordId,sentenceId,wordPage,wordQuery,showRuby,showTranslation,pasted,overviewReading,overviewKanji}=s);perKanji.clear();for(const [id,state] of s.perKanji)perKanji.set(id,{...state});$('readingWordQuery').value=wordQuery;$('readingPasteInput').value=pasted;$('readingPastePreview').innerHTML=charHtml(pasted);renderSentence();renderSearch();renderInspector();renderWord();
       for(const id of ['kanjiOverviewWords','focusOverviewWords','kanjiLexicalMount'])if($(id)){$(id).removeAttribute('data-view');$(id).removeAttribute('data-kanji');}KanjiWorkspace.detail();},

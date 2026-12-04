@@ -1,0 +1,157 @@
+{
+  "stableMain": "6bc116558ddc0cf4236d5c47047a9315e0ec988d",
+  "dictionaryCommit": "3738e56e96e81fad1ea30e4955738d6160967307",
+  "graphHotfixCommit": "4682724ca800af96f47c6ef0c730f3884b16eff1",
+  "searchLookupCommit": "d576c112cab6bbb7588cdc79c80958fba0d12336",
+  "selectiveSourceAudit": [
+    {
+      "path": "scripts/app-shell.html",
+      "dictionaryParentMatchesStableMain": true,
+      "stableSha256": "c80b7fd3fa6eb815eee500780ed7a821c4dd575af7263db6a75f84beb5f75863",
+      "dictionarySha256": "073c2f4f1684d183573b968e0fed363736cd887251f6f5af73757c07de845736",
+      "searchFixSha256": "073c2f4f1684d183573b968e0fed363736cd887251f6f5af73757c07de845736"
+    },
+    {
+      "path": "scripts/handwriting-panel.html",
+      "dictionaryParentMatchesStableMain": true,
+      "stableSha256": "e9cbd68addffa70bd6fa173ad5f7d41c796b864593663ff15aede47608e448c6",
+      "dictionarySha256": "8c1eebe7a021f4b71eea7614e6ba431664cfa98657901174d9cc9abae56ee3e8",
+      "searchFixSha256": "8c1eebe7a021f4b71eea7614e6ba431664cfa98657901174d9cc9abae56ee3e8"
+    },
+    {
+      "path": "scripts/handwriting-ui.js",
+      "dictionaryParentMatchesStableMain": true,
+      "stableSha256": "890e6c5b7fbee5e42fda6e0de216ca12d764db52ab46dc0f88ee340a7049cac8",
+      "dictionarySha256": "5dd5a1eb4dd170a76bd6e013022b973e047882627d43cd459b59c1043a528461",
+      "searchFixSha256": "5dd5a1eb4dd170a76bd6e013022b973e047882627d43cd459b59c1043a528461"
+    },
+    {
+      "path": "scripts/handwriting.css",
+      "dictionaryParentMatchesStableMain": true,
+      "stableSha256": "6e04c477c7a645e7a2eef30ef53af963c944ae8f6ea3c694e328bd6bf80b9113",
+      "dictionarySha256": "d3f4c513a8c3002ca169c656fbd61c782237bbf53e61c5ba10fa1dc197475a77",
+      "searchFixSha256": "d3f4c513a8c3002ca169c656fbd61c782237bbf53e61c5ba10fa1dc197475a77"
+    },
+    {
+      "path": "scripts/lexical-engine.js",
+      "dictionaryParentMatchesStableMain": true,
+      "stableSha256": "aedf0f78e75e3d2b3c1b7daf39f83da0474d96079728ca281a2b04d9569e5d71",
+      "dictionarySha256": "5264a177702eeb42b150b6a452b2fcc003d4c8ac88bb09eb8ac0196a244e7134",
+      "searchFixSha256": "65e0fca697d714af45ee625b99934c00314c188270d4169a397fcdc7ed69e954"
+    },
+    {
+      "path": "scripts/lexical-panel.html",
+      "dictionaryParentMatchesStableMain": true,
+      "stableSha256": "cdd638ec5891931b6eee1a390b12a471cf74ea2b5f489f2778e732efe18b27aa",
+      "dictionarySha256": "1df1c2869c236cf3b527d3e380c16d69b6aa254c0f836239655e22a8e5ca6250",
+      "searchFixSha256": "1df1c2869c236cf3b527d3e380c16d69b6aa254c0f836239655e22a8e5ca6250"
+    },
+    {
+      "path": "scripts/lexical-ui.js",
+      "dictionaryParentMatchesStableMain": true,
+      "stableSha256": "e5993d939775b5354a30c896a5c929881ee9b0862506e923a2a2cfaa2e7d1a1c",
+      "dictionarySha256": "240e96d88aeadb8cca2b07acc3853e9f5bfd9956fb5dc85047bb8f85d3e17dec",
+      "searchFixSha256": "240e96d88aeadb8cca2b07acc3853e9f5bfd9956fb5dc85047bb8f85d3e17dec"
+    },
+    {
+      "path": "scripts/ux-redesign.css",
+      "dictionaryParentMatchesStableMain": true,
+      "stableSha256": "219c16015d2314dfd1f9e693120d89aa29fbd45fdb0a401a31cce9143e640490",
+      "dictionarySha256": "e113b80b1b27ece2773ef3ae89825bf0e2f4485688a44e9dd247fe0a9e52fbac",
+      "searchFixSha256": "49b255f7f2c58116121658dac11ef86eeed3225d1260c69b83dd6fd8d2a4a4a0"
+    },
+    {
+      "path": "scripts/workspace.js",
+      "dictionaryParentMatchesStableMain": true,
+      "stableSha256": "9d37826e9f2b11767394e09a21bfb5e74cc5cc836847639f9d81cc1457301451",
+      "dictionarySha256": "9bb6700dd7c67b80215267329289a687141b58b0c0b34e02f63abdd7f2d5c2b2",
+      "searchFixSha256": "32c2db2359269780d222e27285a657ef5cb8d3e58d0671cfb2ca580c8135e001"
+    }
+  ],
+  "features": [
+    "Unified Kanji/vocabulary search",
+    "Dictionary results",
+    "Japanese deconjugation heuristic with dictionary-form confirmation",
+    "Multi-character handwriting composer",
+    "Graph dictionary isolation",
+    "Exact Han Viet Kanji lookup and word ranking"
+  ],
+  "excluded": [
+    "Old dictionary generated HTML and data",
+    "Old graph engine/UI and DNA camera",
+    "Old mnemonic/enrichment loaders",
+    "CSS-only and runtime-slice packagers",
+    "Unrelated local changes"
+  ],
+  "rootCause": {
+    "dictionaryShippedVariants": 7149,
+    "dictionaryCanonicalSourceVariants": 3573,
+    "missingStableIds": 3576,
+    "missingBatches": [
+      "10.4-mnemonics-026",
+      "10.4-mnemonics-027",
+      "10.4-mnemonics-028",
+      "10.4-mnemonics-029",
+      "10.4-mnemonics-030",
+      "10.4-mnemonics-031",
+      "10.4-mnemonics-032",
+      "10.4-mnemonics-033",
+      "10.4-mnemonics-034",
+      "10.4-mnemonics-035",
+      "10.4-mnemonics-036",
+      "10.4-mnemonics-037",
+      "10.4-mnemonics-038",
+      "10.4-mnemonics-039",
+      "10.4-mnemonics-040",
+      "10.4-mnemonics-041",
+      "10.4-mnemonics-042",
+      "10.4-mnemonics-043",
+      "10.4-mnemonics-044",
+      "10.4-mnemonics-045",
+      "10.4-mnemonics-046",
+      "10.4-mnemonics-047",
+      "10.4-mnemonics-048",
+      "10.4-mnemonics-049",
+      "10.4-mnemonics-050",
+      "10.4-mnemonics-051",
+      "10.4-mnemonics-052",
+      "10.4-mnemonics-053",
+      "10.4-mnemonics-054",
+      "10.4-mnemonics-055"
+    ],
+    "missingKanjiRows": 1192,
+    "changedEarlierBatchInputsOrMetadata": 24,
+    "survivingTextDifferences": [
+      {
+        "id": "kanji-5302:mnemonic:hanviet-vocab",
+        "shipped": {
+          "id": "kanji-5302:mnemonic:hanviet-vocab",
+          "kind": "hanviet-vocab",
+          "labelVi": "Hán Việt và từ quen",
+          "textVi": "匂い（におい）là mùi; nhớ qua mùi hương quen, chưa dùng âm Hán Việt khi chưa xác nhận cùng nghĩa Nhật."
+        },
+        "built": {
+          "id": "kanji-5302:mnemonic:hanviet-vocab",
+          "kind": "hanviet-vocab",
+          "labelVi": "Hán Việt và từ quen",
+          "textVi": "Cái là nhãn âm trong nguồn; nhớ nghĩa mùi qua 匂い（におい）."
+        }
+      }
+    ],
+    "stableCanonicalSourceVariants": 7149,
+    "stableShippedPayloadEqualsBuild": true,
+    "diagnosis": "Dictionary artifact was committed with a later mnemonic payload than its staged source/manifest. Thirty final mnemonic batches (1,192 Kanji / 3,576 stable IDs) and later reviewed source changes are absent from its canonical inputs. The normal packager faithfully exposes the stale input set; this is not a codec or CSS problem.",
+    "resolution": "Inherit current main canonical/curated inputs and main loaders unchanged. Integrate only audited feature source, then run build_data.py and the normal package_html.py/fresh rebuild gate. No mnemonic content is generated or rewritten."
+  },
+  "protectedLocalSnapshot": {
+    "count": 115,
+    "note": "Preserves the current 115 files, including the original 112 and three source files intentionally updated by prior owner-requested search/Graph fixes. No worktree cleanup or further root edits."
+  },
+  "prerequisitesAtStart": {
+    "17": "OPEN; main not yet merged",
+    "19": "OPEN; still targets research branch, not main",
+    "18": "OPEN; dictionary branch still 3738e56",
+    "20": "OPEN; latest approved-scope user search fixes included selectively"
+  },
+  "notMergedOrDeployed": true
+}

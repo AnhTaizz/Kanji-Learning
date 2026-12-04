@@ -1,0 +1,15 @@
+const fs=require('node:fs'),assert=require('node:assert/strict'),{create}=require('../scripts/lexical-engine.js');
+const bundle=JSON.parse(fs.readFileSync('data/kanji.json','utf8')),engine=create(bundle),results=[];
+const check=(name,run)=>{run();results.push({name,status:'PASS'});console.log('PASS '+name)};
+const search=q=>engine.search({query:q,limit:100});
+check('Exact accented Hán Việt prioritizes 百 for bách',()=>assert.equal(search('bách').rows[0].form.spelling,'百'));
+check('Bạch and bách get different first results despite identical folded recall',()=>assert.equal(search('bạch').rows[0].form.spelling,'白'));
+check('Unaccented lookup retains both 百 and 白 without inventing certainty',()=>{for(const c of ['百','白'])assert(search('bach').rows.some(r=>r.form.spelling===c))});
+check('Case, whitespace and decomposed Unicode preserve the exact accented priority',()=>{for(const q of [' BÁCH ','bách'.normalize('NFD')])assert.equal(search(q).rows[0].form.spelling,'百')});
+check('Hán Việt phrase precedes incidental Vietnamese meaning mentions',()=>assert(search('bách khoa').rows[0].form.spelling.startsWith('百科')));
+check('Compound Hán Việt lookup finds 二百 and includes 百 compounds',()=>{assert(search('nhị bách').rows.some(r=>r.form.spelling==='二百'));assert(search('bách').rows.some(r=>r.form.spelling==='百科事典'))});
+check('Spelling, kana and Vietnamese meanings still find 学校',()=>{for(const q of ['学校','がっこう','trường học','truong hoc'])assert(search(q).rows.some(r=>r.form.spelling==='学校'))});
+check('Inflection search keeps 食べる',()=>assert(search('食べなかった').rows.some(r=>r.form.spelling==='食べる')));
+check('Gloss-only matches remain available after Hán Việt matches',()=>assert(search('bách').rows.some(r=>r.form.spelling==='急')));
+check('Filtering and pagination remain deterministic',()=>{const a=engine.search({query:'bách',limit:4}),b=engine.search({query:'bách',offset:4,limit:4});assert(!a.rows.some(r=>b.rows.some(s=>s.form.id===r.form.id)));assert.deepEqual(engine.search({query:'bách',limit:4}).rows,a.rows);assert(engine.search({query:'bách',kanjiId:'kanji-767E',limit:100}).rows.every(r=>r.form.spelling.includes('百')))});
+fs.mkdirSync('.work',{recursive:true});fs.writeFileSync('.work/hanviet-api-results.json',JSON.stringify({results,summary:{pass:results.length,fail:0}},null,2));

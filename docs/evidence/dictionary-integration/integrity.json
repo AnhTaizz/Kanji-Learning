@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "baseMain": "6bc116558ddc0cf4236d5c47047a9315e0ec988d",
+  "candidateHtmlSha256": "086f620d0a38c56f472d0cde9a845b080020a8d852faf724fabcf526527809c6",
+  "kanji": 2383,
+  "legacyMnemonicIdsAndContentsPreserved": 7149,
+  "vietnameseLexicalSenses": 6892,
+  "allEmbeddedDatasetsEqualStableMain": true,
+  "canonicalDataAndGraphFsrsSourcesUnchanged": true,
+  "fullOfflineFreshRebuild": "PASS",
+  "baselineSuites": {
+    "pass": 48,
+    "fail": 0,
+    "groups": {
+      "data": 9,
+      "api": 17,
+      "browser": 17,
+      "enrichment": 5
+    }
+  },
+  "newFeatureIntegrationSuites": {
+    "pass": 7,
+    "fail": 0
+  },
+  "frozenResearchChecks": {
+    "phase105a": {
+      "commit": "76a48ec",
+      "tests": 20,
+      "status": "PASS"
+    },
+    "calibration": {
+      "commit": "6c08315",
+      "tests": 11,
+      "status": "PASS"
+    },
+    "qualification": "Executed at frozen research worktrees; candidate payload equality is verified separately. No historical golden checksum was changed."
+  },
+  "protectedCurrentLocalFiles": 115,
+  "protectedCurrentWorktrees": true,
+  "dictionaryBranchAndArchivePreserved": true,
+  "mergeOrDeployPerformed": false,
+  "prerequisiteMergesPending": true,
+  "officialMainRelease": "PENDING OWNER PREREQUISITES AND INTEGRATION MERGE",
+  "notRun": [
+    "Firefox/WebKit",
+    "Physical mobile/pen hardware",
+    "Independent linguistic validation"
+  ]
+}

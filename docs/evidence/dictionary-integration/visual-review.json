@@ -1,0 +1,21 @@
+{
+  "reviewer": "coding assistant",
+  "independentHumanReview": false,
+  "date": "2026-12-04",
+  "inspectedJourneyScreens": [
+    "1366-word.png",
+    "1366-graph.png",
+    "1440-graph.png",
+    "1920-graph.png",
+    "390-word.png",
+    "390-graph.png",
+    "844-graph.png"
+  ],
+  "observations": [
+    "Word 動物園 has readable whole-word kana, Vietnamese zoo meaning and separately sourced per-character Han Viet/reading anchors.",
+    "Desktop Graph uses the panel height, with no Dictionary Results below it.",
+    "Mobile word content remains vertically accessible without document horizontal overflow.",
+    "Fit on narrow/short mobile viewports produces small nodes; zoom/pan remain available. Navigation was not redesigned in this integration."
+  ],
+  "physicalDeviceOrLinguisticReview": "NOT RUN"
+}

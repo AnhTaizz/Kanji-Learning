@@ -1,0 +1,71 @@
+{
+  "browser": "158.0.8127.89",
+  "results": [
+    {
+      "name": "1366x768: dictionary search opens the exact Japanese word",
+      "status": "PASS"
+    },
+    {
+      "name": "1366x768: Kanji link and Graph retain current main occurrence evidence",
+      "status": "PASS"
+    },
+    {
+      "name": "1366x768: Back traverses Kanji, exact word and original query without progress writes",
+      "status": "PASS"
+    },
+    {
+      "name": "1440x900: dictionary search opens the exact Japanese word",
+      "status": "PASS"
+    },
+    {
+      "name": "1440x900: Kanji link and Graph retain current main occurrence evidence",
+      "status": "PASS"
+    },
+    {
+      "name": "1440x900: Back traverses Kanji, exact word and original query without progress writes",
+      "status": "PASS"
+    },
+    {
+      "name": "1920x1080: dictionary search opens the exact Japanese word",
+      "status": "PASS"
+    },
+    {
+      "name": "1920x1080: Kanji link and Graph retain current main occurrence evidence",
+      "status": "PASS"
+    },
+    {
+      "name": "1920x1080: Back traverses Kanji, exact word and original query without progress writes",
+      "status": "PASS"
+    },
+    {
+      "name": "390x844: dictionary search opens the exact Japanese word",
+      "status": "PASS"
+    },
+    {
+      "name": "390x844: Kanji link and Graph retain current main occurrence evidence",
+      "status": "PASS"
+    },
+    {
+      "name": "390x844: Back traverses Kanji, exact word and original query without progress writes",
+      "status": "PASS"
+    },
+    {
+      "name": "844x390: dictionary search opens the exact Japanese word",
+      "status": "PASS"
+    },
+    {
+      "name": "844x390: Kanji link and Graph retain current main occurrence evidence",
+      "status": "PASS"
+    },
+    {
+      "name": "844x390: Back traverses Kanji, exact word and original query without progress writes",
+      "status": "PASS"
+    }
+  ],
+  "errors": [],
+  "http": [],
+  "summary": {
+    "pass": 15,
+    "fail": 0
+  }
+}

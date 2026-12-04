@@ -1,0 +1,29 @@
+{
+  "results": [
+    {
+      "suite": "test_phase105a.py",
+      "commit": "76a48ec2c58baeb99d2f4e18c16aaae299ea9fb4",
+      "status": "PASS",
+      "exitCode": 0,
+      "tests": 20,
+      "elapsedMs": 5547,
+      "stdout": "",
+      "stderr": "test_baseline_counts_and_html_checksum (__main__.ResearchTests) ... ok\ntest_cli_rejects_production_output_and_missing_fetch_opt_in (__main__.ResearchTests) ... ok\ntest_complete_audit_keeps_every_stable_id_and_original_text (__main__.ResearchTests) ... ok\ntest_downloader_rejects_blob_mismatch_before_overwriting (__main__.ResearchTests) ... ok\ntest_edrdg_parser_handles_implicit_row_end_and_rhyme_groups (__main__.ResearchTests) ... ok\ntest_normalizer_is_idempotent_preserves_prose_and_compounds (__main__.ResearchTests) ... ok\ntest_original_label_requires_explicit_variant_flag (__main__.ResearchTests) ... ok\ntest_phonetic_hints_use_qualified_sources_and_literal_readings (__main__.ResearchTests) ... ok\ntest_physical_variant_and_partial_are_distinct (__main__.ResearchTests) ... ok\ntest_pilot_routes_and_workload_are_qualified (__main__.ResearchTests) ... ok\ntest_pilot_selection_and_legacy_identity_contract (__main__.ResearchTests) ... ok\ntest_proposed_model_separates_roles_and_preserves_progress (__main__.ResearchTests) ... ok\ntest_queue_is_complete_ordered_and_prioritizes_levels_on_ties (__main__.ResearchTests) ... ok\ntest_reference_review_covers_all_and_preserves_false_positive_distinction (__main__.ResearchTests) ... ok\ntest_safe_formatting_does_not_add_missing_words_or_target (__main__.ResearchTests) ... ok\ntest_selected_external_text_is_unchanged_and_attributed (__main__.ResearchTests) ... ok\ntest_source_hash_drift_is_rejected_without_network (__main__.ResearchTests) ... ok\ntest_source_matrix_identity_and_license_boundaries (__main__.ResearchTests) ... ok\ntest_summary_arithmetic_and_near_duplicate_evidence (__main__.ResearchTests) ... ok\ntest_supplementary_unicode_and_fullwidth_anchors (__main__.ResearchTests) ... ok\n\n----------------------------------------------------------------------\nRan 20 tests in 3.900s\n\nOK\n"
+    },
+    {
+      "suite": "test_post105a_calibration.py",
+      "commit": "6c083151ad499ad63dd40c388fda2361d823f31c",
+      "status": "PASS",
+      "exitCode": 0,
+      "tests": 11,
+      "elapsedMs": 10422,
+      "stdout": "",
+      "stderr": "test_categories_and_review_status_are_separate (__main__.CalibrationTests) ... ok\ntest_complete_fifty_identities_and_frozen_text (__main__.CalibrationTests) ... ok\ntest_deterministic_offline_reports (__main__.CalibrationTests) ... ok\ntest_evidence_dossiers_do_not_assert_roles_or_learner_knowledge (__main__.CalibrationTests) ... ok\ntest_model_has_explicit_shape_quality_gate (__main__.CalibrationTests) ... ok\ntest_no_new_mass_prose_or_unvalidated_workload_estimate (__main__.CalibrationTests) ... ok\ntest_no_production_or_frozen_report_changes (__main__.CalibrationTests) ... ok\ntest_original_deficit_is_confirmed_not_redefined (__main__.CalibrationTests) ... ok\ntest_owner_example_keeps_repeated_physical_occurrences (__main__.CalibrationTests) ... ok\ntest_simple_images_are_not_generic_meaning_scenes (__main__.CalibrationTests) ... ok\ntest_target_anchor_alone_cannot_pass_structure_check (__main__.CalibrationTests) ... ok\n\n----------------------------------------------------------------------\nRan 11 tests in 10.053s\n\nOK\n"
+    }
+  ],
+  "summary": {
+    "tests": 31,
+    "fail": 0
+  },
+  "qualification": "Frozen research worktrees, linked to candidate by embedded-payload equality"
+}
