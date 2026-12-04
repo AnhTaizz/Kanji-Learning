@@ -12,6 +12,11 @@ class PackageTests(unittest.TestCase):
             with self.assertRaises(ValueError):m.apply(raw,source)
     def test_malformed_source_is_rejected(self):
         with self.assertRaises(ValueError):m.apply(b'',b'wrong source')
+    def test_kanji_lookup_packaging_is_idempotent(self):
+        raw=(ROOT/'Kanji_N5-N1_Workspace.html').read_bytes()
+        self.assertEqual(m.apply_kanji_lookup(raw,(ROOT/'scripts/workspace.js').read_bytes(),(ROOT/'scripts/ux-redesign.css').read_bytes()),raw)
+    def test_kanji_lookup_rejects_unknown_workspace(self):
+        with self.assertRaises(ValueError):m.apply_kanji_lookup(b'',b'unknown workspace',(ROOT/'scripts/ux-redesign.css').read_bytes())
     def test_unknown_json_data_and_other_runtime_remain_identical(self):
         prefix=b'<script type="application/json" id="test">{"unknown":[1,2]}</script><script>const keep=1;'
         suffix=b'const after="FSRS stays";</script>'
