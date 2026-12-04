@@ -1,0 +1,41 @@
+{
+  "results": [
+    {
+      "name": "Semantic corrections bind exact before/after values and retain recoverable prior interpretations",
+      "status": "PASS"
+    },
+    {
+      "name": "Pinned Japanese glosses, whole-word forms and canonical glyph occurrences survive the quality pass",
+      "status": "PASS"
+    },
+    {
+      "name": "All 70 previously empty components have exact reviewed labels or explicit evidence gaps",
+      "status": "PASS"
+    },
+    {
+      "name": "Completion counts reflect actual Vietnamese senses, authored tips and populated topic memberships",
+      "status": "PASS"
+    },
+    {
+      "name": "Han Viet corrections respect Japanese contexts and preserve unsplit irregular readings",
+      "status": "PASS"
+    },
+    {
+      "name": "Separate LLM review reports enumerate the complete old and new knowledge scope without claiming human review",
+      "status": "PASS"
+    },
+    {
+      "name": "Reviewed source revisions preserve protected facts and bind changed inputs to accepted checkpoint histories",
+      "status": "PASS"
+    },
+    {
+      "name": "Changed semantic answers retire only the old card schedule and preserve exact recoverable FSRS history",
+      "status": "PASS"
+    },
+    {
+      "name": "Editorial loaders reject malformed summaries, unsupported fields and protected-key drift",
+      "status": "PASS"
+    }
+  ],
+  "reviewScope": "Automated source binding, coverage and preservation regressions; independent human linguistic review is not claimed"
+}

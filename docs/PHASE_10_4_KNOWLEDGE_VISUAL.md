@@ -1,10 +1,10 @@
 # Phase 10.4 — implementation checkpoints
 
 Baseline: PR #14, `0f56f68c55d1cc6c083788c0b931e3c91f71db26`.
-Branch: `feat/phase-10.4-knowledge-visual-learning`. Work is in progress; no merge or deployment.
+Branch: `feat/phase-10.4-knowledge-visual-learning`. Authoring and engineering are complete with documented source gaps; independent human linguistic review is pending. No merge or deployment.
 Stacked draft: [PR #15](https://github.com/AnhTaizz/Kanji-Learning/pull/15), targeting the unchanged Phase 10.3 branch.
 
-The data continuation from `b1f22b571fa1e76d7a36d6ae96892d4aa5f40bf5` now includes all 4,550 previously missing Vietnamese senses, 5,376 missing mnemonic variants and 1,142 missing N1 topic assignments. All authored packets have been accepted with checksums, checkpoints and separate LLM review. The interface remains frozen. Final regression and visual review must pass before this checkpoint is marked complete; independent human linguistic review is still pending.
+The data continuation from `b1f22b571fa1e76d7a36d6ae96892d4aa5f40bf5` now includes all 4,550 previously missing Vietnamese senses, 5,376 missing mnemonic variants and 1,142 missing N1 topic assignments. All authored packets have been accepted with checksums, checkpoints and separate LLM review. The interface remains frozen. Final regression and visual self-review have passed; independent human linguistic review is still pending.
 
 | Coverage | Present | Remaining |
 | --- | ---: | ---: |
@@ -59,3 +59,9 @@ The separately committed Graph Related change `083864e` is preserved. Earlier su
 The generated coverage distinguishes completed authoring from unresolved source gaps and pending human review. The final check runs on the Phase 10.4 branch in an isolated worktree; the unrelated `3738e56` dictionary/handwriting commit and the original workspace's screenshots are excluded. Earlier milestone and UX evidence retains its own build identity.
 
 The final visual pass found an existing DNA redraw defect: replacing the tree temporarily removed its scroll extent and reset the camera to zero. Re-selecting depth 4 could leave every node outside the viewport. The focused fix preserves scroll and the root's screen position through depth/branch redraws, while navigation still centers new content and Fit retains its separate behavior. Desktop/mobile regressions cover unchanged depth, changed depth, background pan, collapse/expand and Word/Back. The failed pre-fix capture is retained separately from final acceptance evidence.
+
+Fresh rebuild also exposed nondeterministic key ordering in five semantic-correction metadata objects. Explicit ordered keys replace set iteration; a regression compares complete fixture serialization under four Python hash seeds. Parsed knowledge before/after is exactly equal. The earlier full run retains its rebuild failure and a missing Phase 10.2 historical baseline file in the fresh worktree; neither is represented as a passing final run.
+
+Final acceptance after one isolated baseline-fixture rerun: [48/48 suites](evidence/phase10.4/completion-final/quality-gates-final.json), including all nine data suites and deterministic offline rebuild. Seventeen API suites, seventeen browser suites and five enrichment suites pass without removing previous checks. Seven synthetic validator cases include four-seed serialization stability. The final [checkpoint](evidence/phase10.4/completion-final/checkpoint.json) binds these results to HTML SHA-256 `44954f37438e189fe80337f87fa623be970795cddbd762ea66e2ce9e6ab30cc8`.
+
+The final [visual inventory](evidence/phase10.4/completion-final/screenshots.json) includes 267 current offline captures across four required sizes. Separate [core](evidence/phase10.4/completion-final/core-visual-review.json), [follow-up](evidence/phase10.4/completion-final/followup-visual-review.json) and [supplemental](evidence/phase10.4/completion-final/supplemental-visual-review.json) reports state direct-original/contact-sheet review and exact hash reuse. The [failure history](evidence/phase10.4/completion-final/attempts/resolution.json) retains the metadata defects, DNA failure, pointer-fixture correction and earlier missing baseline fixture. This completes the requested LLM authoring and engineering scope with explicit evidence gaps, not independent human linguistic accreditation.

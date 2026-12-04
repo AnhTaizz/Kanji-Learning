@@ -64,6 +64,11 @@ async function measurePage(browser, targetUrl, label) {
 
 (async () => {
   await fs.mkdir(evidence, { recursive: true });
+  // Reproduce the exact historical comparison artifact in fresh checkouts too.
+  const baseline = require('node:child_process').execFileSync('git', ['show', '3d4f0adba0a2583ef2b25bf1442315e87e099412:Kanji_N5-N1_Workspace.html'], { cwd: root, maxBuffer: 40 * 1024 * 1024 });
+  assert.equal(require('node:crypto').createHash('sha256').update(baseline).digest('hex'), 'c6188eaaa08a4cbd46068af222339350651b292ab8695b845f4753b3be84a4a3');
+  await fs.mkdir(path.join(root, '.work'), { recursive: true });
+  await fs.writeFile(path.join(root, '.work/phase10.1-baseline.html'), baseline);
   const browser = await chromium.launch({ headless: true, executablePath: process.env.KANJI_BROWSER || 'C:/Program Files/Google/Chrome/Application/chrome.exe' });
   const errors = [], requests = [];
 

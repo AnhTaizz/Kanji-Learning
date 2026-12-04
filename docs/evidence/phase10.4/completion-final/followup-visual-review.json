@@ -1,0 +1,1288 @@
+{
+  "status": "REVIEWED_PASS",
+  "htmlSha256": "44954f37438e189fe80337f87fa623be970795cddbd762ea66e2ce9e6ab30cc8",
+  "captureDirectory": ".work/final-gates-3",
+  "independentHumanLinguisticReview": false,
+  "images": [
+    {
+      "file": "followup-1366-dark-answer.png",
+      "sha256": "49b52050c9722ce36d35e4858b3595eda8c5edc89d2ddea14c9462abf2231ae6",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1366-dark-sheet-1.png",
+      "previousSha256": "26ccee0aec2898bc13aaa4c8cdfd81889800d7f8b024061fa324b16ceab594db",
+      "finalInspection": "Original PNG directly viewed by root; readable learning content, no blocking clipping or overlap. Practice timestamps and input focus states are synthetic capture differences."
+    },
+    {
+      "file": "followup-1366-dark-components.png",
+      "sha256": "aa3d87b95ab1fe095d1b4da3a1d933d117f6af67d96971370d5dc3b962980281",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1366-dark-sheet-1.png",
+      "previousSha256": "aa3d87b95ab1fe095d1b4da3a1d933d117f6af67d96971370d5dc3b962980281",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1366-dark-dna-fit.png",
+      "sha256": "a9178f2c41a3dadae8aeab69390331c373d3230051b7e3f33a2a4eb9ee6a9e81",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1366-dark-sheet-1.png",
+      "previousSha256": "a9178f2c41a3dadae8aeab69390331c373d3230051b7e3f33a2a4eb9ee6a9e81",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1366-dark-dna.png",
+      "sha256": "309a3f4b4de8c296f1fdb18a50954cff51b865f596ff43e9dec4dbf5bdebef70",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1366-dark-sheet-1.png",
+      "previousSha256": "309a3f4b4de8c296f1fdb18a50954cff51b865f596ff43e9dec4dbf5bdebef70",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1366-dark-explorer.png",
+      "sha256": "8e5c9ca22a0b812cdb1729491f30dc9c6b22a69ef4b22ea2b5f3bc96531e4ec5",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1366-dark-sheet-1.png",
+      "previousSha256": "8e5c9ca22a0b812cdb1729491f30dc9c6b22a69ef4b22ea2b5f3bc96531e4ec5",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1366-dark-focus-会.png",
+      "sha256": "fe175e67deb80a17f0c56e1276b80cbbb4779cb57058b893b545c1f8a0dfbde5",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1366-dark-sheet-1.png",
+      "previousSha256": "fe175e67deb80a17f0c56e1276b80cbbb4779cb57058b893b545c1f8a0dfbde5",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1366-dark-focus-国.png",
+      "sha256": "63477f30f7928b9fa462c765580c571df85b492388f16d4367189057d2a865ac",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1366-dark-sheet-2.png",
+      "previousSha256": "63477f30f7928b9fa462c765580c571df85b492388f16d4367189057d2a865ac",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1366-dark-focus-律.png",
+      "sha256": "c3a94135d6075f8098f1f2957634bf9d63b7d09cdb0cb8bfd9830cb914f701ec",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1366-dark-sheet-2.png",
+      "previousSha256": "c3a94135d6075f8098f1f2957634bf9d63b7d09cdb0cb8bfd9830cb914f701ec",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1366-dark-focus-授.png",
+      "sha256": "0a033a5bae689df9fb9af910199deb4a928040ffaab2638c94bb505ce2e94abf",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1366-dark-sheet-2.png",
+      "previousSha256": "0a033a5bae689df9fb9af910199deb4a928040ffaab2638c94bb505ce2e94abf",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1366-dark-focus-日.png",
+      "sha256": "e277ea8a2d78593b89005315ebd49b066dec98e67b7c629c9482f3df6a25a4ca",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1366-dark-sheet-2.png",
+      "previousSha256": "e277ea8a2d78593b89005315ebd49b066dec98e67b7c629c9482f3df6a25a4ca",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1366-dark-focus-殿.png",
+      "sha256": "439c2c979dcdc4bc103761d33984712c4495cf16cfca6fbb599b2bc6143eeefd",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1366-dark-sheet-2.png",
+      "previousSha256": "439c2c979dcdc4bc103761d33984712c4495cf16cfca6fbb599b2bc6143eeefd",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1366-dark-focus-率.png",
+      "sha256": "3903080a2a84c0b6460b92c953573c6c2e966e401c45a1ccc1ad0e7c69cc0af1",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1366-dark-sheet-2.png",
+      "previousSha256": "3903080a2a84c0b6460b92c953573c6c2e966e401c45a1ccc1ad0e7c69cc0af1",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1366-dark-focus-生.png",
+      "sha256": "2837daa24b1cb59a30192f8d24f4a44c673eb528110d8725a1649a22ffeffa67",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1366-dark-sheet-3.png",
+      "previousSha256": "2837daa24b1cb59a30192f8d24f4a44c673eb528110d8725a1649a22ffeffa67",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1366-dark-focus-臓.png",
+      "sha256": "3e63b3d54a1ffc830cec0bf3e4133d89e0d6cbc0e80148a94a7a0ac059500027",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1366-dark-sheet-3.png",
+      "previousSha256": "3e63b3d54a1ffc830cec0bf3e4133d89e0d6cbc0e80148a94a7a0ac059500027",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1366-dark-focus-舞.png",
+      "sha256": "9215b014bf794d5e31ae44287eb885797e0ca522bebf3b68efe90a07a1fb1936",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1366-dark-sheet-3.png",
+      "previousSha256": "9215b014bf794d5e31ae44287eb885797e0ca522bebf3b68efe90a07a1fb1936",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1366-dark-focus-語.png",
+      "sha256": "b85b67ae9adba2a03610a38c2122bfcc2e12971ec88508deb0e1b90fa8f692c3",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1366-dark-sheet-3.png",
+      "previousSha256": "b85b67ae9adba2a03610a38c2122bfcc2e12971ec88508deb0e1b90fa8f692c3",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1366-dark-focus-静.png",
+      "sha256": "891cab36ab5c5205b464bc6397e5c02a545aa95e0504c2e99df3b804fa0effbd",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1366-dark-sheet-3.png",
+      "previousSha256": "891cab36ab5c5205b464bc6397e5c02a545aa95e0504c2e99df3b804fa0effbd",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1366-dark-radicals.png",
+      "sha256": "b32efd676e5a8920865a7d2b106da36666e6aaf7933a61e5422576bb4c669a7f",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1366-dark-sheet-3.png",
+      "previousSha256": "b32efd676e5a8920865a7d2b106da36666e6aaf7933a61e5422576bb4c669a7f",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1366-dark-recall.png",
+      "sha256": "79b51c8b97c09f91139104d3f9f63521776654d859fc5c46cc09f33a8f365c80",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1366-dark-sheet-4.png",
+      "previousSha256": "79b51c8b97c09f91139104d3f9f63521776654d859fc5c46cc09f33a8f365c80",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1366-dark-word.png",
+      "sha256": "fcd6f54fe44cdd2845141ef4fcc62756783f33f70ccfe78fbc737f8f61a85e8c",
+      "inspectionMethod": "Contact-sheet layout review plus original PNG opened with view_image",
+      "sheet": "followup-1366-dark-sheet-4.png",
+      "previousSha256": "fcd6f54fe44cdd2845141ef4fcc62756783f33f70ccfe78fbc737f8f61a85e8c",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1366-light-answer.png",
+      "sha256": "7379c9efdbad16086d4e370004339b72c8811c66d6e51c892e6f312193aa291a",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1366-light-sheet-1.png",
+      "previousSha256": "f616f35aa329ed033532014486b4b58323e51fb1d1918bfc5f159c3a2a527ca7",
+      "finalInspection": "Original PNG directly viewed by root; readable learning content, no blocking clipping or overlap. Practice timestamps and input focus states are synthetic capture differences."
+    },
+    {
+      "file": "followup-1366-light-components.png",
+      "sha256": "bcf636e4dd617c657b5895d37eef0f21a842f72a0e2b0bca28a2daaf227711e4",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1366-light-sheet-1.png",
+      "previousSha256": "bcf636e4dd617c657b5895d37eef0f21a842f72a0e2b0bca28a2daaf227711e4",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1366-light-dna-fit.png",
+      "sha256": "ecefda0fd0e44dce6408e093d2e001c6c11e91bc7b7aa5801614beb1ed210799",
+      "inspectionMethod": "Contact-sheet layout review plus original PNG opened with view_image",
+      "sheet": "followup-1366-light-sheet-1.png",
+      "previousSha256": "ecefda0fd0e44dce6408e093d2e001c6c11e91bc7b7aa5801614beb1ed210799",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1366-light-dna.png",
+      "sha256": "c5c80a648286003b6404ed3a8b0015faab64422c91add6a646ca7962ddec1819",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1366-light-sheet-1.png",
+      "previousSha256": "c5c80a648286003b6404ed3a8b0015faab64422c91add6a646ca7962ddec1819",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1366-light-explorer.png",
+      "sha256": "4d6d1ccdce859e7362d319d8e276675723abcbeab52347e0feb79bee2d952044",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1366-light-sheet-1.png",
+      "previousSha256": "4d6d1ccdce859e7362d319d8e276675723abcbeab52347e0feb79bee2d952044",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1366-light-focus-会.png",
+      "sha256": "02c9e7d5b407042808b05dcf9b5dae49abc9d18f808d58348cabfc0f484ff956",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1366-light-sheet-1.png",
+      "previousSha256": "02c9e7d5b407042808b05dcf9b5dae49abc9d18f808d58348cabfc0f484ff956",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1366-light-focus-国.png",
+      "sha256": "60c75d3dfc40d7eb264c9b3e9d14f946deedf8949fcfeb1419ced5c0237d1a50",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1366-light-sheet-2.png",
+      "previousSha256": "60c75d3dfc40d7eb264c9b3e9d14f946deedf8949fcfeb1419ced5c0237d1a50",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1366-light-focus-律.png",
+      "sha256": "68dcaf40833ba976fed953f21d19d4e3770e4d521a3c82c8e76d483036cd433c",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1366-light-sheet-2.png",
+      "previousSha256": "68dcaf40833ba976fed953f21d19d4e3770e4d521a3c82c8e76d483036cd433c",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1366-light-focus-授.png",
+      "sha256": "c208e7344d880d14e618c719b2655f703752f08fb6fd745839eab14695201ddf",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1366-light-sheet-2.png",
+      "previousSha256": "c208e7344d880d14e618c719b2655f703752f08fb6fd745839eab14695201ddf",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1366-light-focus-日.png",
+      "sha256": "41628192a76dccd249f63676070c3db2179bbcb5007765a6af662c50c1e12e28",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1366-light-sheet-2.png",
+      "previousSha256": "41628192a76dccd249f63676070c3db2179bbcb5007765a6af662c50c1e12e28",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1366-light-focus-殿.png",
+      "sha256": "2339ffbc5ac197b7aad33b2c27b3e3c9d3c793442915bfe07719da311e547178",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1366-light-sheet-2.png",
+      "previousSha256": "2339ffbc5ac197b7aad33b2c27b3e3c9d3c793442915bfe07719da311e547178",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1366-light-focus-率.png",
+      "sha256": "3552323a1fd8bb0fcc1ef6485eb4024240d034ccb4ebfd7c3dc9db3e90efbbfd",
+      "inspectionMethod": "Contact-sheet layout review plus original PNG opened with view_image",
+      "sheet": "followup-1366-light-sheet-2.png",
+      "previousSha256": "3552323a1fd8bb0fcc1ef6485eb4024240d034ccb4ebfd7c3dc9db3e90efbbfd",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1366-light-focus-生.png",
+      "sha256": "5ad5b4c4d4d415e4b6a682babdfa490317a28d899ac8cd22117c8551b5a1fc16",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1366-light-sheet-3.png",
+      "previousSha256": "5ad5b4c4d4d415e4b6a682babdfa490317a28d899ac8cd22117c8551b5a1fc16",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1366-light-focus-臓.png",
+      "sha256": "49989d0484a865639ad8e873485ac0266ab0750475609bc7d26b91684de4f28b",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1366-light-sheet-3.png",
+      "previousSha256": "49989d0484a865639ad8e873485ac0266ab0750475609bc7d26b91684de4f28b",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1366-light-focus-舞.png",
+      "sha256": "854b91895bbb1aa4ad620737bdbd401aa379cb76dfefd512b72ff801d91e2018",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1366-light-sheet-3.png",
+      "previousSha256": "854b91895bbb1aa4ad620737bdbd401aa379cb76dfefd512b72ff801d91e2018",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1366-light-focus-語.png",
+      "sha256": "618f3c2ce9309eda225e666aeea51e812e1c9811a762dc3335ad9563e2ecb604",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1366-light-sheet-3.png",
+      "previousSha256": "618f3c2ce9309eda225e666aeea51e812e1c9811a762dc3335ad9563e2ecb604",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1366-light-focus-静.png",
+      "sha256": "5cad61cf3236c3df810c573e215a3a56d1f8ff65c648f5582629a6376946971b",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1366-light-sheet-3.png",
+      "previousSha256": "5cad61cf3236c3df810c573e215a3a56d1f8ff65c648f5582629a6376946971b",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1366-light-radicals.png",
+      "sha256": "3094ec01891ac0c4f71cddfb73bd4434ec8ce8b191208c87d604e3a22850de36",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1366-light-sheet-3.png",
+      "previousSha256": "3094ec01891ac0c4f71cddfb73bd4434ec8ce8b191208c87d604e3a22850de36",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1366-light-recall.png",
+      "sha256": "f588ceada9596c1ac20f2478a739ce16029745f56f6db142ca5cc3fe23595f2f",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1366-light-sheet-4.png",
+      "previousSha256": "f588ceada9596c1ac20f2478a739ce16029745f56f6db142ca5cc3fe23595f2f",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1366-light-word.png",
+      "sha256": "0fa6aea52dd2f98e53f04494f645bb9b66eed907c91da7136fdaede6f5407109",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1366-light-sheet-4.png",
+      "previousSha256": "0fa6aea52dd2f98e53f04494f645bb9b66eed907c91da7136fdaede6f5407109",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1920-dark-answer.png",
+      "sha256": "7fb423b1b657773a417eece202db44b90d051eff6b99fa5470887c4f0c63ecd6",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1920-dark-sheet-1.png",
+      "previousSha256": "f586e0605ba2bfc1c5fe48a209065338c999ea62af7478b366bae2236fa43e2c",
+      "finalInspection": "Original PNG directly viewed by root; readable learning content, no blocking clipping or overlap. Practice timestamps and input focus states are synthetic capture differences."
+    },
+    {
+      "file": "followup-1920-dark-components.png",
+      "sha256": "d22826aa005d22e271d3cc90764f28f5c63e6ab81f7475e87959b8b93ef36893",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1920-dark-sheet-1.png",
+      "previousSha256": "d22826aa005d22e271d3cc90764f28f5c63e6ab81f7475e87959b8b93ef36893",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1920-dark-dna-fit.png",
+      "sha256": "a32bae8fb0a96be67df1f597f2ed34a3bc7a7532c90b08f7b3e8b33c8b9a9381",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1920-dark-sheet-1.png",
+      "previousSha256": "a32bae8fb0a96be67df1f597f2ed34a3bc7a7532c90b08f7b3e8b33c8b9a9381",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1920-dark-dna.png",
+      "sha256": "44aa51ac396a864476258eca5a8ad35caafb8f78c4075549a322e7ccb1b082db",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1920-dark-sheet-1.png",
+      "previousSha256": "44aa51ac396a864476258eca5a8ad35caafb8f78c4075549a322e7ccb1b082db",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1920-dark-explorer.png",
+      "sha256": "dde9be18b563fadefc5f80385816eb333ef47fb96b6344e4d6d37736804b4b3f",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1920-dark-sheet-1.png",
+      "previousSha256": "dde9be18b563fadefc5f80385816eb333ef47fb96b6344e4d6d37736804b4b3f",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1920-dark-focus-会.png",
+      "sha256": "9226052767e4d64c4ef859743035392962adb9cf7aa24715c3a0938766b4bb61",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1920-dark-sheet-1.png",
+      "previousSha256": "9226052767e4d64c4ef859743035392962adb9cf7aa24715c3a0938766b4bb61",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1920-dark-focus-国.png",
+      "sha256": "130f095cbf55880e00c8a34c767826ab16c924ff567ab93a386e3705bafa58e3",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1920-dark-sheet-2.png",
+      "previousSha256": "130f095cbf55880e00c8a34c767826ab16c924ff567ab93a386e3705bafa58e3",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1920-dark-focus-律.png",
+      "sha256": "86e0a9083e4793b21e2d11fd8c1db02bda672e06235f944cfed5720cfa77d398",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1920-dark-sheet-2.png",
+      "previousSha256": "86e0a9083e4793b21e2d11fd8c1db02bda672e06235f944cfed5720cfa77d398",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1920-dark-focus-授.png",
+      "sha256": "2baf07500c2b08d2eea56bc4b612696d9ec2a2aef0022b60fb99b8dae9f9b9d7",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1920-dark-sheet-2.png",
+      "previousSha256": "2baf07500c2b08d2eea56bc4b612696d9ec2a2aef0022b60fb99b8dae9f9b9d7",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1920-dark-focus-日.png",
+      "sha256": "fdfac4afd2b8692aa726ec36f4e6b81cee37f1b820b10396c12efb7fea90ff04",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1920-dark-sheet-2.png",
+      "previousSha256": "fdfac4afd2b8692aa726ec36f4e6b81cee37f1b820b10396c12efb7fea90ff04",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1920-dark-focus-殿.png",
+      "sha256": "ac538e8a6036c1d47a9b699e61bb3c92a062b62a473dd49f554ec3eec13eb763",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1920-dark-sheet-2.png",
+      "previousSha256": "ac538e8a6036c1d47a9b699e61bb3c92a062b62a473dd49f554ec3eec13eb763",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1920-dark-focus-率.png",
+      "sha256": "9655ccedfd4b7a7a79e79d96a862a685ec1f06808c6497a525ac77cd7eb4aad3",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1920-dark-sheet-2.png",
+      "previousSha256": "9655ccedfd4b7a7a79e79d96a862a685ec1f06808c6497a525ac77cd7eb4aad3",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1920-dark-focus-生.png",
+      "sha256": "2a7be1fe76bbc0db95ab6189d7fc72720e77729eb37ffd6bd42cad00f62add31",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1920-dark-sheet-3.png",
+      "previousSha256": "2a7be1fe76bbc0db95ab6189d7fc72720e77729eb37ffd6bd42cad00f62add31",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1920-dark-focus-臓.png",
+      "sha256": "13a094d5e0c9a9bb2f83a84e12931a05083e0fd4071381ffe3eee384f301b6d4",
+      "inspectionMethod": "Contact-sheet layout review plus original PNG opened with view_image",
+      "sheet": "followup-1920-dark-sheet-3.png",
+      "previousSha256": "13a094d5e0c9a9bb2f83a84e12931a05083e0fd4071381ffe3eee384f301b6d4",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1920-dark-focus-舞.png",
+      "sha256": "356e842bdfc3550e9b70c7a4d5ff9c53aa64642133e2403546bee318bd0973cc",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1920-dark-sheet-3.png",
+      "previousSha256": "356e842bdfc3550e9b70c7a4d5ff9c53aa64642133e2403546bee318bd0973cc",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1920-dark-focus-語.png",
+      "sha256": "8ef88a4a2089369a09cd07155eca910e1678cf3996240dc09e7f69a0b8f274b1",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1920-dark-sheet-3.png",
+      "previousSha256": "8ef88a4a2089369a09cd07155eca910e1678cf3996240dc09e7f69a0b8f274b1",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1920-dark-focus-静.png",
+      "sha256": "ed23427d6a026c4dda9851df7f3358edaec686423369d7df0df738caa9f251d1",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1920-dark-sheet-3.png",
+      "previousSha256": "ed23427d6a026c4dda9851df7f3358edaec686423369d7df0df738caa9f251d1",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1920-dark-radicals.png",
+      "sha256": "b52eb9b08085731d31b2f4f1021f79cce75815bceacdc9cff627b8714390ff43",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1920-dark-sheet-3.png",
+      "previousSha256": "b52eb9b08085731d31b2f4f1021f79cce75815bceacdc9cff627b8714390ff43",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1920-dark-recall.png",
+      "sha256": "a60ed36bfaf6f12631ae28127ef071f66be1a8eedc4b24a7df4d187d1592d7e2",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1920-dark-sheet-4.png",
+      "previousSha256": "a60ed36bfaf6f12631ae28127ef071f66be1a8eedc4b24a7df4d187d1592d7e2",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1920-dark-word.png",
+      "sha256": "196c53f8de275c88b2d5d436348f160a3c52857f78de3a0e707e549bb83e067c",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1920-dark-sheet-4.png",
+      "previousSha256": "196c53f8de275c88b2d5d436348f160a3c52857f78de3a0e707e549bb83e067c",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1920-light-answer.png",
+      "sha256": "e6300de5374131a22e91760b259116ef9f30527420ebb5fba4066caba402476d",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1920-light-sheet-1.png",
+      "previousSha256": "78bda5b045fb0f2edb5ec82b95fcdc1c5c507228fe80687c7537dde0ec6f140a",
+      "finalInspection": "Original PNG directly viewed by root; readable learning content, no blocking clipping or overlap. Practice timestamps and input focus states are synthetic capture differences."
+    },
+    {
+      "file": "followup-1920-light-components.png",
+      "sha256": "05e7ba19472c525a7a6dd74414248fec39ae444409490f749aaf8b25bf4b4c47",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1920-light-sheet-1.png",
+      "previousSha256": "05e7ba19472c525a7a6dd74414248fec39ae444409490f749aaf8b25bf4b4c47",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1920-light-dna-fit.png",
+      "sha256": "b55450d6ec9d45988a5df6a2571a5ace1f7584c52354191e5d899b6d6d3ce91b",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1920-light-sheet-1.png",
+      "previousSha256": "b55450d6ec9d45988a5df6a2571a5ace1f7584c52354191e5d899b6d6d3ce91b",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1920-light-dna.png",
+      "sha256": "3ce0834c17ccf059a7d260283a08e164095271098c1a0c3187cf4f48b4a79a30",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1920-light-sheet-1.png",
+      "previousSha256": "3ce0834c17ccf059a7d260283a08e164095271098c1a0c3187cf4f48b4a79a30",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1920-light-explorer.png",
+      "sha256": "420b4073fb28e9b002606409a7a1c1a77edd36a47070a44dee61ef4ef3d68c2e",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1920-light-sheet-1.png",
+      "previousSha256": "420b4073fb28e9b002606409a7a1c1a77edd36a47070a44dee61ef4ef3d68c2e",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1920-light-focus-会.png",
+      "sha256": "44bd4e98cbaa9fdef2836dff5a4162c1a9ba9990b0984095982799ecc63b685d",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1920-light-sheet-1.png",
+      "previousSha256": "44bd4e98cbaa9fdef2836dff5a4162c1a9ba9990b0984095982799ecc63b685d",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1920-light-focus-国.png",
+      "sha256": "4530bb6e913f32aec7556ef77a70031a0da99a2416eb04259eedc2e8cbd9c03f",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1920-light-sheet-2.png",
+      "previousSha256": "4530bb6e913f32aec7556ef77a70031a0da99a2416eb04259eedc2e8cbd9c03f",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1920-light-focus-律.png",
+      "sha256": "df68f21f4ce6113a284a37fedfdcdbf73dc7e5042cbe60cdd0a0b49366ad545f",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1920-light-sheet-2.png",
+      "previousSha256": "df68f21f4ce6113a284a37fedfdcdbf73dc7e5042cbe60cdd0a0b49366ad545f",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1920-light-focus-授.png",
+      "sha256": "d540f6d4a16e35940bea1150f79be7d27710c51c28d14a2763de503ab0e58d02",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1920-light-sheet-2.png",
+      "previousSha256": "d540f6d4a16e35940bea1150f79be7d27710c51c28d14a2763de503ab0e58d02",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1920-light-focus-日.png",
+      "sha256": "ae10ed7fc368713e6c5a588898fa740bbb6f3159d689f4ab737d4bdf12c8ab6d",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1920-light-sheet-2.png",
+      "previousSha256": "ae10ed7fc368713e6c5a588898fa740bbb6f3159d689f4ab737d4bdf12c8ab6d",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1920-light-focus-殿.png",
+      "sha256": "6dcc790696242e7931716e64204d826b4e22feeead968b0e41d40269536058c0",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1920-light-sheet-2.png",
+      "previousSha256": "6dcc790696242e7931716e64204d826b4e22feeead968b0e41d40269536058c0",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1920-light-focus-率.png",
+      "sha256": "eee31bd4719339b6df27e09f92218edfa8f43e923fa7a9fc873599ee4a786856",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1920-light-sheet-2.png",
+      "previousSha256": "eee31bd4719339b6df27e09f92218edfa8f43e923fa7a9fc873599ee4a786856",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1920-light-focus-生.png",
+      "sha256": "71db4fdd747e4f88695f3c768c730c9c4ca3093dab173dbfd11a8891a62bcaf4",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1920-light-sheet-3.png",
+      "previousSha256": "71db4fdd747e4f88695f3c768c730c9c4ca3093dab173dbfd11a8891a62bcaf4",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1920-light-focus-臓.png",
+      "sha256": "20ce4787533232295636ba4ab6213cbfcc11c7464a9f12f6a520d0b274a039d3",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1920-light-sheet-3.png",
+      "previousSha256": "20ce4787533232295636ba4ab6213cbfcc11c7464a9f12f6a520d0b274a039d3",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1920-light-focus-舞.png",
+      "sha256": "ab66d64393c0c08c497abed95acdfa7d5fb01a47b714be97a399d2241102b66e",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1920-light-sheet-3.png",
+      "previousSha256": "ab66d64393c0c08c497abed95acdfa7d5fb01a47b714be97a399d2241102b66e",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1920-light-focus-語.png",
+      "sha256": "c8f58273613315f9d0de1815acf2106aeaaaaef9bc9904d0cf2b29e7623bedcc",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1920-light-sheet-3.png",
+      "previousSha256": "c8f58273613315f9d0de1815acf2106aeaaaaef9bc9904d0cf2b29e7623bedcc",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1920-light-focus-静.png",
+      "sha256": "80ed5d67121f0419dfdb3510134416f064cd698bfdf670a9c88fa4170179a199",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1920-light-sheet-3.png",
+      "previousSha256": "80ed5d67121f0419dfdb3510134416f064cd698bfdf670a9c88fa4170179a199",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1920-light-radicals.png",
+      "sha256": "daf44cb136e67875c6f7b50a453691eed009a9f902f8952a57e43986535a72c2",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1920-light-sheet-3.png",
+      "previousSha256": "daf44cb136e67875c6f7b50a453691eed009a9f902f8952a57e43986535a72c2",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1920-light-recall.png",
+      "sha256": "31cb20f9798a8c3f7ca2c0e93ffb67b7fa06c9ed50af8c0f373b5f35346234c9",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1920-light-sheet-4.png",
+      "previousSha256": "31cb20f9798a8c3f7ca2c0e93ffb67b7fa06c9ed50af8c0f373b5f35346234c9",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-1920-light-word.png",
+      "sha256": "5d0a2ae2e4e9e1a23f58d8d4f888ca42e10ceba1bb8b7a47b3ae9c561e4a5c60",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-1920-light-sheet-4.png",
+      "previousSha256": "5d0a2ae2e4e9e1a23f58d8d4f888ca42e10ceba1bb8b7a47b3ae9c561e4a5c60",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-390-dark-answer.png",
+      "sha256": "b5170946e3f790818dcd4647f2fc4c410e6db15c89494dc3c3f610f1d2f9f8cd",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-390-dark-sheet-1.png",
+      "previousSha256": "cd83836900f88f18cb32aa141a62e6caea6ee6840e5084065edf75fa766a0e18",
+      "finalInspection": "Original PNG directly viewed by root; readable learning content, no blocking clipping or overlap. Practice timestamps and input focus states are synthetic capture differences."
+    },
+    {
+      "file": "followup-390-dark-components.png",
+      "sha256": "e809d6735556a8a20ad2f7bdb45300eba37c876c93778b91b3c165a1fd652319",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-390-dark-sheet-1.png",
+      "previousSha256": "e809d6735556a8a20ad2f7bdb45300eba37c876c93778b91b3c165a1fd652319",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-390-dark-dna-fit.png",
+      "sha256": "104098cd96c8844c0c3e0363b79e0d45d9e74727758f1365e5186a644a85c1b7",
+      "inspectionMethod": "Contact-sheet layout review plus original PNG opened with view_image",
+      "sheet": "followup-390-dark-sheet-1.png",
+      "previousSha256": "104098cd96c8844c0c3e0363b79e0d45d9e74727758f1365e5186a644a85c1b7",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-390-dark-dna.png",
+      "sha256": "3e7f9799514ef85df10597a2b60d9fbb54b1fb68b7a8048d5b1965a56c41686a",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-390-dark-sheet-1.png",
+      "previousSha256": "3e7f9799514ef85df10597a2b60d9fbb54b1fb68b7a8048d5b1965a56c41686a",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-390-dark-explorer.png",
+      "sha256": "3c1def58b555cbf035290445f1a33b3653f0e63a2bd0855a8a19ecbfd9b5bc81",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-390-dark-sheet-2.png",
+      "previousSha256": "3c1def58b555cbf035290445f1a33b3653f0e63a2bd0855a8a19ecbfd9b5bc81",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-390-dark-focus-会.png",
+      "sha256": "8f9257f26eb8ec000dc82cd040d96b8eb52da5bf8ac552184873f714b6168bf1",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-390-dark-sheet-2.png",
+      "previousSha256": "8f9257f26eb8ec000dc82cd040d96b8eb52da5bf8ac552184873f714b6168bf1",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-390-dark-focus-国.png",
+      "sha256": "5c3cbcc646c15c47ff15cd8ebce7981b4ceb28c9e0e52e3371d5e7357c3a2b25",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-390-dark-sheet-2.png",
+      "previousSha256": "5c3cbcc646c15c47ff15cd8ebce7981b4ceb28c9e0e52e3371d5e7357c3a2b25",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-390-dark-focus-律.png",
+      "sha256": "ea82c13d7f5028dfe40708e3e568e097ffdd5e589a95a165e98c350bf9d4f7dd",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-390-dark-sheet-2.png",
+      "previousSha256": "ea82c13d7f5028dfe40708e3e568e097ffdd5e589a95a165e98c350bf9d4f7dd",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-390-dark-focus-授.png",
+      "sha256": "68a39a73dd11fa7d89e5612638ca4ec1d3063172a5783fd20d00fc3809e152b0",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-390-dark-sheet-3.png",
+      "previousSha256": "68a39a73dd11fa7d89e5612638ca4ec1d3063172a5783fd20d00fc3809e152b0",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-390-dark-focus-日.png",
+      "sha256": "fa4416536da3914e9db60175abb9042f573827dca4998b8634a994e5c29023c8",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-390-dark-sheet-3.png",
+      "previousSha256": "fa4416536da3914e9db60175abb9042f573827dca4998b8634a994e5c29023c8",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-390-dark-focus-殿.png",
+      "sha256": "e944f3ddff73ddd08d1e0f5321959f81348dfaf2afeff7345d6e26106c807c14",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-390-dark-sheet-3.png",
+      "previousSha256": "e944f3ddff73ddd08d1e0f5321959f81348dfaf2afeff7345d6e26106c807c14",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-390-dark-focus-率.png",
+      "sha256": "f6265af4310f78feba17393205abdfd89c1822af75ea01957b9c1246986f11e9",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-390-dark-sheet-3.png",
+      "previousSha256": "f6265af4310f78feba17393205abdfd89c1822af75ea01957b9c1246986f11e9",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-390-dark-focus-生.png",
+      "sha256": "e9f0199d356dadd1f342ed52c74ff16a58af5642b4059db7b44c65800e77234f",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-390-dark-sheet-4.png",
+      "previousSha256": "e9f0199d356dadd1f342ed52c74ff16a58af5642b4059db7b44c65800e77234f",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-390-dark-focus-臓.png",
+      "sha256": "1f193f6830d0c391e2857c7420f7b84619e68900e7eb41f3870fddea3724f824",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-390-dark-sheet-4.png",
+      "previousSha256": "1f193f6830d0c391e2857c7420f7b84619e68900e7eb41f3870fddea3724f824",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-390-dark-focus-舞.png",
+      "sha256": "f2e83fe7d820d6fbc8131d99ef535cbe279c620e5e60eea5a86276735216921d",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-390-dark-sheet-4.png",
+      "previousSha256": "f2e83fe7d820d6fbc8131d99ef535cbe279c620e5e60eea5a86276735216921d",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-390-dark-focus-語.png",
+      "sha256": "d5b28bc41a73a5380e775207f9b4a9bae043fc600575962e5dfe661ddf19155c",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-390-dark-sheet-4.png",
+      "previousSha256": "d5b28bc41a73a5380e775207f9b4a9bae043fc600575962e5dfe661ddf19155c",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-390-dark-focus-静.png",
+      "sha256": "7d8a0f372b2412e7a398f796404cb81e2c61fd8597ebc1e0935369436dac66de",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-390-dark-sheet-5.png",
+      "previousSha256": "7d8a0f372b2412e7a398f796404cb81e2c61fd8597ebc1e0935369436dac66de",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-390-dark-radicals.png",
+      "sha256": "87f33dbb817a00e568394f3c9190d8594268e56cb2d97344a4fb8093e18a96c3",
+      "inspectionMethod": "Contact-sheet layout review plus original PNG opened with view_image",
+      "sheet": "followup-390-dark-sheet-5.png",
+      "previousSha256": "f7a2d5c076e86daf14e36a53f2c01627c089f5192a3bfabe1c5cfe6cee69cb30",
+      "finalInspection": "Original PNG directly viewed by root; readable learning content, no blocking clipping or overlap. Practice timestamps and input focus states are synthetic capture differences."
+    },
+    {
+      "file": "followup-390-dark-recall.png",
+      "sha256": "facb6605e0314a4c1d9a629f7692a1b7d980e8a905bedd21cc1363cff8b31f3b",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-390-dark-sheet-5.png",
+      "previousSha256": "facb6605e0314a4c1d9a629f7692a1b7d980e8a905bedd21cc1363cff8b31f3b",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-390-dark-word.png",
+      "sha256": "a7e0e5a44aec1ae8a9ef795df57088181c6685cb80b82d8dbad1ebc58df95cee",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-390-dark-sheet-5.png",
+      "previousSha256": "a7e0e5a44aec1ae8a9ef795df57088181c6685cb80b82d8dbad1ebc58df95cee",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-390-light-answer.png",
+      "sha256": "8336981dccc9d0f0572d62a86a79ec78cc7fa6037061148bd89704bc8c4aa567",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-390-light-sheet-1.png",
+      "previousSha256": "12c8f3c1abb0d91ece9cbe4c269ea41b82b1af0a8eac276479a144af47b29326",
+      "finalInspection": "Original PNG directly viewed by root; readable learning content, no blocking clipping or overlap. Practice timestamps and input focus states are synthetic capture differences."
+    },
+    {
+      "file": "followup-390-light-components.png",
+      "sha256": "85eddc4a6db9a685db83ee7f66bf97ba7bf2d61a701f289c1fbe127512f89e86",
+      "inspectionMethod": "Contact-sheet layout review plus original PNG opened with view_image",
+      "sheet": "followup-390-light-sheet-1.png",
+      "previousSha256": "85eddc4a6db9a685db83ee7f66bf97ba7bf2d61a701f289c1fbe127512f89e86",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-390-light-dna-fit.png",
+      "sha256": "7987bb2457a1632d9976d17cdea86d85ad7f3537e71573a280d6dbd969f8e366",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-390-light-sheet-1.png",
+      "previousSha256": "7987bb2457a1632d9976d17cdea86d85ad7f3537e71573a280d6dbd969f8e366",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-390-light-dna.png",
+      "sha256": "f0187507c004f331741a7c7c511fcf4bd547f397a9b6da85a4846e64da99f678",
+      "inspectionMethod": "Contact-sheet layout review plus original PNG opened with view_image",
+      "sheet": "followup-390-light-sheet-1.png",
+      "previousSha256": "f0187507c004f331741a7c7c511fcf4bd547f397a9b6da85a4846e64da99f678",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-390-light-explorer.png",
+      "sha256": "6c0629d9e6c97fcccc249405828b8ad4175ca8c8ba7f385bf5ad405f2be42f9b",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-390-light-sheet-2.png",
+      "previousSha256": "6c0629d9e6c97fcccc249405828b8ad4175ca8c8ba7f385bf5ad405f2be42f9b",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-390-light-focus-会.png",
+      "sha256": "694646ae1685d3fa4047178ea58c7f65fd56da01dd97737e0e4512721ce3d86c",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-390-light-sheet-2.png",
+      "previousSha256": "694646ae1685d3fa4047178ea58c7f65fd56da01dd97737e0e4512721ce3d86c",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-390-light-focus-国.png",
+      "sha256": "a21bec793188c05d353ed432ccfb95e38153d43cc3bfccf0f95dc42cc99fb411",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-390-light-sheet-2.png",
+      "previousSha256": "a21bec793188c05d353ed432ccfb95e38153d43cc3bfccf0f95dc42cc99fb411",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-390-light-focus-律.png",
+      "sha256": "81f051c94c3f11eb3a96a59f6d23dcb0646603bb78005be817f7ecd97c975fb7",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-390-light-sheet-2.png",
+      "previousSha256": "81f051c94c3f11eb3a96a59f6d23dcb0646603bb78005be817f7ecd97c975fb7",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-390-light-focus-授.png",
+      "sha256": "676d33d1dd455785bbcff94860ab641894e90a42d5e751da0e13f6799dd4794b",
+      "inspectionMethod": "Contact-sheet layout review plus original PNG opened with view_image",
+      "sheet": "followup-390-light-sheet-3.png",
+      "previousSha256": "676d33d1dd455785bbcff94860ab641894e90a42d5e751da0e13f6799dd4794b",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-390-light-focus-日.png",
+      "sha256": "7b40834a8fc238f4f2f4665d7e046acceeafa80cd27877ee39cb337558b0a48c",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-390-light-sheet-3.png",
+      "previousSha256": "7b40834a8fc238f4f2f4665d7e046acceeafa80cd27877ee39cb337558b0a48c",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-390-light-focus-殿.png",
+      "sha256": "28b9e1ab24dd34e19d80763ea317da4acb9789b075cf34ec621ef9b170ca47fa",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-390-light-sheet-3.png",
+      "previousSha256": "28b9e1ab24dd34e19d80763ea317da4acb9789b075cf34ec621ef9b170ca47fa",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-390-light-focus-率.png",
+      "sha256": "84c77f567ce3d7966f0a4e1272a2455434e7d56299060ad35552019bb90534d2",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-390-light-sheet-3.png",
+      "previousSha256": "84c77f567ce3d7966f0a4e1272a2455434e7d56299060ad35552019bb90534d2",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-390-light-focus-生.png",
+      "sha256": "da9bc243a4aaec6c8287de06c582d70fa548a4a3ce6dbbd0105f157574555864",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-390-light-sheet-4.png",
+      "previousSha256": "da9bc243a4aaec6c8287de06c582d70fa548a4a3ce6dbbd0105f157574555864",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-390-light-focus-臓.png",
+      "sha256": "65e8ddac07cc03cc300875d4fa488a1756615df2158c36518bbffcee2ab5983e",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-390-light-sheet-4.png",
+      "previousSha256": "65e8ddac07cc03cc300875d4fa488a1756615df2158c36518bbffcee2ab5983e",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-390-light-focus-舞.png",
+      "sha256": "e4a1ec2f13ba57f40b652a33db1f167713a46450b8f05ff8bbc9d94125b30f46",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-390-light-sheet-4.png",
+      "previousSha256": "e4a1ec2f13ba57f40b652a33db1f167713a46450b8f05ff8bbc9d94125b30f46",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-390-light-focus-語.png",
+      "sha256": "20aa9983adb6c2d0966e06f42a026433227c3e68297ab64b718282b64bb24ac4",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-390-light-sheet-4.png",
+      "previousSha256": "20aa9983adb6c2d0966e06f42a026433227c3e68297ab64b718282b64bb24ac4",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-390-light-focus-静.png",
+      "sha256": "7ce1f3860f873eb972907f0146c1e87ad5a73f4bc6a5c3300c4306fa22db00d8",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-390-light-sheet-5.png",
+      "previousSha256": "7ce1f3860f873eb972907f0146c1e87ad5a73f4bc6a5c3300c4306fa22db00d8",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-390-light-radicals.png",
+      "sha256": "10cc590180cc3b5f00df99e2ce021e9f238b26e0815b4127971d19a35dffb105",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-390-light-sheet-5.png",
+      "previousSha256": "c86018fff982d6ca812a8014d873f172e99ece49f4a7440c9b91816e550625b3",
+      "finalInspection": "Original PNG directly viewed by root; readable learning content, no blocking clipping or overlap. Practice timestamps and input focus states are synthetic capture differences."
+    },
+    {
+      "file": "followup-390-light-recall.png",
+      "sha256": "8bf7c0d374c90e7ba6c45d56fcdf518f2ffd06c415abdae8c3f1315b21485a4a",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-390-light-sheet-5.png",
+      "previousSha256": "8bf7c0d374c90e7ba6c45d56fcdf518f2ffd06c415abdae8c3f1315b21485a4a",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    },
+    {
+      "file": "followup-390-light-word.png",
+      "sha256": "2ae458e7c9859ddcddc5e522ba5990a5755d48097b6740fa98a8e1534048167c",
+      "inspectionMethod": "Contact-sheet layout review with view_image",
+      "sheet": "followup-390-light-sheet-5.png",
+      "previousSha256": "2ae458e7c9859ddcddc5e522ba5990a5755d48097b6740fa98a8e1534048167c",
+      "finalInspection": "Fresh capture is byte-identical to the separately inspected previous image; prior method retained."
+    }
+  ],
+  "contactSheets": [
+    {
+      "images": [
+        "followup-1366-dark-answer.png",
+        "followup-1366-dark-components.png",
+        "followup-1366-dark-dna.png",
+        "followup-1366-dark-dna-fit.png",
+        "followup-1366-dark-explorer.png",
+        "followup-1366-dark-focus-会.png"
+      ],
+      "sha256": "65e20f1498d6f641e9c7f22f5ff7a2ec23f7fe3c73f79993492966df5b34003c",
+      "file": ".work/phase104/completion/quality-visual/followup-sheets/followup-1366-dark-sheet-1.png",
+      "inspectionMethod": "Opened with view_image; desktop reduced to 600px wide, mobile at original 390px wide"
+    },
+    {
+      "images": [
+        "followup-1366-dark-focus-国.png",
+        "followup-1366-dark-focus-律.png",
+        "followup-1366-dark-focus-授.png",
+        "followup-1366-dark-focus-日.png",
+        "followup-1366-dark-focus-殿.png",
+        "followup-1366-dark-focus-率.png"
+      ],
+      "sha256": "ccc88919b55d68a520acb0e42145c2afab4a4dee2851a931cbac800ac82bb442",
+      "file": ".work/phase104/completion/quality-visual/followup-sheets/followup-1366-dark-sheet-2.png",
+      "inspectionMethod": "Opened with view_image; desktop reduced to 600px wide, mobile at original 390px wide"
+    },
+    {
+      "images": [
+        "followup-1366-dark-focus-生.png",
+        "followup-1366-dark-focus-臓.png",
+        "followup-1366-dark-focus-舞.png",
+        "followup-1366-dark-focus-語.png",
+        "followup-1366-dark-focus-静.png",
+        "followup-1366-dark-radicals.png"
+      ],
+      "sha256": "a9fc2912b2dd8633bc8dd11836fb591a7deefdcf4782a3fea5827a79d773147c",
+      "file": ".work/phase104/completion/quality-visual/followup-sheets/followup-1366-dark-sheet-3.png",
+      "inspectionMethod": "Opened with view_image; desktop reduced to 600px wide, mobile at original 390px wide"
+    },
+    {
+      "images": [
+        "followup-1366-dark-recall.png",
+        "followup-1366-dark-word.png"
+      ],
+      "sha256": "4857079fa247489f71f674b053a7e56ded03803ce466b2d2c4c1b345922132a2",
+      "file": ".work/phase104/completion/quality-visual/followup-sheets/followup-1366-dark-sheet-4.png",
+      "inspectionMethod": "Opened with view_image; desktop reduced to 600px wide, mobile at original 390px wide"
+    },
+    {
+      "images": [
+        "followup-1366-light-answer.png",
+        "followup-1366-light-components.png",
+        "followup-1366-light-dna.png",
+        "followup-1366-light-dna-fit.png",
+        "followup-1366-light-explorer.png",
+        "followup-1366-light-focus-会.png"
+      ],
+      "sha256": "498d8234bd2c4fdd372229ce1a43c5b04f5f5dc1d5fa38521156e312c4de0f4e",
+      "file": ".work/phase104/completion/quality-visual/followup-sheets/followup-1366-light-sheet-1.png",
+      "inspectionMethod": "Opened with view_image; desktop reduced to 600px wide, mobile at original 390px wide"
+    },
+    {
+      "images": [
+        "followup-1366-light-focus-国.png",
+        "followup-1366-light-focus-律.png",
+        "followup-1366-light-focus-授.png",
+        "followup-1366-light-focus-日.png",
+        "followup-1366-light-focus-殿.png",
+        "followup-1366-light-focus-率.png"
+      ],
+      "sha256": "e4c9eb8fbf5b9bcbde531260b9c531a171656427546a442f0576e5eded5eaa33",
+      "file": ".work/phase104/completion/quality-visual/followup-sheets/followup-1366-light-sheet-2.png",
+      "inspectionMethod": "Opened with view_image; desktop reduced to 600px wide, mobile at original 390px wide"
+    },
+    {
+      "images": [
+        "followup-1366-light-focus-生.png",
+        "followup-1366-light-focus-臓.png",
+        "followup-1366-light-focus-舞.png",
+        "followup-1366-light-focus-語.png",
+        "followup-1366-light-focus-静.png",
+        "followup-1366-light-radicals.png"
+      ],
+      "sha256": "319e8418a604936446692315a969542a8fe93d6c06b6010a67357d46c3e4d0ac",
+      "file": ".work/phase104/completion/quality-visual/followup-sheets/followup-1366-light-sheet-3.png",
+      "inspectionMethod": "Opened with view_image; desktop reduced to 600px wide, mobile at original 390px wide"
+    },
+    {
+      "images": [
+        "followup-1366-light-recall.png",
+        "followup-1366-light-word.png"
+      ],
+      "sha256": "cd587321af8b641ee6af978d1c36b3cf6ccb1b99835667fef629af0919560aeb",
+      "file": ".work/phase104/completion/quality-visual/followup-sheets/followup-1366-light-sheet-4.png",
+      "inspectionMethod": "Opened with view_image; desktop reduced to 600px wide, mobile at original 390px wide"
+    },
+    {
+      "images": [
+        "followup-1920-dark-answer.png",
+        "followup-1920-dark-components.png",
+        "followup-1920-dark-dna.png",
+        "followup-1920-dark-dna-fit.png",
+        "followup-1920-dark-explorer.png",
+        "followup-1920-dark-focus-会.png"
+      ],
+      "sha256": "62589a5950f44bfd3060bd89033448ba12dc9a66a86436689032f3434d549bbb",
+      "file": ".work/phase104/completion/quality-visual/followup-sheets/followup-1920-dark-sheet-1.png",
+      "inspectionMethod": "Opened with view_image; desktop reduced to 600px wide, mobile at original 390px wide"
+    },
+    {
+      "images": [
+        "followup-1920-dark-focus-国.png",
+        "followup-1920-dark-focus-律.png",
+        "followup-1920-dark-focus-授.png",
+        "followup-1920-dark-focus-日.png",
+        "followup-1920-dark-focus-殿.png",
+        "followup-1920-dark-focus-率.png"
+      ],
+      "sha256": "253e3e09f99363668e2b2f0bf9a163c8eb87eaf408c56e980ac6106b4e371bff",
+      "file": ".work/phase104/completion/quality-visual/followup-sheets/followup-1920-dark-sheet-2.png",
+      "inspectionMethod": "Opened with view_image; desktop reduced to 600px wide, mobile at original 390px wide"
+    },
+    {
+      "images": [
+        "followup-1920-dark-focus-生.png",
+        "followup-1920-dark-focus-臓.png",
+        "followup-1920-dark-focus-舞.png",
+        "followup-1920-dark-focus-語.png",
+        "followup-1920-dark-focus-静.png",
+        "followup-1920-dark-radicals.png"
+      ],
+      "sha256": "101a9ae7d8e94ad574d135a11db6dcc486fb6929fdf5fa03b12627ef140efd5a",
+      "file": ".work/phase104/completion/quality-visual/followup-sheets/followup-1920-dark-sheet-3.png",
+      "inspectionMethod": "Opened with view_image; desktop reduced to 600px wide, mobile at original 390px wide"
+    },
+    {
+      "images": [
+        "followup-1920-dark-recall.png",
+        "followup-1920-dark-word.png"
+      ],
+      "sha256": "5333003350895daf8da8c6b72711f1dc9719d7ee422f3ceac8d25ee2f8da6716",
+      "file": ".work/phase104/completion/quality-visual/followup-sheets/followup-1920-dark-sheet-4.png",
+      "inspectionMethod": "Opened with view_image; desktop reduced to 600px wide, mobile at original 390px wide"
+    },
+    {
+      "images": [
+        "followup-1920-light-answer.png",
+        "followup-1920-light-components.png",
+        "followup-1920-light-dna.png",
+        "followup-1920-light-dna-fit.png",
+        "followup-1920-light-explorer.png",
+        "followup-1920-light-focus-会.png"
+      ],
+      "sha256": "0b337ece30b44f64e5fc9e58c0e79ae57397a31dcce7ea828e6c9efba4fa59d8",
+      "file": ".work/phase104/completion/quality-visual/followup-sheets/followup-1920-light-sheet-1.png",
+      "inspectionMethod": "Opened with view_image; desktop reduced to 600px wide, mobile at original 390px wide"
+    },
+    {
+      "images": [
+        "followup-1920-light-focus-国.png",
+        "followup-1920-light-focus-律.png",
+        "followup-1920-light-focus-授.png",
+        "followup-1920-light-focus-日.png",
+        "followup-1920-light-focus-殿.png",
+        "followup-1920-light-focus-率.png"
+      ],
+      "sha256": "4bd539267e8d0637634c8598e921ceeffe1fa219f6b93a2737f22666f00cddae",
+      "file": ".work/phase104/completion/quality-visual/followup-sheets/followup-1920-light-sheet-2.png",
+      "inspectionMethod": "Opened with view_image; desktop reduced to 600px wide, mobile at original 390px wide"
+    },
+    {
+      "images": [
+        "followup-1920-light-focus-生.png",
+        "followup-1920-light-focus-臓.png",
+        "followup-1920-light-focus-舞.png",
+        "followup-1920-light-focus-語.png",
+        "followup-1920-light-focus-静.png",
+        "followup-1920-light-radicals.png"
+      ],
+      "sha256": "e4ec8713bcb3b32f203e5c4fddcefb0832f62f8a475cf95a5439b7c797a58681",
+      "file": ".work/phase104/completion/quality-visual/followup-sheets/followup-1920-light-sheet-3.png",
+      "inspectionMethod": "Opened with view_image; desktop reduced to 600px wide, mobile at original 390px wide"
+    },
+    {
+      "images": [
+        "followup-1920-light-recall.png",
+        "followup-1920-light-word.png"
+      ],
+      "sha256": "6f6bc70250704f73110b2fc697b1237f75dbdbfde0d7a098c08b56ba9ba832f8",
+      "file": ".work/phase104/completion/quality-visual/followup-sheets/followup-1920-light-sheet-4.png",
+      "inspectionMethod": "Opened with view_image; desktop reduced to 600px wide, mobile at original 390px wide"
+    },
+    {
+      "images": [
+        "followup-390-dark-answer.png",
+        "followup-390-dark-components.png",
+        "followup-390-dark-dna.png",
+        "followup-390-dark-dna-fit.png"
+      ],
+      "sha256": "9b1dc8c2d77b1ad4e0954a7ed88d902d8eee7e86078e2c2402a8f5479abf6ed2",
+      "file": ".work/phase104/completion/quality-visual/followup-sheets/followup-390-dark-sheet-1.png",
+      "inspectionMethod": "Opened with view_image; desktop reduced to 600px wide, mobile at original 390px wide"
+    },
+    {
+      "images": [
+        "followup-390-dark-explorer.png",
+        "followup-390-dark-focus-会.png",
+        "followup-390-dark-focus-国.png",
+        "followup-390-dark-focus-律.png"
+      ],
+      "sha256": "f7e48b27f2c3e65e88b6d902dea80158ebb68c7ea2ff53b9f0f0603217048dc6",
+      "file": ".work/phase104/completion/quality-visual/followup-sheets/followup-390-dark-sheet-2.png",
+      "inspectionMethod": "Opened with view_image; desktop reduced to 600px wide, mobile at original 390px wide"
+    },
+    {
+      "images": [
+        "followup-390-dark-focus-授.png",
+        "followup-390-dark-focus-日.png",
+        "followup-390-dark-focus-殿.png",
+        "followup-390-dark-focus-率.png"
+      ],
+      "sha256": "b67fba4a963d6d5987a5427502e89adaae73eead2ea889c944b1d96b5bef88f6",
+      "file": ".work/phase104/completion/quality-visual/followup-sheets/followup-390-dark-sheet-3.png",
+      "inspectionMethod": "Opened with view_image; desktop reduced to 600px wide, mobile at original 390px wide"
+    },
+    {
+      "images": [
+        "followup-390-dark-focus-生.png",
+        "followup-390-dark-focus-臓.png",
+        "followup-390-dark-focus-舞.png",
+        "followup-390-dark-focus-語.png"
+      ],
+      "sha256": "2ef6e0b4f19d76d6bad45f3b0742ca603e8201450f48680441bb18f20d84e1a9",
+      "file": ".work/phase104/completion/quality-visual/followup-sheets/followup-390-dark-sheet-4.png",
+      "inspectionMethod": "Opened with view_image; desktop reduced to 600px wide, mobile at original 390px wide"
+    },
+    {
+      "images": [
+        "followup-390-dark-focus-静.png",
+        "followup-390-dark-radicals.png",
+        "followup-390-dark-recall.png",
+        "followup-390-dark-word.png"
+      ],
+      "sha256": "962696334f4ee1dc837e46daa8ebe50e426b6cdf5942e80635e8d014a5016c11",
+      "file": ".work/phase104/completion/quality-visual/followup-sheets/followup-390-dark-sheet-5.png",
+      "inspectionMethod": "Opened with view_image; desktop reduced to 600px wide, mobile at original 390px wide"
+    },
+    {
+      "images": [
+        "followup-390-light-answer.png",
+        "followup-390-light-components.png",
+        "followup-390-light-dna.png",
+        "followup-390-light-dna-fit.png"
+      ],
+      "sha256": "f4f29926750d26fd9ab3a14d5c27d8484229a5874f8ce26ea8cdd3680762fa9e",
+      "file": ".work/phase104/completion/quality-visual/followup-sheets/followup-390-light-sheet-1.png",
+      "inspectionMethod": "Opened with view_image; desktop reduced to 600px wide, mobile at original 390px wide"
+    },
+    {
+      "images": [
+        "followup-390-light-explorer.png",
+        "followup-390-light-focus-会.png",
+        "followup-390-light-focus-国.png",
+        "followup-390-light-focus-律.png"
+      ],
+      "sha256": "5a169b72085cfd6d2e1e37595dd898f9dbc9f875211766419fccdf3961d1d118",
+      "file": ".work/phase104/completion/quality-visual/followup-sheets/followup-390-light-sheet-2.png",
+      "inspectionMethod": "Opened with view_image; desktop reduced to 600px wide, mobile at original 390px wide"
+    },
+    {
+      "images": [
+        "followup-390-light-focus-授.png",
+        "followup-390-light-focus-日.png",
+        "followup-390-light-focus-殿.png",
+        "followup-390-light-focus-率.png"
+      ],
+      "sha256": "b278aaf32810ff3bb8f2e983c90ee190d51e27efeaaff8b9edf39d93cb614824",
+      "file": ".work/phase104/completion/quality-visual/followup-sheets/followup-390-light-sheet-3.png",
+      "inspectionMethod": "Opened with view_image; desktop reduced to 600px wide, mobile at original 390px wide"
+    },
+    {
+      "images": [
+        "followup-390-light-focus-生.png",
+        "followup-390-light-focus-臓.png",
+        "followup-390-light-focus-舞.png",
+        "followup-390-light-focus-語.png"
+      ],
+      "sha256": "9e002f3488a3cda6ec1de7a5576f3c9030ee0b4e482ee4632604cc707cb1f937",
+      "file": ".work/phase104/completion/quality-visual/followup-sheets/followup-390-light-sheet-4.png",
+      "inspectionMethod": "Opened with view_image; desktop reduced to 600px wide, mobile at original 390px wide"
+    },
+    {
+      "images": [
+        "followup-390-light-focus-静.png",
+        "followup-390-light-radicals.png",
+        "followup-390-light-recall.png",
+        "followup-390-light-word.png"
+      ],
+      "sha256": "f8f3eae9980e6e87d6290fec2faf6dcf639ac05d089381a0539e8063f805dcb1",
+      "file": ".work/phase104/completion/quality-visual/followup-sheets/followup-390-light-sheet-5.png",
+      "inspectionMethod": "Opened with view_image; desktop reduced to 600px wide, mobile at original 390px wide"
+    }
+  ],
+  "observations": [
+    "All120 followup captures reviewed in26 contact sheets, covering1366x768,1920x1080,390x844 light/dark. Nine originals opened separately to inspect kana, vocabulary, labels and DNA layout.",
+    "Focus keeps distinct On/Kun, Vietnamese meaning, authored mnemonic and component chips. At desktop representative vocabulary appears alongside; mobile vocabulary follows below the first scroll region. N2/N1 臓/律/殿/率 show Vietnamese examples rather than missing-data labels.",
+    "Mobile navigation remains visible through Library/Handwriting/Practice/More; component and radical selectors use three readable columns. Their content scrolls vertically within intended picker regions.",
+    "Practice recall keeps the Kanji and reveal action prominent; revealed answer and four FSRS ratings remain visible in mobile two-column layout.",
+    "Word動物園 shows whole-word kana, Vietnamese zoo meaning and separate Hán Việt/verified kana parts. Related vocabulary remains a separate region.",
+    "DNA default Center shows a readable root and permits tree scrolling; Fit All presents every source node. Mobile default-center branches extend beyond designed graph viewport, while Fit All brings all7nodes inside. No blank tree found in this post-fix batch.",
+    "No new blocking visual defect identified in reviewed followup captures. This does not claim screen-reader, touch/stylus hardware or independent human linguistic review."
+  ],
+  "previousHtmlSha256": "daddbb415e4764b07a5d8ad2ccbfb37757eec1f27b7f2201303c3e8afb6f1129",
+  "finalRefresh": {
+    "images": 120,
+    "changedOriginalsDirectlyViewed": 8,
+    "unchangedHashes": 112,
+    "blockingFindings": []
+  }
+}

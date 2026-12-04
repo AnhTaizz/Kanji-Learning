@@ -1,0 +1,127 @@
+{
+  "results": [
+    {
+      "name": "語 生 授 have separate readable 20–24px On/Kun and three-to-five useful overview words before collapsed metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "Click On and Kun filters exact source-concordant words; switching character resets filter and detail scroll",
+      "status": "PASS"
+    },
+    {
+      "name": "動物園 shows exact kana, Vietnamese meaning, Han Viet and three reviewed reading parts",
+      "status": "PASS"
+    },
+    {
+      "name": "Word shows related vocabulary; each Kanji opens knowledge directly and Back restores the exact form",
+      "status": "PASS"
+    },
+    {
+      "name": "Requested compounds and 授業 retain whole-word senses distinct from per-character Han Viet",
+      "status": "PASS"
+    },
+    {
+      "name": "今日 大人 明日 remain whole-word kana with no inferred part readings; missing Vietnamese remains a clear gap",
+      "status": "PASS"
+    },
+    {
+      "name": "Graph and Focus auto-collapse sidebar and restore explicit Library preference",
+      "status": "PASS"
+    },
+    {
+      "name": "Depth four graphs with 2 4 10 nodes and a source-related graph over 20 keep default node size stable",
+      "status": "PASS"
+    },
+    {
+      "name": "Wheel zoom preserves world point under cursor and background drag pans without navigation",
+      "status": "PASS"
+    },
+    {
+      "name": "Center root and Fit All differ; fit includes every node and resizing/fullscreen retain camera behavior",
+      "status": "PASS"
+    },
+    {
+      "name": "Graph context history branch toggles and exact stroke highlighting survive refined layout",
+      "status": "PASS"
+    },
+    {
+      "name": "未/末 comparison keeps four real focus strokes and large glyphs",
+      "status": "PASS"
+    },
+    {
+      "name": "Handwriting source replay gives compact Top 10, without ranking/debug text",
+      "status": "PASS"
+    },
+    {
+      "name": "All eight offline workspaces fit 1366 and navigation remains reachable",
+      "status": "PASS"
+    },
+    {
+      "name": "All eight offline workspaces fit 1440 and navigation remains reachable",
+      "status": "PASS"
+    },
+    {
+      "name": "All eight offline workspaces fit 1920 and navigation remains reachable",
+      "status": "PASS"
+    },
+    {
+      "name": "All eight offline workspaces fit mobile and navigation remains reachable",
+      "status": "PASS"
+    },
+    {
+      "name": "Offline journeys have no outgoing HTTP, console/page errors, raw JSON or locators in learner regions",
+      "status": "PASS"
+    }
+  ],
+  "screens": [
+    "word-zoo.png",
+    "word-missing-vietnamese.png",
+    "graph-2-nodes.png",
+    "graph-4-nodes.png",
+    "graph-10-nodes.png",
+    "graph-over20-nodes.png",
+    "compare-mi-mat.png",
+    "handwriting-top10-synthetic.png",
+    "1366-library.png",
+    "1366-graph.png",
+    "1366-explorer.png",
+    "1366-handwriting.png",
+    "1366-compare.png",
+    "1366-focus.png",
+    "1366-practice.png",
+    "1366-reading.png",
+    "1440-library.png",
+    "1440-graph.png",
+    "1440-explorer.png",
+    "1440-handwriting.png",
+    "1440-compare.png",
+    "1440-focus.png",
+    "1440-practice.png",
+    "1440-reading.png",
+    "1920-library.png",
+    "1920-graph.png",
+    "1920-explorer.png",
+    "1920-handwriting.png",
+    "1920-compare.png",
+    "1920-focus.png",
+    "1920-practice.png",
+    "1920-reading.png",
+    "mobile-library.png",
+    "mobile-graph.png",
+    "mobile-explorer.png",
+    "mobile-handwriting.png",
+    "mobile-compare.png",
+    "mobile-focus.png",
+    "mobile-practice.png",
+    "mobile-reading.png",
+    "mobile-graph-fit.png",
+    "mobile-reading-dark.png"
+  ],
+  "summary": {
+    "pass": 18,
+    "fail": 0
+  },
+  "errors": [],
+  "http": [],
+  "note": "Fresh isolated offline contexts; source-derived synthetic handwriting only. Physical touch/stylus, independent linguistic review and screen reader NOT RUN."
+}

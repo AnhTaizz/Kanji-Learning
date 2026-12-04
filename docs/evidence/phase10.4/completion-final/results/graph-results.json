@@ -1,0 +1,80 @@
+{
+  "results": [
+    {
+      "name": "Canonical nodes are reused and all node IDs are unique",
+      "status": "PASS"
+    },
+    {
+      "name": "Components outside JLPT have stable identities and standalone evidence where available",
+      "status": "PASS"
+    },
+    {
+      "name": "Direct and recursive decomposition follow actual glyph hierarchy",
+      "status": "PASS"
+    },
+    {
+      "name": "Contextual subtree differs from independent component glyph",
+      "status": "PASS"
+    },
+    {
+      "name": "林 retains two 木 instances and 森 retains three",
+      "status": "PASS"
+    },
+    {
+      "name": "Split component uses real non-contiguous stroke IDs",
+      "status": "PASS"
+    },
+    {
+      "name": "Partial and unresolved-part shapes remain contextual fragments",
+      "status": "PASS"
+    },
+    {
+      "name": "Physical variant and original semantic label remain separate",
+      "status": "PASS"
+    },
+    {
+      "name": "Reverse lookup deduplicates kanji while retaining occurrences",
+      "status": "PASS"
+    },
+    {
+      "name": "Direct and indirect containing queries differ",
+      "status": "PASS"
+    },
+    {
+      "name": "Reverse level filter uses source JLPT levels",
+      "status": "PASS"
+    },
+    {
+      "name": "Partial entries are excluded unless requested",
+      "status": "PASS"
+    },
+    {
+      "name": "Related-by-shape is computed from reverse index and differs from same radical",
+      "status": "PASS"
+    },
+    {
+      "name": "Dictionary radical and radical-variant edges have their own evidence",
+      "status": "PASS"
+    },
+    {
+      "name": "Local graph and DNA traversal are bounded",
+      "status": "PASS"
+    },
+    {
+      "name": "Unknown node and a contextual-only component have explicit states",
+      "status": "PASS"
+    },
+    {
+      "name": "Dangling references, self edges and cycles are rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "No imported phon metadata is promoted into linguistic edges",
+      "status": "PASS"
+    }
+  ],
+  "summary": {
+    "pass": 18,
+    "fail": 0
+  }
+}

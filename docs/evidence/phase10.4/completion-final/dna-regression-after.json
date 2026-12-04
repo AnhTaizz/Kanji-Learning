@@ -1,0 +1,55 @@
+{
+  "results": [
+    {
+      "name": "All recall tasks default to self-recall; Space flips and 1–4 grade once with FSRS metadata intact",
+      "status": "PASS"
+    },
+    {
+      "name": "Optional input, assisted lookup, session resume and undo remain explicit paths",
+      "status": "PASS"
+    },
+    {
+      "name": "An older unfinished input draft without responseMode remains visible without a migration write",
+      "status": "PASS"
+    },
+    {
+      "name": "Whole word cards open exact lexical forms; Kanji clicks and Back restore selected content",
+      "status": "PASS"
+    },
+    {
+      "name": "DNA depth, expansion, zoom, pointer anchor, Fit and Back operate on the visible tree",
+      "status": "PASS"
+    },
+    {
+      "name": "Explorer begins with results, has separate pickers and all 214 unique radicals with consistent 禾",
+      "status": "PASS"
+    },
+    {
+      "name": "DNA Fit contains every node on desktop/mobile and refits on resize; missing source disables irrelevant controls",
+      "status": "PASS"
+    },
+    {
+      "name": "N2/N1 overview words have authored Vietnamese; Nom references are excluded from accepted Han Viet answers",
+      "status": "PASS"
+    },
+    {
+      "name": "DNA redraw preserves visible root and manual camera across depth, branches and Word at 1440",
+      "status": "PASS"
+    },
+    {
+      "name": "DNA redraw preserves visible root and manual camera across depth, branches and Word at 390",
+      "status": "PASS"
+    },
+    {
+      "name": "Offline activity has no HTTP requests or uncaught browser errors",
+      "status": "PASS"
+    }
+  ],
+  "layouts": [],
+  "metricDefinition": "Bounding-box occupancy of non-overlapping learning regions, clipped to workspace. It is a layout proxy, not learning effectiveness. Click/scroll events are actual synthetic-context events; setup and previous steps are cumulative.",
+  "visualReview": "PENDING separate image inspection",
+  "summary": {
+    "pass": 11,
+    "fail": 0
+  }
+}

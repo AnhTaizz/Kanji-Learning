@@ -1,0 +1,1539 @@
+{
+  "htmlSha256": "daddbb415e4764b07a5d8ad2ccbfb37757eec1f27b7f2201303c3e8afb6f1129",
+  "url": "file:///E:/Projects/Language/Japanese/Kanji-Learning/.work/phase104-final/Kanji_N5-N1_Workspace.html",
+  "isolatedContext": true,
+  "offline": true,
+  "results": [
+    {
+      "name": "Affected Focus and Word data at 1366x768",
+      "status": "PASS"
+    },
+    {
+      "name": "Affected Focus and Word data at 1440x900",
+      "status": "PASS"
+    },
+    {
+      "name": "Affected Focus and Word data at 1920x1080",
+      "status": "PASS"
+    },
+    {
+      "name": "Affected Focus and Word data at 390x844",
+      "status": "PASS"
+    },
+    {
+      "name": "Exact component and qualified radical-reference graphs at 1440",
+      "status": "PASS"
+    },
+    {
+      "name": "Exact component and qualified radical-reference graphs at 390",
+      "status": "PASS"
+    },
+    {
+      "name": "DNA root remains visible after selecting the current depth again",
+      "status": "PASS"
+    },
+    {
+      "name": "All ten workspaces at 1440x900 use current offline artifact",
+      "status": "PASS"
+    },
+    {
+      "name": "Fresh isolated offline journeys have no outgoing HTTP or browser errors",
+      "status": "PASS"
+    }
+  ],
+  "screens": [
+    {
+      "file": "1366-focus-博.png",
+      "sha256": "e76ef0008bebf5c8c6d9946ae4c177a91de18e288e56f3985917028f0858f2d2",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "mode": "focus",
+      "theme": "light",
+      "bodyHorizontalOverflow": false,
+      "case": "博"
+    },
+    {
+      "file": "1366-focus-慢.png",
+      "sha256": "29aed11ee0c82d64884b02ac98ba861f9f7a6f2e3c6b06f116b069b168c57d23",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "mode": "focus",
+      "theme": "light",
+      "bodyHorizontalOverflow": false,
+      "case": "慢"
+    },
+    {
+      "file": "1366-focus-柊.png",
+      "sha256": "0412e3ccf9e672fa9e3941a80c889a924f4962700957be674d589f23c45b71c0",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "mode": "focus",
+      "theme": "light",
+      "bodyHorizontalOverflow": false,
+      "case": "柊"
+    },
+    {
+      "file": "1366-focus-桂.png",
+      "sha256": "3be3157a1e5035c16a5c292a28f32fbaccbcdf5838ebaa355b7cd8cd87b29abf",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "mode": "focus",
+      "theme": "light",
+      "bodyHorizontalOverflow": false,
+      "case": "桂"
+    },
+    {
+      "file": "1366-focus-檀.png",
+      "sha256": "4f8c7802ec3154ba1db2257369f45feeacdb101e9da59c52d7402c61d300df58",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "mode": "focus",
+      "theme": "light",
+      "bodyHorizontalOverflow": false,
+      "case": "檀"
+    },
+    {
+      "file": "1366-focus-予.png",
+      "sha256": "12714c9fcbbf43af9bf231d6fc7081f317680fd6a52e1c286b4319e018c7b0f8",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "mode": "focus",
+      "theme": "light",
+      "bodyHorizontalOverflow": false,
+      "case": "予"
+    },
+    {
+      "file": "1366-word-棄権.png",
+      "sha256": "8eb2a1d884257ccfc21a10284cefe1758bb308f20794a791d04d5ab3bff4c850",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "mode": "word",
+      "theme": "light",
+      "bodyHorizontalOverflow": false,
+      "case": "棄権"
+    },
+    {
+      "file": "1366-word-袋.png",
+      "sha256": "7583384902d2f8a48212b6547e177c60efc4dc59b1e3386a8b0b843e2ace0a77",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "mode": "word",
+      "theme": "light",
+      "bodyHorizontalOverflow": false,
+      "case": "袋"
+    },
+    {
+      "file": "1366-word-泉.png",
+      "sha256": "19f05e1ad2e07331f0a321de5fdc4b40aedd6bce0777d3bbfe04aff7acb5df80",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "mode": "word",
+      "theme": "light",
+      "bodyHorizontalOverflow": false,
+      "case": "泉"
+    },
+    {
+      "file": "1366-word-動物園.png",
+      "sha256": "0fa6aea52dd2f98e53f04494f645bb9b66eed907c91da7136fdaede6f5407109",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "mode": "word",
+      "theme": "light",
+      "bodyHorizontalOverflow": false,
+      "case": "動物園"
+    },
+    {
+      "file": "1440-focus-博.png",
+      "sha256": "501d62ce0c5a0b154d302bf14398686eeb53ed819c2e55dd52963f5894048a40",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "mode": "focus",
+      "theme": "light",
+      "bodyHorizontalOverflow": false,
+      "case": "博"
+    },
+    {
+      "file": "1440-focus-慢.png",
+      "sha256": "afa46fc8c07cc35b305cb7b708d77ec77a9a025680735fc345ef21fcbf4501e4",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "mode": "focus",
+      "theme": "light",
+      "bodyHorizontalOverflow": false,
+      "case": "慢"
+    },
+    {
+      "file": "1440-focus-柊.png",
+      "sha256": "071d46d9a6eda7d52c87d46ef8b9a4c6d062e24c6c64029aaeb637301f6921ce",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "mode": "focus",
+      "theme": "light",
+      "bodyHorizontalOverflow": false,
+      "case": "柊"
+    },
+    {
+      "file": "1440-focus-桂.png",
+      "sha256": "2e8f88bb3a156400bf99ea31bd871503d0a4ba4fd62313081dfe6cc3e8256561",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "mode": "focus",
+      "theme": "light",
+      "bodyHorizontalOverflow": false,
+      "case": "桂"
+    },
+    {
+      "file": "1440-focus-檀.png",
+      "sha256": "273d4c3447ea6843820a96bb9d74f2fd946c6a2aebc64dcde937878a221c5bc7",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "mode": "focus",
+      "theme": "light",
+      "bodyHorizontalOverflow": false,
+      "case": "檀"
+    },
+    {
+      "file": "1440-focus-予.png",
+      "sha256": "9b113b978b0a892fa4fc3c12a707219e59b004ded93d6d5891430df12a725f58",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "mode": "focus",
+      "theme": "light",
+      "bodyHorizontalOverflow": false,
+      "case": "予"
+    },
+    {
+      "file": "1440-word-棄権.png",
+      "sha256": "f2bb0c3ba9783a8e04de0d49078196ced2164c0c77ddba9bc3806a3049d6238f",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "mode": "word",
+      "theme": "light",
+      "bodyHorizontalOverflow": false,
+      "case": "棄権"
+    },
+    {
+      "file": "1440-word-袋.png",
+      "sha256": "9353809a36a40b7a6dd17961ca77dd520679da66e3310bf45cc49a6564514d8c",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "mode": "word",
+      "theme": "light",
+      "bodyHorizontalOverflow": false,
+      "case": "袋"
+    },
+    {
+      "file": "1440-word-泉.png",
+      "sha256": "5db74a8a85159485b1b249d890a58a2cbffdd9be444a8d76310db30170f0107a",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "mode": "word",
+      "theme": "light",
+      "bodyHorizontalOverflow": false,
+      "case": "泉"
+    },
+    {
+      "file": "1440-word-動物園.png",
+      "sha256": "81a5b7eff82238227787caaddf2cf6fdcf28d55d2425f314b4dd0399e99f6588",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "mode": "word",
+      "theme": "light",
+      "bodyHorizontalOverflow": false,
+      "case": "動物園"
+    },
+    {
+      "file": "1920-focus-博.png",
+      "sha256": "fdcc6f0d0b4a01e39c554b96c2304af1818e254270192df48cff5cd287becf51",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "mode": "focus",
+      "theme": "light",
+      "bodyHorizontalOverflow": false,
+      "case": "博"
+    },
+    {
+      "file": "1920-focus-慢.png",
+      "sha256": "4ce823a41ef8ba73d50212ae3e00ce626baca6bbfe371dc7a04453b05b394c48",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "mode": "focus",
+      "theme": "light",
+      "bodyHorizontalOverflow": false,
+      "case": "慢"
+    },
+    {
+      "file": "1920-focus-柊.png",
+      "sha256": "7cce979bd814eaf6e89612b57c702ee9b92f342dad0c0a3d6b68af29df3dcb39",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "mode": "focus",
+      "theme": "light",
+      "bodyHorizontalOverflow": false,
+      "case": "柊"
+    },
+    {
+      "file": "1920-focus-桂.png",
+      "sha256": "9ea6683cc682a40daf9edc75e02ce4f7bd6c3775d4a2b9ca1739906d4aad31ac",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "mode": "focus",
+      "theme": "light",
+      "bodyHorizontalOverflow": false,
+      "case": "桂"
+    },
+    {
+      "file": "1920-focus-檀.png",
+      "sha256": "ece35a1893b283a43e80e97be297be5687fe628667f6e6b5eeb82953385b2f63",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "mode": "focus",
+      "theme": "light",
+      "bodyHorizontalOverflow": false,
+      "case": "檀"
+    },
+    {
+      "file": "1920-focus-予.png",
+      "sha256": "ca29f8a9a30ac414a57a8f0f1787c9d0de798e6cff81866c7dc54a81cfd57fe5",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "mode": "focus",
+      "theme": "light",
+      "bodyHorizontalOverflow": false,
+      "case": "予"
+    },
+    {
+      "file": "1920-word-棄権.png",
+      "sha256": "80f0248f822fb96ecbe8d0ceec6f08fd5c56e6f7576335c5531d15b23c7940f7",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "mode": "word",
+      "theme": "light",
+      "bodyHorizontalOverflow": false,
+      "case": "棄権"
+    },
+    {
+      "file": "1920-word-袋.png",
+      "sha256": "46d1dd559a2c0915c4bc34d6c7b215db77ef0e67dc8fa234d0fce41c39d335ae",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "mode": "word",
+      "theme": "light",
+      "bodyHorizontalOverflow": false,
+      "case": "袋"
+    },
+    {
+      "file": "1920-word-泉.png",
+      "sha256": "aa47501c1b97af39bc818501adf6934aa2c41302997b109bb282f6fe5d66b6a8",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "mode": "word",
+      "theme": "light",
+      "bodyHorizontalOverflow": false,
+      "case": "泉"
+    },
+    {
+      "file": "1920-word-動物園.png",
+      "sha256": "5d0a2ae2e4e9e1a23f58d8d4f888ca42e10ceba1bb8b7a47b3ae9c561e4a5c60",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "mode": "word",
+      "theme": "light",
+      "bodyHorizontalOverflow": false,
+      "case": "動物園"
+    },
+    {
+      "file": "390-focus-博.png",
+      "sha256": "2af4e0b2a44dae623c11cc561be78707dbf82ca91ede55193f7c0fd5a59effde",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "mode": "focus",
+      "theme": "dark",
+      "bodyHorizontalOverflow": false,
+      "case": "博"
+    },
+    {
+      "file": "390-focus-慢.png",
+      "sha256": "993941acff9b1c45821c3d81038c62b8f572e9dbc5cd333b7c3e9703e66361b4",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "mode": "focus",
+      "theme": "dark",
+      "bodyHorizontalOverflow": false,
+      "case": "慢"
+    },
+    {
+      "file": "390-focus-柊.png",
+      "sha256": "24fbf4c5171d0eec279056c361da0f40ced7d09fd25665c2e3318007146fb1cf",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "mode": "focus",
+      "theme": "dark",
+      "bodyHorizontalOverflow": false,
+      "case": "柊"
+    },
+    {
+      "file": "390-focus-桂.png",
+      "sha256": "54527d9650a92d43275ccd17155c2853a5ed6f4b9957c7d0330dcf162f8e9caf",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "mode": "focus",
+      "theme": "dark",
+      "bodyHorizontalOverflow": false,
+      "case": "桂"
+    },
+    {
+      "file": "390-focus-檀.png",
+      "sha256": "ab364541bbb726703da4ff2b3db68e2b6f0808c8962037f0477eebfe88f4e320",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "mode": "focus",
+      "theme": "dark",
+      "bodyHorizontalOverflow": false,
+      "case": "檀"
+    },
+    {
+      "file": "390-focus-予.png",
+      "sha256": "afe30b2aa5f2d59f76b8ec0042127fb5d69efe3a660f7467077a53b4e0574f68",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "mode": "focus",
+      "theme": "dark",
+      "bodyHorizontalOverflow": false,
+      "case": "予"
+    },
+    {
+      "file": "390-word-棄権.png",
+      "sha256": "6a965a03a75cb2cb06166d404faf74ea408cc714a167848095444eb8e017dc20",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "mode": "word",
+      "theme": "dark",
+      "bodyHorizontalOverflow": false,
+      "case": "棄権"
+    },
+    {
+      "file": "390-word-袋.png",
+      "sha256": "1c5f8125047f9801e56a389f37fec114d013afc534921bca1bc1d08421afad1f",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "mode": "word",
+      "theme": "dark",
+      "bodyHorizontalOverflow": false,
+      "case": "袋"
+    },
+    {
+      "file": "390-word-泉.png",
+      "sha256": "78dea19d3172fbeeaa77c2dd3a70d0f3d9e4e3b4cb726cb844ba6c2c02614390",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "mode": "word",
+      "theme": "dark",
+      "bodyHorizontalOverflow": false,
+      "case": "泉"
+    },
+    {
+      "file": "390-word-動物園.png",
+      "sha256": "a7e0e5a44aec1ae8a9ef795df57088181c6685cb80b82d8dbad1ebc58df95cee",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "mode": "word",
+      "theme": "dark",
+      "bodyHorizontalOverflow": false,
+      "case": "動物園"
+    },
+    {
+      "file": "1440-graph-⻏.png",
+      "sha256": "8761d07f84d995b66ea1bd4d902779d45a87bc4c4ee1cff1c4dfa618767a01f7",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "mode": "graph",
+      "theme": "dark",
+      "bodyHorizontalOverflow": false,
+      "case": "⻏",
+      "nodeId": "component-2ECF",
+      "meaningRole": "radical-reference",
+      "meaningVi": "Dạng bộ 邑 — Ấp"
+    },
+    {
+      "file": "1440-graph-⻖.png",
+      "sha256": "1a3b6a762061f625d4f720ffc26cc75e70dfe4c15371bfcf7c8a7a806ff0de4c",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "mode": "graph",
+      "theme": "dark",
+      "bodyHorizontalOverflow": false,
+      "case": "⻖",
+      "nodeId": "component-2ED6",
+      "meaningRole": "radical-reference",
+      "meaningVi": "Dạng bộ 阜 — Gò"
+    },
+    {
+      "file": "1440-graph-业.png",
+      "sha256": "1810475527bb520e58b4dbc186ac243ecadde1c6a441d2eb2d1a53f3e483b387",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "mode": "graph",
+      "theme": "dark",
+      "bodyHorizontalOverflow": false,
+      "case": "业",
+      "nodeId": "component-4E1A",
+      "meaningRole": "dictionary",
+      "meaningVi": "Công việc; nghề nghiệp (chữ độc lập)"
+    },
+    {
+      "file": "1440-graph-电.png",
+      "sha256": "d9d05dfb1a4e4546f0458b4acda303adcd4b1dedfce82844baeb5507df24cec8",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "mode": "graph",
+      "theme": "dark",
+      "bodyHorizontalOverflow": false,
+      "case": "电",
+      "nodeId": "component-7535",
+      "meaningRole": "dictionary",
+      "meaningVi": "Tia chớp; điện (nghĩa chữ độc lập)"
+    },
+    {
+      "file": "1440-graph-䏍.png",
+      "sha256": "57cd4a1cf48de7e85bdd4bc84cc39fc33f9f2e7b91f81a635d5144d27683e288",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "mode": "graph",
+      "theme": "dark",
+      "bodyHorizontalOverflow": false,
+      "case": "䏍",
+      "nodeId": "component-43CD",
+      "meaningRole": "dictionary",
+      "meaningVi": "Bọ gậy; ấu trùng muỗi; chuyển động (nghĩa chữ độc lập)"
+    },
+    {
+      "file": "390-graph-⻏.png",
+      "sha256": "06f50f0c3946809e0ca411ea9526670af342b71881fc5c12391ed93b66c2c3ee",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "mode": "graph",
+      "theme": "light",
+      "bodyHorizontalOverflow": false,
+      "case": "⻏",
+      "nodeId": "component-2ECF",
+      "meaningRole": "radical-reference",
+      "meaningVi": "Dạng bộ 邑 — Ấp"
+    },
+    {
+      "file": "390-graph-⻖.png",
+      "sha256": "91f3dfbc7b7bdc041aad1dbf386ad3de0e1ec3127dfdc00047ec7abee9577574",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "mode": "graph",
+      "theme": "light",
+      "bodyHorizontalOverflow": false,
+      "case": "⻖",
+      "nodeId": "component-2ED6",
+      "meaningRole": "radical-reference",
+      "meaningVi": "Dạng bộ 阜 — Gò"
+    },
+    {
+      "file": "390-graph-业.png",
+      "sha256": "04722efc2a0a0da842dc8f1c6d501839e1abf716a8548448e8b6115097f0b879",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "mode": "graph",
+      "theme": "light",
+      "bodyHorizontalOverflow": false,
+      "case": "业",
+      "nodeId": "component-4E1A",
+      "meaningRole": "dictionary",
+      "meaningVi": "Công việc; nghề nghiệp (chữ độc lập)"
+    },
+    {
+      "file": "390-graph-电.png",
+      "sha256": "dfc9c8eebceb8c10cda60d19e8dd23529732ad70d4321e3e65d7023d15e265c2",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "mode": "graph",
+      "theme": "light",
+      "bodyHorizontalOverflow": false,
+      "case": "电",
+      "nodeId": "component-7535",
+      "meaningRole": "dictionary",
+      "meaningVi": "Tia chớp; điện (nghĩa chữ độc lập)"
+    },
+    {
+      "file": "390-graph-䏍.png",
+      "sha256": "e49efdff33827603990256178787c45d56276cb669bd9e91c558a498f76e947d",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "mode": "graph",
+      "theme": "light",
+      "bodyHorizontalOverflow": false,
+      "case": "䏍",
+      "nodeId": "component-43CD",
+      "meaningRole": "dictionary",
+      "meaningVi": "Bọ gậy; ấu trùng muỗi; chuyển động (nghĩa chữ độc lập)"
+    },
+    {
+      "file": "1440-workspace-library.png",
+      "sha256": "959f5cf28dbd6a5d89c5fdfe1236b2c0705e07db3d495e82e2fc58dedf3e37c3",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "mode": "library",
+      "theme": "light",
+      "bodyHorizontalOverflow": false,
+      "case": "library"
+    },
+    {
+      "file": "1440-workspace-word.png",
+      "sha256": "81a5b7eff82238227787caaddf2cf6fdcf28d55d2425f314b4dd0399e99f6588",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "mode": "word",
+      "theme": "light",
+      "bodyHorizontalOverflow": false,
+      "case": "word"
+    },
+    {
+      "file": "1440-workspace-graph.png",
+      "sha256": "bd2414cdf55b1e887dd8f4a1047e489e0afbdfa6717cbc64180ccaa1d5ad9723",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "mode": "graph",
+      "theme": "light",
+      "bodyHorizontalOverflow": false,
+      "case": "graph"
+    },
+    {
+      "file": "1440-dna-entry-before-center.png",
+      "sha256": "300f6c3939d52bd200c8d3ce9010d861b9cef480e048907508186e6228554cfb",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "mode": "graph",
+      "theme": "light",
+      "bodyHorizontalOverflow": false
+    },
+    {
+      "file": "1440-dna-entry-after-wait.png",
+      "sha256": "300f6c3939d52bd200c8d3ce9010d861b9cef480e048907508186e6228554cfb",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "mode": "graph",
+      "theme": "light",
+      "bodyHorizontalOverflow": false
+    },
+    {
+      "file": "1440-workspace-dna.png",
+      "sha256": "300f6c3939d52bd200c8d3ce9010d861b9cef480e048907508186e6228554cfb",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "mode": "graph",
+      "theme": "light",
+      "bodyHorizontalOverflow": false,
+      "case": "dna",
+      "cameraAction": "none: actual entry and current-depth redraw"
+    },
+    {
+      "file": "1440-dna-manual-center.png",
+      "sha256": "fe3cb8a941a284b47f5d26361f83eecff7c2026e04fe9ec1c655061837d40673",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "mode": "graph",
+      "theme": "light",
+      "bodyHorizontalOverflow": false,
+      "case": "dna",
+      "cameraAction": "explicit Center button after entry checks"
+    },
+    {
+      "file": "1440-workspace-explorer.png",
+      "sha256": "2aaa1544124e2017425d9cdc2cafbbd354531526d14d692560ee3c2b242da683",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "mode": "explorer",
+      "theme": "light",
+      "bodyHorizontalOverflow": false,
+      "case": "explorer"
+    },
+    {
+      "file": "1440-workspace-handwriting.png",
+      "sha256": "0a1922929e1bbef48ab221b9b9ca8f120ba9dee70dd85b389271fa2e540bf0af",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "mode": "handwriting",
+      "theme": "light",
+      "bodyHorizontalOverflow": false,
+      "case": "handwriting"
+    },
+    {
+      "file": "1440-workspace-compare.png",
+      "sha256": "5983b98c10c9cdb9224bacad28d672dd4fcac34df2086303ead48f4e0be5bc2c",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "mode": "compare",
+      "theme": "light",
+      "bodyHorizontalOverflow": false,
+      "case": "compare"
+    },
+    {
+      "file": "1440-workspace-focus.png",
+      "sha256": "434d6c3ad996161019b6e6ad74996fa40517243d97e33978ff1bdbd841cb0e6f",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "mode": "focus",
+      "theme": "light",
+      "bodyHorizontalOverflow": false,
+      "case": "focus"
+    },
+    {
+      "file": "1440-workspace-reading.png",
+      "sha256": "ff8d0d1cc3c8cfff3d8eded1edb38512b5f1ca0065f024e84f94bb85787f10e6",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "mode": "reading",
+      "theme": "light",
+      "bodyHorizontalOverflow": false,
+      "case": "reading"
+    },
+    {
+      "file": "1440-workspace-practice.png",
+      "sha256": "355fc714690670ce37d9b0a3cdbe9fe0f59033fa83d397530f8db27fd7c53a2e",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "mode": "practice",
+      "theme": "light",
+      "bodyHorizontalOverflow": false,
+      "case": "practice"
+    }
+  ],
+  "errors": [],
+  "httpRequests": [],
+  "visualReview": {
+    "status": "REVIEWED_PASS",
+    "independentHumanLinguisticReview": false,
+    "method": "Every one of the original 60 main screenshots was individually displayed with view_image. The final HTML was freshly recaptured; 59 same-name PNGs are byte-identical to those inspected originals. All four changed/new DNA screenshots were opened directly with view_image after the camera fix. No old artifact screenshot is represented as a new browser execution.",
+    "previousArtifactSha256": "9cead2f240b0f4078f451c108108e2cdb6e760ba1928df37b56cab2ecfdaca80",
+    "previousReviewPath": ".work/phase104/completion/quality-visual-before-dna/quality-visual-results.json",
+    "unchangedImageBindings": [
+      {
+        "file": "1366-focus-博.png",
+        "sha256": "e76ef0008bebf5c8c6d9946ae4c177a91de18e288e56f3985917028f0858f2d2"
+      },
+      {
+        "file": "1366-focus-慢.png",
+        "sha256": "29aed11ee0c82d64884b02ac98ba861f9f7a6f2e3c6b06f116b069b168c57d23"
+      },
+      {
+        "file": "1366-focus-柊.png",
+        "sha256": "0412e3ccf9e672fa9e3941a80c889a924f4962700957be674d589f23c45b71c0"
+      },
+      {
+        "file": "1366-focus-桂.png",
+        "sha256": "3be3157a1e5035c16a5c292a28f32fbaccbcdf5838ebaa355b7cd8cd87b29abf"
+      },
+      {
+        "file": "1366-focus-檀.png",
+        "sha256": "4f8c7802ec3154ba1db2257369f45feeacdb101e9da59c52d7402c61d300df58"
+      },
+      {
+        "file": "1366-focus-予.png",
+        "sha256": "12714c9fcbbf43af9bf231d6fc7081f317680fd6a52e1c286b4319e018c7b0f8"
+      },
+      {
+        "file": "1366-word-棄権.png",
+        "sha256": "8eb2a1d884257ccfc21a10284cefe1758bb308f20794a791d04d5ab3bff4c850"
+      },
+      {
+        "file": "1366-word-袋.png",
+        "sha256": "7583384902d2f8a48212b6547e177c60efc4dc59b1e3386a8b0b843e2ace0a77"
+      },
+      {
+        "file": "1366-word-泉.png",
+        "sha256": "19f05e1ad2e07331f0a321de5fdc4b40aedd6bce0777d3bbfe04aff7acb5df80"
+      },
+      {
+        "file": "1366-word-動物園.png",
+        "sha256": "0fa6aea52dd2f98e53f04494f645bb9b66eed907c91da7136fdaede6f5407109"
+      },
+      {
+        "file": "1440-focus-博.png",
+        "sha256": "501d62ce0c5a0b154d302bf14398686eeb53ed819c2e55dd52963f5894048a40"
+      },
+      {
+        "file": "1440-focus-慢.png",
+        "sha256": "afa46fc8c07cc35b305cb7b708d77ec77a9a025680735fc345ef21fcbf4501e4"
+      },
+      {
+        "file": "1440-focus-柊.png",
+        "sha256": "071d46d9a6eda7d52c87d46ef8b9a4c6d062e24c6c64029aaeb637301f6921ce"
+      },
+      {
+        "file": "1440-focus-桂.png",
+        "sha256": "2e8f88bb3a156400bf99ea31bd871503d0a4ba4fd62313081dfe6cc3e8256561"
+      },
+      {
+        "file": "1440-focus-檀.png",
+        "sha256": "273d4c3447ea6843820a96bb9d74f2fd946c6a2aebc64dcde937878a221c5bc7"
+      },
+      {
+        "file": "1440-focus-予.png",
+        "sha256": "9b113b978b0a892fa4fc3c12a707219e59b004ded93d6d5891430df12a725f58"
+      },
+      {
+        "file": "1440-word-棄権.png",
+        "sha256": "f2bb0c3ba9783a8e04de0d49078196ced2164c0c77ddba9bc3806a3049d6238f"
+      },
+      {
+        "file": "1440-word-袋.png",
+        "sha256": "9353809a36a40b7a6dd17961ca77dd520679da66e3310bf45cc49a6564514d8c"
+      },
+      {
+        "file": "1440-word-泉.png",
+        "sha256": "5db74a8a85159485b1b249d890a58a2cbffdd9be444a8d76310db30170f0107a"
+      },
+      {
+        "file": "1440-word-動物園.png",
+        "sha256": "81a5b7eff82238227787caaddf2cf6fdcf28d55d2425f314b4dd0399e99f6588"
+      },
+      {
+        "file": "1920-focus-博.png",
+        "sha256": "fdcc6f0d0b4a01e39c554b96c2304af1818e254270192df48cff5cd287becf51"
+      },
+      {
+        "file": "1920-focus-慢.png",
+        "sha256": "4ce823a41ef8ba73d50212ae3e00ce626baca6bbfe371dc7a04453b05b394c48"
+      },
+      {
+        "file": "1920-focus-柊.png",
+        "sha256": "7cce979bd814eaf6e89612b57c702ee9b92f342dad0c0a3d6b68af29df3dcb39"
+      },
+      {
+        "file": "1920-focus-桂.png",
+        "sha256": "9ea6683cc682a40daf9edc75e02ce4f7bd6c3775d4a2b9ca1739906d4aad31ac"
+      },
+      {
+        "file": "1920-focus-檀.png",
+        "sha256": "ece35a1893b283a43e80e97be297be5687fe628667f6e6b5eeb82953385b2f63"
+      },
+      {
+        "file": "1920-focus-予.png",
+        "sha256": "ca29f8a9a30ac414a57a8f0f1787c9d0de798e6cff81866c7dc54a81cfd57fe5"
+      },
+      {
+        "file": "1920-word-棄権.png",
+        "sha256": "80f0248f822fb96ecbe8d0ceec6f08fd5c56e6f7576335c5531d15b23c7940f7"
+      },
+      {
+        "file": "1920-word-袋.png",
+        "sha256": "46d1dd559a2c0915c4bc34d6c7b215db77ef0e67dc8fa234d0fce41c39d335ae"
+      },
+      {
+        "file": "1920-word-泉.png",
+        "sha256": "aa47501c1b97af39bc818501adf6934aa2c41302997b109bb282f6fe5d66b6a8"
+      },
+      {
+        "file": "1920-word-動物園.png",
+        "sha256": "5d0a2ae2e4e9e1a23f58d8d4f888ca42e10ceba1bb8b7a47b3ae9c561e4a5c60"
+      },
+      {
+        "file": "390-focus-博.png",
+        "sha256": "2af4e0b2a44dae623c11cc561be78707dbf82ca91ede55193f7c0fd5a59effde"
+      },
+      {
+        "file": "390-focus-慢.png",
+        "sha256": "993941acff9b1c45821c3d81038c62b8f572e9dbc5cd333b7c3e9703e66361b4"
+      },
+      {
+        "file": "390-focus-柊.png",
+        "sha256": "24fbf4c5171d0eec279056c361da0f40ced7d09fd25665c2e3318007146fb1cf"
+      },
+      {
+        "file": "390-focus-桂.png",
+        "sha256": "54527d9650a92d43275ccd17155c2853a5ed6f4b9957c7d0330dcf162f8e9caf"
+      },
+      {
+        "file": "390-focus-檀.png",
+        "sha256": "ab364541bbb726703da4ff2b3db68e2b6f0808c8962037f0477eebfe88f4e320"
+      },
+      {
+        "file": "390-focus-予.png",
+        "sha256": "afe30b2aa5f2d59f76b8ec0042127fb5d69efe3a660f7467077a53b4e0574f68"
+      },
+      {
+        "file": "390-word-棄権.png",
+        "sha256": "6a965a03a75cb2cb06166d404faf74ea408cc714a167848095444eb8e017dc20"
+      },
+      {
+        "file": "390-word-袋.png",
+        "sha256": "1c5f8125047f9801e56a389f37fec114d013afc534921bca1bc1d08421afad1f"
+      },
+      {
+        "file": "390-word-泉.png",
+        "sha256": "78dea19d3172fbeeaa77c2dd3a70d0f3d9e4e3b4cb726cb844ba6c2c02614390"
+      },
+      {
+        "file": "390-word-動物園.png",
+        "sha256": "a7e0e5a44aec1ae8a9ef795df57088181c6685cb80b82d8dbad1ebc58df95cee"
+      },
+      {
+        "file": "1440-graph-⻏.png",
+        "sha256": "8761d07f84d995b66ea1bd4d902779d45a87bc4c4ee1cff1c4dfa618767a01f7"
+      },
+      {
+        "file": "1440-graph-⻖.png",
+        "sha256": "1a3b6a762061f625d4f720ffc26cc75e70dfe4c15371bfcf7c8a7a806ff0de4c"
+      },
+      {
+        "file": "1440-graph-业.png",
+        "sha256": "1810475527bb520e58b4dbc186ac243ecadde1c6a441d2eb2d1a53f3e483b387"
+      },
+      {
+        "file": "1440-graph-电.png",
+        "sha256": "d9d05dfb1a4e4546f0458b4acda303adcd4b1dedfce82844baeb5507df24cec8"
+      },
+      {
+        "file": "1440-graph-䏍.png",
+        "sha256": "57cd4a1cf48de7e85bdd4bc84cc39fc33f9f2e7b91f81a635d5144d27683e288"
+      },
+      {
+        "file": "390-graph-⻏.png",
+        "sha256": "06f50f0c3946809e0ca411ea9526670af342b71881fc5c12391ed93b66c2c3ee"
+      },
+      {
+        "file": "390-graph-⻖.png",
+        "sha256": "91f3dfbc7b7bdc041aad1dbf386ad3de0e1ec3127dfdc00047ec7abee9577574"
+      },
+      {
+        "file": "390-graph-业.png",
+        "sha256": "04722efc2a0a0da842dc8f1c6d501839e1abf716a8548448e8b6115097f0b879"
+      },
+      {
+        "file": "390-graph-电.png",
+        "sha256": "dfc9c8eebceb8c10cda60d19e8dd23529732ad70d4321e3e65d7023d15e265c2"
+      },
+      {
+        "file": "390-graph-䏍.png",
+        "sha256": "e49efdff33827603990256178787c45d56276cb669bd9e91c558a498f76e947d"
+      },
+      {
+        "file": "1440-workspace-library.png",
+        "sha256": "959f5cf28dbd6a5d89c5fdfe1236b2c0705e07db3d495e82e2fc58dedf3e37c3"
+      },
+      {
+        "file": "1440-workspace-word.png",
+        "sha256": "81a5b7eff82238227787caaddf2cf6fdcf28d55d2425f314b4dd0399e99f6588"
+      },
+      {
+        "file": "1440-workspace-graph.png",
+        "sha256": "bd2414cdf55b1e887dd8f4a1047e489e0afbdfa6717cbc64180ccaa1d5ad9723"
+      },
+      {
+        "file": "1440-workspace-explorer.png",
+        "sha256": "2aaa1544124e2017425d9cdc2cafbbd354531526d14d692560ee3c2b242da683"
+      },
+      {
+        "file": "1440-workspace-handwriting.png",
+        "sha256": "0a1922929e1bbef48ab221b9b9ca8f120ba9dee70dd85b389271fa2e540bf0af"
+      },
+      {
+        "file": "1440-workspace-compare.png",
+        "sha256": "5983b98c10c9cdb9224bacad28d672dd4fcac34df2086303ead48f4e0be5bc2c"
+      },
+      {
+        "file": "1440-workspace-focus.png",
+        "sha256": "434d6c3ad996161019b6e6ad74996fa40517243d97e33978ff1bdbd841cb0e6f"
+      },
+      {
+        "file": "1440-workspace-reading.png",
+        "sha256": "ff8d0d1cc3c8cfff3d8eded1edb38512b5f1ca0065f024e84f94bb85787f10e6"
+      },
+      {
+        "file": "1440-workspace-practice.png",
+        "sha256": "355fc714690670ce37d9b0a3cdbe9fe0f59033fa83d397530f8db27fd7c53a2e"
+      }
+    ],
+    "directFinalImageInspection": [
+      {
+        "file": "1440-dna-entry-before-center.png",
+        "sha256": "300f6c3939d52bd200c8d3ce9010d861b9cef480e048907508186e6228554cfb"
+      },
+      {
+        "file": "1440-dna-entry-after-wait.png",
+        "sha256": "300f6c3939d52bd200c8d3ce9010d861b9cef480e048907508186e6228554cfb"
+      },
+      {
+        "file": "1440-workspace-dna.png",
+        "sha256": "300f6c3939d52bd200c8d3ce9010d861b9cef480e048907508186e6228554cfb"
+      },
+      {
+        "file": "1440-dna-manual-center.png",
+        "sha256": "fe3cb8a941a284b47f5d26361f83eecff7c2026e04fe9ec1c655061837d40673"
+      }
+    ],
+    "observations": [
+      "Focus: corrected broad meaning for 博, laziness/contempt/slowness for 慢, Japanese plant names for 柊/桂/檀, and Dự for 予 are legible. Desktop shows On/Kun and vocabulary beside authored mnemonic. Mobile dark layout stacks them with vocabulary lower in the scroll region.",
+      "Words: 棄権 states nonparticipation in voting; 泉 describes natural water rising from the ground. Expanded 袋 second sense visibly describes the membrane surrounding citrus segments, distinct from outer peel. 動物園 shows whole kana, zoo meaning and three supported per-character readings on desktop and mobile.",
+      "Graphs: qualified 邑 and 阜 labels remain distinct even though encoded glyphs look similar. Independent-character meanings for 业/电/䏍 are readable in inspector; no standalone strokes are invented where source is absent. Mobile inspector covers the graph as its designed drawer.",
+      "All ten workspace layouts at 1440 were individually viewed. Library, Word, graph, Explorer, handwriting empty canvas, Compare, Focus, Reading and Practice retain visible navigation and learning hierarchy. Compare emphasizes the two different horizontal strokes.",
+      "Fixed DNA: actual entry/current-depth redraw keeps the root at x661.17,y195 with all seven source nodes visible at 1440x900. Same-value depth selection no longer resets scroll to zero. The default workspace screenshot is captured before the Center button; a separately named image records explicit manual centering.",
+      "No remaining blocking defect found in the affected screenshots. Mobile graph screenshots deliberately show the inspector drawer with exact independent-character/radical qualifiers; full graph mobile interactions are covered in permanent regression."
+    ],
+    "historicalBug": {
+      "before": "9cead2f240b0f4078f451c108108e2cdb6e760ba1928df37b56cab2ecfdaca80",
+      "status": "FIXED_AND_RECAPTURED",
+      "redEvidence": ".work/phase104/completion/quality-visual-before-dna/quality-visual-results.json",
+      "permanentRegression": ".work/dna-regression-after-verified/phase10-4-followup-browser.json"
+    }
+  },
+  "dnaBeforeSameDepth": {
+    "snapshot": {
+      "center": "語",
+      "initial": "component-2ECF",
+      "history": [
+        "component-2ECF",
+        "component-2ED6",
+        "component-4E1A",
+        "component-7535",
+        "component-43CD",
+        "component-2ECF",
+        "component-2ED6",
+        "component-4E1A",
+        "component-7535",
+        "component-43CD",
+        "語"
+      ],
+      "historyIndex": 10,
+      "mode": "dna",
+      "expanded": [],
+      "collapsed": [],
+      "view": {
+        "x": 371,
+        "y": 68.75999999999999,
+        "scale": 1
+      },
+      "cameraMode": "free",
+      "vectorCollapsed": false,
+      "dnaScale": 1,
+      "dnaCameraMode": "center-top",
+      "dnaViewport": {
+        "width": 1414,
+        "height": 687,
+        "paddingLeft": 168,
+        "paddingTop": 12
+      },
+      "dnaScroll": {
+        "left": 1116,
+        "top": 707
+      },
+      "controls": {
+        "graphDepth": "4",
+        "graphRelatedKind": "component"
+      },
+      "recursive": true,
+      "useLevels": true
+    },
+    "panel": {
+      "width": 1414,
+      "height": 687,
+      "scrollWidth": 3462,
+      "scrollHeight": 2028
+    },
+    "nodes": [
+      {
+        "x": 661.171875,
+        "y": 195,
+        "width": 118,
+        "height": 119.578125,
+        "visible": true
+      },
+      {
+        "x": 509.78125,
+        "y": 342.578125,
+        "width": 118,
+        "height": 137.875,
+        "visible": true
+      },
+      {
+        "x": 494.390625,
+        "y": 508.453125,
+        "width": 118,
+        "height": 119.578125,
+        "visible": true
+      },
+      {
+        "x": 718.5625,
+        "y": 342.578125,
+        "width": 170,
+        "height": 157.46875,
+        "visible": true
+      },
+      {
+        "x": 676.5625,
+        "y": 528.046875,
+        "width": 118,
+        "height": 119.578125,
+        "visible": true
+      },
+      {
+        "x": 661.171875,
+        "y": 675.625,
+        "width": 118,
+        "height": 119.578125,
+        "visible": true
+      },
+      {
+        "x": 812.5625,
+        "y": 528.046875,
+        "width": 118,
+        "height": 119.578125,
+        "visible": true
+      }
+    ]
+  },
+  "dnaEntryDiagnostic": {
+    "immediate": {
+      "snapshot": {
+        "center": "語",
+        "initial": "component-2ECF",
+        "history": [
+          "component-2ECF",
+          "component-2ED6",
+          "component-4E1A",
+          "component-7535",
+          "component-43CD",
+          "component-2ECF",
+          "component-2ED6",
+          "component-4E1A",
+          "component-7535",
+          "component-43CD",
+          "語"
+        ],
+        "historyIndex": 10,
+        "mode": "dna",
+        "expanded": [],
+        "collapsed": [],
+        "view": {
+          "x": 371,
+          "y": 68.75999999999999,
+          "scale": 1
+        },
+        "cameraMode": "free",
+        "vectorCollapsed": false,
+        "dnaScale": 1,
+        "dnaCameraMode": "center-top",
+        "dnaViewport": {
+          "width": 1414,
+          "height": 687,
+          "paddingLeft": 168,
+          "paddingTop": 12
+        },
+        "dnaScroll": {
+          "left": 1116,
+          "top": 707
+        },
+        "controls": {
+          "graphDepth": "4",
+          "graphRelatedKind": "component"
+        },
+        "recursive": true,
+        "useLevels": true
+      },
+      "panel": {
+        "width": 1414,
+        "height": 687,
+        "scrollWidth": 3462,
+        "scrollHeight": 2028
+      },
+      "nodes": [
+        {
+          "x": 661.171875,
+          "y": 195,
+          "width": 118,
+          "height": 119.578125,
+          "visible": true
+        },
+        {
+          "x": 509.78125,
+          "y": 342.578125,
+          "width": 118,
+          "height": 137.875,
+          "visible": true
+        },
+        {
+          "x": 494.390625,
+          "y": 508.453125,
+          "width": 118,
+          "height": 119.578125,
+          "visible": true
+        },
+        {
+          "x": 718.5625,
+          "y": 342.578125,
+          "width": 170,
+          "height": 157.46875,
+          "visible": true
+        },
+        {
+          "x": 676.5625,
+          "y": 528.046875,
+          "width": 118,
+          "height": 119.578125,
+          "visible": true
+        },
+        {
+          "x": 661.171875,
+          "y": 675.625,
+          "width": 118,
+          "height": 119.578125,
+          "visible": true
+        },
+        {
+          "x": 812.5625,
+          "y": 528.046875,
+          "width": 118,
+          "height": 119.578125,
+          "visible": true
+        }
+      ]
+    },
+    "after500ms": {
+      "snapshot": {
+        "center": "語",
+        "initial": "component-2ECF",
+        "history": [
+          "component-2ECF",
+          "component-2ED6",
+          "component-4E1A",
+          "component-7535",
+          "component-43CD",
+          "component-2ECF",
+          "component-2ED6",
+          "component-4E1A",
+          "component-7535",
+          "component-43CD",
+          "語"
+        ],
+        "historyIndex": 10,
+        "mode": "dna",
+        "expanded": [],
+        "collapsed": [],
+        "view": {
+          "x": 371,
+          "y": 68.75999999999999,
+          "scale": 1
+        },
+        "cameraMode": "free",
+        "vectorCollapsed": false,
+        "dnaScale": 1,
+        "dnaCameraMode": "center-top",
+        "dnaViewport": {
+          "width": 1414,
+          "height": 687,
+          "paddingLeft": 168,
+          "paddingTop": 12
+        },
+        "dnaScroll": {
+          "left": 1116,
+          "top": 707
+        },
+        "controls": {
+          "graphDepth": "4",
+          "graphRelatedKind": "component"
+        },
+        "recursive": true,
+        "useLevels": true
+      },
+      "panel": {
+        "width": 1414,
+        "height": 687,
+        "scrollWidth": 3462,
+        "scrollHeight": 2028
+      },
+      "nodes": [
+        {
+          "x": 661.171875,
+          "y": 195,
+          "width": 118,
+          "height": 119.578125,
+          "visible": true
+        },
+        {
+          "x": 509.78125,
+          "y": 342.578125,
+          "width": 118,
+          "height": 137.875,
+          "visible": true
+        },
+        {
+          "x": 494.390625,
+          "y": 508.453125,
+          "width": 118,
+          "height": 119.578125,
+          "visible": true
+        },
+        {
+          "x": 718.5625,
+          "y": 342.578125,
+          "width": 170,
+          "height": 157.46875,
+          "visible": true
+        },
+        {
+          "x": 676.5625,
+          "y": 528.046875,
+          "width": 118,
+          "height": 119.578125,
+          "visible": true
+        },
+        {
+          "x": 661.171875,
+          "y": 675.625,
+          "width": 118,
+          "height": 119.578125,
+          "visible": true
+        },
+        {
+          "x": 812.5625,
+          "y": 528.046875,
+          "width": 118,
+          "height": 119.578125,
+          "visible": true
+        }
+      ]
+    },
+    "afterCenter": {
+      "snapshot": {
+        "center": "語",
+        "initial": "component-2ECF",
+        "history": [
+          "component-2ECF",
+          "component-2ED6",
+          "component-4E1A",
+          "component-7535",
+          "component-43CD",
+          "component-2ECF",
+          "component-2ED6",
+          "component-4E1A",
+          "component-7535",
+          "component-43CD",
+          "語"
+        ],
+        "historyIndex": 10,
+        "mode": "dna",
+        "expanded": [],
+        "collapsed": [],
+        "view": {
+          "x": 371,
+          "y": 68.75999999999999,
+          "scale": 1
+        },
+        "cameraMode": "free",
+        "vectorCollapsed": false,
+        "dnaScale": 1,
+        "dnaCameraMode": "center",
+        "dnaViewport": {
+          "width": 1414,
+          "height": 687,
+          "paddingLeft": 168,
+          "paddingTop": 12
+        },
+        "dnaScroll": {
+          "left": 1116,
+          "top": 443
+        },
+        "controls": {
+          "graphDepth": "4",
+          "graphRelatedKind": "component"
+        },
+        "recursive": true,
+        "useLevels": true
+      },
+      "panel": {
+        "width": 1414,
+        "height": 687,
+        "scrollWidth": 3462,
+        "scrollHeight": 2028
+      },
+      "nodes": [
+        {
+          "x": 661.171875,
+          "y": 459,
+          "width": 118,
+          "height": 119.578125,
+          "visible": true
+        },
+        {
+          "x": 509.78125,
+          "y": 606.578125,
+          "width": 118,
+          "height": 137.875,
+          "visible": true
+        },
+        {
+          "x": 494.390625,
+          "y": 772.453125,
+          "width": 118,
+          "height": 119.578125,
+          "visible": true
+        },
+        {
+          "x": 718.5625,
+          "y": 606.578125,
+          "width": 170,
+          "height": 157.46875,
+          "visible": true
+        },
+        {
+          "x": 676.5625,
+          "y": 792.046875,
+          "width": 118,
+          "height": 119.578125,
+          "visible": true
+        },
+        {
+          "x": 661.171875,
+          "y": 939.625,
+          "width": 118,
+          "height": 119.578125,
+          "visible": false
+        },
+        {
+          "x": 812.5625,
+          "y": 792.046875,
+          "width": 118,
+          "height": 119.578125,
+          "visible": true
+        }
+      ]
+    }
+  },
+  "summary": {
+    "pass": 9,
+    "fail": 0,
+    "screens": 63
+  },
+  "finalHtmlSha256": "daddbb415e4764b07a5d8ad2ccbfb37757eec1f27b7f2201303c3e8afb6f1129"
+}
