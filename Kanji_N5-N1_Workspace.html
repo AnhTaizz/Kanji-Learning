@@ -2442,6 +2442,7 @@ if(typeof module!=='undefined'&&module.exports)module.exports=KanjiLearningEngin
 'use strict';
 (function(root,factory){const api=factory();if(typeof module==='object'&&module.exports)module.exports=api;else root.KanjiLexicon=api})(typeof window!=='undefined'?window:globalThis,()=>{
  const norm=s=>String(s??'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d');
+ const accented=s=>String(s??'').normalize('NFC').toLowerCase().trim().replace(/\s+/g,' ');
  const HAS_JA=/[ぁ-ゖァ-ヺ一-龯]/;
  const GODAN_I={い:'う',き:'く',ぎ:'ぐ',し:'す',ち:'つ',に:'ぬ',び:'ぶ',み:'む',り:'る'};
  const GODAN_A={わ:'う',か:'く',が:'ぐ',さ:'す',た:'つ',な:'ぬ',ば:'ぶ',ま:'む',ら:'る'};
@@ -2577,17 +2578,30 @@ if(typeof module!=='undefined'&&module.exports)module.exports=KanjiLearningEngin
  }
  function create(bundle){
   const byChar=new Map(bundle.records.map(k=>[k.character,k]));
-  function searchHanViet(c){const overrides=new Map((c.hanVietContext?.readings||[]).map(r=>[r.characterIndex,r.hanViet]));return [...c.spelling].map((ch,i)=>overrides.get(i)||byChar.get(ch)?.hanViet||'').filter(Boolean).join(' ')+' '+(c.hanVietContext?.actualVietnamese||'')}
+  function hanVietReading(c){const overrides=new Map((c.hanVietContext?.readings||[]).map(r=>[r.characterIndex,r.hanViet]));return [...c.spelling].map((ch,i)=>overrides.get(i)||byChar.get(ch)?.hanViet||'').filter(Boolean).join(' ')}
+  function searchHanViet(c){return hanVietReading(c)+' '+(c.hanVietContext?.actualVietnamese||'')}
   let index=null;const data=bundle.lexicon||{entries:[],sentences:[]},metrics={initialized:false,indexMs:null};
   function ready(){if(index)return index;const start=performance.now(),entries=new Map(),forms=new Map(),byKanji=new Map(),sentences=new Map(data.sentences.map(s=>[s.id,s]));
-   for(const e of data.entries){entries.set(e.id,e);for(const c of e.combinations){const senses=e.senses.filter(s=>c.senseIds.includes(s.id)),vi=senses.flatMap(s=>s.meaningVi),sp=e.spellings.find(s=>s.text===c.spelling);const joint=c.priority.reading.filter(t=>c.priority.spelling.includes(t));const row={entry:e,form:c,senses,meaningVi:[...new Set(vi)],search:norm(c.spelling+' '+c.reading+' '+vi.join(' ')+' '+searchHanViet(c)),rank:[vi.length?0:1,sp?.labels.some(t=>/search-only|rarely/.test(t))?1:0,joint.length?0:1,c.spelling.length,c.id]};forms.set(c.id,row);for(const id of new Set(c.kanjiOccurrences.map(o=>o.kanjiId))){if(!byKanji.has(id))byKanji.set(id,[]);byKanji.get(id).push(row)}}}
+   for(const e of data.entries){entries.set(e.id,e);for(const c of e.combinations){const senses=e.senses.filter(s=>c.senseIds.includes(s.id)),vi=senses.flatMap(s=>s.meaningVi),sp=e.spellings.find(s=>s.text===c.spelling);const joint=c.priority.reading.filter(t=>c.priority.spelling.includes(t));const row={entry:e,form:c,senses,meaningVi:[...new Set(vi)],hanVietSearch:accented(hanVietReading(c)),search:norm(c.spelling+' '+c.reading+' '+vi.join(' ')+' '+searchHanViet(c)),rank:[vi.length?0:1,sp?.labels.some(t=>/search-only|rarely/.test(t))?1:0,joint.length?0:1,c.spelling.length,c.id]};forms.set(c.id,row);for(const id of new Set(c.kanjiOccurrences.map(o=>o.kanjiId))){if(!byKanji.has(id))byKanji.set(id,[]);byKanji.get(id).push(row)}}}
    index={entries,forms,byKanji,sentences};metrics.initialized=true;metrics.indexMs=performance.now()-start;return index;
   }
   function compare(a,b){for(let i=0;i<a.rank.length;i++){const x=a.rank[i],y=b.rank[i];if(x!==y)return typeof x==='number'?x-y:x<y?-1:1}return 0}
   function search({kanjiId=null,query='',translatedOnly=false,offset=0,limit=12}={}){
    const i=ready(),raw=query.trim(),q=norm(raw);
    const pool=kanjiId?i.byKanji.get(kanjiId)||[]:[...i.forms.values()];
-   const direct=pool.filter(r=>(!q||r.search.includes(q))&&(!translatedOnly||r.meaningVi.length)).sort(compare);
+   const exact=accented(raw),phrase=(text,term)=>(' '+text+' ').includes(' '+term+' ');
+   // Keep accent-insensitive recall, but don't let Vietnamese gloss mentions
+   // or a different tone (bạch) bury an exact Hán Việt reading (bách).
+   const relevance=r=>{
+    if(accented(r.form.spelling)===exact||accented(r.form.reading)===exact)return 0;
+    if(r.hanVietSearch===exact)return 1;
+    if(phrase(r.hanVietSearch,exact))return 2;
+    const folded=norm(r.hanVietSearch);
+    if(folded===q)return 3;
+    if(phrase(folded,q))return 4;
+    return 5;
+   };
+   const direct=pool.filter(r=>(!q||r.search.includes(q))&&(!translatedOnly||r.meaningVi.length)).sort((a,b)=>(q?relevance(a)-relevance(b):0)||compare(a,b));
    const seen=new Set(direct.map(r=>r.form.id)),extra=[],deconjugated=[];
    if(raw&&HAS_JA.test(raw)){
     const cands=deconjugate(raw);

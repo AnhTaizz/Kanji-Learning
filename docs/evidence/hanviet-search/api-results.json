@@ -1,0 +1,48 @@
+{
+  "results": [
+    {
+      "name": "Exact accented Hán Việt prioritizes 百 for bách",
+      "status": "PASS"
+    },
+    {
+      "name": "Bạch and bách get different first results despite identical folded recall",
+      "status": "PASS"
+    },
+    {
+      "name": "Unaccented lookup retains both 百 and 白 without inventing certainty",
+      "status": "PASS"
+    },
+    {
+      "name": "Case, whitespace and decomposed Unicode preserve the exact accented priority",
+      "status": "PASS"
+    },
+    {
+      "name": "Hán Việt phrase precedes incidental Vietnamese meaning mentions",
+      "status": "PASS"
+    },
+    {
+      "name": "Compound Hán Việt lookup finds 二百 and includes 百 compounds",
+      "status": "PASS"
+    },
+    {
+      "name": "Spelling, kana and Vietnamese meanings still find 学校",
+      "status": "PASS"
+    },
+    {
+      "name": "Inflection search keeps 食べる",
+      "status": "PASS"
+    },
+    {
+      "name": "Gloss-only matches remain available after Hán Việt matches",
+      "status": "PASS"
+    },
+    {
+      "name": "Filtering and pagination remain deterministic",
+      "status": "PASS"
+    }
+  ],
+  "summary": {
+    "pass": 10,
+    "fail": 0
+  }
+}
