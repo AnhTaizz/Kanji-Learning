@@ -17,6 +17,15 @@ test('Every one of 7149 legacy IDs and frozen indices resolves its exact origina
   assert.equal(engine.resolve(nid,{selectedMnemonicIndex:index}).current.id,v.id);n++;
  });assert.equal(n,7149);
 });
+test('Actual owner-approved pack defaults only the six allowed characters and preserves source/legacy choices',()=>{
+ const approved=new Set(['休','聞','読','明','問','本']);assert.equal(Object.keys(publicData.items).length,6);
+ for(const n of b.records){
+  const current=engine.project(n.id,{}).current;
+  if(approved.has(n.character)){assert.equal(current.id,publicData.nodes[n.id].preferredPrimaryId);assert.equal(current.review.authority,'owner');assert.equal(current.shapeReview.status,'accepted');assert.equal(current.revision,2);assert(engine.provenance(current.id).every(s=>s.attribution&&s.license))}
+  else assert.equal(current.id,legacy.records[n.id].variants[0].id);
+ }
+ assert.deepEqual(publicData.archive,{});
+});
 test('Personal and explicit legacy choices outrank a synthetic approved new default without mutation',()=>{
  const {item,e}=approvedFixture(),nid=item.nodeId,old=legacy.records[nid].variants;
  assert.equal(e.project(nid,{}).current.id,item.id);

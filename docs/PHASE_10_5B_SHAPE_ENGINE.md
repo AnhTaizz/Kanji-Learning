@@ -1,6 +1,18 @@
 # Phase 10.5B — Shape-first mnemonic engine
 
-Baseline: `791d3eec339726b7773190df06a68d4efd7295ce`, stable tag `v0.10.4.1`. This branch adds the engine and a bounded owner-review pilot. It does not replace existing learner mnemonics with unapproved proposals. **Owner review checkpoint: no new approved primary is shipped.** N3–N1 authoring, Phase 10.5C, merge and deployment are outside this change.
+Baseline: `791d3eec339726b7773190df06a68d4efd7295ce`, stable tag `v0.10.4.1`. This branch adds the engine and a bounded owner-review pilot. It does not replace existing learner selections with new defaults. **Current pack: owner explicitly approved six unchanged primaries for the experimental PR #22 HTML.** The remaining 23 pilot Kanji, N3–N1 authoring, Phase 10.5C, merge and deployment are outside this approval.
+
+## First owner-approved pack — current status
+
+The owner's task-conversation decision authorizes exactly **休・聞・読・明・問・本**, verbatim from the review table at `a797c7d`, including their shape links, as the first experimental pack. [The approval record](evidence/phase10.5b/first-approved-pack/OWNER_APPROVAL.md) quotes the actual decision and lists the six exact texts. It does not claim independent linguistic accreditation or etymological truth.
+
+The candidate revisions are preserved. Each approved ID has an appended **revision 2** with owner approval and accepted owner shape review; text, anchors and source attribution remain unchanged. `10.5b-approved-1` is the first real publication release, sealed by the append-only ledger. It contains **six preferred primaries, zero optional hints and zero archived items**. The other 23 pilot characters retain their complete original records/statuses. No new mnemonic prose is written.
+
+Fresh learners see the new preferred primaries without creating a saved choice or initializing FSRS. Explicit legacy ID/index, personal mnemonic/history, notes and unknown fields retain precedence. The learner can explicitly select any approved primary and reload without losing that selection. The actual-pack browser suite opens the real generated HTML/projection on desktop and mobile; it does not inject a publication or synthetic approval. Its progress/FSRS test records are isolated fixtures.
+
+Build/review: `python scripts/build_data.py`, `python scripts/mnemonic_catalog.py --check`, and `python tests/run-dictionary-integration.py --with-mnemonic-engine`. The last command retains all 55 production/integration suites and adds the three existing engine suites plus the new actual-pack suite (**59 suites total**). Current evidence and all twelve actual-primary screenshots are in `docs/evidence/phase10.5b/first-approved-pack/`.
+
+The sections below retain the design and earlier checkpoint history. Earlier statements about an empty/unapproved publication projection describe those previous checkpoints, before this explicit six-candidate owner approval.
 
 ## Publication-readiness revision (after `781b085`)
 

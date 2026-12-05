@@ -11,7 +11,7 @@ spec=importlib.util.spec_from_file_location('publication_fixture',ROOT/'tests/mn
 class CatalogTests(unittest.TestCase):
  @classmethod
  def setUpClass(cls):
-  cls.bundle=m.read(ROOT/'data/kanji.json');cls.pack=m.read(ROOT/'data/mnemonic-engine-curated.json');cls.lock=m.read(ROOT/'data/mnemonic-legacy-lock.json')
+  cls.bundle=m.read(ROOT/'data/kanji.json');cls.productionPack=m.read(ROOT/'data/mnemonic-engine-curated.json');cls.pack=publication_fixture.unpublished_pack(cls.productionPack);cls.lock=m.read(ROOT/'data/mnemonic-legacy-lock.json')
   cls.legacy=json.loads(re.search(r'<script type="application/json" id="mnemonicVariantsDataset">(.*?)</script>',(ROOT/'Kanji_N5-N1_Workspace.html').read_text(encoding='utf8'),re.S)[1])
   cls.resolver=m.Resolver(cls.bundle)
  def build(self,pack=None,legacy=None,lock=None,history=None,seal=None):
@@ -21,6 +21,8 @@ class CatalogTests(unittest.TestCase):
    ids={i for pref in pack['preferences'].values() for i in ([pref['preferredPrimaryId']] if pref['preferredPrimaryId'] else [])+pref['optionalHintIds']}
    records={i:{'item':r['catalog']['items'][i][-1],'sources':{sid:r['catalog']['sources'][sid] for sid in pub.source_ids(r['catalog']['items'][i][-1])}} for i in ids if i in r['catalog']['items'] and r['catalog']['items'][i][-1]['review']['status']=='approved'}
    history,seal=pub.append_release({'schemaVersion':1,'releases':[]},{'schemaVersion':1,'releaseHashes':[]},pack['catalogVersion'],'SYNTHETIC OWNER RELEASE',records,pack['preferences']) if len(records)==len(ids) else ({'schemaVersion':1,'releases':[]},{'schemaVersion':1,'releaseHashes':[]})
+  if history is None:history={'schemaVersion':1,'releases':[]}
+  if seal is None:seal={'schemaVersion':1,'releaseHashes':[]}
   def read(path):
    if Path(path).name=='mnemonic-engine-curated.json':return copy.deepcopy(pack or self.pack)
    if Path(path).name=='mnemonic-legacy-lock.json':return copy.deepcopy(lock or self.lock)
@@ -51,6 +53,30 @@ class CatalogTests(unittest.TestCase):
   self.assertEqual(r['pilot']['publishedPrimaryCount'],0)
   self.assertTrue(all(not x['automaticApproval'] for x in r['queue']['rows']))
   self.assertEqual(r['published']['archive'],{})
+ def test_real_first_pack_is_exactly_six_unchanged_owner_approved_revisions(self):
+  expected={'休','聞','読','明','問','本'};r=m.build_catalog(ROOT,self.bundle,self.legacy,write=False)
+  sources=r['catalog']['sources'];published=r['published'];self.assertEqual(len(published['items']),6);self.assertEqual(len(published['nodes']),6);self.assertEqual(published['archive'],{})
+  self.assertEqual({self.resolver.nodes[n]['character'] for n in published['nodes']},expected)
+  original=json.loads(subprocess.check_output(['git','show','a797c7d:data/mnemonic-engine-curated.json'],cwd=ROOT))
+  self.assertEqual(self.productionPack['items'][:len(original['items'])],original['items'])
+  approval=m.read(ROOT/'docs/evidence/phase10.5b/first-approved-pack/approval-record.json')
+  table=subprocess.check_output(['git','show',approval['reviewedCommit']+':docs/evidence/phase10.5b/OWNER_REVIEW_FIRST_SIX.md'],cwd=ROOT)
+  self.assertEqual(hashlib.sha256(table).hexdigest(),approval['reviewTableSha256'])
+  earliest={i['id']:i for i in original['items']}
+  latest={i['id']:i for i in self.productionPack['items']}
+  for iid,item in published['items'].items():
+   self.assertEqual(item['revision'],2);self.assertEqual(item['textVi'],earliest[iid]['textVi']);self.assertEqual(item['sourceRefs'],earliest[iid]['sourceRefs'])
+   self.assertEqual(item['review']['authority'],'owner');self.assertEqual(item['review']['status'],'approved');self.assertEqual(item['shapeReview']['status'],'accepted')
+   self.assertTrue(m.primary_eligible(item,self.resolver.nodes[item['nodeId']]['character'],self.resolver,True))
+   self.assertIn('first-approved-pack/OWNER_APPROVAL.md',item['review']['decisionRef'])
+   self.assertNotIn('owner chưa duyệt',item['limitationsVi'])
+   self.assertEqual(r['catalog']['items'][iid][0],earliest[iid])
+  for iid,item in latest.items():
+   if self.resolver.nodes[item['nodeId']]['character'] not in expected:self.assertEqual(item,earliest[iid]);self.assertNotEqual(item['review']['status'],'approved')
+  self.assertEqual(self.productionPack['sources'],original['sources']);self.assertEqual(self.productionPack['pilotNodeIds'],original['pilotNodeIds'])
+  history=m.read(ROOT/'data/mnemonic-publication-history.json');seal=m.read(ROOT/'data/mnemonic-publication-seal.json')
+  self.assertEqual(len(history['releases']),1);self.assertEqual(set(pub.validate(history,seal)),set(published['items']))
+  self.assertEqual(approval['publicationReleaseHash'],seal['releaseHashes'][0])
  def test_publication_a_to_b_preserves_exact_x_snapshot_and_attribution(self):
   f=publication_fixture.fixtures();x=f['x'];y=f['y'];a=f['a'];b=f['b']
   self.assertEqual(a['nodes'][x['nodeId']]['preferredPrimaryId'],x['id']);self.assertEqual(b['nodes'][x['nodeId']]['preferredPrimaryId'],y['id'])
@@ -87,12 +113,16 @@ class CatalogTests(unittest.TestCase):
   image=copy.deepcopy(next(i for i in self.pack['items'] if i['nodeId']=='kanji-65E5'));image['shapeReview'].update(status='accepted',authority='owner',decisionRef='SYNTHETIC IMAGE REVIEW')
   self.assertTrue(m.primary_eligible(image,'日',self.resolver,True));image['shapeReview']['featureStrokeIds']=[];self.assertFalse(m.primary_eligible(image,'日',self.resolver,True))
  def test_release_preparation_is_explicit_read_only_and_cannot_create_owner_approval(self):
-  p,item=self.approved();original=m.read
-  def read(path):return copy.deepcopy(p) if Path(path).name=='mnemonic-engine-curated.json' else original(path)
+  p,item=self.approved();original=m.read;history_before=original(ROOT/'data/mnemonic-publication-history.json')
+  def read(path):
+   if Path(path).name=='mnemonic-engine-curated.json':return copy.deepcopy(p)
+   if Path(path).name=='mnemonic-publication-history.json':return {'schemaVersion':1,'releases':[]}
+   if Path(path).name=='mnemonic-publication-seal.json':return {'schemaVersion':1,'releaseHashes':[]}
+   return original(path)
   with patch.object(m,'read',read):
    r=m.build_catalog(ROOT,self.bundle,self.legacy,False,publication_decision='SYNTHETIC RELEASE PREPARATION')
    self.assertEqual(len(r['publicationPreparation']['history']['releases']),1)
-   self.assertEqual(original(ROOT/'data/mnemonic-publication-history.json')['releases'],[])
+   self.assertEqual(original(ROOT/'data/mnemonic-publication-history.json'),history_before)
    with self.assertRaisesRegex(ValueError,'read-only'):m.build_catalog(ROOT,self.bundle,self.legacy,True,publication_decision='SYNTHETIC')
   p=copy.deepcopy(self.pack);i=next(i for i in p['items'] if i['nodeId']=='kanji-4F11');p['preferences']={i['nodeId']:{'preferredPrimaryId':i['id'],'optionalHintIds':[]}}
   with patch.object(m,'read',read):

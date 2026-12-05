@@ -1,0 +1,89 @@
+{
+  "results": [
+    {
+      "name": "1366: actual approved 休 is the untouched primary with target/source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "1366: actual approved 聞 is the untouched primary with target/source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "1366: actual approved 読 is the untouched primary with target/source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "1366: actual approved 明 is the untouched primary with target/source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "1366: actual approved 問 is the untouched primary with target/source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "1366: actual approved 本 is the untouched primary with target/source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "1366: reading six defaults creates no progress or FSRS state",
+      "status": "PASS"
+    },
+    {
+      "name": "390: actual approved 休 is the untouched primary with target/source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "390: actual approved 聞 is the untouched primary with target/source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "390: actual approved 読 is the untouched primary with target/source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "390: actual approved 明 is the untouched primary with target/source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "390: actual approved 問 is the untouched primary with target/source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "390: actual approved 本 is the untouched primary with target/source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "390: reading six defaults creates no progress or FSRS state",
+      "status": "PASS"
+    },
+    {
+      "name": "Explicit real-primary choices for all six survive reload without initializing FSRS",
+      "status": "PASS"
+    },
+    {
+      "name": "Actual six-primary pack preserves selected legacy ID/index and personal mnemonic on import/export with nonempty FSRS/archive",
+      "status": "PASS"
+    }
+  ],
+  "screenshots": [
+    "1366-primary-kanji-4F11.png",
+    "1366-primary-kanji-805E.png",
+    "1366-primary-kanji-8AAD.png",
+    "1366-primary-kanji-660E.png",
+    "1366-primary-kanji-554F.png",
+    "1366-primary-kanji-672C.png",
+    "390-primary-kanji-4F11.png",
+    "390-primary-kanji-805E.png",
+    "390-primary-kanji-8AAD.png",
+    "390-primary-kanji-660E.png",
+    "390-primary-kanji-554F.png",
+    "390-primary-kanji-672C.png"
+  ],
+  "errors": [],
+  "http": [],
+  "summary": {
+    "pass": 16,
+    "fail": 0
+  },
+  "qualification": "Actual owner-approved HTML/projection; no injected publication or synthetic approvals. Progress/FSRS records are isolated test fixtures only."
+}

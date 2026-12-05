@@ -59,7 +59,9 @@ const folder=path.resolve(process.env.KANJI_EVIDENCE||'.work/mnemonic-browser'),
   const before=await page.evaluate(()=>localStorage.getItem(STORE));await page.locator('#importFile').setInputFiles({name:'invalid.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify({version:1,progress:{'休':{selectedMnemonicId:[]}}}))});await page.waitForFunction(()=>document.getElementById('toast').textContent.startsWith('Không nhập'));assert.equal(await page.evaluate(()=>localStorage.getItem(STORE)),before);
  });
  await check('Production HTML contains no new unapproved candidate catalog items',async()=>{
-  assert.deepEqual(await page.evaluate(()=>JSON.parse(document.getElementById('mnemonicCatalogDataset').textContent).items),{});
+  const projection=await page.evaluate(()=>JSON.parse(document.getElementById('mnemonicCatalogDataset').textContent));
+  const expected=new Set(['休','聞','読','明','問','本']);assert.equal(Object.keys(projection.items).length,6);
+  for(const item of Object.values(projection.items)){assert(expected.has(await page.evaluate(id=>KanjiLearning.graph.findNode(id).character,item.nodeId)));assert.equal(item.review.status,'approved');assert.equal(item.review.authority,'owner');assert.equal(item.shapeReview.status,'accepted')}
   assert.equal(await page.evaluate(()=>KanjiLearningUI.mnemonicCatalog.project('kanji-20B9F',record('𠮟')).current.id),null);
   assert((await page.evaluate(()=>KanjiLearningUI.mnemonicCatalog.project('kanji-20B9F',record('𠮟')).current.textVi)).includes('vẫn được giữ'));
  });

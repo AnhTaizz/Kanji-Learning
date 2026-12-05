@@ -6,8 +6,18 @@ ROOT=Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT/'scripts'))
 import mnemonic_catalog as m
 import mnemonic_publication as pub
 
+def unpublished_pack(pack):
+    """A fresh, clearly synthetic editorial branch, independent of real releases."""
+    p=copy.deepcopy(pack);p['preferences']={};p['catalogVersion']='SYNTHETIC-UNPUBLISHED'
+    # Keep the earliest candidate revision per ID; actual owner-approved later
+    # revisions/publication history remain untouched on disk and tested separately.
+    first={}
+    for item in p['items']:first.setdefault(item['id'],item)
+    p['items']=list(first.values())
+    return p
+
 def fixtures():
-    bundle=m.read(ROOT/'data/kanji.json');pack=m.read(ROOT/'data/mnemonic-engine-curated.json')
+    bundle=m.read(ROOT/'data/kanji.json');pack=unpublished_pack(m.read(ROOT/'data/mnemonic-engine-curated.json'))
     text=(ROOT/'Kanji_N5-N1_Workspace.html').read_text(encoding='utf8')
     legacy=json.loads(re.search(r'<script type="application/json" id="mnemonicVariantsDataset">(.*?)</script>',text,re.S)[1])
     original_read=m.read;empty={'schemaVersion':1,'releases':[]};empty_seal={'schemaVersion':1,'releaseHashes':[]}

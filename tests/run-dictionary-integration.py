@@ -14,7 +14,7 @@ def catalog():
     return jobs+[{'suite':'dictionary-integration.py','group':'integration'},{'suite':'dictionary-integration-browser.cjs','group':'integration'}]
 def main():
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('--list',action='store_true');p.add_argument('--only',nargs='+');p.add_argument('--workers',type=int,choices=[1,2],default=2);p.add_argument('--out',type=Path,default=ROOT/'.work/dictionary-integration-gates');p.add_argument('--with-mnemonic-engine',action='store_true',help='Add the Phase 10.5B schema/resolver/compatibility/browser suites without changing the frozen 55-suite catalog');a=p.parse_args();jobs=catalog()
-    if a.with_mnemonic_engine:jobs += [{'suite':s,'group':'mnemonic-engine'} for s in ['mnemonic-catalog.py','mnemonic-engine.cjs','mnemonic-browser.cjs']]
+    if a.with_mnemonic_engine:jobs += [{'suite':s,'group':'mnemonic-engine'} for s in ['mnemonic-catalog.py','mnemonic-engine.cjs','mnemonic-browser.cjs','mnemonic-approved-pack-browser.cjs']]
     if a.only:
         unknown=set(a.only)-{r['suite'] for r in jobs}
         if unknown:p.error('Unknown suites: '+', '.join(sorted(unknown)))

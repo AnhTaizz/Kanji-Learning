@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "catalogVersion": "10.5b-2",
+  "catalogVersion": "10.5b-approved-1",
   "baselineCommit": "791d3eec339726b7773190df06a68d4efd7295ce",
   "seed": "phase10.5b-workload-v1",
   "samplePerLevel": 5,
@@ -2111,9 +2111,593 @@
         "featureStrokeIds": [],
         "imageBasis": ""
       }
+    },
+    {
+      "id": "kanji-4F11:mnemonic:10.5b:3540063304d0d219",
+      "revision": 2,
+      "nodeId": "kanji-4F11",
+      "textVi": "Người (亻) tựa vào cây (木) để nghỉ ngơi (休).",
+      "kind": "mnemonic-association",
+      "labelVi": "Liên tưởng cấu tạo",
+      "origin": "human-editorial",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "phase105a-pilot",
+          "locator": "rows/kanji-4F11/proposedBestCandidate"
+        }
+      ],
+      "anchorSpans": [
+        {
+          "startCodepoint": 0,
+          "endCodepoint": 9,
+          "conceptVi": "Người",
+          "character": "亻",
+          "referenceKind": "mnemonic-association",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "04f11.svg#kvg:04f11-g1"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-04f11:o1"
+          ]
+        },
+        {
+          "startCodepoint": 18,
+          "endCodepoint": 25,
+          "conceptVi": "cây",
+          "character": "木",
+          "referenceKind": "mnemonic-association",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "04f11.svg#kvg:04f11-g2"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-04f11:o2"
+          ]
+        },
+        {
+          "startCodepoint": 29,
+          "endCodepoint": 42,
+          "conceptVi": "nghỉ ngơi",
+          "character": "休",
+          "referenceKind": "target",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjidic2",
+              "locator": "休"
+            }
+          ],
+          "occurrenceIds": []
+        }
+      ],
+      "relationships": [],
+      "review": {
+        "status": "approved",
+        "authority": "owner",
+        "reviewer": "repository owner (explicit task-conversation approval)",
+        "date": "2026-12-05",
+        "decisionRef": "docs/evidence/phase10.5b/first-approved-pack/OWNER_APPROVAL.md#owner-decision-2026-12-05",
+        "rationaleVi": "Owner phê duyệt nguyên văn candidate 休 và xuất bản làm preferred primary trong bản thử nghiệm PR #22; không phê duyệt mở rộng batch."
+      },
+      "classification": "component-association",
+      "shapeLinkVi": "Người (亻), cây (木), nghỉ ngơi (休) liên kết tự nhiên; hai occurrence đúng glyph.",
+      "imageExceptionVi": "",
+      "limitationsVi": "Liên tưởng học tập, không phải từ nguyên hay vai trò nghĩa/âm; owner đã duyệt cho bản thử nghiệm PR #22.",
+      "japaneseCompatibility": null,
+      "supersedes": null,
+      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng.",
+      "derivation": null,
+      "shapeReview": {
+        "status": "accepted",
+        "authority": "owner",
+        "reviewer": "repository owner (explicit six-candidate shape review)",
+        "date": "2026-12-05",
+        "decisionRef": "docs/evidence/phase10.5b/first-approved-pack/OWNER_APPROVAL.md#owner-decision-2026-12-05",
+        "coverage": "sufficient",
+        "reconstructionVi": "Người (亻), cây (木), nghỉ ngơi (休) liên kết tự nhiên; hai occurrence đúng glyph.",
+        "usefulAnchorOccurrenceIds": [
+          "glyph-04f11:o1",
+          "glyph-04f11:o2"
+        ],
+        "featureStrokeIds": [],
+        "imageBasis": ""
+      }
+    },
+    {
+      "id": "kanji-805E:mnemonic:10.5b:d17bf5969ad52c8a",
+      "revision": 2,
+      "nodeId": "kanji-805E",
+      "textVi": "Áp tai (耳) vào cửa (門) để nghe (聞).",
+      "kind": "mnemonic-association",
+      "labelVi": "Liên tưởng cấu tạo",
+      "origin": "human-editorial",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "phase105a-pilot",
+          "locator": "rows/kanji-805E/proposedBestCandidate"
+        }
+      ],
+      "anchorSpans": [
+        {
+          "startCodepoint": 3,
+          "endCodepoint": 10,
+          "conceptVi": "tai",
+          "character": "耳",
+          "referenceKind": "mnemonic-association",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "0805e.svg#kvg:0805e-g4"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-0805e:o4"
+          ]
+        },
+        {
+          "startCodepoint": 15,
+          "endCodepoint": 22,
+          "conceptVi": "cửa",
+          "character": "門",
+          "referenceKind": "mnemonic-association",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "0805e.svg#kvg:0805e-g1"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-0805e:o1"
+          ]
+        },
+        {
+          "startCodepoint": 26,
+          "endCodepoint": 34,
+          "conceptVi": "nghe",
+          "character": "聞",
+          "referenceKind": "target",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjidic2",
+              "locator": "聞"
+            }
+          ],
+          "occurrenceIds": []
+        }
+      ],
+      "relationships": [],
+      "review": {
+        "status": "approved",
+        "authority": "owner",
+        "reviewer": "repository owner (explicit task-conversation approval)",
+        "date": "2026-12-05",
+        "decisionRef": "docs/evidence/phase10.5b/first-approved-pack/OWNER_APPROVAL.md#owner-decision-2026-12-05",
+        "rationaleVi": "Owner phê duyệt nguyên văn candidate 聞 và xuất bản làm preferred primary trong bản thử nghiệm PR #22; không phê duyệt mở rộng batch."
+      },
+      "classification": "component-association",
+      "shapeLinkVi": "Tai (耳), cửa (門), nghe (聞) vừa gợi hình vừa gợi nghĩa.",
+      "imageExceptionVi": "",
+      "limitationsVi": "Liên tưởng học tập, không phải từ nguyên hay vai trò nghĩa/âm; owner đã duyệt cho bản thử nghiệm PR #22.",
+      "japaneseCompatibility": null,
+      "supersedes": null,
+      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng.",
+      "derivation": null,
+      "shapeReview": {
+        "status": "accepted",
+        "authority": "owner",
+        "reviewer": "repository owner (explicit six-candidate shape review)",
+        "date": "2026-12-05",
+        "decisionRef": "docs/evidence/phase10.5b/first-approved-pack/OWNER_APPROVAL.md#owner-decision-2026-12-05",
+        "coverage": "sufficient",
+        "reconstructionVi": "Tai (耳), cửa (門), nghe (聞) vừa gợi hình vừa gợi nghĩa.",
+        "usefulAnchorOccurrenceIds": [
+          "glyph-0805e:o4",
+          "glyph-0805e:o1"
+        ],
+        "featureStrokeIds": [],
+        "imageBasis": ""
+      }
+    },
+    {
+      "id": "kanji-8AAD:mnemonic:10.5b:819c414f17da375a",
+      "revision": 2,
+      "nodeId": "kanji-8AAD",
+      "textVi": "Đọc (読) lời (言) rao bán (売) hàng.",
+      "kind": "mnemonic-association",
+      "labelVi": "Liên tưởng cấu tạo",
+      "origin": "human-editorial",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "phase105a-pilot",
+          "locator": "rows/kanji-8AAD/proposedBestCandidate"
+        }
+      ],
+      "anchorSpans": [
+        {
+          "startCodepoint": 0,
+          "endCodepoint": 7,
+          "conceptVi": "Đọc",
+          "character": "読",
+          "referenceKind": "target",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjidic2",
+              "locator": "読"
+            }
+          ],
+          "occurrenceIds": []
+        },
+        {
+          "startCodepoint": 8,
+          "endCodepoint": 15,
+          "conceptVi": "lời",
+          "character": "言",
+          "referenceKind": "mnemonic-association",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "08aad.svg#kvg:08aad-g1"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-08aad:o1"
+          ]
+        },
+        {
+          "startCodepoint": 16,
+          "endCodepoint": 27,
+          "conceptVi": "rao bán",
+          "character": "売",
+          "referenceKind": "mnemonic-association",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "08aad.svg#kvg:08aad-g3"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-08aad:o3"
+          ]
+        }
+      ],
+      "relationships": [],
+      "review": {
+        "status": "approved",
+        "authority": "owner",
+        "reviewer": "repository owner (explicit task-conversation approval)",
+        "date": "2026-12-05",
+        "decisionRef": "docs/evidence/phase10.5b/first-approved-pack/OWNER_APPROVAL.md#owner-decision-2026-12-05",
+        "rationaleVi": "Owner phê duyệt nguyên văn candidate 読 và xuất bản làm preferred primary trong bản thử nghiệm PR #22; không phê duyệt mở rộng batch."
+      },
+      "classification": "component-association",
+      "shapeLinkVi": "Đọc, lời và bán có neo 読/言/売. Liên tưởng học tập, không suy 売 là vai trò semantic hay etymology.",
+      "imageExceptionVi": "",
+      "limitationsVi": "Liên tưởng học tập, không phải từ nguyên hay vai trò nghĩa/âm; owner đã duyệt cho bản thử nghiệm PR #22.",
+      "japaneseCompatibility": null,
+      "supersedes": null,
+      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng.",
+      "derivation": null,
+      "shapeReview": {
+        "status": "accepted",
+        "authority": "owner",
+        "reviewer": "repository owner (explicit six-candidate shape review)",
+        "date": "2026-12-05",
+        "decisionRef": "docs/evidence/phase10.5b/first-approved-pack/OWNER_APPROVAL.md#owner-decision-2026-12-05",
+        "coverage": "sufficient",
+        "reconstructionVi": "Đọc, lời và bán có neo 読/言/売. Liên tưởng học tập, không suy 売 là vai trò semantic hay etymology.",
+        "usefulAnchorOccurrenceIds": [
+          "glyph-08aad:o1",
+          "glyph-08aad:o3"
+        ],
+        "featureStrokeIds": [],
+        "imageBasis": ""
+      }
+    },
+    {
+      "id": "kanji-660E:mnemonic:10.5b:9fd51ca3ed956d60",
+      "revision": 2,
+      "nodeId": "kanji-660E",
+      "textVi": "Mặt trời (日) và mặt trăng (月) cùng tỏa sáng (明).",
+      "kind": "mnemonic-association",
+      "labelVi": "Liên tưởng cấu tạo",
+      "origin": "assistant-editorial",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "phase105a-pilot",
+          "locator": "rows/kanji-660E/proposedBestCandidate"
+        }
+      ],
+      "anchorSpans": [
+        {
+          "startCodepoint": 0,
+          "endCodepoint": 12,
+          "conceptVi": "Mặt trời",
+          "character": "日",
+          "referenceKind": "mnemonic-association",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "0660e.svg#kvg:0660e-g1"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-0660e:o1"
+          ]
+        },
+        {
+          "startCodepoint": 16,
+          "endCodepoint": 29,
+          "conceptVi": "mặt trăng",
+          "character": "月",
+          "referenceKind": "mnemonic-association",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "0660e.svg#kvg:0660e-g2"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-0660e:o2"
+          ]
+        },
+        {
+          "startCodepoint": 35,
+          "endCodepoint": 47,
+          "conceptVi": "tỏa sáng",
+          "character": "明",
+          "referenceKind": "target",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjidic2",
+              "locator": "明"
+            }
+          ],
+          "occurrenceIds": []
+        }
+      ],
+      "relationships": [],
+      "review": {
+        "status": "approved",
+        "authority": "owner",
+        "reviewer": "repository owner (explicit task-conversation approval)",
+        "date": "2026-12-05",
+        "decisionRef": "docs/evidence/phase10.5b/first-approved-pack/OWNER_APPROVAL.md#owner-decision-2026-12-05",
+        "rationaleVi": "Owner phê duyệt nguyên văn candidate 明 và xuất bản làm preferred primary trong bản thử nghiệm PR #22; không phê duyệt mở rộng batch."
+      },
+      "classification": "component-association",
+      "shapeLinkVi": "日/月 và sáng (明) là neo tự nhiên; association của hình hiện đại, không lịch sử.",
+      "imageExceptionVi": "",
+      "limitationsVi": "Liên tưởng học tập, không phải từ nguyên hay vai trò nghĩa/âm; owner đã duyệt cho bản thử nghiệm PR #22.",
+      "japaneseCompatibility": null,
+      "supersedes": null,
+      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng.",
+      "derivation": null,
+      "shapeReview": {
+        "status": "accepted",
+        "authority": "owner",
+        "reviewer": "repository owner (explicit six-candidate shape review)",
+        "date": "2026-12-05",
+        "decisionRef": "docs/evidence/phase10.5b/first-approved-pack/OWNER_APPROVAL.md#owner-decision-2026-12-05",
+        "coverage": "sufficient",
+        "reconstructionVi": "日/月 và sáng (明) là neo tự nhiên; association của hình hiện đại, không lịch sử.",
+        "usefulAnchorOccurrenceIds": [
+          "glyph-0660e:o1",
+          "glyph-0660e:o2"
+        ],
+        "featureStrokeIds": [],
+        "imageBasis": ""
+      }
+    },
+    {
+      "id": "kanji-554F:mnemonic:10.5b:fab70df5b1cdf03c",
+      "revision": 2,
+      "nodeId": "kanji-554F",
+      "textVi": "Miệng (口) cất tiếng hỏi (問) ngay trong cổng (門).",
+      "kind": "mnemonic-association",
+      "labelVi": "Liên tưởng cấu tạo",
+      "origin": "assistant-editorial",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "phase105a-pilot",
+          "locator": "rows/kanji-554F/proposedBestCandidate"
+        }
+      ],
+      "anchorSpans": [
+        {
+          "startCodepoint": 0,
+          "endCodepoint": 9,
+          "conceptVi": "Miệng",
+          "character": "口",
+          "referenceKind": "mnemonic-association",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "0554f.svg#kvg:0554f-g4"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-0554f:o4"
+          ]
+        },
+        {
+          "startCodepoint": 20,
+          "endCodepoint": 27,
+          "conceptVi": "hỏi",
+          "character": "問",
+          "referenceKind": "target",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjidic2",
+              "locator": "問"
+            }
+          ],
+          "occurrenceIds": []
+        },
+        {
+          "startCodepoint": 39,
+          "endCodepoint": 47,
+          "conceptVi": "cổng",
+          "character": "門",
+          "referenceKind": "mnemonic-association",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "0554f.svg#kvg:0554f-g1"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-0554f:o1"
+          ]
+        }
+      ],
+      "relationships": [],
+      "review": {
+        "status": "approved",
+        "authority": "owner",
+        "reviewer": "repository owner (explicit task-conversation approval)",
+        "date": "2026-12-05",
+        "decisionRef": "docs/evidence/phase10.5b/first-approved-pack/OWNER_APPROVAL.md#owner-decision-2026-12-05",
+        "rationaleVi": "Owner phê duyệt nguyên văn candidate 問 và xuất bản làm preferred primary trong bản thử nghiệm PR #22; không phê duyệt mở rộng batch."
+      },
+      "classification": "component-association",
+      "shapeLinkVi": "口/門 và hỏi (問) tạo cảnh cấu tạo có nghĩa rõ.",
+      "imageExceptionVi": "",
+      "limitationsVi": "Liên tưởng học tập, không phải từ nguyên hay vai trò nghĩa/âm; owner đã duyệt cho bản thử nghiệm PR #22.",
+      "japaneseCompatibility": null,
+      "supersedes": null,
+      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng.",
+      "derivation": null,
+      "shapeReview": {
+        "status": "accepted",
+        "authority": "owner",
+        "reviewer": "repository owner (explicit six-candidate shape review)",
+        "date": "2026-12-05",
+        "decisionRef": "docs/evidence/phase10.5b/first-approved-pack/OWNER_APPROVAL.md#owner-decision-2026-12-05",
+        "coverage": "sufficient",
+        "reconstructionVi": "口/門 và hỏi (問) tạo cảnh cấu tạo có nghĩa rõ.",
+        "usefulAnchorOccurrenceIds": [
+          "glyph-0554f:o4",
+          "glyph-0554f:o1"
+        ],
+        "featureStrokeIds": [],
+        "imageBasis": ""
+      }
+    },
+    {
+      "id": "kanji-672C:mnemonic:10.5b:99983e9c4b3386e5",
+      "revision": 2,
+      "nodeId": "kanji-672C",
+      "textVi": "Chữ cây (木) có thêm một vạch ngang đánh dấu ngay phần gốc rễ (本) bên dưới.",
+      "kind": "mnemonic-association",
+      "labelVi": "Liên tưởng cấu tạo",
+      "origin": "retained-project",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "phase105a-pilot",
+          "locator": "rows/kanji-672C/proposedBestCandidate"
+        }
+      ],
+      "anchorSpans": [
+        {
+          "startCodepoint": 4,
+          "endCodepoint": 11,
+          "conceptVi": "cây",
+          "character": "木",
+          "referenceKind": "mnemonic-association",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "0672c.svg#kvg:0672c-g1"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-0672c:o1"
+          ]
+        },
+        {
+          "startCodepoint": 54,
+          "endCodepoint": 64,
+          "conceptVi": "gốc rễ",
+          "character": "本",
+          "referenceKind": "target",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjidic2",
+              "locator": "本"
+            }
+          ],
+          "occurrenceIds": []
+        }
+      ],
+      "relationships": [],
+      "review": {
+        "status": "approved",
+        "authority": "owner",
+        "reviewer": "repository owner (explicit task-conversation approval)",
+        "date": "2026-12-05",
+        "decisionRef": "docs/evidence/phase10.5b/first-approved-pack/OWNER_APPROVAL.md#owner-decision-2026-12-05",
+        "rationaleVi": "Owner phê duyệt nguyên văn candidate 本 và xuất bản làm preferred primary trong bản thử nghiệm PR #22; không phê duyệt mở rộng batch."
+      },
+      "classification": "component-association",
+      "shapeLinkVi": "Cây (木), vạch đánh dấu gốc và mục tiêu (本) có quan hệ hình/ý rõ. Vạch không được nâng thành whole component 一.",
+      "imageExceptionVi": "",
+      "limitationsVi": "Liên tưởng học tập, không phải từ nguyên hay vai trò nghĩa/âm; owner đã duyệt cho bản thử nghiệm PR #22.",
+      "japaneseCompatibility": null,
+      "supersedes": null,
+      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng.",
+      "derivation": null,
+      "shapeReview": {
+        "status": "accepted",
+        "authority": "owner",
+        "reviewer": "repository owner (explicit six-candidate shape review)",
+        "date": "2026-12-05",
+        "decisionRef": "docs/evidence/phase10.5b/first-approved-pack/OWNER_APPROVAL.md#owner-decision-2026-12-05",
+        "coverage": "sufficient",
+        "reconstructionVi": "Cây (木), vạch đánh dấu gốc và mục tiêu (本) có quan hệ hình/ý rõ. Vạch không được nâng thành whole component 一.",
+        "usefulAnchorOccurrenceIds": [
+          "glyph-0672c:o1"
+        ],
+        "featureStrokeIds": [],
+        "imageBasis": ""
+      }
     }
   ],
-  "preferences": {},
+  "preferences": {
+    "kanji-4F11": {
+      "preferredPrimaryId": "kanji-4F11:mnemonic:10.5b:3540063304d0d219",
+      "optionalHintIds": []
+    },
+    "kanji-805E": {
+      "preferredPrimaryId": "kanji-805E:mnemonic:10.5b:d17bf5969ad52c8a",
+      "optionalHintIds": []
+    },
+    "kanji-8AAD": {
+      "preferredPrimaryId": "kanji-8AAD:mnemonic:10.5b:819c414f17da375a",
+      "optionalHintIds": []
+    },
+    "kanji-660E": {
+      "preferredPrimaryId": "kanji-660E:mnemonic:10.5b:9fd51ca3ed956d60",
+      "optionalHintIds": []
+    },
+    "kanji-554F": {
+      "preferredPrimaryId": "kanji-554F:mnemonic:10.5b:fab70df5b1cdf03c",
+      "optionalHintIds": []
+    },
+    "kanji-672C": {
+      "preferredPrimaryId": "kanji-672C:mnemonic:10.5b:99983e9c4b3386e5",
+      "optionalHintIds": []
+    }
+  },
   "assessments": {
     "kanji-65E5": {
       "route": "retain",
