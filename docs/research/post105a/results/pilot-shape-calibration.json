@@ -1,0 +1,4976 @@
+{
+  "baselineResearchCommit": "76a48ec2c58baeb99d2f4e18c16aaae299ea9fb4",
+  "frozenPilotSha256": "81d1a40353c92705f38b86b97a9de9adb756c028ebc4a7a027dfad0d9461a264",
+  "method": "Assistant editorial classification of unchanged original proposals; explicit category decisions and physical-evidence checks, not automated linguistic certification or independent human review. Learner-known components cannot be measured without personal data and are not assumed.",
+  "productionInputs": {
+  "dataSha256": "9f880a4bed18b9229e062a88d4e7ccb29946cc2286c9ed9ea546fae80ded5459",
+  "htmlSha256": "44954f37438e189fe80337f87fa623be970795cddbd762ea66e2ce9e6ab30cc8",
+  "mnemonicDatasetSha256": "ec29c240b8b769d866805dae636d59cfb5f72678494285ae4a916f5d4c062160"
+},
+  "rows": [
+  {
+    "character": "日",
+    "classification": "shape-image",
+    "disposition": "retain-image-exception",
+    "existingPrimaryAlternative": {
+      "id": "kanji-65E5:mnemonic:component-story",
+      "kind": "component-story",
+      "labelVi": "Theo nét & thành phần",
+      "textVi": "Khung chữ nhật khép kín với một vạch ngang ở giữa như ô lịch chia ngày sáng tối."
+    },
+    "frozenProposedBestTextVi": "Khung chữ nhật khép kín với một vạch ngang ở giữa như ô lịch chia ngày (日) sáng tối.",
+    "jlpt": "N5",
+    "knownComponentCount": 0,
+    "nodeId": "kanji-65E5",
+    "originalComponentReferences": [],
+    "originalRoute": "existing-format",
+    "ownerAlternative": null,
+    "physicalComponentDossier": [],
+    "productionAction": "NONE",
+    "reasonVi": "Khung/vạch gợi ô lịch; có liên hệ hình dạng cụ thể. Không phải mnemonic cấu tạo và không chứng minh lịch sử tượng hình.",
+    "reviewStatus": "assistant-reviewed; owner and independent linguistic approval pending",
+    "sourceBackedOptionalHints": [],
+    "targetPresent": true
+  },
+  {
+    "character": "木",
+    "classification": "shape-image",
+    "disposition": "retain-image-exception",
+    "existingPrimaryAlternative": {
+      "id": "kanji-6728:mnemonic:component-story",
+      "kind": "component-story",
+      "labelVi": "Theo nét & thành phần",
+      "textVi": "Dáng thân cây thẳng đứng, tán ngang ở trên và hai nhánh rễ tỏa xuống hai bên."
+    },
+    "frozenProposedBestTextVi": "Dáng thân cây (木) thẳng đứng, tán ngang ở trên và hai nhánh rễ tỏa xuống hai bên.",
+    "jlpt": "N5",
+    "knownComponentCount": 0,
+    "nodeId": "kanji-6728",
+    "originalComponentReferences": [],
+    "originalRoute": "existing-format",
+    "ownerAlternative": null,
+    "physicalComponentDossier": [],
+    "productionAction": "NONE",
+    "reasonVi": "Thân, tán và rễ liên hệ hình chữ đơn; không cần phân rã thành nét giả.",
+    "reviewStatus": "assistant-reviewed; owner and independent linguistic approval pending",
+    "sourceBackedOptionalHints": [],
+    "targetPresent": true
+  },
+  {
+    "character": "人",
+    "classification": "shape-image",
+    "disposition": "retain-image-exception",
+    "existingPrimaryAlternative": {
+      "id": "kanji-4EBA:mnemonic:component-story",
+      "kind": "component-story",
+      "labelVi": "Theo nét & thành phần",
+      "textVi": "Hai nét chéo tựa vào nhau, nét này đỡ nét kia như con người nương tựa nhau."
+    },
+    "frozenProposedBestTextVi": "Giống dáng một người (人) đang bước đi bằng hai chân sải rộng.",
+    "jlpt": "N5",
+    "knownComponentCount": 0,
+    "nodeId": "kanji-4EBA",
+    "originalComponentReferences": [],
+    "originalRoute": "existing-format",
+    "ownerAlternative": null,
+    "physicalComponentDossier": [],
+    "productionAction": "NONE",
+    "reasonVi": "Hai chân sải rộng liên hệ hình chữ với người. Không chỉ là cảnh nêu nghĩa.",
+    "reviewStatus": "assistant-reviewed; owner and independent linguistic approval pending",
+    "sourceBackedOptionalHints": [],
+    "targetPresent": true
+  },
+  {
+    "character": "本",
+    "classification": "component-association",
+    "disposition": "retain-structure-candidate",
+    "existingPrimaryAlternative": {
+      "id": "kanji-672C:mnemonic:component-story",
+      "kind": "component-story",
+      "labelVi": "Theo nét & thành phần",
+      "textVi": "Chữ cây 木 có thêm một vạch ngang đánh dấu ngay phần gốc rễ bên dưới."
+    },
+    "frozenProposedBestTextVi": "Chữ cây (木) có thêm một vạch ngang đánh dấu ngay phần gốc rễ (本) bên dưới.",
+    "jlpt": "N5",
+    "knownComponentCount": 1,
+    "nodeId": "kanji-672C",
+    "originalComponentReferences": [
+      {
+        "character": "木",
+        "kind": "physical-exact",
+        "occurrenceIds": [
+          "glyph-0672c:o1"
+        ]
+      }
+    ],
+    "originalRoute": "existing-format",
+    "ownerAlternative": null,
+    "physicalComponentDossier": [
+      {
+        "character": "木",
+        "evidenceLocator": "0672c.svg#kvg:0672c-g1",
+        "meaningReferenceCharacter": "木",
+        "meaningViReference": [
+          "Cây",
+          "gỗ"
+        ],
+        "occurrenceId": "glyph-0672c:o1",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:0672c-g1"
+        ],
+        "variant": false
+      },
+      {
+        "character": "丨",
+        "evidenceLocator": "0672c.svg#kvg:0672c-g2",
+        "meaningReferenceCharacter": null,
+        "meaningViReference": [],
+        "occurrenceId": "glyph-0672c:o2",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:0672c-g2"
+        ],
+        "variant": false
+      }
+    ],
+    "productionAction": "NONE",
+    "reasonVi": "Cây (木), vạch đánh dấu gốc và mục tiêu (本) có quan hệ hình/ý rõ. Vạch không được nâng thành whole component 一.",
+    "reviewStatus": "assistant-reviewed; owner and independent linguistic approval pending",
+    "sourceBackedOptionalHints": [],
+    "targetPresent": true
+  },
+  {
+    "character": "休",
+    "classification": "component-association",
+    "disposition": "retain-structure-candidate",
+    "existingPrimaryAlternative": {
+      "id": "kanji-4F11:mnemonic:component-story",
+      "kind": "component-story",
+      "labelVi": "Theo nét & thành phần",
+      "textVi": "Một người 亻 dựa lưng vào thân cây 木 mát rượi: nghỉ ngơi thật thoải mái."
+    },
+    "frozenProposedBestTextVi": "Người (亻) tựa vào cây (木) để nghỉ ngơi (休).",
+    "jlpt": "N5",
+    "knownComponentCount": 2,
+    "nodeId": "kanji-4F11",
+    "originalComponentReferences": [
+      {
+        "character": "亻",
+        "kind": "physical-exact",
+        "occurrenceIds": [
+          "glyph-04f11:o1"
+        ]
+      },
+      {
+        "character": "木",
+        "kind": "physical-exact",
+        "occurrenceIds": [
+          "glyph-04f11:o2"
+        ]
+      }
+    ],
+    "originalRoute": "owner-example",
+    "ownerAlternative": null,
+    "physicalComponentDossier": [
+      {
+        "character": "亻",
+        "evidenceLocator": "04f11.svg#kvg:04f11-g1",
+        "meaningReferenceCharacter": "人",
+        "meaningViReference": [
+          "Người",
+          "con người"
+        ],
+        "occurrenceId": "glyph-04f11:o1",
+        "originalLabels": [
+          "人"
+        ],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:04f11-g1"
+        ],
+        "variant": true
+      },
+      {
+        "character": "木",
+        "evidenceLocator": "04f11.svg#kvg:04f11-g2",
+        "meaningReferenceCharacter": "木",
+        "meaningViReference": [
+          "Cây",
+          "gỗ"
+        ],
+        "occurrenceId": "glyph-04f11:o2",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:04f11-g2"
+        ],
+        "variant": false
+      }
+    ],
+    "productionAction": "NONE",
+    "reasonVi": "Người (亻), cây (木), nghỉ ngơi (休) liên kết tự nhiên; hai occurrence đúng glyph.",
+    "reviewStatus": "assistant-reviewed; owner and independent linguistic approval pending",
+    "sourceBackedOptionalHints": [],
+    "targetPresent": true
+  },
+  {
+    "character": "読",
+    "classification": "component-association",
+    "disposition": "retain-structure-candidate",
+    "existingPrimaryAlternative": {
+      "id": "kanji-8AAD:mnemonic:component-story",
+      "kind": "component-story",
+      "labelVi": "Theo nét & thành phần",
+      "textVi": "Lời nói 言 bên trái, chữ bán 売 bên phải: đọc to lời rao bán cho mọi người nghe."
+    },
+    "frozenProposedBestTextVi": "Đọc (読) lời (言) rao bán (売) hàng.",
+    "jlpt": "N5",
+    "knownComponentCount": 4,
+    "nodeId": "kanji-8AAD",
+    "originalComponentReferences": [
+      {
+        "character": "売",
+        "kind": "physical-exact",
+        "occurrenceIds": [
+          "glyph-08aad:o3"
+        ]
+      },
+      {
+        "character": "言",
+        "kind": "physical-exact",
+        "occurrenceIds": [
+          "glyph-08aad:o1"
+        ]
+      }
+    ],
+    "originalRoute": "owner-example",
+    "ownerAlternative": null,
+    "physicalComponentDossier": [
+      {
+        "character": "言",
+        "evidenceLocator": "08aad.svg#kvg:08aad-g1",
+        "meaningReferenceCharacter": "言",
+        "meaningViReference": [
+          "Nói",
+          "Lời nói"
+        ],
+        "occurrenceId": "glyph-08aad:o1",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:08aad-g1"
+        ],
+        "variant": false
+      },
+      {
+        "character": "口",
+        "evidenceLocator": "08aad.svg#kvg:08aad-g2",
+        "meaningReferenceCharacter": "口",
+        "meaningViReference": [
+          "Miệng"
+        ],
+        "occurrenceId": "glyph-08aad:o2",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:08aad-g2"
+        ],
+        "variant": false
+      },
+      {
+        "character": "売",
+        "evidenceLocator": "08aad.svg#kvg:08aad-g3",
+        "meaningReferenceCharacter": "売",
+        "meaningViReference": [
+          "Bán"
+        ],
+        "occurrenceId": "glyph-08aad:o3",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:08aad-g3"
+        ],
+        "variant": false
+      },
+      {
+        "character": "士",
+        "evidenceLocator": "08aad.svg#kvg:08aad-g4",
+        "meaningReferenceCharacter": "士",
+        "meaningViReference": [
+          "Người có học",
+          "võ sĩ"
+        ],
+        "occurrenceId": "glyph-08aad:o4",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:08aad-g4"
+        ],
+        "variant": false
+      },
+      {
+        "character": "冖",
+        "evidenceLocator": "08aad.svg#kvg:08aad-g6",
+        "meaningReferenceCharacter": null,
+        "meaningViReference": [],
+        "occurrenceId": "glyph-08aad:o6",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:08aad-g6"
+        ],
+        "variant": false
+      },
+      {
+        "character": "儿",
+        "evidenceLocator": "08aad.svg#kvg:08aad-g7",
+        "meaningReferenceCharacter": null,
+        "meaningViReference": [],
+        "occurrenceId": "glyph-08aad:o7",
+        "originalLabels": [
+          "八"
+        ],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:08aad-g7"
+        ],
+        "variant": false
+      },
+      {
+        "character": "丿",
+        "evidenceLocator": "08aad.svg#kvg:08aad-g8",
+        "meaningReferenceCharacter": null,
+        "meaningViReference": [],
+        "occurrenceId": "glyph-08aad:o8",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:08aad-g8"
+        ],
+        "variant": false
+      }
+    ],
+    "productionAction": "NONE",
+    "reasonVi": "Đọc, lời và bán có neo 読/言/売. Liên tưởng học tập, không suy 売 là vai trò semantic hay etymology.",
+    "reviewStatus": "assistant-reviewed; owner and independent linguistic approval pending",
+    "sourceBackedOptionalHints": [],
+    "targetPresent": true
+  },
+  {
+    "character": "聞",
+    "classification": "component-association",
+    "disposition": "retain-structure-candidate",
+    "existingPrimaryAlternative": {
+      "id": "kanji-805E:mnemonic:component-story",
+      "kind": "component-story",
+      "labelVi": "Theo nét & thành phần",
+      "textVi": "Cái tai 耳 áp sát vào khe cánh cổng 門 để lắng nghe xem bên trong nói gì."
+    },
+    "frozenProposedBestTextVi": "Áp tai (耳) vào cửa (門) để nghe (聞).",
+    "jlpt": "N5",
+    "knownComponentCount": 2,
+    "nodeId": "kanji-805E",
+    "originalComponentReferences": [
+      {
+        "character": "耳",
+        "kind": "physical-exact",
+        "occurrenceIds": [
+          "glyph-0805e:o4"
+        ]
+      },
+      {
+        "character": "門",
+        "kind": "physical-exact",
+        "occurrenceIds": [
+          "glyph-0805e:o1"
+        ]
+      }
+    ],
+    "originalRoute": "owner-example",
+    "ownerAlternative": null,
+    "physicalComponentDossier": [
+      {
+        "character": "門",
+        "evidenceLocator": "0805e.svg#kvg:0805e-g1",
+        "meaningReferenceCharacter": "門",
+        "meaningViReference": [
+          "Cổng"
+        ],
+        "occurrenceId": "glyph-0805e:o1",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:0805e-g1"
+        ],
+        "variant": false
+      },
+      {
+        "character": "耳",
+        "evidenceLocator": "0805e.svg#kvg:0805e-g4",
+        "meaningReferenceCharacter": "耳",
+        "meaningViReference": [
+          "Tai"
+        ],
+        "occurrenceId": "glyph-0805e:o4",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:0805e-g4"
+        ],
+        "variant": false
+      }
+    ],
+    "productionAction": "NONE",
+    "reasonVi": "Tai (耳), cửa (門), nghe (聞) vừa gợi hình vừa gợi nghĩa.",
+    "reviewStatus": "assistant-reviewed; owner and independent linguistic approval pending",
+    "sourceBackedOptionalHints": [
+      {
+        "component": "門",
+        "componentEvidence": {
+          "kind": "physical-exact",
+          "occurrenceIds": [
+            "glyph-0805e:o1"
+          ]
+        },
+        "componentReadings": [
+          "モン"
+        ],
+        "historicalEtymology": false,
+        "kind": "phonetic-learning-hint",
+        "locator": "data/source_files/kanjidict.txt#line=2469",
+        "method": "fixed-template-over-source-claim-physical-concordance-and-pinned-On-intersection",
+        "semanticRoleInferred": false,
+        "sourceId": "kanjium",
+        "targetReadings": [
+          "モン"
+        ],
+        "textVi": "Gợi âm: 門 và 聞 cùng có On モン."
+      }
+    ],
+    "targetPresent": true
+  },
+  {
+    "character": "水",
+    "classification": "shape-image",
+    "disposition": "retain-image-exception",
+    "existingPrimaryAlternative": {
+      "id": "kanji-6C34:mnemonic:component-story",
+      "kind": "component-story",
+      "labelVi": "Theo nét & thành phần",
+      "textVi": "Trục nước chảy thẳng ở giữa, hai bên là những giọt nước bắn tung tóe."
+    },
+    "frozenProposedBestTextVi": "Trục nước (水) chảy thẳng ở giữa, hai bên là những giọt nước bắn tung tóe.",
+    "jlpt": "N5",
+    "knownComponentCount": 0,
+    "nodeId": "kanji-6C34",
+    "originalComponentReferences": [],
+    "originalRoute": "existing-format",
+    "ownerAlternative": null,
+    "physicalComponentDossier": [],
+    "productionAction": "NONE",
+    "reasonVi": "Trục nước và giọt hai bên gợi nét thực của 水; chấp nhận hình ảnh chữ đơn.",
+    "reviewStatus": "assistant-reviewed; owner and independent linguistic approval pending",
+    "sourceBackedOptionalHints": [],
+    "targetPresent": true
+  },
+  {
+    "character": "山",
+    "classification": "shape-image",
+    "disposition": "retain-image-exception",
+    "existingPrimaryAlternative": {
+      "id": "kanji-5C71:mnemonic:component-story",
+      "kind": "component-story",
+      "labelVi": "Theo nét & thành phần",
+      "textVi": "Ba nét sổ nhô lên với đỉnh giữa cao nhất, tạo thành dãy núi ba ngọn."
+    },
+    "frozenProposedBestTextVi": "Ba nét sổ nhô lên với đỉnh giữa cao nhất, tạo thành dãy núi (山) ba ngọn.",
+    "jlpt": "N5",
+    "knownComponentCount": 0,
+    "nodeId": "kanji-5C71",
+    "originalComponentReferences": [],
+    "originalRoute": "existing-format",
+    "ownerAlternative": null,
+    "physicalComponentDossier": [],
+    "productionAction": "NONE",
+    "reasonVi": "Ba đỉnh núi liên hệ trực tiếp dáng chữ; không cần câu ghép thành phần.",
+    "reviewStatus": "assistant-reviewed; owner and independent linguistic approval pending",
+    "sourceBackedOptionalHints": [],
+    "targetPresent": true
+  },
+  {
+    "character": "月",
+    "classification": "shape-image",
+    "disposition": "retain-image-exception",
+    "existingPrimaryAlternative": {
+      "id": "kanji-6708:mnemonic:component-story",
+      "kind": "component-story",
+      "labelVi": "Theo nét & thành phần",
+      "textVi": "Khung cong dài với hai vạch ngang bên trong như vầng trăng khuyết có gợn mây."
+    },
+    "frozenProposedBestTextVi": "Nhìn giống lưỡi liềm mặt trăng (月) treo trên bầu trời đêm, tròn rồi khuyết trọn một tháng.",
+    "jlpt": "N5",
+    "knownComponentCount": 0,
+    "nodeId": "kanji-6708",
+    "originalComponentReferences": [],
+    "originalRoute": "existing-format",
+    "ownerAlternative": null,
+    "physicalComponentDossier": [],
+    "productionAction": "NONE",
+    "reasonVi": "Hình lưỡi liềm gợi 月. Nghĩa tháng là bổ sung; không khái quát mọi occurrence 月 thành mặt trăng.",
+    "reviewStatus": "assistant-reviewed; owner and independent linguistic approval pending",
+    "sourceBackedOptionalHints": [],
+    "targetPresent": true
+  },
+  {
+    "character": "旅",
+    "classification": "meaning-hint",
+    "disposition": "rework-with-evidence",
+    "existingPrimaryAlternative": {
+      "id": "kanji-65C5:mnemonic:component-story",
+      "kind": "component-story",
+      "labelVi": "Theo nét và thành phần",
+      "textVi": "方 và các nét người ở phần phải: tưởng tượng mỗi người mang theo hành lý đi về một hướng."
+    },
+    "frozenProposedBestTextVi": "Bạn gấp bản đồ bỏ vào túi, kéo vali bắt đầu chuyến đi xa (旅).",
+    "jlpt": "N4",
+    "knownComponentCount": 2,
+    "nodeId": "kanji-65C5",
+    "originalComponentReferences": [],
+    "originalRoute": "existing-format",
+    "ownerAlternative": null,
+    "physicalComponentDossier": [
+      {
+        "character": "方",
+        "evidenceLocator": "065c5.svg#kvg:065c5-g1",
+        "meaningReferenceCharacter": "方",
+        "meaningViReference": [
+          "Phương hướng",
+          "Người",
+          "Cách, phương án"
+        ],
+        "occurrenceId": "glyph-065c5:o1",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:065c5-g1"
+        ],
+        "variant": false
+      },
+      {
+        "character": "亠",
+        "evidenceLocator": "065c5.svg#kvg:065c5-g2",
+        "meaningReferenceCharacter": null,
+        "meaningViReference": [],
+        "occurrenceId": "glyph-065c5:o2",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:065c5-g2"
+        ],
+        "variant": false
+      },
+      {
+        "character": "𠂉",
+        "evidenceLocator": "065c5.svg#kvg:065c5-g5",
+        "meaningReferenceCharacter": null,
+        "meaningViReference": [],
+        "occurrenceId": "glyph-065c5:o5",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:065c5-g5"
+        ],
+        "variant": false
+      },
+      {
+        "character": "亻",
+        "evidenceLocator": "065c5.svg#kvg:065c5-g6",
+        "meaningReferenceCharacter": "人",
+        "meaningViReference": [
+          "Người",
+          "con người"
+        ],
+        "occurrenceId": "glyph-065c5:o6",
+        "originalLabels": [
+          "人"
+        ],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:065c5-g6"
+        ],
+        "variant": true
+      }
+    ],
+    "productionAction": "NONE",
+    "reasonVi": "Vali/bản đồ chỉ gợi chuyến đi, không giúp nhận ra 旅. Chưa chấp nhận ngoại lệ hình ảnh; cần nghiên cứu phần 方 và nhóm nét còn lại mà không bịa whole 人.",
+    "reviewStatus": "assistant-reviewed; owner and independent linguistic approval pending",
+    "sourceBackedOptionalHints": [],
+    "targetPresent": true
+  },
+  {
+    "character": "明",
+    "classification": "component-association",
+    "disposition": "retain-structure-candidate",
+    "existingPrimaryAlternative": {
+      "id": "kanji-660E:mnemonic:component-story",
+      "kind": "component-story",
+      "labelVi": "Theo nét và thành phần",
+      "textVi": "日 và 月 đứng cạnh nhau: cả mặt trời lẫn mặt trăng cùng giúp soi sáng."
+    },
+    "frozenProposedBestTextVi": "Mặt trời (日) và mặt trăng (月) cùng tỏa sáng (明).",
+    "jlpt": "N4",
+    "knownComponentCount": 2,
+    "nodeId": "kanji-660E",
+    "originalComponentReferences": [
+      {
+        "character": "日",
+        "kind": "physical-exact",
+        "occurrenceIds": [
+          "glyph-0660e:o1"
+        ]
+      },
+      {
+        "character": "月",
+        "kind": "physical-exact",
+        "occurrenceIds": [
+          "glyph-0660e:o2"
+        ]
+      }
+    ],
+    "originalRoute": "selective-editorial",
+    "ownerAlternative": null,
+    "physicalComponentDossier": [
+      {
+        "character": "日",
+        "evidenceLocator": "0660e.svg#kvg:0660e-g1",
+        "meaningReferenceCharacter": "日",
+        "meaningViReference": [
+          "Ngày",
+          "Mặt trời",
+          "Nhật Bản",
+          "Đơn vị đếm ngày"
+        ],
+        "occurrenceId": "glyph-0660e:o1",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:0660e-g1"
+        ],
+        "variant": false
+      },
+      {
+        "character": "月",
+        "evidenceLocator": "0660e.svg#kvg:0660e-g2",
+        "meaningReferenceCharacter": "月",
+        "meaningViReference": [
+          "Tháng",
+          "mặt trăng"
+        ],
+        "occurrenceId": "glyph-0660e:o2",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:0660e-g2"
+        ],
+        "variant": false
+      }
+    ],
+    "productionAction": "NONE",
+    "reasonVi": "日/月 và sáng (明) là neo tự nhiên; association của hình hiện đại, không lịch sử.",
+    "reviewStatus": "assistant-reviewed; owner and independent linguistic approval pending",
+    "sourceBackedOptionalHints": [],
+    "targetPresent": true
+  },
+  {
+    "character": "言",
+    "classification": "component-association",
+    "disposition": "retain-structure-candidate",
+    "existingPrimaryAlternative": {
+      "id": "kanji-8A00:mnemonic:component-story",
+      "kind": "component-story",
+      "labelVi": "Theo nét và thành phần",
+      "textVi": "Các nét ngang xếp trên 口: từng lời nói đi ra từ miệng."
+    },
+    "frozenProposedBestTextVi": "Từ miệng (口) phát ra lời nói (言).",
+    "jlpt": "N4",
+    "knownComponentCount": 1,
+    "nodeId": "kanji-8A00",
+    "originalComponentReferences": [
+      {
+        "character": "口",
+        "kind": "physical-exact",
+        "occurrenceIds": [
+          "glyph-08a00:o1"
+        ]
+      }
+    ],
+    "originalRoute": "selective-editorial",
+    "ownerAlternative": null,
+    "physicalComponentDossier": [
+      {
+        "character": "口",
+        "evidenceLocator": "08a00.svg#kvg:08a00-g1",
+        "meaningReferenceCharacter": "口",
+        "meaningViReference": [
+          "Miệng"
+        ],
+        "occurrenceId": "glyph-08a00:o1",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:08a00-g1"
+        ],
+        "variant": false
+      }
+    ],
+    "productionAction": "NONE",
+    "reasonVi": "Miệng (口) phát lời (言) dùng một phần có occurrence đủ, không cần giải thích toàn nét ngang.",
+    "reviewStatus": "assistant-reviewed; owner and independent linguistic approval pending",
+    "sourceBackedOptionalHints": [],
+    "targetPresent": true
+  },
+  {
+    "character": "体",
+    "classification": "component-association",
+    "disposition": "retain-structure-candidate",
+    "existingPrimaryAlternative": {
+      "id": "kanji-4F53:mnemonic:component-story",
+      "kind": "component-story",
+      "labelVi": "Theo nét và thành phần",
+      "textVi": "亻 đứng cạnh 本: người tựa vào gốc cây để giữ cơ thể vững."
+    },
+    "frozenProposedBestTextVi": "Cái gốc (本) của một con người (亻) chính là 'thân thể' = 体.",
+    "jlpt": "N4",
+    "knownComponentCount": 3,
+    "nodeId": "kanji-4F53",
+    "originalComponentReferences": [
+      {
+        "character": "亻",
+        "kind": "physical-exact",
+        "occurrenceIds": [
+          "glyph-04f53:o1"
+        ]
+      },
+      {
+        "character": "本",
+        "kind": "physical-exact",
+        "occurrenceIds": [
+          "glyph-04f53:o2"
+        ]
+      }
+    ],
+    "originalRoute": "external-kai",
+    "ownerAlternative": null,
+    "physicalComponentDossier": [
+      {
+        "character": "亻",
+        "evidenceLocator": "04f53.svg#kvg:04f53-g1",
+        "meaningReferenceCharacter": "人",
+        "meaningViReference": [
+          "Người",
+          "con người"
+        ],
+        "occurrenceId": "glyph-04f53:o1",
+        "originalLabels": [
+          "人"
+        ],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:04f53-g1"
+        ],
+        "variant": true
+      },
+      {
+        "character": "本",
+        "evidenceLocator": "04f53.svg#kvg:04f53-g2",
+        "meaningReferenceCharacter": "本",
+        "meaningViReference": [
+          "Sách",
+          "Gốc",
+          "Chính",
+          "Thật",
+          "Đơn vị đếm vật dài",
+          "Hiện tại (trong từ ghép)"
+        ],
+        "occurrenceId": "glyph-04f53:o2",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:04f53-g2"
+        ],
+        "variant": false
+      },
+      {
+        "character": "木",
+        "evidenceLocator": "04f53.svg#kvg:04f53-g3",
+        "meaningReferenceCharacter": "木",
+        "meaningViReference": [
+          "Cây",
+          "gỗ"
+        ],
+        "occurrenceId": "glyph-04f53:o3",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:04f53-g3"
+        ],
+        "variant": false
+      }
+    ],
+    "productionAction": "NONE",
+    "reasonVi": "Người (亻), gốc (本), thân thể (体) tạo liên tưởng cấu tạo; giữ attribution Kai và không chuyển nghĩa Trung tự động.",
+    "reviewStatus": "assistant-reviewed; owner and independent linguistic approval pending",
+    "sourceBackedOptionalHints": [],
+    "targetPresent": true
+  },
+  {
+    "character": "持",
+    "classification": "meaning-hint",
+    "disposition": "rework-with-evidence",
+    "existingPrimaryAlternative": {
+      "id": "kanji-6301:mnemonic:component-story",
+      "kind": "component-story",
+      "labelVi": "Theo nét và thành phần",
+      "textVi": "扌 cạnh 寺: bàn tay cầm chắc món đồ trước một ngôi chùa."
+    },
+    "frozenProposedBestTextVi": "Giữ (持) chiếc cốc thật vững để nước không đổ ra.",
+    "jlpt": "N4",
+    "knownComponentCount": 4,
+    "nodeId": "kanji-6301",
+    "originalComponentReferences": [],
+    "originalRoute": "existing-format",
+    "ownerAlternative": null,
+    "physicalComponentDossier": [
+      {
+        "character": "扌",
+        "evidenceLocator": "06301.svg#kvg:06301-g1",
+        "meaningReferenceCharacter": "手",
+        "meaningViReference": [
+          "Tay"
+        ],
+        "occurrenceId": "glyph-06301:o1",
+        "originalLabels": [
+          "手"
+        ],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:06301-g1"
+        ],
+        "variant": true
+      },
+      {
+        "character": "寺",
+        "evidenceLocator": "06301.svg#kvg:06301-g2",
+        "meaningReferenceCharacter": "寺",
+        "meaningViReference": [
+          "Chùa"
+        ],
+        "occurrenceId": "glyph-06301:o2",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:06301-g2"
+        ],
+        "variant": false
+      },
+      {
+        "character": "土",
+        "evidenceLocator": "06301.svg#kvg:06301-g3",
+        "meaningReferenceCharacter": "土",
+        "meaningViReference": [
+          "Đất",
+          "Mặt đất",
+          "Thổ Nhĩ Kỳ (cách viết tắt)"
+        ],
+        "occurrenceId": "glyph-06301:o3",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:06301-g3"
+        ],
+        "variant": false
+      },
+      {
+        "character": "寸",
+        "evidenceLocator": "06301.svg#kvg:06301-g4",
+        "meaningReferenceCharacter": "寸",
+        "meaningViReference": [
+          "Tấc Nhật",
+          "một chút"
+        ],
+        "occurrenceId": "glyph-06301:o4",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:06301-g4"
+        ],
+        "variant": false
+      }
+    ],
+    "productionAction": "NONE",
+    "reasonVi": "Giữ cốc chỉ gợi nghĩa 持. Xét lại primary cũ 扌/寺 hoặc hint có nguồn, không gán chùa là semantic role.",
+    "reviewStatus": "assistant-reviewed; owner and independent linguistic approval pending",
+    "sourceBackedOptionalHints": [
+      {
+        "component": "寺",
+        "componentEvidence": {
+          "kind": "physical-exact",
+          "occurrenceIds": [
+            "glyph-06301:o2"
+          ]
+        },
+        "componentReadings": [
+          "ジ"
+        ],
+        "historicalEtymology": false,
+        "kind": "phonetic-learning-hint",
+        "locator": [
+          "data/phonetic-series.tsv#line=2231"
+        ],
+        "method": "fixed-template-over-source-claim-physical-concordance-and-pinned-On-intersection",
+        "semanticRoleInferred": false,
+        "sourceId": "kanji-db-data",
+        "targetReadings": [
+          "ジ"
+        ],
+        "textVi": "Gợi âm: 寺 và 持 cùng có On ジ."
+      },
+      {
+        "component": "寺",
+        "componentEvidence": {
+          "kind": "physical-exact",
+          "occurrenceIds": [
+            "glyph-06301:o2"
+          ]
+        },
+        "componentReadings": [
+          "ジ"
+        ],
+        "historicalEtymology": false,
+        "kind": "phonetic-learning-hint",
+        "locator": "data/source_files/kanjidict.txt#line=1127",
+        "method": "fixed-template-over-source-claim-physical-concordance-and-pinned-On-intersection",
+        "semanticRoleInferred": false,
+        "sourceId": "kanjium",
+        "targetReadings": [
+          "ジ"
+        ],
+        "textVi": "Gợi âm: 寺 và 持 cùng có On ジ."
+      }
+    ],
+    "targetPresent": true
+  },
+  {
+    "character": "安",
+    "classification": "meaning-hint",
+    "disposition": "rework-with-evidence",
+    "existingPrimaryAlternative": {
+      "id": "kanji-5B89:mnemonic:component-story",
+      "kind": "component-story",
+      "labelVi": "Theo nét và thành phần",
+      "textVi": "女 ở dưới 宀: tưởng tượng người thân nghỉ ngơi yên ổn dưới mái nhà."
+    },
+    "frozenProposedBestTextVi": "Một căn phòng êm, đèn dịu, ai cũng thấy an tâm (安).",
+    "jlpt": "N4",
+    "knownComponentCount": 1,
+    "nodeId": "kanji-5B89",
+    "originalComponentReferences": [],
+    "originalRoute": "existing-format",
+    "ownerAlternative": null,
+    "physicalComponentDossier": [
+      {
+        "character": "宀",
+        "evidenceLocator": "05b89.svg#kvg:05b89-g1",
+        "meaningReferenceCharacter": null,
+        "meaningViReference": [],
+        "occurrenceId": "glyph-05b89:o1",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:05b89-g1"
+        ],
+        "variant": false
+      },
+      {
+        "character": "冖",
+        "evidenceLocator": "05b89.svg#kvg:05b89-g2",
+        "meaningReferenceCharacter": null,
+        "meaningViReference": [],
+        "occurrenceId": "glyph-05b89:o2",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:05b89-g2"
+        ],
+        "variant": false
+      },
+      {
+        "character": "女",
+        "evidenceLocator": "05b89.svg#kvg:05b89-g3",
+        "meaningReferenceCharacter": "女",
+        "meaningViReference": [
+          "Phụ nữ",
+          "nữ giới"
+        ],
+        "occurrenceId": "glyph-05b89:o3",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:05b89-g3"
+        ],
+        "variant": false
+      }
+    ],
+    "productionAction": "NONE",
+    "reasonVi": "Phòng êm chỉ gợi an tâm. Cần xét cấu tạo 宀/女 trong nguồn và tránh kể chuyện giới tính như sự thật lịch sử.",
+    "reviewStatus": "assistant-reviewed; owner and independent linguistic approval pending",
+    "sourceBackedOptionalHints": [],
+    "targetPresent": true
+  },
+  {
+    "character": "海",
+    "classification": "meaning-hint",
+    "disposition": "rework-with-evidence",
+    "existingPrimaryAlternative": {
+      "id": "kanji-6D77:mnemonic:component-story",
+      "kind": "component-story",
+      "labelVi": "Theo nét và thành phần",
+      "textVi": "氵 bên trái gợi nước, 毎 bên phải như nhịp sóng lặp lại mỗi ngày trên biển."
+    },
+    "frozenProposedBestTextVi": "Đứng trước đường chân trời, bạn không thấy bờ bên kia: nước trải rộng thành biển (海).",
+    "jlpt": "N4",
+    "knownComponentCount": 2,
+    "nodeId": "kanji-6D77",
+    "originalComponentReferences": [],
+    "originalRoute": "existing-format",
+    "ownerAlternative": null,
+    "physicalComponentDossier": [
+      {
+        "character": "氵",
+        "evidenceLocator": "06d77.svg#kvg:06d77-g1",
+        "meaningReferenceCharacter": "水",
+        "meaningViReference": [
+          "Nước"
+        ],
+        "occurrenceId": "glyph-06d77:o1",
+        "originalLabels": [
+          "水"
+        ],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:06d77-g1"
+        ],
+        "variant": true
+      },
+      {
+        "character": "毎",
+        "evidenceLocator": "06d77.svg#kvg:06d77-g2",
+        "meaningReferenceCharacter": "毎",
+        "meaningViReference": [
+          "Mỗi",
+          "mọi"
+        ],
+        "occurrenceId": "glyph-06d77:o2",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:06d77-g2"
+        ],
+        "variant": false
+      },
+      {
+        "character": "丿",
+        "evidenceLocator": "06d77.svg#kvg:06d77-g4",
+        "meaningReferenceCharacter": null,
+        "meaningViReference": [],
+        "occurrenceId": "glyph-06d77:o4",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:06d77-g4"
+        ],
+        "variant": false
+      }
+    ],
+    "productionAction": "NONE",
+    "reasonVi": "Đường chân trời không gợi hình 海. Ưu tiên 氵 và quan hệ có nguồn của 毎, không tự ghép nghĩa mỗi ngày thành nghĩa biển.",
+    "reviewStatus": "assistant-reviewed; owner and independent linguistic approval pending",
+    "sourceBackedOptionalHints": [],
+    "targetPresent": true
+  },
+  {
+    "character": "病",
+    "classification": "meaning-hint",
+    "disposition": "rework-with-evidence",
+    "existingPrimaryAlternative": {
+      "id": "kanji-75C5:mnemonic:component-story",
+      "kind": "component-story",
+      "labelVi": "Theo nét và thành phần",
+      "textVi": "疒 bao phần 丙 như mái che quanh một người đang cần nghỉ ngơi vì ốm."
+    },
+    "frozenProposedBestTextVi": "Nhiệt kế báo sốt: nằm nghỉ vì bệnh (病).",
+    "jlpt": "N4",
+    "knownComponentCount": 4,
+    "nodeId": "kanji-75C5",
+    "originalComponentReferences": [],
+    "originalRoute": "selective-editorial",
+    "ownerAlternative": null,
+    "physicalComponentDossier": [
+      {
+        "character": "疒",
+        "evidenceLocator": "075c5.svg#kvg:075c5-g1",
+        "meaningReferenceCharacter": null,
+        "meaningViReference": [],
+        "occurrenceId": "glyph-075c5:o1",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:075c5-g1"
+        ],
+        "variant": false
+      },
+      {
+        "character": "丙",
+        "evidenceLocator": "075c5.svg#kvg:075c5-g2",
+        "meaningReferenceCharacter": "丙",
+        "meaningViReference": [
+          "Thứ ba",
+          "hạng ba"
+        ],
+        "occurrenceId": "glyph-075c5:o2",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:075c5-g2"
+        ],
+        "variant": false
+      },
+      {
+        "character": "一",
+        "evidenceLocator": "075c5.svg#kvg:075c5-g3",
+        "meaningReferenceCharacter": "一",
+        "meaningViReference": [
+          "Một",
+          "Tên bộ Nhất (bộ số 1)"
+        ],
+        "occurrenceId": "glyph-075c5:o3",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:075c5-g3"
+        ],
+        "variant": false
+      },
+      {
+        "character": "内",
+        "evidenceLocator": "075c5.svg#kvg:075c5-g4",
+        "meaningReferenceCharacter": "内",
+        "meaningViReference": [
+          "Bên trong"
+        ],
+        "occurrenceId": "glyph-075c5:o4",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:075c5-g4"
+        ],
+        "variant": false
+      },
+      {
+        "character": "冂",
+        "evidenceLocator": "075c5.svg#kvg:075c5-g5",
+        "meaningReferenceCharacter": null,
+        "meaningViReference": [],
+        "occurrenceId": "glyph-075c5:o5",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:075c5-g5"
+        ],
+        "variant": false
+      },
+      {
+        "character": "人",
+        "evidenceLocator": "075c5.svg#kvg:075c5-g6",
+        "meaningReferenceCharacter": "人",
+        "meaningViReference": [
+          "Người",
+          "con người"
+        ],
+        "occurrenceId": "glyph-075c5:o6",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:075c5-g6"
+        ],
+        "variant": false
+      }
+    ],
+    "productionAction": "NONE",
+    "reasonVi": "Nhiệt kế chỉ gợi bệnh. Xét 疒/丙 và hint âm đủ căn cứ; không gọi 丙 là lửa.",
+    "reviewStatus": "assistant-reviewed; owner and independent linguistic approval pending",
+    "sourceBackedOptionalHints": [
+      {
+        "component": "丙",
+        "componentEvidence": {
+          "kind": "physical-exact",
+          "occurrenceIds": [
+            "glyph-075c5:o2"
+          ]
+        },
+        "componentReadings": [
+          "ヘイ"
+        ],
+        "historicalEtymology": false,
+        "kind": "phonetic-learning-hint",
+        "locator": [
+          "data/phonetic-series.tsv#line=104"
+        ],
+        "method": "fixed-template-over-source-claim-physical-concordance-and-pinned-On-intersection",
+        "semanticRoleInferred": false,
+        "sourceId": "kanji-db-data",
+        "targetReadings": [
+          "ヘイ"
+        ],
+        "textVi": "Gợi âm: 丙 và 病 cùng có On ヘイ."
+      },
+      {
+        "component": "丙",
+        "componentEvidence": {
+          "kind": "physical-exact",
+          "occurrenceIds": [
+            "glyph-075c5:o2"
+          ]
+        },
+        "componentReadings": [
+          "ヘイ"
+        ],
+        "historicalEtymology": false,
+        "kind": "phonetic-learning-hint",
+        "locator": "data/source_files/kanjidict.txt#line=2384",
+        "method": "fixed-template-over-source-claim-physical-concordance-and-pinned-On-intersection",
+        "semanticRoleInferred": false,
+        "sourceId": "kanjium",
+        "targetReadings": [
+          "ヘイ"
+        ],
+        "textVi": "Gợi âm: 丙 và 病 cùng có On ヘイ."
+      }
+    ],
+    "targetPresent": true
+  },
+  {
+    "character": "待",
+    "classification": "meaning-hint",
+    "disposition": "rework-with-evidence",
+    "existingPrimaryAlternative": {
+      "id": "kanji-5F85:mnemonic:component-story",
+      "kind": "component-story",
+      "labelVi": "Theo nét và thành phần",
+      "textVi": "彳 đứng bên 寺: tưởng tượng dừng bước ngoài sân chùa để chờ một người bạn."
+    },
+    "frozenProposedBestTextVi": "Bạn nhìn đồng hồ ở điểm hẹn, mỗi phút trôi qua vẫn kiên nhẫn đứng chờ (待).",
+    "jlpt": "N4",
+    "knownComponentCount": 4,
+    "nodeId": "kanji-5F85",
+    "originalComponentReferences": [],
+    "originalRoute": "existing-format",
+    "ownerAlternative": null,
+    "physicalComponentDossier": [
+      {
+        "character": "彳",
+        "evidenceLocator": "05f85.svg#kvg:05f85-g1",
+        "meaningReferenceCharacter": null,
+        "meaningViReference": [],
+        "occurrenceId": "glyph-05f85:o1",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:05f85-g1"
+        ],
+        "variant": false
+      },
+      {
+        "character": "亻",
+        "evidenceLocator": "05f85.svg#kvg:05f85-g2",
+        "meaningReferenceCharacter": "人",
+        "meaningViReference": [
+          "Người",
+          "con người"
+        ],
+        "occurrenceId": "glyph-05f85:o2",
+        "originalLabels": [
+          "人"
+        ],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:05f85-g2"
+        ],
+        "variant": true
+      },
+      {
+        "character": "寺",
+        "evidenceLocator": "05f85.svg#kvg:05f85-g3",
+        "meaningReferenceCharacter": "寺",
+        "meaningViReference": [
+          "Chùa"
+        ],
+        "occurrenceId": "glyph-05f85:o3",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:05f85-g3"
+        ],
+        "variant": false
+      },
+      {
+        "character": "土",
+        "evidenceLocator": "05f85.svg#kvg:05f85-g4",
+        "meaningReferenceCharacter": "土",
+        "meaningViReference": [
+          "Đất",
+          "Mặt đất",
+          "Thổ Nhĩ Kỳ (cách viết tắt)"
+        ],
+        "occurrenceId": "glyph-05f85:o4",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:05f85-g4"
+        ],
+        "variant": false
+      },
+      {
+        "character": "寸",
+        "evidenceLocator": "05f85.svg#kvg:05f85-g5",
+        "meaningReferenceCharacter": "寸",
+        "meaningViReference": [
+          "Tấc Nhật",
+          "một chút"
+        ],
+        "occurrenceId": "glyph-05f85:o5",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:05f85-g5"
+        ],
+        "variant": false
+      }
+    ],
+    "productionAction": "NONE",
+    "reasonVi": "Điểm hẹn/đồng hồ chỉ gợi chờ. Dùng hồ sơ 彳/寺 để biên tập có chủ đích, không ép vai trò nghĩa.",
+    "reviewStatus": "assistant-reviewed; owner and independent linguistic approval pending",
+    "sourceBackedOptionalHints": [],
+    "targetPresent": true
+  },
+  {
+    "character": "問",
+    "classification": "component-association",
+    "disposition": "retain-structure-candidate",
+    "existingPrimaryAlternative": {
+      "id": "kanji-554F:mnemonic:component-story",
+      "kind": "component-story",
+      "labelVi": "Theo nét và thành phần",
+      "textVi": "口 ở trong 門: có người đứng trong cổng cất tiếng hỏi."
+    },
+    "frozenProposedBestTextVi": "Miệng (口) cất tiếng hỏi (問) ngay trong cổng (門).",
+    "jlpt": "N4",
+    "knownComponentCount": 2,
+    "nodeId": "kanji-554F",
+    "originalComponentReferences": [
+      {
+        "character": "口",
+        "kind": "physical-exact",
+        "occurrenceIds": [
+          "glyph-0554f:o4"
+        ]
+      },
+      {
+        "character": "門",
+        "kind": "physical-exact",
+        "occurrenceIds": [
+          "glyph-0554f:o1"
+        ]
+      }
+    ],
+    "originalRoute": "selective-editorial",
+    "ownerAlternative": null,
+    "physicalComponentDossier": [
+      {
+        "character": "門",
+        "evidenceLocator": "0554f.svg#kvg:0554f-g1",
+        "meaningReferenceCharacter": "門",
+        "meaningViReference": [
+          "Cổng"
+        ],
+        "occurrenceId": "glyph-0554f:o1",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:0554f-g1"
+        ],
+        "variant": false
+      },
+      {
+        "character": "口",
+        "evidenceLocator": "0554f.svg#kvg:0554f-g4",
+        "meaningReferenceCharacter": "口",
+        "meaningViReference": [
+          "Miệng"
+        ],
+        "occurrenceId": "glyph-0554f:o4",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:0554f-g4"
+        ],
+        "variant": false
+      }
+    ],
+    "productionAction": "NONE",
+    "reasonVi": "口/門 và hỏi (問) tạo cảnh cấu tạo có nghĩa rõ.",
+    "reviewStatus": "assistant-reviewed; owner and independent linguistic approval pending",
+    "sourceBackedOptionalHints": [
+      {
+        "component": "門",
+        "componentEvidence": {
+          "kind": "physical-exact",
+          "occurrenceIds": [
+            "glyph-0554f:o1"
+          ]
+        },
+        "componentReadings": [
+          "モン"
+        ],
+        "historicalEtymology": false,
+        "kind": "phonetic-learning-hint",
+        "locator": "data/source_files/kanjidict.txt#line=2700",
+        "method": "fixed-template-over-source-claim-physical-concordance-and-pinned-On-intersection",
+        "semanticRoleInferred": false,
+        "sourceId": "kanjium",
+        "targetReadings": [
+          "モン"
+        ],
+        "textVi": "Gợi âm: 門 và 問 cùng có On モン."
+      }
+    ],
+    "targetPresent": true
+  },
+  {
+    "character": "指",
+    "classification": "component-association",
+    "disposition": "retain-structure-candidate",
+    "existingPrimaryAlternative": {
+      "id": "kanji-6307:mnemonic:component-story",
+      "kind": "component-story",
+      "labelVi": "Theo nét và thành phần",
+      "textVi": "扌 đứng cạnh 旨: tưởng tượng đầu ngón tay đặt chính xác lên dấu nhỏ cần chỉ ra."
+    },
+    "frozenProposedBestTextVi": "Tay (扌) chỉ đúng ý (旨) bằng ngón tay (指).",
+    "jlpt": "N3",
+    "knownComponentCount": 3,
+    "nodeId": "kanji-6307",
+    "originalComponentReferences": [
+      {
+        "character": "扌",
+        "kind": "physical-exact",
+        "occurrenceIds": [
+          "glyph-06307:o1"
+        ]
+      },
+      {
+        "character": "旨",
+        "kind": "physical-exact",
+        "occurrenceIds": [
+          "glyph-06307:o2"
+        ]
+      }
+    ],
+    "originalRoute": "selective-editorial",
+    "ownerAlternative": null,
+    "physicalComponentDossier": [
+      {
+        "character": "扌",
+        "evidenceLocator": "06307.svg#kvg:06307-g1",
+        "meaningReferenceCharacter": "手",
+        "meaningViReference": [
+          "Tay"
+        ],
+        "occurrenceId": "glyph-06307:o1",
+        "originalLabels": [
+          "手"
+        ],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:06307-g1"
+        ],
+        "variant": true
+      },
+      {
+        "character": "旨",
+        "evidenceLocator": "06307.svg#kvg:06307-g2",
+        "meaningReferenceCharacter": "旨",
+        "meaningViReference": [
+          "Ý chính",
+          "ngon"
+        ],
+        "occurrenceId": "glyph-06307:o2",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:06307-g2"
+        ],
+        "variant": false
+      },
+      {
+        "character": "匕",
+        "evidenceLocator": "06307.svg#kvg:06307-g3",
+        "meaningReferenceCharacter": null,
+        "meaningViReference": [],
+        "occurrenceId": "glyph-06307:o3",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:06307-g3"
+        ],
+        "variant": false
+      },
+      {
+        "character": "日",
+        "evidenceLocator": "06307.svg#kvg:06307-g4",
+        "meaningReferenceCharacter": "日",
+        "meaningViReference": [
+          "Ngày",
+          "Mặt trời",
+          "Nhật Bản",
+          "Đơn vị đếm ngày"
+        ],
+        "occurrenceId": "glyph-06307:o4",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:06307-g4"
+        ],
+        "variant": false
+      }
+    ],
+    "productionAction": "NONE",
+    "reasonVi": "扌/旨 và ngón tay (指) gợi hình. Ý là neo liên tưởng của 旨; phonetic được giữ riêng.",
+    "reviewStatus": "assistant-reviewed; owner and independent linguistic approval pending",
+    "sourceBackedOptionalHints": [
+      {
+        "component": "旨",
+        "componentEvidence": {
+          "kind": "physical-exact",
+          "occurrenceIds": [
+            "glyph-06307:o2"
+          ]
+        },
+        "componentReadings": [
+          "シ"
+        ],
+        "historicalEtymology": false,
+        "kind": "phonetic-learning-hint",
+        "locator": [
+          "data/phonetic-series.tsv#line=3223"
+        ],
+        "method": "fixed-template-over-source-claim-physical-concordance-and-pinned-On-intersection",
+        "semanticRoleInferred": false,
+        "sourceId": "kanji-db-data",
+        "targetReadings": [
+          "シ"
+        ],
+        "textVi": "Gợi âm: 旨 và 指 cùng có On シ."
+      },
+      {
+        "component": "旨",
+        "componentEvidence": {
+          "kind": "physical-exact",
+          "occurrenceIds": [
+            "glyph-06307:o2"
+          ]
+        },
+        "componentReadings": [
+          "シ"
+        ],
+        "historicalEtymology": false,
+        "kind": "phonetic-learning-hint",
+        "locator": "data/source_files/kanjidict.txt#line=1090",
+        "method": "fixed-template-over-source-claim-physical-concordance-and-pinned-On-intersection",
+        "semanticRoleInferred": false,
+        "sourceId": "kanjium",
+        "targetReadings": [
+          "シ"
+        ],
+        "textVi": "Gợi âm: 旨 và 指 cùng có On シ."
+      }
+    ],
+    "targetPresent": true
+  },
+  {
+    "character": "信",
+    "classification": "component-association",
+    "disposition": "retain-structure-candidate",
+    "existingPrimaryAlternative": {
+      "id": "kanji-4FE1:mnemonic:component-story",
+      "kind": "component-story",
+      "labelVi": "Theo nét và thành phần",
+      "textVi": "亻 đứng cạnh 言: tưởng tượng một người giữ đúng lời đã nói, nên được tin tưởng."
+    },
+    "frozenProposedBestTextVi": "Người (亻) giữ đúng lời nói (言) của mình → đáng để 'tin' = 信.",
+    "jlpt": "N3",
+    "knownComponentCount": 3,
+    "nodeId": "kanji-4FE1",
+    "originalComponentReferences": [
+      {
+        "character": "亻",
+        "kind": "physical-exact",
+        "occurrenceIds": [
+          "glyph-04fe1:o1"
+        ]
+      },
+      {
+        "character": "言",
+        "kind": "physical-exact",
+        "occurrenceIds": [
+          "glyph-04fe1:o2"
+        ]
+      }
+    ],
+    "originalRoute": "external-kai",
+    "ownerAlternative": null,
+    "physicalComponentDossier": [
+      {
+        "character": "亻",
+        "evidenceLocator": "04fe1.svg#kvg:04fe1-g1",
+        "meaningReferenceCharacter": "人",
+        "meaningViReference": [
+          "Người",
+          "con người"
+        ],
+        "occurrenceId": "glyph-04fe1:o1",
+        "originalLabels": [
+          "人"
+        ],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:04fe1-g1"
+        ],
+        "variant": true
+      },
+      {
+        "character": "言",
+        "evidenceLocator": "04fe1.svg#kvg:04fe1-g2",
+        "meaningReferenceCharacter": "言",
+        "meaningViReference": [
+          "Nói",
+          "Lời nói"
+        ],
+        "occurrenceId": "glyph-04fe1:o2",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:04fe1-g2"
+        ],
+        "variant": false
+      },
+      {
+        "character": "口",
+        "evidenceLocator": "04fe1.svg#kvg:04fe1-g3",
+        "meaningReferenceCharacter": "口",
+        "meaningViReference": [
+          "Miệng"
+        ],
+        "occurrenceId": "glyph-04fe1:o3",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:04fe1-g3"
+        ],
+        "variant": false
+      }
+    ],
+    "productionAction": "NONE",
+    "reasonVi": "亻/言 và tin (信) gắn rõ. Câu Kai cần attribution, không xác nhận etymology.",
+    "reviewStatus": "assistant-reviewed; owner and independent linguistic approval pending",
+    "sourceBackedOptionalHints": [],
+    "targetPresent": true
+  },
+  {
+    "character": "情",
+    "classification": "meaning-hint",
+    "disposition": "rework-with-evidence",
+    "existingPrimaryAlternative": {
+      "id": "kanji-60C5:mnemonic:component-story",
+      "kind": "component-story",
+      "labelVi": "Theo nét và thành phần",
+      "textVi": "忄 ở trái 青: tưởng tượng dành một khoảng trong lòng cho tình cảm với người khác."
+    },
+    "frozenProposedBestTextVi": "Một mẩu tin về bạn cũ khiến vẻ mặt bạn đổi khác: chuyện bên ngoài chạm vào tình cảm (情).",
+    "jlpt": "N3",
+    "knownComponentCount": 3,
+    "nodeId": "kanji-60C5",
+    "originalComponentReferences": [],
+    "originalRoute": "existing-format",
+    "ownerAlternative": null,
+    "physicalComponentDossier": [
+      {
+        "character": "忄",
+        "evidenceLocator": "060c5.svg#kvg:060c5-g1",
+        "meaningReferenceCharacter": "心",
+        "meaningViReference": [
+          "Tim",
+          "Lòng",
+          "Tâm trí"
+        ],
+        "occurrenceId": "glyph-060c5:o1",
+        "originalLabels": [
+          "心"
+        ],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:060c5-g1"
+        ],
+        "variant": true
+      },
+      {
+        "character": "青",
+        "evidenceLocator": "060c5.svg#kvg:060c5-g2",
+        "meaningReferenceCharacter": "青",
+        "meaningViReference": [
+          "Xanh lam",
+          "Xanh lục"
+        ],
+        "occurrenceId": "glyph-060c5:o2",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:060c5-g2"
+        ],
+        "variant": false
+      },
+      {
+        "character": "龶",
+        "evidenceLocator": "060c5.svg#kvg:060c5-g3",
+        "meaningReferenceCharacter": null,
+        "meaningViReference": [],
+        "occurrenceId": "glyph-060c5:o3",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:060c5-g3"
+        ],
+        "variant": false
+      },
+      {
+        "character": "月",
+        "evidenceLocator": "060c5.svg#kvg:060c5-g4",
+        "meaningReferenceCharacter": "月",
+        "meaningViReference": [
+          "Tháng",
+          "mặt trăng"
+        ],
+        "occurrenceId": "glyph-060c5:o4",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:060c5-g4"
+        ],
+        "variant": false
+      }
+    ],
+    "productionAction": "NONE",
+    "reasonVi": "Tin bạn cũ chỉ gợi cảm xúc. Cần neo 忄/青 và/hoặc họ âm có nguồn, không gán thanh xuân làm nghĩa tất yếu của 青.",
+    "reviewStatus": "assistant-reviewed; owner and independent linguistic approval pending",
+    "sourceBackedOptionalHints": [
+      {
+        "component": "青",
+        "componentEvidence": {
+          "kind": "physical-exact",
+          "occurrenceIds": [
+            "glyph-060c5:o2"
+          ]
+        },
+        "componentReadings": [
+          "セイ",
+          "ショウ"
+        ],
+        "historicalEtymology": false,
+        "kind": "phonetic-learning-hint",
+        "locator": [
+          "data/phonetic-series.tsv#line=5523"
+        ],
+        "method": "fixed-template-over-source-claim-physical-concordance-and-pinned-On-intersection",
+        "semanticRoleInferred": false,
+        "sourceId": "kanji-db-data",
+        "targetReadings": [
+          "セイ"
+        ],
+        "textVi": "Gợi âm: 青 và 情 cùng có On セイ."
+      },
+      {
+        "component": "青",
+        "componentEvidence": {
+          "kind": "physical-exact",
+          "occurrenceIds": [
+            "glyph-060c5:o2"
+          ]
+        },
+        "componentReadings": [
+          "セイ",
+          "ショウ"
+        ],
+        "historicalEtymology": false,
+        "kind": "phonetic-learning-hint",
+        "locator": "data/source_files/kanjidict.txt#line=1396",
+        "method": "fixed-template-over-source-claim-physical-concordance-and-pinned-On-intersection",
+        "semanticRoleInferred": false,
+        "sourceId": "kanjium",
+        "targetReadings": [
+          "セイ"
+        ],
+        "textVi": "Gợi âm: 青 và 情 cùng có On セイ."
+      }
+    ],
+    "targetPresent": true
+  },
+  {
+    "character": "働",
+    "classification": "component-association",
+    "disposition": "retain-structure-candidate",
+    "existingPrimaryAlternative": {
+      "id": "kanji-50CD:mnemonic:component-story",
+      "kind": "component-story",
+      "labelVi": "Theo nét và thành phần",
+      "textVi": "亻 đứng cạnh 動: tưởng tượng người vận động cả tay chân để làm việc."
+    },
+    "frozenProposedBestTextVi": "Người (亻) vận động (動) để làm việc (働).",
+    "jlpt": "N3",
+    "knownComponentCount": 7,
+    "nodeId": "kanji-50CD",
+    "originalComponentReferences": [
+      {
+        "character": "亻",
+        "kind": "physical-exact",
+        "occurrenceIds": [
+          "glyph-050cd:o1"
+        ]
+      },
+      {
+        "character": "動",
+        "kind": "physical-exact",
+        "occurrenceIds": [
+          "glyph-050cd:o2"
+        ]
+      }
+    ],
+    "originalRoute": "selective-editorial",
+    "ownerAlternative": null,
+    "physicalComponentDossier": [
+      {
+        "character": "亻",
+        "evidenceLocator": "050cd.svg#kvg:050cd-g1",
+        "meaningReferenceCharacter": "人",
+        "meaningViReference": [
+          "Người",
+          "con người"
+        ],
+        "occurrenceId": "glyph-050cd:o1",
+        "originalLabels": [
+          "人"
+        ],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:050cd-g1"
+        ],
+        "variant": true
+      },
+      {
+        "character": "動",
+        "evidenceLocator": "050cd.svg#kvg:050cd-g2",
+        "meaningReferenceCharacter": "動",
+        "meaningViReference": [
+          "Di chuyển",
+          "Chuyển động",
+          "Thay đổi"
+        ],
+        "occurrenceId": "glyph-050cd:o2",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:050cd-g2"
+        ],
+        "variant": false
+      },
+      {
+        "character": "重",
+        "evidenceLocator": "050cd.svg#kvg:050cd-g3",
+        "meaningReferenceCharacter": "重",
+        "meaningViReference": [
+          "Nặng",
+          "Quan trọng",
+          "Chồng lên",
+          "Kính trọng"
+        ],
+        "occurrenceId": "glyph-050cd:o3",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:050cd-g3"
+        ],
+        "variant": false
+      },
+      {
+        "character": "千",
+        "evidenceLocator": "050cd.svg#kvg:050cd-g4,kvg:050cd-g8",
+        "meaningReferenceCharacter": "千",
+        "meaningViReference": [
+          "Một nghìn"
+        ],
+        "occurrenceId": "glyph-050cd:o4",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:050cd-g4",
+          "kvg:050cd-g8"
+        ],
+        "variant": false
+      },
+      {
+        "character": "丿",
+        "evidenceLocator": "050cd.svg#kvg:050cd-g5",
+        "meaningReferenceCharacter": null,
+        "meaningViReference": [],
+        "occurrenceId": "glyph-050cd:o5",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:050cd-g5"
+        ],
+        "variant": false
+      },
+      {
+        "character": "十",
+        "evidenceLocator": "050cd.svg#kvg:050cd-g6,kvg:050cd-g9",
+        "meaningReferenceCharacter": "十",
+        "meaningViReference": [
+          "Mười"
+        ],
+        "occurrenceId": "glyph-050cd:o6",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:050cd-g6",
+          "kvg:050cd-g9"
+        ],
+        "variant": false
+      },
+      {
+        "character": "里",
+        "evidenceLocator": "050cd.svg#kvg:050cd-g7",
+        "meaningReferenceCharacter": "里",
+        "meaningViReference": [
+          "Làng",
+          "đơn vị ri"
+        ],
+        "occurrenceId": "glyph-050cd:o7",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:050cd-g7"
+        ],
+        "variant": false
+      },
+      {
+        "character": "力",
+        "evidenceLocator": "050cd.svg#kvg:050cd-g10",
+        "meaningReferenceCharacter": "力",
+        "meaningViReference": [
+          "Sức",
+          "Sức mạnh",
+          "Gắng sức"
+        ],
+        "occurrenceId": "glyph-050cd:o10",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:050cd-g10"
+        ],
+        "variant": false
+      }
+    ],
+    "productionAction": "NONE",
+    "reasonVi": "Người (亻), vận động (動), làm việc (働) tự nhiên. Không suy lịch sử tạo chữ.",
+    "reviewStatus": "assistant-reviewed; owner and independent linguistic approval pending",
+    "sourceBackedOptionalHints": [
+      {
+        "component": "動",
+        "componentEvidence": {
+          "kind": "physical-exact",
+          "occurrenceIds": [
+            "glyph-050cd:o2"
+          ]
+        },
+        "componentReadings": [
+          "ドウ"
+        ],
+        "historicalEtymology": false,
+        "kind": "phonetic-learning-hint",
+        "locator": "data/source_files/kanjidict.txt#line=2083",
+        "method": "fixed-template-over-source-claim-physical-concordance-and-pinned-On-intersection",
+        "semanticRoleInferred": false,
+        "sourceId": "kanjium",
+        "targetReadings": [
+          "ドウ"
+        ],
+        "textVi": "Gợi âm: 動 và 働 cùng có On ドウ."
+      }
+    ],
+    "targetPresent": true
+  },
+  {
+    "character": "好",
+    "classification": "meaning-hint",
+    "disposition": "rework-with-evidence",
+    "existingPrimaryAlternative": {
+      "id": "kanji-597D:mnemonic:component-story",
+      "kind": "component-story",
+      "labelVi": "Theo nét và thành phần",
+      "textVi": "女 đứng cạnh 子: tưởng tượng hai người thân cùng vui vì một điều họ thích."
+    },
+    "frozenProposedBestTextVi": "Bạn chọn món mình thích (好) nhất trong thực đơn rồi mỉm cười chờ đợi.",
+    "jlpt": "N3",
+    "knownComponentCount": 2,
+    "nodeId": "kanji-597D",
+    "originalComponentReferences": [],
+    "originalRoute": "existing-format",
+    "ownerAlternative": null,
+    "physicalComponentDossier": [
+      {
+        "character": "女",
+        "evidenceLocator": "0597d.svg#kvg:0597d-g1",
+        "meaningReferenceCharacter": "女",
+        "meaningViReference": [
+          "Phụ nữ",
+          "nữ giới"
+        ],
+        "occurrenceId": "glyph-0597d:o1",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:0597d-g1"
+        ],
+        "variant": true
+      },
+      {
+        "character": "子",
+        "evidenceLocator": "0597d.svg#kvg:0597d-g2",
+        "meaningReferenceCharacter": "子",
+        "meaningViReference": [
+          "Con",
+          "Trẻ em",
+          "Chi Tý",
+          "Giờ Tý (23 giờ–1 giờ)"
+        ],
+        "occurrenceId": "glyph-0597d:o2",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:0597d-g2"
+        ],
+        "variant": false
+      }
+    ],
+    "productionAction": "NONE",
+    "reasonVi": "Món ăn ưa thích không gợi 女/子. Cần liên tưởng cấu tạo đúng nghĩa học tiếng Nhật, tránh mặc định tốt đẹp từ HSK.",
+    "reviewStatus": "assistant-reviewed; owner and independent linguistic approval pending",
+    "sourceBackedOptionalHints": [],
+    "targetPresent": true
+  },
+  {
+    "character": "末",
+    "classification": "component-association",
+    "disposition": "retain-structure-candidate",
+    "existingPrimaryAlternative": {
+      "id": "kanji-672B:mnemonic:component-story",
+      "kind": "component-story",
+      "labelVi": "Theo nét & thành phần",
+      "textVi": "Chữ cây 木 nhưng nét ngang trên cùng dài hơn nét ngang dưới: chỉ phần ngọn cao và điểm cuối cùng."
+    },
+    "frozenProposedBestTextVi": "Chữ cây (木) nhưng nét ngang trên cùng dài hơn nét ngang dưới: chỉ phần ngọn cao và điểm cuối cùng (末).",
+    "jlpt": "N3",
+    "knownComponentCount": 1,
+    "nodeId": "kanji-672B",
+    "originalComponentReferences": [
+      {
+        "character": "木",
+        "kind": "physical-exact",
+        "occurrenceIds": [
+          "glyph-0672b:o1"
+        ]
+      }
+    ],
+    "originalRoute": "existing-format",
+    "ownerAlternative": null,
+    "physicalComponentDossier": [
+      {
+        "character": "木",
+        "evidenceLocator": "0672b.svg#kvg:0672b-g1",
+        "meaningReferenceCharacter": "木",
+        "meaningViReference": [
+          "Cây",
+          "gỗ"
+        ],
+        "occurrenceId": "glyph-0672b:o1",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:0672b-g1"
+        ],
+        "variant": false
+      },
+      {
+        "character": "丿",
+        "evidenceLocator": "0672b.svg#kvg:0672b-g2",
+        "meaningReferenceCharacter": null,
+        "meaningViReference": [],
+        "occurrenceId": "glyph-0672b:o2",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:0672b-g2"
+        ],
+        "variant": false
+      }
+    ],
+    "productionAction": "NONE",
+    "reasonVi": "木, nét trên dài, ngọn/cuối (末) giúp phân biệt hình; nét không phải component 一 độc lập.",
+    "reviewStatus": "assistant-reviewed; owner and independent linguistic approval pending",
+    "sourceBackedOptionalHints": [],
+    "targetPresent": true
+  },
+  {
+    "character": "未",
+    "classification": "component-association",
+    "disposition": "retain-structure-candidate",
+    "existingPrimaryAlternative": {
+      "id": "kanji-672A:mnemonic:component-story",
+      "kind": "component-story",
+      "labelVi": "Theo nét & thành phần",
+      "textVi": "Chữ cây 木 với nét ngang trên ngắn hơn nét ngang dưới: mầm ngọn vẫn ngắn, chưa lớn hết."
+    },
+    "frozenProposedBestTextVi": "Chữ cây (木) với nét ngang trên ngắn hơn nét ngang dưới: mầm ngọn vẫn ngắn, chưa (未) lớn hết.",
+    "jlpt": "N3",
+    "knownComponentCount": 1,
+    "nodeId": "kanji-672A",
+    "originalComponentReferences": [
+      {
+        "character": "木",
+        "kind": "physical-exact",
+        "occurrenceIds": [
+          "glyph-0672a:o1"
+        ]
+      }
+    ],
+    "originalRoute": "existing-format",
+    "ownerAlternative": null,
+    "physicalComponentDossier": [
+      {
+        "character": "木",
+        "evidenceLocator": "0672a.svg#kvg:0672a-g1",
+        "meaningReferenceCharacter": "木",
+        "meaningViReference": [
+          "Cây",
+          "gỗ"
+        ],
+        "occurrenceId": "glyph-0672a:o1",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:0672a-g1"
+        ],
+        "variant": false
+      },
+      {
+        "character": "丿",
+        "evidenceLocator": "0672a.svg#kvg:0672a-g2",
+        "meaningReferenceCharacter": null,
+        "meaningViReference": [],
+        "occurrenceId": "glyph-0672a:o2",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:0672a-g2"
+        ],
+        "variant": false
+      }
+    ],
+    "productionAction": "NONE",
+    "reasonVi": "木 với nét trên ngắn, chưa lớn (未) gợi phân biệt hình trực tiếp; association không etymology.",
+    "reviewStatus": "assistant-reviewed; owner and independent linguistic approval pending",
+    "sourceBackedOptionalHints": [],
+    "targetPresent": true
+  },
+  {
+    "character": "困",
+    "classification": "component-association",
+    "disposition": "retain-structure-candidate",
+    "existingPrimaryAlternative": {
+      "id": "kanji-56F0:mnemonic:component-story",
+      "kind": "component-story",
+      "labelVi": "Theo nét và thành phần",
+      "textVi": "木 nằm kín trong 囗: tưởng tượng cây mắc trong một khung chật."
+    },
+    "frozenProposedBestTextVi": "Cái cây (木) bị nhốt trong tường rào (囗) không vươn nổi → 'vây khốn, quẫn' = 困.",
+    "jlpt": "N3",
+    "knownComponentCount": 1,
+    "nodeId": "kanji-56F0",
+    "originalComponentReferences": [
+      {
+        "character": "囗",
+        "kind": "physical-exact",
+        "occurrenceIds": [
+          "glyph-056f0:o1"
+        ]
+      },
+      {
+        "character": "木",
+        "kind": "physical-exact",
+        "occurrenceIds": [
+          "glyph-056f0:o2"
+        ]
+      }
+    ],
+    "originalRoute": "external-kai",
+    "ownerAlternative": null,
+    "physicalComponentDossier": [
+      {
+        "character": "囗",
+        "evidenceLocator": "056f0.svg#kvg:056f0-g1,kvg:056f0-g3",
+        "meaningReferenceCharacter": null,
+        "meaningViReference": [],
+        "occurrenceId": "glyph-056f0:o1",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:056f0-g1",
+          "kvg:056f0-g3"
+        ],
+        "variant": false
+      },
+      {
+        "character": "木",
+        "evidenceLocator": "056f0.svg#kvg:056f0-g2",
+        "meaningReferenceCharacter": "木",
+        "meaningViReference": [
+          "Cây",
+          "gỗ"
+        ],
+        "occurrenceId": "glyph-056f0:o2",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:056f0-g2"
+        ],
+        "variant": false
+      }
+    ],
+    "productionAction": "NONE",
+    "reasonVi": "木 trong 囗 và khó/quẫn (困) là liên tưởng hình rõ. Không chuyển nghĩa buồn ngủ từ gloss Trung.",
+    "reviewStatus": "assistant-reviewed; owner and independent linguistic approval pending",
+    "sourceBackedOptionalHints": [],
+    "targetPresent": true
+  },
+  {
+    "character": "晴",
+    "classification": "component-association",
+    "disposition": "retain-structure-candidate",
+    "existingPrimaryAlternative": {
+      "id": "kanji-6674:mnemonic:component-story",
+      "kind": "component-story",
+      "labelVi": "Theo nét và thành phần",
+      "textVi": "日 cạnh 青: tưởng tượng mặt trời xuất hiện bên nền trời xanh quang."
+    },
+    "frozenProposedBestTextVi": "Mặt trời (日) ló ra giữa nền trời xanh trong (青) → ngày 'nắng đẹp' = 晴.",
+    "jlpt": "N3",
+    "knownComponentCount": 3,
+    "nodeId": "kanji-6674",
+    "originalComponentReferences": [
+      {
+        "character": "日",
+        "kind": "physical-exact",
+        "occurrenceIds": [
+          "glyph-06674:o1"
+        ]
+      },
+      {
+        "character": "青",
+        "kind": "physical-exact",
+        "occurrenceIds": [
+          "glyph-06674:o2"
+        ]
+      }
+    ],
+    "originalRoute": "external-kai",
+    "ownerAlternative": null,
+    "physicalComponentDossier": [
+      {
+        "character": "日",
+        "evidenceLocator": "06674.svg#kvg:06674-g1",
+        "meaningReferenceCharacter": "日",
+        "meaningViReference": [
+          "Ngày",
+          "Mặt trời",
+          "Nhật Bản",
+          "Đơn vị đếm ngày"
+        ],
+        "occurrenceId": "glyph-06674:o1",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:06674-g1"
+        ],
+        "variant": false
+      },
+      {
+        "character": "青",
+        "evidenceLocator": "06674.svg#kvg:06674-g2",
+        "meaningReferenceCharacter": "青",
+        "meaningViReference": [
+          "Xanh lam",
+          "Xanh lục"
+        ],
+        "occurrenceId": "glyph-06674:o2",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:06674-g2"
+        ],
+        "variant": false
+      },
+      {
+        "character": "龶",
+        "evidenceLocator": "06674.svg#kvg:06674-g3",
+        "meaningReferenceCharacter": null,
+        "meaningViReference": [],
+        "occurrenceId": "glyph-06674:o3",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:06674-g3"
+        ],
+        "variant": false
+      },
+      {
+        "character": "月",
+        "evidenceLocator": "06674.svg#kvg:06674-g4",
+        "meaningReferenceCharacter": "月",
+        "meaningViReference": [
+          "Tháng",
+          "mặt trăng"
+        ],
+        "occurrenceId": "glyph-06674:o4",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:06674-g4"
+        ],
+        "variant": false
+      }
+    ],
+    "productionAction": "NONE",
+    "reasonVi": "日/青 và nắng đẹp (晴) gắn được hình, nghĩa; không suy 青 là semantic role.",
+    "reviewStatus": "assistant-reviewed; owner and independent linguistic approval pending",
+    "sourceBackedOptionalHints": [
+      {
+        "component": "青",
+        "componentEvidence": {
+          "kind": "physical-exact",
+          "occurrenceIds": [
+            "glyph-06674:o2"
+          ]
+        },
+        "componentReadings": [
+          "セイ",
+          "ショウ"
+        ],
+        "historicalEtymology": false,
+        "kind": "phonetic-learning-hint",
+        "locator": [
+          "data/phonetic-series.tsv#line=5528"
+        ],
+        "method": "fixed-template-over-source-claim-physical-concordance-and-pinned-On-intersection",
+        "semanticRoleInferred": false,
+        "sourceId": "kanji-db-data",
+        "targetReadings": [
+          "セイ"
+        ],
+        "textVi": "Gợi âm: 青 và 晴 cùng có On セイ."
+      },
+      {
+        "component": "青",
+        "componentEvidence": {
+          "kind": "physical-exact",
+          "occurrenceIds": [
+            "glyph-06674:o2"
+          ]
+        },
+        "componentReadings": [
+          "セイ",
+          "ショウ"
+        ],
+        "historicalEtymology": false,
+        "kind": "phonetic-learning-hint",
+        "locator": "data/source_files/kanjidict.txt#line=1522",
+        "method": "fixed-template-over-source-claim-physical-concordance-and-pinned-On-intersection",
+        "semanticRoleInferred": false,
+        "sourceId": "kanjium",
+        "targetReadings": [
+          "セイ"
+        ],
+        "textVi": "Gợi âm: 青 và 晴 cùng có On セイ."
+      }
+    ],
+    "targetPresent": true
+  },
+  {
+    "character": "畑",
+    "classification": "component-association",
+    "disposition": "retain-structure-candidate",
+    "existingPrimaryAlternative": {
+      "id": "kanji-7551:mnemonic:component-story",
+      "kind": "component-story",
+      "labelVi": "Theo nét và thành phần",
+      "textVi": "火 cạnh 田: tưởng tượng ánh lửa nhỏ soi một mảnh vườn vuông."
+    },
+    "frozenProposedBestTextVi": "Lửa (火) hơ khô thửa ruộng (田): nhớ ruộng cạn (畑).",
+    "jlpt": "N3",
+    "knownComponentCount": 2,
+    "nodeId": "kanji-7551",
+    "originalComponentReferences": [
+      {
+        "character": "火",
+        "kind": "physical-exact",
+        "occurrenceIds": [
+          "glyph-07551:o1"
+        ]
+      },
+      {
+        "character": "田",
+        "kind": "physical-exact",
+        "occurrenceIds": [
+          "glyph-07551:o2"
+        ]
+      }
+    ],
+    "originalRoute": "selective-editorial",
+    "ownerAlternative": null,
+    "physicalComponentDossier": [
+      {
+        "character": "火",
+        "evidenceLocator": "07551.svg#kvg:07551-g1",
+        "meaningReferenceCharacter": "火",
+        "meaningViReference": [
+          "Lửa"
+        ],
+        "occurrenceId": "glyph-07551:o1",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:07551-g1"
+        ],
+        "variant": false
+      },
+      {
+        "character": "田",
+        "evidenceLocator": "07551.svg#kvg:07551-g2",
+        "meaningReferenceCharacter": "田",
+        "meaningViReference": [
+          "Ruộng lúa"
+        ],
+        "occurrenceId": "glyph-07551:o2",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:07551-g2"
+        ],
+        "variant": false
+      }
+    ],
+    "productionAction": "NONE",
+    "reasonVi": "火/田 gợi ruộng cạn (畑); không xác nhận lịch sử nông nghiệp hoặc gán Hán Việt.",
+    "reviewStatus": "assistant-reviewed; owner and independent linguistic approval pending",
+    "sourceBackedOptionalHints": [],
+    "targetPresent": true
+  },
+  {
+    "character": "森",
+    "classification": "meaning-hint",
+    "disposition": "rework-with-evidence",
+    "existingPrimaryAlternative": {
+      "id": "kanji-68EE:mnemonic:component-story",
+      "kind": "component-story",
+      "labelVi": "Theo nét và thành phần",
+      "textVi": "Một 木 ở trên 林 gồm hai 木: tưởng tượng nhiều cây tụ thành rừng dày."
+    },
+    "frozenProposedBestTextVi": "Đi vào rừng (森), thân cây che kín cả khoảng trời trước mặt.",
+    "jlpt": "N2",
+    "knownComponentCount": 2,
+    "nodeId": "kanji-68EE",
+    "originalComponentReferences": [],
+    "originalRoute": "existing-format",
+    "ownerAlternative": {
+      "origin": "owner-example; separate proposal, not a replacement of frozen pilot",
+      "references": [
+        {
+          "character": "木",
+          "kind": "physical-exact",
+          "occurrenceIds": [
+            "glyph-068ee:o1",
+            "glyph-068ee:o3",
+            "glyph-068ee:o4"
+          ]
+        }
+      ],
+      "textVi": "Nhiều cây (木) tụ lại thành rừng rậm (森)."
+    },
+    "physicalComponentDossier": [
+      {
+        "character": "木",
+        "evidenceLocator": "068ee.svg#kvg:068ee-g1",
+        "meaningReferenceCharacter": "木",
+        "meaningViReference": [
+          "Cây",
+          "gỗ"
+        ],
+        "occurrenceId": "glyph-068ee:o1",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:068ee-g1"
+        ],
+        "variant": false
+      },
+      {
+        "character": "林",
+        "evidenceLocator": "068ee.svg#kvg:068ee-g2",
+        "meaningReferenceCharacter": "林",
+        "meaningViReference": [
+          "Rừng cây"
+        ],
+        "occurrenceId": "glyph-068ee:o2",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:068ee-g2"
+        ],
+        "variant": false
+      },
+      {
+        "character": "木",
+        "evidenceLocator": "068ee.svg#kvg:068ee-g3",
+        "meaningReferenceCharacter": "木",
+        "meaningViReference": [
+          "Cây",
+          "gỗ"
+        ],
+        "occurrenceId": "glyph-068ee:o3",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:068ee-g3"
+        ],
+        "variant": false
+      },
+      {
+        "character": "木",
+        "evidenceLocator": "068ee.svg#kvg:068ee-g4",
+        "meaningReferenceCharacter": "木",
+        "meaningViReference": [
+          "Cây",
+          "gỗ"
+        ],
+        "occurrenceId": "glyph-068ee:o4",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:068ee-g4"
+        ],
+        "variant": false
+      }
+    ],
+    "productionAction": "NONE",
+    "reasonVi": "Câu cũ chỉ có rừng (森), không neo cây (木). Ví dụ mới của owner sửa đúng điểm này; occurrence lặp của 木 phải được giữ riêng.",
+    "reviewStatus": "assistant-reviewed; owner and independent linguistic approval pending",
+    "sourceBackedOptionalHints": [],
+    "targetPresent": true
+  },
+  {
+    "character": "林",
+    "classification": "component-association",
+    "disposition": "retain-structure-candidate",
+    "existingPrimaryAlternative": {
+      "id": "kanji-6797:mnemonic:component-story",
+      "kind": "component-story",
+      "labelVi": "Theo nét và thành phần",
+      "textVi": "Hai 木 đứng cạnh nhau: tưởng tượng hai hàng cây tạo thành một rừng cây."
+    },
+    "frozenProposedBestTextVi": "Hai cây (木) hợp thành rừng cây (林).",
+    "jlpt": "N2",
+    "knownComponentCount": 1,
+    "nodeId": "kanji-6797",
+    "originalComponentReferences": [
+      {
+        "character": "木",
+        "kind": "physical-exact",
+        "occurrenceIds": [
+          "glyph-06797:o1",
+          "glyph-06797:o2"
+        ]
+      }
+    ],
+    "originalRoute": "selective-editorial",
+    "ownerAlternative": null,
+    "physicalComponentDossier": [
+      {
+        "character": "木",
+        "evidenceLocator": "06797.svg#kvg:06797-g1",
+        "meaningReferenceCharacter": "木",
+        "meaningViReference": [
+          "Cây",
+          "gỗ"
+        ],
+        "occurrenceId": "glyph-06797:o1",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:06797-g1"
+        ],
+        "variant": true
+      },
+      {
+        "character": "木",
+        "evidenceLocator": "06797.svg#kvg:06797-g2",
+        "meaningReferenceCharacter": "木",
+        "meaningViReference": [
+          "Cây",
+          "gỗ"
+        ],
+        "occurrenceId": "glyph-06797:o2",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:06797-g2"
+        ],
+        "variant": false
+      }
+    ],
+    "productionAction": "NONE",
+    "reasonVi": "Hai cây (木), rừng cây (林) gợi số lần lặp thành phần; giữ hai occurrence, không chỉ một node abstract.",
+    "reviewStatus": "assistant-reviewed; owner and independent linguistic approval pending",
+    "sourceBackedOptionalHints": [],
+    "targetPresent": true
+  },
+  {
+    "character": "清",
+    "classification": "component-association",
+    "disposition": "retain-structure-candidate",
+    "existingPrimaryAlternative": {
+      "id": "kanji-6E05:mnemonic:component-story",
+      "kind": "component-story",
+      "labelVi": "Theo nét và thành phần",
+      "textVi": "氵 cạnh 青: tưởng tượng dòng nước trong phản chiếu màu trời xanh."
+    },
+    "frozenProposedBestTextVi": "Dòng nước (氵) xanh biếc (青) trong vắt → nước 'trong' = 清.",
+    "jlpt": "N2",
+    "knownComponentCount": 3,
+    "nodeId": "kanji-6E05",
+    "originalComponentReferences": [
+      {
+        "character": "氵",
+        "kind": "physical-exact",
+        "occurrenceIds": [
+          "glyph-06e05:o1"
+        ]
+      },
+      {
+        "character": "青",
+        "kind": "physical-exact",
+        "occurrenceIds": [
+          "glyph-06e05:o2"
+        ]
+      }
+    ],
+    "originalRoute": "external-kai",
+    "ownerAlternative": null,
+    "physicalComponentDossier": [
+      {
+        "character": "氵",
+        "evidenceLocator": "06e05.svg#kvg:06e05-g1",
+        "meaningReferenceCharacter": "水",
+        "meaningViReference": [
+          "Nước"
+        ],
+        "occurrenceId": "glyph-06e05:o1",
+        "originalLabels": [
+          "水"
+        ],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:06e05-g1"
+        ],
+        "variant": true
+      },
+      {
+        "character": "青",
+        "evidenceLocator": "06e05.svg#kvg:06e05-g2",
+        "meaningReferenceCharacter": "青",
+        "meaningViReference": [
+          "Xanh lam",
+          "Xanh lục"
+        ],
+        "occurrenceId": "glyph-06e05:o2",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:06e05-g2"
+        ],
+        "variant": false
+      },
+      {
+        "character": "龶",
+        "evidenceLocator": "06e05.svg#kvg:06e05-g3",
+        "meaningReferenceCharacter": null,
+        "meaningViReference": [],
+        "occurrenceId": "glyph-06e05:o3",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:06e05-g3"
+        ],
+        "variant": false
+      },
+      {
+        "character": "月",
+        "evidenceLocator": "06e05.svg#kvg:06e05-g4",
+        "meaningReferenceCharacter": "月",
+        "meaningViReference": [
+          "Tháng",
+          "mặt trăng"
+        ],
+        "occurrenceId": "glyph-06e05:o4",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:06e05-g4"
+        ],
+        "variant": false
+      }
+    ],
+    "productionAction": "NONE",
+    "reasonVi": "氵/青 và trong (清) gợi hình có nghĩa; nghĩa xanh là association, không bằng chứng vai trò semantic.",
+    "reviewStatus": "assistant-reviewed; owner and independent linguistic approval pending",
+    "sourceBackedOptionalHints": [
+      {
+        "component": "青",
+        "componentEvidence": {
+          "kind": "physical-exact",
+          "occurrenceIds": [
+            "glyph-06e05:o2"
+          ]
+        },
+        "componentReadings": [
+          "セイ",
+          "ショウ"
+        ],
+        "historicalEtymology": false,
+        "kind": "phonetic-learning-hint",
+        "locator": [
+          "data/phonetic-series.tsv#line=5509",
+          "data/phonetic-series.tsv#line=5525"
+        ],
+        "method": "fixed-template-over-source-claim-physical-concordance-and-pinned-On-intersection",
+        "semanticRoleInferred": false,
+        "sourceId": "kanji-db-data",
+        "targetReadings": [
+          "セイ",
+          "ショウ"
+        ],
+        "textVi": "Gợi âm: 青 và 清 cùng có On セイ・ショウ."
+      },
+      {
+        "component": "青",
+        "componentEvidence": {
+          "kind": "physical-exact",
+          "occurrenceIds": [
+            "glyph-06e05:o2"
+          ]
+        },
+        "componentReadings": [
+          "セイ",
+          "ショウ"
+        ],
+        "historicalEtymology": false,
+        "kind": "phonetic-learning-hint",
+        "locator": "data/source_files/kanjidict.txt#line=1526",
+        "method": "fixed-template-over-source-claim-physical-concordance-and-pinned-On-intersection",
+        "semanticRoleInferred": false,
+        "sourceId": "kanjium",
+        "targetReadings": [
+          "セイ",
+          "ショウ"
+        ],
+        "textVi": "Gợi âm: 青 và 清 cùng có On セイ・ショウ."
+      }
+    ],
+    "targetPresent": true
+  },
+  {
+    "character": "寺",
+    "classification": "meaning-hint",
+    "disposition": "rework-with-evidence",
+    "existingPrimaryAlternative": {
+      "id": "kanji-5BFA:mnemonic:component-story",
+      "kind": "component-story",
+      "labelVi": "Theo nét và thành phần",
+      "textVi": "土 ở trên 寸: tưởng tượng bàn tay đặt đồ lễ trên nền sân chùa."
+    },
+    "frozenProposedBestTextVi": "Tiếng chuông vang qua mái chùa (寺), sân gạch yên dưới bóng cây.",
+    "jlpt": "N2",
+    "knownComponentCount": 2,
+    "nodeId": "kanji-5BFA",
+    "originalComponentReferences": [],
+    "originalRoute": "existing-format",
+    "ownerAlternative": null,
+    "physicalComponentDossier": [
+      {
+        "character": "土",
+        "evidenceLocator": "05bfa.svg#kvg:05bfa-g1",
+        "meaningReferenceCharacter": "土",
+        "meaningViReference": [
+          "Đất",
+          "Mặt đất",
+          "Thổ Nhĩ Kỳ (cách viết tắt)"
+        ],
+        "occurrenceId": "glyph-05bfa:o1",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:05bfa-g1"
+        ],
+        "variant": false
+      },
+      {
+        "character": "寸",
+        "evidenceLocator": "05bfa.svg#kvg:05bfa-g2",
+        "meaningReferenceCharacter": "寸",
+        "meaningViReference": [
+          "Tấc Nhật",
+          "một chút"
+        ],
+        "occurrenceId": "glyph-05bfa:o2",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:05bfa-g2"
+        ],
+        "variant": false
+      }
+    ],
+    "productionAction": "NONE",
+    "reasonVi": "Chuông và sân chùa không gợi 土/寸. Xét primary cũ cùng quan hệ có nguồn; không ép thành etymology.",
+    "reviewStatus": "assistant-reviewed; owner and independent linguistic approval pending",
+    "sourceBackedOptionalHints": [],
+    "targetPresent": true
+  },
+  {
+    "character": "銅",
+    "classification": "meaning-hint",
+    "disposition": "rework-with-evidence",
+    "existingPrimaryAlternative": {
+      "id": "kanji-9285:mnemonic:component-story",
+      "kind": "component-story",
+      "labelVi": "Theo nét và thành phần",
+      "textVi": "金 cạnh 同: tưởng tượng nhiều miếng kim loại cùng màu đỏ nâu."
+    },
+    "frozenProposedBestTextVi": "Bức tượng đồng (銅) ngoài sân sáng lên ở chỗ thường được chạm tay.",
+    "jlpt": "N2",
+    "knownComponentCount": 4,
+    "nodeId": "kanji-9285",
+    "originalComponentReferences": [],
+    "originalRoute": "existing-format",
+    "ownerAlternative": null,
+    "physicalComponentDossier": [
+      {
+        "character": "金",
+        "evidenceLocator": "09285.svg#kvg:09285-g1",
+        "meaningReferenceCharacter": "金",
+        "meaningViReference": [
+          "Vàng"
+        ],
+        "occurrenceId": "glyph-09285:o1",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:09285-g1"
+        ],
+        "variant": false
+      },
+      {
+        "character": "同",
+        "evidenceLocator": "09285.svg#kvg:09285-g2",
+        "meaningReferenceCharacter": "同",
+        "meaningViReference": [
+          "Giống nhau",
+          "Cùng",
+          "Đồng ý"
+        ],
+        "occurrenceId": "glyph-09285:o2",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:09285-g2"
+        ],
+        "variant": false
+      },
+      {
+        "character": "冂",
+        "evidenceLocator": "09285.svg#kvg:09285-g3",
+        "meaningReferenceCharacter": null,
+        "meaningViReference": [],
+        "occurrenceId": "glyph-09285:o3",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:09285-g3"
+        ],
+        "variant": false
+      },
+      {
+        "character": "一",
+        "evidenceLocator": "09285.svg#kvg:09285-g4",
+        "meaningReferenceCharacter": "一",
+        "meaningViReference": [
+          "Một",
+          "Tên bộ Nhất (bộ số 1)"
+        ],
+        "occurrenceId": "glyph-09285:o4",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:09285-g4"
+        ],
+        "variant": false
+      },
+      {
+        "character": "口",
+        "evidenceLocator": "09285.svg#kvg:09285-g5",
+        "meaningReferenceCharacter": "口",
+        "meaningViReference": [
+          "Miệng"
+        ],
+        "occurrenceId": "glyph-09285:o5",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:09285-g5"
+        ],
+        "variant": false
+      }
+    ],
+    "productionAction": "NONE",
+    "reasonVi": "Tượng đồng chỉ gợi nghĩa. Ưu tiên 金 cùng họ âm 同/ドウ có nguồn, không phải ghép nghĩa cùng màu.",
+    "reviewStatus": "assistant-reviewed; owner and independent linguistic approval pending",
+    "sourceBackedOptionalHints": [
+      {
+        "component": "同",
+        "componentEvidence": {
+          "kind": "physical-exact",
+          "occurrenceIds": [
+            "glyph-09285:o2"
+          ]
+        },
+        "componentReadings": [
+          "ドウ"
+        ],
+        "historicalEtymology": false,
+        "kind": "phonetic-learning-hint",
+        "locator": "data/source_files/kanjidict.txt#line=2096",
+        "method": "fixed-template-over-source-claim-physical-concordance-and-pinned-On-intersection",
+        "semanticRoleInferred": false,
+        "sourceId": "kanjium",
+        "targetReadings": [
+          "ドウ"
+        ],
+        "textVi": "Gợi âm: 同 và 銅 cùng có On ドウ."
+      }
+    ],
+    "targetPresent": true
+  },
+  {
+    "character": "植",
+    "classification": "component-association",
+    "disposition": "retain-structure-candidate",
+    "existingPrimaryAlternative": {
+      "id": "kanji-690D:mnemonic:component-story",
+      "kind": "component-story",
+      "labelVi": "Theo nét và thành phần",
+      "textVi": "木 cạnh 直: tưởng tượng đặt cây thẳng xuống một hố đất."
+    },
+    "frozenProposedBestTextVi": "Trồng (植) cây (木) thật thẳng (直).",
+    "jlpt": "N2",
+    "knownComponentCount": 4,
+    "nodeId": "kanji-690D",
+    "originalComponentReferences": [
+      {
+        "character": "木",
+        "kind": "physical-exact",
+        "occurrenceIds": [
+          "glyph-0690d:o1"
+        ]
+      },
+      {
+        "character": "直",
+        "kind": "physical-exact",
+        "occurrenceIds": [
+          "glyph-0690d:o2"
+        ]
+      }
+    ],
+    "originalRoute": "selective-editorial",
+    "ownerAlternative": null,
+    "physicalComponentDossier": [
+      {
+        "character": "木",
+        "evidenceLocator": "0690d.svg#kvg:0690d-g1",
+        "meaningReferenceCharacter": "木",
+        "meaningViReference": [
+          "Cây",
+          "gỗ"
+        ],
+        "occurrenceId": "glyph-0690d:o1",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:0690d-g1"
+        ],
+        "variant": false
+      },
+      {
+        "character": "直",
+        "evidenceLocator": "0690d.svg#kvg:0690d-g2",
+        "meaningReferenceCharacter": "直",
+        "meaningViReference": [
+          "Thẳng",
+          "sửa lại"
+        ],
+        "occurrenceId": "glyph-0690d:o2",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:0690d-g2"
+        ],
+        "variant": false
+      },
+      {
+        "character": "十",
+        "evidenceLocator": "0690d.svg#kvg:0690d-g3",
+        "meaningReferenceCharacter": "十",
+        "meaningViReference": [
+          "Mười"
+        ],
+        "occurrenceId": "glyph-0690d:o3",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:0690d-g3"
+        ],
+        "variant": false
+      },
+      {
+        "character": "目",
+        "evidenceLocator": "0690d.svg#kvg:0690d-g4",
+        "meaningReferenceCharacter": "目",
+        "meaningViReference": [
+          "Mắt",
+          "Nhìn",
+          "Phân loại, mục"
+        ],
+        "occurrenceId": "glyph-0690d:o4",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:0690d-g4"
+        ],
+        "variant": false
+      }
+    ],
+    "productionAction": "NONE",
+    "reasonVi": "Cây (木), thẳng (直), trồng (植) là neo hình/nghĩa rõ. Không suy mọi âm trùng nhau.",
+    "reviewStatus": "assistant-reviewed; owner and independent linguistic approval pending",
+    "sourceBackedOptionalHints": [],
+    "targetPresent": true
+  },
+  {
+    "character": "河",
+    "classification": "component-association",
+    "disposition": "retain-structure-candidate",
+    "existingPrimaryAlternative": {
+      "id": "kanji-6CB3:mnemonic:component-story",
+      "kind": "component-story",
+      "labelVi": "Theo nét và thành phần",
+      "textVi": "氵 cạnh 可 có 丁 và 口: tưởng tượng một dòng nước chảy qua khúc quanh có bờ rõ."
+    },
+    "frozenProposedBestTextVi": "Dòng nước (氵) chảy được (可) thông suốt từ nguồn ra biển → con 'sông' = 河.",
+    "jlpt": "N2",
+    "knownComponentCount": 5,
+    "nodeId": "kanji-6CB3",
+    "originalComponentReferences": [
+      {
+        "character": "可",
+        "kind": "physical-exact",
+        "occurrenceIds": [
+          "glyph-06cb3:o2"
+        ]
+      },
+      {
+        "character": "氵",
+        "kind": "physical-exact",
+        "occurrenceIds": [
+          "glyph-06cb3:o1"
+        ]
+      }
+    ],
+    "originalRoute": "external-kai",
+    "ownerAlternative": null,
+    "physicalComponentDossier": [
+      {
+        "character": "氵",
+        "evidenceLocator": "06cb3.svg#kvg:06cb3-g1",
+        "meaningReferenceCharacter": "水",
+        "meaningViReference": [
+          "Nước"
+        ],
+        "occurrenceId": "glyph-06cb3:o1",
+        "originalLabels": [
+          "水"
+        ],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:06cb3-g1"
+        ],
+        "variant": true
+      },
+      {
+        "character": "可",
+        "evidenceLocator": "06cb3.svg#kvg:06cb3-g2",
+        "meaningReferenceCharacter": "可",
+        "meaningViReference": [
+          "Có thể",
+          "chấp thuận"
+        ],
+        "occurrenceId": "glyph-06cb3:o2",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:06cb3-g2"
+        ],
+        "variant": false
+      },
+      {
+        "character": "丁",
+        "evidenceLocator": "06cb3.svg#kvg:06cb3-g3,kvg:06cb3-g6",
+        "meaningReferenceCharacter": "丁",
+        "meaningViReference": [
+          "Phố",
+          "đơn vị đếm dụng cụ"
+        ],
+        "occurrenceId": "glyph-06cb3:o3",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:06cb3-g3",
+          "kvg:06cb3-g6"
+        ],
+        "variant": false
+      },
+      {
+        "character": "一",
+        "evidenceLocator": "06cb3.svg#kvg:06cb3-g4",
+        "meaningReferenceCharacter": "一",
+        "meaningViReference": [
+          "Một",
+          "Tên bộ Nhất (bộ số 1)"
+        ],
+        "occurrenceId": "glyph-06cb3:o4",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:06cb3-g4"
+        ],
+        "variant": false
+      },
+      {
+        "character": "口",
+        "evidenceLocator": "06cb3.svg#kvg:06cb3-g5",
+        "meaningReferenceCharacter": "口",
+        "meaningViReference": [
+          "Miệng"
+        ],
+        "occurrenceId": "glyph-06cb3:o5",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:06cb3-g5"
+        ],
+        "variant": false
+      },
+      {
+        "character": "亅",
+        "evidenceLocator": "06cb3.svg#kvg:06cb3-g7",
+        "meaningReferenceCharacter": null,
+        "meaningViReference": [],
+        "occurrenceId": "glyph-06cb3:o7",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:06cb3-g7"
+        ],
+        "variant": false
+      }
+    ],
+    "productionAction": "NONE",
+    "reasonVi": "氵/可 và sông (河) có neo; đây là association, hint カ tách riêng và có điều kiện nguồn.",
+    "reviewStatus": "assistant-reviewed; owner and independent linguistic approval pending",
+    "sourceBackedOptionalHints": [
+      {
+        "component": "可",
+        "componentEvidence": {
+          "kind": "physical-exact",
+          "occurrenceIds": [
+            "glyph-06cb3:o2"
+          ]
+        },
+        "componentReadings": [
+          "カ",
+          "コク"
+        ],
+        "historicalEtymology": false,
+        "kind": "phonetic-learning-hint",
+        "locator": [
+          "data/phonetic-series.tsv#line=1332"
+        ],
+        "method": "fixed-template-over-source-claim-physical-concordance-and-pinned-On-intersection",
+        "semanticRoleInferred": false,
+        "sourceId": "kanji-db-data",
+        "targetReadings": [
+          "カ"
+        ],
+        "textVi": "Gợi âm: 可 và 河 cùng có On カ."
+      },
+      {
+        "component": "可",
+        "componentEvidence": {
+          "kind": "physical-exact",
+          "occurrenceIds": [
+            "glyph-06cb3:o2"
+          ]
+        },
+        "componentReadings": [
+          "カ",
+          "コク"
+        ],
+        "historicalEtymology": false,
+        "kind": "phonetic-learning-hint",
+        "locator": "data/source_files/kanjidict.txt#line=235",
+        "method": "fixed-template-over-source-claim-physical-concordance-and-pinned-On-intersection",
+        "semanticRoleInferred": false,
+        "sourceId": "kanjium",
+        "targetReadings": [
+          "カ"
+        ],
+        "textVi": "Gợi âm: 可 và 河 cùng có On カ."
+      }
+    ],
+    "targetPresent": true
+  },
+  {
+    "character": "橋",
+    "classification": "meaning-hint",
+    "disposition": "rework-with-evidence",
+    "existingPrimaryAlternative": {
+      "id": "kanji-6A4B:mnemonic:component-story",
+      "kind": "component-story",
+      "labelVi": "Theo nét và thành phần",
+      "textVi": "木 cạnh 喬 có các nhóm 口: tưởng tượng dầm gỗ nối hai bờ qua khoảng trống."
+    },
+    "frozenProposedBestTextVi": "Một chiếc cầu (橋) cong đưa người đi từ bờ này sang bờ kia.",
+    "jlpt": "N2",
+    "knownComponentCount": 4,
+    "nodeId": "kanji-6A4B",
+    "originalComponentReferences": [],
+    "originalRoute": "existing-format",
+    "ownerAlternative": null,
+    "physicalComponentDossier": [
+      {
+        "character": "木",
+        "evidenceLocator": "06a4b.svg#kvg:06a4b-g1",
+        "meaningReferenceCharacter": "木",
+        "meaningViReference": [
+          "Cây",
+          "gỗ"
+        ],
+        "occurrenceId": "glyph-06a4b:o1",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:06a4b-g1"
+        ],
+        "variant": false
+      },
+      {
+        "character": "喬",
+        "evidenceLocator": "06a4b.svg#kvg:06a4b-g2",
+        "meaningReferenceCharacter": "喬",
+        "meaningViReference": [
+          "Cao"
+        ],
+        "occurrenceId": "glyph-06a4b:o2",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:06a4b-g2"
+        ],
+        "variant": false
+      },
+      {
+        "character": "呑",
+        "evidenceLocator": "06a4b.svg#kvg:06a4b-g3",
+        "meaningReferenceCharacter": null,
+        "meaningViReference": [],
+        "occurrenceId": "glyph-06a4b:o3",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:06a4b-g3"
+        ],
+        "variant": false
+      },
+      {
+        "character": "夭",
+        "evidenceLocator": "06a4b.svg#kvg:06a4b-g4",
+        "meaningReferenceCharacter": null,
+        "meaningViReference": [],
+        "occurrenceId": "glyph-06a4b:o4",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:06a4b-g4"
+        ],
+        "variant": false
+      },
+      {
+        "character": "丿",
+        "evidenceLocator": "06a4b.svg#kvg:06a4b-g5",
+        "meaningReferenceCharacter": null,
+        "meaningViReference": [],
+        "occurrenceId": "glyph-06a4b:o5",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:06a4b-g5"
+        ],
+        "variant": false
+      },
+      {
+        "character": "大",
+        "evidenceLocator": "06a4b.svg#kvg:06a4b-g6",
+        "meaningReferenceCharacter": "大",
+        "meaningViReference": [
+          "To",
+          "lớn"
+        ],
+        "occurrenceId": "glyph-06a4b:o6",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:06a4b-g6"
+        ],
+        "variant": false
+      },
+      {
+        "character": "口",
+        "evidenceLocator": "06a4b.svg#kvg:06a4b-g7",
+        "meaningReferenceCharacter": "口",
+        "meaningViReference": [
+          "Miệng"
+        ],
+        "occurrenceId": "glyph-06a4b:o7",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:06a4b-g7"
+        ],
+        "variant": false
+      },
+      {
+        "character": "冋",
+        "evidenceLocator": "06a4b.svg#kvg:06a4b-g8",
+        "meaningReferenceCharacter": null,
+        "meaningViReference": [],
+        "occurrenceId": "glyph-06a4b:o8",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:06a4b-g8"
+        ],
+        "variant": false
+      },
+      {
+        "character": "冂",
+        "evidenceLocator": "06a4b.svg#kvg:06a4b-g9",
+        "meaningReferenceCharacter": null,
+        "meaningViReference": [],
+        "occurrenceId": "glyph-06a4b:o9",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:06a4b-g9"
+        ],
+        "variant": false
+      },
+      {
+        "character": "口",
+        "evidenceLocator": "06a4b.svg#kvg:06a4b-g10",
+        "meaningReferenceCharacter": "口",
+        "meaningViReference": [
+          "Miệng"
+        ],
+        "occurrenceId": "glyph-06a4b:o10",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:06a4b-g10"
+        ],
+        "variant": false
+      }
+    ],
+    "productionAction": "NONE",
+    "reasonVi": "Cầu nối bờ chỉ gợi nghĩa; cần 木 và 喬 với quan hệ âm có nguồn. Không cần bịa nghĩa cho các 口 nhỏ.",
+    "reviewStatus": "assistant-reviewed; owner and independent linguistic approval pending",
+    "sourceBackedOptionalHints": [
+      {
+        "component": "喬",
+        "componentEvidence": {
+          "kind": "physical-exact",
+          "occurrenceIds": [
+            "glyph-06a4b:o2"
+          ]
+        },
+        "componentReadings": [
+          "キョウ"
+        ],
+        "historicalEtymology": false,
+        "kind": "phonetic-learning-hint",
+        "locator": [
+          "data/phonetic-series.tsv#line=1560"
+        ],
+        "method": "fixed-template-over-source-claim-physical-concordance-and-pinned-On-intersection",
+        "semanticRoleInferred": false,
+        "sourceId": "kanji-db-data",
+        "targetReadings": [
+          "キョウ"
+        ],
+        "textVi": "Gợi âm: 喬 và 橋 cùng có On キョウ."
+      },
+      {
+        "component": "喬",
+        "componentEvidence": {
+          "kind": "physical-exact",
+          "occurrenceIds": [
+            "glyph-06a4b:o2"
+          ]
+        },
+        "componentReadings": [
+          "キョウ"
+        ],
+        "historicalEtymology": false,
+        "kind": "phonetic-learning-hint",
+        "locator": "data/source_files/kanjidict.txt#line=586",
+        "method": "fixed-template-over-source-claim-physical-concordance-and-pinned-On-intersection",
+        "semanticRoleInferred": false,
+        "sourceId": "kanjium",
+        "targetReadings": [
+          "キョウ"
+        ],
+        "textVi": "Gợi âm: 喬 và 橋 cùng có On キョウ."
+      }
+    ],
+    "targetPresent": true
+  },
+  {
+    "character": "雲",
+    "classification": "meaning-hint",
+    "disposition": "rework-with-evidence",
+    "existingPrimaryAlternative": {
+      "id": "kanji-96F2:mnemonic:component-story",
+      "kind": "component-story",
+      "labelVi": "Theo nét và thành phần",
+      "textVi": "雨 trên 云: tưởng tượng khối mây cuộn trước khi có mưa."
+    },
+    "frozenProposedBestTextVi": "Đám mây (雲) trắng đổi hình chậm phía trên mái nhà.",
+    "jlpt": "N2",
+    "knownComponentCount": 2,
+    "nodeId": "kanji-96F2",
+    "originalComponentReferences": [],
+    "originalRoute": "existing-format",
+    "ownerAlternative": null,
+    "physicalComponentDossier": [
+      {
+        "character": "雨",
+        "evidenceLocator": "096f2.svg#kvg:096f2-g1",
+        "meaningReferenceCharacter": "雨",
+        "meaningViReference": [
+          "Mưa"
+        ],
+        "occurrenceId": "glyph-096f2:o1",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:096f2-g1"
+        ],
+        "variant": true
+      },
+      {
+        "character": "云",
+        "evidenceLocator": "096f2.svg#kvg:096f2-g2",
+        "meaningReferenceCharacter": null,
+        "meaningViReference": [],
+        "occurrenceId": "glyph-096f2:o2",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:096f2-g2"
+        ],
+        "variant": false
+      },
+      {
+        "character": "二",
+        "evidenceLocator": "096f2.svg#kvg:096f2-g3",
+        "meaningReferenceCharacter": "二",
+        "meaningViReference": [
+          "Hai",
+          "Tên bộ Nhị (bộ số 7)"
+        ],
+        "occurrenceId": "glyph-096f2:o3",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:096f2-g3"
+        ],
+        "variant": false
+      },
+      {
+        "character": "厶",
+        "evidenceLocator": "096f2.svg#kvg:096f2-g4",
+        "meaningReferenceCharacter": null,
+        "meaningViReference": [],
+        "occurrenceId": "glyph-096f2:o4",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:096f2-g4"
+        ],
+        "variant": false
+      }
+    ],
+    "productionAction": "NONE",
+    "reasonVi": "Mây đổi hình không mô tả hình 雲. Xét 雨/云 và quan hệ có nguồn, tránh chỉ thêm target anchor.",
+    "reviewStatus": "assistant-reviewed; owner and independent linguistic approval pending",
+    "sourceBackedOptionalHints": [],
+    "targetPresent": true
+  },
+  {
+    "character": "根",
+    "classification": "meaning-hint",
+    "disposition": "rework-with-evidence",
+    "existingPrimaryAlternative": {
+      "id": "kanji-6839:mnemonic:component-story",
+      "kind": "component-story",
+      "labelVi": "Theo nét và thành phần",
+      "textVi": "木 cạnh 艮: tưởng tượng phần cây bám chắc vào một khối đất."
+    },
+    "frozenProposedBestTextVi": "Kéo cây lên mới thấy mạng rễ (根) dài giữ đất phía dưới.",
+    "jlpt": "N2",
+    "knownComponentCount": 1,
+    "nodeId": "kanji-6839",
+    "originalComponentReferences": [],
+    "originalRoute": "existing-format",
+    "ownerAlternative": null,
+    "physicalComponentDossier": [
+      {
+        "character": "木",
+        "evidenceLocator": "06839.svg#kvg:06839-g1",
+        "meaningReferenceCharacter": "木",
+        "meaningViReference": [
+          "Cây",
+          "gỗ"
+        ],
+        "occurrenceId": "glyph-06839:o1",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:06839-g1"
+        ],
+        "variant": false
+      },
+      {
+        "character": "艮",
+        "evidenceLocator": "06839.svg#kvg:06839-g2",
+        "meaningReferenceCharacter": null,
+        "meaningViReference": [],
+        "occurrenceId": "glyph-06839:o2",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:06839-g2"
+        ],
+        "variant": false
+      }
+    ],
+    "productionAction": "NONE",
+    "reasonVi": "Kéo cây thấy rễ chỉ gợi nghĩa, không neo 木/艮. Giữ 艮 chưa có gloss Nhật phù hợp thay vì gọi chắc bền.",
+    "reviewStatus": "assistant-reviewed; owner and independent linguistic approval pending",
+    "sourceBackedOptionalHints": [],
+    "targetPresent": true
+  },
+  {
+    "character": "諧",
+    "classification": "component-association",
+    "disposition": "retain-structure-candidate",
+    "existingPrimaryAlternative": {
+      "id": "kanji-8AE7:mnemonic:component-story",
+      "kind": "component-story",
+      "labelVi": "Theo nét và thành phần",
+      "textVi": "言 cạnh 皆: tưởng tượng mọi người cùng nói hòa thuận."
+    },
+    "frozenProposedBestTextVi": "Lời nói (言) của mọi người (皆) cùng hòa hợp (諧).",
+    "jlpt": "N1",
+    "knownComponentCount": 6,
+    "nodeId": "kanji-8AE7",
+    "originalComponentReferences": [
+      {
+        "character": "皆",
+        "kind": "physical-exact",
+        "occurrenceIds": [
+          "glyph-08ae7:o3"
+        ]
+      },
+      {
+        "character": "言",
+        "kind": "physical-exact",
+        "occurrenceIds": [
+          "glyph-08ae7:o1"
+        ]
+      }
+    ],
+    "originalRoute": "owner-example",
+    "ownerAlternative": null,
+    "physicalComponentDossier": [
+      {
+        "character": "言",
+        "evidenceLocator": "08ae7.svg#kvg:08ae7-g1",
+        "meaningReferenceCharacter": "言",
+        "meaningViReference": [
+          "Nói",
+          "Lời nói"
+        ],
+        "occurrenceId": "glyph-08ae7:o1",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:08ae7-g1"
+        ],
+        "variant": false
+      },
+      {
+        "character": "口",
+        "evidenceLocator": "08ae7.svg#kvg:08ae7-g2",
+        "meaningReferenceCharacter": "口",
+        "meaningViReference": [
+          "Miệng"
+        ],
+        "occurrenceId": "glyph-08ae7:o2",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:08ae7-g2"
+        ],
+        "variant": false
+      },
+      {
+        "character": "皆",
+        "evidenceLocator": "08ae7.svg#kvg:08ae7-g3",
+        "meaningReferenceCharacter": "皆",
+        "meaningViReference": [
+          "Tất cả"
+        ],
+        "occurrenceId": "glyph-08ae7:o3",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:08ae7-g3"
+        ],
+        "variant": false
+      },
+      {
+        "character": "比",
+        "evidenceLocator": "08ae7.svg#kvg:08ae7-g4",
+        "meaningReferenceCharacter": "比",
+        "meaningViReference": [
+          "So sánh",
+          "tỷ lệ"
+        ],
+        "occurrenceId": "glyph-08ae7:o4",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:08ae7-g4"
+        ],
+        "variant": false
+      },
+      {
+        "character": "匕",
+        "evidenceLocator": "08ae7.svg#kvg:08ae7-g6",
+        "meaningReferenceCharacter": null,
+        "meaningViReference": [],
+        "occurrenceId": "glyph-08ae7:o6",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:08ae7-g6"
+        ],
+        "variant": false
+      },
+      {
+        "character": "白",
+        "evidenceLocator": "08ae7.svg#kvg:08ae7-g7",
+        "meaningReferenceCharacter": "白",
+        "meaningViReference": [
+          "Trắng"
+        ],
+        "occurrenceId": "glyph-08ae7:o7",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:08ae7-g7"
+        ],
+        "variant": false
+      },
+      {
+        "character": "日",
+        "evidenceLocator": "08ae7.svg#kvg:08ae7-g9",
+        "meaningReferenceCharacter": "日",
+        "meaningViReference": [
+          "Ngày",
+          "Mặt trời",
+          "Nhật Bản",
+          "Đơn vị đếm ngày"
+        ],
+        "occurrenceId": "glyph-08ae7:o9",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:08ae7-g9"
+        ],
+        "variant": false
+      }
+    ],
+    "productionAction": "NONE",
+    "reasonVi": "言/皆 và hòa hợp (諧) là liên tưởng cấu tạo tự nhiên; hint âm カイ vẫn riêng.",
+    "reviewStatus": "assistant-reviewed; owner and independent linguistic approval pending",
+    "sourceBackedOptionalHints": [
+      {
+        "component": "皆",
+        "componentEvidence": {
+          "kind": "physical-exact",
+          "occurrenceIds": [
+            "glyph-08ae7:o3"
+          ]
+        },
+        "componentReadings": [
+          "カイ"
+        ],
+        "historicalEtymology": false,
+        "kind": "phonetic-learning-hint",
+        "locator": [
+          "data/phonetic-series.tsv#line=4252"
+        ],
+        "method": "fixed-template-over-source-claim-physical-concordance-and-pinned-On-intersection",
+        "semanticRoleInferred": false,
+        "sourceId": "kanji-db-data",
+        "targetReadings": [
+          "カイ"
+        ],
+        "textVi": "Gợi âm: 皆 và 諧 cùng có On カイ."
+      },
+      {
+        "component": "皆",
+        "componentEvidence": {
+          "kind": "physical-exact",
+          "occurrenceIds": [
+            "glyph-08ae7:o3"
+          ]
+        },
+        "componentReadings": [
+          "カイ"
+        ],
+        "historicalEtymology": false,
+        "kind": "phonetic-learning-hint",
+        "locator": "data/source_files/kanjidict.txt#line=5566",
+        "method": "fixed-template-over-source-claim-physical-concordance-and-pinned-On-intersection",
+        "semanticRoleInferred": false,
+        "sourceId": "kanjium",
+        "targetReadings": [
+          "カイ"
+        ],
+        "textVi": "Gợi âm: 皆 và 諧 cùng có On カイ."
+      }
+    ],
+    "targetPresent": true
+  },
+  {
+    "character": "鬱",
+    "classification": "component-association",
+    "disposition": "limited-shape-review",
+    "existingPrimaryAlternative": {
+      "id": "kanji-9B31:mnemonic:component-story",
+      "kind": "component-story",
+      "labelVi": "Theo nét và thành phần",
+      "textVi": "Hai 木 ở hai bên 缶, phía dưới có 冖, 鬯 và 彡: tưởng tượng nhiều lớp phủ kín."
+    },
+    "frozenProposedBestTextVi": "Rừng cây (木) rậm rạp gợi nỗi u uất (鬱).",
+    "jlpt": "N1",
+    "knownComponentCount": 2,
+    "nodeId": "kanji-9B31",
+    "originalComponentReferences": [
+      {
+        "character": "木",
+        "kind": "physical-exact",
+        "occurrenceIds": [
+          "glyph-09b31:o3",
+          "glyph-09b31:o4"
+        ]
+      }
+    ],
+    "originalRoute": "selective-editorial",
+    "ownerAlternative": null,
+    "physicalComponentDossier": [
+      {
+        "character": "缶",
+        "evidenceLocator": "09b31.svg#kvg:09b31-g2",
+        "meaningReferenceCharacter": "缶",
+        "meaningViReference": [
+          "Lon",
+          "hộp đựng"
+        ],
+        "occurrenceId": "glyph-09b31:o2",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:09b31-g2"
+        ],
+        "variant": false
+      },
+      {
+        "character": "木",
+        "evidenceLocator": "09b31.svg#kvg:09b31-g3",
+        "meaningReferenceCharacter": "木",
+        "meaningViReference": [
+          "Cây",
+          "gỗ"
+        ],
+        "occurrenceId": "glyph-09b31:o3",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:09b31-g3"
+        ],
+        "variant": false
+      },
+      {
+        "character": "木",
+        "evidenceLocator": "09b31.svg#kvg:09b31-g4",
+        "meaningReferenceCharacter": "木",
+        "meaningViReference": [
+          "Cây",
+          "gỗ"
+        ],
+        "occurrenceId": "glyph-09b31:o4",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:09b31-g4"
+        ],
+        "variant": false
+      },
+      {
+        "character": "冖",
+        "evidenceLocator": "09b31.svg#kvg:09b31-g5",
+        "meaningReferenceCharacter": null,
+        "meaningViReference": [],
+        "occurrenceId": "glyph-09b31:o5",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:09b31-g5"
+        ],
+        "variant": false
+      },
+      {
+        "character": "鬯",
+        "evidenceLocator": "09b31.svg#kvg:09b31-g7",
+        "meaningReferenceCharacter": null,
+        "meaningViReference": [],
+        "occurrenceId": "glyph-09b31:o7",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:09b31-g7"
+        ],
+        "variant": false
+      },
+      {
+        "character": "凵",
+        "evidenceLocator": "09b31.svg#kvg:09b31-g9",
+        "meaningReferenceCharacter": null,
+        "meaningViReference": [],
+        "occurrenceId": "glyph-09b31:o9",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:09b31-g9"
+        ],
+        "variant": false
+      },
+      {
+        "character": "匕",
+        "evidenceLocator": "09b31.svg#kvg:09b31-g10",
+        "meaningReferenceCharacter": null,
+        "meaningViReference": [],
+        "occurrenceId": "glyph-09b31:o10",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:09b31-g10"
+        ],
+        "variant": true
+      },
+      {
+        "character": "彡",
+        "evidenceLocator": "09b31.svg#kvg:09b31-g11",
+        "meaningReferenceCharacter": null,
+        "meaningViReference": [],
+        "occurrenceId": "glyph-09b31:o11",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:09b31-g11"
+        ],
+        "variant": false
+      }
+    ],
+    "productionAction": "NONE",
+    "reasonVi": "Có 木 thật nên không phải chỉ gợi nghĩa, nhưng cây là phần nhỏ của chữ rất phức tạp. Cần xem khả năng phân biệt 鬱 và nhóm nét khó; không tự coi là đủ chỉ vì có một anchor. Không bắt buộc giải thích hết 缶/冖/鬯/彡.",
+    "reviewStatus": "assistant-reviewed; owner and independent linguistic approval pending",
+    "sourceBackedOptionalHints": [],
+    "targetPresent": true
+  },
+  {
+    "character": "峠",
+    "classification": "component-association",
+    "disposition": "retain-structure-candidate",
+    "existingPrimaryAlternative": {
+      "id": "kanji-5CE0:mnemonic:component-story",
+      "kind": "component-story",
+      "labelVi": "Theo nét và thành phần",
+      "textVi": "山 cạnh 上 và 下: tưởng tượng đường lên rồi xuống đèo."
+    },
+    "frozenProposedBestTextVi": "Lên (上) rồi xuống (下) núi (山): nhớ con đèo (峠).",
+    "jlpt": "N1",
+    "knownComponentCount": 4,
+    "nodeId": "kanji-5CE0",
+    "originalComponentReferences": [
+      {
+        "character": "上",
+        "kind": "physical-exact",
+        "occurrenceIds": [
+          "glyph-05ce0:o3"
+        ]
+      },
+      {
+        "character": "下",
+        "kind": "physical-exact",
+        "occurrenceIds": [
+          "glyph-05ce0:o6"
+        ]
+      },
+      {
+        "character": "山",
+        "kind": "physical-exact",
+        "occurrenceIds": [
+          "glyph-05ce0:o1"
+        ]
+      }
+    ],
+    "originalRoute": "selective-editorial",
+    "ownerAlternative": null,
+    "physicalComponentDossier": [
+      {
+        "character": "山",
+        "evidenceLocator": "05ce0.svg#kvg:05ce0-g1",
+        "meaningReferenceCharacter": "山",
+        "meaningViReference": [
+          "Núi"
+        ],
+        "occurrenceId": "glyph-05ce0:o1",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:05ce0-g1"
+        ],
+        "variant": false
+      },
+      {
+        "character": "上",
+        "evidenceLocator": "05ce0.svg#kvg:05ce0-g3",
+        "meaningReferenceCharacter": "上",
+        "meaningViReference": [
+          "Phía trên",
+          "lên"
+        ],
+        "occurrenceId": "glyph-05ce0:o3",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:05ce0-g3"
+        ],
+        "variant": false
+      },
+      {
+        "character": "卜",
+        "evidenceLocator": "05ce0.svg#kvg:05ce0-g4",
+        "meaningReferenceCharacter": null,
+        "meaningViReference": [],
+        "occurrenceId": "glyph-05ce0:o4",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:05ce0-g4"
+        ],
+        "variant": false
+      },
+      {
+        "character": "一",
+        "evidenceLocator": "05ce0.svg#kvg:05ce0-g5",
+        "meaningReferenceCharacter": "一",
+        "meaningViReference": [
+          "Một",
+          "Tên bộ Nhất (bộ số 1)"
+        ],
+        "occurrenceId": "glyph-05ce0:o5",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:05ce0-g5"
+        ],
+        "variant": false
+      },
+      {
+        "character": "下",
+        "evidenceLocator": "05ce0.svg#kvg:05ce0-g6",
+        "meaningReferenceCharacter": "下",
+        "meaningViReference": [
+          "Dưới",
+          "Xuống",
+          "Hạ xuống",
+          "Thấp",
+          "Kém hơn",
+          "Cho (trong cách dùng như 下さる)"
+        ],
+        "occurrenceId": "glyph-05ce0:o6",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:05ce0-g6"
+        ],
+        "variant": false
+      },
+      {
+        "character": "一",
+        "evidenceLocator": "05ce0.svg#kvg:05ce0-g7",
+        "meaningReferenceCharacter": "一",
+        "meaningViReference": [
+          "Một",
+          "Tên bộ Nhất (bộ số 1)"
+        ],
+        "occurrenceId": "glyph-05ce0:o7",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:05ce0-g7"
+        ],
+        "variant": false
+      },
+      {
+        "character": "卜",
+        "evidenceLocator": "05ce0.svg#kvg:05ce0-g8",
+        "meaningReferenceCharacter": null,
+        "meaningViReference": [],
+        "occurrenceId": "glyph-05ce0:o8",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:05ce0-g8"
+        ],
+        "variant": true
+      }
+    ],
+    "productionAction": "NONE",
+    "reasonVi": "山/上/下 và con đèo (峠) gợi hình rõ; không cần điền Hán Việt còn thiếu.",
+    "reviewStatus": "assistant-reviewed; owner and independent linguistic approval pending",
+    "sourceBackedOptionalHints": [],
+    "targetPresent": true
+  },
+  {
+    "character": "請",
+    "classification": "meaning-hint",
+    "disposition": "rework-with-evidence",
+    "existingPrimaryAlternative": {
+      "id": "kanji-8ACB:mnemonic:component-story",
+      "kind": "component-story",
+      "labelVi": "Theo nét và thành phần",
+      "textVi": "言 cạnh 青: tưởng tượng lời xin được viết rõ trên một tờ đơn."
+    },
+    "frozenProposedBestTextVi": "Người khách lịch sự đề nghị (請) được giúp một việc nhỏ.",
+    "jlpt": "N1",
+    "knownComponentCount": 4,
+    "nodeId": "kanji-8ACB",
+    "originalComponentReferences": [],
+    "originalRoute": "existing-format",
+    "ownerAlternative": null,
+    "physicalComponentDossier": [
+      {
+        "character": "言",
+        "evidenceLocator": "08acb.svg#kvg:08acb-g1",
+        "meaningReferenceCharacter": "言",
+        "meaningViReference": [
+          "Nói",
+          "Lời nói"
+        ],
+        "occurrenceId": "glyph-08acb:o1",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:08acb-g1"
+        ],
+        "variant": false
+      },
+      {
+        "character": "口",
+        "evidenceLocator": "08acb.svg#kvg:08acb-g2",
+        "meaningReferenceCharacter": "口",
+        "meaningViReference": [
+          "Miệng"
+        ],
+        "occurrenceId": "glyph-08acb:o2",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:08acb-g2"
+        ],
+        "variant": false
+      },
+      {
+        "character": "青",
+        "evidenceLocator": "08acb.svg#kvg:08acb-g3",
+        "meaningReferenceCharacter": "青",
+        "meaningViReference": [
+          "Xanh lam",
+          "Xanh lục"
+        ],
+        "occurrenceId": "glyph-08acb:o3",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:08acb-g3"
+        ],
+        "variant": false
+      },
+      {
+        "character": "龶",
+        "evidenceLocator": "08acb.svg#kvg:08acb-g4",
+        "meaningReferenceCharacter": null,
+        "meaningViReference": [],
+        "occurrenceId": "glyph-08acb:o4",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:08acb-g4"
+        ],
+        "variant": false
+      },
+      {
+        "character": "月",
+        "evidenceLocator": "08acb.svg#kvg:08acb-g5",
+        "meaningReferenceCharacter": "月",
+        "meaningViReference": [
+          "Tháng",
+          "mặt trăng"
+        ],
+        "occurrenceId": "glyph-08acb:o5",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:08acb-g5"
+        ],
+        "variant": false
+      }
+    ],
+    "productionAction": "NONE",
+    "reasonVi": "Khách đề nghị chỉ gợi nghĩa. Ưu tiên 言 và họ âm 青 có nguồn, không bịa vì sao xanh nghĩa là xin.",
+    "reviewStatus": "assistant-reviewed; owner and independent linguistic approval pending",
+    "sourceBackedOptionalHints": [
+      {
+        "component": "青",
+        "componentEvidence": {
+          "kind": "physical-exact",
+          "occurrenceIds": [
+            "glyph-08acb:o3"
+          ]
+        },
+        "componentReadings": [
+          "セイ",
+          "ショウ"
+        ],
+        "historicalEtymology": false,
+        "kind": "phonetic-learning-hint",
+        "locator": [
+          "data/phonetic-series.tsv#line=5508",
+          "data/phonetic-series.tsv#line=5524"
+        ],
+        "method": "fixed-template-over-source-claim-physical-concordance-and-pinned-On-intersection",
+        "semanticRoleInferred": false,
+        "sourceId": "kanji-db-data",
+        "targetReadings": [
+          "セイ",
+          "ショウ"
+        ],
+        "textVi": "Gợi âm: 青 và 請 cùng có On セイ・ショウ."
+      },
+      {
+        "component": "青",
+        "componentEvidence": {
+          "kind": "physical-exact",
+          "occurrenceIds": [
+            "glyph-08acb:o3"
+          ]
+        },
+        "componentReadings": [
+          "セイ",
+          "ショウ"
+        ],
+        "historicalEtymology": false,
+        "kind": "phonetic-learning-hint",
+        "locator": "data/source_files/kanjidict.txt#line=1537",
+        "method": "fixed-template-over-source-claim-physical-concordance-and-pinned-On-intersection",
+        "semanticRoleInferred": false,
+        "sourceId": "kanjium",
+        "targetReadings": [
+          "セイ",
+          "ショウ"
+        ],
+        "textVi": "Gợi âm: 青 và 請 cùng có On セイ・ショウ."
+      }
+    ],
+    "targetPresent": true
+  },
+  {
+    "character": "詩",
+    "classification": "meaning-hint",
+    "disposition": "rework-with-evidence",
+    "existingPrimaryAlternative": {
+      "id": "kanji-8A69:mnemonic:component-story",
+      "kind": "component-story",
+      "labelVi": "Theo nét và thành phần",
+      "textVi": "言 cạnh 寺: tưởng tượng câu thơ đọc trong sân chùa."
+    },
+    "frozenProposedBestTextVi": "Những dòng thơ (詩) ngắn được viết đều trên trang giấy.",
+    "jlpt": "N1",
+    "knownComponentCount": 5,
+    "nodeId": "kanji-8A69",
+    "originalComponentReferences": [],
+    "originalRoute": "existing-format",
+    "ownerAlternative": null,
+    "physicalComponentDossier": [
+      {
+        "character": "言",
+        "evidenceLocator": "08a69.svg#kvg:08a69-g1",
+        "meaningReferenceCharacter": "言",
+        "meaningViReference": [
+          "Nói",
+          "Lời nói"
+        ],
+        "occurrenceId": "glyph-08a69:o1",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:08a69-g1"
+        ],
+        "variant": false
+      },
+      {
+        "character": "口",
+        "evidenceLocator": "08a69.svg#kvg:08a69-g2",
+        "meaningReferenceCharacter": "口",
+        "meaningViReference": [
+          "Miệng"
+        ],
+        "occurrenceId": "glyph-08a69:o2",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:08a69-g2"
+        ],
+        "variant": false
+      },
+      {
+        "character": "寺",
+        "evidenceLocator": "08a69.svg#kvg:08a69-g3",
+        "meaningReferenceCharacter": "寺",
+        "meaningViReference": [
+          "Chùa"
+        ],
+        "occurrenceId": "glyph-08a69:o3",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:08a69-g3"
+        ],
+        "variant": false
+      },
+      {
+        "character": "土",
+        "evidenceLocator": "08a69.svg#kvg:08a69-g4",
+        "meaningReferenceCharacter": "土",
+        "meaningViReference": [
+          "Đất",
+          "Mặt đất",
+          "Thổ Nhĩ Kỳ (cách viết tắt)"
+        ],
+        "occurrenceId": "glyph-08a69:o4",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:08a69-g4"
+        ],
+        "variant": false
+      },
+      {
+        "character": "寸",
+        "evidenceLocator": "08a69.svg#kvg:08a69-g5",
+        "meaningReferenceCharacter": "寸",
+        "meaningViReference": [
+          "Tấc Nhật",
+          "một chút"
+        ],
+        "occurrenceId": "glyph-08a69:o5",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:08a69-g5"
+        ],
+        "variant": false
+      }
+    ],
+    "productionAction": "NONE",
+    "reasonVi": "Dòng thơ trên giấy chỉ gợi nghĩa. Cần 言/寺 và nguồn quan hệ phù hợp, không ép chuyện chùa tạo ra thơ.",
+    "reviewStatus": "assistant-reviewed; owner and independent linguistic approval pending",
+    "sourceBackedOptionalHints": [],
+    "targetPresent": true
+  },
+  {
+    "character": "謝",
+    "classification": "meaning-hint",
+    "disposition": "rework-with-evidence",
+    "existingPrimaryAlternative": {
+      "id": "kanji-8B1D:mnemonic:component-story",
+      "kind": "component-story",
+      "labelVi": "Theo nét và thành phần",
+      "textVi": "言 cạnh 射: tưởng tượng lời cảm ơn hướng tới đúng người."
+    },
+    "frozenProposedBestTextVi": "Người nhận quà cúi đầu, nói lời biết ơn (謝) rõ ràng.",
+    "jlpt": "N1",
+    "knownComponentCount": 5,
+    "nodeId": "kanji-8B1D",
+    "originalComponentReferences": [],
+    "originalRoute": "existing-format",
+    "ownerAlternative": null,
+    "physicalComponentDossier": [
+      {
+        "character": "言",
+        "evidenceLocator": "08b1d.svg#kvg:08b1d-g1",
+        "meaningReferenceCharacter": "言",
+        "meaningViReference": [
+          "Nói",
+          "Lời nói"
+        ],
+        "occurrenceId": "glyph-08b1d:o1",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:08b1d-g1"
+        ],
+        "variant": false
+      },
+      {
+        "character": "口",
+        "evidenceLocator": "08b1d.svg#kvg:08b1d-g2",
+        "meaningReferenceCharacter": "口",
+        "meaningViReference": [
+          "Miệng"
+        ],
+        "occurrenceId": "glyph-08b1d:o2",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:08b1d-g2"
+        ],
+        "variant": false
+      },
+      {
+        "character": "射",
+        "evidenceLocator": "08b1d.svg#kvg:08b1d-g3",
+        "meaningReferenceCharacter": "射",
+        "meaningViReference": [
+          "Bắn",
+          "chiếu vào"
+        ],
+        "occurrenceId": "glyph-08b1d:o3",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:08b1d-g3"
+        ],
+        "variant": false
+      },
+      {
+        "character": "身",
+        "evidenceLocator": "08b1d.svg#kvg:08b1d-g4",
+        "meaningReferenceCharacter": "身",
+        "meaningViReference": [
+          "Bản thân",
+          "thân phận"
+        ],
+        "occurrenceId": "glyph-08b1d:o4",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:08b1d-g4"
+        ],
+        "variant": false
+      },
+      {
+        "character": "寸",
+        "evidenceLocator": "08b1d.svg#kvg:08b1d-g5",
+        "meaningReferenceCharacter": "寸",
+        "meaningViReference": [
+          "Tấc Nhật",
+          "một chút"
+        ],
+        "occurrenceId": "glyph-08b1d:o5",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:08b1d-g5"
+        ],
+        "variant": false
+      }
+    ],
+    "productionAction": "NONE",
+    "reasonVi": "Nhận quà cảm ơn không gợi 言/射. Ưu tiên phần lời và hint âm 射/シャ có nguồn, giữ role riêng.",
+    "reviewStatus": "assistant-reviewed; owner and independent linguistic approval pending",
+    "sourceBackedOptionalHints": [
+      {
+        "component": "射",
+        "componentEvidence": {
+          "kind": "physical-exact",
+          "occurrenceIds": [
+            "glyph-08b1d:o3"
+          ]
+        },
+        "componentReadings": [
+          "シャ"
+        ],
+        "historicalEtymology": false,
+        "kind": "phonetic-learning-hint",
+        "locator": [
+          "data/phonetic-series.tsv#line=2245"
+        ],
+        "method": "fixed-template-over-source-claim-physical-concordance-and-pinned-On-intersection",
+        "semanticRoleInferred": false,
+        "sourceId": "kanji-db-data",
+        "targetReadings": [
+          "シャ"
+        ],
+        "textVi": "Gợi âm: 射 và 謝 cùng có On シャ."
+      },
+      {
+        "component": "射",
+        "componentEvidence": {
+          "kind": "physical-exact",
+          "occurrenceIds": [
+            "glyph-08b1d:o3"
+          ]
+        },
+        "componentReadings": [
+          "シャ"
+        ],
+        "historicalEtymology": false,
+        "kind": "phonetic-learning-hint",
+        "locator": "data/source_files/kanjidict.txt#line=1181",
+        "method": "fixed-template-over-source-claim-physical-concordance-and-pinned-On-intersection",
+        "semanticRoleInferred": false,
+        "sourceId": "kanjium",
+        "targetReadings": [
+          "シャ"
+        ],
+        "textVi": "Gợi âm: 射 và 謝 cùng có On シャ."
+      }
+    ],
+    "targetPresent": true
+  },
+  {
+    "character": "慢",
+    "classification": "meaning-hint",
+    "disposition": "rework-with-evidence",
+    "existingPrimaryAlternative": {
+      "id": "kanji-6162:mnemonic:component-story",
+      "kind": "component-story",
+      "labelVi": "Theo nét và thành phần",
+      "textVi": "忄 cạnh 曼: tưởng tượng lòng tự mãn làm bước chân chậm."
+    },
+    "frozenProposedBestTextVi": "Người khoanh tay tự đắc (慢), không chịu tiếp thu.",
+    "jlpt": "N1",
+    "knownComponentCount": 3,
+    "nodeId": "kanji-6162",
+    "originalComponentReferences": [],
+    "originalRoute": "existing-format",
+    "ownerAlternative": null,
+    "physicalComponentDossier": [
+      {
+        "character": "忄",
+        "evidenceLocator": "06162.svg#kvg:06162-g1",
+        "meaningReferenceCharacter": "心",
+        "meaningViReference": [
+          "Tim",
+          "Lòng",
+          "Tâm trí"
+        ],
+        "occurrenceId": "glyph-06162:o1",
+        "originalLabels": [
+          "心"
+        ],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:06162-g1"
+        ],
+        "variant": true
+      },
+      {
+        "character": "曼",
+        "evidenceLocator": "06162.svg#kvg:06162-g2",
+        "meaningReferenceCharacter": null,
+        "meaningViReference": [],
+        "occurrenceId": "glyph-06162:o2",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:06162-g2"
+        ],
+        "variant": false
+      },
+      {
+        "character": "日",
+        "evidenceLocator": "06162.svg#kvg:06162-g3",
+        "meaningReferenceCharacter": "日",
+        "meaningViReference": [
+          "Ngày",
+          "Mặt trời",
+          "Nhật Bản",
+          "Đơn vị đếm ngày"
+        ],
+        "occurrenceId": "glyph-06162:o3",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:06162-g3"
+        ],
+        "variant": false
+      },
+      {
+        "character": "罒",
+        "evidenceLocator": "06162.svg#kvg:06162-g5",
+        "meaningReferenceCharacter": null,
+        "meaningViReference": [],
+        "occurrenceId": "glyph-06162:o5",
+        "originalLabels": [
+          "网"
+        ],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:06162-g5"
+        ],
+        "variant": true
+      },
+      {
+        "character": "又",
+        "evidenceLocator": "06162.svg#kvg:06162-g6",
+        "meaningReferenceCharacter": "又",
+        "meaningViReference": [
+          "Lại",
+          "thêm nữa"
+        ],
+        "occurrenceId": "glyph-06162:o6",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:06162-g6"
+        ],
+        "variant": false
+      }
+    ],
+    "productionAction": "NONE",
+    "reasonVi": "Khoanh tay tự đắc chỉ gợi nghĩa. Cần 忄/曼 và quan hệ có nguồn; không chuyển sang chậm chỉ vì câu HSK sẵn có.",
+    "reviewStatus": "assistant-reviewed; owner and independent linguistic approval pending",
+    "sourceBackedOptionalHints": [],
+    "targetPresent": true
+  },
+  {
+    "character": "博",
+    "classification": "meaning-hint",
+    "disposition": "rework-with-evidence",
+    "existingPrimaryAlternative": {
+      "id": "kanji-535A:mnemonic:component-story",
+      "kind": "component-story",
+      "labelVi": "Theo nét và thành phần",
+      "textVi": "十 cạnh 尃: tưởng tượng một trang dày có nhiều mục để người học xem."
+    },
+    "frozenProposedBestTextVi": "Giá sách rộng kín tường, gợi kiến thức uyên bác (博).",
+    "jlpt": "N1",
+    "knownComponentCount": 5,
+    "nodeId": "kanji-535A",
+    "originalComponentReferences": [],
+    "originalRoute": "selective-editorial",
+    "ownerAlternative": null,
+    "physicalComponentDossier": [
+      {
+        "character": "十",
+        "evidenceLocator": "0535a.svg#kvg:0535a-g1",
+        "meaningReferenceCharacter": "十",
+        "meaningViReference": [
+          "Mười"
+        ],
+        "occurrenceId": "glyph-0535a:o1",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:0535a-g1"
+        ],
+        "variant": false
+      },
+      {
+        "character": "尃",
+        "evidenceLocator": "0535a.svg#kvg:0535a-g2",
+        "meaningReferenceCharacter": null,
+        "meaningViReference": [],
+        "occurrenceId": "glyph-0535a:o2",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:0535a-g2"
+        ],
+        "variant": false
+      },
+      {
+        "character": "甫",
+        "evidenceLocator": "0535a.svg#kvg:0535a-g3",
+        "meaningReferenceCharacter": "甫",
+        "meaningViReference": [
+          "Lần đầu",
+          "vừa mới"
+        ],
+        "occurrenceId": "glyph-0535a:o3",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:0535a-g3"
+        ],
+        "variant": true
+      },
+      {
+        "character": "専",
+        "evidenceLocator": "0535a.svg#kvg:0535a-g4,kvg:0535a-g7",
+        "meaningReferenceCharacter": "専",
+        "meaningViReference": [
+          "Chuyên",
+          "chỉ riêng"
+        ],
+        "occurrenceId": "glyph-0535a:o4",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:0535a-g4",
+          "kvg:0535a-g7"
+        ],
+        "variant": false
+      },
+      {
+        "character": "用",
+        "evidenceLocator": "0535a.svg#kvg:0535a-g5",
+        "meaningReferenceCharacter": "用",
+        "meaningViReference": [
+          "Dùng",
+          "Sử dụng",
+          "Công việc"
+        ],
+        "occurrenceId": "glyph-0535a:o5",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:0535a-g5"
+        ],
+        "variant": true
+      },
+      {
+        "character": "丶",
+        "evidenceLocator": "0535a.svg#kvg:0535a-g6",
+        "meaningReferenceCharacter": null,
+        "meaningViReference": [],
+        "occurrenceId": "glyph-0535a:o6",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:0535a-g6"
+        ],
+        "variant": false
+      },
+      {
+        "character": "寸",
+        "evidenceLocator": "0535a.svg#kvg:0535a-g8",
+        "meaningReferenceCharacter": "寸",
+        "meaningViReference": [
+          "Tấc Nhật",
+          "một chút"
+        ],
+        "occurrenceId": "glyph-0535a:o8",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:0535a-g8"
+        ],
+        "variant": false
+      }
+    ],
+    "productionAction": "NONE",
+    "reasonVi": "Giá sách uyên bác không gợi 十/尃. Chưa có lý do chấp nhận ngoại lệ hình ảnh; cần nghiên cứu hình/quan hệ, không bịa nghĩa cho 尃.",
+    "reviewStatus": "assistant-reviewed; owner and independent linguistic approval pending",
+    "sourceBackedOptionalHints": [],
+    "targetPresent": true
+  },
+  {
+    "character": "剝",
+    "classification": "meaning-hint",
+    "disposition": "rework-with-evidence",
+    "existingPrimaryAlternative": {
+      "id": "kanji-525D:mnemonic:component-story",
+      "kind": "component-story",
+      "labelVi": "Theo nét và thành phần",
+      "textVi": "彑 và 氺 cạnh 刂: tưởng tượng dao tách lớp ngoài."
+    },
+    "frozenProposedBestTextVi": "Vỏ quả được bóc (剝) rời thành một dải.",
+    "jlpt": "N1",
+    "knownComponentCount": 2,
+    "nodeId": "kanji-525D",
+    "originalComponentReferences": [],
+    "originalRoute": "existing-format",
+    "ownerAlternative": null,
+    "physicalComponentDossier": [
+      {
+        "character": "彑",
+        "evidenceLocator": "0525d.svg#kvg:0525d-g2",
+        "meaningReferenceCharacter": null,
+        "meaningViReference": [],
+        "occurrenceId": "glyph-0525d:o2",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:0525d-g2"
+        ],
+        "variant": false
+      },
+      {
+        "character": "氺",
+        "evidenceLocator": "0525d.svg#kvg:0525d-g3",
+        "meaningReferenceCharacter": "水",
+        "meaningViReference": [
+          "Nước"
+        ],
+        "occurrenceId": "glyph-0525d:o3",
+        "originalLabels": [
+          "水"
+        ],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:0525d-g3"
+        ],
+        "variant": true
+      },
+      {
+        "character": "刂",
+        "evidenceLocator": "0525d.svg#kvg:0525d-g4",
+        "meaningReferenceCharacter": "刀",
+        "meaningViReference": [
+          "Dao",
+          "kiếm"
+        ],
+        "occurrenceId": "glyph-0525d:o4",
+        "originalLabels": [
+          "刀"
+        ],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:0525d-g4"
+        ],
+        "variant": true
+      }
+    ],
+    "productionAction": "NONE",
+    "reasonVi": "Bóc vỏ chỉ gợi nghĩa. Cần 刂 và nhóm bên trái đúng glyph 剝, không tự đổi 剥 hay đoán cấu tạo theo variant.",
+    "reviewStatus": "assistant-reviewed; owner and independent linguistic approval pending",
+    "sourceBackedOptionalHints": [],
+    "targetPresent": true
+  },
+  {
+    "character": "𠮟",
+    "classification": "component-association",
+    "disposition": "retain-structure-candidate",
+    "existingPrimaryAlternative": {
+      "id": "kanji-20B9F:mnemonic:component-story",
+      "kind": "component-story",
+      "labelVi": "Theo nét và thành phần",
+      "textVi": "口 cạnh 七: tưởng tượng lời quở trách sắc như một nét cắt."
+    },
+    "frozenProposedBestTextVi": "Miệng (口) quở trách (𠮟) tới bảy (七) lần.",
+    "jlpt": "N1",
+    "knownComponentCount": 2,
+    "nodeId": "kanji-20B9F",
+    "originalComponentReferences": [
+      {
+        "character": "七",
+        "kind": "physical-exact",
+        "occurrenceIds": [
+          "glyph-20b9f:o2"
+        ]
+      },
+      {
+        "character": "口",
+        "kind": "physical-exact",
+        "occurrenceIds": [
+          "glyph-20b9f:o1"
+        ]
+      }
+    ],
+    "originalRoute": "selective-editorial",
+    "ownerAlternative": null,
+    "physicalComponentDossier": [
+      {
+        "character": "口",
+        "evidenceLocator": "20b9f.svg#kvg:20b9f-g1",
+        "meaningReferenceCharacter": "口",
+        "meaningViReference": [
+          "Miệng"
+        ],
+        "occurrenceId": "glyph-20b9f:o1",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:20b9f-g1"
+        ],
+        "variant": false
+      },
+      {
+        "character": "七",
+        "evidenceLocator": "20b9f.svg#kvg:20b9f-g2",
+        "meaningReferenceCharacter": "七",
+        "meaningViReference": [
+          "Bảy"
+        ],
+        "occurrenceId": "glyph-20b9f:o2",
+        "originalLabels": [],
+        "role": "physical-only; not a semantic/phonetic claim; learner familiarity unknown",
+        "sourceGroupIds": [
+          "kvg:20b9f-g2"
+        ],
+        "variant": false
+      }
+    ],
+    "productionAction": "NONE",
+    "reasonVi": "口/七, quở trách (𠮟) nối hình/nghĩa bằng association đếm bảy lần; không phải nghĩa lịch sử của 七 hay đồng nhất 叱.",
+    "reviewStatus": "assistant-reviewed; owner and independent linguistic approval pending",
+    "sourceBackedOptionalHints": [],
+    "targetPresent": true
+  }
+],
+  "rubric": [
+  "Ưu tiên liên tưởng cấu tạo có nghĩa tự nhiên, giúp nhớ hình dạng qua thành phần đã biết.",
+  "Gắn nghĩa Việt với Kanji/thành phần trong ngoặc, không chỉ đưa tên chữ vào câu.",
+  "Chữ mục tiêu xuất hiện trong câu.",
+  "Chỉ thêm chữ mục tiêu vào ngoặc không đạt tiêu chí mnemonic cấu tạo.",
+  "Chấp nhận mnemonic hình ảnh gắn với hình dạng cho chữ đơn thể hoặc trường hợp không có phân rã hữu ích, với lý do được ghi riêng.",
+  "Với chữ phức tạp, ưu tiên thành phần đã biết, họ biểu âm và quan hệ có nguồn; thiếu căn cứ thì để review, không bịa vai trò hoặc câu chuyện.",
+  "Không cần giải thích mọi nét hoặc tạo đủ ba mẹo; association, hình thể, semantic, phonetic, etymology và Hán Việt vẫn tách biệt."
+],
+  "summary": {
+  "classification": {
+    "component-association": 24,
+    "meaning-hint": 20,
+    "shape-image": 6
+  },
+  "componentCandidatesStillOwnerReviewPending": 24,
+  "componentReferenceDoesNotProveQuality": true,
+  "dispositions": {
+    "limited-shape-review": 1,
+    "retain-image-exception": 6,
+    "retain-structure-candidate": 23,
+    "rework-with-evidence": 20
+  },
+  "externalLlmApiCalls": 0,
+  "massProductionRewrites": 0,
+  "meaningHintsNotAcceptedAsPrimaryShapeMnemonic": 20,
+  "newAssistantMnemonicProse": 0,
+  "newOwnerAlternatives": 1,
+  "newPopulationWorkloadEstimate": null,
+  "oldNoNewProseCount": 37,
+  "oldWorkloadScenarioApplicableToNewRubric": false,
+  "originalExistingFormatTotal": 27,
+  "originalExistingFormatWithoutComponentReference": 24,
+  "originalWithoutComponentReference": 26,
+  "pilot": 50,
+  "reworkOrLimitedReview": 21
+},
+  "version": 1
+}

@@ -1,0 +1,72 @@
+{
+  "method": {
+  "baseline": "6bc116558ddc0cf4236d5c47047a9315e0ec988d",
+  "duplicates": "NFC+casefold word keys; skeletons replace Han glyphs. Near duplicates: word-trigram Jaccard >=0.60, blocked as described in code. Non-exhaustive across-Kanji candidate blocking; no claim all other variants differ.",
+  "independentLinguisticReview": false,
+  "indicatorOnly": true,
+  "inputs": {
+    "dataSha256": "9f880a4bed18b9229e062a88d4e7ccb29946cc2286c9ed9ea546fae80ded5459",
+    "htmlSha256": "44954f37438e189fe80337f87fa623be970795cddbd762ea66e2ce9e6ab30cc8",
+    "mnemonicDatasetSha256": "ec29c240b8b769d866805dae636d59cfb5f72678494285ae4a916f5d4c062160"
+  },
+  "lengthUnit": "Unicode code points; words split on whitespace, not Vietnamese morphological tokens",
+  "normalization": "Only formatting of existing wording; never automatic acceptance. No content is rewritten or installed.",
+  "priority": "5 unresolved reference +2 mechanical +2 length>180 +1 absent literal meaning overlap; sort score desc, N5..N1, stable id",
+  "references": "Exact source occurrence element; source-original variant label only when explicit variant+original group evidence exists. Partial shapes cannot establish whole components. Lexical examples are separate. Unsupported means not supported by this selected glyph, not necessarily false.",
+  "semanticHeuristic": "Literal Vietnamese target-label token overlap; no synonyms or semantic model. A miss is a low-confidence review indicator, never an incorrectness verdict.",
+  "version": 1
+},
+  "summary": {
+  "automaticRetentionIndicators": 3741,
+  "byKind": {
+    "component-story": 2383,
+    "hanviet-vocab": 2383,
+    "visual-image": 2383
+  },
+  "byLevel": {
+    "N1": 4035,
+    "N2": 1194,
+    "N3": 1161,
+    "N4": 507,
+    "N5": 252
+  },
+  "exactDuplicateGroups": 0,
+  "formatNormalizable": 30,
+  "kanji": 2383,
+  "lengthBins": {
+    "0-60": 5061,
+    "101-150": 49,
+    "151-180": 0,
+    "181+": 0,
+    "61-100": 2039
+  },
+  "lengthCodepoints": {
+    "max": 130,
+    "median": 51,
+    "min": 18,
+    "p25": 42,
+    "p75": 63,
+    "p90": 74,
+    "p95": 81
+  },
+  "mechanicalPhraseOccurrences": {
+    "bên phải": 39,
+    "bên trái": 41,
+    "các nét": 105,
+    "gợi nhớ": 2,
+    "nhìn như": 10,
+    "tưởng tượng": 2181,
+    "đứng cạnh": 72
+  },
+  "nearDuplicateCandidatePairsExamined": 28935,
+  "nearDuplicatePairs": 14,
+  "noLiteralTargetConceptOverlap": 1853,
+  "targetPresent": 2249,
+  "templateDuplicateGroups": 1,
+  "variants": 7149,
+  "withAnyComponentReference": 2315,
+  "withMechanicalPhrase": 2239,
+  "withParentheticalAnchor": 2,
+  "withUnresolvedReferences": 17
+}
+}

@@ -1,0 +1,392 @@
+{
+  "version": 1,
+  "observedOn": "2026-12-04",
+  "sources": [
+    {
+      "id": "kanji-db-data",
+      "repo": "uball/kanji-db-data",
+      "revision": "a0ca332b153a7538d1f8fd93d515dea4088e87f6",
+      "commitDate": "2026-11-12T04:36:03Z",
+      "files": [
+        {
+          "path": "README.md",
+          "gitBlobSha1": "8d6a444dcf069ad9ad0beeaa9159aa9add749048",
+          "size": 4516,
+          "url": "https://raw.githubusercontent.com/uball/kanji-db-data/a0ca332b153a7538d1f8fd93d515dea4088e87f6/README.md",
+          "sha256": "3d25e944744df28a017c2abe3bf292df6b5bff64ebcad890680588411f5c06d9",
+          "bytes": 4516,
+          "httpHeaders": {
+            "ETag": "\"2e84898f9de8608886f9314857214f5da8276f3de6d4eb3858c9e2a94bfc82b6\""
+          }
+        },
+        {
+          "path": "ATTRIBUTION.md",
+          "gitBlobSha1": "9e3cfe65de327cf30691d12b381e292f0142f8b4",
+          "size": 2233,
+          "url": "https://raw.githubusercontent.com/uball/kanji-db-data/a0ca332b153a7538d1f8fd93d515dea4088e87f6/ATTRIBUTION.md",
+          "sha256": "b96d76aad89be51847a44e00e2490c2735a39a885924f4930d1cb56f33896a73",
+          "bytes": 2233,
+          "httpHeaders": {
+            "ETag": "\"94ebf6664080381b2a67dd75d96c3f60affc0c73ea8c09cd87ff35858778f44f\""
+          }
+        },
+        {
+          "path": "LICENSE",
+          "gitBlobSha1": "2d58298e6eda10e7204abb52722efbc840db2390",
+          "size": 20138,
+          "url": "https://raw.githubusercontent.com/uball/kanji-db-data/a0ca332b153a7538d1f8fd93d515dea4088e87f6/LICENSE",
+          "sha256": "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5",
+          "bytes": 20138,
+          "httpHeaders": {
+            "ETag": "\"3095d3a233c6e5001b195b80db0509d46fe8785ee79bf9f60e5f55c2b0a6583b\""
+          }
+        },
+        {
+          "path": "data/datapackage.json",
+          "gitBlobSha1": "4ad3466e8df9b6dd0916cbd911dbb8d6513f7328",
+          "size": 2203,
+          "url": "https://raw.githubusercontent.com/uball/kanji-db-data/a0ca332b153a7538d1f8fd93d515dea4088e87f6/data/datapackage.json",
+          "sha256": "2d15b1a575cfe860ccc722a60af8ef38f4b28fcb615c1934d41baa0c72012bac",
+          "bytes": 2203,
+          "httpHeaders": {
+            "ETag": "\"d26de7a3deaf8254cbd4fb50f87e1f71e89bf0be87a9bef83fb4ab3f4f2ab197\""
+          }
+        },
+        {
+          "path": "data/phonetic-series.tsv",
+          "gitBlobSha1": "b31a900ebcd5375efc15dcd126580227371de60f",
+          "size": 84910,
+          "url": "https://raw.githubusercontent.com/uball/kanji-db-data/a0ca332b153a7538d1f8fd93d515dea4088e87f6/data/phonetic-series.tsv",
+          "sha256": "74ba093c2824cca3d9b7e6e329f925c6d8f7026179453a33a96dcc614e3f5056",
+          "bytes": 84910,
+          "httpHeaders": {
+            "ETag": "\"0c0b833d28ceb555e727c1e9f6c0f2ca0db1c714fc0c4cfb479e79ccc45ccabf\""
+          }
+        },
+        {
+          "path": "data/similar-kanji.tsv",
+          "gitBlobSha1": "1ef995e2eda754e176fa97af6dc2d51166fd4214",
+          "size": 380976,
+          "url": "https://raw.githubusercontent.com/uball/kanji-db-data/a0ca332b153a7538d1f8fd93d515dea4088e87f6/data/similar-kanji.tsv",
+          "sha256": "50dfff2c178e6ca2195e48e3c997007910c256c09f97b6ba24574be0f468e3f9",
+          "bytes": 380976,
+          "httpHeaders": {
+            "ETag": "\"c50304f9f9d9d4c375847d6d2231f95c12d8614b35e6baf783cc217a50078672\""
+          }
+        },
+        {
+          "path": "data/unlisted-variants.tsv",
+          "gitBlobSha1": "056b9c07244da37b99cfb07d0b843ca9bc3fe44e",
+          "size": 14221,
+          "url": "https://raw.githubusercontent.com/uball/kanji-db-data/a0ca332b153a7538d1f8fd93d515dea4088e87f6/data/unlisted-variants.tsv",
+          "sha256": "4e6ead6676454172fc5743cc553e12a3a3de93cb47df8c5e5eda3eb75b39f87e",
+          "bytes": 14221,
+          "httpHeaders": {
+            "ETag": "\"1cf7e567c1e2c248097ba5e1ec2b1af66aaa391b658053973bda4e4d1ede8e9f\""
+          }
+        }
+      ]
+    },
+    {
+      "id": "hanzi-sino-vietnamese",
+      "repo": "binhbuithithanh/hanzi-sino-vietnamese",
+      "revision": "49e5d28ce44ae737bcfc8c1de8f1b26cfdf6dbbd",
+      "commitDate": "2026-08-27T08:05:09Z",
+      "files": [
+        {
+          "path": "README.md",
+          "gitBlobSha1": "6424c3397aba033e7d81e5757b972ca1279d489b",
+          "size": 8513,
+          "url": "https://raw.githubusercontent.com/binhbuithithanh/hanzi-sino-vietnamese/49e5d28ce44ae737bcfc8c1de8f1b26cfdf6dbbd/README.md",
+          "sha256": "a77ed3c6c7e7d6d34fc9935eb4eb0a8bdc9be7e97280a8a55aa0cc4c4378a81e",
+          "bytes": 8513,
+          "httpHeaders": {
+            "ETag": "\"c9cc3b7fc466a5da4b33647d482f5328d9a0a32bf018437f40006fa65330a64a\""
+          }
+        },
+        {
+          "path": "LICENSE",
+          "gitBlobSha1": "da6ab6cc8f333d7e89a99812866df8f24374d47c",
+          "size": 18657,
+          "url": "https://raw.githubusercontent.com/binhbuithithanh/hanzi-sino-vietnamese/49e5d28ce44ae737bcfc8c1de8f1b26cfdf6dbbd/LICENSE",
+          "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+          "bytes": 18657,
+          "httpHeaders": {
+            "ETag": "\"eb278bf4bbf23527ec2b674f9a8838d61283bacdd1d90cb85395a7502180ad5d\""
+          }
+        },
+        {
+          "path": "NOTICE.md",
+          "gitBlobSha1": "db9906ef71e213eb924890e0914d6586e4980880",
+          "size": 2915,
+          "url": "https://raw.githubusercontent.com/binhbuithithanh/hanzi-sino-vietnamese/49e5d28ce44ae737bcfc8c1de8f1b26cfdf6dbbd/NOTICE.md",
+          "sha256": "572eb63aaeeb7df080ca4bf6182edd11179baf59a9b4172933c4c26bb2630b5f",
+          "bytes": 2915,
+          "httpHeaders": {
+            "ETag": "\"d96f5a426acc8b59d6459e4f01195b12d1b64fdd779855e65b61e6433d6cecdd\""
+          }
+        },
+        {
+          "path": "data/meta.json",
+          "gitBlobSha1": "1d225e54e254387a6232922d9546152d742d61bc",
+          "size": 425,
+          "url": "https://raw.githubusercontent.com/binhbuithithanh/hanzi-sino-vietnamese/49e5d28ce44ae737bcfc8c1de8f1b26cfdf6dbbd/data/meta.json",
+          "sha256": "c005d08281c86b8c363655cead1c26f420c79a2c6e39cdcf1e0824a1ce44268e",
+          "bytes": 425,
+          "httpHeaders": {
+            "ETag": "\"2f130c858793acb13951a32fccccc67d714ff882ecc06d405c184e23207c2fe6\""
+          }
+        },
+        {
+          "path": "data/characters.json",
+          "gitBlobSha1": "3fe670264559166615a37f565eed83e3f85862c0",
+          "size": 406436,
+          "url": "https://raw.githubusercontent.com/binhbuithithanh/hanzi-sino-vietnamese/49e5d28ce44ae737bcfc8c1de8f1b26cfdf6dbbd/data/characters.json",
+          "sha256": "7beaccedeb83d8ed9b8b0d0aa697016fa7faf9de3ed7b79c6bffc25ddcb78ef4",
+          "bytes": 406436,
+          "httpHeaders": {
+            "ETag": "\"d5973cf40eaa927a840ea444dd523a4e73f550e19d629af9f6c9b2ce248e0336\""
+          }
+        },
+        {
+          "path": "data/radicals.json",
+          "gitBlobSha1": "5deb28d7e6c5973c47488ffc51be5bff68f535e5",
+          "size": 84178,
+          "url": "https://raw.githubusercontent.com/binhbuithithanh/hanzi-sino-vietnamese/49e5d28ce44ae737bcfc8c1de8f1b26cfdf6dbbd/data/radicals.json",
+          "sha256": "ec2e88679a8cb261f0ecf4f14de8820a2f98d09f25f7626676dad3f008e48870",
+          "bytes": 84178,
+          "httpHeaders": {
+            "ETag": "\"2adab7f46d0df95bb3a99db9e1f78960b3e505061fe59ad036e3d67585906dd8\""
+          }
+        }
+      ]
+    },
+    {
+      "id": "wanikani-userscripts",
+      "repo": "mwil/wanikani-userscripts",
+      "revision": "1b7ef5fa6d0114d0dc41fc8db6185c8cb74b4ca1",
+      "commitDate": "2025-10-06T22:57:57Z",
+      "files": [
+        {
+          "path": "README.md",
+          "gitBlobSha1": "92f6edfb4190b0de1c0a4802ab5e5d6a482145b6",
+          "size": 1560,
+          "url": "https://raw.githubusercontent.com/mwil/wanikani-userscripts/1b7ef5fa6d0114d0dc41fc8db6185c8cb74b4ca1/README.md",
+          "sha256": "4a8a898566772e2478c1b45e9079c7afdce8357a00085f19bb2c31df2034b41c",
+          "bytes": 1560,
+          "httpHeaders": {
+            "ETag": "\"180a823753646f54a0c45cbe627f2608b83fea6bcd84d673d6486cdaeb9870b8\""
+          }
+        },
+        {
+          "path": "LICENSE",
+          "gitBlobSha1": "9cecc1d4669ee8af2ca727a5d8cde10cd8b2d7cc",
+          "size": 35141,
+          "url": "https://raw.githubusercontent.com/mwil/wanikani-userscripts/1b7ef5fa6d0114d0dc41fc8db6185c8cb74b4ca1/LICENSE",
+          "sha256": "589ed823e9a84c56feb95ac58e7cf384626b9cbf4fda2a907bc36e103de1bad2",
+          "bytes": 35141,
+          "httpHeaders": {
+            "ETag": "\"ff7ccf108a11e40badae86ea97a285840e07d58d8184fe1866815e4100c0fa50\""
+          }
+        },
+        {
+          "path": "wanikani-phonetic-compounds/README.md",
+          "gitBlobSha1": "711c4c491b39fe07932fcb40c9debed90cb47bec",
+          "size": 190,
+          "url": "https://raw.githubusercontent.com/mwil/wanikani-userscripts/1b7ef5fa6d0114d0dc41fc8db6185c8cb74b4ca1/wanikani-phonetic-compounds/README.md",
+          "sha256": "3b0cc8b99376397fdc64949f2e6d8481d973495165dcd7914d74f9fa779e25ce",
+          "bytes": 190,
+          "httpHeaders": {
+            "ETag": "\"4f7021a94fa47a07544ac3357d76d26c5a608c857384d209a43e6b9fd6b86605\""
+          }
+        },
+        {
+          "path": "wanikani-phonetic-compounds/db/kanji.json",
+          "gitBlobSha1": "b48366441e4f9accf1e0427f8140f0789b0dafb6",
+          "size": 553254,
+          "url": "https://raw.githubusercontent.com/mwil/wanikani-userscripts/1b7ef5fa6d0114d0dc41fc8db6185c8cb74b4ca1/wanikani-phonetic-compounds/db/kanji.json",
+          "sha256": "f808efc206e0c830027eb36d820283566d75189fc593e51e898ba61c936aacb7",
+          "bytes": 553254,
+          "httpHeaders": {
+            "ETag": "\"6a4a2dcc3a1c8a51b4268a0d07dc710ba05cc0201324fc4514dfd8831b79c727\""
+          }
+        },
+        {
+          "path": "wanikani-phonetic-compounds/db/phonetic.json",
+          "gitBlobSha1": "6bf084bdc89e1887b6ca109ff4521b5ce5497b09",
+          "size": 109125,
+          "url": "https://raw.githubusercontent.com/mwil/wanikani-userscripts/1b7ef5fa6d0114d0dc41fc8db6185c8cb74b4ca1/wanikani-phonetic-compounds/db/phonetic.json",
+          "sha256": "8cfc6a635ee2a71fb69b1d099308c432f76b452e2742d15577d79de426a1ffa7",
+          "bytes": 109125,
+          "httpHeaders": {
+            "ETag": "\"66486185d1b095d40defdbfa789fdc2e559cc204f608b0d52422b83672ff8cbf\""
+          }
+        },
+        {
+          "path": "wanikani-phonetic-compounds/wk_keisei.db.js",
+          "gitBlobSha1": "d07f72727b42fb31c850627434e16c784a95c2a0",
+          "size": 16622,
+          "url": "https://raw.githubusercontent.com/mwil/wanikani-userscripts/1b7ef5fa6d0114d0dc41fc8db6185c8cb74b4ca1/wanikani-phonetic-compounds/wk_keisei.db.js",
+          "sha256": "599913037b20e0aadcae13e43d33edbc5975d0f6a1f8844ffb5bc4a1dd8e1e9a",
+          "bytes": 16622,
+          "httpHeaders": {
+            "ETag": "\"d3af597df4b597ad39334b587a1f9ad6cd420def1b7546286fdaea12630f2e49\""
+          }
+        }
+      ]
+    },
+    {
+      "id": "makemeahanzi",
+      "repo": "skishore/makemeahanzi",
+      "revision": "bddc96d41bef78427ed0e034e9f7e31d71fd1b92",
+      "commitDate": "2026-03-08T18:32:20Z",
+      "files": [
+        {
+          "path": "README.md",
+          "gitBlobSha1": "84ee26404bbfabd9b66f618020231ed891eadb39",
+          "size": 9268,
+          "url": "https://raw.githubusercontent.com/skishore/makemeahanzi/bddc96d41bef78427ed0e034e9f7e31d71fd1b92/README.md",
+          "sha256": "6ffcf76fe14ff4c4a57b40fe1e2f40fadf7398a0ad8dca68e6c169e8843756d1",
+          "bytes": 9268,
+          "httpHeaders": {
+            "ETag": "\"c222b82cd289e807880c48afc66b20a3b1db361e020c01191136a8e79879cc53\""
+          }
+        },
+        {
+          "path": "COPYING",
+          "gitBlobSha1": "2ad3382323b3ab508c06da79fde586713ddfbc2a",
+          "size": 1016,
+          "url": "https://raw.githubusercontent.com/skishore/makemeahanzi/bddc96d41bef78427ed0e034e9f7e31d71fd1b92/COPYING",
+          "sha256": "26fa6b699b32401de4b75a4af574c2e0a99b3df6cb12df9313d257ee4634359c",
+          "bytes": 1016,
+          "httpHeaders": {
+            "ETag": "\"242462caa94362d871a0ce1e21c4c39c3790d31d5d26d8a61fb93c46521473ed\""
+          }
+        },
+        {
+          "path": "LGPL",
+          "gitBlobSha1": "0a9605dc2e9edc209df6230f0dd0695e0c197799",
+          "size": 9767,
+          "url": "https://raw.githubusercontent.com/skishore/makemeahanzi/bddc96d41bef78427ed0e034e9f7e31d71fd1b92/LGPL",
+          "sha256": "eeb6fd06beac4a94a12ffb66876ecd6af68d5b6f38650d5f11aa90125933098b",
+          "bytes": 9767,
+          "httpHeaders": {
+            "ETag": "\"7421703dc181a90cba2b6799f2c48817c420eddb1015333544ca8193e09c0989\""
+          }
+        },
+        {
+          "path": "APL/english/ARPHICPL.TXT",
+          "gitBlobSha1": "c1aba41d3f5f38b323dbc4234aa3cf83c7a40faf",
+          "size": 6901,
+          "url": "https://raw.githubusercontent.com/skishore/makemeahanzi/bddc96d41bef78427ed0e034e9f7e31d71fd1b92/APL/english/ARPHICPL.TXT",
+          "sha256": "3a5e90c0957524a89e48203febcd4492ca4393678abaa7e5b4d70f3ff32b386d",
+          "bytes": 6901,
+          "httpHeaders": {
+            "ETag": "\"78218e5c0e28206ba1ca4db9322443c13ef6dc9cbc7d75550dc650588ad215c5\""
+          }
+        },
+        {
+          "path": "dictionary.txt",
+          "gitBlobSha1": "55c9492d36590079e1e851f98b3c46bc8733f91e",
+          "size": 2570140,
+          "url": "https://raw.githubusercontent.com/skishore/makemeahanzi/bddc96d41bef78427ed0e034e9f7e31d71fd1b92/dictionary.txt",
+          "sha256": "744bb05d5b0742e9ee35c37791f94d56a173349b3367569e7ca11e510364d203",
+          "bytes": 2570140,
+          "httpHeaders": {
+            "ETag": "\"b8a2f02f705a3de03252cfa3f778509f7acfacfe9348dc88935b94d6d52aa251\""
+          }
+        }
+      ]
+    },
+    {
+      "id": "kanjium",
+      "repo": "mifunetoshiro/kanjium",
+      "revision": "9ebca4589565c696e7c39e089e2e928ad65f678c",
+      "commitDate": "2026-10-03T07:33:24Z",
+      "files": [
+        {
+          "path": "README.md",
+          "gitBlobSha1": "a0c7e69078817bad5ae99588c7b8873be7ce84ff",
+          "size": 9722,
+          "url": "https://raw.githubusercontent.com/mifunetoshiro/kanjium/9ebca4589565c696e7c39e089e2e928ad65f678c/README.md",
+          "sha256": "2ca73c9cfbe45f9e49db5ab80d514686a34dbcecde0b95040468c0da8ecde94f",
+          "bytes": 9722,
+          "httpHeaders": {
+            "ETag": "\"3494790c1186b8509de09e46cb468caa101861dc1775f097451dd3fac6675c2d\""
+          }
+        },
+        {
+          "path": "LICENSE.txt",
+          "gitBlobSha1": "a97345ae6ef3d3f20fffe06670c9c9673180d3d0",
+          "size": 18131,
+          "url": "https://raw.githubusercontent.com/mifunetoshiro/kanjium/9ebca4589565c696e7c39e089e2e928ad65f678c/LICENSE.txt",
+          "sha256": "638cc6f2d958b1add3883e8d5d73e32ae999ecdc0a4b4d1a83994b3d5b8e69e9",
+          "bytes": 18131,
+          "httpHeaders": {
+            "ETag": "\"ff8f801d2c2e7a804ead6b3c802ae0861c0bb1d8b5c54be76d857cf01d273c53\""
+          }
+        },
+        {
+          "path": "data/source_files/0_README.txt",
+          "gitBlobSha1": "c20cbc61693023360ff627c6e9dce8626cb94e8d",
+          "size": 2939,
+          "url": "https://raw.githubusercontent.com/mifunetoshiro/kanjium/9ebca4589565c696e7c39e089e2e928ad65f678c/data/source_files/0_README.txt",
+          "sha256": "5d418ca98a4b6b178955a6578949e79f337bc8d9c97b9075bd7317c7512a8439",
+          "bytes": 2939,
+          "httpHeaders": {
+            "ETag": "\"239740ef71a55da5b27383d4a8c474223815e7049f159558ab13ec05c96bedb2\""
+          }
+        },
+        {
+          "path": "data/source_files/phonetics.txt",
+          "gitBlobSha1": "9edd309b11b980abdb0cbdf1a6ed60e8f256fbd4",
+          "size": 16429,
+          "url": "https://raw.githubusercontent.com/mifunetoshiro/kanjium/9ebca4589565c696e7c39e089e2e928ad65f678c/data/source_files/phonetics.txt",
+          "sha256": "a98e4ccec7bc379de9e035f0463ab481f05669850f9c39ff79a0f3b0fb8a18df",
+          "bytes": 16429,
+          "httpHeaders": {
+            "ETag": "\"7d3b21506122bcd12499b1c9deb7dadba61e0c810310ac2e6b68eb813469b4eb\""
+          }
+        },
+        {
+          "path": "data/source_files/kanjidict.txt",
+          "gitBlobSha1": "a20d36c0389e993ff74f3401b4d095ad44991412",
+          "size": 1266390,
+          "url": "https://raw.githubusercontent.com/mifunetoshiro/kanjium/9ebca4589565c696e7c39e089e2e928ad65f678c/data/source_files/kanjidict.txt",
+          "sha256": "78afcdee20b3291268ef1a85595b2e33c415547beb98b02413097ac759886419",
+          "bytes": 1266390,
+          "httpHeaders": {
+            "ETag": "\"1b76dbc25c00282896cea1e5fa46594022c7897b2b1483fd24fce6ad508dcd65\""
+          }
+        },
+        {
+          "path": "data/source_files/elements.txt",
+          "gitBlobSha1": "45738ba06724c7df45fd195632ecbddc33ede483",
+          "size": 441269,
+          "url": "https://raw.githubusercontent.com/mifunetoshiro/kanjium/9ebca4589565c696e7c39e089e2e928ad65f678c/data/source_files/elements.txt",
+          "sha256": "bc8efa460a03a3d022771c71dd70a09b6b9e29cb034f8c3047ff3a1e5a6995e9",
+          "bytes": 441269,
+          "httpHeaders": {
+            "ETag": "\"6f5c568bccfc8e84002681d2a14e478a53da081226eb7c84d0f8b4de7ca89a0e\""
+          }
+        }
+      ]
+    },
+    {
+      "id": "edrdg-phonetics",
+      "revision": "content-addressed HTTP snapshot; see file SHA256",
+      "files": [
+        {
+          "path": "index.html",
+          "url": "https://www.edrdg.org/~jwb/kanjiphonetics/",
+          "sha256": "984261f755a2077501552e50e6da6dd47e8d75e6f049cdfac40784974b733587",
+          "bytes": 109065,
+          "httpHeaders": {
+            "Last-Modified": "Sat, 08 Jan 2022 05:26:17 GMT",
+            "ETag": "\"1aa09-5d50b57c4b242\""
+          }
+        }
+      ]
+    }
+  ]
+}

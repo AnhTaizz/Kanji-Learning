@@ -1,0 +1,81 @@
+{
+  "status": "DESIGN ONLY; no runtime or progress migration implemented",
+  "modelVersion": "proposal-1",
+  "catalog": {
+    "nodeId": "existing canonical node identity, unchanged",
+    "preferredPrimaryId": "nullable stable mnemonic ID; zero or one default, never a required count of three",
+    "optionalHintIds": "ordered unique stable IDs; zero or more",
+    "legacyOrder": "all existing IDs in their original order, including hidden or superseded content",
+    "items": "immutable ID -> revisions; IDs never reassigned to different content"
+  },
+  "mnemonicRevision": {
+    "id": "existing ID retained; genuinely new content gets a new ID",
+    "revision": "positive integer; immutable original text and provenance retained",
+    "nodeId": "existing canonical ID",
+    "textVi": "Vietnamese prose",
+    "kind": "mnemonic-association | visual-association | hanviet-association | structured-learning-hint",
+    "anchorSpans": "zero or more reviewed {startCodepoint,endCodepoint,conceptVi,character,referenceKind,evidenceRefs}; never guessed by substring alone",
+    "origin": "retained-project | deterministic-format | licensed-external | human-editorial | assistant-editorial",
+    "transformation": "nullable {baseId,baseRevision,ruleVersion,operations}; wording-changing edits are never classified as formatting",
+    "sourceRefs": "zero or more exact revision + file/locator + license + attribution + modification notices; mandatory for external content",
+    "review": "{status: proposed|approved|rejected|needs-evidence, reviewer, date, rationaleVi}; structural checks do not confer approval",
+    "limitationsVi": "explicit scope, uncertain analogy or cultural/semantic limitation",
+    "supersedes": "nullable ID/revision; old content remains resolvable"
+  },
+  "relationship": {
+    "type": ["physical-component", "semantic-relationship", "phonetic-relationship", "historical-etymology", "hanviet-association", "mnemonic-association"],
+    "subject": "canonical Japanese glyph/node identity",
+    "object": "literal character or explicitly labeled source variant; no automatic Unicode substitution",
+    "evidenceRefs": "exact source revision, file, locator and assertion; required",
+    "locale": "Japanese | Chinese-reference; Chinese-reference cannot assert Japanese meaning/structure without separate Japanese evidence",
+    "status": "source-claim | corroborated | conflicting | unresolved; not a generic verified boolean",
+    "physical-component": "requires selected glyphId, occurrenceId, source group IDs and partial/variant/original flags; physical occurrence is not a semantic role",
+    "semantic-relationship": "requires a source explicitly claiming this semantic role; a gloss overlap alone is insufficient",
+    "phonetic-relationship": "requires a source explicitly claiming phonetic relation; separately records pinned Japanese readings, literal overlaps, historical vs present-day scope and rhyme-only qualification",
+    "historical-etymology": "requires historical source attribution and editorial review; never inferred from mnemonic prose, IDS, same reading or KanjiVG placement",
+    "hanviet-association": "Vietnamese association, separate from Japanese lexical meanings and Japanese phonetic evidence",
+    "mnemonic-association": "authored learning analogy; cannot upgrade any other relationship type"
+  },
+  "compatibilityContract": {
+    "selectedMnemonicId": "resolve every existing ID to its original legacy revision until an explicit content-upgrade choice; do not rewrite the selection",
+    "selectedMnemonicIndex": "fallback through frozen legacyOrder; preserve the integer and unknown values, never index into the new filtered list",
+    "personalMnemonicVi": "retains current precedence; never replaced by project defaults",
+    "mnemonicHistoryVi": "preserve all records, unknown fields and metadata",
+    "notesAndUnknownProgress": "round-trip unchanged; no automatic migration in the research phase",
+    "defaultChoice": "preferredPrimaryId applies only when the learner has made no choice; missing reference shows recoverable Vietnamese missing-data text",
+    "formatting": "separate reversible display transform; stable original remains available for export and selected content",
+    "FSRS": "do not alter schedules, history, question/answer/context keys or archive; a future actual graded-content change requires an explicit recoverable content-version policy, never history deletion",
+    "canonicalGraph": "no modifications to canonical glyph, context-specific occurrence, graph evidence or source flags"
+  },
+  "learningQualityGate": {
+    "classification": "component-association | shape-image | meaning-hint; explicit editorial decision, not inferred solely from presence of Han characters",
+    "shapeLink": "Describe how supported known components or visible shape cues help reconstruct/distinguish this glyph; source presence alone does not certify learning usefulness",
+    "targetPresent": "Target literal appears in the sentence",
+    "conceptAnchors": "Reviewed Vietnamese concept + parenthesized component/target anchors; a target-only anchor cannot pass as a component association",
+    "imageException": "A shape-image primary needs an explicit simple-character or no-useful-decomposition rationale; generic scenes that only evoke meaning are meaning hints",
+    "primaryEligibility": "Meaning-hint is optional only, not an accepted shape primary; component and image candidates still need editorial approval. A single tiny component in a complex glyph can require limited-shape review",
+    "learnerKnownComponents": "Do not infer familiarity from canonical coverage. Future implementation may offer prerequisite component lessons or personal familiarity separately without changing source evidence",
+    "complexCharacters": "Prefer qualified sourced component/phonetic-family hints; retain evidence gaps, never fabricate roles or require all strokes",
+    "workload": "Old no-new-prose count and 801-case scenario do not predict acceptance under shape-first rubric; measure a stratified random review before estimating population editorial load"
+  },
+  "pipeline": [
+    "Snapshot baseline and immutable catalog; audit indicators, not a quality verdict",
+    "Review retention first, N5/N4 before N3/N2/N1; approve explicit anchor spans",
+    "Run idempotent formatting preview without replacing authored prose",
+    "Gate external candidates by selected-file license/attribution and Japanese semantic/physical evidence",
+    "Render fixed-template hints only over explicit qualified relationships and pinned Japanese readings",
+    "Send only unresolved editorial cases to an optional human or LLM queue; no live API in Phase 10.5A",
+    "Review candidates and limitations; do not promote by coverage or automated score",
+    "Future 10.5B: explicit owner-approved pack, deterministic validation, compatibility adapter and affected browser regression"
+  ],
+  "futureValidationInvariants": [
+    "No fixed variant count or kind coverage requirement",
+    "All 7149 legacy IDs and original text revisions resolve; no duplicate or reused ID",
+    "Primary and hint IDs resolve; no unapproved external candidate published",
+    "Formatting is idempotent and preserves Vietnamese prose tokens",
+    "Physical evidence resolves within the selected glyph; partial labels never become whole component facts",
+    "Each relationship type passes its own evidence gate; contradictions stay visible",
+    "Personal selection by ID and legacy index, notes, unknown fields, export/import and FSRS history survive round-trip unchanged",
+    "No production import of reference-only or uncleared license material"
+  ]
+}
