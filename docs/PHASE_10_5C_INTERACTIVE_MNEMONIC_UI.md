@@ -1,6 +1,6 @@
 # Phase 10.5C — Interactive Mnemonic Learning UI
 
-Baseline: PR #22 (`efcb741876eeb7e47121d4128519abc3aa38a257` trên `origin/main`, approved head `ef894d7`, `catalogVersion: 10.5b-approved-1`). Phát triển trên worktree độc lập `.work/phase105c`, nhánh `feat/phase-10.5c-interactive-mnemonic-ui`. Draft PR bàn giao: PR_PENDING.
+Baseline: PR #22 (`efcb741876eeb7e47121d4128519abc3aa38a257` trên `origin/main`, approved head `ef894d7`, `catalogVersion: 10.5b-approved-1`). Phát triển trên worktree độc lập `.work/phase105c`, nhánh `feat/phase-10.5c-interactive-mnemonic-ui`. Draft PR bàn giao: [#23](https://github.com/AnhTaizz/Kanji-Learning/pull/23).
 
 ## 1. Các hạng mục đã triển khai (C1–C5)
 
