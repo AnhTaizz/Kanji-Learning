@@ -1,0 +1,30 @@
+{
+  "artifacts": {
+  "PILOT_COMPARISON.md": "e5cee1c7ac3d67bf47067275fe9588dbe5d24313e7fe6cfc9ca711c0d9f9c634",
+  "audit-summary.json": "08f629e3f2311e821b281b2ac56d0ef94b49a992becec2d0adf0ba695c2573ef",
+  "mnemonic-audit.json": "aff167da5440ab19acb9c40c106a58a413e5db2b233e9b7b7fda551daca022a5",
+  "pilot-comparison.json": "81d1a40353c92705f38b86b97a9de9adb756c028ebc4a7a027dfad0d9461a264",
+  "review-queue.json": "0545def2116d16f9f1c0d66d827977f4bcbd453733efea752cf5a5934e295a5c",
+  "source-coverage.json": "47bcc6b9a2b01a8893b9bb93b41556c6c883474d3c798b1a24a2fe6ac5b4f644",
+  "source-inventory.json": "6913caf60b4f03464f91bcc299820796c50ad621aebb90a660b1615765e8b9fb"
+},
+  "baseline": "6bc116558ddc0cf4236d5c47047a9315e0ec988d",
+  "baselineTrackedFilesUnchanged": 2099,
+  "browserRegression": "NOT RUN: no FE change",
+  "fullExisting48Suites": "NOT RUN anew: baseline result supplied by owner; not re-certified by this research test",
+  "inputs": {
+  "dataSha256": "9f880a4bed18b9229e062a88d4e7ccb29946cc2286c9ed9ea546fae80ded5459",
+  "htmlSha256": "44954f37438e189fe80337f87fa623be970795cddbd762ea66e2ce9e6ab30cc8",
+  "mnemonicDatasetSha256": "ec29c240b8b769d866805dae636d59cfb5f72678494285ae4a916f5d4c062160"
+},
+  "kanji": 2383,
+  "mnemonicVariants": 7149,
+  "networkDeniedDuringBothRebuilds": true,
+  "offlineHashSeeds": [
+  1,
+  77
+],
+  "productionRebuild": "NOT RUN: generated HTML and runtime unchanged; research-only rebuild verified",
+  "status": "PASS",
+  "vietnameseLexicalSenses": 6892
+}
