@@ -1,7 +1,7 @@
 {
   "reviewer": "coding assistant",
   "independentHumanReview": false,
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "inspectedJourneyScreens": [
     "1366-word.png",
     "1366-graph.png",
@@ -15,7 +15,26 @@
     "Word 動物園 has readable whole-word kana, Vietnamese zoo meaning and separately sourced per-character Han Viet/reading anchors.",
     "Desktop Graph uses the panel height, with no Dictionary Results below it.",
     "Mobile word content remains vertically accessible without document horizontal overflow.",
-    "Fit on narrow/short mobile viewports produces small nodes; zoom/pan remain available. Navigation was not redesigned in this integration."
+    "Fit on narrow/short mobile viewports produces small nodes; zoom/pan remain available. Navigation was not redesigned in this integration.",
+    "Fresh multi-character composer and word matches remain readable on desktop/mobile. The 844x390 landscape Fit view retains the existing small-node/short-canvas limitation."
   ],
-  "physicalDeviceOrLinguisticReview": "NOT RUN"
+  "physicalDeviceOrLinguisticReview": "NOT RUN",
+  "candidateHtmlSha256": "086f620d0a38c56f472d0cde9a845b080020a8d852faf724fabcf526527809c6",
+  "inspectedFeatureScreens": [
+    "1366-quick-search-zoo.png",
+    "1366-handwriting-multi.png",
+    "mobile-handwriting-composer.png"
+  ],
+  "freshCaptureSha256": {
+    "1366-word.png": "4645ec2c532b5e21f8c097df9457c47d423e8d563927219a0684246138fc949c",
+    "1366-graph.png": "45c0f2f0b2f67e47edc0e283eea7e08b76f605b3b1c8ca9ec61ad9a342389e9d",
+    "1440-graph.png": "ae80386c40969f4708529c1d41be56b2393eea9856f014d1464ac65daa82cf40",
+    "1920-graph.png": "9901faff1f855c38aeffcd2d1b4186b17f78d00e8c213f6eb58cbbb29aeec13c",
+    "390-word.png": "c2bc82f27a63703da170bd6af567a1848fe8122be4dc0bcd3871b3caa3d48f3e",
+    "390-graph.png": "cd185d60fba7ae77de5cc9a5c23c3142a8021e85761b065bd721c8fefca58ead",
+    "844-graph.png": "de8b4f47705e25f9bd55ab838792ea65e07e1c12c697755e63dcd28925a78d45",
+    "1366-quick-search-zoo.png": "350b8ad537b19c28f0df01ee582dc886dd3e95ffd20dbbcf8c165e96f55998cf",
+    "1366-handwriting-multi.png": "fbce14befd4ca9839213a53cc4e4279dde422e9fd649ed639596ec718fd93d2d",
+    "mobile-handwriting-composer.png": "ae607d15b167e2a9d4fa5443ce695a506dbe03bf57ed55d189dc611396fd6a04"
+  }
 }

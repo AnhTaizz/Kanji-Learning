@@ -2,9 +2,9 @@
 
 ## Review status
 
-Integration branch starts from fetched `origin/main` at `6bc116558ddc0cf4236d5c47047a9315e0ec988d`, in a clean isolated worktree. At preflight PR #17, #18 and #19 were all open; #19 still targets the 10.5A research branch. This integration is prepared for owner review as a **draft**. It does not merge those PRs, retarget #19 without the prerequisite merge, or claim their approval.
+The integration started from `6bc116558ddc0cf4236d5c47047a9315e0ec988d` in a clean isolated worktree. On **2026-12-05**, GitHub and a fresh fetch confirmed all owner prerequisites: #17 merged into main at `0c09026`, #19 retargeted and merged into main at `848c91d`, and #18 merged into the dictionary branch at `7f50336`. All remote branches remain present.
 
-Required order remains: owner approves/merges #17 to main, retargets/merges #19 to main, and merges #18 into the dictionary branch. Then fetch and merge the resulting main into this integration branch without rewriting history; rerun affected gates before taking it out of draft. The research PRs change evidence/design, not learner runtime or knowledge. No Phase 10.5B work, force push, reset, worktree deletion or deployment is included.
+PR #21 was updated through merge commit `0ff47a79f916b608cfe6c72d1528c211f966f737`, whose parents are the original integration `d7669f4` and latest main `848c91d`. No history was rewritten. The research PRs add evidence/design and developer tools, without changing learner runtime or knowledge. Readiness requires the post-merge gates below; the agent does not merge #21. No Phase 10.5B work, force push, reset, branch/worktree deletion or deployment is included.
 
 ## Selective integration
 
@@ -28,7 +28,7 @@ The old HTML therefore did not represent the source/curation set committed along
 
 Expected invariant counts are **2,383 Kanji, 7,149 legacy mnemonic IDs and original contents, and 6,892 Vietnamese lexical senses**. Graph occurrence context/evidence and canonical glyphs remain unchanged. No progress schema, note, selected mnemonic, archive or FSRS history is migrated or cleared. Browser tests use isolated contexts, never the owner's profile.
 
-The dirty root worktree is not touched. Preflight fingerprints protect **115 current local files**, including the original 112-file set and three source files intentionally changed by the preceding user-requested hotfixes. Dictionary branch `3738e56`, archive `7d154f2`, and every existing worktree remain in place. The candidate HTML is the only new learner artifact in this integration worktree; it becomes an official main baseline only after owner review/merge.
+The dirty root worktree is not touched. Preflight fingerprints protect **115 current local files** and **43 archive files**, including the original 112-file set and three source files intentionally changed by preceding owner-requested hotfixes. The local dictionary worktree remains at `3738e56`; its remote branch contains the owner's merge `7f50336`. Archive ref `7d154f2` and every other worktree's HEAD/status remain unchanged. Only the PR #21 branch advances. The integrated HTML becomes an official main baseline only after owner review/merge.
 
 ## Validation and UI evidence
 
@@ -40,7 +40,13 @@ UI checks open the actual integrated HTML via `file://` with networking disabled
 
 Full results, candidate checksum, preservation proof and current prerequisite status are recorded with the Integration PR. The full build and test commands are standard Python/Node developer commands; no learner installation, backend, framework or database is introduced.
 
-Actual result: **48/48 baseline suites PASS**, **7/7 new feature/integration suites PASS**, and **20 + 11 frozen research/calibration checks PASS**. The additional journey contains 15 desktop/mobile assertions. There were no failed suite attempts in this run. Full fresh offline rebuild passed; canonical data, all embedded datasets and the protected graph/FSRS source files are unchanged. The complete current 115-file dirty-worktree snapshot, archive and existing worktrees passed their preservation checks. The difference from the earlier 112-file inventory is explained above, not discarded.
+Initial validation (2026-12-04): **48/48 baseline suites PASS**, **7/7 new feature/integration suites PASS**, and **20 + 11 frozen research/calibration checks PASS**. Post-merge validation dated 2026-12-05 is recorded in the current gate and finalization evidence below. The journey contains 15 desktop/mobile assertions. The difference from the earlier 112-file inventory is explained above, not discarded.
+
+Finalization (2026-12-05): **55/55 production/integration suites PASS**, including the fresh deterministic offline rebuild; **31/31 frozen research/calibration checks PASS**. The first full run had one failure in the Phase 10.4 follow-up browser fixture: navigation immediately after a mobile-to-desktop resize selected the hidden mobile menu before responsive navigation settled. A two-render-frame barrier was added to that fixture, with every assertion unchanged; its complete suite then passed. The original failed process output and screenshot remain in [failures](evidence/dictionary-integration/failures/phase10-4-followup-first-attempt.json). There are no runtime, canonical knowledge or frozen research/golden changes.
+
+The post-merge source audit verifies all nine feature files against the audited selection, all 30 merged research files against latest main, preserved ancestry, and exact equality of every embedded knowledge dataset. All **2,383 Kanji, 7,149 legacy mnemonic IDs/kinds/labels/texts and 6,892 Vietnamese lexical senses** survive. Full rebuild produces the same **26,750,779-byte** HTML, SHA-256 `086f620d0a38c56f472d0cde9a845b080020a8d852faf724fabcf526527809c6`. Fresh desktop/mobile journey and handwriting captures were inspected. The known short-landscape Fit view still has small nodes; zoom/pan remain available.
+
+All readiness gates pass. Owner review and merge of #21 remain pending. See [post-merge audit](evidence/dictionary-integration/post-merge-audit.json), [full build output](evidence/dictionary-integration/full-build.json), and [115-file / 43-archive / 10-worktree preservation](evidence/dictionary-integration/preservation.json). Open `Kanji_N5-N1_Workspace.html` in this integration checkout for direct offline review; the dirty root worktree's HTML is separate and untouched.
 
 See [per-suite output](evidence/dictionary-integration/quality-gates.json), [integrity/checksum](evidence/dictionary-integration/integrity.json), [prerequisite status](evidence/dictionary-integration/prerequisites.json), [journey results](evidence/dictionary-integration/journey-results.json), and [visual inspection](evidence/dictionary-integration/visual-review.json). Firefox/WebKit, physical pen/mobile hardware and independent linguistic review are **NOT RUN**.
 

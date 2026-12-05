@@ -1,4 +1,4 @@
-test_phase105a.py @ 76a48ec2c58baeb99d2f4e18c16aaae299ea9fb4
+scripts/research/test_phase105a.py at 76a48ec2c58baeb99d2f4e18c16aaae299ea9fb4
 test_baseline_counts_and_html_checksum (__main__.ResearchTests) ... ok
 test_cli_rejects_production_output_and_missing_fetch_opt_in (__main__.ResearchTests) ... ok
 test_complete_audit_keeps_every_stable_id_and_original_text (__main__.ResearchTests) ... ok
@@ -21,11 +21,11 @@ test_summary_arithmetic_and_near_duplicate_evidence (__main__.ResearchTests) ...
 test_supplementary_unicode_and_fullwidth_anchors (__main__.ResearchTests) ... ok
 
 ----------------------------------------------------------------------
-Ran 20 tests in 3.900s
+Ran 20 tests in 7.170s
 
 OK
 
-test_post105a_calibration.py @ 6c083151ad499ad63dd40c388fda2361d823f31c
+scripts/research/test_post105a_calibration.py at 6c083151ad499ad63dd40c388fda2361d823f31c
 test_categories_and_review_status_are_separate (__main__.CalibrationTests) ... ok
 test_complete_fifty_identities_and_frozen_text (__main__.CalibrationTests) ... ok
 test_deterministic_offline_reports (__main__.CalibrationTests) ... ok
@@ -39,6 +39,6 @@ test_simple_images_are_not_generic_meaning_scenes (__main__.CalibrationTests) ..
 test_target_anchor_alone_cannot_pass_structure_check (__main__.CalibrationTests) ... ok
 
 ----------------------------------------------------------------------
-Ran 11 tests in 10.053s
+Ran 11 tests in 10.896s
 
 OK
