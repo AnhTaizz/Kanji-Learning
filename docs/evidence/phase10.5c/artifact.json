@@ -1,0 +1,24 @@
+{
+  "phase": "10.5C",
+  "baselineOriginMain": "efcb741876eeb7e47121d4128519abc3aa38a257",
+  "approvedHead": "ef894d72290df927bb21971bd82020fc964f6158",
+  "catalogVersion": "10.5b-approved-1",
+  "approvedPrimaries": ["休", "聞", "読", "明", "問", "本"],
+  "legacyIdsPreserved": 7149,
+  "artifact": {
+    "path": "Kanji_N5-N1_Workspace.html",
+    "bytes": 26829021,
+    "sha256": "86a4f6724e739e0009e49669284f5f15f3814776b132b510f486d6c29081f6c1"
+  },
+  "preservation": {
+    "stableTag": "711558ea2456d6a6bc25c15508671c590e036548",
+    "stableHtmlSha256": "086f620d0a38c56f472d0cde9a845b080020a8d852faf724fabcf526527809c6",
+    "dataDirectoryChanged": false,
+    "protectedScriptsUnchanged": true
+  },
+  "gates": {
+    "baselineAndIntegrationSuites": { "pass": 59, "fail": 0, "pending": 0 },
+    "phase10_5cInteractiveSuites": { "pass": 13, "fail": 0 },
+    "totalSuitesPass": "60/60"
+  }
+}
