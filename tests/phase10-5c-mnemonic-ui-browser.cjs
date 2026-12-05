@@ -249,6 +249,212 @@ async function check(name, fn) {
       await page.setViewportSize({ width: 1366, height: 768 });
     });
 
+    await check('Fix #1: Related Kanji expands past 24 (8 -> 24 -> 40 -> 56 -> 72) and collapses back cleanly', async () => {
+      await page.evaluate(() => { KanjiWorkspace.openKanji('休'); KanjiWorkspace.tab('mnemonic'); });
+      await page.locator('#detailScroll .learning-mnemonic [data-mnemonic-anchor-idx][data-anchor-char="木"]').click();
+      assert.equal(await page.locator('#mnemonicQuickInspector .m-related-chip').count(), 8);
+      for (const expectedCount of [24, 40, 56, 72]) {
+        await page.locator('#mnemonicQuickInspector [data-related-more]').click();
+        assert.equal(await page.locator('#mnemonicQuickInspector .m-related-chip').count(), expectedCount);
+      }
+      assert.equal(await page.locator('#mnemonicQuickInspector [data-related-more]').count(), 0);
+      assert((await page.locator('#mnemonicQuickInspector .m-related-controls').innerText()).includes('Đã hiện tối đa 72'));
+      await page.locator('#mnemonicQuickInspector [data-related-collapse]').click();
+      assert.equal(await page.locator('#mnemonicQuickInspector .m-related-chip').count(), 8);
+      assert.equal(await page.locator('#mnemonicQuickInspector [data-related-collapse]').count(), 0);
+    });
+
+    await check('Fix #3: Keyboard focusin/focusout preview, Enter/Space activation, focus preservation, and Escape close', async () => {
+      await page.evaluate(() => { KanjiWorkspace.openKanji('休'); KanjiWorkspace.tab('mnemonic'); });
+      await page.locator('#detailScroll .learning-mnemonic [data-glyph-reset]').click();
+      const anchor = page.locator('#detailScroll .learning-mnemonic [data-mnemonic-anchor-idx][data-anchor-char="木"]');
+      await anchor.focus();
+      assert.equal(await page.locator('#detailScroll .mnemonic-glyph-svg .m-stroke.is-highlighted').count(), 4);
+      await page.locator('#detailScroll .learning-mnemonic [data-glyph-reset]').focus();
+      assert.equal(await page.locator('#detailScroll .mnemonic-glyph-svg .m-stroke.is-highlighted').count(), 0);
+
+      // Enter activates anchor and preserves focus on that anchor
+      await anchor.focus();
+      await page.keyboard.press('Enter');
+      assert.equal(await page.locator('#mnemonicQuickInspector .mnemonic-inspector-card').isVisible(), true);
+      assert.equal(await page.evaluate(() => document.activeElement?.getAttribute('data-anchor-char')), '木');
+
+      // Space activates Xem thêm and preserves focus, then reaches Thu gọn
+      const moreBtn = page.locator('#mnemonicQuickInspector [data-related-more]');
+      await moreBtn.focus();
+      await page.keyboard.press('Space');
+      assert.equal(await page.locator('#mnemonicQuickInspector .m-related-chip').count(), 24);
+      assert.equal(await page.evaluate(() => document.activeElement?.hasAttribute('data-related-more')), true);
+
+      const collapseBtn = page.locator('#mnemonicQuickInspector [data-related-collapse]');
+      await collapseBtn.focus();
+      await page.keyboard.press('Enter');
+      assert.equal(await page.locator('#mnemonicQuickInspector .m-related-chip').count(), 8);
+      assert.equal(await page.evaluate(() => document.activeElement?.hasAttribute('data-related-more')), true);
+
+      // Escape inside inspector closes and returns focus to trigger anchor
+      await page.locator('#mnemonicQuickInspector [data-open-graph]').focus();
+      await page.keyboard.press('Escape');
+      assert.equal(await page.locator('#mnemonicQuickInspector .mnemonic-inspector-card').count(), 0);
+      assert.equal(await page.evaluate(() => document.activeElement?.getAttribute('data-anchor-char')), '木');
+    });
+
+    await check('Fix #2 & #4: Multi-occurrence group/single highlighting + exact sourced relationships schema (synthetic fixture)', async () => {
+      // Production HTML must have zero unverified/invented phonetic or semantic sections on 6 primaries
+      await page.evaluate(() => { KanjiWorkspace.openKanji('聞'); KanjiWorkspace.tab('mnemonic'); });
+      await page.locator('#detailScroll .learning-mnemonic [data-mnemonic-anchor-idx][data-anchor-char="門"]').click();
+      assert.equal(await page.locator('#mnemonicQuickInspector .m-sourced-rel').count(), 0);
+
+      const rawHtml = await fs.readFile(file, 'utf8');
+      const bundle = JSON.parse(await fs.readFile('data/kanji.json', 'utf8'));
+      const catalogMatch = rawHtml.match(/<script type="application\/json" id="mnemonicCatalogDataset">(.*?)<\/script>/s);
+      const published = JSON.parse(catalogMatch[1]);
+
+      // Build valid multi-occurrence primary for 森 (glyph-068ee: o1, o3, o4)
+      const moriGlyph = bundle.graph.glyphs.find(g => g.rootNodeId === 'kanji-68EE');
+      const o1 = moriGlyph.occurrences.find(o => o.id === 'glyph-068ee:o1');
+      const o3 = moriGlyph.occurrences.find(o => o.id === 'glyph-068ee:o3');
+      const o4 = moriGlyph.occurrences.find(o => o.id === 'glyph-068ee:o4');
+      const moriText = 'Chồng ba cây (木) tạo thành rừng rậm (森).';
+      const pts = Array.from(moriText);
+      const startTree = pts.indexOf('c');
+      const endTree = startTree + Array.from('cây (木)').length;
+      const startTarget = pts.indexOf('r');
+      const endTarget = startTarget + Array.from('rừng rậm (森)').length;
+      assert.equal(pts.slice(startTree, endTree).join(''), 'cây (木)');
+      assert.equal(pts.slice(startTarget, endTarget).join(''), 'rừng rậm (森)');
+
+      const moriId = 'kanji-68EE:mnemonic:10.5c:synth';
+      const legacyData = JSON.parse(rawHtml.match(/<script type="application\/json" id="mnemonicVariantsDataset">(.*?)<\/script>/s)[1]);
+      published.nodes['kanji-68EE'] = {
+        nodeId: 'kanji-68EE',
+        preferredPrimaryId: moriId,
+        optionalHintIds: [],
+        legacyOrder: legacyData.records['kanji-68EE'].variants.map(v => v.id),
+      };
+      published.firstPublishedVersion[moriId] = '10.5c-synth';
+      published.sourceSnapshots[moriId] = published.sourceSnapshots['kanji-4F11:mnemonic:10.5b:3540063304d0d219'];
+      published.items[moriId] = {
+        id: moriId,
+        revision: 2,
+        nodeId: 'kanji-68EE',
+        textVi: moriText,
+        kind: 'mnemonic-association',
+        labelVi: 'Liên tưởng cấu tạo (synth)',
+        classification: 'component-association',
+        shapeLinkVi: 'Ba occurrence 木 tạo hình 森.',
+        sourceRefs: [{ sourceId: 'phase105a-pilot', locator: 'synthetic-105c-multi-occ' }],
+        anchorSpans: [
+          {
+            startCodepoint: startTree,
+            endCodepoint: endTree,
+            conceptVi: 'cây',
+            character: '木',
+            referenceKind: 'mnemonic-association',
+            occurrenceIds: [o1.id, o3.id, o4.id],
+            evidenceRefs: [
+              { sourceId: o1.sourceId, locator: o1.evidenceLocator },
+              { sourceId: o3.sourceId, locator: o3.evidenceLocator },
+              { sourceId: o4.sourceId, locator: o4.evidenceLocator },
+            ],
+          },
+          {
+            startCodepoint: startTarget,
+            endCodepoint: endTarget,
+            conceptVi: 'rừng rậm',
+            character: '森',
+            referenceKind: 'target',
+            evidenceRefs: [{ sourceId: 'kanjidic2', locator: '森' }],
+            occurrenceIds: [],
+          },
+        ],
+        review: { status: 'approved', authority: 'owner', reviewer: 'SYNTHETIC TEST', date: '2026-12-06', decisionRef: 'SYNTHETIC-105C' },
+        shapeReview: { status: 'accepted', authority: 'owner', reviewer: 'SYNTHETIC TEST', date: '2026-12-06', decisionRef: 'SYNTHETIC-105C', coverage: 'sufficient', reconstructionVi: 'Ba occurrence 木', usefulAnchorOccurrenceIds: [o1.id, o3.id, o4.id] },
+      };
+
+      // Attach sourced relationships (valid + intentionally invalid) to synthetic clone of 聞
+      const monItem = published.items[published.nodes['kanji-805E'].preferredPrimaryId];
+      monItem.relationships = [
+        {
+          type: 'phonetic-relationship',
+          subject: 'kanji-805E',
+          object: '門',
+          occurrenceId: 'glyph-0805e:o1',
+          locale: 'Japanese',
+          status: 'source-claim',
+          explicitClaim: 'Pinned kanjium phonetic claim (Мон/モン overlap).',
+          targetReadings: ['モン'],
+          componentReadings: ['モン'],
+          evidenceRefs: [{ sourceId: 'kanjium', locator: 'data/source_files/kanjidict.txt#line=2469' }],
+        },
+        {
+          type: 'semantic-relationship',
+          subject: 'kanji-805E',
+          object: '耳',
+          occurrenceId: 'glyph-0805e:o4',
+          locale: 'Japanese',
+          status: 'corroborated',
+          summaryVi: 'Cơ quan thính giác liên quan hành động nghe',
+          explicitClaim: 'Sourced Japanese semantic relation for synthetic test.',
+          evidenceRefs: [{ sourceId: 'kanjidic2', locator: '聞' }],
+        },
+        // Invalid records that MUST be rejected:
+        { type: 'phonetic', subject: 'kanji-805E', object: '門', occurrenceId: 'glyph-0805e:o1', locale: 'Japanese', status: 'source-claim', explicitClaim: 'wrong type', targetReadings: ['モン'], componentReadings: ['モン'], evidenceRefs: [{ sourceId: 'x', locator: 'y' }] },
+        { type: 'phonetic-relationship', subject: 'kanji-805E', object: '門', occurrenceId: 'glyph-0805e:o1', locale: 'Chinese', status: 'source-claim', explicitClaim: 'non-Japanese locale', targetReadings: ['モン'], componentReadings: ['モン'], evidenceRefs: [{ sourceId: 'x', locator: 'y' }] },
+        { type: 'phonetic-relationship', subject: 'kanji-805E', object: '門', occurrenceId: 'glyph-0805e:o1', locale: 'Japanese', status: 'source-claim', explicitClaim: 'no reading overlap', targetReadings: ['ブン'], componentReadings: ['モン'], evidenceRefs: [{ sourceId: 'x', locator: 'y' }] },
+        { type: 'semantic-relationship', subject: 'kanji-805E', object: '門', occurrenceId: 'glyph-0805e:o1', locale: 'Japanese', status: 'source-claim', explicitClaim: 'missing evidenceRefs', evidenceRefs: [] },
+      ];
+
+      const workTemp = path.resolve('.work');
+      await fs.mkdir(workTemp, { recursive: true });
+      const synthPath = path.join(workTemp, 'synthetic-polish-105c.html');
+      await fs.writeFile(
+        synthPath,
+        rawHtml.replace(/(<script type="application\/json" id="mnemonicCatalogDataset">).*?(<\/script>)/s, (_, a, z) => a + JSON.stringify(published).replace(/</g, '\\u003c') + z)
+      );
+
+      const ctx = await browser.newContext({ offline: true, viewport: { width: 1366, height: 768 } });
+      const p = await ctx.newPage();
+      attach(p);
+      try {
+        await p.goto(pathToFileURL(synthPath).href);
+        await p.locator('.tile').first().waitFor();
+
+        // Multi-occurrence anchor on 森
+        await p.evaluate(() => { KanjiWorkspace.openKanji('森'); KanjiWorkspace.tab('mnemonic'); });
+        await p.locator('#detailScroll .learning-mnemonic [data-mnemonic-anchor-idx][data-anchor-char="木"]').click();
+        assert.equal(await p.locator('#detailScroll .mnemonic-glyph-svg .m-stroke.is-highlighted').count(), 12);
+        assert.equal(await p.locator('#mnemonicQuickInspector .m-occ-switcher').isVisible(), true);
+        assert.equal(await p.locator('#mnemonicQuickInspector [data-pin-switch-occ]').count(), 3);
+
+        // Inspect Position 2 (o3) while keeping context switcher intact
+        await p.locator('#mnemonicQuickInspector [data-pin-switch-occ="glyph-068ee:o3"]').click();
+        assert.equal(await p.locator('#detailScroll .mnemonic-glyph-svg .m-stroke.is-highlighted').count(), 4);
+        assert.equal(await p.locator('#detailScroll .mnemonic-glyph-svg .m-stroke.is-group-member').count(), 8);
+        assert.equal(await p.locator('#mnemonicQuickInspector [data-open-graph]').getAttribute('data-open-graph'), 'glyph-068ee:o3');
+        assert.equal(await p.locator('#mnemonicQuickInspector .m-occ-switcher').isVisible(), true);
+
+        // Return highlight to all 3 occurrences
+        await p.locator('#mnemonicQuickInspector [data-pin-highlight-all]').click();
+        assert.equal(await p.locator('#detailScroll .mnemonic-glyph-svg .m-stroke.is-highlighted').count(), 12);
+
+        // Sourced relationships on 聞 (valid rendered, invalid rejected, evidence collapsed)
+        await p.evaluate(() => { KanjiWorkspace.openKanji('聞'); KanjiWorkspace.tab('mnemonic'); });
+        await p.locator('#detailScroll .learning-mnemonic [data-mnemonic-anchor-idx][data-anchor-char="門"]').click();
+        const monText = await p.locator('#mnemonicQuickInspector').innerText();
+        assert(monText.includes('Họ biểu âm có nguồn: 門 · chung On モン'));
+        assert(!monText.includes('wrong type') && !monText.includes('non-Japanese') && !monText.includes('missing evidence'));
+        assert.equal(await p.locator('#mnemonicQuickInspector .m-tech-details').evaluate(el => el.open), false);
+
+        await p.locator('#detailScroll .learning-mnemonic [data-mnemonic-anchor-idx][data-anchor-char="耳"]').click();
+        const earText = await p.locator('#mnemonicQuickInspector').innerText();
+        assert(earText.includes('Quan hệ ngữ nghĩa có nguồn: 耳'));
+      } finally {
+        await ctx.close();
+        await fs.unlink(synthPath).catch(() => {});
+      }
+    });
+
     await check('Archived publication A->B, personal mnemonic precedence, FSRS and export/import survive unchanged', async () => {
       const f = JSON.parse(cp.execFileSync('python', ['tests/mnemonic-publication-fixture.py'], {
         encoding: 'utf8', maxBuffer: 8 * 1024 * 1024, env: { ...process.env, PYTHONIOENCODING: 'utf-8' },

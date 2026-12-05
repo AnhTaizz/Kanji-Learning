@@ -104,6 +104,7 @@
 .mnemonic-glyph-svg .m-stroke.m-c4 { stroke: var(--m-c4); }
 .mnemonic-glyph-svg .m-stroke.m-c5 { stroke: var(--m-c5); }
 .mnemonic-glyph-svg .m-stroke.is-dimmed { opacity: 0.18; }
+.mnemonic-glyph-svg .m-stroke.is-group-member { opacity: 0.52; stroke-width: 5.1; }
 .mnemonic-glyph-svg .m-stroke.is-highlighted { opacity: 1; stroke-width: 6.4; }
 .m-target-reset {
   width: 100%;
@@ -295,8 +296,26 @@
 .m-rel-meta { display: flex; flex-direction: column; min-width: 0; }
 .m-rel-meta strong { font-size: 11.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .m-rel-meta small { font-size: 10.5px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.m-related-more { align-self: flex-start; font-size: 11.5px; padding: 4px 10px; }
-.m-sourced-rel { font-size: 12px; color: var(--ink); }
+.m-related-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+.m-related-more,
+.m-related-collapse { align-self: flex-start; font-size: 11.5px; padding: 4px 10px; }
+.m-occ-switcher {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+.m-occ-btn { font-size: 11px; padding: 3px 8px; }
+.m-occ-btn.is-active {
+  border-color: var(--accent);
+  background: var(--soft);
+  color: var(--accent);
+}
+.m-sourced-rel p { margin: 2px 0; font-size: 12px; color: var(--ink); }
 .m-insp-actions { display: flex; flex-wrap: wrap; gap: 6px; padding-top: 2px; }
 .m-tech-details summary { font-size: 11px; color: var(--muted); cursor: pointer; }
 .m-tech-details p { margin: 4px 0 0; font-size: 11px; }

@@ -1,0 +1,135 @@
+{
+  "results": [
+    {
+      "suite": "rebuild.py",
+      "group": "data",
+      "status": "PASS",
+      "exitCode": 0,
+      "elapsedMs": 258141,
+      "stdout": "PASS: fresh rebuild and packaging without network/cache; deterministic output; curation survives repeated normalization; unsupported fields rejected; snapshot extraction/promotion/history/hash protection.\n",
+      "stderr": ""
+    },
+    {
+      "suite": "graph-browser.cjs",
+      "group": "browser",
+      "status": "PASS",
+      "exitCode": 0,
+      "elapsedMs": 10844,
+      "stdout": "PASS Cold file startup is offline and indexes real glyphs\nPASS Library selection opens a bounded graph and synchronizes details\nPASS Expand and collapse a branch\nPASS Click canonical node outside N5 without changing the library filter\nPASS Back, forward and breadcrumb history\nPASS Keyboard node navigation and a component outside JLPT\nPASS Contextual subtree differs from explicit independent glyph\nPASS Reverse lookup navigates a component back to containing kanji\nPASS DNA preserves the source hierarchy and repeated component instances\nPASS Hover/focus highlights actual stroke IDs in the original glyph\nPASS Pan and zoom controls work with the local SVG\nPASS Related glyphs use explicit level scope and bounded display\nPASS Dictionary radical mode has a real radical node, separate relation and source\nPASS Missing standalone decomposition is distinct from a source leaf\nPASS Partial components are labeled as incomplete shapes\nPASS An empty reverse result is explained\nPASS Desktop graph layout, source colors and data badges\nPASS Dark mode graph\nPASS Tablet graph layout\nPASS Mobile graph layout\nPASS Graph navigation preserves library state, notes and status\nPASS Export/import still retains graph-edited progress\nPASS Graph closes by Escape and returns keyboard focus\nPASS Measured graph operations remain bounded\nPASS No console errors or runtime HTTP requests\nPASS Touch selects a component node\n{\"pass\":26,\"fail\":0}\n",
+      "stderr": ""
+    },
+    {
+      "suite": "comparison-browser.cjs",
+      "group": "browser",
+      "status": "PASS",
+      "exitCode": 0,
+      "elapsedMs": 7390,
+      "stdout": "PASS Detail opens cross-level comparison without changing library filters\nPASS Curated length difference highlights real authored stroke IDs\nPASS Comparison supports two to four selected glyphs and a hard maximum\nPASS Self-selection search handles Han Viet and explicit missing data\nPASS Algorithmic suggestions are separate, bounded, and exclude the current node\nPASS Shared components highlight source occurrences; uncurated pairs have no invented diff map\nPASS Outside-JLPT component compares without fake canonical progress\nPASS Graph navigation and return preserve comparison and N5 filters\nPASS Graph occurrence context is kept instead of substituted by standalone glyph\nPASS Project mnemonic is labelled as authored association with source evidence\nPASS Personal mnemonic persists, clears and restores without changing project text\nPASS Bridge uses verified whole-word kana and qualified false friends\nPASS Missing bridge and Vietnamese fields stay explicit\nPASS Personal mnemonic export/import preserves legacy values and rejects bad input atomically\nPASS Desktop tablet mobile and light/dark comparisons fit the viewport\nPASS Offline runtime has no browser errors or network requests\n",
+      "stderr": ""
+    },
+    {
+      "suite": "workspace-browser.cjs",
+      "group": "browser",
+      "status": "PASS",
+      "exitCode": 0,
+      "elapsedMs": 18141,
+      "stdout": "PASS Offline cold start exposes one application shell and independent Library/detail regions\nPASS Journey A: final N5, immediate adjacent summary, structure, note, status and next\nPASS Library filters, text results, selection, scroll and detail tab survive all workspaces\nPASS Journey B: 吾 in 語 keeps exact occurrence and history across Compare and Explorer\nPASS Graph zoom, expansion and occurrence survive suspend/resume\nPASS Graph expansion uses whole workarea and restores inspector\nPASS Explorer query, criteria, controls and results survive mode changes\nPASS Journey C: pointer strokes, Top 10, chosen candidate and return preserve canvas/ranking\nPASS Global text query and selected Library character survive handwriting open/close\nPASS Journey D: curated differences, mnemonic, graph and original comparison preserved\nPASS Comparison 4 glyphs stays side by side at desktop and can be removed accessibly\nPASS Focus shows components, mnemonic and note, hides/reveals answers and navigates\nPASS Focus and Graph shortcuts work without mutating filters\nPASS Keyboard and Japanese IME never navigate or change status while composing/typing\nPASS Detail navigation is named, keyboard operable and keeps selected tab after changing character\nPASS Sidebar collapse, separator keyboard/pointer resizing, reset and reload preferences\nPASS Shortcut native dialog traps focus, Escape returns focus, accessible names exist\nPASS Practice retains the existing flashcard deck, traps focus, reveals and grades\nPASS Journey F: notes + mnemonic + unknown metadata + progress export/reload/import round trip\nPASS Invalid import stays atomic after workspace navigation\nPASS Required desktop/tablet/mobile portrait/landscape sizes and light/dark have no page overflow\nPASS Journey E: mobile filter → text → detail → graph → Library → canvas → saved note\nPASS All Phase 0–5 tools remain reachable on mobile and 4-way comparison is one readable column\nPASS 200% browser zoom via CDP fits a laptop without horizontal overflow\nPASS Reduced motion disables transitions and system focus outlines remain visible\nPASS Fullscreen unsupported/rejected paths explain browser fallback\nPASS ALL 2383 records remain available; last card opens immediate detail with no data truncation\nPASS No offline runtime HTTP, console or page errors throughout all journeys\n",
+      "stderr": ""
+    },
+    {
+      "suite": "practice-browser.cjs",
+      "group": "browser",
+      "status": "PASS",
+      "exitCode": 0,
+      "elapsedMs": 36500,
+      "stdout": "PASS Offline cold start does not initialize practice/FSRS state or mutate old mastery\nPASS Today dashboard has eligible counts, scope controls and no global fallback for unchecked levels\nPASS Daily settings save and empty due queue does not silently start new cards\nPASS New study creates a 10-card session; reveal records no review and grades only one card\nPASS Undo after skip restores the prior question, retains events and avoids duplicate grading\nPASS Vietnamese synonyms outside exact answers are self-assessed rather than marked incorrect\nPASS Curated Vietnamese MC has four distinct choices with a source answer and explicit review labels\nPASS Han Viet keeps tones exact; accentless input self-assesses and old status stays separate\nPASS Reverse Han Viet accepts a non-first valid homophone\nPASS Kana input supports katakana and curated kana multiple-choice is available\nPASS Unselected valid-looking reading is never automatically failed for 学生\nPASS Per-character reading uses manually aligned context and retains source reading evidence\nPASS Vocabulary meaning answer is sense-specific; reverse direction uses self-assessment\nPASS Sentence cloze hides target furigana, preserves exact surface and labels editorial provenance\nPASS Context word choice does not reject another plausible word automatically\nPASS Confusion card shows actual focus strokes and opens comparison then returns\nPASS Builder preserves repeated tokens and keyboard placement; grading uses occurrence positions\nPASS Builder recall reset/undo/hint are touch-friendly and hint is recorded as assisted\nPASS Builder drag and drop targets source slots without reusing the same token\nPASS Stroke animation uses exact paths/transforms, first step, pause/replay and speed controls\nPASS Guided tracing records synthetic mouse Pointer Events, undo/reset and all guide modes\nPASS Free recall hides model and accessibility label, reveals glyph/count/experimental candidates\nPASS Input, assistance state and exact question survive graph/return and pause/reload/resume\nPASS Japanese IME Enter does not submit or change workspace\nPASS Export/import roundtrip is idempotent and old backup retains SRS/unknown records/notes\nPASS Malformed SRS import validates atomically without replacing progress or reviews\nPASS Storage quota during rating preserves history and current draft for backup/retry\nPASS A concurrent tab change prevents overwriting another stored progress envelope\nPASS Mobile/dark practice has no horizontal overflow and keeps accessible controls\nPASS Emulated touch traces without scrolling; pointer cancellation keeps no unfinished stroke\nPASS Malformed stored namespace remains byte-for-byte recoverable after reload\nPASS Unreadable progress storage blocks writes and import without overwriting inaccessible bytes\nPASS No runtime HTTP or console/page errors in all primary practice flows\n",
+      "stderr": ""
+    },
+    {
+      "suite": "workspace-contrast.cjs",
+      "group": "browser",
+      "status": "PASS",
+      "exitCode": 0,
+      "elapsedMs": 2391,
+      "stdout": "{\"results\":[{\"theme\":\"light\",\"fg\":\"#202c3b\",\"bg\":\"#fff\",\"tokens\":\"ink/panel\",\"ratio\":14.142924193073757,\"status\":\"PASS\"},{\"theme\":\"light\",\"fg\":\"#526174\",\"bg\":\"#fff\",\"tokens\":\"muted/panel\",\"ratio\":6.323708513479427,\"status\":\"PASS\"},{\"theme\":\"light\",\"fg\":\"#245c7c\",\"bg\":\"#fff\",\"tokens\":\"accent/panel\",\"ratio\":7.249080118228307,\"status\":\"PASS\"},{\"theme\":\"light\",\"fg\":\"#14734d\",\"bg\":\"#e7f5ed\",\"tokens\":\"green/greenbg\",\"ratio\":5.204953891325751,\"status\":\"PASS\"},{\"theme\":\"light\",\"fg\":\"#8f5c0b\",\"bg\":\"#fff4dc\",\"tokens\":\"amber/amberbg\",\"ratio\":5.191067419474894,\"status\":\"PASS\"},{\"theme\":\"dark\",\"fg\":\"#edf2f7\",\"bg\":\"#1e2833\",\"tokens\":\"ink/panel\",\"ratio\":13.255969455493544,\"status\":\"PASS\"},{\"theme\":\"dark\",\"fg\":\"#b3c0cf\",\"bg\":\"#1e2833\",\"tokens\":\"muted/panel\",\"ratio\":8.074939237300217,\"status\":\"PASS\"},{\"theme\":\"dark\",\"fg\":\"#9bd3ef\",\"bg\":\"#1e2833\",\"tokens\":\"accent/panel\",\"ratio\":9.212654038334291,\"status\":\"PASS\"},{\"theme\":\"dark\",\"fg\":\"#79d6a8\",\"bg\":\"#203d32\",\"tokens\":\"green/greenbg\",\"ratio\":6.759012163688115,\"status\":\"PASS\"},{\"theme\":\"dark\",\"fg\":\"#f1c46e\",\"bg\":\"#46371e\",\"tokens\":\"amber/amberbg\",\"ratio\":7.044803968506926,\"status\":\"PASS\"}],\"scope\":\"Core normal-text color tokens, WCAG sRGB luminance formula; 4.5:1 threshold. Not a complete screen reader or WCAG conformance audit.\"}\n",
+      "stderr": ""
+    },
+    {
+      "suite": "phase10-3-browser.cjs",
+      "group": "browser",
+      "status": "PASS",
+      "exitCode": 0,
+      "elapsedMs": 6937,
+      "stdout": "PASS Navigation correctness: 日 -> Graph -> Library -> 国 -> Graph shows 国 (1 click)\nPASS Clicking graph nodes navigates immediately, opens compact inspector, resets scroll, and expand buttons keep selection\nPASS Graph -> Focus keeps exact Kanji, has zero duplicate mnemonic, zero inherited scroll, and hides answers without leaks\nPASS Compact Kanji tiles have no visible status text, soft status tints, and distinct selection border\nPASS Quick filters N5/N4 switch in 1 click and wide Filter Modal (800-1000px) keeps workspace intact\nPASS 214-Radical Picker has exact 214 unique radicals and basic Component Picker has zero duplicate characters across the entire list\nPASS DNA of 日 and 出 has no fake leaf buttons and no \"Chưa rõ\" clutter\nPASS Simple Review UX: 1-click cold start, 6 presets, and Free Practice does not mutate FSRS history\nPASS Vocabulary diversity for 日 avoids 5 weekday words in overview\nPASS Capture 1920x1080, mobile 390x844 and dark mode with zero overflow and zero runtime errors\n",
+      "stderr": ""
+    },
+    {
+      "suite": "phase10-4-followup-browser.cjs",
+      "group": "enrichment",
+      "status": "PASS",
+      "exitCode": 0,
+      "elapsedMs": 21953,
+      "stdout": "PASS All recall tasks default to self-recall; Space flips and 1–4 grade once with FSRS metadata intact\nPASS Optional input, assisted lookup, session resume and undo remain explicit paths\nPASS An older unfinished input draft without responseMode remains visible without a migration write\nPASS Whole word cards open exact lexical forms; Kanji clicks and Back restore selected content\nPASS DNA depth, expansion, zoom, pointer anchor, Fit and Back operate on the visible tree\nPASS Explorer begins with results, has separate pickers and all 214 unique radicals with consistent 禾\nPASS DNA Fit contains every node on desktop/mobile and refits on resize; missing source disables irrelevant controls\nPASS N2/N1 overview words have authored Vietnamese; Nom references are excluded from accepted Han Viet answers\nDNA background drag fixture 1440 {\"x\":1313.88,\"y\":229.92000000000002,\"tag\":\"DIV\",\"id\":\"graphDna\",\"previousFixtureHit\":{\"tag\":\"DIV\",\"id\":\"graphDna\",\"className\":\"graph-dna\",\"inDna\":true,\"button\":false}}\nPASS DNA redraw preserves visible root and manual camera across depth, branches and Word at 1440\nDNA background drag fixture 390 {\"x\":352.92,\"y\":317.2,\"tag\":\"LI\",\"id\":\"\",\"previousFixtureHit\":{\"tag\":\"DIV\",\"id\":\"\",\"className\":\"graph-zoom\",\"inDna\":false,\"button\":false}}\nPASS DNA redraw preserves visible root and manual camera across depth, branches and Word at 390\nPASS Learning hierarchy stays visible across desktop/mobile themes, including representative N2/N1\nPASS Offline activity has no HTTP requests or uncaught browser errors\n",
+      "stderr": ""
+    },
+    {
+      "suite": "dictionary-handwriting-browser.cjs",
+      "group": "dictionary",
+      "status": "PASS",
+      "exitCode": 0,
+      "elapsedMs": 6907,
+      "stdout": "PASS Deconjugation engine resolves Japanese inflected forms and retains direct matches\nPASS Unified top-bar search shows quick dictionary + deconjugation results and opens word workspace\nPASS Multi-char handwriting composer stays lazy, composes 動物, shows dictionary matches and opens word\nPASS Mobile 390x844 and dark mode have zero horizontal overflow and zero errors\n{\"pass\":4,\"fail\":0}\n",
+      "stderr": ""
+    },
+    {
+      "suite": "dictionary-integration.py",
+      "group": "integration",
+      "status": "PASS",
+      "exitCode": 0,
+      "elapsedMs": 26110,
+      "stdout": "",
+      "stderr": "test_all_7149_original_mnemonic_ids_labels_and_texts_survive (__main__.IntegrationTests) ... ok\ntest_canonical_bundle_and_counts_are_unchanged (__main__.IntegrationTests) ... ok\ntest_every_baseline_offline_knowledge_dataset_is_unchanged (__main__.IntegrationTests) ... ok\ntest_graph_dna_occurrences_and_fsrs_personal_runtime_stay_at_main (__main__.IntegrationTests) ... ok\ntest_official_full_packager_is_used_without_hotfix_patchers (__main__.IntegrationTests) ... ok\ntest_source_mnemonics_equal_the_frozen_shipped_payload (__main__.IntegrationTests) ... ok\n\n----------------------------------------------------------------------\nRan 6 tests in 22.743s\n\nOK\n"
+    },
+    {
+      "suite": "mnemonic-catalog.py",
+      "group": "mnemonic-engine",
+      "status": "PASS",
+      "exitCode": 0,
+      "elapsedMs": 27937,
+      "stdout": "",
+      "stderr": "test_append_revision_preserves_original_and_content_change_needs_new_id (__main__.CatalogTests) ... ok\ntest_bounded_253_queue_29_pilot_and_seed_before_screening (__main__.CatalogTests) ... ok\ntest_candidate_assistant_approval_and_unresolved_preferences_are_rejected (__main__.CatalogTests) ... ok\ntest_committed_publications_are_an_append_only_prefix (__main__.CatalogTests) ... ok\ntest_context_recursive_repeated_variant_partial_and_supplementary (__main__.CatalogTests) ... ok\ntest_deterministic_outputs_with_hash_seeds_and_sockets_denied (__main__.CatalogTests) ... ok\ntest_false_roles_and_cross_context_anchor_citations_are_rejected (__main__.CatalogTests) ... ok\ntest_formatting_is_idempotent_and_never_inserts_glyphs_or_meaning (__main__.CatalogTests) ... ok\ntest_frozen_7149_original_ids_texts_labels_and_order (__main__.CatalogTests) ... ok\ntest_history_deletion_or_mutation_fails_and_active_id_cannot_skip_recording (__main__.CatalogTests) ... ok\ntest_legacy_text_order_and_unknown_schema_fields_fail_closed (__main__.CatalogTests) ... ok\ntest_license_locator_and_japanese_scope_gates (__main__.CatalogTests) ... ok\ntest_meaning_hint_cannot_be_primary_even_with_explicit_approval (__main__.CatalogTests) ... ok\ntest_modified_licensed_text_requires_a_separate_attributed_derivative (__main__.CatalogTests) ... ok\ntest_no_n3_n1_curation_or_more_than_thirty_pilot (__main__.CatalogTests) ... ok\ntest_ordered_selection_never_approves_or_promotes_target_only_hint (__main__.CatalogTests) ... ok\ntest_owner_decision_can_publish_one_primary_without_three_variants (__main__.CatalogTests) ... ok\ntest_partial_and_source_original_variant_labels_cannot_be_whole_anchors (__main__.CatalogTests) ... ok\ntest_primary_needs_real_formatted_target_and_owner_confirmed_useful_shape (__main__.CatalogTests) ... ok\ntest_publication_a_to_b_preserves_exact_x_snapshot_and_attribution (__main__.CatalogTests) ... ok\ntest_real_first_pack_is_exactly_six_unchanged_owner_approved_revisions (__main__.CatalogTests) ... ok\ntest_release_preparation_is_explicit_read_only_and_cannot_create_owner_approval (__main__.CatalogTests) ... ok\ntest_reused_phonetic_source_claims_require_pinned_readings_and_context (__main__.CatalogTests) ... ok\ntest_stable_canonical_data_research_goldens_progress_and_fsrs_sources_are_unchanged (__main__.CatalogTests) ... ok\ntest_supplementary_anchor_offsets_are_codepoints_not_utf16 (__main__.CatalogTests) ... ok\ntest_unapproved_prose_is_absent_from_published_projection (__main__.CatalogTests) ... ok\n\n----------------------------------------------------------------------\nRan 26 tests in 26.864s\n\nOK\n"
+    },
+    {
+      "suite": "mnemonic-engine.cjs",
+      "group": "mnemonic-engine",
+      "status": "PASS",
+      "exitCode": 0,
+      "elapsedMs": 5563,
+      "stdout": "PASS Every one of 7149 legacy IDs and frozen indices resolves its exact original text\nPASS Actual owner-approved pack defaults only the six allowed characters and preserves source/legacy choices\nPASS Personal and explicit legacy choices outrank a synthetic approved new default without mutation\nPASS Unresolved IDs/indices remain recoverable; a known legacy index is never mapped through a new list\nPASS Candidate, reference-only license, changed legacy order and meaning-only primary are rejected\nPASS Resolver preserves repeated source occurrences, partial gaps, variants and supplementary Unicode\nPASS Python build resolver and offline runtime dossiers agree across all 253 scoped glyphs and context fixtures\nPASS A primary X remains resolvable from the publication archive after B replaces it with Y\n",
+      "stderr": ""
+    },
+    {
+      "suite": "mnemonic-browser.cjs",
+      "group": "mnemonic-engine",
+      "status": "PASS",
+      "exitCode": 0,
+      "elapsedMs": 16406,
+      "stdout": "PASS Cold display has personal precedence, frozen ID/index lookup and no implicit storage write\nPASS Fixture creates real FSRS schedule, archived history and a graded-content identity before mnemonic actions\nPASS User legacy cycling keeps frozen index, personal history, unknown metadata and FSRS/archive unchanged\nPASS Source component lesson opens its contextual Graph occurrence, preserves Back and has no horizontal overflow\nPASS Export/import round-trip preserves personal selections, supplementary/unknown records, FSRS checkpoint and archive identities\nPASS Production HTML contains no new unapproved candidate catalog items\nPASS Isolated synthetic owner-approved pack displays a new default and explicit choices without remapping legacy index\nPASS A to B publication lifecycle keeps selected archived X, import/export, FSRS schedule/history and archive identity\n",
+      "stderr": ""
+    },
+    {
+      "suite": "mnemonic-approved-pack-browser.cjs",
+      "group": "mnemonic-engine",
+      "status": "PASS",
+      "exitCode": 0,
+      "elapsedMs": 13781,
+      "stdout": "PASS 1366: actual approved 休 is the untouched primary with target/source metadata\nPASS 1366: actual approved 聞 is the untouched primary with target/source metadata\nPASS 1366: actual approved 読 is the untouched primary with target/source metadata\nPASS 1366: actual approved 明 is the untouched primary with target/source metadata\nPASS 1366: actual approved 問 is the untouched primary with target/source metadata\nPASS 1366: actual approved 本 is the untouched primary with target/source metadata\nPASS 1366: reading six defaults creates no progress or FSRS state\nPASS 390: actual approved 休 is the untouched primary with target/source metadata\nPASS 390: actual approved 聞 is the untouched primary with target/source metadata\nPASS 390: actual approved 読 is the untouched primary with target/source metadata\nPASS 390: actual approved 明 is the untouched primary with target/source metadata\nPASS 390: actual approved 問 is the untouched primary with target/source metadata\nPASS 390: actual approved 本 is the untouched primary with target/source metadata\nPASS 390: reading six defaults creates no progress or FSRS state\nPASS Explicit real-primary choices for all six survive reload without initializing FSRS\nPASS Actual six-primary pack preserves selected legacy ID/index and personal mnemonic on import/export with nonempty FSRS/archive\n",
+      "stderr": ""
+    }
+  ],
+  "summary": {
+    "pass": 14,
+    "fail": 0,
+    "pending": 0
+  }
+}

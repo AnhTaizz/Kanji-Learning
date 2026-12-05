@@ -1,9 +1,15 @@
 'use strict';
 window.KanjiMnemonicUI = (() => {
-  const SVG_NS = 'http://www.w3.org/2000/svg';
   const LEVEL_ORDER = { N5: 1, N4: 2, N3: 3, N2: 4, N1: 5 };
+  const RELATED_INITIAL = 8;
+  const RELATED_STEP = 16;
+  const RELATED_MAX = 72;
+  const ALLOWED_REL_STATUS = new Set(['source-claim', 'corroborated', 'approved']);
+
+  // Each node stores { groupIds: string[], activeId: string, highlightMode: 'group' | 'single' }
   const activePinByNode = new Map();
-  const expandedRelated = new Set();
+  const lastTriggerByNode = new Map();
+  const relatedLimitByOcc = new Map();
 
   function graph() { return window.KanjiLearning?.graph; }
   function catalog() { return window.KanjiLearningUI?.mnemonicCatalog; }
@@ -99,7 +105,6 @@ window.KanjiMnemonicUI = (() => {
       }
       return slots;
     }
-    // Non-anchored / legacy glyphs: color direct non-partial named components cleanly without inventing unassigned parts
     let idx = 0;
     for (const occ of (dossier?.components || [])) {
       if (occ.direct && !occ.partial && occ.character && occ.strokeIds?.length) {
@@ -118,9 +123,7 @@ window.KanjiMnemonicUI = (() => {
     const strokeSlot = new Map();
     const strokePrimaryOcc = new Map();
 
-    // Assign colors first by deepest or anchored occurrences for exact correspondence
     const colorSources = (dossier?.components || []).filter(o => slotMap.has(o.occurrenceId));
-    // Prefer direct/anchored occurrences; deepest child refines pointer hit-testing
     for (const occ of colorSources) {
       if (anchoredOccIds?.size && !anchoredOccIds.has(occ.occurrenceId)) continue;
       const cSlot = slotMap.get(occ.occurrenceId);
@@ -128,7 +131,6 @@ window.KanjiMnemonicUI = (() => {
         if (!strokeSlot.has(sid)) strokeSlot.set(sid, cSlot);
       }
     }
-    // Deepest occurrence owning each stroke for SVG pointer interaction
     const byDepthDesc = (dossier?.components || []).slice().sort((a, b) => b.depth - a.depth);
     for (const occ of byDepthDesc) {
       for (const sid of occ.strokeIds) {
@@ -158,6 +160,26 @@ window.KanjiMnemonicUI = (() => {
     }).join('');
     const cls = slot !== undefined && slot !== null ? `m-mini-svg m-c${slot}` : 'm-mini-svg';
     return `<svg class="${cls}" viewBox="${esc(glyph.viewBox)}" aria-hidden="true">${paths}</svg>`;
+  }
+
+  function validSourcedRelationship(rel, targetNodeId, occ) {
+    if (!rel || typeof rel !== 'object' || rel.partial) return false;
+    if (!['phonetic-relationship', 'semantic-relationship'].includes(rel.type)) return false;
+    if (rel.locale !== 'Japanese') return false;
+    if (typeof rel.explicitClaim !== 'string' || !rel.explicitClaim.trim()) return false;
+    if (!ALLOWED_REL_STATUS.has(rel.status)) return false;
+    if (!Array.isArray(rel.evidenceRefs) || !rel.evidenceRefs.length) return false;
+    if (!rel.evidenceRefs.every(ref => ref && typeof ref.sourceId === 'string' && ref.sourceId.trim() && typeof ref.locator === 'string' && ref.locator.trim())) return false;
+    if (rel.subject && rel.subject !== targetNodeId) return false;
+    if (rel.occurrenceId && rel.occurrenceId !== occ.occurrenceId) return false;
+    if (rel.object && occ.character && rel.object !== occ.character) return false;
+    if (rel.type === 'phonetic-relationship') {
+      if (!Array.isArray(rel.targetReadings) || !rel.targetReadings.length) return false;
+      if (!Array.isArray(rel.componentReadings) || !rel.componentReadings.length) return false;
+      const overlap = rel.targetReadings.some(r => rel.componentReadings.includes(r));
+      if (!overlap) return false;
+    }
+    return true;
   }
 
   function relatedForComponent(targetNodeId, occurrenceId, currentItem) {
@@ -196,20 +218,27 @@ window.KanjiMnemonicUI = (() => {
       (a.frequency ?? 99999) - (b.frequency ?? 99999)
     );
 
-    const relationships = Array.isArray(currentItem?.relationships) ? currentItem.relationships : [];
-    const phonetic = [
-      ...(dossier.phoneticRelationships || []),
-      ...relationships.filter(r => r.kind === 'phonetic' && (!r.occurrenceId || r.occurrenceId === occurrenceId)),
+    const candidates = [
+      ...(Array.isArray(currentItem?.relationships) ? currentItem.relationships : []),
+      ...(Array.isArray(dossier.phoneticRelationships) ? dossier.phoneticRelationships : []),
+      ...(Array.isArray(dossier.semanticRelationships) ? dossier.semanticRelationships : []),
     ];
-    const semantic = [
-      ...(dossier.semanticRelationships || []),
-      ...relationships.filter(r => r.kind === 'semantic' && (!r.occurrenceId || r.occurrenceId === occurrenceId)),
-    ];
+    const phonetic = [];
+    const semantic = [];
+    const relKeys = new Set();
+    for (const r of candidates) {
+      if (!validSourcedRelationship(r, targetNodeId, occ)) continue;
+      const key = `${r.type}|${r.subject || ''}|${r.object || ''}|${r.occurrenceId || ''}|${r.evidenceRefs.map(x => `${x.sourceId}#${x.locator}`).join(',')}`;
+      if (relKeys.has(key)) continue;
+      relKeys.add(key);
+      if (r.type === 'phonetic-relationship') phonetic.push(r);
+      else semantic.push(r);
+    }
 
     return { partial: false, occ, sharedShape, phonetic, semantic };
   }
 
-  function inspectOccurrence(targetNodeId, occurrenceId, currentItem, slotMap) {
+  function inspectOccurrence(targetNodeId, occurrenceId, currentItem, slotMap, pinContext = null) {
     const g = graph(), cat = catalog();
     if (!g || !cat) return '';
     const dossier = cat.resolver.dossier(targetNodeId, { knownNodeIds: knownNodeIds() });
@@ -220,10 +249,17 @@ window.KanjiMnemonicUI = (() => {
     const know = g.knowledge(occ.physicalNodeId);
     const slot = slotMap?.get(occurrenceId) ?? null;
 
+    const groupIds = Array.isArray(pinContext?.groupIds) && pinContext.groupIds.length > 1 ? pinContext.groupIds : null;
+    const highlightMode = groupIds && pinContext?.highlightMode === 'group' ? 'group' : 'single';
+    const miniStrokes = groupIds && highlightMode === 'group'
+      ? dossier.components.filter(o => groupIds.includes(o.occurrenceId)).flatMap(o => o.strokeIds)
+      : occ.strokeIds;
+
     const badges = [];
     badges.push(occ.direct ? 'Thành phần trực tiếp' : 'Thành phần lồng nhau');
     if (occ.variant) badges.push('Biến thể');
     if (occ.partial) badges.push('Một phần');
+    if (groupIds) badges.push(`${groupIds.length} vị trí trong chữ`);
     if (physical?.jlptLevel) badges.push(physical.jlptLevel);
 
     const isKnown = physical?.jlptLevel && statusOf(physical.character) === 'mastered';
@@ -248,17 +284,33 @@ window.KanjiMnemonicUI = (() => {
     if (!occ.partial && occ.onyomi?.length) readingBits.push(`<span><b>On:</b> <span lang="ja">${readHtml(occ.onyomi)}</span></span>`);
     if (!occ.partial && occ.kunyomi?.length) readingBits.push(`<span><b>Kun:</b> <span lang="ja">${readHtml(occ.kunyomi)}</span></span>`);
 
+    const groupSwitcherHtml = groupIds
+      ? `<div class="m-occ-switcher" role="group" aria-label="Chọn vị trí thành phần trong chữ ${esc(dossier.character)}">
+          <button type="button" class="btn m-occ-btn${highlightMode === 'group' ? ' is-active' : ''}" data-pin-highlight-all="${esc(targetNodeId)}" aria-pressed="${highlightMode === 'group'}">Tất cả (${groupIds.length} vị trí)</button>
+          ${groupIds.map((gid, i) => {
+            const o = dossier.components.find(x => x.occurrenceId === gid);
+            const active = highlightMode === 'single' && gid === occ.occurrenceId;
+            return `<button type="button" class="btn m-occ-btn${active ? ' is-active' : ''}" data-pin-switch-occ="${esc(gid)}" data-pin-node="${esc(targetNodeId)}" aria-pressed="${active}">Vị trí ${i + 1}${o?.direct ? '' : ' (lồng)'}</button>`;
+          }).join('')}
+        </div>`
+      : '';
+
     const rel = relatedForComponent(targetNodeId, occurrenceId, currentItem);
-    const showMax = expandedRelated.has(occurrenceId) ? 24 : 8;
-    const shownRel = rel?.sharedShape?.slice(0, showMax) || [];
+    const totalRel = rel?.sharedShape?.length || 0;
+    const currentLimit = Math.min(RELATED_MAX, relatedLimitByOcc.get(occurrenceId) || RELATED_INITIAL);
+    const shownRel = rel?.sharedShape?.slice(0, currentLimit) || [];
+    const maxReachable = Math.min(totalRel, RELATED_MAX);
+    const canExpand = shownRel.length < maxReachable;
+    const nextBatch = canExpand ? Math.min(RELATED_STEP, maxReachable - shownRel.length) : 0;
+    const canCollapse = shownRel.length > RELATED_INITIAL;
 
     const relHtml = occ.partial
       ? '<p class="hint">Không liệt kê Kanji chung hình cho phần nét chưa hoàn chỉnh.</p>'
       : shownRel.length
         ? `<div class="m-related-block">
             <div class="m-related-head">
-              <strong>Chung hình thể (${esc(occ.character || '?')}) · ${rel.sharedShape.length} chữ</strong>
-              <small>Ưu tiên theo tiến độ &amp; cấp độ</small>
+              <strong>Chung hình thể (${esc(occ.character || '?')}) · ${totalRel} chữ</strong>
+              <small>Ưu tiên theo tiến độ &amp; cấp độ${totalRel > shownRel.length ? ` · đang hiện ${shownRel.length}` : ''}</small>
             </div>
             <div class="m-related-grid">${shownRel.map(r => {
               const st = statusOf(r.character);
@@ -267,21 +319,38 @@ window.KanjiMnemonicUI = (() => {
                 <span class="m-rel-meta"><strong>${esc(r.hanViet || '—')}</strong><small>${esc((r.shortMeaningVi || 'Thiếu nghĩa').slice(0, 26))} · ${esc(r.jlptLevel)}</small></span>
               </button>`;
             }).join('')}</div>
-            ${rel.sharedShape.length > showMax ? `<button type="button" class="btn m-related-more" data-related-more="${esc(occurrenceId)}">Xem thêm (${rel.sharedShape.length - showMax} chữ)</button>` : ''}
+            ${(canExpand || canCollapse || totalRel > RELATED_MAX) ? `<div class="m-related-controls">
+              ${canExpand ? `<button type="button" class="btn m-related-more" data-related-more="${esc(occurrenceId)}">Xem thêm (+${nextBatch} · còn ${totalRel - shownRel.length} chữ)</button>` : ''}
+              ${canCollapse ? `<button type="button" class="btn m-related-collapse" data-related-collapse="${esc(occurrenceId)}">Thu gọn</button>` : ''}
+              ${!canExpand && totalRel > RELATED_MAX ? `<span class="hint">Đã hiện tối đa ${shownRel.length}/${totalRel} chữ gần nhất.</span>` : ''}
+            </div>` : ''}
           </div>`
         : '<p class="hint">Chưa có chữ JLPT khác chung thành phần đầy đủ này.</p>';
 
     const sourcedPhoneticHtml = rel?.phonetic?.length
-      ? `<div class="m-sourced-rel"><strong>Họ biểu âm có nguồn:</strong> ${esc(rel.phonetic.map(x => x.label || x.character || '').join(', '))}</div>`
+      ? `<div class="m-sourced-rel">${rel.phonetic.map(r => {
+          const overlap = r.targetReadings.filter(x => r.componentReadings.includes(x));
+          return `<p><strong>Họ biểu âm có nguồn:</strong> <span lang="ja">${esc(r.object || occ.character)}</span> · chung On <span lang="ja">${esc(overlap.join('・'))}</span></p>`;
+        }).join('')}</div>`
       : '';
     const sourcedSemanticHtml = rel?.semantic?.length
-      ? `<div class="m-sourced-rel"><strong>Quan hệ ngữ nghĩa có nguồn:</strong> ${esc(rel.semantic.map(x => x.label || x.character || '').join(', '))}</div>`
+      ? `<div class="m-sourced-rel">${rel.semantic.map(r =>
+          `<p><strong>Quan hệ ngữ nghĩa có nguồn:</strong> <span lang="ja">${esc(r.object || occ.character)}</span>${r.summaryVi ? ' — ' + esc(r.summaryVi) : ''}</p>`
+        ).join('')}</div>`
       : '';
+
+    const relRefs = [...(rel?.phonetic || []), ...(rel?.semantic || [])]
+      .map(r => `${r.type}: ${r.evidenceRefs.map(x => `${x.sourceId}#${x.locator}`).join(', ')} (${r.explicitClaim})`)
+      .join(' · ');
+
+    const strokeSummary = groupIds && highlightMode === 'group'
+      ? `${miniStrokes.length} nét (${groupIds.length} vị trí)`
+      : `${occ.strokeIds.length} nét`;
 
     return `<article class="mnemonic-inspector-card" data-active-occurrence="${esc(occurrenceId)}">
       <div class="m-insp-head">
         <div class="m-insp-glyph-wrap">
-          ${miniOccurrenceSvg(glyph, occ.strokeIds, slot)}
+          ${miniOccurrenceSvg(glyph, miniStrokes, slot)}
           <div>
             <div class="m-insp-title">
               <strong lang="ja">${esc(occ.character || 'Nhóm nét')}</strong>
@@ -292,11 +361,12 @@ window.KanjiMnemonicUI = (() => {
         </div>
         <button type="button" class="btn m-insp-close" data-inspector-close="${esc(targetNodeId)}" aria-label="Đóng chi tiết thành phần">×</button>
       </div>
+      ${groupSwitcherHtml}
       ${meaningHtml}
       ${variantRadical ? `<p class="hint">Thuộc bộ thủ nguồn: <b lang="ja">${esc(variantRadical.character)}</b> (${esc(variantRadical.hanViet || '')}${variantRadical.meaningVi ? ' — ' + esc(variantRadical.meaningVi) : ''}).</p>` : ''}
       ${readingBits.length ? `<div class="m-insp-readings">${readingBits.join('')}</div>` : (!occ.partial ? '<p class="hint">Chưa có âm On/Kun độc lập cho thành phần này.</p>' : '')}
       ${subPartsText ? `<p class="m-insp-sub"><b>Cấu tạo thành phần:</b> <span lang="ja">${esc(subPartsText)}</span></p>` : ''}
-      <p class="hint m-insp-familiarity">${esc(familiarityLabel)} · ${occ.strokeIds.length} nét trong chữ ${esc(dossier.character)}</p>
+      <p class="hint m-insp-familiarity">${esc(familiarityLabel)} · ${esc(strokeSummary)} trong chữ ${esc(dossier.character)}</p>
       ${relHtml}
       ${sourcedPhoneticHtml}
       ${sourcedSemanticHtml}
@@ -306,37 +376,66 @@ window.KanjiMnemonicUI = (() => {
       </div>
       <details class="m-tech-details">
         <summary>Chi tiết kỹ thuật &amp; nguồn</summary>
-        <p class="hint">Occurrence: ${esc(occ.occurrenceId)} · Node: ${esc(occ.physicalNodeId)} · Nguồn: ${esc(occ.sourceId)} (${esc(occ.evidenceLocator)}) · Nhóm nét: ${esc(occ.sourceGroupIds.join(', '))}</p>
+        <p class="hint">Occurrence: ${esc(occ.occurrenceId)} · Node: ${esc(occ.physicalNodeId)} · Nguồn: ${esc(occ.sourceId)} (${esc(occ.evidenceLocator)}) · Nhóm nét: ${esc(occ.sourceGroupIds.join(', '))}${relRefs ? ' · Quan hệ nguồn: ' + esc(relRefs) : ''}</p>
       </details>
     </article>`;
   }
 
-  function applyHighlight(scopeEl, dossier, occurrenceIds, targetNodeId) {
-    if (!scopeEl) return;
-    const oids = (occurrenceIds || []).filter(Boolean);
-    const strokeSet = new Set();
-    for (const oid of oids) {
+  function strokeIdsForOccurrences(dossier, ids) {
+    const set = new Set();
+    for (const oid of (ids || [])) {
       const occ = dossier?.components?.find(o => o.occurrenceId === oid);
-      if (occ) for (const sid of occ.strokeIds) strokeSet.add(sid);
+      if (occ) for (const sid of occ.strokeIds) set.add(sid);
     }
-    const active = strokeSet.size > 0;
+    return set;
+  }
+
+  function applyHighlight(scopeEl, dossier, activeIds, targetNodeId, groupIds = null) {
+    if (!scopeEl) return;
+    const oids = (activeIds || []).filter(Boolean);
+    const grpIds = (groupIds || []).filter(Boolean);
+    const activeSet = strokeIdsForOccurrences(dossier, oids);
+    const groupSet = strokeIdsForOccurrences(dossier, grpIds);
+    const hasActive = activeSet.size > 0;
+    const hasGroup = groupSet.size > 0;
+
     scopeEl.querySelectorAll('.m-stroke').forEach(path => {
       const sid = path.dataset.mStroke;
-      path.classList.toggle('is-highlighted', active && strokeSet.has(sid));
-      path.classList.toggle('is-dimmed', active && !strokeSet.has(sid));
+      const inActive = hasActive && activeSet.has(sid);
+      const inGroupOnly = !inActive && hasGroup && groupSet.has(sid);
+      path.classList.toggle('is-highlighted', inActive);
+      path.classList.toggle('is-group-member', inGroupOnly);
+      path.classList.toggle('is-dimmed', (hasActive || hasGroup) && !inActive && !inGroupOnly);
     });
-    const oidSet = new Set(oids);
+
+    const matchSet = new Set([...oids, ...grpIds]);
     scopeEl.querySelectorAll('[data-mnemonic-anchor-idx]').forEach(btn => {
       const btnOids = (btn.dataset.occurrenceIds || '').split(',').filter(Boolean);
-      const isMatch = oids.length ? btnOids.some(id => oidSet.has(id)) : btn.dataset.anchorKind === 'target';
-      btn.setAttribute('aria-pressed', String(Boolean(oids.length && isMatch)));
-      btn.classList.toggle('is-active', Boolean(oids.length && isMatch));
+      const isMatch = matchSet.size ? btnOids.some(id => matchSet.has(id)) : btn.dataset.anchorKind === 'target';
+      btn.setAttribute('aria-pressed', String(Boolean(matchSet.size && isMatch)));
+      btn.classList.toggle('is-active', Boolean(matchSet.size && isMatch));
     });
     scopeEl.querySelectorAll('[data-inspector-occurrence]').forEach(btn => {
-      const match = oidSet.has(btn.dataset.inspectorOccurrence);
+      const match = matchSet.has(btn.dataset.inspectorOccurrence);
       btn.setAttribute('aria-pressed', String(match));
       btn.classList.toggle('is-active', match);
     });
+  }
+
+  function normalizePin(nodeId, dossier) {
+    const raw = activePinByNode.get(nodeId);
+    if (!raw) return null;
+    const validSet = new Set((dossier?.components || []).map(o => o.occurrenceId));
+    const groupIds = (raw.groupIds || []).filter(id => validSet.has(id));
+    if (!groupIds.length) {
+      activePinByNode.delete(nodeId);
+      return null;
+    }
+    const activeId = validSet.has(raw.activeId) ? raw.activeId : groupIds[0];
+    const highlightMode = groupIds.length > 1 && raw.highlightMode === 'group' ? 'group' : 'single';
+    const next = { groupIds, activeId, highlightMode };
+    activePinByNode.set(nodeId, next);
+    return next;
   }
 
   function resolveActiveItem(nodeId) {
@@ -356,25 +455,21 @@ window.KanjiMnemonicUI = (() => {
     const slots = componentColorSlots(dossier, anchoredInfo);
     const directComps = dossier.components.filter(o => o.direct);
     const nestedComps = dossier.components.filter(o => !o.direct);
-
-    let pinnedOid = activePinByNode.get(nodeId) || null;
-    if (pinnedOid && !dossier.components.some(o => o.occurrenceId === pinnedOid)) {
-      pinnedOid = null;
-      activePinByNode.delete(nodeId);
-    }
+    const pin = normalizePin(nodeId, dossier);
+    const activeOid = pin?.activeId || null;
+    const activeGroupSet = new Set(pin?.highlightMode === 'group' ? pin.groupIds : activeOid ? [activeOid] : []);
 
     const chipBtn = (occ, seqLabel = '') => {
       const slot = slots.get(occ.occurrenceId);
       const cls = slot !== undefined ? `btn m-comp-chip m-c${slot}` : 'btn m-comp-chip';
       const sub = occ.partial ? 'một phần' : (occ.hanViet || (occ.variant ? 'biến thể' : ''));
-      const activeAttr = pinnedOid === occ.occurrenceId ? 'true' : 'false';
-      return `<button type="button" class="${cls}${pinnedOid === occ.occurrenceId ? ' is-active' : ''}" data-inspector-occurrence="${esc(occ.occurrenceId)}" data-inspector-node="${esc(nodeId)}" aria-pressed="${activeAttr}">
+      const isActive = activeGroupSet.has(occ.occurrenceId);
+      return `<button type="button" class="${cls}${isActive ? ' is-active' : ''}" data-inspector-occurrence="${esc(occ.occurrenceId)}" data-inspector-node="${esc(nodeId)}" aria-pressed="${isActive}">
         <span lang="ja" class="m-chip-glyph">${esc(occ.character || 'Nét')}</span>
         <span class="m-chip-label">${esc(sub || (occ.strokeIds.length + ' nét'))}${seqLabel ? ' ' + seqLabel : ''}</span>
       </button>`;
     };
 
-    // Label repeated direct/nested occurrences concisely if same character appears multiple times
     const charCounts = new Map();
     for (const o of dossier.components) {
       if (o.character) charCounts.set(o.character, (charCounts.get(o.character) || 0) + 1);
@@ -390,8 +485,8 @@ window.KanjiMnemonicUI = (() => {
     const directChipsHtml = directComps.map(o => chipBtn(o, seqFor(o))).join('');
     const nestedChipsHtml = nestedComps.map(o => chipBtn(o, seqFor(o))).join('');
 
-    const inspectorHtml = pinnedOid
-      ? inspectOccurrence(nodeId, pinnedOid, item, slots)
+    const inspectorHtml = activeOid
+      ? inspectOccurrence(nodeId, activeOid, item, slots, pin)
       : `<div class="m-studio-prompt">
           <p class="hint">${directComps.length ? 'Nhấp thành phần tô màu trong câu hoặc bên trên để xem nghĩa, Hán Việt, cách đọc và chữ liên quan ngay tại đây.' : escapeNoComp(dossier)}</p>
         </div>`;
@@ -406,13 +501,15 @@ window.KanjiMnemonicUI = (() => {
         <div class="m-comp-chips" role="group" aria-label="Thành phần của ${esc(dossier.character)}">
           ${directChipsHtml || '<span class="hint">Chữ đơn nguồn không tách thêm thành phần.</span>'}
         </div>
-        ${nestedChipsHtml ? `<details class="m-nested-comps"${prevNestedOpen || (pinnedOid && nestedComps.some(o => o.occurrenceId === pinnedOid)) ? ' open' : ''}><summary>Thành phần lồng nhau (${nestedComps.length})</summary><div class="m-comp-chips">${nestedChipsHtml}</div></details>` : ''}
+        ${nestedChipsHtml ? `<details class="m-nested-comps"${prevNestedOpen || (activeOid && nestedComps.some(o => o.occurrenceId === activeOid)) ? ' open' : ''}><summary>Thành phần lồng nhau (${nestedComps.length})</summary><div class="m-comp-chips">${nestedChipsHtml}</div></details>` : ''}
         <div class="mnemonic-quick-inspector" id="mnemonicQuickInspector">${inspectorHtml}</div>
       </div>
     </div>`;
 
     const rootScope = studioEl.closest('.learning-mnemonic') || studioEl;
-    applyHighlight(rootScope, dossier, pinnedOid ? [pinnedOid] : [], nodeId);
+    const highlightIds = pin ? (pin.highlightMode === 'group' ? pin.groupIds : [pin.activeId]) : [];
+    const groupIds = pin?.groupIds?.length > 1 ? pin.groupIds : null;
+    applyHighlight(rootScope, dossier, highlightIds, nodeId, groupIds);
   }
 
   function escapeNoComp(dossier) {
@@ -421,7 +518,7 @@ window.KanjiMnemonicUI = (() => {
 
   function hydrateQuote(quoteEl, nodeId, item) {
     if (!quoteEl || !item || !item.textVi) return null;
-    if (item.id === null || quoteEl.textContent !== item.textVi) return null; // Keep personal/unrelated quotes intact
+    if (item.id === null || quoteEl.textContent !== item.textVi) return null;
     const res = renderAnchorMarkup(item, nodeId);
     if (!res) return null;
     quoteEl.innerHTML = res.html;
@@ -430,12 +527,42 @@ window.KanjiMnemonicUI = (() => {
     return res;
   }
 
-  function mountScope(container, nodeId) {
+  function focusDescriptor(el) {
+    if (!el || !el.dataset) return null;
+    const box = el.closest('.learning-mnemonic, .overview-mnemonic, .focus-mnemonic-box');
+    const scopeSel = box?.classList.contains('learning-mnemonic')
+      ? '.learning-mnemonic'
+      : box?.classList.contains('overview-mnemonic')
+        ? '.overview-mnemonic'
+        : box?.classList.contains('focus-mnemonic-box')
+          ? '.focus-mnemonic-box'
+          : null;
+    if (el.matches('[data-mnemonic-anchor-idx]')) return { scopeSel, selector: `[data-mnemonic-anchor-idx="${el.dataset.mnemonicAnchorIdx}"]` };
+    if (el.matches('[data-inspector-occurrence]')) return { scopeSel, selector: `[data-inspector-occurrence="${el.dataset.inspectorOccurrence}"]` };
+    if (el.matches('[data-pin-switch-occ]')) return { scopeSel, selector: `[data-pin-switch-occ="${el.dataset.pinSwitchOcc}"]`, fallbackSelector: '[data-pin-highlight-all]' };
+    if (el.matches('[data-pin-highlight-all]')) return { scopeSel, selector: '[data-pin-highlight-all]', fallbackSelector: '[data-pin-switch-occ]' };
+    if (el.matches('[data-related-more]')) return { scopeSel, selector: `[data-related-more="${el.dataset.relatedMore}"]`, fallbackSelector: `[data-related-collapse="${el.dataset.relatedMore}"]` };
+    if (el.matches('[data-related-collapse]')) return { scopeSel, selector: `[data-related-collapse="${el.dataset.relatedCollapse}"]`, fallbackSelector: `[data-related-more="${el.dataset.relatedCollapse}"]` };
+    if (el.matches('[data-glyph-reset]')) return { scopeSel, selector: `[data-glyph-reset="${el.dataset.glyphReset}"]` };
+    return null;
+  }
+
+  function restoreFocus(container, desc) {
+    if (!container || !desc) return;
+    const scope = (desc.scopeSel && container.querySelector(desc.scopeSel)) || container;
+    const target = (desc.selector && scope.querySelector(desc.selector))
+      || (desc.fallbackSelector && scope.querySelector(desc.fallbackSelector))
+      || (desc.globalFallback && container.querySelector(desc.globalFallback));
+    if (target && target.getClientRects().length) target.focus({ preventScroll: true });
+  }
+
+  function mountScope(container, nodeId, focusDesc = null) {
     if (!container || !nodeId || !graph() || !catalog()) return;
     const item = resolveActiveItem(nodeId);
     if (!item) return;
 
-    // 1. Hydrate Mẹo nhớ tab / Comparison mnemonic studio
+    const preserved = focusDesc || (container.contains(document.activeElement) ? focusDescriptor(document.activeElement) : null);
+
     const learningBlock = container.querySelector('.learning-mnemonic');
     if (learningBlock) {
       const quote = learningBlock.querySelector(':scope > blockquote');
@@ -446,7 +573,6 @@ window.KanjiMnemonicUI = (() => {
       }
     }
 
-    // 2. Hydrate Overview & Focus compact cards without changing string generator output
     for (const boxSelector of ['.overview-mnemonic', '.focus-mnemonic-box']) {
       const box = container.querySelector(boxSelector);
       if (!box) continue;
@@ -459,16 +585,20 @@ window.KanjiMnemonicUI = (() => {
           inlineHost.className = 'mnemonic-inline-inspector';
           box.appendChild(inlineHost);
         }
-        const pinnedOid = activePinByNode.get(nodeId);
-        if (pinnedOid && anchoredInfo.occSlots.has('occ:' + pinnedOid)) {
+        const pin = normalizePin(nodeId, anchoredInfo.dossier);
+        const showInline = pin && pin.groupIds.some(oid => anchoredInfo.occSlots.has('occ:' + oid));
+        if (showInline) {
           const slots = componentColorSlots(anchoredInfo.dossier, anchoredInfo);
-          inlineHost.innerHTML = inspectOccurrence(nodeId, pinnedOid, item, slots);
-          applyHighlight(box, anchoredInfo.dossier, [pinnedOid], nodeId);
+          inlineHost.innerHTML = inspectOccurrence(nodeId, pin.activeId, item, slots, pin);
+          const hl = pin.highlightMode === 'group' ? pin.groupIds : [pin.activeId];
+          applyHighlight(box, anchoredInfo.dossier, hl, nodeId, pin.groupIds.length > 1 ? pin.groupIds : null);
         } else {
           inlineHost.replaceChildren();
         }
       }
     }
+
+    if (preserved) restoreFocus(container, preserved);
   }
 
   function mountDetail(nodeId) {
@@ -490,64 +620,87 @@ window.KanjiMnemonicUI = (() => {
     return { scope, studio, nodeId, host };
   }
 
-  // Synchronized hover/focus preview on anchors, component chips, and SVG paths
-  document.addEventListener('pointerover', e => {
-    const anchor = e.target.closest('[data-mnemonic-anchor-idx]');
-    const chip = e.target.closest('[data-inspector-occurrence]');
-    const stroke = e.target.closest('.mnemonic-glyph-svg .m-stroke[data-m-occ]');
-    const el = anchor || chip || stroke;
-    if (!el) return;
-    const { scope, nodeId } = contextForEvent(el);
+  function previewHighlight(el) {
+    const anchor = el.closest?.('[data-mnemonic-anchor-idx]');
+    const chip = el.closest?.('[data-inspector-occurrence]');
+    const stroke = el.closest?.('.mnemonic-glyph-svg .m-stroke[data-m-occ]');
+    const target = anchor || chip || stroke;
+    if (!target) return;
+    const { scope, nodeId } = contextForEvent(target);
     if (!scope || !nodeId) return;
     const cat = catalog();
     if (!cat) return;
     const dossier = cat.resolver.dossier(nodeId, { knownNodeIds: knownNodeIds() });
     if (anchor) {
       const oids = (anchor.dataset.occurrenceIds || '').split(',').filter(Boolean);
-      if (anchor.dataset.anchorKind === 'target') {
-        applyHighlight(scope, dossier, [], nodeId);
-      } else {
-        applyHighlight(scope, dossier, oids, nodeId);
-      }
+      applyHighlight(scope, dossier, anchor.dataset.anchorKind === 'target' ? [] : oids, nodeId);
     } else if (chip) {
       applyHighlight(scope, dossier, [chip.dataset.inspectorOccurrence], nodeId);
     } else if (stroke) {
       applyHighlight(scope, dossier, [stroke.dataset.mOcc], nodeId);
     }
-  });
+  }
 
-  document.addEventListener('pointerout', e => {
-    const scope = e.target.closest('.learning-mnemonic, .overview-mnemonic, .focus-mnemonic-box');
+  function restorePinnedHighlight(scope, relatedTarget) {
     if (!scope) return;
-    const related = e.relatedTarget;
-    if (related && (related.closest?.('[data-mnemonic-anchor-idx], [data-inspector-occurrence], .mnemonic-glyph-svg .m-stroke[data-m-occ]'))) return;
+    if (relatedTarget && relatedTarget.closest?.('[data-mnemonic-anchor-idx], [data-inspector-occurrence], .mnemonic-glyph-svg .m-stroke[data-m-occ]') && scope.contains(relatedTarget)) return;
     const { nodeId } = contextForEvent(scope);
     if (!nodeId || !catalog()) return;
     const dossier = catalog().resolver.dossier(nodeId, { knownNodeIds: knownNodeIds() });
-    const pinned = activePinByNode.get(nodeId);
-    applyHighlight(scope, dossier, pinned ? [pinned] : [], nodeId);
-  });
+    const pin = normalizePin(nodeId, dossier);
+    const hl = pin ? (pin.highlightMode === 'group' ? pin.groupIds : [pin.activeId]) : [];
+    applyHighlight(scope, dossier, hl, nodeId, pin?.groupIds?.length > 1 ? pin.groupIds : null);
+  }
+
+  // Synchronized hover AND keyboard focus preview on anchors, component chips, and SVG paths
+  document.addEventListener('pointerover', e => previewHighlight(e.target));
+  document.addEventListener('focusin', e => previewHighlight(e.target));
+  document.addEventListener('pointerout', e => restorePinnedHighlight(e.target.closest?.('.learning-mnemonic, .overview-mnemonic, .focus-mnemonic-box'), e.relatedTarget));
+  document.addEventListener('focusout', e => restorePinnedHighlight(e.target.closest?.('.learning-mnemonic, .overview-mnemonic, .focus-mnemonic-box'), e.relatedTarget));
 
   function scrollInspectorIntoView(host) {
     host?.querySelector('.mnemonic-inspector-card')?.scrollIntoView({ block: 'nearest' });
   }
 
-  // Click interactions: anchor -> pin & inspect; chip/stroke -> pin & inspect; close/reset -> clear pin
+  document.addEventListener('keydown', e => {
+    const active = document.activeElement;
+    if (!active) return;
+    if (e.key === 'Escape' && active.closest?.('.mnemonic-inspector-card')) {
+      const card = active.closest('.mnemonic-inspector-card');
+      const { scope, nodeId, host } = contextForEvent(card);
+      if (!scope || !nodeId) return;
+      e.preventDefault();
+      e.stopPropagation();
+      activePinByNode.delete(nodeId);
+      const trigger = lastTriggerByNode.get(nodeId);
+      const fd = trigger || { scopeSel: null, selector: `[data-glyph-reset="${nodeId}"]` };
+      mountScope(host, nodeId, { ...fd, globalFallback: `[data-glyph-reset="${nodeId}"]` });
+      return;
+    }
+    const control = active.closest?.('[data-mnemonic-anchor-idx], [data-inspector-occurrence], [data-pin-switch-occ], [data-pin-highlight-all], [data-related-more], [data-related-collapse], [data-inspector-close], [data-glyph-reset]');
+    if (control && (e.key === ' ' || e.key === 'Enter') && control.tagName !== 'BUTTON') {
+      e.preventDefault();
+      control.click();
+    }
+  });
+
+  // Click interactions (also receives Enter/Space activation from native <button> controls)
   document.addEventListener('click', e => {
     const anchor = e.target.closest('[data-mnemonic-anchor-idx]');
     if (anchor) {
       const { scope, nodeId, host } = contextForEvent(anchor);
       if (!scope || !nodeId) return;
+      const fd = focusDescriptor(anchor);
       if (anchor.dataset.anchorKind === 'target') {
         activePinByNode.delete(nodeId);
-        mountScope(host, nodeId);
+        mountScope(host, nodeId, fd);
         return;
       }
       const oids = (anchor.dataset.occurrenceIds || '').split(',').filter(Boolean);
       if (oids.length) {
-        const oid = oids[0];
-        activePinByNode.set(nodeId, oid);
-        mountScope(host, nodeId);
+        lastTriggerByNode.set(nodeId, fd);
+        activePinByNode.set(nodeId, { groupIds: oids, activeId: oids[0], highlightMode: oids.length > 1 ? 'group' : 'single' });
+        mountScope(host, nodeId, fd);
         scrollInspectorIntoView(host);
       }
       return;
@@ -558,9 +711,35 @@ window.KanjiMnemonicUI = (() => {
       const { scope, nodeId, host } = contextForEvent(chip);
       const oid = chip.dataset.inspectorOccurrence;
       if (!scope || !nodeId || !oid) return;
-      activePinByNode.set(nodeId, oid);
-      mountScope(host, nodeId);
+      const fd = focusDescriptor(chip);
+      lastTriggerByNode.set(nodeId, fd);
+      activePinByNode.set(nodeId, { groupIds: [oid], activeId: oid, highlightMode: 'single' });
+      mountScope(host, nodeId, fd);
       scrollInspectorIntoView(host);
+      return;
+    }
+
+    const switchOcc = e.target.closest('[data-pin-switch-occ]');
+    if (switchOcc) {
+      const { scope, nodeId, host } = contextForEvent(switchOcc);
+      const oid = switchOcc.dataset.pinSwitchOcc;
+      if (!scope || !nodeId || !oid) return;
+      const prev = activePinByNode.get(nodeId);
+      const groupIds = prev?.groupIds?.includes(oid) ? prev.groupIds : [oid];
+      activePinByNode.set(nodeId, { groupIds, activeId: oid, highlightMode: 'single' });
+      mountScope(host, nodeId, focusDescriptor(switchOcc));
+      return;
+    }
+
+    const highlightAll = e.target.closest('[data-pin-highlight-all]');
+    if (highlightAll) {
+      const { scope, nodeId, host } = contextForEvent(highlightAll);
+      if (!scope || !nodeId) return;
+      const prev = activePinByNode.get(nodeId);
+      if (prev?.groupIds?.length) {
+        activePinByNode.set(nodeId, { ...prev, highlightMode: 'group' });
+        mountScope(host, nodeId, focusDescriptor(highlightAll));
+      }
       return;
     }
 
@@ -569,8 +748,8 @@ window.KanjiMnemonicUI = (() => {
       const { scope, nodeId, host } = contextForEvent(stroke);
       const oid = stroke.dataset.mOcc;
       if (!scope || !nodeId || !oid) return;
-      activePinByNode.set(nodeId, oid);
-      mountScope(host, nodeId);
+      activePinByNode.set(nodeId, { groupIds: [oid], activeId: oid, highlightMode: 'single' });
+      mountScope(host, nodeId, { scopeSel: '.learning-mnemonic', selector: `[data-inspector-occurrence="${oid}"]` });
       scrollInspectorIntoView(host);
       return;
     }
@@ -580,7 +759,10 @@ window.KanjiMnemonicUI = (() => {
       const { scope, nodeId, host } = contextForEvent(closeBtn);
       const targetId = closeBtn.dataset.inspectorClose || closeBtn.dataset.glyphReset || nodeId;
       if (targetId) activePinByNode.delete(targetId);
-      if (host && targetId) mountScope(host, targetId);
+      const fd = closeBtn.matches('[data-inspector-close]')
+        ? { ...(lastTriggerByNode.get(targetId) || {}), globalFallback: `[data-glyph-reset="${targetId}"]` }
+        : focusDescriptor(closeBtn);
+      if (host && targetId) mountScope(host, targetId, fd);
       return;
     }
 
@@ -588,8 +770,20 @@ window.KanjiMnemonicUI = (() => {
     if (moreBtn) {
       const oid = moreBtn.dataset.relatedMore;
       const { scope, nodeId, host } = contextForEvent(moreBtn);
-      if (oid) expandedRelated.add(oid);
-      if (host && nodeId) mountScope(host, nodeId);
+      if (oid) {
+        const cur = relatedLimitByOcc.get(oid) || RELATED_INITIAL;
+        relatedLimitByOcc.set(oid, Math.min(RELATED_MAX, cur + RELATED_STEP));
+      }
+      if (host && nodeId) mountScope(host, nodeId, focusDescriptor(moreBtn));
+      return;
+    }
+
+    const collapseBtn = e.target.closest('[data-related-collapse]');
+    if (collapseBtn) {
+      const oid = collapseBtn.dataset.relatedCollapse;
+      const { scope, nodeId, host } = contextForEvent(collapseBtn);
+      if (oid) relatedLimitByOcc.delete(oid);
+      if (host && nodeId) mountScope(host, nodeId, focusDescriptor(collapseBtn));
       return;
     }
 
@@ -609,7 +803,9 @@ window.KanjiMnemonicUI = (() => {
     inspectOccurrence,
     get state() {
       return {
-        pinned: Object.fromEntries(activePinByNode),
+        pinned: Object.fromEntries([...activePinByNode].map(([k, v]) => [k, v.activeId])),
+        pinnedDetail: Object.fromEntries([...activePinByNode].map(([k, v]) => [k, { ...v, groupIds: v.groupIds.slice() }])),
+        relatedLimits: Object.fromEntries(relatedLimitByOcc),
       };
     },
   };

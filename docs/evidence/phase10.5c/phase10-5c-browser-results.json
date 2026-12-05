@@ -45,6 +45,18 @@
       "status": "PASS"
     },
     {
+      "name": "Fix #1: Related Kanji expands past 24 (8 -> 24 -> 40 -> 56 -> 72) and collapses back cleanly",
+      "status": "PASS"
+    },
+    {
+      "name": "Fix #3: Keyboard focusin/focusout preview, Enter/Space activation, focus preservation, and Escape close",
+      "status": "PASS"
+    },
+    {
+      "name": "Fix #2 & #4: Multi-occurrence group/single highlighting + exact sourced relationships schema (synthetic fixture)",
+      "status": "PASS"
+    },
+    {
       "name": "Archived publication A->B, personal mnemonic precedence, FSRS and export/import survive unchanged",
       "status": "PASS"
     },
@@ -62,7 +74,7 @@
     "390-inspector-dark.png"
   ],
   "summary": {
-    "pass": 13,
+    "pass": 16,
     "fail": 0
   },
   "errors": [],
