@@ -1,5 +1,5 @@
 'use strict';
-const {chromium}=require('../.work/node_modules/playwright'),assert=require('node:assert/strict'),fs=require('node:fs/promises'),path=require('node:path'),{pathToFileURL}=require('node:url'),{menuAction}=require('./ui.cjs');
+const {chromium}=require('../.work/node_modules/playwright'),assert=require('node:assert/strict'),fs=require('node:fs/promises'),path=require('node:path'),cp=require('node:child_process'),{pathToFileURL}=require('node:url'),{menuAction}=require('./ui.cjs');
 const folder=path.resolve(process.env.KANJI_EVIDENCE||'.work/mnemonic-browser'),file=path.resolve('Kanji_N5-N1_Workspace.html'),results=[];
 (async()=>{
  await fs.mkdir(folder,{recursive:true});const browser=await chromium.launch({headless:true,executablePath:process.env.KANJI_BROWSER||'C:/Program Files/Google/Chrome/Application/chrome.exe'}),errors=[],http=[];
@@ -65,6 +65,7 @@ const folder=path.resolve(process.env.KANJI_EVIDENCE||'.work/mnemonic-browser'),
  });
  await check('Isolated synthetic owner-approved pack displays a new default and explicit choices without remapping legacy index',async()=>{
   const pack=JSON.parse(await fs.readFile('data/mnemonic-engine-curated.json','utf8')),catalog=JSON.parse(await fs.readFile('data/mnemonic-catalog.json','utf8')),item=pack.items.find(i=>i.nodeId===nid);item.review={...item.review,status:'approved',authority:'owner',decisionRef:'SYNTHETIC TEST ONLY'};
+  item.shapeReview={...item.shapeReview,status:'accepted',authority:'owner',decisionRef:'SYNTHETIC SHAPE TEST ONLY'};
   const published={schemaVersion:1,catalogVersion:'test-only',nodes:{[nid]:{nodeId:nid,preferredPrimaryId:item.id,optionalHintIds:[],legacyOrder:old.map(v=>v.id)}},items:{[item.id]:item},sources:Object.fromEntries(item.sourceRefs.map(r=>[r.sourceId,catalog.sources[r.sourceId]]))};
   const synthetic=html.replace(/(<script type="application\/json" id="mnemonicCatalogDataset">).*?(<\/script>)/s,(_,a,z)=>a+JSON.stringify(published).replace(/</g,'\\u003c')+z),target=path.join(folder,'synthetic-approved.html');await fs.writeFile(target,synthetic);
   const ctx=await browser.newContext({offline:true,viewport:{width:1366,height:768}}),p=await ctx.newPage();attach(p);
@@ -72,6 +73,38 @@ const folder=path.resolve(process.env.KANJI_EVIDENCE||'.work/mnemonic-browser'),
    await p.locator('#detailScroll [data-mnemonic-pick][data-mnemonic-index="1"]').click();assert.equal(await p.evaluate(()=>record('休').selectedMnemonicIndex),1);
    await p.locator('#detailScroll [data-mnemonic-pick][data-mnemonic-index="3"]').click();assert.equal(await p.evaluate(()=>record('休').selectedMnemonicId),item.id);assert.equal(await p.evaluate(()=>record('休').selectedMnemonicIndex),1);
    await p.reload();await p.locator('.tile').first().waitFor();assert.equal(await p.evaluate(()=>KanjiLearningUI.mnemonicCatalog.project('kanji-4F11',record('休')).current.id),item.id);
+  }finally{await ctx.close()}
+ });
+ await check('A to B publication lifecycle keeps selected archived X, import/export, FSRS schedule/history and archive identity',async()=>{
+  const f=JSON.parse(cp.execFileSync('python',['tests/mnemonic-publication-fixture.py'],{encoding:'utf8',maxBuffer:8*1024*1024,env:{...process.env,PYTHONIOENCODING:'utf-8'}})),target=path.join(folder,'synthetic-lifecycle.html');
+  const writeVersion=async published=>fs.writeFile(target,html.replace(/(<script type="application\/json" id="mnemonicCatalogDataset">).*?(<\/script>)/s,(_,a,z)=>a+JSON.stringify(published).replace(/</g,'\\u003c')+z));
+  const ctx=await browser.newContext({offline:true,viewport:{width:1366,height:768}}),p=await ctx.newPage();attach(p);
+  try{
+   await writeVersion(f.a);await p.goto(pathToFileURL(target).href);await p.locator('.tile').first().waitFor();
+   await p.evaluate(()=>{KanjiWorkspace.openKanji('休');KanjiWorkspace.tab('mnemonic')});await p.locator('#detailScroll [data-mnemonic-pick][data-mnemonic-index="3"]').click();
+   const before=await p.evaluate(()=>{
+    progress['休']={...record('休'),note:'lifecycle note',mnemonicHistoryVi:['keep history'],unknown:{lifecycle:true}};saveProgress();
+    KanjiWorkspace.go('practice');const u=KanjiPracticeUI,s=u.store,c=u.engine.list({types:['kanji-meaning']}).find(c=>c.kanjiIds.includes('kanji-4F11'));
+    s.start({cardIds:new Set([c.id])},true);s.draft({revealed:true});s.rate(3,s.token());
+    const archive=KanjiHistoryArchive.prepare(s.state());s.replace(KanjiHistoryArchive.compact(s.state(),archive,{confirmed:true}));
+    return {raw:localStorage.getItem(STORE),state:s.state(),archive,selection:record('休'),card:{key:c.key,contentVersion:c.contentVersion,signature:c.signature}};
+   });assert.equal(before.selection.selectedMnemonicId,f.x.id);
+   const download=p.waitForEvent('download');await menuAction(p,'#exportBtn');const backup=JSON.parse(await fs.readFile(await (await download).path(),'utf8'));
+   await writeVersion(f.b);await p.reload();await p.locator('.tile').first().waitFor();assert.equal(await p.evaluate(()=>localStorage.getItem(STORE)),before.raw);
+   await p.evaluate(()=>{KanjiWorkspace.openKanji('休');KanjiWorkspace.tab('mnemonic')});assert.equal(await p.locator('#detailScroll .learning-mnemonic > blockquote').innerText(),f.x.textVi);
+   assert((await p.locator('#detailScroll .mnemonic-variant-bar').innerText()).includes('Bản đã chọn trước đây'));
+   assert.equal(await p.evaluate(()=>KanjiLearningUI.mnemonicCatalog.project('kanji-4F11',{}).current.id),f.y.id);
+   assert.equal(await p.evaluate(()=>KanjiLearningUI.mnemonicCatalog.project('kanji-4F11',record('休')).reason),'selected-published-archive');
+   await p.locator('#importFile').setInputFiles({name:'lifecycle-backup.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(backup))});await p.waitForFunction(()=>document.getElementById('toast').textContent.startsWith('Đã nhập'));
+   const after=await p.evaluate(archive=>{
+    KanjiWorkspace.go('practice');const u=KanjiPracticeUI,c=u.engine.list({types:['kanji-meaning']}).find(c=>c.kanjiIds.includes('kanji-4F11')),state=u.store.state();
+    return {state,selection:record('休'),envelope:JSON.parse(localStorage.getItem(STORE)),restored:KanjiHistoryArchive.restore(state,archive),card:{key:c.key,contentVersion:c.contentVersion,signature:c.signature}};
+   },before.archive);
+   assert.deepEqual(after.selection,before.selection);assert.deepEqual(after.state,before.state);assert.deepEqual(after.card,before.card);assert.deepEqual(after.envelope.progress,backup.progress);
+   // Stored practice is losslessly tuple-packed; export is intentionally decoded.
+   // Compare through the production validator, keeping every schedule/history field.
+   assert.deepEqual(await p.evaluate(v=>KanjiPracticeStore.validate(v),after.envelope.practice),await p.evaluate(v=>KanjiPracticeStore.validate(v),backup.practice));assert.deepEqual(after.restored,before.archive.payload);
+   const exported=p.waitForEvent('download');await menuAction(p,'#exportBtn');const bExport=JSON.parse(await fs.readFile(await (await exported).path(),'utf8'));assert.equal(bExport.progress['休'].selectedMnemonicId,f.x.id);assert.deepEqual(bExport.practice,backup.practice);
   }finally{await ctx.close()}
  });
  assert.deepEqual(errors,[]);assert.deepEqual(http,[]);

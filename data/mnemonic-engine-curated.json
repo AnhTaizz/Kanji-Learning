@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "catalogVersion": "10.5b-1",
+  "catalogVersion": "10.5b-2",
   "baselineCommit": "791d3eec339726b7773190df06a68d4efd7295ce",
   "seed": "phase10.5b-workload-v1",
   "samplePerLevel": 5,
@@ -243,7 +243,25 @@
       "limitationsVi": "Liên tưởng học tập, không phải từ nguyên hay vai trò nghĩa/âm; owner chưa duyệt.",
       "japaneseCompatibility": null,
       "supersedes": null,
-      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng."
+      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng.",
+      "derivation": null,
+      "shapeReview": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner shape review pending",
+        "date": "2026-12-05",
+        "decisionRef": "",
+        "coverage": "sufficient",
+        "reconstructionVi": "Khung/vạch gợi ô lịch; có liên hệ hình dạng cụ thể. Không phải mnemonic cấu tạo và không chứng minh lịch sử tượng hình.",
+        "usefulAnchorOccurrenceIds": [],
+        "featureStrokeIds": [
+          "kvg:065e5-s1",
+          "kvg:065e5-s2",
+          "kvg:065e5-s3",
+          "kvg:065e5-s4"
+        ],
+        "imageBasis": "simple-glyph"
+      }
     },
     {
       "id": "kanji-6728:mnemonic:10.5b:8d5c919a8fb20d49",
@@ -291,7 +309,25 @@
       "limitationsVi": "Liên tưởng học tập, không phải từ nguyên hay vai trò nghĩa/âm; owner chưa duyệt.",
       "japaneseCompatibility": null,
       "supersedes": null,
-      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng."
+      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng.",
+      "derivation": null,
+      "shapeReview": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner shape review pending",
+        "date": "2026-12-05",
+        "decisionRef": "",
+        "coverage": "sufficient",
+        "reconstructionVi": "Thân, tán và rễ liên hệ hình chữ đơn; không cần phân rã thành nét giả.",
+        "usefulAnchorOccurrenceIds": [],
+        "featureStrokeIds": [
+          "kvg:06728-s1",
+          "kvg:06728-s2",
+          "kvg:06728-s3",
+          "kvg:06728-s4"
+        ],
+        "imageBasis": "simple-glyph"
+      }
     },
     {
       "id": "kanji-4EBA:mnemonic:10.5b:05221304245a4b8e",
@@ -339,7 +375,23 @@
       "limitationsVi": "Liên tưởng học tập, không phải từ nguyên hay vai trò nghĩa/âm; owner chưa duyệt.",
       "japaneseCompatibility": null,
       "supersedes": null,
-      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng."
+      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng.",
+      "derivation": null,
+      "shapeReview": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner shape review pending",
+        "date": "2026-12-05",
+        "decisionRef": "",
+        "coverage": "sufficient",
+        "reconstructionVi": "Hai chân sải rộng liên hệ hình chữ với người. Không chỉ là cảnh nêu nghĩa.",
+        "usefulAnchorOccurrenceIds": [],
+        "featureStrokeIds": [
+          "kvg:04eba-s1",
+          "kvg:04eba-s2"
+        ],
+        "imageBasis": "simple-glyph"
+      }
     },
     {
       "id": "kanji-672C:mnemonic:10.5b:99983e9c4b3386e5",
@@ -403,7 +455,22 @@
       "limitationsVi": "Liên tưởng học tập, không phải từ nguyên hay vai trò nghĩa/âm; owner chưa duyệt.",
       "japaneseCompatibility": null,
       "supersedes": null,
-      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng."
+      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng.",
+      "derivation": null,
+      "shapeReview": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner shape review pending",
+        "date": "2026-12-05",
+        "decisionRef": "",
+        "coverage": "sufficient",
+        "reconstructionVi": "Cây (木), vạch đánh dấu gốc và mục tiêu (本) có quan hệ hình/ý rõ. Vạch không được nâng thành whole component 一.",
+        "usefulAnchorOccurrenceIds": [
+          "glyph-0672c:o1"
+        ],
+        "featureStrokeIds": [],
+        "imageBasis": ""
+      }
     },
     {
       "id": "kanji-4F11:mnemonic:10.5b:3540063304d0d219",
@@ -483,7 +550,23 @@
       "limitationsVi": "Liên tưởng học tập, không phải từ nguyên hay vai trò nghĩa/âm; owner chưa duyệt.",
       "japaneseCompatibility": null,
       "supersedes": null,
-      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng."
+      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng.",
+      "derivation": null,
+      "shapeReview": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner shape review pending",
+        "date": "2026-12-05",
+        "decisionRef": "",
+        "coverage": "sufficient",
+        "reconstructionVi": "Người (亻), cây (木), nghỉ ngơi (休) liên kết tự nhiên; hai occurrence đúng glyph.",
+        "usefulAnchorOccurrenceIds": [
+          "glyph-04f11:o1",
+          "glyph-04f11:o2"
+        ],
+        "featureStrokeIds": [],
+        "imageBasis": ""
+      }
     },
     {
       "id": "kanji-8AAD:mnemonic:10.5b:819c414f17da375a",
@@ -563,7 +646,23 @@
       "limitationsVi": "Liên tưởng học tập, không phải từ nguyên hay vai trò nghĩa/âm; owner chưa duyệt.",
       "japaneseCompatibility": null,
       "supersedes": null,
-      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng."
+      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng.",
+      "derivation": null,
+      "shapeReview": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner shape review pending",
+        "date": "2026-12-05",
+        "decisionRef": "",
+        "coverage": "sufficient",
+        "reconstructionVi": "Đọc, lời và bán có neo 読/言/売. Liên tưởng học tập, không suy 売 là vai trò semantic hay etymology.",
+        "usefulAnchorOccurrenceIds": [
+          "glyph-08aad:o1",
+          "glyph-08aad:o3"
+        ],
+        "featureStrokeIds": [],
+        "imageBasis": ""
+      }
     },
     {
       "id": "kanji-805E:mnemonic:10.5b:d17bf5969ad52c8a",
@@ -643,7 +742,23 @@
       "limitationsVi": "Liên tưởng học tập, không phải từ nguyên hay vai trò nghĩa/âm; owner chưa duyệt.",
       "japaneseCompatibility": null,
       "supersedes": null,
-      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng."
+      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng.",
+      "derivation": null,
+      "shapeReview": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner shape review pending",
+        "date": "2026-12-05",
+        "decisionRef": "",
+        "coverage": "sufficient",
+        "reconstructionVi": "Tai (耳), cửa (門), nghe (聞) vừa gợi hình vừa gợi nghĩa.",
+        "usefulAnchorOccurrenceIds": [
+          "glyph-0805e:o4",
+          "glyph-0805e:o1"
+        ],
+        "featureStrokeIds": [],
+        "imageBasis": ""
+      }
     },
     {
       "id": "kanji-6C34:mnemonic:10.5b:607dc05319a5a216",
@@ -691,7 +806,25 @@
       "limitationsVi": "Liên tưởng học tập, không phải từ nguyên hay vai trò nghĩa/âm; owner chưa duyệt.",
       "japaneseCompatibility": null,
       "supersedes": null,
-      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng."
+      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng.",
+      "derivation": null,
+      "shapeReview": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner shape review pending",
+        "date": "2026-12-05",
+        "decisionRef": "",
+        "coverage": "sufficient",
+        "reconstructionVi": "Trục nước và giọt hai bên gợi nét thực của 水; chấp nhận hình ảnh chữ đơn.",
+        "usefulAnchorOccurrenceIds": [],
+        "featureStrokeIds": [
+          "kvg:06c34-s1",
+          "kvg:06c34-s2",
+          "kvg:06c34-s3",
+          "kvg:06c34-s4"
+        ],
+        "imageBasis": "simple-glyph"
+      }
     },
     {
       "id": "kanji-5C71:mnemonic:10.5b:44e7ef442c7260af",
@@ -739,7 +872,24 @@
       "limitationsVi": "Liên tưởng học tập, không phải từ nguyên hay vai trò nghĩa/âm; owner chưa duyệt.",
       "japaneseCompatibility": null,
       "supersedes": null,
-      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng."
+      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng.",
+      "derivation": null,
+      "shapeReview": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner shape review pending",
+        "date": "2026-12-05",
+        "decisionRef": "",
+        "coverage": "sufficient",
+        "reconstructionVi": "Ba đỉnh núi liên hệ trực tiếp dáng chữ; không cần câu ghép thành phần.",
+        "usefulAnchorOccurrenceIds": [],
+        "featureStrokeIds": [
+          "kvg:05c71-s1",
+          "kvg:05c71-s2",
+          "kvg:05c71-s3"
+        ],
+        "imageBasis": "simple-glyph"
+      }
     },
     {
       "id": "kanji-6708:mnemonic:10.5b:e526756e5a898db5",
@@ -787,7 +937,25 @@
       "limitationsVi": "Liên tưởng học tập, không phải từ nguyên hay vai trò nghĩa/âm; owner chưa duyệt.",
       "japaneseCompatibility": null,
       "supersedes": null,
-      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng."
+      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng.",
+      "derivation": null,
+      "shapeReview": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner shape review pending",
+        "date": "2026-12-05",
+        "decisionRef": "",
+        "coverage": "sufficient",
+        "reconstructionVi": "Hình lưỡi liềm gợi 月. Nghĩa tháng là bổ sung; không khái quát mọi occurrence 月 thành mặt trăng.",
+        "usefulAnchorOccurrenceIds": [],
+        "featureStrokeIds": [
+          "kvg:06708-s1",
+          "kvg:06708-s2",
+          "kvg:06708-s3",
+          "kvg:06708-s4"
+        ],
+        "imageBasis": "simple-glyph"
+      }
     },
     {
       "id": "kanji-65C5:mnemonic:10.5b:c4335e17e7ffd117",
@@ -835,7 +1003,20 @@
       "limitationsVi": "Liên tưởng học tập, không phải từ nguyên hay vai trò nghĩa/âm; owner chưa duyệt.",
       "japaneseCompatibility": null,
       "supersedes": null,
-      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng."
+      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng.",
+      "derivation": null,
+      "shapeReview": {
+        "status": "needs-evidence",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner shape review pending",
+        "date": "2026-12-05",
+        "decisionRef": "",
+        "coverage": "unknown",
+        "reconstructionVi": "",
+        "usefulAnchorOccurrenceIds": [],
+        "featureStrokeIds": [],
+        "imageBasis": ""
+      }
     },
     {
       "id": "kanji-660E:mnemonic:10.5b:9fd51ca3ed956d60",
@@ -915,7 +1096,23 @@
       "limitationsVi": "Liên tưởng học tập, không phải từ nguyên hay vai trò nghĩa/âm; owner chưa duyệt.",
       "japaneseCompatibility": null,
       "supersedes": null,
-      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng."
+      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng.",
+      "derivation": null,
+      "shapeReview": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner shape review pending",
+        "date": "2026-12-05",
+        "decisionRef": "",
+        "coverage": "sufficient",
+        "reconstructionVi": "日/月 và sáng (明) là neo tự nhiên; association của hình hiện đại, không lịch sử.",
+        "usefulAnchorOccurrenceIds": [
+          "glyph-0660e:o1",
+          "glyph-0660e:o2"
+        ],
+        "featureStrokeIds": [],
+        "imageBasis": ""
+      }
     },
     {
       "id": "kanji-8A00:mnemonic:10.5b:7c06449a524036be",
@@ -979,7 +1176,22 @@
       "limitationsVi": "Liên tưởng học tập, không phải từ nguyên hay vai trò nghĩa/âm; owner chưa duyệt.",
       "japaneseCompatibility": null,
       "supersedes": null,
-      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng."
+      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng.",
+      "derivation": null,
+      "shapeReview": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner shape review pending",
+        "date": "2026-12-05",
+        "decisionRef": "",
+        "coverage": "sufficient",
+        "reconstructionVi": "Miệng (口) phát lời (言) dùng một phần có occurrence đủ, không cần giải thích toàn nét ngang.",
+        "usefulAnchorOccurrenceIds": [
+          "glyph-08a00:o1"
+        ],
+        "featureStrokeIds": [],
+        "imageBasis": ""
+      }
     },
     {
       "id": "kanji-4F53:mnemonic:10.5b:cf6a9258c9e389e8",
@@ -1058,7 +1270,23 @@
         "sourceMeaningTransferAllowed": false
       },
       "supersedes": null,
-      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng."
+      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng.",
+      "derivation": null,
+      "shapeReview": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner shape review pending",
+        "date": "2026-12-05",
+        "decisionRef": "",
+        "coverage": "sufficient",
+        "reconstructionVi": "Người (亻), gốc (本), thân thể (体) tạo liên tưởng cấu tạo; giữ attribution Kai và không chuyển nghĩa Trung tự động.",
+        "usefulAnchorOccurrenceIds": [
+          "glyph-04f53:o2",
+          "glyph-04f53:o1"
+        ],
+        "featureStrokeIds": [],
+        "imageBasis": ""
+      }
     },
     {
       "id": "kanji-6301:mnemonic:10.5b:63903e5d12a383b3",
@@ -1106,7 +1334,20 @@
       "limitationsVi": "Liên tưởng học tập, không phải từ nguyên hay vai trò nghĩa/âm; owner chưa duyệt.",
       "japaneseCompatibility": null,
       "supersedes": null,
-      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng."
+      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng.",
+      "derivation": null,
+      "shapeReview": {
+        "status": "needs-evidence",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner shape review pending",
+        "date": "2026-12-05",
+        "decisionRef": "",
+        "coverage": "unknown",
+        "reconstructionVi": "",
+        "usefulAnchorOccurrenceIds": [],
+        "featureStrokeIds": [],
+        "imageBasis": ""
+      }
     },
     {
       "id": "kanji-5B89:mnemonic:10.5b:5b9d3a5eee019928",
@@ -1154,7 +1395,20 @@
       "limitationsVi": "Liên tưởng học tập, không phải từ nguyên hay vai trò nghĩa/âm; owner chưa duyệt.",
       "japaneseCompatibility": null,
       "supersedes": null,
-      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng."
+      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng.",
+      "derivation": null,
+      "shapeReview": {
+        "status": "needs-evidence",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner shape review pending",
+        "date": "2026-12-05",
+        "decisionRef": "",
+        "coverage": "unknown",
+        "reconstructionVi": "",
+        "usefulAnchorOccurrenceIds": [],
+        "featureStrokeIds": [],
+        "imageBasis": ""
+      }
     },
     {
       "id": "kanji-6D77:mnemonic:10.5b:244fa3be158b2366",
@@ -1202,7 +1456,20 @@
       "limitationsVi": "Liên tưởng học tập, không phải từ nguyên hay vai trò nghĩa/âm; owner chưa duyệt.",
       "japaneseCompatibility": null,
       "supersedes": null,
-      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng."
+      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng.",
+      "derivation": null,
+      "shapeReview": {
+        "status": "needs-evidence",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner shape review pending",
+        "date": "2026-12-05",
+        "decisionRef": "",
+        "coverage": "unknown",
+        "reconstructionVi": "",
+        "usefulAnchorOccurrenceIds": [],
+        "featureStrokeIds": [],
+        "imageBasis": ""
+      }
     },
     {
       "id": "kanji-75C5:mnemonic:10.5b:2631ef82f6f01293",
@@ -1250,7 +1517,20 @@
       "limitationsVi": "Liên tưởng học tập, không phải từ nguyên hay vai trò nghĩa/âm; owner chưa duyệt.",
       "japaneseCompatibility": null,
       "supersedes": null,
-      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng."
+      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng.",
+      "derivation": null,
+      "shapeReview": {
+        "status": "needs-evidence",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner shape review pending",
+        "date": "2026-12-05",
+        "decisionRef": "",
+        "coverage": "unknown",
+        "reconstructionVi": "",
+        "usefulAnchorOccurrenceIds": [],
+        "featureStrokeIds": [],
+        "imageBasis": ""
+      }
     },
     {
       "id": "kanji-5F85:mnemonic:10.5b:de4e28fc4f7702ac",
@@ -1298,7 +1578,20 @@
       "limitationsVi": "Liên tưởng học tập, không phải từ nguyên hay vai trò nghĩa/âm; owner chưa duyệt.",
       "japaneseCompatibility": null,
       "supersedes": null,
-      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng."
+      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng.",
+      "derivation": null,
+      "shapeReview": {
+        "status": "needs-evidence",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner shape review pending",
+        "date": "2026-12-05",
+        "decisionRef": "",
+        "coverage": "unknown",
+        "reconstructionVi": "",
+        "usefulAnchorOccurrenceIds": [],
+        "featureStrokeIds": [],
+        "imageBasis": ""
+      }
     },
     {
       "id": "kanji-554F:mnemonic:10.5b:fab70df5b1cdf03c",
@@ -1378,7 +1671,23 @@
       "limitationsVi": "Liên tưởng học tập, không phải từ nguyên hay vai trò nghĩa/âm; owner chưa duyệt.",
       "japaneseCompatibility": null,
       "supersedes": null,
-      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng."
+      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng.",
+      "derivation": null,
+      "shapeReview": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner shape review pending",
+        "date": "2026-12-05",
+        "decisionRef": "",
+        "coverage": "sufficient",
+        "reconstructionVi": "口/門 và hỏi (問) tạo cảnh cấu tạo có nghĩa rõ.",
+        "usefulAnchorOccurrenceIds": [
+          "glyph-0554f:o4",
+          "glyph-0554f:o1"
+        ],
+        "featureStrokeIds": [],
+        "imageBasis": ""
+      }
     },
     {
       "id": "kanji-4E0B:mnemonic:component-story",
@@ -1411,7 +1720,20 @@
       "limitationsVi": "Liên tưởng học tập, không phải từ nguyên hay vai trò nghĩa/âm; owner chưa duyệt.",
       "japaneseCompatibility": null,
       "supersedes": null,
-      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng."
+      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng.",
+      "derivation": null,
+      "shapeReview": {
+        "status": "needs-evidence",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner shape review pending",
+        "date": "2026-12-05",
+        "decisionRef": "",
+        "coverage": "unknown",
+        "reconstructionVi": "Cần phân biệt mô tả hướng nét với nghĩa từ điển của dạng 卜; bản cũ chưa có neo khái niệm và chữ mục tiêu.",
+        "usefulAnchorOccurrenceIds": [],
+        "featureStrokeIds": [],
+        "imageBasis": ""
+      }
     },
     {
       "id": "kanji-96E8:mnemonic:component-story",
@@ -1444,7 +1766,29 @@
       "limitationsVi": "Liên tưởng học tập, không phải từ nguyên hay vai trò nghĩa/âm; owner chưa duyệt.",
       "japaneseCompatibility": null,
       "supersedes": null,
-      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng."
+      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng.",
+      "derivation": null,
+      "shapeReview": {
+        "status": "needs-evidence",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner shape review pending",
+        "date": "2026-12-05",
+        "decisionRef": "",
+        "coverage": "unknown",
+        "reconstructionVi": "Hình khung và các chấm là gợi hình phù hợp để review ngoại lệ chữ đơn; cần neo mục tiêu được duyệt, không tạo cạnh thành phần giả.",
+        "usefulAnchorOccurrenceIds": [],
+        "featureStrokeIds": [
+          "kvg:096e8-s1",
+          "kvg:096e8-s2",
+          "kvg:096e8-s3",
+          "kvg:096e8-s4",
+          "kvg:096e8-s5",
+          "kvg:096e8-s6",
+          "kvg:096e8-s7",
+          "kvg:096e8-s8"
+        ],
+        "imageBasis": "simple-glyph"
+      }
     },
     {
       "id": "kanji-5B66:mnemonic:component-story",
@@ -1477,7 +1821,20 @@
       "limitationsVi": "Liên tưởng học tập, không phải từ nguyên hay vai trò nghĩa/âm; owner chưa duyệt.",
       "japaneseCompatibility": null,
       "supersedes": null,
-      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng."
+      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng.",
+      "derivation": null,
+      "shapeReview": {
+        "status": "needs-evidence",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner shape review pending",
+        "date": "2026-12-05",
+        "decisionRef": "",
+        "coverage": "unknown",
+        "reconstructionVi": "Dùng hồ sơ 子 và nhóm mái đúng ngữ cảnh trước; câu cũ cần neo khái niệm và review, không coi ba tia sáng là nghĩa nguồn.",
+        "usefulAnchorOccurrenceIds": [],
+        "featureStrokeIds": [],
+        "imageBasis": ""
+      }
     },
     {
       "id": "kanji-66F8:mnemonic:component-story",
@@ -1510,7 +1867,20 @@
       "limitationsVi": "Liên tưởng học tập, không phải từ nguyên hay vai trò nghĩa/âm; owner chưa duyệt.",
       "japaneseCompatibility": null,
       "supersedes": null,
-      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng."
+      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng.",
+      "derivation": null,
+      "shapeReview": {
+        "status": "needs-evidence",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner shape review pending",
+        "date": "2026-12-05",
+        "decisionRef": "",
+        "coverage": "unknown",
+        "reconstructionVi": "Giữ 聿 là bút và 日 là nhãn vật lý; trang giấy là liên tưởng, chưa phải vai trò nghĩa được nguồn xác nhận.",
+        "usefulAnchorOccurrenceIds": [],
+        "featureStrokeIds": [],
+        "imageBasis": ""
+      }
     },
     {
       "id": "kanji-96FB:mnemonic:component-story",
@@ -1543,7 +1913,20 @@
       "limitationsVi": "Liên tưởng học tập, không phải từ nguyên hay vai trò nghĩa/âm; owner chưa duyệt.",
       "japaneseCompatibility": null,
       "supersedes": null,
-      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng."
+      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng.",
+      "derivation": null,
+      "shapeReview": {
+        "status": "needs-evidence",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner shape review pending",
+        "date": "2026-12-05",
+        "decisionRef": "",
+        "coverage": "unknown",
+        "reconstructionVi": "Phần dưới chưa có nhãn lexical đầy đủ; không nâng nhóm nét thành một thành phần tia chớp có nghĩa đã xác minh.",
+        "usefulAnchorOccurrenceIds": [],
+        "featureStrokeIds": [],
+        "imageBasis": ""
+      }
     },
     {
       "id": "kanji-59CB:mnemonic:component-story",
@@ -1576,7 +1959,20 @@
       "limitationsVi": "Liên tưởng học tập, không phải từ nguyên hay vai trò nghĩa/âm; owner chưa duyệt.",
       "japaneseCompatibility": null,
       "supersedes": null,
-      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng."
+      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng.",
+      "derivation": null,
+      "shapeReview": {
+        "status": "needs-evidence",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner shape review pending",
+        "date": "2026-12-05",
+        "decisionRef": "",
+        "coverage": "unknown",
+        "reconstructionVi": "女/台 có occurrence; câu người bước lên bục chưa gắn rõ khái niệm nữ và target, cần biên tập nhỏ thay vì tự phê duyệt.",
+        "usefulAnchorOccurrenceIds": [],
+        "featureStrokeIds": [],
+        "imageBasis": ""
+      }
     },
     {
       "id": "kanji-5207:mnemonic:component-story",
@@ -1609,7 +2005,20 @@
       "limitationsVi": "Liên tưởng học tập, không phải từ nguyên hay vai trò nghĩa/âm; owner chưa duyệt.",
       "japaneseCompatibility": null,
       "supersedes": null,
-      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng."
+      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng.",
+      "derivation": null,
+      "shapeReview": {
+        "status": "needs-evidence",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner shape review pending",
+        "date": "2026-12-05",
+        "decisionRef": "",
+        "coverage": "unknown",
+        "reconstructionVi": "刀 có nghĩa dao rõ; 七 là hình có thật, chưa giải thích được liên tưởng bảy với cắt. Ưu tiên hint vật lý trước.",
+        "usefulAnchorOccurrenceIds": [],
+        "featureStrokeIds": [],
+        "imageBasis": ""
+      }
     },
     {
       "id": "kanji-9662:mnemonic:component-story",
@@ -1642,7 +2051,20 @@
       "limitationsVi": "Liên tưởng học tập, không phải từ nguyên hay vai trò nghĩa/âm; owner chưa duyệt.",
       "japaneseCompatibility": null,
       "supersedes": null,
-      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng."
+      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng.",
+      "derivation": null,
+      "shapeReview": {
+        "status": "needs-evidence",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner shape review pending",
+        "date": "2026-12-05",
+        "decisionRef": "",
+        "coverage": "unknown",
+        "reconstructionVi": "Không chuyển ⻖ sang nghĩa hàng rào như dữ kiện Nhật; giữ variant gắn nguồn và khoảng trống nghĩa của liên tưởng.",
+        "usefulAnchorOccurrenceIds": [],
+        "featureStrokeIds": [],
+        "imageBasis": ""
+      }
     },
     {
       "id": "kanji-4F7F:mnemonic:component-story",
@@ -1675,7 +2097,20 @@
       "limitationsVi": "Liên tưởng học tập, không phải từ nguyên hay vai trò nghĩa/âm; owner chưa duyệt.",
       "japaneseCompatibility": null,
       "supersedes": null,
-      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng."
+      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng.",
+      "derivation": null,
+      "shapeReview": {
+        "status": "needs-evidence",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner shape review pending",
+        "date": "2026-12-05",
+        "decisionRef": "",
+        "coverage": "unknown",
+        "reconstructionVi": "吏 có nghĩa quan chức; câu cũ chưa liên kết rõ phần này với dùng/sai khiến. Cần review nghĩa và neo cấu tạo.",
+        "usefulAnchorOccurrenceIds": [],
+        "featureStrokeIds": [],
+        "imageBasis": ""
+      }
     }
   ],
   "preferences": {},

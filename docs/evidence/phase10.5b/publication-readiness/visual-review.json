@@ -1,0 +1,19 @@
+{
+  "checkedOn": "2026-12-05",
+  "status": "PASS",
+  "reviewer": "coding-assistant",
+  "htmlSha256": "650dde964e9b57a8f845c888fef41be895621237b80bdd44b0bb48becd1cc274",
+  "screenshots": {
+    "mnemonic-desktop.png": "a07552d2271967d5ce4b7881e2d4f5ed2a3631ee19326413ae75338a08286ba7",
+    "mnemonic-mobile.png": "ff3ed80889ff310b3886853a43166ae95f68afbd8dfdd34254a0f88806831649",
+    "graph-desktop.png": "45c0f2f0b2f67e47edc0e283eea7e08b76f605b3b1c8ca9ec61ad9a342389e9d",
+    "graph-mobile.png": "cd185d60fba7ae77de5cc9a5c23c3142a8021e85761b065bd721c8fefca58ead"
+  },
+  "observations": [
+    "Inspected all four fresh screenshots at original size.",
+    "The open contextual component lesson remains readable on desktop and mobile, retaining variant labels and missing-source-reading notices.",
+    "Graph uses the canvas without Dictionary Results occupying its area.",
+    "Mobile Fit retains the documented small-node behavior; no navigation redesign.",
+    "Previously published X is validated in a separate synthetic A/B browser fixture; no real candidate or approval is present in these production captures."
+  ]
+}

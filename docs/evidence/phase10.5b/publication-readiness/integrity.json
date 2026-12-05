@@ -1,0 +1,42 @@
+{
+  "checkedOn": "2026-12-05",
+  "status": "PASS",
+  "previousPrHead": "781b085343bc93e094ba4e3278a6b602e27db336",
+  "stableBaseline": "791d3eec339726b7773190df06a68d4efd7295ce",
+  "htmlSha256": "650dde964e9b57a8f845c888fef41be895621237b80bdd44b0bb48becd1cc274",
+  "htmlBytes": 26764713,
+  "kanji": 2383,
+  "legacyIdsTextLabelsOrder": 7149,
+  "vietnameseLexicalSenses": 6892,
+  "allBaselineEmbeddedDatasetsUnchanged": true,
+  "pilotKanji": 29,
+  "n5n4Queue": 253,
+  "sourceProseAttributionAndItemReviewsUnchanged": true,
+  "newApprovedShapeReviews": 0,
+  "publicationReleases": 0,
+  "newPublishedPrimaryOrHints": 0,
+  "publicationSchemaVersion": 2,
+  "syntheticLifecycle": "A publishes X, learner chooses X, B defaults to Y: X retains exact text/provenance in separate archive; import/export, FSRS state and archive restore identical",
+  "shapeGate": "Explicit formatted Vietnamese target + owner-reviewed useful structure or documented source-stroke image exception",
+  "deterministicOfflineRebuild": "PASS",
+  "suites": {
+    "pass": 58,
+    "fail": 0,
+    "pending": 0
+  },
+  "newAssertions": {
+    "schemaEvidenceLifecycle": 25,
+    "apiGroups": 7,
+    "browserGroups": 8
+  },
+  "stableHtmlPreserved": true,
+  "protectedLocalFiles": 115,
+  "originalArchives": 43,
+  "oldWorktrees": 11,
+  "notes": "No actual owner approval or publication action. Early unit fixtures were adapted to the new shape/derivation schema; browser fixture compares stored tuple-packed and exported decoded FSRS through the production validator, preserving all fields. Final full 58-suite run has no failed suites.",
+  "notRun": [
+    "Independent linguistic/learning-outcome study",
+    "Physical mobile/stylus hardware",
+    "Firefox/WebKit"
+  ]
+}

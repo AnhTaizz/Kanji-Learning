@@ -26,7 +26,7 @@ window.KanjiLearningUI=(()=>{
   if (!entry?.variants?.length) return null;
   const n = display(id);
   const personal = n?.jlptLevel ? record(n.character) : {};
-  const variants=mnemonicCatalog.choices(id),choice=mnemonicCatalog.project(id,personal);
+  const variants=mnemonicCatalog.choices(id,personal),choice=mnemonicCatalog.project(id,personal);
   const idx=variants.findIndex(v=>v.id===choice.current.id);
   return { entry:{...entry,variants}, idx, current:choice.current, total:variants.length, warningVi:choice.warningVi||'' };
  }
@@ -51,7 +51,7 @@ window.KanjiLearningUI=(()=>{
  function projectMnemonicHtml(id){
   const vs = variantState(id);
   if (vs) {
-   const pills = vs.entry.variants.map((v, i) => `<button class="btn${i === vs.idx ? ' active' : ''}" data-mnemonic-pick="${esc(id)}" data-mnemonic-index="${i}" aria-pressed="${i === vs.idx}">${esc(v.labelVi)}</button>`).join('');
+   const pills = vs.entry.variants.map((v, i) => `<button class="btn${i === vs.idx ? ' active' : ''}" data-mnemonic-pick="${esc(id)}" data-mnemonic-index="${i}" aria-pressed="${i === vs.idx}">${esc(v.labelVi)}${v.previouslyPublished?' · Bản đã chọn trước đây':''}</button>`).join('');
    const citations=mnemonicCatalog.provenance(vs.current.id);
    const notice=citations.length?`<details class="mnemonic-source-notice"><summary>Nguồn và giới hạn</summary><p>${esc(vs.current.sourceChangeVi||'')}</p>${citations.map(s=>`<p>${esc(s.attribution)} · ${esc(s.license)}<br>${/^https?:\/\//.test(s.url)?`<a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">Nguồn gốc</a>`:esc(s.url)} · ${esc(s.locator)}</p>`).join('')}<p>${esc(vs.current.limitationsVi||'')}</p></details>`:'';
    return `<div class="mnemonic-variant-bar">${pills}<button class="btn" data-mnemonic-cycle="${esc(id)}" data-mnemonic-next="${(vs.idx + 1) % vs.total}">Đổi mẹo (${vs.idx + 1}/${vs.total})</button></div><blockquote>${esc(vs.current.textVi)}</blockquote>${vs.warningVi?`<p class="hint">${esc(vs.warningVi)}</p>`:''}<p class="hint">Liên tưởng gợi nhớ (không phải từ nguyên lịch sử).</p>${notice}`;

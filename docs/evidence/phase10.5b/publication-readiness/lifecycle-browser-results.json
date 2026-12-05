@@ -1,0 +1,43 @@
+{
+  "results": [
+    {
+      "name": "Cold display has personal precedence, frozen ID/index lookup and no implicit storage write",
+      "status": "PASS"
+    },
+    {
+      "name": "Fixture creates real FSRS schedule, archived history and a graded-content identity before mnemonic actions",
+      "status": "PASS"
+    },
+    {
+      "name": "User legacy cycling keeps frozen index, personal history, unknown metadata and FSRS/archive unchanged",
+      "status": "PASS"
+    },
+    {
+      "name": "Source component lesson opens its contextual Graph occurrence, preserves Back and has no horizontal overflow",
+      "status": "PASS"
+    },
+    {
+      "name": "Export/import round-trip preserves personal selections, supplementary/unknown records, FSRS checkpoint and archive identities",
+      "status": "PASS"
+    },
+    {
+      "name": "Production HTML contains no new unapproved candidate catalog items",
+      "status": "PASS"
+    },
+    {
+      "name": "Isolated synthetic owner-approved pack displays a new default and explicit choices without remapping legacy index",
+      "status": "PASS"
+    },
+    {
+      "name": "A to B publication lifecycle keeps selected archived X, import/export, FSRS schedule/history and archive identity",
+      "status": "PASS"
+    }
+  ],
+  "errors": [],
+  "http": [],
+  "summary": {
+    "pass": 8,
+    "fail": 0
+  },
+  "qualification": "Real product opened offline in isolated contexts; approved new default uses a clearly synthetic HTML fixture, never production."
+}

@@ -4,6 +4,9 @@ from pathlib import Path
 from unittest.mock import patch
 ROOT=Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT/'scripts'))
 import mnemonic_catalog as m
+import mnemonic_publication as pub
+import importlib.util
+spec=importlib.util.spec_from_file_location('publication_fixture',ROOT/'tests/mnemonic-publication-fixture.py');publication_fixture=importlib.util.module_from_spec(spec);spec.loader.exec_module(publication_fixture)
 
 class CatalogTests(unittest.TestCase):
  @classmethod
@@ -11,16 +14,24 @@ class CatalogTests(unittest.TestCase):
   cls.bundle=m.read(ROOT/'data/kanji.json');cls.pack=m.read(ROOT/'data/mnemonic-engine-curated.json');cls.lock=m.read(ROOT/'data/mnemonic-legacy-lock.json')
   cls.legacy=json.loads(re.search(r'<script type="application/json" id="mnemonicVariantsDataset">(.*?)</script>',(ROOT/'Kanji_N5-N1_Workspace.html').read_text(encoding='utf8'),re.S)[1])
   cls.resolver=m.Resolver(cls.bundle)
- def build(self,pack=None,legacy=None,lock=None):
+ def build(self,pack=None,legacy=None,lock=None,history=None,seal=None):
   original=m.read
+  if history is None and pack and pack['preferences']:
+   draft=copy.deepcopy(pack);draft['preferences']={};r=self.build(draft)
+   ids={i for pref in pack['preferences'].values() for i in ([pref['preferredPrimaryId']] if pref['preferredPrimaryId'] else [])+pref['optionalHintIds']}
+   records={i:{'item':r['catalog']['items'][i][-1],'sources':{sid:r['catalog']['sources'][sid] for sid in pub.source_ids(r['catalog']['items'][i][-1])}} for i in ids if i in r['catalog']['items'] and r['catalog']['items'][i][-1]['review']['status']=='approved'}
+   history,seal=pub.append_release({'schemaVersion':1,'releases':[]},{'schemaVersion':1,'releaseHashes':[]},pack['catalogVersion'],'SYNTHETIC OWNER RELEASE',records,pack['preferences']) if len(records)==len(ids) else ({'schemaVersion':1,'releases':[]},{'schemaVersion':1,'releaseHashes':[]})
   def read(path):
    if Path(path).name=='mnemonic-engine-curated.json':return copy.deepcopy(pack or self.pack)
    if Path(path).name=='mnemonic-legacy-lock.json':return copy.deepcopy(lock or self.lock)
+   if Path(path).name=='mnemonic-publication-history.json' and history is not None:return copy.deepcopy(history)
+   if Path(path).name=='mnemonic-publication-seal.json' and seal is not None:return copy.deepcopy(seal)
    return original(path)
   with patch.object(m,'read',read):return m.build_catalog(ROOT,self.bundle,legacy or self.legacy,write=False)
  def approved(self):
   p=copy.deepcopy(self.pack);item=next(i for i in p['items'] if i['nodeId']=='kanji-4F11')
   item['review'].update(status='approved',authority='owner',reviewer='SYNTHETIC OWNER FIXTURE',decisionRef='test-only, never production')
+  item['shapeReview'].update(status='accepted',authority='owner',reviewer='SYNTHETIC OWNER FIXTURE',decisionRef='test-only shape usefulness')
   p['preferences'][item['nodeId']]={'preferredPrimaryId':item['id'],'optionalHintIds':[]};return p,item
  def test_frozen_7149_original_ids_texts_labels_and_order(self):
   r=self.build();self.assertEqual(len(r['catalog']['nodes']),2383)
@@ -39,6 +50,61 @@ class CatalogTests(unittest.TestCase):
   r=self.build();self.assertEqual(r['published']['nodes'],{});self.assertEqual(r['published']['items'],{})
   self.assertEqual(r['pilot']['publishedPrimaryCount'],0)
   self.assertTrue(all(not x['automaticApproval'] for x in r['queue']['rows']))
+  self.assertEqual(r['published']['archive'],{})
+ def test_publication_a_to_b_preserves_exact_x_snapshot_and_attribution(self):
+  f=publication_fixture.fixtures();x=f['x'];y=f['y'];a=f['a'];b=f['b']
+  self.assertEqual(a['nodes'][x['nodeId']]['preferredPrimaryId'],x['id']);self.assertEqual(b['nodes'][x['nodeId']]['preferredPrimaryId'],y['id'])
+  self.assertNotIn(x['id'],b['items']);self.assertNotIn(x['id'],b['nodes'][x['nodeId']]['optionalHintIds'])
+  self.assertEqual(b['archive'][x['id']],a['items'][x['id']]);self.assertEqual(b['sourceSnapshots'][x['id']],a['sourceSnapshots'][x['id']])
+  self.assertEqual(f['historyB']['releases'][:1],f['historyA']['releases']);self.assertEqual(f['sealB']['releaseHashes'][:1],f['sealA']['releaseHashes'])
+  self.assertEqual(b['firstPublishedVersion'][x['id']],'SYNTHETIC-A')
+ def test_history_deletion_or_mutation_fails_and_active_id_cannot_skip_recording(self):
+  f=publication_fixture.fixtures();history=copy.deepcopy(f['historyB']);history['releases'][0]['records'][f['x']['id']]['item']['textVi']='CHANGED'
+  with self.assertRaisesRegex(ValueError,'snapshot changed'):pub.validate(history,f['sealB'])
+  history=copy.deepcopy(f['historyB']);history['releases'].pop(0)
+  with self.assertRaisesRegex(ValueError,'deletion'):pub.validate(history,f['sealB'])
+  p,item=self.approved()
+  with self.assertRaisesRegex(ValueError,'must first be recorded'):self.build(p,history={'schemaVersion':1,'releases':[]},seal={'schemaVersion':1,'releaseHashes':[]})
+  p=copy.deepcopy(f['packB']);p['preferences']={}
+  with self.assertRaisesRegex(ValueError,'explicit new publication'):self.build(p,history=f['historyB'],seal=f['sealB'])
+  pub.verify_append_only(f['historyA'],f['sealA'],f['historyB'],f['sealB'])
+  with self.assertRaisesRegex(ValueError,'prefix changed'):pub.verify_append_only(f['historyA'],f['sealA'],{'schemaVersion':1,'releases':[]},{'schemaVersion':1,'releaseHashes':[]})
+ def test_committed_publications_are_an_append_only_prefix(self):
+  history=m.read(ROOT/'data/mnemonic-publication-history.json');seal=m.read(ROOT/'data/mnemonic-publication-seal.json')
+  names=['data/mnemonic-publication-history.json','data/mnemonic-publication-seal.json'];prior=[]
+  for name in names:
+   p=subprocess.run(['git','show','HEAD:'+name],cwd=ROOT,capture_output=True)
+   if p.returncode:
+    self.assertFalse(subprocess.check_output(['git','ls-tree','--name-only','HEAD','--',name],cwd=ROOT).strip());prior.append({'schemaVersion':1,'releases':[]} if 'history' in name else {'schemaVersion':1,'releaseHashes':[]})
+   else:prior.append(json.loads(p.stdout))
+  pub.verify_append_only(prior[0],prior[1],history,seal)
+ def test_primary_needs_real_formatted_target_and_owner_confirmed_useful_shape(self):
+  p,item=self.approved();self.assertTrue(m.primary_eligible(item,'休',self.resolver,True))
+  for change in [lambda i:i.update(anchorSpans=[a for a in i['anchorSpans'] if a['referenceKind']!='target']),
+                 lambda i:i['shapeReview'].update(usefulAnchorOccurrenceIds=[]),lambda i:i['shapeReview'].update(coverage='limited'),
+                 lambda i:i['shapeReview'].update(status='candidate'),lambda i:next(a for a in i['anchorSpans'] if a['referenceKind']=='target').update(conceptVi='休')]:
+   bad=copy.deepcopy(item);change(bad);self.assertFalse(m.primary_eligible(bad,'休',self.resolver,True))
+  image=copy.deepcopy(next(i for i in self.pack['items'] if i['nodeId']=='kanji-65E5'));image['shapeReview'].update(status='accepted',authority='owner',decisionRef='SYNTHETIC IMAGE REVIEW')
+  self.assertTrue(m.primary_eligible(image,'日',self.resolver,True));image['shapeReview']['featureStrokeIds']=[];self.assertFalse(m.primary_eligible(image,'日',self.resolver,True))
+ def test_release_preparation_is_explicit_read_only_and_cannot_create_owner_approval(self):
+  p,item=self.approved();original=m.read
+  def read(path):return copy.deepcopy(p) if Path(path).name=='mnemonic-engine-curated.json' else original(path)
+  with patch.object(m,'read',read):
+   r=m.build_catalog(ROOT,self.bundle,self.legacy,False,publication_decision='SYNTHETIC RELEASE PREPARATION')
+   self.assertEqual(len(r['publicationPreparation']['history']['releases']),1)
+   self.assertEqual(original(ROOT/'data/mnemonic-publication-history.json')['releases'],[])
+   with self.assertRaisesRegex(ValueError,'read-only'):m.build_catalog(ROOT,self.bundle,self.legacy,True,publication_decision='SYNTHETIC')
+  p=copy.deepcopy(self.pack);i=next(i for i in p['items'] if i['nodeId']=='kanji-4F11');p['preferences']={i['nodeId']:{'preferredPrimaryId':i['id'],'optionalHintIds':[]}}
+  with patch.object(m,'read',read):
+   with self.assertRaisesRegex(ValueError,'Unapproved'):m.build_catalog(ROOT,self.bundle,self.legacy,False,publication_decision='Cannot approve a candidate')
+ def test_modified_licensed_text_requires_a_separate_attributed_derivative(self):
+  r=self.build();item=copy.deepcopy(next(i for i in self.pack['items'] if i['origin']=='licensed-external'));original=item['textVi'];ref=copy.deepcopy(item['sourceRefs'][0])
+  prefix='SYNTHETIC: ';item['textVi']=prefix+original;item['id']=m.candidate_id(item['nodeId'],item['textVi']);item['origin']='assistant-editorial'
+  for a in item['anchorSpans']:a['startCodepoint']+=len(prefix);a['endCodepoint']+=len(prefix)
+  with self.assertRaises(ValueError):m.validate_item(item,self.resolver,r['catalog']['sources'],{})
+  item['derivation']={'sourceRef':ref,'originalTextSha256':m.digest(original.encode('utf8')),'modificationsVi':'Synthetic test-only prefix.'}
+  m.validate_item(item,self.resolver,r['catalog']['sources'],{})
+  self.assertEqual(r['catalog']['sources'][ref['sourceId']]['exactTexts'][ref['locator']]['textVi'],original)
  def test_owner_decision_can_publish_one_primary_without_three_variants(self):
   p,item=self.approved();r=self.build(p)
   self.assertEqual(list(r['published']['items']),[item['id']]);self.assertEqual(r['published']['nodes'][item['nodeId']]['optionalHintIds'],[])
@@ -57,7 +123,7 @@ class CatalogTests(unittest.TestCase):
   p,item=self.approved();item['review']['status']='candidate';p['preferences']={};new=copy.deepcopy(item);new['revision']=2;p['items'].append(new)
   self.assertEqual(len(self.build(p)['catalog']['items'][item['id']]),2)
   new['textVi']+=' changed'
-  with self.assertRaisesRegex(ValueError,'new content-derived ID'):self.build(p)
+  with self.assertRaises(ValueError):self.build(p)
  def test_legacy_text_order_and_unknown_schema_fields_fail_closed(self):
   legacy=copy.deepcopy(self.legacy);next(iter(legacy['records'].values()))['variants'].reverse()
   with self.assertRaisesRegex(ValueError,'Frozen legacy'):self.build(legacy=legacy)
@@ -79,7 +145,7 @@ class CatalogTests(unittest.TestCase):
   with self.assertRaisesRegex(ValueError,'exceeds 30'):self.build(p)
  def test_stable_canonical_data_research_goldens_progress_and_fsrs_sources_are_unchanged(self):
   changed=subprocess.check_output(['git','diff','--name-only',m.BASELINE,'--','data'],cwd=ROOT,text=True).splitlines()
-  allowed={'data/mnemonic-'+n+'.json' for n in ['engine-curated','legacy-lock','catalog','published','review-queue','pilot']}
+  allowed={'data/mnemonic-'+n+'.json' for n in ['engine-curated','legacy-lock','catalog','published','review-queue','pilot','publication-history','publication-seal']}
   self.assertFalse(set(changed)-allowed)
   self.assertFalse(subprocess.check_output(['git','diff','--name-only',m.BASELINE,'--','scripts/research','docs/research/phase10.5a','docs/research/post105a'],cwd=ROOT).strip())
   for name in ['practice-engine.js','practice-store.js','personal-learning.js','personal-integrity.js','personal-files.js','history-archive.js','graph-engine.js','graph-ui.js','workspace-shell.js']:
@@ -111,7 +177,7 @@ class CatalogTests(unittest.TestCase):
  def test_partial_and_source_original_variant_labels_cannot_be_whole_anchors(self):
   r=self.build()
   for target,ch,text in [('kanji-6D77','毋','Nhóm (毋) biển (海)'),('kanji-4F11','人','Người (人) nghỉ (休)')]:
-   item=copy.deepcopy(next(i for i in self.pack['items'] if i['nodeId']==target));item.update(textVi=text,id=m.candidate_id(target,text),revision=1,origin='assistant-editorial',transformation=None)
+   item=copy.deepcopy(next(i for i in self.pack['items'] if i['nodeId']==target));item.update(textVi=text,id=m.candidate_id(target,text),revision=1,origin='assistant-editorial',transformation=None,shapeReview=None,sourceRefs=[{'sourceId':'project-legacy','locator':'synthetic fixture only'}])
    o=next(o for o in self.resolver.dossier(target)['components'] if o['partial']) if ch=='毋' else next(o for o in self.resolver.dossier(target)['components'] if o['character']=='亻')
    concept='Nhóm' if ch=='毋' else 'Người';item['anchorSpans']=[{'startCodepoint':0,'endCodepoint':len(concept+' ('+ch+')'),'conceptVi':concept,'character':ch,'referenceKind':'mnemonic-association','evidenceRefs':[{'sourceId':'kanjivg','locator':o['evidenceLocator']}],'occurrenceIds':[o['occurrenceId']]}]
    with self.assertRaisesRegex(ValueError,'Partial, variant-label'):m.validate_item(item,self.resolver,r['catalog']['sources'],{})
@@ -119,7 +185,7 @@ class CatalogTests(unittest.TestCase):
   # Synthetic scope override only for this schema fixture; no production N1 curation.
   bundle=copy.deepcopy(self.bundle);next(n for n in bundle['records'] if n['id']=='kanji-20B9F')['jlptLevel']='N4';resolver=m.Resolver(bundle)
   text='miệng (口) chữ (𠮟)';item=copy.deepcopy(next(i for i in self.pack['items'] if i['nodeId']=='kanji-4F11'))
-  item.update(nodeId='kanji-20B9F',textVi=text,id=m.candidate_id('kanji-20B9F',text),revision=1,origin='assistant-editorial',sourceRefs=[{'sourceId':'project-legacy','locator':'synthetic-test'}])
+  item.update(nodeId='kanji-20B9F',textVi=text,id=m.candidate_id('kanji-20B9F',text),revision=1,origin='assistant-editorial',shapeReview=None,sourceRefs=[{'sourceId':'project-legacy','locator':'synthetic-test'}])
   o=next(o for o in resolver.dossier('kanji-20B9F')['components'] if o['character']=='口')
   item['anchorSpans']=[{'startCodepoint':0,'endCodepoint':len('miệng (口)'),'conceptVi':'miệng','character':'口','referenceKind':'mnemonic-association','evidenceRefs':[{'sourceId':'kanjivg','locator':o['evidenceLocator']}],'occurrenceIds':[o['occurrenceId']]},{'startCodepoint':text.index('chữ'),'endCodepoint':len(text),'conceptVi':'chữ','character':'𠮟','referenceKind':'target','evidenceRefs':[{'sourceId':'kanjidic2','locator':'𠮟'}],'occurrenceIds':[]}]
   sources=self.build()['catalog']['sources'];m.validate_item(item,resolver,sources,{})

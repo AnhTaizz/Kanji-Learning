@@ -7,6 +7,7 @@ const clone=v=>JSON.parse(JSON.stringify(v)),graph=G.createEngine(b),engine=M.cr
 function test(name,run){run();results.push({name,status:'PASS'});console.log('PASS '+name)}
 function approvedFixture(){
  const item=clone(pack.items.find(i=>i.nodeId==='kanji-4F11'));item.review={...item.review,status:'approved',authority:'owner',reviewer:'SYNTHETIC FIXTURE',decisionRef:'test only'};
+ item.shapeReview={...item.shapeReview,status:'accepted',authority:'owner',reviewer:'SYNTHETIC FIXTURE',decisionRef:'shape fixture only'};
  const published={schemaVersion:1,catalogVersion:'test',nodes:{[item.nodeId]:{nodeId:item.nodeId,legacyOrder:legacy.records[item.nodeId].variants.map(v=>v.id),preferredPrimaryId:item.id,optionalHintIds:[]}},items:{[item.id]:item},sources:Object.fromEntries(item.sourceRefs.map(r=>[r.sourceId,catalog.sources[r.sourceId]]))};
  return {item,published,e:M.create({legacy,published,bundle:b,graph})};
 }
@@ -51,5 +52,20 @@ test('Python build resolver and offline runtime dossiers agree across all 253 sc
  const code="import sys,json;sys.path.insert(0,'scripts');from mnemonic_catalog import Resolver; b=json.load(open('data/kanji.json',encoding='utf8'));r=Resolver(b);print(json.dumps([r.dossier(i) for i in json.loads(sys.stdin.read())],ensure_ascii=False))";
  const expected=JSON.parse(cp.execFileSync('python',['-c',code],{cwd:process.cwd(),input:JSON.stringify(ids),encoding:'utf8',maxBuffer:48*1024*1024,env:{...process.env,PYTHONIOENCODING:'utf-8'}}));
  assert.deepEqual(ids.map(n=>engine.resolver.dossier(n)),expected);
+});
+test('A primary X remains resolvable from the publication archive after B replaces it with Y',()=>{
+ const f=JSON.parse(cp.execFileSync('python',['tests/mnemonic-publication-fixture.py'],{encoding:'utf8',maxBuffer:8*1024*1024,env:{...process.env,PYTHONIOENCODING:'utf-8'}}));
+ const a=M.create({legacy,published:f.a,bundle:b,graph}),next=M.create({legacy,published:f.b,bundle:b,graph}),nid=f.x.nodeId;
+ const original={selectedMnemonicIndex:1,personalMnemonicVi:'',mnemonicHistoryVi:['unchanged'],note:'saved',future:{x:1},practice:{opaque:'engine never migrates progress'}};
+ const selected=a.choose(nid,a.choices(nid).findIndex(i=>i.id===f.x.id),original),saved=clone(selected);
+ assert.equal(next.project(nid,{}).current.id,f.y.id);assert.equal(next.project(nid,selected).current.id,f.x.id);
+ assert.equal(next.project(nid,selected).current.textVi,f.x.textVi);assert.equal(next.project(nid,selected).reason,'selected-published-archive');
+ assert.equal(next.optionalHints(nid).length,0);assert(!next.choices(nid).some(i=>i.id===f.x.id));assert(next.choices(nid,selected).some(i=>i.id===f.x.id&&i.previouslyPublished));
+ assert.deepEqual(next.provenance(f.x.id),a.provenance(f.x.id));assert.equal(next.archived(nid)[0].id,f.x.id);
+ const roundtrip=JSON.parse(JSON.stringify(selected));assert.equal(next.resolve(nid,roundtrip).current.id,f.x.id);assert.deepEqual(selected,saved);
+ assert.equal(next.resolve(nid,{...roundtrip,personalMnemonicVi:'personal wins'}).reason,'personal');
+ for(const change of [i=>i.anchorSpans=i.anchorSpans.filter(a=>a.referenceKind!=='target'),i=>i.shapeReview.coverage='limited',i=>i.shapeReview.usefulAnchorOccurrenceIds=[]]){
+  const bad=clone(f.b);change(bad.items[f.y.id]);assert.throws(()=>M.create({legacy,published:bad,bundle:b,graph}),/shape primary/);
+ }
 });
 const out=path.resolve(process.env.KANJI_EVIDENCE||'.work/mnemonic-engine');fs.mkdirSync(out,{recursive:true});fs.writeFileSync(path.join(out,'results.json'),JSON.stringify({results,summary:{pass:results.length,fail:0}},null,2)+'\n');

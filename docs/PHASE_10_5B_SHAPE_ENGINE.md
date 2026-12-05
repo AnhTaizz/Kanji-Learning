@@ -2,6 +2,36 @@
 
 Baseline: `791d3eec339726b7773190df06a68d4efd7295ce`, stable tag `v0.10.4.1`. This branch adds the engine and a bounded owner-review pilot. It does not replace existing learner mnemonics with unapproved proposals. **Owner review checkpoint: no new approved primary is shipped.** N3–N1 authoring, Phase 10.5C, merge and deployment are outside this change.
 
+## Publication-readiness revision (after `781b085`)
+
+The original validation below describes the first implementation. The publication-readiness revision adds immutable publication history and stricter shape gates, with separate current evidence in `evidence/phase10.5b/publication-readiness/`. The pilot remains 29 and the population queue 253; no approval, primary, optional hint or publication release has been recorded.
+
+Start owner review with [休・聞・読・明・問・本](evidence/phase10.5b/OWNER_REVIEW_FIRST_SIX.md): six rows show sourced structure, original legacy text, unchanged proposed text and a short rationale. These are review proposals, not owner decisions.
+
+### Published identity lifecycle
+
+`data/mnemonic-publication-history.json` is an append-only ledger of actual publication releases. `data/mnemonic-publication-seal.json` seals each release's canonical JSON hash in a linked chain. Each first publication snapshots the entire approved revision, exact source metadata/attribution, anchor evidence and first catalog version. Both files are empty at this checkpoint. They are authoritative inputs, never generated from the currently active subset or from personal exports.
+
+The schema-2 learner projection separates active `items` (current default or optional hints) from `archive` (every previously published ID no longer active), with per-ID source snapshots and first-publication versions. Thus A can publish X and B can choose Y as its default while an explicit selection/import of X resolves exactly X, including its original attribution. X is not silently reclassified as an optional hint or offered as a default. An already selected archived item remains in that learner's chooser with an explicit historical label; it stays recoverable if the current editorial candidate is removed. Legacy ID/index and personal precedence remain unchanged.
+
+The build rejects active IDs not explicitly recorded in history, history/seal mismatch, mutated snapshots, duplicate publication identities and default/hint changes without a new release. Repository regression also compares the history/seal against the committed Git HEAD prefix, preventing a change to both files from silently deleting prior publications. Seals detect drift; Git history plus review establishes the independently retained baseline. No seal is described as a signature or proof that a human approved a claim.
+
+Release preparation is explicit and read-only: after a real owner has approved both the item and shape review, `build_catalog(root, bundle, legacy, write=False, publication_decision=<actual owner release decision reference>)` returns proposed `publicationPreparation.history` / `seal`. It does not write them, approve a candidate, change progress or publish a release. Review and persist the proposed append-only inputs before a release build. Normal builds never append history or infer publication from a score. Do not invoke release preparation as approval; absent approvals are rejected.
+
+### Shape-first primary gate
+
+A new primary must have a reviewed codepoint span matching a real Vietnamese concept followed by the exact parenthesized target, such as `nghỉ ngơi (休)`. A bare target anywhere in a sentence, an incorrect span or a Han-only concept is insufficient. Component primaries additionally require useful full contextual component anchors, an explicit reconstruction explanation and `coverage: sufficient`. A separate owner `shapeReview` must accept their usefulness; structural checks cannot make that judgment. Limited/unknown coverage, target-only anchors and partial or substituted original labels cannot pass.
+
+A shape image needs a specific exception rationale, actual selected-glyph stroke references and an owner-reviewed explanation of the visible shape. This bounded implementation accepts either a simple glyph with at most six source strokes or a documented absence of useful full components. It rejects a generic meaning scene for a complex decomposable glyph. This conservative boundary is not an etymological or population-quality assertion.
+
+Source prose and attribution remain exact. Adding a target anchor to source text changes it: retain the source excerpt unchanged and create a new content-derived identity with `derivation.sourceRef`, its original text SHA-256 and an explicit modification notice. A changed story cannot keep `licensed-external` or pretend to be retained verbatim. The untouched 体 source excerpt still lacks the required formatted target anchor and therefore cannot become a new primary unchanged; it remains a review candidate/possible optional association until a separately reviewed derivative exists.
+
+Production `shapeReview` entries remain assistant-screened candidates/needs-evidence. No `accepted` owner shape decision was inserted. First publication and future default changes are tested with clearly synthetic approvals in isolated fixtures only, including a real FSRS schedule, archive/checkpoint and export/import through A→B.
+
+Publication-readiness validation: **58/58 suites PASS**, including the full deterministic offline rebuild, **25 schema/evidence/lifecycle tests**, **seven API groups** and **eight browser groups**. The A→B browser fixture preserves the stored selection byte-for-byte on reload, exact archived X text and attribution, export/import content, FSRS schedule/checkpoint/history, archive restoration and graded card key/version/signature. Stored packed practice and decoded export are compared through the production validator. Early test-only fixtures were adapted to the stricter shape/derivation schema; the final full run contains no failed suites. Current HTML SHA-256: `650dde964e9b57a8f845c888fef41be895621237b80bdd44b0bb48becd1cc274`.
+
+All pre-existing embedded datasets, 2,383 Kanji, 7,149 legacy IDs/texts/order, 6,892 Vietnamese senses, the 29-case pilot/source prose, FSRS/storage/graph code and stable daily HTML are preserved. See [current results](evidence/phase10.5b/publication-readiness/quality-gates.json), [integrity and lifecycle qualification](evidence/phase10.5b/publication-readiness/integrity.json), [source hashes](evidence/phase10.5b/publication-readiness/build-manifest.json) and [current visual review](evidence/phase10.5b/publication-readiness/visual-review.json). Independent linguistic/learning-outcome review and physical mobile/stylus testing remain NOT RUN.
+
 ## Authoritative inputs and build
 
 - `data/mnemonic-engine-curated.json`: editorial revisions, explicit concept spans, source registry, review decisions, publication preferences and the fixed-seed pilot. Edit this input for review decisions.

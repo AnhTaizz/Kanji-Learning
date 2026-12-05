@@ -1,0 +1,23 @@
+{
+  "checkedOn": "2026-12-05",
+  "htmlSha256": "650dde964e9b57a8f845c888fef41be895621237b80bdd44b0bb48becd1cc274",
+  "hashDefinition": "Source SHA256 with CRLF normalized to LF; HTML checksum exact raw bytes",
+  "files": {
+    "scripts/mnemonic_publication.py": "60d4f435596d338cf8e92405f35fc6e9a52c651855bcae132c76788bd03600d2",
+    "scripts/mnemonic_catalog.py": "137133bdce8e357c169c74110ca548418dd799fe76b6ccda220ad87b61836591",
+    "scripts/mnemonic-engine.js": "a0b38d8834ec4baf5e042aa027985e14f094b07316c7abd2581a0195e9707eac",
+    "scripts/comparison-ui.js": "36a0ce74bf12cea2316ba3dc0c9fd83fc13b14148e2c9ec656e06160f7bc2ab7",
+    "data/mnemonic-engine-curated.json": "06b36a2bc50f707511553b7dbd46b68a4e47f628ebd8bf2540aaf5bac9acc421",
+    "data/mnemonic-publication-history.json": "b448ff69287035c7974e6f78db1057c83138089d33a63e251865038f2f33f1b7",
+    "data/mnemonic-publication-seal.json": "9a1535e193ea867294856c79beb4cbe2e04848d68236bb153ab592b18bc32326",
+    "data/mnemonic-catalog.json": "4afe3df67884336397364411398e84d453b66f011d94051c1da7259028be59cd",
+    "data/mnemonic-published.json": "99d3c736f87191807c448fb7310b4680516e7424b383920cf1001781a9f5cf59",
+    "data/mnemonic-review-queue.json": "3755ccf853a5315abd9b9a5c02440fd1eea1c9c23e3489b3274e00731a762f19",
+    "tests/mnemonic-catalog.py": "8ac24cbae312140ad0e1f1bb1e1ffde11783a54946abc3ef8f6ca1e87e0a4615",
+    "tests/mnemonic-engine.cjs": "2cf1cc726e1f89c15de5ce1a814c85b5f437b20aecf735c6813f8790c293584c",
+    "tests/mnemonic-browser.cjs": "a52cdecd9d265857f235bdfc9e2fdb772114db936d431690d00f7041956e569c",
+    "tests/mnemonic-publication-fixture.py": "2a44b8dec33fb2ed86a9c91954c4bd79485c36c32a3b2ed974bc24c1b05bc072"
+  },
+  "ledgerInputsEmpty": true,
+  "sourceAndPilotUnchanged": true
+}

@@ -11,7 +11,7 @@ class IntegrationTests(unittest.TestCase):
     def test_every_baseline_offline_knowledge_dataset_is_unchanged(self):
         self.assertEqual({k:v for k,v in self.after.items() if k!='mnemonicCatalogDataset'},self.before)
         self.assertEqual(set(self.after)-set(self.before),{'mnemonicCatalogDataset'})
-        self.assertEqual(self.after['mnemonicCatalogDataset']['schemaVersion'],1)
+        self.assertEqual(self.after['mnemonicCatalogDataset']['schemaVersion'],2)
     def test_all_7149_original_mnemonic_ids_labels_and_texts_survive(self):
         index=lambda d:{v['id']:(v['kind'],v['labelVi'],v['textVi']) for r in d['mnemonicVariantsDataset']['records'].values() for v in r['variants']}
         self.assertEqual(len(index(self.after)),7149);self.assertEqual(index(self.before),index(self.after))

@@ -1,6 +1,7 @@
 """Versioned shape-learning catalog. Canonical facts, editorial decisions and publication stay separate."""
 import collections, csv, hashlib, json, re, unicodedata
 from pathlib import Path
+import mnemonic_publication as publication
 
 BASELINE = '791d3eec339726b7773190df06a68d4efd7295ce'
 STATUSES = {'candidate', 'approved', 'rejected', 'needs-evidence'}
@@ -113,7 +114,7 @@ def validate_relationship(relation, resolver, sources):
             require(len(matches)==1 and matches[0]['character']==relation['object'] and not matches[0]['partial'],'Phonetic reference lacks full contextual occurrence')
             require(all(relation[k]==matches[0][k] for k in ['glyphId','sourceGroupIds','partial','variant']),'Phonetic context/flags drift')
 
-ITEM_KEYS = 'id revision nodeId textVi kind labelVi origin transformation sourceRefs sourceChangeVi anchorSpans relationships review classification shapeLinkVi imageExceptionVi limitationsVi japaneseCompatibility supersedes'
+ITEM_KEYS = 'id revision nodeId textVi kind labelVi origin transformation sourceRefs sourceChangeVi anchorSpans relationships review classification shapeLinkVi shapeReview imageExceptionVi limitationsVi japaneseCompatibility supersedes derivation'
 def validate_item(item, resolver, sources, originals):
     exact(item, ITEM_KEYS, 'mnemonic revision')
     require(item['nodeId'] in resolver.nodes and resolver.nodes[item['nodeId']].get('jlptLevel') in {'N5','N4'}, 'Pilot curation is N5/N4 only')
@@ -134,6 +135,15 @@ def validate_item(item, resolver, sources, originals):
     require(item['classification'] in {'component-association','shape-image','meaning-hint'}, 'Classification required')
     require(item['sourceRefs'], 'Missing provenance')
     for ref in item['sourceRefs']: validate_source_ref(ref,sources)
+    excerpts=[(ref,sources[ref['sourceId']]['exactTexts'][ref['locator']]) for ref in item['sourceRefs'] if ref['locator'] in sources[ref['sourceId']]['exactTexts']]
+    changed=[(ref,excerpt) for ref,excerpt in excerpts if excerpt['textVi']!=item['textVi']]
+    if changed or item['derivation'] is not None:
+        d=item['derivation'];exact(d,'sourceRef originalTextSha256 modificationsVi','derived association')
+        require(d['sourceRef'] in item['sourceRefs'] and isinstance(d['modificationsVi'],str) and bool(d['modificationsVi'].strip()),'Derivative needs unchanged source attribution and modification notice')
+        source=sources[d['sourceRef']['sourceId']];excerpt=source['exactTexts'].get(d['sourceRef']['locator'])
+        require(excerpt and d['originalTextSha256']==digest(excerpt['textVi'].encode('utf8')) and item['textVi']!=excerpt['textVi'],'Derivative must link exact unchanged source text')
+        require(item['id']==candidate_id(item['nodeId'],item['textVi']) and item['origin'] in {'human-editorial','assistant-editorial','deterministic-format'},'Changed source needs a separate derived identity/origin')
+        require(all(ref==d['sourceRef'] for ref,_ in changed),'Derivative has unrecorded modified source')
     if item['origin']=='retained-project' and item['id'] not in originals:
         require(any(sources[r['sourceId']]['exactTexts'].get(r['locator'])=={'character':resolver.nodes[item['nodeId']]['character'],'textVi':item['textVi']} for r in item['sourceRefs']),'Retained text differs from its locked project excerpt')
     if item['origin']=='licensed-external':
@@ -165,14 +175,47 @@ def validate_item(item, resolver, sources, originals):
         require(c['physicalOccurrenceIds']==[oid for a in item['anchorSpans'] for oid in a['occurrenceIds']],'Japanese physical compatibility drift')
     if item['supersedes'] is not None:
         exact(item['supersedes'],'id revision','supersedes')
-        require(item['supersedes']['id'] in originals and originals[item['supersedes']['id']]['nodeId']==item['nodeId'] and item['supersedes']['revision']==1,'Unknown/cross-node superseded original')
+        require(type(item['supersedes']['revision']) is int and item['supersedes']['revision']>=1,'Invalid superseded revision')
+    if item['shapeReview'] is not None:
+        sr=item['shapeReview'];exact(sr,'status authority reviewer date decisionRef coverage reconstructionVi usefulAnchorOccurrenceIds featureStrokeIds imageBasis','shape review')
+        require(sr['status'] in {'candidate','accepted','needs-evidence'} and sr['authority'] in {'assistant-screening','owner'} and sr['coverage'] in {'sufficient','limited','unknown'},'Invalid shape review status/coverage')
+        require(all(isinstance(sr[k],str) for k in ['reviewer','date','decisionRef','reconstructionVi','imageBasis']) and sr['reviewer'] and re.fullmatch(r'\d{4}-\d{2}-\d{2}',sr['date']),'Incomplete shape review')
+        require(all(isinstance(sr[k],list) and len(set(sr[k]))==len(sr[k]) for k in ['usefulAnchorOccurrenceIds','featureStrokeIds']),'Invalid useful shape evidence')
+        anchored={oid for a in item['anchorSpans'] if a['referenceKind']!='target' for oid in a['occurrenceIds']}
+        require(set(sr['usefulAnchorOccurrenceIds'])<=anchored,'Useful shape anchor must be an explicitly annotated full contextual component')
+        glyph=resolver.glyphs.get(item['nodeId']);stroke_ids={s['id'] for s in glyph['strokes']} if glyph else set()
+        require(set(sr['featureStrokeIds'])<=stroke_ids,'Shape feature stroke outside selected glyph')
+        if sr['status']=='accepted':require(sr['authority']=='owner' and sr['decisionRef'],'Shape usefulness requires an explicit owner decision')
     for relation in item['relationships']: validate_relationship(relation,resolver,sources)
     if review['status']=='approved': require(all(sources[r['sourceId']]['redistributable'] for r in item['sourceRefs']), 'Uncleared source cannot be published')
 
-def primary_eligible(item, character):
-    if item['classification']=='meaning-hint' or not item['shapeLinkVi'] or character not in item['textVi']: return False
-    if item['classification']=='shape-image': return bool(item['imageExceptionVi'] and item['anchorSpans'])
-    return any(a['referenceKind']!='target' for a in item['anchorSpans'])
+def primary_eligible(item, character, resolver=None, publishing=False):
+    def concept(anchor):
+        start,end=anchor.get('startCodepoint'),anchor.get('endCodepoint');value=anchor.get('conceptVi','')
+        return (isinstance(value,str) and bool(re.search(r'[A-Za-zÀ-ỹĐđ]',value)) and not re.search(r'[\u2e80-\u2fff\u3400-\u9fff\uf900-\ufaff\U00020000-\U0003ffff()]',value)
+                and type(start) is int and type(end) is int and 0<=start<end<=len(item['textVi']) and item['textVi'][start:end]==value+' ('+anchor.get('character','')+')')
+    anchors=item['anchorSpans'];sr=item.get('shapeReview')
+    if item['classification']=='meaning-hint' or not item['shapeLinkVi'] or not sr:return False
+    if not any(a['referenceKind']=='target' and a['character']==character and concept(a) for a in anchors):return False
+    if sr['coverage']!='sufficient' or not sr['reconstructionVi'].strip():return False
+    if publishing and not (sr['status']=='accepted' and sr['authority']=='owner' and sr['decisionRef']):return False
+    if item['classification']=='component-association':
+        useful=set(sr['usefulAnchorOccurrenceIds'])
+        if not useful:return False
+        eligible={oid for a in anchors if a['referenceKind']!='target' and concept(a) for oid in a['occurrenceIds']}
+        if not useful<=eligible:return False
+        if resolver:
+            occurrences={o['occurrenceId']:o for o in resolver.dossier(item['nodeId'])['components']}
+            if not all(oid in occurrences and not occurrences[oid]['partial'] and occurrences[oid]['strokeIds'] for oid in useful):return False
+        return True
+    if item['classification']!='shape-image' or not item['imageExceptionVi'].strip() or not sr['featureStrokeIds']:return False
+    if sr['imageBasis'] not in {'simple-glyph','no-useful-decomposition'}:return False
+    if resolver:
+        d=resolver.dossier(item['nodeId']);glyph=resolver.glyphs.get(item['nodeId'])
+        if not glyph:return False
+        if sr['imageBasis']=='simple-glyph' and len(glyph['strokes'])>6:return False
+        if sr['imageBasis']=='no-useful-decomposition' and any(not o['partial'] and o['meaningVi'] for o in d['components']):return False
+    return True
 
 def select_candidate_pipeline(character, revisions, structured_hints):
     """Ordered screening over explicit editorial evidence; never confers approval."""
@@ -186,7 +229,8 @@ def select_candidate_pipeline(character, revisions, structured_hints):
             return {'stage':stage,'candidateId':chosen['id'],'automaticApproval':False,'publicationRequiresOwnerDecision':True}
     return {'stage':'structured-hint' if structured_hints else 'editorial','candidateId':None,'automaticApproval':False,'publicationRequiresOwnerDecision':True}
 
-def build_catalog(root, bundle, legacy, write=True):
+def build_catalog(root, bundle, legacy, write=True, publication_decision=None):
+    require(publication_decision is None or (write is False and isinstance(publication_decision,str) and bool(publication_decision.strip())),'Release preparation is explicit and read-only; an owner decision reference is required')
     root=Path(root);pack=read(root/'data/mnemonic-engine-curated.json');lock=read(root/'data/mnemonic-legacy-lock.json')
     exact(pack,'version catalogVersion baselineCommit seed samplePerLevel pilotNodeIds sources items preferences assessments relationshipAssertions','engine input')
     require(pack['version']==1 and pack['baselineCommit']==BASELINE, 'Unsupported catalog input/baseline')
@@ -228,7 +272,7 @@ def build_catalog(root, bundle, legacy, write=True):
                 require(row[column]==v['textVi'],'Legacy batch locator mismatch')
                 provenance={'sourceId':sid,'locator':'line '+str(line)+' / '+entry['character']+' / '+column}
             item={'id':v['id'],'revision':1,'nodeId':nid,'textVi':v['textVi'],'kind':{'component-story':'mnemonic-association','visual-image':'visual-association','hanviet-vocab':'hanviet-association'}[v['kind']],'labelVi':v['labelVi'],'origin':'retained-project','legacyIndex':index,'legacyKind':v['kind'],'sourceRefs':[provenance],
-                'transformation':None,'sourceChangeVi':'Giữ nguyên văn bản legacy.','anchorSpans':[],'relationships':[],'classification':None,'shapeLinkVi':'','imageExceptionVi':'','limitationsVi':'Bản legacy được bảo toàn; chưa được phê duyệt là primary shape-first.','japaneseCompatibility':None,'supersedes':None,
+                'transformation':None,'sourceChangeVi':'Giữ nguyên văn bản legacy.','anchorSpans':[],'relationships':[],'classification':None,'shapeLinkVi':'','shapeReview':None,'imageExceptionVi':'','limitationsVi':'Bản legacy được bảo toàn; chưa được phê duyệt là primary shape-first.','japaneseCompatibility':None,'supersedes':None,'derivation':None,
                 'review':{'status':'candidate','authority':'legacy-preservation','reviewer':'legacy-preservation, not quality approval','date':'2026-12-05','decisionRef':'','rationaleVi':'Giữ nguyên bản cũ, chưa phải phê duyệt chất lượng shape-first.'}}
             originals[v['id']]=item;items[v['id']]=[item]
     population=[r for r in bundle['records'] if r['jlptLevel'] in {'N5','N4'}]
@@ -251,6 +295,10 @@ def build_catalog(root, bundle, legacy, write=True):
     for relation in pack['relationshipAssertions']:
         require(relation['subject'] in {r['id'] for r in population},'Relationship rollout outside N5/N4')
         validate_relationship(relation,resolver,sources)
+    for revisions in items.values():
+        for item in revisions:
+            if item['supersedes'] is not None and item['supersedes']['id'] in items:
+                s=item['supersedes'];require(s['id'] in items and any(r['revision']==s['revision'] and r['nodeId']==item['nodeId'] for r in items[s['id']]),'Unknown/cross-node superseded original')
     approved={iid:rs[-1] for iid,rs in items.items() if rs[-1]['review']['status']=='approved'}
     by_node=collections.defaultdict(list)
     for revisions in items.values():by_node[revisions[-1]['nodeId']].append(revisions[-1])
@@ -260,7 +308,7 @@ def build_catalog(root, bundle, legacy, write=True):
         require(isinstance(pref['optionalHintIds'],list) and len(set(pref['optionalHintIds']))==len(pref['optionalHintIds']),'Duplicate optional hint')
         for iid in ([pref['preferredPrimaryId']] if pref['preferredPrimaryId'] else [])+pref['optionalHintIds']:
             require(iid in approved and approved[iid]['nodeId']==nid,'Unapproved/dangling/cross-node publication')
-        if pref['preferredPrimaryId']:require(primary_eligible(approved[pref['preferredPrimaryId']],resolver.nodes[nid]['character']),'Meaning hint/insufficient shape evidence cannot be primary')
+        if pref['preferredPrimaryId']:require(primary_eligible(approved[pref['preferredPrimaryId']],resolver.nodes[nid]['character'],resolver,True),'Meaning hint/insufficient shape evidence or target anchor cannot be primary')
         require(pref['preferredPrimaryId'] not in pref['optionalHintIds'],'Primary duplicated in optional hints')
         nodes[nid].update(pref)
     queue=[]
@@ -276,10 +324,37 @@ def build_catalog(root, bundle, legacy, write=True):
         queue.append({'nodeId':nid,'character':node['character'],'jlptLevel':node['jlptLevel'],'legacyIds':nodes[nid]['legacyOrder'],'reviewStatus':items[assessment['candidateId']][-1]['review']['status'] if assessment else 'candidate','reviewedForPilot':bool(assessment),'assessment':assessment,'proposedRoute':assessment['route'] if assessment else 'structured-hint' if structured else 'editorial','selectionPipeline':select_candidate_pipeline(node['character'],by_node[nid],structured),'formatPreviews':[{'baseId':iid,'textVi':format_preview(originals[iid]['textVi'])} for iid in nodes[nid]['legacyOrder'] if format_preview(originals[iid]['textVi'])!=originals[iid]['textVi']],'structuredHintCandidates':structured,'sourceClaimRelationships':claims,'dossier':dossier,'published':bool(nodes[nid]['preferredPrimaryId'] or nodes[nid]['optionalHintIds']),'automaticApproval':False})
     sample_rows=[r for r in queue if r['nodeId'] in sample]
     published_ids={iid for n in nodes.values() for iid in ([n['preferredPrimaryId']] if n['preferredPrimaryId'] else [])+n['optionalHintIds']}
-    public={'schemaVersion':1,'catalogVersion':pack['catalogVersion'],'legacySha256':lock['legacySha256'],'nodes':{nid:n for nid,n in nodes.items() if n['preferredPrimaryId'] or n['optionalHintIds']},'items':{iid:approved[iid] for iid in sorted(published_ids)},'sources':{sid:{k:v for k,v in sources[sid].items() if k!='exactTexts'} for sid in sorted({r['sourceId'] for iid in published_ids for r in approved[iid]['sourceRefs']})}}
-    catalog={'schemaVersion':1,'catalogVersion':pack['catalogVersion'],'legacySha256':lock['legacySha256'],'baselineCommit':BASELINE,'nodes':nodes,'items':items,'sources':sources,'relationships':pack['relationshipAssertions']}
+    history=read(root/'data/mnemonic-publication-history.json');seal=read(root/'data/mnemonic-publication-seal.json');historical=publication.validate(history,seal)
+    if publication_decision is not None:
+        records={iid:{'item':approved[iid],'sources':{sid:sources[sid] for sid in publication.source_ids(approved[iid])}} for iid in sorted(published_ids-set(historical))}
+        history,seal=publication.append_release(history,seal,pack['catalogVersion'],publication_decision,records,pack['preferences'])
+        historical=publication.validate(history,seal)
+    if history['releases']:
+        require(history['releases'][-1]['catalogVersion']==pack['catalogVersion'] and history['releases'][-1]['preferences']==pack['preferences'],'Defaults/hints change requires an explicit new publication release')
+    for iid,record in historical.items():
+        archived=record['item'];validate_item(archived,resolver,record['sources'],originals)
+        require(iid not in originals or archived['textVi']==originals[iid]['textVi'],'Published legacy content changed')
+        if iid in items:require(all(r['textVi']==archived['textVi'] and r['nodeId']==archived['nodeId'] for r in items[iid]),'Previously published identity changed')
+    for revisions in items.values():
+        for item in revisions:
+            if item['supersedes'] is not None and item['supersedes']['id'] not in items:
+                s=item['supersedes'];require(s['id'] in historical and historical[s['id']]['item']['revision']==s['revision'] and historical[s['id']]['item']['nodeId']==item['nodeId'],'Unknown historical superseded original')
+    for iid in published_ids:
+        require(iid in historical,'Active ID must first be recorded in explicit append-only publication history')
+        require(historical[iid]['item']['textVi']==approved[iid]['textVi'] and historical[iid]['item']['nodeId']==approved[iid]['nodeId'],'Active publication identity changed')
+    for nid,n in nodes.items():
+        iid=n['preferredPrimaryId']
+        if iid:require(primary_eligible(historical[iid]['item'],resolver.nodes[nid]['character'],resolver,True),'Archived primary snapshot lacks current shape/target gate')
+    public={'schemaVersion':2,'catalogVersion':pack['catalogVersion'],'legacySha256':lock['legacySha256'],
+        'nodes':{nid:n for nid,n in nodes.items() if n['preferredPrimaryId'] or n['optionalHintIds']},
+        'items':{iid:historical[iid]['item'] for iid in sorted(published_ids)},
+        'archive':{iid:historical[iid]['item'] for iid in sorted(set(historical)-published_ids)},
+        'sourceSnapshots':{iid:{sid:{k:v for k,v in s.items() if k!='exactTexts'} for sid,s in historical[iid]['sources'].items()} for iid in sorted(historical)},
+        'firstPublishedVersion':{iid:historical[iid]['firstPublishedVersion'] for iid in sorted(historical)},'sources':{}}
+    catalog={'schemaVersion':1,'catalogVersion':pack['catalogVersion'],'legacySha256':lock['legacySha256'],'baselineCommit':BASELINE,'nodes':nodes,'items':items,'sources':sources,'relationships':pack['relationshipAssertions'],'previouslyPublishedIds':sorted(historical)}
     report={'schemaVersion':1,'seed':pack['seed'],'samplingMethod':'Lowest SHA256(seed + NUL + nodeId), separately within each canonical level; fixed before editorial screening','samplePerLevel':pack['samplePerLevel'],'sampleNodeIds':sample,'pilotNodeIds':pilot,'pilotKanji':len(pilot),'population':{'N5':84,'N4':169},'sampleRoutingCounts':{k:sum(r['proposedRoute']==k for r in sample_rows) for k in sorted(ROUTES)},'pilotRoutingCounts':{k:sum(pack['assessments'][nid]['route']==k for nid in pilot) for k in sorted(ROUTES)},'reviewDispositionCounts':dict(sorted(collections.Counter(items[pack['assessments'][nid]['candidateId']][-1]['review']['status'] for nid in pilot).items())),'publishedPrimaryCount':sum(bool(n['preferredPrimaryId']) for n in nodes.values()),'externalLlmApiCalls':0,'newAssistantNarrativeProse':0,'populationTokenSavingsEstimate':None,'qualification':'Routing is assistant screening, not owner approval or measured learning quality. No extrapolation from this small sample. Existing research prose is reused with attribution; no mass prose generation.'}
     result={'catalog':catalog,'published':public,'queue':{'schemaVersion':1,'catalogVersion':pack['catalogVersion'],'legacySha256':lock['legacySha256'],'rows':queue},'pilot':report}
+    if publication_decision is not None:result['publicationPreparation']={'history':history,'seal':seal,'status':'PROPOSED INPUTS ONLY; owner must review and persist before release'}
     if write:
         for key,name in [('catalog','mnemonic-catalog'),('published','mnemonic-published'),('queue','mnemonic-review-queue'),('pilot','mnemonic-pilot')]:
             (root/'data'/ (name+'.json')).write_bytes(encoded(result[key])+b'\n')
