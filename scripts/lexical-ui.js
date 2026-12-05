@@ -98,6 +98,10 @@ window.KanjiLexiconUI = (() => {
   }
 
   function mount(id, tab, mode) {
+    if (mode !== 'graph' && selected && $('detailScroll')?.querySelector('.graph-component-head')) {
+      renderDetail();
+      return;
+    }
     mountOverview(id, tab, mode);
     if (tab !== 'bridge' || !['library', 'graph'].includes(mode) || !id) return;
     const target = $('kanjiLexicalMount');

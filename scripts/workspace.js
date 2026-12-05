@@ -169,6 +169,7 @@ function renderDetail(){
  $('personalNote').addEventListener('input',event=>{progress[k.character]={...record(k.character),note:event.target.value};saveProgress()});
  document.querySelectorAll('.status-btn').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.status===statusOf(k.character))));
  window.KanjiWorkspace?.detail();
+ window.KanjiMnemonicUI?.mountDetail?.(k.id);
 }
 function refresh(){reconcileSelection();renderList();renderDetail();renderClassification();if(window.KanjiGraphUI?.active)window.KanjiGraphUI.render();if(window.KanjiExplorerUI?.active)window.KanjiExplorerUI.render()}
 function selectChar(ch){if(selected?.character!==ch)window.KanjiWorkspace?.checkpoint();selected=allKanji.find(k=>k.character===ch)||null;renderList();renderDetail();$('detailScroll').scrollTop=0;window.KanjiWorkspace?.selectedChanged()}
