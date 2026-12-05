@@ -1,0 +1,2022 @@
+{
+  "version": 1,
+  "catalogVersion": "10.5b-1",
+  "baselineCommit": "791d3eec339726b7773190df06a68d4efd7295ce",
+  "seed": "phase10.5b-workload-v1",
+  "samplePerLevel": 5,
+  "pilotNodeIds": [
+    "kanji-65E5",
+    "kanji-6728",
+    "kanji-4EBA",
+    "kanji-672C",
+    "kanji-4F11",
+    "kanji-8AAD",
+    "kanji-805E",
+    "kanji-6C34",
+    "kanji-5C71",
+    "kanji-6708",
+    "kanji-65C5",
+    "kanji-660E",
+    "kanji-8A00",
+    "kanji-4F53",
+    "kanji-6301",
+    "kanji-5B89",
+    "kanji-6D77",
+    "kanji-75C5",
+    "kanji-5F85",
+    "kanji-554F",
+    "kanji-4E0B",
+    "kanji-96E8",
+    "kanji-5B66",
+    "kanji-66F8",
+    "kanji-96FB",
+    "kanji-59CB",
+    "kanji-5207",
+    "kanji-9662",
+    "kanji-4F7F"
+  ],
+  "sources": {
+    "phase105a-pilot": {
+      "url": "docs/research/phase10.5a/results/pilot-comparison.json",
+      "revision": "76a48ec2c58baeb99d2f4e18c16aaae299ea9fb4",
+      "license": "CC-BY-SA-4.0",
+      "attribution": "Kanji-Learning project-authored research prose and owner examples only. External Kai prose is separately pinned and credited under licensed-kai; no new narrative prose in 10.5B.",
+      "scope": "project-association",
+      "permittedRoles": [
+        "mnemonic-association"
+      ],
+      "redistributable": true,
+      "exactTexts": {
+        "rows/kanji-65E5/proposedBestCandidate": {
+          "character": "日",
+          "textVi": "Khung chữ nhật khép kín với một vạch ngang ở giữa như ô lịch chia ngày (日) sáng tối."
+        },
+        "rows/kanji-6728/proposedBestCandidate": {
+          "character": "木",
+          "textVi": "Dáng thân cây (木) thẳng đứng, tán ngang ở trên và hai nhánh rễ tỏa xuống hai bên."
+        },
+        "rows/kanji-4EBA/proposedBestCandidate": {
+          "character": "人",
+          "textVi": "Giống dáng một người (人) đang bước đi bằng hai chân sải rộng."
+        },
+        "rows/kanji-672C/proposedBestCandidate": {
+          "character": "本",
+          "textVi": "Chữ cây (木) có thêm một vạch ngang đánh dấu ngay phần gốc rễ (本) bên dưới."
+        },
+        "rows/kanji-4F11/proposedBestCandidate": {
+          "character": "休",
+          "textVi": "Người (亻) tựa vào cây (木) để nghỉ ngơi (休)."
+        },
+        "rows/kanji-8AAD/proposedBestCandidate": {
+          "character": "読",
+          "textVi": "Đọc (読) lời (言) rao bán (売) hàng."
+        },
+        "rows/kanji-805E/proposedBestCandidate": {
+          "character": "聞",
+          "textVi": "Áp tai (耳) vào cửa (門) để nghe (聞)."
+        },
+        "rows/kanji-6C34/proposedBestCandidate": {
+          "character": "水",
+          "textVi": "Trục nước (水) chảy thẳng ở giữa, hai bên là những giọt nước bắn tung tóe."
+        },
+        "rows/kanji-5C71/proposedBestCandidate": {
+          "character": "山",
+          "textVi": "Ba nét sổ nhô lên với đỉnh giữa cao nhất, tạo thành dãy núi (山) ba ngọn."
+        },
+        "rows/kanji-6708/proposedBestCandidate": {
+          "character": "月",
+          "textVi": "Nhìn giống lưỡi liềm mặt trăng (月) treo trên bầu trời đêm, tròn rồi khuyết trọn một tháng."
+        },
+        "rows/kanji-65C5/proposedBestCandidate": {
+          "character": "旅",
+          "textVi": "Bạn gấp bản đồ bỏ vào túi, kéo vali bắt đầu chuyến đi xa (旅)."
+        },
+        "rows/kanji-660E/proposedBestCandidate": {
+          "character": "明",
+          "textVi": "Mặt trời (日) và mặt trăng (月) cùng tỏa sáng (明)."
+        },
+        "rows/kanji-8A00/proposedBestCandidate": {
+          "character": "言",
+          "textVi": "Từ miệng (口) phát ra lời nói (言)."
+        },
+        "rows/kanji-6301/proposedBestCandidate": {
+          "character": "持",
+          "textVi": "Giữ (持) chiếc cốc thật vững để nước không đổ ra."
+        },
+        "rows/kanji-5B89/proposedBestCandidate": {
+          "character": "安",
+          "textVi": "Một căn phòng êm, đèn dịu, ai cũng thấy an tâm (安)."
+        },
+        "rows/kanji-6D77/proposedBestCandidate": {
+          "character": "海",
+          "textVi": "Đứng trước đường chân trời, bạn không thấy bờ bên kia: nước trải rộng thành biển (海)."
+        },
+        "rows/kanji-75C5/proposedBestCandidate": {
+          "character": "病",
+          "textVi": "Nhiệt kế báo sốt: nằm nghỉ vì bệnh (病)."
+        },
+        "rows/kanji-5F85/proposedBestCandidate": {
+          "character": "待",
+          "textVi": "Bạn nhìn đồng hồ ở điểm hẹn, mỗi phút trôi qua vẫn kiên nhẫn đứng chờ (待)."
+        },
+        "rows/kanji-554F/proposedBestCandidate": {
+          "character": "問",
+          "textVi": "Miệng (口) cất tiếng hỏi (問) ngay trong cổng (門)."
+        }
+      },
+      "files": {
+        "docs/research/phase10.5a/results/pilot-comparison.json": "81d1a40353c92705f38b86b97a9de9adb756c028ebc4a7a027dfad0d9461a264",
+        "docs/research/post105a/results/pilot-shape-calibration.json": "08431091d78367e794a32d2fb8c9f82c664f280655636d6c6fb30f702e815990"
+      }
+    },
+    "licensed-kai": {
+      "url": "https://github.com/binhbuithithanh/hanzi-sino-vietnamese/blob/49e5d28ce44ae737bcfc8c1de8f1b26cfdf6dbbd/data/characters.json",
+      "revision": "49e5d28ce44ae737bcfc8c1de8f1b26cfdf6dbbd",
+      "license": "CC-BY-4.0",
+      "attribution": "Kai Hanzi HSK × Sino-Vietnamese dataset, https://kaihanzi.com/chu, CC BY 4.0. Original source text unchanged.",
+      "scope": "Chinese-reference; Japanese compatibility reviewed separately",
+      "permittedRoles": [
+        "mnemonic-association"
+      ],
+      "redistributable": true,
+      "exactTexts": {
+        "data/characters.json#/27": {
+          "character": "体",
+          "textVi": "Cái gốc (本) của một con người (亻) chính là 'thân thể' = 体."
+        }
+      },
+      "files": {
+        "README.md": "a77ed3c6c7e7d6d34fc9935eb4eb0a8bdc9be7e97280a8a55aa0cc4c4378a81e",
+        "LICENSE": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "NOTICE.md": "572eb63aaeeb7df080ca4bf6182edd11179baf59a9b4172933c4c26bb2630b5f",
+        "data/meta.json": "c005d08281c86b8c363655cead1c26f420c79a2c6e39cdcf1e0824a1ce44268e",
+        "data/characters.json": "7beaccedeb83d8ed9b8b0d0aa697016fa7faf9de3ed7b79c6bffc25ddcb78ef4",
+        "data/radicals.json": "ec2e88679a8cb261f0ecf4f14de8820a2f98d09f25f7626676dad3f008e48870"
+      }
+    },
+    "kanji-db-data": {
+      "url": "https://github.com/uball/kanji-db-data/tree/a0ca332b153a7538d1f8fd93d515dea4088e87f6",
+      "revision": "a0ca332b153a7538d1f8fd93d515dea4088e87f6",
+      "license": "CC-BY-SA-4.0",
+      "attribution": "uball/kanji-db-data, selected phonetic-series.tsv facts; CC BY-SA 4.0, pinned source attribution retained.",
+      "scope": "Japanese",
+      "permittedRoles": [
+        "phonetic-relationship"
+      ],
+      "redistributable": true,
+      "exactTexts": {},
+      "files": {
+        "README.md": "3d25e944744df28a017c2abe3bf292df6b5bff64ebcad890680588411f5c06d9",
+        "ATTRIBUTION.md": "b96d76aad89be51847a44e00e2490c2735a39a885924f4930d1cb56f33896a73",
+        "LICENSE": "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5",
+        "data/datapackage.json": "2d15b1a575cfe860ccc722a60af8ef38f4b28fcb615c1934d41baa0c72012bac",
+        "data/phonetic-series.tsv": "74ba093c2824cca3d9b7e6e329f925c6d8f7026179453a33a96dcc614e3f5056",
+        "data/similar-kanji.tsv": "50dfff2c178e6ca2195e48e3c997007910c256c09f97b6ba24574be0f468e3f9",
+        "data/unlisted-variants.tsv": "4e6ead6676454172fc5743cc553e12a3a3de93cb47df8c5e5eda3eb75b39f87e"
+      }
+    },
+    "kanjium": {
+      "url": "https://github.com/mifunetoshiro/kanjium/tree/9ebca4589565c696e7c39e089e2e928ad65f678c",
+      "revision": "9ebca4589565c696e7c39e089e2e928ad65f678c",
+      "license": "CC-BY-SA-4.0",
+      "attribution": "Kanjium selected Japanese text tables, CC BY-SA 4.0; Uros O. and EDRDG upstream credits/exceptions retained. No origin images/fonts or unrelated third-party fields reused.",
+      "scope": "Japanese",
+      "permittedRoles": [
+        "phonetic-relationship"
+      ],
+      "redistributable": true,
+      "exactTexts": {},
+      "files": {
+        "README.md": "2ca73c9cfbe45f9e49db5ab80d514686a34dbcecde0b95040468c0da8ecde94f",
+        "LICENSE.txt": "638cc6f2d958b1add3883e8d5d73e32ae999ecdc0a4b4d1a83994b3d5b8e69e9",
+        "data/source_files/0_README.txt": "5d418ca98a4b6b178955a6578949e79f337bc8d9c97b9075bd7317c7512a8439",
+        "data/source_files/phonetics.txt": "a98e4ccec7bc379de9e035f0463ab481f05669850f9c39ff79a0f3b0fb8a18df",
+        "data/source_files/kanjidict.txt": "78afcdee20b3291268ef1a85595b2e33c415547beb98b02413097ac759886419",
+        "data/source_files/elements.txt": "bc8efa460a03a3d022771c71dd70a09b6b9e29cb034f8c3047ff3a1e5a6995e9"
+      }
+    }
+  },
+  "items": [
+    {
+      "id": "kanji-65E5:mnemonic:10.5b:f0c9af1d9140a5f1",
+      "revision": 1,
+      "nodeId": "kanji-65E5",
+      "textVi": "Khung chữ nhật khép kín với một vạch ngang ở giữa như ô lịch chia ngày (日) sáng tối.",
+      "kind": "visual-association",
+      "labelVi": "Gợi hình",
+      "origin": "retained-project",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "phase105a-pilot",
+          "locator": "rows/kanji-65E5/proposedBestCandidate"
+        }
+      ],
+      "anchorSpans": [
+        {
+          "startCodepoint": 66,
+          "endCodepoint": 74,
+          "conceptVi": "ngày",
+          "character": "日",
+          "referenceKind": "target",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjidic2",
+              "locator": "日"
+            }
+          ],
+          "occurrenceIds": []
+        }
+      ],
+      "relationships": [],
+      "review": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner approval pending",
+        "date": "2026-12-05",
+        "decisionRef": "",
+        "rationaleVi": "Khung/vạch gợi ô lịch; có liên hệ hình dạng cụ thể. Không phải mnemonic cấu tạo và không chứng minh lịch sử tượng hình."
+      },
+      "classification": "shape-image",
+      "shapeLinkVi": "Khung/vạch gợi ô lịch; có liên hệ hình dạng cụ thể. Không phải mnemonic cấu tạo và không chứng minh lịch sử tượng hình.",
+      "imageExceptionVi": "Khung/vạch gợi ô lịch; có liên hệ hình dạng cụ thể. Không phải mnemonic cấu tạo và không chứng minh lịch sử tượng hình.",
+      "limitationsVi": "Liên tưởng học tập, không phải từ nguyên hay vai trò nghĩa/âm; owner chưa duyệt.",
+      "japaneseCompatibility": null,
+      "supersedes": null,
+      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng."
+    },
+    {
+      "id": "kanji-6728:mnemonic:10.5b:8d5c919a8fb20d49",
+      "revision": 1,
+      "nodeId": "kanji-6728",
+      "textVi": "Dáng thân cây (木) thẳng đứng, tán ngang ở trên và hai nhánh rễ tỏa xuống hai bên.",
+      "kind": "visual-association",
+      "labelVi": "Gợi hình",
+      "origin": "retained-project",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "phase105a-pilot",
+          "locator": "rows/kanji-6728/proposedBestCandidate"
+        }
+      ],
+      "anchorSpans": [
+        {
+          "startCodepoint": 10,
+          "endCodepoint": 17,
+          "conceptVi": "cây",
+          "character": "木",
+          "referenceKind": "target",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjidic2",
+              "locator": "木"
+            }
+          ],
+          "occurrenceIds": []
+        }
+      ],
+      "relationships": [],
+      "review": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner approval pending",
+        "date": "2026-12-05",
+        "decisionRef": "",
+        "rationaleVi": "Thân, tán và rễ liên hệ hình chữ đơn; không cần phân rã thành nét giả."
+      },
+      "classification": "shape-image",
+      "shapeLinkVi": "Thân, tán và rễ liên hệ hình chữ đơn; không cần phân rã thành nét giả.",
+      "imageExceptionVi": "Thân, tán và rễ liên hệ hình chữ đơn; không cần phân rã thành nét giả.",
+      "limitationsVi": "Liên tưởng học tập, không phải từ nguyên hay vai trò nghĩa/âm; owner chưa duyệt.",
+      "japaneseCompatibility": null,
+      "supersedes": null,
+      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng."
+    },
+    {
+      "id": "kanji-4EBA:mnemonic:10.5b:05221304245a4b8e",
+      "revision": 1,
+      "nodeId": "kanji-4EBA",
+      "textVi": "Giống dáng một người (人) đang bước đi bằng hai chân sải rộng.",
+      "kind": "visual-association",
+      "labelVi": "Gợi hình",
+      "origin": "retained-project",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "phase105a-pilot",
+          "locator": "rows/kanji-4EBA/proposedBestCandidate"
+        }
+      ],
+      "anchorSpans": [
+        {
+          "startCodepoint": 15,
+          "endCodepoint": 24,
+          "conceptVi": "người",
+          "character": "人",
+          "referenceKind": "target",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjidic2",
+              "locator": "人"
+            }
+          ],
+          "occurrenceIds": []
+        }
+      ],
+      "relationships": [],
+      "review": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner approval pending",
+        "date": "2026-12-05",
+        "decisionRef": "",
+        "rationaleVi": "Hai chân sải rộng liên hệ hình chữ với người. Không chỉ là cảnh nêu nghĩa."
+      },
+      "classification": "shape-image",
+      "shapeLinkVi": "Hai chân sải rộng liên hệ hình chữ với người. Không chỉ là cảnh nêu nghĩa.",
+      "imageExceptionVi": "Hai chân sải rộng liên hệ hình chữ với người. Không chỉ là cảnh nêu nghĩa.",
+      "limitationsVi": "Liên tưởng học tập, không phải từ nguyên hay vai trò nghĩa/âm; owner chưa duyệt.",
+      "japaneseCompatibility": null,
+      "supersedes": null,
+      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng."
+    },
+    {
+      "id": "kanji-672C:mnemonic:10.5b:99983e9c4b3386e5",
+      "revision": 1,
+      "nodeId": "kanji-672C",
+      "textVi": "Chữ cây (木) có thêm một vạch ngang đánh dấu ngay phần gốc rễ (本) bên dưới.",
+      "kind": "mnemonic-association",
+      "labelVi": "Liên tưởng cấu tạo",
+      "origin": "retained-project",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "phase105a-pilot",
+          "locator": "rows/kanji-672C/proposedBestCandidate"
+        }
+      ],
+      "anchorSpans": [
+        {
+          "startCodepoint": 4,
+          "endCodepoint": 11,
+          "conceptVi": "cây",
+          "character": "木",
+          "referenceKind": "mnemonic-association",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "0672c.svg#kvg:0672c-g1"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-0672c:o1"
+          ]
+        },
+        {
+          "startCodepoint": 54,
+          "endCodepoint": 64,
+          "conceptVi": "gốc rễ",
+          "character": "本",
+          "referenceKind": "target",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjidic2",
+              "locator": "本"
+            }
+          ],
+          "occurrenceIds": []
+        }
+      ],
+      "relationships": [],
+      "review": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner approval pending",
+        "date": "2026-12-05",
+        "decisionRef": "",
+        "rationaleVi": "Cây (木), vạch đánh dấu gốc và mục tiêu (本) có quan hệ hình/ý rõ. Vạch không được nâng thành whole component 一."
+      },
+      "classification": "component-association",
+      "shapeLinkVi": "Cây (木), vạch đánh dấu gốc và mục tiêu (本) có quan hệ hình/ý rõ. Vạch không được nâng thành whole component 一.",
+      "imageExceptionVi": "",
+      "limitationsVi": "Liên tưởng học tập, không phải từ nguyên hay vai trò nghĩa/âm; owner chưa duyệt.",
+      "japaneseCompatibility": null,
+      "supersedes": null,
+      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng."
+    },
+    {
+      "id": "kanji-4F11:mnemonic:10.5b:3540063304d0d219",
+      "revision": 1,
+      "nodeId": "kanji-4F11",
+      "textVi": "Người (亻) tựa vào cây (木) để nghỉ ngơi (休).",
+      "kind": "mnemonic-association",
+      "labelVi": "Liên tưởng cấu tạo",
+      "origin": "human-editorial",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "phase105a-pilot",
+          "locator": "rows/kanji-4F11/proposedBestCandidate"
+        }
+      ],
+      "anchorSpans": [
+        {
+          "startCodepoint": 0,
+          "endCodepoint": 9,
+          "conceptVi": "Người",
+          "character": "亻",
+          "referenceKind": "mnemonic-association",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "04f11.svg#kvg:04f11-g1"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-04f11:o1"
+          ]
+        },
+        {
+          "startCodepoint": 18,
+          "endCodepoint": 25,
+          "conceptVi": "cây",
+          "character": "木",
+          "referenceKind": "mnemonic-association",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "04f11.svg#kvg:04f11-g2"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-04f11:o2"
+          ]
+        },
+        {
+          "startCodepoint": 29,
+          "endCodepoint": 42,
+          "conceptVi": "nghỉ ngơi",
+          "character": "休",
+          "referenceKind": "target",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjidic2",
+              "locator": "休"
+            }
+          ],
+          "occurrenceIds": []
+        }
+      ],
+      "relationships": [],
+      "review": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner approval pending",
+        "date": "2026-12-05",
+        "decisionRef": "",
+        "rationaleVi": "Người (亻), cây (木), nghỉ ngơi (休) liên kết tự nhiên; hai occurrence đúng glyph."
+      },
+      "classification": "component-association",
+      "shapeLinkVi": "Người (亻), cây (木), nghỉ ngơi (休) liên kết tự nhiên; hai occurrence đúng glyph.",
+      "imageExceptionVi": "",
+      "limitationsVi": "Liên tưởng học tập, không phải từ nguyên hay vai trò nghĩa/âm; owner chưa duyệt.",
+      "japaneseCompatibility": null,
+      "supersedes": null,
+      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng."
+    },
+    {
+      "id": "kanji-8AAD:mnemonic:10.5b:819c414f17da375a",
+      "revision": 1,
+      "nodeId": "kanji-8AAD",
+      "textVi": "Đọc (読) lời (言) rao bán (売) hàng.",
+      "kind": "mnemonic-association",
+      "labelVi": "Liên tưởng cấu tạo",
+      "origin": "human-editorial",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "phase105a-pilot",
+          "locator": "rows/kanji-8AAD/proposedBestCandidate"
+        }
+      ],
+      "anchorSpans": [
+        {
+          "startCodepoint": 0,
+          "endCodepoint": 7,
+          "conceptVi": "Đọc",
+          "character": "読",
+          "referenceKind": "target",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjidic2",
+              "locator": "読"
+            }
+          ],
+          "occurrenceIds": []
+        },
+        {
+          "startCodepoint": 8,
+          "endCodepoint": 15,
+          "conceptVi": "lời",
+          "character": "言",
+          "referenceKind": "mnemonic-association",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "08aad.svg#kvg:08aad-g1"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-08aad:o1"
+          ]
+        },
+        {
+          "startCodepoint": 16,
+          "endCodepoint": 27,
+          "conceptVi": "rao bán",
+          "character": "売",
+          "referenceKind": "mnemonic-association",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "08aad.svg#kvg:08aad-g3"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-08aad:o3"
+          ]
+        }
+      ],
+      "relationships": [],
+      "review": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner approval pending",
+        "date": "2026-12-05",
+        "decisionRef": "",
+        "rationaleVi": "Đọc, lời và bán có neo 読/言/売. Liên tưởng học tập, không suy 売 là vai trò semantic hay etymology."
+      },
+      "classification": "component-association",
+      "shapeLinkVi": "Đọc, lời và bán có neo 読/言/売. Liên tưởng học tập, không suy 売 là vai trò semantic hay etymology.",
+      "imageExceptionVi": "",
+      "limitationsVi": "Liên tưởng học tập, không phải từ nguyên hay vai trò nghĩa/âm; owner chưa duyệt.",
+      "japaneseCompatibility": null,
+      "supersedes": null,
+      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng."
+    },
+    {
+      "id": "kanji-805E:mnemonic:10.5b:d17bf5969ad52c8a",
+      "revision": 1,
+      "nodeId": "kanji-805E",
+      "textVi": "Áp tai (耳) vào cửa (門) để nghe (聞).",
+      "kind": "mnemonic-association",
+      "labelVi": "Liên tưởng cấu tạo",
+      "origin": "human-editorial",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "phase105a-pilot",
+          "locator": "rows/kanji-805E/proposedBestCandidate"
+        }
+      ],
+      "anchorSpans": [
+        {
+          "startCodepoint": 3,
+          "endCodepoint": 10,
+          "conceptVi": "tai",
+          "character": "耳",
+          "referenceKind": "mnemonic-association",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "0805e.svg#kvg:0805e-g4"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-0805e:o4"
+          ]
+        },
+        {
+          "startCodepoint": 15,
+          "endCodepoint": 22,
+          "conceptVi": "cửa",
+          "character": "門",
+          "referenceKind": "mnemonic-association",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "0805e.svg#kvg:0805e-g1"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-0805e:o1"
+          ]
+        },
+        {
+          "startCodepoint": 26,
+          "endCodepoint": 34,
+          "conceptVi": "nghe",
+          "character": "聞",
+          "referenceKind": "target",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjidic2",
+              "locator": "聞"
+            }
+          ],
+          "occurrenceIds": []
+        }
+      ],
+      "relationships": [],
+      "review": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner approval pending",
+        "date": "2026-12-05",
+        "decisionRef": "",
+        "rationaleVi": "Tai (耳), cửa (門), nghe (聞) vừa gợi hình vừa gợi nghĩa."
+      },
+      "classification": "component-association",
+      "shapeLinkVi": "Tai (耳), cửa (門), nghe (聞) vừa gợi hình vừa gợi nghĩa.",
+      "imageExceptionVi": "",
+      "limitationsVi": "Liên tưởng học tập, không phải từ nguyên hay vai trò nghĩa/âm; owner chưa duyệt.",
+      "japaneseCompatibility": null,
+      "supersedes": null,
+      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng."
+    },
+    {
+      "id": "kanji-6C34:mnemonic:10.5b:607dc05319a5a216",
+      "revision": 1,
+      "nodeId": "kanji-6C34",
+      "textVi": "Trục nước (水) chảy thẳng ở giữa, hai bên là những giọt nước bắn tung tóe.",
+      "kind": "visual-association",
+      "labelVi": "Gợi hình",
+      "origin": "retained-project",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "phase105a-pilot",
+          "locator": "rows/kanji-6C34/proposedBestCandidate"
+        }
+      ],
+      "anchorSpans": [
+        {
+          "startCodepoint": 5,
+          "endCodepoint": 13,
+          "conceptVi": "nước",
+          "character": "水",
+          "referenceKind": "target",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjidic2",
+              "locator": "水"
+            }
+          ],
+          "occurrenceIds": []
+        }
+      ],
+      "relationships": [],
+      "review": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner approval pending",
+        "date": "2026-12-05",
+        "decisionRef": "",
+        "rationaleVi": "Trục nước và giọt hai bên gợi nét thực của 水; chấp nhận hình ảnh chữ đơn."
+      },
+      "classification": "shape-image",
+      "shapeLinkVi": "Trục nước và giọt hai bên gợi nét thực của 水; chấp nhận hình ảnh chữ đơn.",
+      "imageExceptionVi": "Trục nước và giọt hai bên gợi nét thực của 水; chấp nhận hình ảnh chữ đơn.",
+      "limitationsVi": "Liên tưởng học tập, không phải từ nguyên hay vai trò nghĩa/âm; owner chưa duyệt.",
+      "japaneseCompatibility": null,
+      "supersedes": null,
+      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng."
+    },
+    {
+      "id": "kanji-5C71:mnemonic:10.5b:44e7ef442c7260af",
+      "revision": 1,
+      "nodeId": "kanji-5C71",
+      "textVi": "Ba nét sổ nhô lên với đỉnh giữa cao nhất, tạo thành dãy núi (山) ba ngọn.",
+      "kind": "visual-association",
+      "labelVi": "Gợi hình",
+      "origin": "retained-project",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "phase105a-pilot",
+          "locator": "rows/kanji-5C71/proposedBestCandidate"
+        }
+      ],
+      "anchorSpans": [
+        {
+          "startCodepoint": 52,
+          "endCodepoint": 63,
+          "conceptVi": "dãy núi",
+          "character": "山",
+          "referenceKind": "target",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjidic2",
+              "locator": "山"
+            }
+          ],
+          "occurrenceIds": []
+        }
+      ],
+      "relationships": [],
+      "review": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner approval pending",
+        "date": "2026-12-05",
+        "decisionRef": "",
+        "rationaleVi": "Ba đỉnh núi liên hệ trực tiếp dáng chữ; không cần câu ghép thành phần."
+      },
+      "classification": "shape-image",
+      "shapeLinkVi": "Ba đỉnh núi liên hệ trực tiếp dáng chữ; không cần câu ghép thành phần.",
+      "imageExceptionVi": "Ba đỉnh núi liên hệ trực tiếp dáng chữ; không cần câu ghép thành phần.",
+      "limitationsVi": "Liên tưởng học tập, không phải từ nguyên hay vai trò nghĩa/âm; owner chưa duyệt.",
+      "japaneseCompatibility": null,
+      "supersedes": null,
+      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng."
+    },
+    {
+      "id": "kanji-6708:mnemonic:10.5b:e526756e5a898db5",
+      "revision": 1,
+      "nodeId": "kanji-6708",
+      "textVi": "Nhìn giống lưỡi liềm mặt trăng (月) treo trên bầu trời đêm, tròn rồi khuyết trọn một tháng.",
+      "kind": "visual-association",
+      "labelVi": "Gợi hình",
+      "origin": "retained-project",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "phase105a-pilot",
+          "locator": "rows/kanji-6708/proposedBestCandidate"
+        }
+      ],
+      "anchorSpans": [
+        {
+          "startCodepoint": 21,
+          "endCodepoint": 34,
+          "conceptVi": "mặt trăng",
+          "character": "月",
+          "referenceKind": "target",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjidic2",
+              "locator": "月"
+            }
+          ],
+          "occurrenceIds": []
+        }
+      ],
+      "relationships": [],
+      "review": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner approval pending",
+        "date": "2026-12-05",
+        "decisionRef": "",
+        "rationaleVi": "Hình lưỡi liềm gợi 月. Nghĩa tháng là bổ sung; không khái quát mọi occurrence 月 thành mặt trăng."
+      },
+      "classification": "shape-image",
+      "shapeLinkVi": "Hình lưỡi liềm gợi 月. Nghĩa tháng là bổ sung; không khái quát mọi occurrence 月 thành mặt trăng.",
+      "imageExceptionVi": "Hình lưỡi liềm gợi 月. Nghĩa tháng là bổ sung; không khái quát mọi occurrence 月 thành mặt trăng.",
+      "limitationsVi": "Liên tưởng học tập, không phải từ nguyên hay vai trò nghĩa/âm; owner chưa duyệt.",
+      "japaneseCompatibility": null,
+      "supersedes": null,
+      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng."
+    },
+    {
+      "id": "kanji-65C5:mnemonic:10.5b:c4335e17e7ffd117",
+      "revision": 1,
+      "nodeId": "kanji-65C5",
+      "textVi": "Bạn gấp bản đồ bỏ vào túi, kéo vali bắt đầu chuyến đi xa (旅).",
+      "kind": "mnemonic-association",
+      "labelVi": "Gợi nghĩa (không phải primary cấu tạo)",
+      "origin": "retained-project",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "phase105a-pilot",
+          "locator": "rows/kanji-65C5/proposedBestCandidate"
+        }
+      ],
+      "anchorSpans": [
+        {
+          "startCodepoint": 44,
+          "endCodepoint": 60,
+          "conceptVi": "chuyến đi xa",
+          "character": "旅",
+          "referenceKind": "target",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjidic2",
+              "locator": "旅"
+            }
+          ],
+          "occurrenceIds": []
+        }
+      ],
+      "relationships": [],
+      "review": {
+        "status": "rejected",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner approval pending",
+        "date": "2026-12-05",
+        "decisionRef": "",
+        "rationaleVi": "Vali/bản đồ chỉ gợi chuyến đi, không giúp nhận ra 旅. Chưa chấp nhận ngoại lệ hình ảnh; cần nghiên cứu phần 方 và nhóm nét còn lại mà không bịa whole 人."
+      },
+      "classification": "meaning-hint",
+      "shapeLinkVi": "",
+      "imageExceptionVi": "",
+      "limitationsVi": "Liên tưởng học tập, không phải từ nguyên hay vai trò nghĩa/âm; owner chưa duyệt.",
+      "japaneseCompatibility": null,
+      "supersedes": null,
+      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng."
+    },
+    {
+      "id": "kanji-660E:mnemonic:10.5b:9fd51ca3ed956d60",
+      "revision": 1,
+      "nodeId": "kanji-660E",
+      "textVi": "Mặt trời (日) và mặt trăng (月) cùng tỏa sáng (明).",
+      "kind": "mnemonic-association",
+      "labelVi": "Liên tưởng cấu tạo",
+      "origin": "assistant-editorial",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "phase105a-pilot",
+          "locator": "rows/kanji-660E/proposedBestCandidate"
+        }
+      ],
+      "anchorSpans": [
+        {
+          "startCodepoint": 0,
+          "endCodepoint": 12,
+          "conceptVi": "Mặt trời",
+          "character": "日",
+          "referenceKind": "mnemonic-association",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "0660e.svg#kvg:0660e-g1"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-0660e:o1"
+          ]
+        },
+        {
+          "startCodepoint": 16,
+          "endCodepoint": 29,
+          "conceptVi": "mặt trăng",
+          "character": "月",
+          "referenceKind": "mnemonic-association",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "0660e.svg#kvg:0660e-g2"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-0660e:o2"
+          ]
+        },
+        {
+          "startCodepoint": 35,
+          "endCodepoint": 47,
+          "conceptVi": "tỏa sáng",
+          "character": "明",
+          "referenceKind": "target",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjidic2",
+              "locator": "明"
+            }
+          ],
+          "occurrenceIds": []
+        }
+      ],
+      "relationships": [],
+      "review": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner approval pending",
+        "date": "2026-12-05",
+        "decisionRef": "",
+        "rationaleVi": "日/月 và sáng (明) là neo tự nhiên; association của hình hiện đại, không lịch sử."
+      },
+      "classification": "component-association",
+      "shapeLinkVi": "日/月 và sáng (明) là neo tự nhiên; association của hình hiện đại, không lịch sử.",
+      "imageExceptionVi": "",
+      "limitationsVi": "Liên tưởng học tập, không phải từ nguyên hay vai trò nghĩa/âm; owner chưa duyệt.",
+      "japaneseCompatibility": null,
+      "supersedes": null,
+      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng."
+    },
+    {
+      "id": "kanji-8A00:mnemonic:10.5b:7c06449a524036be",
+      "revision": 1,
+      "nodeId": "kanji-8A00",
+      "textVi": "Từ miệng (口) phát ra lời nói (言).",
+      "kind": "mnemonic-association",
+      "labelVi": "Liên tưởng cấu tạo",
+      "origin": "assistant-editorial",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "phase105a-pilot",
+          "locator": "rows/kanji-8A00/proposedBestCandidate"
+        }
+      ],
+      "anchorSpans": [
+        {
+          "startCodepoint": 3,
+          "endCodepoint": 12,
+          "conceptVi": "miệng",
+          "character": "口",
+          "referenceKind": "mnemonic-association",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "08a00.svg#kvg:08a00-g1"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-08a00:o1"
+          ]
+        },
+        {
+          "startCodepoint": 21,
+          "endCodepoint": 32,
+          "conceptVi": "lời nói",
+          "character": "言",
+          "referenceKind": "target",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjidic2",
+              "locator": "言"
+            }
+          ],
+          "occurrenceIds": []
+        }
+      ],
+      "relationships": [],
+      "review": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner approval pending",
+        "date": "2026-12-05",
+        "decisionRef": "",
+        "rationaleVi": "Miệng (口) phát lời (言) dùng một phần có occurrence đủ, không cần giải thích toàn nét ngang."
+      },
+      "classification": "component-association",
+      "shapeLinkVi": "Miệng (口) phát lời (言) dùng một phần có occurrence đủ, không cần giải thích toàn nét ngang.",
+      "imageExceptionVi": "",
+      "limitationsVi": "Liên tưởng học tập, không phải từ nguyên hay vai trò nghĩa/âm; owner chưa duyệt.",
+      "japaneseCompatibility": null,
+      "supersedes": null,
+      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng."
+    },
+    {
+      "id": "kanji-4F53:mnemonic:10.5b:cf6a9258c9e389e8",
+      "revision": 1,
+      "nodeId": "kanji-4F53",
+      "textVi": "Cái gốc (本) của một con người (亻) chính là 'thân thể' = 体.",
+      "kind": "mnemonic-association",
+      "labelVi": "Liên tưởng cấu tạo",
+      "origin": "licensed-external",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai",
+          "locator": "data/characters.json#/27"
+        }
+      ],
+      "anchorSpans": [
+        {
+          "startCodepoint": 0,
+          "endCodepoint": 11,
+          "conceptVi": "Cái gốc",
+          "character": "本",
+          "referenceKind": "mnemonic-association",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "04f53.svg#kvg:04f53-g2"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-04f53:o2"
+          ]
+        },
+        {
+          "startCodepoint": 20,
+          "endCodepoint": 33,
+          "conceptVi": "con người",
+          "character": "亻",
+          "referenceKind": "mnemonic-association",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "04f53.svg#kvg:04f53-g1"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-04f53:o1"
+          ]
+        }
+      ],
+      "relationships": [],
+      "review": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner approval pending",
+        "date": "2026-12-05",
+        "decisionRef": "",
+        "rationaleVi": "Người (亻), gốc (本), thân thể (体) tạo liên tưởng cấu tạo; giữ attribution Kai và không chuyển nghĩa Trung tự động."
+      },
+      "classification": "component-association",
+      "shapeLinkVi": "Người (亻), gốc (本), thân thể (体) tạo liên tưởng cấu tạo; giữ attribution Kai và không chuyển nghĩa Trung tự động.",
+      "imageExceptionVi": "",
+      "limitationsVi": "Cái gốc của con người gợi thân thể; nghĩa Nhật thân thể và hai occurrence khớp. Chỉ nhận mnemonic, không coi đó là etymology.",
+      "japaneseCompatibility": {
+        "nodeId": "kanji-4F53",
+        "glyphId": "glyph-04f53",
+        "meaningVi": [
+          "Cơ thể",
+          "Vật thể",
+          "Bản chất"
+        ],
+        "physicalOccurrenceIds": [
+          "glyph-04f53:o2",
+          "glyph-04f53:o1"
+        ],
+        "sourceMeaningTransferAllowed": false
+      },
+      "supersedes": null,
+      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng."
+    },
+    {
+      "id": "kanji-6301:mnemonic:10.5b:63903e5d12a383b3",
+      "revision": 1,
+      "nodeId": "kanji-6301",
+      "textVi": "Giữ (持) chiếc cốc thật vững để nước không đổ ra.",
+      "kind": "mnemonic-association",
+      "labelVi": "Gợi nghĩa (không phải primary cấu tạo)",
+      "origin": "retained-project",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "phase105a-pilot",
+          "locator": "rows/kanji-6301/proposedBestCandidate"
+        }
+      ],
+      "anchorSpans": [
+        {
+          "startCodepoint": 0,
+          "endCodepoint": 7,
+          "conceptVi": "Giữ",
+          "character": "持",
+          "referenceKind": "target",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjidic2",
+              "locator": "持"
+            }
+          ],
+          "occurrenceIds": []
+        }
+      ],
+      "relationships": [],
+      "review": {
+        "status": "rejected",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner approval pending",
+        "date": "2026-12-05",
+        "decisionRef": "",
+        "rationaleVi": "Giữ cốc chỉ gợi nghĩa 持. Xét lại primary cũ 扌/寺 hoặc hint có nguồn, không gán chùa là semantic role."
+      },
+      "classification": "meaning-hint",
+      "shapeLinkVi": "",
+      "imageExceptionVi": "",
+      "limitationsVi": "Liên tưởng học tập, không phải từ nguyên hay vai trò nghĩa/âm; owner chưa duyệt.",
+      "japaneseCompatibility": null,
+      "supersedes": null,
+      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng."
+    },
+    {
+      "id": "kanji-5B89:mnemonic:10.5b:5b9d3a5eee019928",
+      "revision": 1,
+      "nodeId": "kanji-5B89",
+      "textVi": "Một căn phòng êm, đèn dịu, ai cũng thấy an tâm (安).",
+      "kind": "mnemonic-association",
+      "labelVi": "Gợi nghĩa (không phải primary cấu tạo)",
+      "origin": "retained-project",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "phase105a-pilot",
+          "locator": "rows/kanji-5B89/proposedBestCandidate"
+        }
+      ],
+      "anchorSpans": [
+        {
+          "startCodepoint": 40,
+          "endCodepoint": 50,
+          "conceptVi": "an tâm",
+          "character": "安",
+          "referenceKind": "target",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjidic2",
+              "locator": "安"
+            }
+          ],
+          "occurrenceIds": []
+        }
+      ],
+      "relationships": [],
+      "review": {
+        "status": "rejected",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner approval pending",
+        "date": "2026-12-05",
+        "decisionRef": "",
+        "rationaleVi": "Phòng êm chỉ gợi an tâm. Cần xét cấu tạo 宀/女 trong nguồn và tránh kể chuyện giới tính như sự thật lịch sử."
+      },
+      "classification": "meaning-hint",
+      "shapeLinkVi": "",
+      "imageExceptionVi": "",
+      "limitationsVi": "Liên tưởng học tập, không phải từ nguyên hay vai trò nghĩa/âm; owner chưa duyệt.",
+      "japaneseCompatibility": null,
+      "supersedes": null,
+      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng."
+    },
+    {
+      "id": "kanji-6D77:mnemonic:10.5b:244fa3be158b2366",
+      "revision": 1,
+      "nodeId": "kanji-6D77",
+      "textVi": "Đứng trước đường chân trời, bạn không thấy bờ bên kia: nước trải rộng thành biển (海).",
+      "kind": "mnemonic-association",
+      "labelVi": "Gợi nghĩa (không phải primary cấu tạo)",
+      "origin": "retained-project",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "phase105a-pilot",
+          "locator": "rows/kanji-6D77/proposedBestCandidate"
+        }
+      ],
+      "anchorSpans": [
+        {
+          "startCodepoint": 76,
+          "endCodepoint": 84,
+          "conceptVi": "biển",
+          "character": "海",
+          "referenceKind": "target",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjidic2",
+              "locator": "海"
+            }
+          ],
+          "occurrenceIds": []
+        }
+      ],
+      "relationships": [],
+      "review": {
+        "status": "rejected",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner approval pending",
+        "date": "2026-12-05",
+        "decisionRef": "",
+        "rationaleVi": "Đường chân trời không gợi hình 海. Ưu tiên 氵 và quan hệ có nguồn của 毎, không tự ghép nghĩa mỗi ngày thành nghĩa biển."
+      },
+      "classification": "meaning-hint",
+      "shapeLinkVi": "",
+      "imageExceptionVi": "",
+      "limitationsVi": "Liên tưởng học tập, không phải từ nguyên hay vai trò nghĩa/âm; owner chưa duyệt.",
+      "japaneseCompatibility": null,
+      "supersedes": null,
+      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng."
+    },
+    {
+      "id": "kanji-75C5:mnemonic:10.5b:2631ef82f6f01293",
+      "revision": 1,
+      "nodeId": "kanji-75C5",
+      "textVi": "Nhiệt kế báo sốt: nằm nghỉ vì bệnh (病).",
+      "kind": "mnemonic-association",
+      "labelVi": "Gợi nghĩa (không phải primary cấu tạo)",
+      "origin": "assistant-editorial",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "phase105a-pilot",
+          "locator": "rows/kanji-75C5/proposedBestCandidate"
+        }
+      ],
+      "anchorSpans": [
+        {
+          "startCodepoint": 30,
+          "endCodepoint": 38,
+          "conceptVi": "bệnh",
+          "character": "病",
+          "referenceKind": "target",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjidic2",
+              "locator": "病"
+            }
+          ],
+          "occurrenceIds": []
+        }
+      ],
+      "relationships": [],
+      "review": {
+        "status": "rejected",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner approval pending",
+        "date": "2026-12-05",
+        "decisionRef": "",
+        "rationaleVi": "Nhiệt kế chỉ gợi bệnh. Xét 疒/丙 và hint âm đủ căn cứ; không gọi 丙 là lửa."
+      },
+      "classification": "meaning-hint",
+      "shapeLinkVi": "",
+      "imageExceptionVi": "",
+      "limitationsVi": "Liên tưởng học tập, không phải từ nguyên hay vai trò nghĩa/âm; owner chưa duyệt.",
+      "japaneseCompatibility": null,
+      "supersedes": null,
+      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng."
+    },
+    {
+      "id": "kanji-5F85:mnemonic:10.5b:de4e28fc4f7702ac",
+      "revision": 1,
+      "nodeId": "kanji-5F85",
+      "textVi": "Bạn nhìn đồng hồ ở điểm hẹn, mỗi phút trôi qua vẫn kiên nhẫn đứng chờ (待).",
+      "kind": "mnemonic-association",
+      "labelVi": "Gợi nghĩa (không phải primary cấu tạo)",
+      "origin": "retained-project",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "phase105a-pilot",
+          "locator": "rows/kanji-5F85/proposedBestCandidate"
+        }
+      ],
+      "anchorSpans": [
+        {
+          "startCodepoint": 61,
+          "endCodepoint": 73,
+          "conceptVi": "đứng chờ",
+          "character": "待",
+          "referenceKind": "target",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjidic2",
+              "locator": "待"
+            }
+          ],
+          "occurrenceIds": []
+        }
+      ],
+      "relationships": [],
+      "review": {
+        "status": "rejected",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner approval pending",
+        "date": "2026-12-05",
+        "decisionRef": "",
+        "rationaleVi": "Điểm hẹn/đồng hồ chỉ gợi chờ. Dùng hồ sơ 彳/寺 để biên tập có chủ đích, không ép vai trò nghĩa."
+      },
+      "classification": "meaning-hint",
+      "shapeLinkVi": "",
+      "imageExceptionVi": "",
+      "limitationsVi": "Liên tưởng học tập, không phải từ nguyên hay vai trò nghĩa/âm; owner chưa duyệt.",
+      "japaneseCompatibility": null,
+      "supersedes": null,
+      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng."
+    },
+    {
+      "id": "kanji-554F:mnemonic:10.5b:fab70df5b1cdf03c",
+      "revision": 1,
+      "nodeId": "kanji-554F",
+      "textVi": "Miệng (口) cất tiếng hỏi (問) ngay trong cổng (門).",
+      "kind": "mnemonic-association",
+      "labelVi": "Liên tưởng cấu tạo",
+      "origin": "assistant-editorial",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "phase105a-pilot",
+          "locator": "rows/kanji-554F/proposedBestCandidate"
+        }
+      ],
+      "anchorSpans": [
+        {
+          "startCodepoint": 0,
+          "endCodepoint": 9,
+          "conceptVi": "Miệng",
+          "character": "口",
+          "referenceKind": "mnemonic-association",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "0554f.svg#kvg:0554f-g4"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-0554f:o4"
+          ]
+        },
+        {
+          "startCodepoint": 20,
+          "endCodepoint": 27,
+          "conceptVi": "hỏi",
+          "character": "問",
+          "referenceKind": "target",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjidic2",
+              "locator": "問"
+            }
+          ],
+          "occurrenceIds": []
+        },
+        {
+          "startCodepoint": 39,
+          "endCodepoint": 47,
+          "conceptVi": "cổng",
+          "character": "門",
+          "referenceKind": "mnemonic-association",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "0554f.svg#kvg:0554f-g1"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-0554f:o1"
+          ]
+        }
+      ],
+      "relationships": [],
+      "review": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner approval pending",
+        "date": "2026-12-05",
+        "decisionRef": "",
+        "rationaleVi": "口/門 và hỏi (問) tạo cảnh cấu tạo có nghĩa rõ."
+      },
+      "classification": "component-association",
+      "shapeLinkVi": "口/門 và hỏi (問) tạo cảnh cấu tạo có nghĩa rõ.",
+      "imageExceptionVi": "",
+      "limitationsVi": "Liên tưởng học tập, không phải từ nguyên hay vai trò nghĩa/âm; owner chưa duyệt.",
+      "japaneseCompatibility": null,
+      "supersedes": null,
+      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng."
+    },
+    {
+      "id": "kanji-4E0B:mnemonic:component-story",
+      "revision": 2,
+      "nodeId": "kanji-4E0B",
+      "textVi": "Nét ngang 一 ở trên cùng làm trần nhà, nét 卜 bên dưới chỉ thẳng xuống đất.",
+      "kind": "mnemonic-association",
+      "labelVi": "Liên tưởng cấu tạo",
+      "origin": "retained-project",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy",
+          "locator": "kanji-4E0B/variants/0"
+        }
+      ],
+      "anchorSpans": [],
+      "relationships": [],
+      "review": {
+        "status": "needs-evidence",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner approval pending",
+        "date": "2026-12-05",
+        "decisionRef": "",
+        "rationaleVi": "Cần phân biệt mô tả hướng nét với nghĩa từ điển của dạng 卜; bản cũ chưa có neo khái niệm và chữ mục tiêu."
+      },
+      "classification": "component-association",
+      "shapeLinkVi": "Cần phân biệt mô tả hướng nét với nghĩa từ điển của dạng 卜; bản cũ chưa có neo khái niệm và chữ mục tiêu.",
+      "imageExceptionVi": "",
+      "limitationsVi": "Liên tưởng học tập, không phải từ nguyên hay vai trò nghĩa/âm; owner chưa duyệt.",
+      "japaneseCompatibility": null,
+      "supersedes": null,
+      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng."
+    },
+    {
+      "id": "kanji-96E8:mnemonic:component-story",
+      "revision": 2,
+      "nodeId": "kanji-96E8",
+      "textVi": "Nét ngang trên cùng là bầu trời, khung vòm là đám mây và bốn chấm nhỏ là hạt mưa rơi.",
+      "kind": "visual-association",
+      "labelVi": "Gợi hình",
+      "origin": "retained-project",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy",
+          "locator": "kanji-96E8/variants/0"
+        }
+      ],
+      "anchorSpans": [],
+      "relationships": [],
+      "review": {
+        "status": "needs-evidence",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner approval pending",
+        "date": "2026-12-05",
+        "decisionRef": "",
+        "rationaleVi": "Hình khung và các chấm là gợi hình phù hợp để review ngoại lệ chữ đơn; cần neo mục tiêu được duyệt, không tạo cạnh thành phần giả."
+      },
+      "classification": "shape-image",
+      "shapeLinkVi": "Hình khung và các chấm là gợi hình phù hợp để review ngoại lệ chữ đơn; cần neo mục tiêu được duyệt, không tạo cạnh thành phần giả.",
+      "imageExceptionVi": "Hình khung và các chấm là gợi hình phù hợp để review ngoại lệ chữ đơn; cần neo mục tiêu được duyệt, không tạo cạnh thành phần giả.",
+      "limitationsVi": "Liên tưởng học tập, không phải từ nguyên hay vai trò nghĩa/âm; owner chưa duyệt.",
+      "japaneseCompatibility": null,
+      "supersedes": null,
+      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng."
+    },
+    {
+      "id": "kanji-5B66:mnemonic:component-story",
+      "revision": 2,
+      "nodeId": "kanji-5B66",
+      "textVi": "Đứa trẻ 子 ngồi học ngay ngắn dưới mái trường có ba tia sáng ý tưởng lóe lên trên đầu.",
+      "kind": "mnemonic-association",
+      "labelVi": "Liên tưởng cấu tạo",
+      "origin": "retained-project",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy",
+          "locator": "kanji-5B66/variants/0"
+        }
+      ],
+      "anchorSpans": [],
+      "relationships": [],
+      "review": {
+        "status": "needs-evidence",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner approval pending",
+        "date": "2026-12-05",
+        "decisionRef": "",
+        "rationaleVi": "Dùng hồ sơ 子 và nhóm mái đúng ngữ cảnh trước; câu cũ cần neo khái niệm và review, không coi ba tia sáng là nghĩa nguồn."
+      },
+      "classification": "component-association",
+      "shapeLinkVi": "Dùng hồ sơ 子 và nhóm mái đúng ngữ cảnh trước; câu cũ cần neo khái niệm và review, không coi ba tia sáng là nghĩa nguồn.",
+      "imageExceptionVi": "",
+      "limitationsVi": "Liên tưởng học tập, không phải từ nguyên hay vai trò nghĩa/âm; owner chưa duyệt.",
+      "japaneseCompatibility": null,
+      "supersedes": null,
+      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng."
+    },
+    {
+      "id": "kanji-66F8:mnemonic:component-story",
+      "revision": 2,
+      "nodeId": "kanji-66F8",
+      "textVi": "Bàn tay cầm bút 聿 đặt trên trang giấy/mặt trời 日: ngồi viết chữ dưới ánh sáng.",
+      "kind": "mnemonic-association",
+      "labelVi": "Liên tưởng cấu tạo",
+      "origin": "retained-project",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy",
+          "locator": "kanji-66F8/variants/0"
+        }
+      ],
+      "anchorSpans": [],
+      "relationships": [],
+      "review": {
+        "status": "needs-evidence",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner approval pending",
+        "date": "2026-12-05",
+        "decisionRef": "",
+        "rationaleVi": "Giữ 聿 là bút và 日 là nhãn vật lý; trang giấy là liên tưởng, chưa phải vai trò nghĩa được nguồn xác nhận."
+      },
+      "classification": "component-association",
+      "shapeLinkVi": "Giữ 聿 là bút và 日 là nhãn vật lý; trang giấy là liên tưởng, chưa phải vai trò nghĩa được nguồn xác nhận.",
+      "imageExceptionVi": "",
+      "limitationsVi": "Liên tưởng học tập, không phải từ nguyên hay vai trò nghĩa/âm; owner chưa duyệt.",
+      "japaneseCompatibility": null,
+      "supersedes": null,
+      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng."
+    },
+    {
+      "id": "kanji-96FB:mnemonic:component-story",
+      "revision": 2,
+      "nodeId": "kanji-96FB",
+      "textVi": "Trên là mây mưa 雨, dưới là tia chớp uốn cong có đuôi móc: sấm sét tạo ra điện.",
+      "kind": "mnemonic-association",
+      "labelVi": "Liên tưởng cấu tạo",
+      "origin": "retained-project",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy",
+          "locator": "kanji-96FB/variants/0"
+        }
+      ],
+      "anchorSpans": [],
+      "relationships": [],
+      "review": {
+        "status": "needs-evidence",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner approval pending",
+        "date": "2026-12-05",
+        "decisionRef": "",
+        "rationaleVi": "Phần dưới chưa có nhãn lexical đầy đủ; không nâng nhóm nét thành một thành phần tia chớp có nghĩa đã xác minh."
+      },
+      "classification": "component-association",
+      "shapeLinkVi": "Phần dưới chưa có nhãn lexical đầy đủ; không nâng nhóm nét thành một thành phần tia chớp có nghĩa đã xác minh.",
+      "imageExceptionVi": "",
+      "limitationsVi": "Liên tưởng học tập, không phải từ nguyên hay vai trò nghĩa/âm; owner chưa duyệt.",
+      "japaneseCompatibility": null,
+      "supersedes": null,
+      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng."
+    },
+    {
+      "id": "kanji-59CB:mnemonic:component-story",
+      "revision": 2,
+      "nodeId": "kanji-59CB",
+      "textVi": "女 ở trái, 台 ở phải: hình dung một người bước lên bục để bắt đầu buổi nói chuyện.",
+      "kind": "mnemonic-association",
+      "labelVi": "Liên tưởng cấu tạo",
+      "origin": "retained-project",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy",
+          "locator": "kanji-59CB/variants/0"
+        }
+      ],
+      "anchorSpans": [],
+      "relationships": [],
+      "review": {
+        "status": "needs-evidence",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner approval pending",
+        "date": "2026-12-05",
+        "decisionRef": "",
+        "rationaleVi": "女/台 có occurrence; câu người bước lên bục chưa gắn rõ khái niệm nữ và target, cần biên tập nhỏ thay vì tự phê duyệt."
+      },
+      "classification": "component-association",
+      "shapeLinkVi": "女/台 có occurrence; câu người bước lên bục chưa gắn rõ khái niệm nữ và target, cần biên tập nhỏ thay vì tự phê duyệt.",
+      "imageExceptionVi": "",
+      "limitationsVi": "Liên tưởng học tập, không phải từ nguyên hay vai trò nghĩa/âm; owner chưa duyệt.",
+      "japaneseCompatibility": null,
+      "supersedes": null,
+      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng."
+    },
+    {
+      "id": "kanji-5207:mnemonic:component-story",
+      "revision": 2,
+      "nodeId": "kanji-5207",
+      "textVi": "七 cạnh 刀: tưởng tượng lưỡi dao cắt ngang một dải giấy thành các đoạn.",
+      "kind": "mnemonic-association",
+      "labelVi": "Liên tưởng cấu tạo",
+      "origin": "retained-project",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy",
+          "locator": "kanji-5207/variants/0"
+        }
+      ],
+      "anchorSpans": [],
+      "relationships": [],
+      "review": {
+        "status": "needs-evidence",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner approval pending",
+        "date": "2026-12-05",
+        "decisionRef": "",
+        "rationaleVi": "刀 có nghĩa dao rõ; 七 là hình có thật, chưa giải thích được liên tưởng bảy với cắt. Ưu tiên hint vật lý trước."
+      },
+      "classification": "component-association",
+      "shapeLinkVi": "刀 có nghĩa dao rõ; 七 là hình có thật, chưa giải thích được liên tưởng bảy với cắt. Ưu tiên hint vật lý trước.",
+      "imageExceptionVi": "",
+      "limitationsVi": "Liên tưởng học tập, không phải từ nguyên hay vai trò nghĩa/âm; owner chưa duyệt.",
+      "japaneseCompatibility": null,
+      "supersedes": null,
+      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng."
+    },
+    {
+      "id": "kanji-9662:mnemonic:component-story",
+      "revision": 2,
+      "nodeId": "kanji-9662",
+      "textVi": "⻖ cạnh 完: hình dung một cơ sở có hàng rào và tòa nhà hoàn chỉnh.",
+      "kind": "mnemonic-association",
+      "labelVi": "Liên tưởng cấu tạo",
+      "origin": "retained-project",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy",
+          "locator": "kanji-9662/variants/0"
+        }
+      ],
+      "anchorSpans": [],
+      "relationships": [],
+      "review": {
+        "status": "needs-evidence",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner approval pending",
+        "date": "2026-12-05",
+        "decisionRef": "",
+        "rationaleVi": "Không chuyển ⻖ sang nghĩa hàng rào như dữ kiện Nhật; giữ variant gắn nguồn và khoảng trống nghĩa của liên tưởng."
+      },
+      "classification": "component-association",
+      "shapeLinkVi": "Không chuyển ⻖ sang nghĩa hàng rào như dữ kiện Nhật; giữ variant gắn nguồn và khoảng trống nghĩa của liên tưởng.",
+      "imageExceptionVi": "",
+      "limitationsVi": "Liên tưởng học tập, không phải từ nguyên hay vai trò nghĩa/âm; owner chưa duyệt.",
+      "japaneseCompatibility": null,
+      "supersedes": null,
+      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng."
+    },
+    {
+      "id": "kanji-4F7F:mnemonic:component-story",
+      "revision": 2,
+      "nodeId": "kanji-4F7F",
+      "textVi": "亻 đứng sát 吏: tưởng tượng một người nhận việc rồi dùng công cụ để làm.",
+      "kind": "mnemonic-association",
+      "labelVi": "Liên tưởng cấu tạo",
+      "origin": "retained-project",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy",
+          "locator": "kanji-4F7F/variants/0"
+        }
+      ],
+      "anchorSpans": [],
+      "relationships": [],
+      "review": {
+        "status": "needs-evidence",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner approval pending",
+        "date": "2026-12-05",
+        "decisionRef": "",
+        "rationaleVi": "吏 có nghĩa quan chức; câu cũ chưa liên kết rõ phần này với dùng/sai khiến. Cần review nghĩa và neo cấu tạo."
+      },
+      "classification": "component-association",
+      "shapeLinkVi": "吏 có nghĩa quan chức; câu cũ chưa liên kết rõ phần này với dùng/sai khiến. Cần review nghĩa và neo cấu tạo.",
+      "imageExceptionVi": "",
+      "limitationsVi": "Liên tưởng học tập, không phải từ nguyên hay vai trò nghĩa/âm; owner chưa duyệt.",
+      "japaneseCompatibility": null,
+      "supersedes": null,
+      "sourceChangeVi": "Giữ nguyên câu nguồn; bổ sung metadata và trạng thái review riêng."
+    }
+  ],
+  "preferences": {},
+  "assessments": {
+    "kanji-65E5": {
+      "route": "retain",
+      "candidateId": "kanji-65E5:mnemonic:10.5b:f0c9af1d9140a5f1",
+      "reasonVi": "Khung/vạch gợi ô lịch; có liên hệ hình dạng cụ thể. Không phải mnemonic cấu tạo và không chứng minh lịch sử tượng hình.",
+      "priorCalibration": "retain-image-exception"
+    },
+    "kanji-6728": {
+      "route": "retain",
+      "candidateId": "kanji-6728:mnemonic:10.5b:8d5c919a8fb20d49",
+      "reasonVi": "Thân, tán và rễ liên hệ hình chữ đơn; không cần phân rã thành nét giả.",
+      "priorCalibration": "retain-image-exception"
+    },
+    "kanji-4EBA": {
+      "route": "retain",
+      "candidateId": "kanji-4EBA:mnemonic:10.5b:05221304245a4b8e",
+      "reasonVi": "Hai chân sải rộng liên hệ hình chữ với người. Không chỉ là cảnh nêu nghĩa.",
+      "priorCalibration": "retain-image-exception"
+    },
+    "kanji-672C": {
+      "route": "retain",
+      "candidateId": "kanji-672C:mnemonic:10.5b:99983e9c4b3386e5",
+      "reasonVi": "Cây (木), vạch đánh dấu gốc và mục tiêu (本) có quan hệ hình/ý rõ. Vạch không được nâng thành whole component 一.",
+      "priorCalibration": "retain-structure-candidate"
+    },
+    "kanji-4F11": {
+      "route": "retain",
+      "candidateId": "kanji-4F11:mnemonic:10.5b:3540063304d0d219",
+      "reasonVi": "Người (亻), cây (木), nghỉ ngơi (休) liên kết tự nhiên; hai occurrence đúng glyph.",
+      "priorCalibration": "retain-structure-candidate"
+    },
+    "kanji-8AAD": {
+      "route": "retain",
+      "candidateId": "kanji-8AAD:mnemonic:10.5b:819c414f17da375a",
+      "reasonVi": "Đọc, lời và bán có neo 読/言/売. Liên tưởng học tập, không suy 売 là vai trò semantic hay etymology.",
+      "priorCalibration": "retain-structure-candidate"
+    },
+    "kanji-805E": {
+      "route": "retain",
+      "candidateId": "kanji-805E:mnemonic:10.5b:d17bf5969ad52c8a",
+      "reasonVi": "Tai (耳), cửa (門), nghe (聞) vừa gợi hình vừa gợi nghĩa.",
+      "priorCalibration": "retain-structure-candidate"
+    },
+    "kanji-6C34": {
+      "route": "retain",
+      "candidateId": "kanji-6C34:mnemonic:10.5b:607dc05319a5a216",
+      "reasonVi": "Trục nước và giọt hai bên gợi nét thực của 水; chấp nhận hình ảnh chữ đơn.",
+      "priorCalibration": "retain-image-exception"
+    },
+    "kanji-5C71": {
+      "route": "retain",
+      "candidateId": "kanji-5C71:mnemonic:10.5b:44e7ef442c7260af",
+      "reasonVi": "Ba đỉnh núi liên hệ trực tiếp dáng chữ; không cần câu ghép thành phần.",
+      "priorCalibration": "retain-image-exception"
+    },
+    "kanji-6708": {
+      "route": "retain",
+      "candidateId": "kanji-6708:mnemonic:10.5b:e526756e5a898db5",
+      "reasonVi": "Hình lưỡi liềm gợi 月. Nghĩa tháng là bổ sung; không khái quát mọi occurrence 月 thành mặt trăng.",
+      "priorCalibration": "retain-image-exception"
+    },
+    "kanji-65C5": {
+      "route": "editorial",
+      "candidateId": "kanji-65C5:mnemonic:10.5b:c4335e17e7ffd117",
+      "reasonVi": "Vali/bản đồ chỉ gợi chuyến đi, không giúp nhận ra 旅. Chưa chấp nhận ngoại lệ hình ảnh; cần nghiên cứu phần 方 và nhóm nét còn lại mà không bịa whole 人.",
+      "priorCalibration": "rework-with-evidence"
+    },
+    "kanji-660E": {
+      "route": "retain",
+      "candidateId": "kanji-660E:mnemonic:10.5b:9fd51ca3ed956d60",
+      "reasonVi": "日/月 và sáng (明) là neo tự nhiên; association của hình hiện đại, không lịch sử.",
+      "priorCalibration": "retain-structure-candidate"
+    },
+    "kanji-8A00": {
+      "route": "retain",
+      "candidateId": "kanji-8A00:mnemonic:10.5b:7c06449a524036be",
+      "reasonVi": "Miệng (口) phát lời (言) dùng một phần có occurrence đủ, không cần giải thích toàn nét ngang.",
+      "priorCalibration": "retain-structure-candidate"
+    },
+    "kanji-4F53": {
+      "route": "licensed-reuse",
+      "candidateId": "kanji-4F53:mnemonic:10.5b:cf6a9258c9e389e8",
+      "reasonVi": "Người (亻), gốc (本), thân thể (体) tạo liên tưởng cấu tạo; giữ attribution Kai và không chuyển nghĩa Trung tự động.",
+      "priorCalibration": "retain-structure-candidate"
+    },
+    "kanji-6301": {
+      "route": "editorial",
+      "candidateId": "kanji-6301:mnemonic:10.5b:63903e5d12a383b3",
+      "reasonVi": "Giữ cốc chỉ gợi nghĩa 持. Xét lại primary cũ 扌/寺 hoặc hint có nguồn, không gán chùa là semantic role.",
+      "priorCalibration": "rework-with-evidence"
+    },
+    "kanji-5B89": {
+      "route": "editorial",
+      "candidateId": "kanji-5B89:mnemonic:10.5b:5b9d3a5eee019928",
+      "reasonVi": "Phòng êm chỉ gợi an tâm. Cần xét cấu tạo 宀/女 trong nguồn và tránh kể chuyện giới tính như sự thật lịch sử.",
+      "priorCalibration": "rework-with-evidence"
+    },
+    "kanji-6D77": {
+      "route": "editorial",
+      "candidateId": "kanji-6D77:mnemonic:10.5b:244fa3be158b2366",
+      "reasonVi": "Đường chân trời không gợi hình 海. Ưu tiên 氵 và quan hệ có nguồn của 毎, không tự ghép nghĩa mỗi ngày thành nghĩa biển.",
+      "priorCalibration": "rework-with-evidence"
+    },
+    "kanji-75C5": {
+      "route": "editorial",
+      "candidateId": "kanji-75C5:mnemonic:10.5b:2631ef82f6f01293",
+      "reasonVi": "Nhiệt kế chỉ gợi bệnh. Xét 疒/丙 và hint âm đủ căn cứ; không gọi 丙 là lửa.",
+      "priorCalibration": "rework-with-evidence"
+    },
+    "kanji-5F85": {
+      "route": "editorial",
+      "candidateId": "kanji-5F85:mnemonic:10.5b:de4e28fc4f7702ac",
+      "reasonVi": "Điểm hẹn/đồng hồ chỉ gợi chờ. Dùng hồ sơ 彳/寺 để biên tập có chủ đích, không ép vai trò nghĩa.",
+      "priorCalibration": "rework-with-evidence"
+    },
+    "kanji-554F": {
+      "route": "retain",
+      "candidateId": "kanji-554F:mnemonic:10.5b:fab70df5b1cdf03c",
+      "reasonVi": "口/門 và hỏi (問) tạo cảnh cấu tạo có nghĩa rõ.",
+      "priorCalibration": "retain-structure-candidate"
+    },
+    "kanji-4E0B": {
+      "route": "editorial",
+      "candidateId": "kanji-4E0B:mnemonic:component-story",
+      "reasonVi": "Cần phân biệt mô tả hướng nét với nghĩa từ điển của dạng 卜; bản cũ chưa có neo khái niệm và chữ mục tiêu.",
+      "priorCalibration": "new-fixed-seed-screening"
+    },
+    "kanji-96E8": {
+      "route": "editorial",
+      "candidateId": "kanji-96E8:mnemonic:component-story",
+      "reasonVi": "Hình khung và các chấm là gợi hình phù hợp để review ngoại lệ chữ đơn; cần neo mục tiêu được duyệt, không tạo cạnh thành phần giả.",
+      "priorCalibration": "new-fixed-seed-screening"
+    },
+    "kanji-5B66": {
+      "route": "structured-hint",
+      "candidateId": "kanji-5B66:mnemonic:component-story",
+      "reasonVi": "Dùng hồ sơ 子 và nhóm mái đúng ngữ cảnh trước; câu cũ cần neo khái niệm và review, không coi ba tia sáng là nghĩa nguồn.",
+      "priorCalibration": "new-fixed-seed-screening"
+    },
+    "kanji-66F8": {
+      "route": "structured-hint",
+      "candidateId": "kanji-66F8:mnemonic:component-story",
+      "reasonVi": "Giữ 聿 là bút và 日 là nhãn vật lý; trang giấy là liên tưởng, chưa phải vai trò nghĩa được nguồn xác nhận.",
+      "priorCalibration": "new-fixed-seed-screening"
+    },
+    "kanji-96FB": {
+      "route": "needs-evidence",
+      "candidateId": "kanji-96FB:mnemonic:component-story",
+      "reasonVi": "Phần dưới chưa có nhãn lexical đầy đủ; không nâng nhóm nét thành một thành phần tia chớp có nghĩa đã xác minh.",
+      "priorCalibration": "new-fixed-seed-screening"
+    },
+    "kanji-59CB": {
+      "route": "editorial",
+      "candidateId": "kanji-59CB:mnemonic:component-story",
+      "reasonVi": "女/台 có occurrence; câu người bước lên bục chưa gắn rõ khái niệm nữ và target, cần biên tập nhỏ thay vì tự phê duyệt.",
+      "priorCalibration": "new-fixed-seed-screening"
+    },
+    "kanji-5207": {
+      "route": "structured-hint",
+      "candidateId": "kanji-5207:mnemonic:component-story",
+      "reasonVi": "刀 có nghĩa dao rõ; 七 là hình có thật, chưa giải thích được liên tưởng bảy với cắt. Ưu tiên hint vật lý trước.",
+      "priorCalibration": "new-fixed-seed-screening"
+    },
+    "kanji-9662": {
+      "route": "needs-evidence",
+      "candidateId": "kanji-9662:mnemonic:component-story",
+      "reasonVi": "Không chuyển ⻖ sang nghĩa hàng rào như dữ kiện Nhật; giữ variant gắn nguồn và khoảng trống nghĩa của liên tưởng.",
+      "priorCalibration": "new-fixed-seed-screening"
+    },
+    "kanji-4F7F": {
+      "route": "needs-evidence",
+      "candidateId": "kanji-4F7F:mnemonic:component-story",
+      "reasonVi": "吏 có nghĩa quan chức; câu cũ chưa liên kết rõ phần này với dùng/sai khiến. Cần review nghĩa và neo cấu tạo.",
+      "priorCalibration": "new-fixed-seed-screening"
+    }
+  },
+  "relationshipAssertions": [
+    {
+      "type": "phonetic-relationship",
+      "subject": "kanji-805E",
+      "object": "門",
+      "glyphId": "glyph-0805e",
+      "occurrenceId": "glyph-0805e:o1",
+      "sourceGroupIds": [
+        "kvg:0805e-g1"
+      ],
+      "partial": false,
+      "variant": false,
+      "evidenceRefs": [
+        {
+          "sourceId": "kanjium",
+          "locator": "data/source_files/kanjidict.txt#line=2469"
+        }
+      ],
+      "explicitClaim": "Phonetic relationship in the pinned selected Japanese table; literal present-day On overlap checked separately. Not a semantic role or historical etymology.",
+      "locale": "Japanese",
+      "status": "source-claim",
+      "targetReadings": [
+        "モン"
+      ],
+      "componentReadings": [
+        "モン"
+      ]
+    },
+    {
+      "type": "phonetic-relationship",
+      "subject": "kanji-6301",
+      "object": "寺",
+      "glyphId": "glyph-06301",
+      "occurrenceId": "glyph-06301:o2",
+      "sourceGroupIds": [
+        "kvg:06301-g2"
+      ],
+      "partial": false,
+      "variant": false,
+      "evidenceRefs": [
+        {
+          "sourceId": "kanji-db-data",
+          "locator": "data/phonetic-series.tsv#line=2231"
+        }
+      ],
+      "explicitClaim": "Phonetic relationship in the pinned selected Japanese table; literal present-day On overlap checked separately. Not a semantic role or historical etymology.",
+      "locale": "Japanese",
+      "status": "source-claim",
+      "targetReadings": [
+        "ジ"
+      ],
+      "componentReadings": [
+        "ジ"
+      ]
+    },
+    {
+      "type": "phonetic-relationship",
+      "subject": "kanji-6301",
+      "object": "寺",
+      "glyphId": "glyph-06301",
+      "occurrenceId": "glyph-06301:o2",
+      "sourceGroupIds": [
+        "kvg:06301-g2"
+      ],
+      "partial": false,
+      "variant": false,
+      "evidenceRefs": [
+        {
+          "sourceId": "kanjium",
+          "locator": "data/source_files/kanjidict.txt#line=1127"
+        }
+      ],
+      "explicitClaim": "Phonetic relationship in the pinned selected Japanese table; literal present-day On overlap checked separately. Not a semantic role or historical etymology.",
+      "locale": "Japanese",
+      "status": "source-claim",
+      "targetReadings": [
+        "ジ"
+      ],
+      "componentReadings": [
+        "ジ"
+      ]
+    },
+    {
+      "type": "phonetic-relationship",
+      "subject": "kanji-75C5",
+      "object": "丙",
+      "glyphId": "glyph-075c5",
+      "occurrenceId": "glyph-075c5:o2",
+      "sourceGroupIds": [
+        "kvg:075c5-g2"
+      ],
+      "partial": false,
+      "variant": false,
+      "evidenceRefs": [
+        {
+          "sourceId": "kanji-db-data",
+          "locator": "data/phonetic-series.tsv#line=104"
+        }
+      ],
+      "explicitClaim": "Phonetic relationship in the pinned selected Japanese table; literal present-day On overlap checked separately. Not a semantic role or historical etymology.",
+      "locale": "Japanese",
+      "status": "source-claim",
+      "targetReadings": [
+        "ヘイ"
+      ],
+      "componentReadings": [
+        "ヘイ"
+      ]
+    },
+    {
+      "type": "phonetic-relationship",
+      "subject": "kanji-75C5",
+      "object": "丙",
+      "glyphId": "glyph-075c5",
+      "occurrenceId": "glyph-075c5:o2",
+      "sourceGroupIds": [
+        "kvg:075c5-g2"
+      ],
+      "partial": false,
+      "variant": false,
+      "evidenceRefs": [
+        {
+          "sourceId": "kanjium",
+          "locator": "data/source_files/kanjidict.txt#line=2384"
+        }
+      ],
+      "explicitClaim": "Phonetic relationship in the pinned selected Japanese table; literal present-day On overlap checked separately. Not a semantic role or historical etymology.",
+      "locale": "Japanese",
+      "status": "source-claim",
+      "targetReadings": [
+        "ヘイ"
+      ],
+      "componentReadings": [
+        "ヘイ"
+      ]
+    },
+    {
+      "type": "phonetic-relationship",
+      "subject": "kanji-554F",
+      "object": "門",
+      "glyphId": "glyph-0554f",
+      "occurrenceId": "glyph-0554f:o1",
+      "sourceGroupIds": [
+        "kvg:0554f-g1"
+      ],
+      "partial": false,
+      "variant": false,
+      "evidenceRefs": [
+        {
+          "sourceId": "kanjium",
+          "locator": "data/source_files/kanjidict.txt#line=2700"
+        }
+      ],
+      "explicitClaim": "Phonetic relationship in the pinned selected Japanese table; literal present-day On overlap checked separately. Not a semantic role or historical etymology.",
+      "locale": "Japanese",
+      "status": "source-claim",
+      "targetReadings": [
+        "モン"
+      ],
+      "componentReadings": [
+        "モン"
+      ]
+    }
+  ]
+}

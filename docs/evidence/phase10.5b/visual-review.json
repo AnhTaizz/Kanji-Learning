@@ -1,0 +1,22 @@
+{
+  "checkedOn": "2026-12-05",
+  "reviewer": "coding-assistant",
+  "status": "PASS",
+  "htmlSha256": "e45610cb05713988b6d40be7b6a3f3aefb64d35fc428f80b2d5f9d6e44943b45",
+  "screenshots": {
+    "mnemonic-desktop.png": "36a0b4e04523b7af750f6212033695d6ffcb23c3ab5c6f4d2e4e433650125368",
+    "mnemonic-mobile.png": "ff3ed80889ff310b3886853a43166ae95f68afbd8dfdd34254a0f88806831649",
+    "dictionary-word-desktop.png": "4645ec2c532b5e21f8c097df9457c47d423e8d563927219a0684246138fc949c",
+    "graph-desktop.png": "45c0f2f0b2f67e47edc0e283eea7e08b76f605b3b1c8ca9ec61ad9a342389e9d",
+    "graph-mobile.png": "cd185d60fba7ae77de5cc9a5c23c3142a8021e85761b065bd721c8fefca58ead",
+    "handwriting-mobile.png": "ae607d15b167e2a9d4fa5443ce695a506dbe03bf57ed55d189dc611396fd6a04"
+  },
+  "independentLinguisticApproval": false,
+  "observations": [
+    "Inspected all six current artifact screenshots at original size.",
+    "Desktop/mobile mnemonic lesson displays the open contextual component list; actual tile/tab interactions and lesson visibility are asserted.",
+    "Variant 亻 retains its own source label and missing source readings; 木 displays source-listed Vietnamese metadata and On/Kun. No whole-character metadata is guessed for partial groups.",
+    "Dictionary word display, Graph full canvas and multi-character handwriting remain available.",
+    "Narrow Graph Fit retains the existing small-node behavior; zoom/pan remain available."
+  ]
+}

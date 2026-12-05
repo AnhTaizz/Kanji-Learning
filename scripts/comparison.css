@@ -2,3 +2,6 @@
 @media(max-width:1050px){.comparison-board{grid-template-columns:repeat(2,minmax(0,1fr))}.comparison-glyph{height:160px}.bridge-grid{grid-template-columns:1fr}}
 @media(max-width:600px){.comparison-dialog{padding:12px;width:calc(100vw - 12px);max-height:96dvh}.comparison-heading h2{font-size:18px}.comparison-board{grid-template-columns:1fr}.comparison-glyph{height:180px}.comparison-toolbar label{min-width:0;flex:1 1 140px}.comparison-dialog #learningTabs{display:flex;flex-wrap:wrap}.comparison-dialog #learningTabs button{flex:1}.comparison-column{padding:12px}}
 .graph-header{flex-wrap:wrap}
+.mnemonic-component-lessons{margin:12px 0}
+.mnemonic-component-lessons ul{list-style:none;padding:0;display:grid;gap:10px}
+.mnemonic-component-lessons li{padding:10px;border:1px solid var(--line);border-radius:8px;overflow-wrap:anywhere}

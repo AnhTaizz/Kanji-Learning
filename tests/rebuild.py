@@ -33,7 +33,7 @@ def main():
             if ok:assert result.returncode==0,result.stderr
             else:assert result.returncode!=0,'Invalid input unexpectedly accepted'
         run('build_data.py')
-        for name in ['data/kanji.json','data/coverage.json','data/classification-coverage.json','data/graph-coverage.json','data/graph-issues.json','data/n5-decomposition-review.json','data/recognition-templates.json','data/learning-coverage.json','data/knowledge-coverage.json','data/linguistic-review-queue.json','data/hanviet-audit.json','data/enrichment-coverage.json','Kanji_N5-N1_Workspace.html']:
+        for name in ['data/kanji.json','data/coverage.json','data/classification-coverage.json','data/graph-coverage.json','data/graph-issues.json','data/n5-decomposition-review.json','data/recognition-templates.json','data/learning-coverage.json','data/knowledge-coverage.json','data/linguistic-review-queue.json','data/hanviet-audit.json','data/enrichment-coverage.json','data/mnemonic-catalog.json','data/mnemonic-published.json','data/mnemonic-review-queue.json','data/mnemonic-pilot.json','Kanji_N5-N1_Workspace.html']:
             assert (target/name).read_bytes()==(ROOT/name).read_bytes(), 'Fresh rebuild differs: '+name
         run('package_html.py')
         assert (target/'Kanji_N5-N1_Workspace.html').read_bytes()==(ROOT/'Kanji_N5-N1_Workspace.html').read_bytes()

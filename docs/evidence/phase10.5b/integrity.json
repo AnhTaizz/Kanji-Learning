@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "baselineCommit": "791d3eec339726b7773190df06a68d4efd7295ce",
+  "kanji": 2383,
+  "legacyMnemonicIdsLabelsTextAndOrder": 7149,
+  "vietnameseLexicalSenses": 6892,
+  "n5n4ReviewQueue": 253,
+  "pilotKanji": 29,
+  "newApprovedPublishedPrimaries": 0,
+  "legacyFallbackRetained": true,
+  "noUnapprovedProseAddedToHtml": true,
+  "qualifiedPhoneticSourceClaims": 6,
+  "canonicalGraphAndFsrsCodeUnchanged": true,
+  "allBaselineEmbeddedDatasetsUnchanged": true,
+  "fullDeterministicOfflineRebuild": "PASS",
+  "productionAndIntegrationSuites": {
+    "pass": 55,
+    "fail": 0
+  },
+  "newMnemonicSuites": {
+    "pass": 3,
+    "fail": 0
+  },
+  "newAssertions": {
+    "schemaEvidencePublication": 19,
+    "resolverAdapterApiGroups": 6,
+    "browserGroups": 7
+  },
+  "externalLlmApiCalls": 0,
+  "newNarrativeProse": 0,
+  "populationTokenSavingsEstimate": null,
+  "ownerReviewCheckpoint": true,
+  "mergeDeploymentOrPhase105C": false,
+  "notRun": [
+    "Independent linguistic/learning-outcome study",
+    "Physical touch/stylus hardware",
+    "Firefox/WebKit"
+  ]
+}
