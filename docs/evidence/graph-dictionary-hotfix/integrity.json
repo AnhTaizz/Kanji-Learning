@@ -1,0 +1,80 @@
+{
+  "status": "PASS",
+  "stableMain": "6bc116558ddc0cf4236d5c47047a9315e0ec988d",
+  "hotfixBase": "3738e56e96e81fad1ea30e4955738d6160967307",
+  "offlinePackagingDeterministic": true,
+  "scriptsAndKnowledgeByteIdenticalToDictionaryBase": true,
+  "generatedHtmlSha256": "e1692fb9f9179c99a06d850b1b7b20439dcc4f8d711cda03ec1c4bc95bc67afa",
+  "localArtifact": {
+    "originalPath": "E:\\Projects\\Language\\Japanese\\Kanji-Learning\\Kanji_N5-N1_Workspace.html",
+    "originalSha256": "d63ed578819d730c646116429a6b645b13da72f79f76d390932fda7d89658744",
+    "patchedPath": "E:\\Projects\\Language\\Japanese\\Kanji-Learning\\.work\\graph-hotfix\\.work\\local-hotfixed.html",
+    "patchedSha256": "e2238d38f79a1b3df1aa1390914236d06cd0e5ad0b5d7d281c9f73a66418c5cb",
+    "scope": "CSS-only isolated copy; original and all scripts/data unchanged",
+    "unchangedScriptTailSha256": "5121f2dc9a57ea5bb471aeba2b34273839c846ad60ce1b0adbf05736d94c68e1"
+  },
+  "protectedLocalFilesUnchanged": 112,
+  "dictionaryBranchPreserved": true,
+  "archiveCommitPreserved": true,
+  "branchBrowserChecks": {
+    "pass": 30,
+    "fail": 0
+  },
+  "localArtifactBrowserChecks": {
+    "pass": 30,
+    "fail": 0
+  },
+  "existingGraphBrowserChecks": {
+    "pass": 26,
+    "fail": 0
+  },
+  "geometryComparison": [
+    {
+      "width": 1366,
+      "height": 768,
+      "beforeGraphHeight": 359.5,
+      "afterGraphHeight": 599.5,
+      "beforeDictionaryHeight": 240,
+      "afterDictionaryHeight": 0,
+      "afterSvgHeight": 554.5
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "beforeGraphHeight": 491.5,
+      "afterGraphHeight": 731.5,
+      "beforeDictionaryHeight": 240,
+      "afterDictionaryHeight": 0,
+      "afterSvgHeight": 686.5
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "beforeGraphHeight": 663.5,
+      "afterGraphHeight": 903.5,
+      "beforeDictionaryHeight": 240,
+      "afterDictionaryHeight": 0,
+      "afterSvgHeight": 858.5
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "beforeGraphHeight": 472,
+      "afterGraphHeight": 712,
+      "beforeDictionaryHeight": 240,
+      "afterDictionaryHeight": 0,
+      "afterSvgHeight": 599
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "beforeGraphHeight": 0,
+      "afterGraphHeight": 199,
+      "beforeDictionaryHeight": 240,
+      "afterDictionaryHeight": 0,
+      "afterSvgHeight": 154
+    }
+  ],
+  "full48Suites": "NOT RUN: affected graph regressions and data validation only",
+  "hardwareMobile": "NOT RUN: Playwright viewport/touch emulation only"
+}

@@ -1191,6 +1191,18 @@ mark.kanji-hit, mark.kana-hit {
 }
 
 /* Unified top-bar dictionary quick results + deconjugation note */
+/* Graph dictionary isolation hotfix: start */
+/* Search results belong to the library. Keep them mounted for Back, but let
+   the graph use the entire library panel without a second results pane. */
+[data-workspace="graph"] .library-panel > #quickWordResults {
+  display: none;
+}
+/* In short/mobile viewports the inherited stage minimum must not extend
+   beneath the available canvas: Fit measures the actual visible viewport. */
+[data-workspace="graph"] .graph-stage {
+  min-height: 0;
+}
+/* Graph dictionary isolation hotfix: end */
 .quick-word-results {
   border-bottom: 1px solid var(--line);
   background: var(--soft);
