@@ -1,0 +1,21 @@
+{
+  "artifact": "Kanji_N5-N1_Workspace.html",
+  "sha256": "9b6fd58a8d3a6e4194e4b7b5b002fcf694f185299483e3ce1578e83c8b8eab4d",
+  "bytes": 26790187,
+  "officialBuild": "python scripts/build_data.py",
+  "catalogCheck": "PASS",
+  "actualPrimaryBrowserChecks": {
+    "pass": 16,
+    "fail": 0
+  },
+  "screenshotsInspected": 12,
+  "networkRequestsInActualPackSuite": 0,
+  "independentLinguisticReview": "NOT RUN",
+  "physicalMobileOrStylusHardware": "NOT RUN",
+  "FirefoxWebKit": "NOT RUN",
+  "qualityGates": {
+    "pass": 59,
+    "fail": 0,
+    "pending": 0
+  }
+}

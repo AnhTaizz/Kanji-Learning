@@ -7,9 +7,10 @@ from bundle_codec import encode
 from recognition_data import write as write_recognition
 from practice_data import load_practice
 from mnemonic_data import load_mnemonic_variants
+from mnemonic_catalog import build_catalog
 
 ROOT = Path(__file__).resolve().parents[1]
-RUNTIME_FILES = ['bundle-codec.js','graph-engine.js','classification.js','explorer-engine.js',
+RUNTIME_FILES = ['bundle-codec.js','graph-engine.js','mnemonic-engine.js','classification.js','explorer-engine.js',
                  'recognition-engine.js','learning-engine.js','lexical-engine.js','vendor/ts-fsrs-5.2.3.js','practice-engine.js','personal-integrity.js','practice-store.js','personal-files.js','history-archive.js','learner-engine.js','workspace.js','personal-learning.js',
                  'graph-ui.js','explorer-ui.js','recognition-source.js','handwriting-ui.js',
                  'comparison-ui.js','workspace-shell.js','lexical-ui.js','practice-writing.js','practice-ui.js','learner-ui.js','learner-polish.js']
@@ -33,6 +34,7 @@ def main():
     bundle=json.loads((ROOT/'data/kanji.json').read_text(encoding='utf-8'))
     recognition=write_recognition(ROOT,bundle)
     mnemonic_variants=load_mnemonic_variants(ROOT,bundle)
+    mnemonic_catalog=build_catalog(ROOT,bundle,mnemonic_variants)
     from enrichment_data import write_coverage
     write_coverage(ROOT,bundle,mnemonic_variants)
     def source(name):return (ROOT/'scripts'/name).read_text(encoding='utf-8').rstrip()
@@ -41,6 +43,7 @@ def main():
         'PRACTICE':source('practice-panel.html'),
         'PRACTICEDATA':data_script('practiceDataset',load_practice(ROOT,bundle)),
         'MNEMONICVARIANTS':data_script('mnemonicVariantsDataset',mnemonic_variants),
+        'MNEMONICCATALOG':data_script('mnemonicCatalogDataset',mnemonic_catalog['published']),
         'LEXICAL':source('lexical-panel.html'),
         'EXPLORER':source('explorer-panel.html'),
         'HANDWRITING':source('handwriting-panel.html'),

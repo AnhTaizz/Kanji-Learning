@@ -1,0 +1,36 @@
+{
+  "results": [
+    {
+      "name": "Every one of 7149 legacy IDs and frozen indices resolves its exact original text",
+      "status": "PASS"
+    },
+    {
+      "name": "Personal and explicit legacy choices outrank a synthetic approved new default without mutation",
+      "status": "PASS"
+    },
+    {
+      "name": "Unresolved IDs/indices remain recoverable; a known legacy index is never mapped through a new list",
+      "status": "PASS"
+    },
+    {
+      "name": "Candidate, reference-only license, changed legacy order and meaning-only primary are rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "Resolver preserves repeated source occurrences, partial gaps, variants and supplementary Unicode",
+      "status": "PASS"
+    },
+    {
+      "name": "Python build resolver and offline runtime dossiers agree across all 253 scoped glyphs and context fixtures",
+      "status": "PASS"
+    },
+    {
+      "name": "A primary X remains resolvable from the publication archive after B replaces it with Y",
+      "status": "PASS"
+    }
+  ],
+  "summary": {
+    "pass": 7,
+    "fail": 0
+  }
+}

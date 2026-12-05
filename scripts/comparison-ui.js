@@ -20,22 +20,21 @@ window.KanjiLearningUI=(()=>{
   return `<svg class="comparison-glyph" viewBox="${esc(c.glyph.viewBox)}" role="img" aria-label="Glyph nguồn của ${esc(name(c.node))}">${c.glyph.strokes.filter(s=>!scope||scope.has(s.id)).map(s=>`<path data-compare-stroke="${esc(s.id)}" class="${highlight?.has(s.id)?'comparison-highlight':highlight?.size?'comparison-dim':''}" d="${esc(s.d)}"${s.transforms?` transform="${esc(s.transforms.join(' '))}"`:''}/>`).join('')}</svg>`;
  }
  const variantData = (() => { try { return JSON.parse($('mnemonicVariantsDataset')?.textContent || '{"records":{}}').records || {}; } catch { return {}; } })();
+ const mnemonicCatalog=KanjiMnemonicEngine.create({legacy:{records:variantData},published:JSON.parse($('mnemonicCatalogDataset').textContent),bundle:dataset,graph});
  function variantState(id) {
   const entry = variantData[id];
   if (!entry?.variants?.length) return null;
   const n = display(id);
   const personal = n?.jlptLevel ? record(n.character) : {};
-  const stable = entry.variants.findIndex(v => v.id === personal.selectedMnemonicId);
-  const saved = personal.selectedMnemonicIndex;
-  const idx = stable >= 0 ? stable : Number.isInteger(saved) && saved >= 0 && saved < entry.variants.length ? saved : 0;
-  return { entry, idx, current: entry.variants[idx], total: entry.variants.length };
+  const variants=mnemonicCatalog.choices(id,personal),choice=mnemonicCatalog.project(id,personal);
+  const idx=variants.findIndex(v=>v.id===choice.current.id);
+  return { entry:{...entry,variants}, idx, current:choice.current, total:variants.length, warningVi:choice.warningVi||'' };
  }
  function selectMnemonicVariant(id, nextIdx) {
   const entry = variantData[id];
   const n = display(id);
   if (!entry?.variants?.length || !n?.jlptLevel) return;
-  const idx = ((nextIdx % entry.variants.length) + entry.variants.length) % entry.variants.length;
-  progress[n.character] = { ...record(n.character), selectedMnemonicIndex: idx, selectedMnemonicId: entry.variants[idx].id };
+  progress[n.character] = mnemonicCatalog.choose(id,nextIdx,record(n.character));
   saveProgress();
   renderDetail();
   render();
@@ -52,14 +51,21 @@ window.KanjiLearningUI=(()=>{
  function projectMnemonicHtml(id){
   const vs = variantState(id);
   if (vs) {
-   const pills = vs.entry.variants.map((v, i) => `<button class="btn${i === vs.idx ? ' active' : ''}" data-mnemonic-pick="${esc(id)}" data-mnemonic-index="${i}" aria-pressed="${i === vs.idx}">${esc(v.labelVi)}</button>`).join('');
-   return `<div class="mnemonic-variant-bar">${pills}<button class="btn" data-mnemonic-cycle="${esc(id)}" data-mnemonic-next="${(vs.idx + 1) % vs.total}">Đổi mẹo (${vs.idx + 1}/${vs.total})</button></div><blockquote>${esc(vs.current.textVi)}</blockquote><p class="hint">Liên tưởng gợi nhớ (không phải từ nguyên lịch sử).</p>`;
+   const pills = vs.entry.variants.map((v, i) => `<button class="btn${i === vs.idx ? ' active' : ''}" data-mnemonic-pick="${esc(id)}" data-mnemonic-index="${i}" aria-pressed="${i === vs.idx}">${esc(v.labelVi)}${v.previouslyPublished?' · Bản đã chọn trước đây':''}</button>`).join('');
+   const citations=mnemonicCatalog.provenance(vs.current.id);
+   const notice=citations.length?`<details class="mnemonic-source-notice"><summary>Nguồn và giới hạn</summary><p>${esc(vs.current.sourceChangeVi||'')}</p>${citations.map(s=>`<p>${esc(s.attribution)} · ${esc(s.license)}<br>${/^https?:\/\//.test(s.url)?`<a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">Nguồn gốc</a>`:esc(s.url)} · ${esc(s.locator)}</p>`).join('')}<p>${esc(vs.current.limitationsVi||'')}</p></details>`:'';
+   return `<div class="mnemonic-variant-bar">${pills}<button class="btn" data-mnemonic-cycle="${esc(id)}" data-mnemonic-next="${(vs.idx + 1) % vs.total}">Đổi mẹo (${vs.idx + 1}/${vs.total})</button></div><blockquote>${esc(vs.current.textVi)}</blockquote>${vs.warningVi?`<p class="hint">${esc(vs.warningVi)}</p>`:''}<p class="hint">Liên tưởng gợi nhớ (không phải từ nguyên lịch sử).</p>${notice}`;
   }
   const m=engine.mnemonic(id);
   return m?`<blockquote>${esc(m.textVi)}</blockquote><p class="hint">Liên tưởng gợi nhớ (không phải từ nguyên lịch sử).</p>`:'<p class="hint">Chưa có mẹo gợi ý; bạn có thể tự viết mẹo cá nhân bên dưới.</p>';
  }
  function personalHtml(id){const n=display(id);if(!n?.jlptLevel)return '<p class="hint">Thành phần ngoài canonical chưa có ô tiến độ/mẹo cá nhân riêng.</p>';const r=record(n.character);return `<label>Mẹo cá nhân — tách riêng bản dự án<textarea class="note-box mnemonic-personal-main" data-personal-mnemonic="${esc(n.character)}" maxlength="4000" aria-label="Mẹo nhớ cá nhân">${esc(r.personalMnemonicVi||'')}</textarea></label><div class="learning-chips"><button class="btn" data-mnemonic-clear="${esc(n.character)}">Xóa mẹo cá nhân</button><button class="btn" data-mnemonic-restore="${esc(n.character)}"${r.mnemonicHistoryVi?.length?'':' disabled'}>Khôi phục bản trước</button></div>`}
- function mnemonicDetailHtml(id){return `<div class="learning-mnemonic">${projectMnemonicHtml(id)}<details class="personal-mnemonic-editor"><summary>Viết hoặc sửa mẹo cá nhân</summary>${personalHtml(id)}</details></div>`}
+ function componentLessonsHtml(id){
+  const d=mnemonicCatalog.resolver.dossier(id),order=new Map(d.learningOrder.map((oid,i)=>[oid,i]));
+  const rows=d.components.slice().sort((a,b)=>order.get(a.occurrenceId)-order.get(b.occurrenceId));
+  return `<details class="mnemonic-component-lessons"><summary>Học thành phần từ hình chữ</summary><p class="hint">Giữ ngữ cảnh nét của chữ này. Nhóm hình thể không tự chứng minh vai trò nghĩa, âm hay từ nguyên; chưa suy ra bạn đã biết thành phần.</p>${rows.length?'<ul>'+rows.map(o=>`<li><button class="btn" data-open-graph="${esc(o.occurrenceId)}" data-mnemonic-component="${esc(o.occurrenceId)}"><span lang="ja">${esc(o.character||'Nhóm nét')}</span> · ${o.partial?'Một phần':o.variant?'Biến thể':'Đầy đủ'} · ${o.direct?'trực tiếp':'lồng nhau'}</button><p>${esc(o.meaningVi.join('; ')||'Chưa có nghĩa Việt cho nhóm nét này.')}${o.hanViet?' · Hán Việt: '+esc(o.hanViet):''}</p><p class="hint">On: ${esc(o.onyomi.join('・')||'Chưa có cách đọc nguồn')} · Kun: ${esc(o.kunyomi.join('・')||'Chưa có cách đọc nguồn')}</p><small>${esc(o.evidenceLocator)}</small></li>`).join('')+'</ul>':`<p class="hint">${esc(d.gapsVi.join(' '))}</p>`}</details>`;
+ }
+ function mnemonicDetailHtml(id){return `<div class="learning-mnemonic">${projectMnemonicHtml(id)}${componentLessonsHtml(id)}<details class="personal-mnemonic-editor"><summary>Viết hoặc sửa mẹo cá nhân</summary>${personalHtml(id)}</details></div>`}
  function bridgeHtml(id){
   const rows=engine.bridges(id);return `<p class="learning-bridge-warning">Âm Hán Việt không phải cách đọc tiếng Nhật. Kana và nghĩa dưới đây tra theo nguyên từ trong JMdict; liên tưởng Việt chỉ là hỗ trợ nhớ.</p>${rows.length?'<div class="bridge-grid">'+rows.map(b=>`<article class="bridge-card"><h3 lang="ja">${esc(b.text)} <small>${esc(b.reading)}</small></h3>${b.lexicalRef?`<button class="btn" data-open-lexical="${esc(b.lexicalRef.combinationId)}">Tra từ và ví dụ</button>`:''}<p><b>Nghĩa Nhật thường dùng:</b> ${esc(b.meaningVi)}</p><p>Hán Việt từng chữ: ${esc(b.hanVietLiteral)}. Liên tưởng Việt: ${esc(b.familiarVi.join('; '))}.</p><p><b>${{'bridge':'Liên hệ học tập','false-friend':'Bẫy liên tưởng đã biên soạn','literal-reading-trap':'Bẫy ghép âm từng chữ','semantic-range':'Khác phạm vi nghĩa','context-trap':'Cần xem ngữ cảnh','usage-difference':'Khác cách dùng'}[b.kind]}:</b> ${esc(b.noteVi)}</p></article>`).join('')+'</div>':'<p>Chưa có mục Bridge đã biên soạn cho chữ này. Không tự ghép cách đọc hoặc nghĩa từ âm Hán Việt.</p>'}`;
  }
@@ -86,11 +92,12 @@ window.KanjiLearningUI=(()=>{
  $('comparisonSearch').addEventListener('input',e=>{const query=norm(e.target.value.trim());$('comparisonSearchResults').innerHTML=query?[...graph.nodes.values()].filter(n=>n.jlptLevel||n.kind==='component').filter(n=>norm(name(n)+' '+(n.hanViet||'')).includes(query)).slice(0,20).map(n=>`<button class="btn" data-compare-add="${esc(n.id)}">${esc(name(n))} · ${esc(n.hanViet||'Thiếu âm Hán Việt')}</button>`).join('')||'<span>Không có node khớp; không thay bằng chữ khác.</span>':''});
  dialog.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.compareAdd)add(b.dataset.compareAdd);if(b.dataset.compareRemove){ids=ids.filter(id=>id!==b.dataset.compareRemove);current=ids[0];groupId=null;render()}if(b.dataset.compareGroup)showGroup(b.dataset.compareGroup);if(b.dataset.learningNode){current=b.dataset.learningNode;tab=b.dataset.learningView;render()}if(b.dataset.compareGraph){const saved=ids.slice(),options={groupId,tab};close({navigate:false});KanjiGraphUI.open(b.dataset.compareGraph);$('comparisonReturn').classList.remove('hidden');$('comparisonReturn').onclick=()=>{open(saved,options);$('comparisonReturn').classList.add('hidden')}}if(b.dataset.personalPair)open(b.dataset.personalPair.split('|'))});
  document.addEventListener('click',e=>{
+  const component=e.target.closest('[data-mnemonic-component]');if(component&&dialog.contains(component)){const oid=component.dataset.mnemonicComponent;close({navigate:false});KanjiGraphUI.open(oid);return}
   const cyc=e.target.closest('[data-mnemonic-cycle]');if(cyc){selectMnemonicVariant(cyc.dataset.mnemonicCycle,Number(cyc.dataset.mnemonicNext));return}
   const pick=e.target.closest('[data-mnemonic-pick]');if(pick){selectMnemonicVariant(pick.dataset.mnemonicPick,Number(pick.dataset.mnemonicIndex));return}
   if(e.target.closest('[data-open-mnemonic-tab]')){window.KanjiWorkspace?.tab('mnemonic');return}
   const b=e.target.closest('[data-compare-node],[data-learning-open],[data-compare-current]');if(!b)return;const value=b.dataset.compareNode||b.dataset.learningOpen||KanjiGraphUI.center;open([value],{tab:b.dataset.learningView||'compare'})
  });
  renderDetail();
- return {engine,open,close,resume,add,suggest,render,mnemonicDetailHtml,compactMnemonicHtml,bridgeHtml,selectMnemonicVariant,get active(){return !dialog.hidden},get ids(){return ids.slice()},get current(){return current}};
+ return {engine,mnemonicCatalog,open,close,resume,add,suggest,render,mnemonicDetailHtml,compactMnemonicHtml,bridgeHtml,selectMnemonicVariant,get active(){return !dialog.hidden},get ids(){return ids.slice()},get current(){return current}};
 })();

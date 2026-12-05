@@ -8,7 +8,10 @@ class IntegrationTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.before=datasets(frozen('Kanji_N5-N1_Workspace.html'));cls.after=datasets((ROOT/'Kanji_N5-N1_Workspace.html').read_bytes());cls.bundle=json.loads((ROOT/'data/kanji.json').read_text(encoding='utf8'))
-    def test_every_offline_knowledge_dataset_is_unchanged(self):self.assertEqual(self.after,self.before)
+    def test_every_baseline_offline_knowledge_dataset_is_unchanged(self):
+        self.assertEqual({k:v for k,v in self.after.items() if k!='mnemonicCatalogDataset'},self.before)
+        self.assertEqual(set(self.after)-set(self.before),{'mnemonicCatalogDataset'})
+        self.assertEqual(self.after['mnemonicCatalogDataset']['schemaVersion'],2)
     def test_all_7149_original_mnemonic_ids_labels_and_texts_survive(self):
         index=lambda d:{v['id']:(v['kind'],v['labelVi'],v['textVi']) for r in d['mnemonicVariantsDataset']['records'].values() for v in r['variants']}
         self.assertEqual(len(index(self.after)),7149);self.assertEqual(index(self.before),index(self.after))
@@ -20,7 +23,10 @@ class IntegrationTests(unittest.TestCase):
         for name in ['graph-ui.js','graph-engine.js','recognition-engine.js','recognition-source.js','practice-engine.js','practice-store.js','practice-writing.js','practice-ui.js','personal-integrity.js','personal-files.js','personal-learning.js','history-archive.js','workspace-shell.js']:
             with self.subTest(name=name):self.assertEqual((ROOT/'scripts'/name).read_bytes().replace(b'\r\n',b'\n'),frozen('scripts/'+name).replace(b'\r\n',b'\n'))
     def test_official_full_packager_is_used_without_hotfix_patchers(self):
-        self.assertEqual((ROOT/'scripts/package_html.py').read_bytes().replace(b'\r\n',b'\n'),frozen('scripts/package_html.py').replace(b'\r\n',b'\n'))
+        source=(ROOT/'scripts/package_html.py').read_text(encoding='utf8')
+        self.assertIn('build_catalog(ROOT,bundle,mnemonic_variants)',source)
+        self.assertIn("'KNOWLEDGE':data_script('kanjiDataset',encode(bundle))",source)
+        self.assertIn("source('app-shell.html')",source)
         for name in ['package_graph_hotfix.py','package_search_hotfix.py']:self.assertFalse((ROOT/'scripts'/name).exists())
     def test_source_mnemonics_equal_the_frozen_shipped_payload(self):
         sys.path.insert(0,str(ROOT/'scripts'))

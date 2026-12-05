@@ -1,0 +1,85 @@
+{
+  "checkedOn": "2026-12-05",
+  "authority": "owner",
+  "decisionRef": "docs/evidence/phase10.5b/first-approved-pack/OWNER_APPROVAL.md#owner-decision-2026-12-05",
+  "reviewedCommit": "a797c7da5d504b4bf256e1b31a5b15398fba2e51",
+  "reviewTableSha256": "f89446af1acbe2de957fe6ef9ccd9588d9d86c6b24e8b085192446311b0ba261",
+  "catalogVersion": "10.5b-approved-1",
+  "approved": [
+    {
+      "character": "休",
+      "id": "kanji-4F11:mnemonic:10.5b:3540063304d0d219",
+      "revision": 2,
+      "textVi": "Người (亻) tựa vào cây (木) để nghỉ ngơi (休).",
+      "sourceRefs": [
+        {
+          "sourceId": "phase105a-pilot",
+          "locator": "rows/kanji-4F11/proposedBestCandidate"
+        }
+      ]
+    },
+    {
+      "character": "聞",
+      "id": "kanji-805E:mnemonic:10.5b:d17bf5969ad52c8a",
+      "revision": 2,
+      "textVi": "Áp tai (耳) vào cửa (門) để nghe (聞).",
+      "sourceRefs": [
+        {
+          "sourceId": "phase105a-pilot",
+          "locator": "rows/kanji-805E/proposedBestCandidate"
+        }
+      ]
+    },
+    {
+      "character": "読",
+      "id": "kanji-8AAD:mnemonic:10.5b:819c414f17da375a",
+      "revision": 2,
+      "textVi": "Đọc (読) lời (言) rao bán (売) hàng.",
+      "sourceRefs": [
+        {
+          "sourceId": "phase105a-pilot",
+          "locator": "rows/kanji-8AAD/proposedBestCandidate"
+        }
+      ]
+    },
+    {
+      "character": "明",
+      "id": "kanji-660E:mnemonic:10.5b:9fd51ca3ed956d60",
+      "revision": 2,
+      "textVi": "Mặt trời (日) và mặt trăng (月) cùng tỏa sáng (明).",
+      "sourceRefs": [
+        {
+          "sourceId": "phase105a-pilot",
+          "locator": "rows/kanji-660E/proposedBestCandidate"
+        }
+      ]
+    },
+    {
+      "character": "問",
+      "id": "kanji-554F:mnemonic:10.5b:fab70df5b1cdf03c",
+      "revision": 2,
+      "textVi": "Miệng (口) cất tiếng hỏi (問) ngay trong cổng (門).",
+      "sourceRefs": [
+        {
+          "sourceId": "phase105a-pilot",
+          "locator": "rows/kanji-554F/proposedBestCandidate"
+        }
+      ]
+    },
+    {
+      "character": "本",
+      "id": "kanji-672C:mnemonic:10.5b:99983e9c4b3386e5",
+      "revision": 2,
+      "textVi": "Chữ cây (木) có thêm một vạch ngang đánh dấu ngay phần gốc rễ (本) bên dưới.",
+      "sourceRefs": [
+        {
+          "sourceId": "phase105a-pilot",
+          "locator": "rows/kanji-672C/proposedBestCandidate"
+        }
+      ]
+    }
+  ],
+  "otherPilotKanjiApproved": 0,
+  "textOrAttributionChanges": false,
+  "publicationReleaseHash": "40fa05da03f12a919e5c1e05e2a38832aa04a5746424564691a6f90170d25b45"
+}
