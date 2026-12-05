@@ -1045,3 +1045,53 @@ mark.kanji-hit, mark.kana-hit {
     grid-template-columns: 1fr;
   }
 }
+
+/* Unified top-bar dictionary quick results + deconjugation note */
+/* Graph dictionary isolation hotfix: start */
+/* Search results belong to the library. Keep them mounted for Back, but let
+   the graph use the entire library panel without a second results pane. */
+[data-workspace="graph"] .library-panel > #quickWordResults {
+  display: none;
+}
+/* In short/mobile viewports the inherited stage minimum must not extend
+   beneath the available canvas: Fit measures the actual visible viewport. */
+[data-workspace="graph"] .graph-stage {
+  min-height: 0;
+}
+/* Graph dictionary isolation hotfix: end */
+/* Han Viet Kanji lookup layout: start */
+/* Direct Hán Việt lookup presents Kanji cards before optional word results. */
+[data-workspace="library"] .library-panel.hanviet-lookup > #charList { order: 1; }
+[data-workspace="library"] .library-panel.hanviet-lookup > #quickWordResults { order: 2; }
+.lookup-outside { color: var(--muted); font-size: 10px; }
+/* Han Viet Kanji lookup layout: end */
+.quick-word-results {
+  border-bottom: 1px solid var(--line);
+  background: var(--soft);
+  padding: 8px 10px;
+  max-height: 240px;
+  overflow: auto;
+  flex-shrink: 0;
+}
+.quick-word-results.expanded-quick {
+  max-height: none;
+  flex: 0 1 auto;
+}
+.quick-word-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+.quick-word-head strong { font-size: 12px; color: var(--ink); }
+.quick-word-head .btn { padding: 3px 8px; font-size: 11px; }
+.deconjugation-note {
+  margin: 0 0 8px;
+  padding: 6px 9px;
+  border-radius: 8px;
+  border: 1px solid var(--accent);
+  background: var(--panel);
+  font-size: 12px;
+  color: var(--ink);
+}

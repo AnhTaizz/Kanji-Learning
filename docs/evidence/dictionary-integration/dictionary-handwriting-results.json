@@ -1,0 +1,24 @@
+{
+  "results": [
+    {
+      "name": "Deconjugation engine resolves Japanese inflected forms and retains direct matches",
+      "status": "PASS"
+    },
+    {
+      "name": "Unified top-bar search shows quick dictionary + deconjugation results and opens word workspace",
+      "status": "PASS"
+    },
+    {
+      "name": "Multi-char handwriting composer stays lazy, composes 動物, shows dictionary matches and opens word",
+      "status": "PASS"
+    },
+    {
+      "name": "Mobile 390x844 and dark mode have zero horizontal overflow and zero errors",
+      "status": "PASS"
+    }
+  ],
+  "summary": {
+    "pass": 4,
+    "fail": 0
+  }
+}

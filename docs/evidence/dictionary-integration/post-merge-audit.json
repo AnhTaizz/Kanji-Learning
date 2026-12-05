@@ -1,0 +1,186 @@
+{
+  "checkedOn": "2026-12-05",
+  "status": "PASS",
+  "main": "848c91dc572dad4f60f0e4159fd447bc994d7a46",
+  "previousIntegration": "d7669f4e8474090e06da37e64849dd31cab3db4b",
+  "mainIntegrationMerge": "0ff47a79f916b608cfe6c72d1528c211f966f737",
+  "historyPreserved": true,
+  "dictionaryUpstreamMerge": "7f50336710043b9f7237ad2a4934f69aa1636bf1",
+  "selectiveFeatureFiles": [
+    {
+      "path": "scripts/app-shell.html",
+      "sha256Lf": "073c2f4f1684d183573b968e0fed363736cd887251f6f5af73757c07de845736",
+      "equalAuditedDictionaryGraphAndHanVietSelection": true
+    },
+    {
+      "path": "scripts/handwriting-panel.html",
+      "sha256Lf": "8c1eebe7a021f4b71eea7614e6ba431664cfa98657901174d9cc9abae56ee3e8",
+      "equalAuditedDictionaryGraphAndHanVietSelection": true
+    },
+    {
+      "path": "scripts/handwriting-ui.js",
+      "sha256Lf": "5dd5a1eb4dd170a76bd6e013022b973e047882627d43cd459b59c1043a528461",
+      "equalAuditedDictionaryGraphAndHanVietSelection": true
+    },
+    {
+      "path": "scripts/handwriting.css",
+      "sha256Lf": "d3f4c513a8c3002ca169c656fbd61c782237bbf53e61c5ba10fa1dc197475a77",
+      "equalAuditedDictionaryGraphAndHanVietSelection": true
+    },
+    {
+      "path": "scripts/lexical-engine.js",
+      "sha256Lf": "65e0fca697d714af45ee625b99934c00314c188270d4169a397fcdc7ed69e954",
+      "equalAuditedDictionaryGraphAndHanVietSelection": true
+    },
+    {
+      "path": "scripts/lexical-panel.html",
+      "sha256Lf": "1df1c2869c236cf3b527d3e380c16d69b6aa254c0f836239655e22a8e5ca6250",
+      "equalAuditedDictionaryGraphAndHanVietSelection": true
+    },
+    {
+      "path": "scripts/lexical-ui.js",
+      "sha256Lf": "240e96d88aeadb8cca2b07acc3853e9f5bfd9956fb5dc85047bb8f85d3e17dec",
+      "equalAuditedDictionaryGraphAndHanVietSelection": true
+    },
+    {
+      "path": "scripts/ux-redesign.css",
+      "sha256Lf": "49b255f7f2c58116121658dac11ef86eeed3225d1260c69b83dd6fd8d2a4a4a0",
+      "equalAuditedDictionaryGraphAndHanVietSelection": true
+    },
+    {
+      "path": "scripts/workspace.js",
+      "sha256Lf": "32c2db2359269780d222e27285a657ef5cb8d3e58d0671cfb2ca580c8135e001",
+      "equalAuditedDictionaryGraphAndHanVietSelection": true
+    }
+  ],
+  "researchFilesUnchangedFromMergedMain": [
+    {
+      "path": "docs/PHASE_10_5A_RESEARCH.md",
+      "sha256Lf": "97a5faff16472309d5e7e08083a8dda2c6f28ace0c93350bd5aa1d041ac201f0"
+    },
+    {
+      "path": "docs/POST_10_5A_CALIBRATION.md",
+      "sha256Lf": "f37331ecb0c4895cbf57d05cef97470c5482b65acde5098a1170f2243af1a60d"
+    },
+    {
+      "path": "docs/research/phase10.5a/.gitattributes",
+      "sha256Lf": "d3a4b7e2c81ddfc657a87ca628ca6617a0f7bb03e02e9a9e3c2ef3bfe73b8979"
+    },
+    {
+      "path": "docs/research/phase10.5a/ATTRIBUTION.md",
+      "sha256Lf": "774d3b2226c90e047d22bbf2f6f6027a438723076c517d2062fe4b7a9e4af4f5"
+    },
+    {
+      "path": "docs/research/phase10.5a/pilot-review.json",
+      "sha256Lf": "a18644f672578ee7cd8fb33855b190ce8fe1fbb32bcd1e89f899ccaa965e48ce"
+    },
+    {
+      "path": "docs/research/phase10.5a/pilot-selection.json",
+      "sha256Lf": "9fa8d12bfc2ce40c8d81c14670d7f5a1ebf4d5eac272600d5be30c9b87a6d3fa"
+    },
+    {
+      "path": "docs/research/phase10.5a/proposed-model.json",
+      "sha256Lf": "783ac7d303209eb5a207ffbadd425cdf75512e6b780cfacef1dcabb726a882ae"
+    },
+    {
+      "path": "docs/research/phase10.5a/reference-review.json",
+      "sha256Lf": "2d09cdca4d75f96335d8b0af871274c7554e647b7b2b0c6e5dafda3766539e4c"
+    },
+    {
+      "path": "docs/research/phase10.5a/results/PILOT_COMPARISON.md",
+      "sha256Lf": "e5cee1c7ac3d67bf47067275fe9588dbe5d24313e7fe6cfc9ca711c0d9f9c634"
+    },
+    {
+      "path": "docs/research/phase10.5a/results/audit-summary.json",
+      "sha256Lf": "08f629e3f2311e821b281b2ac56d0ef94b49a992becec2d0adf0ba695c2573ef"
+    },
+    {
+      "path": "docs/research/phase10.5a/results/mnemonic-audit.json",
+      "sha256Lf": "aff167da5440ab19acb9c40c106a58a413e5db2b233e9b7b7fda551daca022a5"
+    },
+    {
+      "path": "docs/research/phase10.5a/results/pilot-comparison.json",
+      "sha256Lf": "81d1a40353c92705f38b86b97a9de9adb756c028ebc4a7a027dfad0d9461a264"
+    },
+    {
+      "path": "docs/research/phase10.5a/results/review-queue.json",
+      "sha256Lf": "0545def2116d16f9f1c0d66d827977f4bcbd453733efea752cf5a5934e295a5c"
+    },
+    {
+      "path": "docs/research/phase10.5a/results/source-coverage.json",
+      "sha256Lf": "47bcc6b9a2b01a8893b9bb93b41556c6c883474d3c798b1a24a2fe6ac5b4f644"
+    },
+    {
+      "path": "docs/research/phase10.5a/results/source-inventory.json",
+      "sha256Lf": "6913caf60b4f03464f91bcc299820796c50ad621aebb90a660b1615765e8b9fb"
+    },
+    {
+      "path": "docs/research/phase10.5a/results/validation.json",
+      "sha256Lf": "16a511ea16f8308ae5a0e0b4d6401de78f474693c91abb1604755f252acd55e9"
+    },
+    {
+      "path": "docs/research/phase10.5a/source-lock.json",
+      "sha256Lf": "6a5aeaeacb5abb49372146a45d926fc34d1cbf51ee2698ce2a6fb9ce2f10fca4"
+    },
+    {
+      "path": "docs/research/post105a/.gitattributes",
+      "sha256Lf": "a79691a93b46e49ce460c26ef22afcc03d6eca1e63bf2edbc20e96159510f6c9"
+    },
+    {
+      "path": "docs/research/post105a/calibration-review.json",
+      "sha256Lf": "c6389d7caad638ba6cb0608a6d1c39fe5b1bae4dd202d82477045253deed8847"
+    },
+    {
+      "path": "docs/research/post105a/results/PILOT_SHAPE_CALIBRATION.md",
+      "sha256Lf": "44e96935f313989f4a1fcc227d67d09b5177219c572e19944cf41b3c60e6199d"
+    },
+    {
+      "path": "docs/research/post105a/results/pilot-shape-calibration.json",
+      "sha256Lf": "08431091d78367e794a32d2fb8c9f82c664f280655636d6c6fb30f702e815990"
+    },
+    {
+      "path": "scripts/research/.gitattributes",
+      "sha256Lf": "86013e6b9434810158ab594bbfd2d77f64b030a5eac5f27fc17afd2f474d561e"
+    },
+    {
+      "path": "scripts/research/calibrate_post105a.py",
+      "sha256Lf": "0c76b01f9268ec8844054b3216f936e3cb9f0560303cc21b0358a78cb2f656e6"
+    },
+    {
+      "path": "scripts/research/fetch_phase105a_sources.py",
+      "sha256Lf": "e5cae6c19e3d0e50742754437db45d485e6e0dab7536e4be13a63c110f256f8d"
+    },
+    {
+      "path": "scripts/research/mnemonics_105a.py",
+      "sha256Lf": "7306a05418bd1b711a8a23f675a1809473131fa9afb2ed482a7819187ac17495"
+    },
+    {
+      "path": "scripts/research/phase105a_pilot.py",
+      "sha256Lf": "ff8c2a77e4ba859efe7e5ce56a8014712c28724e96639d46396205195f92bf63"
+    },
+    {
+      "path": "scripts/research/phase105a_sources.py",
+      "sha256Lf": "c479e44a65b25513fddb3120fefb0a43bc83889253c57079003bcab6a49a46d8"
+    },
+    {
+      "path": "scripts/research/test_phase105a.py",
+      "sha256Lf": "1cb9fd2f32869e683c4e3dd37aed7c521c814e4edc7c07e5a00feeddb617a938"
+    },
+    {
+      "path": "scripts/research/test_post105a_calibration.py",
+      "sha256Lf": "ed70df44cc4bd3015a7e10a219660bdc895045bb32126569730c7f40627ce191"
+    },
+    {
+      "path": "scripts/research/verify_phase105a.py",
+      "sha256Lf": "a9e08640046d2ba391d40fcf7aa1cb7621394682d5bf0f908419ea92f0dfb3d6"
+    }
+  ],
+  "frozenResearchGoldenChecksumsModified": false,
+  "allEmbeddedDatasetsEqualLatestMain": true,
+  "canonicalDataUnchangedFromLatestMain": true,
+  "htmlByteEqualPreviouslyValidatedIntegration": true,
+  "htmlSha256": "086f620d0a38c56f472d0cde9a845b080020a8d852faf724fabcf526527809c6",
+  "kanji": 2383,
+  "mnemonicLegacyIdsLabelsAndTexts": 7149,
+  "vietnameseLexicalSenses": 6892
+}

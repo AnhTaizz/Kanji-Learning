@@ -1,0 +1,47 @@
+{
+  "checkedOn": "2026-12-05",
+  "mergePerformedByAgent": false,
+  "requiresOwnerPrerequisiteMerges": false,
+  "allPrerequisitesComplete": true,
+  "latestFetchedMain": "848c91dc572dad4f60f0e4159fd447bc994d7a46",
+  "integrationMerge": "0ff47a79f916b608cfe6c72d1528c211f966f737",
+  "prs": [
+    {
+      "number": 17,
+      "url": "https://github.com/AnhTaizz/Kanji-Learning/pull/17",
+      "state": "closed",
+      "merged": true,
+      "base": "main",
+      "baseSha": "6bc116558ddc0cf4236d5c47047a9315e0ec988d",
+      "head": "feat/phase-10.5a-mnemonics-research",
+      "headSha": "76a48ec2c58baeb99d2f4e18c16aaae299ea9fb4",
+      "mergeCommitSha": "0c0902672f9dc9a714368ac94bc9140214545b19"
+    },
+    {
+      "number": 19,
+      "url": "https://github.com/AnhTaizz/Kanji-Learning/pull/19",
+      "state": "closed",
+      "merged": true,
+      "base": "main",
+      "baseSha": "0c0902672f9dc9a714368ac94bc9140214545b19",
+      "head": "research/post105a-shape-calibration",
+      "headSha": "6c083151ad499ad63dd40c388fda2361d823f31c",
+      "mergeCommitSha": "848c91dc572dad4f60f0e4159fd447bc994d7a46"
+    },
+    {
+      "number": 18,
+      "url": "https://github.com/AnhTaizz/Kanji-Learning/pull/18",
+      "state": "closed",
+      "merged": true,
+      "base": "feat/dictionary-multi-handwriting",
+      "baseSha": "3738e56e96e81fad1ea30e4955738d6160967307",
+      "head": "fix/graph-dictionary-results",
+      "headSha": "4682724ca800af96f47c6ef0c730f3884b16eff1",
+      "mergeCommitSha": "7f50336710043b9f7237ad2a4934f69aa1636bf1"
+    }
+  ],
+  "hanVietSearch": {
+    "commit": "d576c112cab6bbb7588cdc79c80958fba0d12336",
+    "integration": "Selectively included in d7669f4; not an owner prerequisite merge"
+  }
+}
