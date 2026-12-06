@@ -7,14 +7,67 @@
   "legacyIdsPreserved": 7149,
   "artifact": {
     "path": "Kanji_N5-N1_Workspace.html",
+    "codeCommit": "bcccd77356ce40c678110784a53c581e47bd0319",
     "bytes": 26841454,
     "sha256": "c4a61f2a5ac6004c957c0663da2203b2f0d5906829b2325efd94e722afa72a74"
   },
+  "prePolish": {
+    "codeCommit": "f0da8e1e585bc8c6579f596e22e12a7759159d64",
+    "bytes": 26829021,
+    "sha256": "86a4f6724e739e0009e49669284f5f15f3814776b132b510f486d6c29081f6c1",
+    "baselineAndIntegrationSuites": {
+      "pass": 59,
+      "fail": 0,
+      "pending": 0,
+      "evidence": "docs/evidence/phase10.5c/quality-gates.json"
+    },
+    "phase10_5cInteractiveSuites": {
+      "pass": 13,
+      "fail": 0
+    },
+    "totalSuitesPass": "60/60"
+  },
+  "postPolish": {
+    "codeCommit": "bcccd77356ce40c678110784a53c581e47bd0319",
+    "bytes": 26841454,
+    "sha256": "c4a61f2a5ac6004c957c0663da2203b2f0d5906829b2325efd94e722afa72a74",
+    "interimPolishSuites": {
+      "pass": 14,
+      "fail": 0,
+      "pending": 0,
+      "evidence": "docs/evidence/phase10.5c/polish-quality-gates.json"
+    },
+    "fullBaselineAndIntegrationSuites": {
+      "pass": 59,
+      "fail": 0,
+      "pending": 0,
+      "evidence": "docs/evidence/phase10.5c/release-quality-gates.json"
+    },
+    "phase10_5cInteractiveSuites": {
+      "pass": 16,
+      "fail": 0,
+      "consoleErrors": 0,
+      "networkRequests": 0,
+      "evidence": "docs/evidence/phase10.5c/phase10-5c-browser-results.json"
+    },
+    "totalSuitesPass": "60/60"
+  },
   "preservation": {
-    "stableTag": "711558ea2456d6a6bc25c15508671c590e036548",
+    "stableTagObject": "711558ea2456d6a6bc25c15508671c590e036548",
+    "stableTagCommit": "791d3eec339726b7773190df06a68d4efd7295ce",
     "stableHtmlSha256": "086f620d0a38c56f472d0cde9a845b080020a8d852faf724fabcf526527809c6",
     "dataDirectoryChanged": false,
-    "protectedScriptsUnchanged": true
+    "ledgerAndSealUnchanged": true,
+    "protectedScriptsUnchanged": true,
+    "fsrsAndStorageUnchanged": true,
+    "legacyIdsPreserved": 7149,
+    "mnemonicCatalogCheck": {
+      "status": "PASS",
+      "legacyIds": 7149,
+      "queue": 253,
+      "pilot": 29,
+      "publishedPrimary": 6
+    }
   },
   "gates": {
     "baselineAndIntegrationSuites": { "pass": 59, "fail": 0, "pending": 0 },
