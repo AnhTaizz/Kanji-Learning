@@ -1,0 +1,111 @@
+{
+  "checkedOn": "2026-12-06",
+  "phase": "10.5D.2-n4-mnemonic-enrichment-draft",
+  "originMain": "c0f34cd078fc29781144b0ab19d0b3a2f7d96e9c",
+  "trackedFilesOnBaseline": 2500,
+  "activePublication": {
+    "catalogVersion": "10.5d1-n5-batch4-approved",
+    "publishedPrimary": 85,
+    "publishedByLevel": {
+      "N4": 2,
+      "N5": 83
+    },
+    "unchangedFromOriginMain": true
+  },
+  "n4Summary": {
+    "totalN4": 169,
+    "retainedPublishedN4": 2,
+    "candidateCount": 162,
+    "needsEvidenceCount": 5,
+    "retainedNeedsEvidenceCharacters": ["飲", "飯", "鳥", "痩", "験"],
+    "batchCounts": {
+      "batch1": 33,
+      "batch2": 33,
+      "batch3": 33,
+      "batch4": 33,
+      "batch5": 30
+    },
+    "classificationCounts169": {
+      "retain": 2,
+      "format": 0,
+      "licensed-reuse": 74,
+      "editorial-rework": 71,
+      "shape-image": 17,
+      "needs-evidence": 5
+    },
+    "candidateCategoryCounts": {
+      "shape-image": 17,
+      "component-association": 145
+    },
+    "sourceReuse162": {
+      "derive-from-licensed-kai": 87,
+      "derive-from-legacy": 75
+    },
+    "n4WithApprovedN5LinksCount": 106,
+    "mnemonicAssociationAnchorCount": 92,
+    "eligiblePhoneticClaimsInCandidates": 31,
+    "eligiblePhoneticUniqueCharsInCandidates": 19,
+    "n5BacklogKept": ["無"],
+    "automaticApprovals": 0,
+    "publishedPrimaryChanges": 0,
+    "externalLlmApiCalls": 0
+  },
+  "hashes": {
+    "html": {
+      "path": "Kanji_N5-N1_Workspace.html",
+      "bytes": 27210742,
+      "sha256": "3548202a0d59e44e0ef3882ee34123d7fa608cfd303471fa79303b3a23dbc325",
+      "unchanged": true
+    },
+    "stableHtml": {
+      "sha256": "086f620d0a38c56f472d0cde9a845b080020a8d852faf724fabcf526527809c6",
+      "unchanged": true
+    },
+    "manifests": {
+      "docs/research/phase10.5d2/n4-batch1-enrichment-manifest.json": "1694ca4c98980249c2851bae7200b94e33b5dc07bb7116f509daf24093dd3ab4",
+      "docs/research/phase10.5d2/n4-batch2-enrichment-manifest.json": "a36cf6ffabd868abcff4a1e96fdcc9526a159427d918e851c580ccfe8a1aa5b5",
+      "docs/research/phase10.5d2/n4-batch3-enrichment-manifest.json": "28c7206c6b914d503d49913571c68a23f60a4f1b39fc0b1e93fddb1f34493c3f",
+      "docs/research/phase10.5d2/n4-batch4-enrichment-manifest.json": "eece96993ce8c1c25ee13afbdba16c013d6a6224b4c58a289681fa146cdb0385",
+      "docs/research/phase10.5d2/n4-batch5-enrichment-manifest.json": "3a0e83de914195ea1cea8fc540dcd4970e16991694782fb47971d2e3f67cedff"
+    },
+    "reviewAndResearchDocs": {
+      "docs/research/phase10.5d2/OWNER_REVIEW_N4_BATCH1.md": "a25166ba6b09eb0665a320160e02d5b74454ce708a569f783ce3bde006c80ba0",
+      "docs/research/phase10.5d2/OWNER_REVIEW_N4_BATCH2.md": "3a06ebacf8c339550971dcc856021f6b5029feab2411595bb1b95cb1e91b1df5",
+      "docs/research/phase10.5d2/OWNER_REVIEW_N4_BATCH3.md": "57274d045dce39dcbdd368803a0040c296f7f0ef528308a751f477b50465e282",
+      "docs/research/phase10.5d2/OWNER_REVIEW_N4_BATCH4.md": "223a3a40fc42556e59b74fc9a27284909ac3e0fc139763efff6b8947b44af37c",
+      "docs/research/phase10.5d2/OWNER_REVIEW_N4_BATCH5.md": "cadaa2b164fed3424ff48026b80360ef4414e7357c27f054b64947f2f88916d5",
+      "docs/research/phase10.5d2/N4_AUDIT_169.md": "ba9c9833509d03be6751ea532b993a6d4573432b38ac8054e36824abac875ff6",
+      "docs/research/phase10.5d2/N4_DEPENDENCY_ORDER.md": "596ec1f7b1cda52de9eecc0a03d25d92d62b20030d4e78870b0c1108c821a8e2",
+      "docs/research/phase10.5d2/N4_PHONETIC_FAMILIES.md": "c6442760b6ff2b19262001009d00e73daa3a3ed91df7f6ddb5831a4e07ff4954",
+      "docs/research/phase10.5d2/N4_NEEDS_EVIDENCE_AND_BACKLOG.md": "514989f8decffef334ed21f6d137d126e6aa5f4509f29b31e3774d88d7de988e",
+      "docs/research/phase10.5d2/WORKLOAD_AND_SOURCES_N4.md": "c5eeca558579836eb029a1a68a184b1b329d3f887146b3000a95b9e09e31f658"
+    }
+  },
+  "gates": [
+    { "suite": "scripts/mnemonic_n4_enrichment.py --check", "status": "PASS", "filesChecked": 19, "candidateCount": 162, "needsEvidenceCount": 5 },
+    { "suite": "tests/phase10-5d2-n4-enrichment.py", "status": "PASS", "tests": 7, "includesSyntheticSequentialB1toB5": true },
+    { "suite": "scripts/mnemonic_catalog.py --check", "status": "PASS", "publishedPrimary": 85, "publishedByLevel": { "N4": 2, "N5": 83 } },
+    { "suite": "scripts/mnemonic_catalog.py --check --enrichment (N5 B1..4 + N4 B1..5)", "status": "PASS", "enrichmentNodes": 241, "enrichmentItems": 332, "publishedPrimary": 85, "publishedByLevel": { "N4": 2, "N5": 83 } },
+    { "suite": "scripts/mnemonic_n5_audit.py --check", "status": "PASS", "n5Total": 84 },
+    { "suite": "scripts/mnemonic_n5_batches24.py --check", "status": "PASS", "validCandidatesTotal": 59 },
+    { "suite": "tests/mnemonic-catalog.py", "status": "PASS", "tests": 26 },
+    { "suite": "tests/dictionary-integration.py", "status": "PASS", "tests": 6 },
+    { "suite": "tests/phase10-5d1-n5-audit.py", "status": "PASS", "tests": 10 },
+    { "suite": "tests/phase10-5d1-n5-batches24.py", "status": "PASS", "tests": 7 },
+    { "suite": "tests/mnemonic-engine.cjs", "status": "PASS" },
+    { "suite": "tests/mnemonic-browser.cjs", "status": "PASS" },
+    { "suite": "tests/mnemonic-approved-pack-browser.cjs", "status": "PASS", "checks": 16 },
+    { "suite": "tests/phase10-5c-mnemonic-ui-browser.cjs", "status": "PASS", "checks": 16, "errors": 0, "http": 0 },
+    { "suite": "tests/phase10-5d1-batch1-browser.cjs", "status": "PASS", "checks": 8, "errors": 0, "http": 0 },
+    { "suite": "tests/phase10-5d1-batches24-browser.cjs", "status": "PASS", "checks": 10, "errors": 0, "http": 0 },
+    { "suite": "tests/rebuild.py", "status": "PASS" }
+  ],
+  "notRun": [
+    "Owner content & shape approval and live publication of N4 Batches 1–5",
+    "Non-mnemonic suites inside full 59-suite runner (canonical bundle, runtime JS, and shipped HTML untouched)",
+    "Resolution of 5 retained N4 needs-evidence chars (飲, 飯, 鳥, 痩, 験) and N5 backlog 無",
+    "N3–N1 mnemonic content expansion",
+    "Independent linguistic review and longitudinal human learner evaluation",
+    "Merge, deployment, or external LLM API calls (0)"
+  ]
+}

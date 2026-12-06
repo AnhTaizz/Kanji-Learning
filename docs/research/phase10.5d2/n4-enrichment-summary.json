@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "phase": "10.5D.2",
+  "totalN4": 169,
+  "retainedPublishedN4": 2,
+  "candidateCount": 162,
+  "needsEvidenceCount": 5,
+  "classificationCounts169": {
+    "retain": 2,
+    "format": 0,
+    "licensed-reuse": 74,
+    "editorial-rework": 71,
+    "shape-image": 17,
+    "needs-evidence": 5
+  },
+  "candidateCategoryCounts": {
+    "shape-image": 17,
+    "component-association": 145
+  },
+  "sourceReuse162": {
+    "derive-from-licensed-kai": 87,
+    "derive-from-legacy": 75
+  },
+  "n4WithApprovedN5LinksCount": 106,
+  "mnemonicAssociationAnchorCount": 92,
+  "eligiblePhoneticClaimsInCandidates": 31,
+  "eligiblePhoneticUniqueCharsInCandidates": 19,
+  "batchCounts": {
+    "batch1": {
+      "manifestVersion": "10.5d2-n4-batch1",
+      "titleVi": "N4 Batch 1 — Nền tảng tầng 0 (11 chữ đơn 0-thành-phần + 6 gợi hình <=6 nét + 16 nền tảng N4)",
+      "count": 33
+    },
+    "batch2": {
+      "manifestVersion": "10.5d2-n4-batch2",
+      "titleVi": "N4 Batch 2 — Họ biểu âm có nguồn (19 chữ) & tổ hợp N5 nền tảng (14 chữ)",
+      "count": 33
+    },
+    "batch3": {
+      "manifestVersion": "10.5d2-n4-batch3",
+      "titleVi": "N4 Batch 3 — Tổ hợp tầng 0 mở rộng (33 chữ)",
+      "count": 33
+    },
+    "batch4": {
+      "manifestVersion": "10.5d2-n4-batch4",
+      "titleVi": "N4 Batch 4 — Chữ tầng 1 & đa vị trí N5+N4 (33 chữ)",
+      "count": 33
+    },
+    "batch5": {
+      "manifestVersion": "10.5d2-n4-batch5",
+      "titleVi": "N4 Batch 5 — Chữ tầng 1 hoàn thiện & tầng 2 phụ thuộc sâu (30 chữ)",
+      "count": 30
+    }
+  },
+  "automaticApprovals": 0,
+  "publishedPrimaryChanges": 0,
+  "externalLlmApiCalls": 0,
+  "n5Backlog": {
+    "nodeId": "kanji-7121",
+    "character": "無",
+    "status": "needs-evidence",
+    "notesVi": "Giữ nguyên trong backlog N5: 8/12 nét phần trên không có nhãn thành phần KanjiVG (chỉ có 灬 var=True ở dưới), tương đồng với 鳥 ở N4; chưa bổ sung candidate do không đạt simple-glyph (<=6 nét) lẫn no-useful-decomposition."
+  }
+}

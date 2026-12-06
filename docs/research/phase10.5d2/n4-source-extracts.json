@@ -1,0 +1,2766 @@
+{
+  "schemaVersion": 1,
+  "phase": "10.5D.2",
+  "verifiedAgainstSourceLock": "docs/research/phase10.5a/source-lock.json",
+  "excludedUnclearSources": [
+    "edrdg-phonetics",
+    "wanikani-userscripts",
+    "makemeahanzi"
+  ],
+  "sources": {
+    "phase105a-pilot": {
+      "url": "docs/research/phase10.5a/results/pilot-comparison.json",
+      "revision": "76a48ec2c58baeb99d2f4e18c16aaae299ea9fb4",
+      "license": "CC-BY-SA-4.0",
+      "attribution": "Kanji-Learning project-authored research prose and owner examples only. External Kai prose is separately pinned and credited under licensed-kai; no new narrative prose in 10.5B.",
+      "scope": "project-association",
+      "permittedRoles": [
+        "mnemonic-association"
+      ],
+      "redistributable": true,
+      "exactTexts": {
+        "rows/kanji-65E5/proposedBestCandidate": {
+          "character": "日",
+          "textVi": "Khung chữ nhật khép kín với một vạch ngang ở giữa như ô lịch chia ngày (日) sáng tối."
+        },
+        "rows/kanji-6728/proposedBestCandidate": {
+          "character": "木",
+          "textVi": "Dáng thân cây (木) thẳng đứng, tán ngang ở trên và hai nhánh rễ tỏa xuống hai bên."
+        },
+        "rows/kanji-4EBA/proposedBestCandidate": {
+          "character": "人",
+          "textVi": "Giống dáng một người (人) đang bước đi bằng hai chân sải rộng."
+        },
+        "rows/kanji-672C/proposedBestCandidate": {
+          "character": "本",
+          "textVi": "Chữ cây (木) có thêm một vạch ngang đánh dấu ngay phần gốc rễ (本) bên dưới."
+        },
+        "rows/kanji-4F11/proposedBestCandidate": {
+          "character": "休",
+          "textVi": "Người (亻) tựa vào cây (木) để nghỉ ngơi (休)."
+        },
+        "rows/kanji-8AAD/proposedBestCandidate": {
+          "character": "読",
+          "textVi": "Đọc (読) lời (言) rao bán (売) hàng."
+        },
+        "rows/kanji-805E/proposedBestCandidate": {
+          "character": "聞",
+          "textVi": "Áp tai (耳) vào cửa (門) để nghe (聞)."
+        },
+        "rows/kanji-6C34/proposedBestCandidate": {
+          "character": "水",
+          "textVi": "Trục nước (水) chảy thẳng ở giữa, hai bên là những giọt nước bắn tung tóe."
+        },
+        "rows/kanji-5C71/proposedBestCandidate": {
+          "character": "山",
+          "textVi": "Ba nét sổ nhô lên với đỉnh giữa cao nhất, tạo thành dãy núi (山) ba ngọn."
+        },
+        "rows/kanji-6708/proposedBestCandidate": {
+          "character": "月",
+          "textVi": "Nhìn giống lưỡi liềm mặt trăng (月) treo trên bầu trời đêm, tròn rồi khuyết trọn một tháng."
+        },
+        "rows/kanji-65C5/proposedBestCandidate": {
+          "character": "旅",
+          "textVi": "Bạn gấp bản đồ bỏ vào túi, kéo vali bắt đầu chuyến đi xa (旅)."
+        },
+        "rows/kanji-660E/proposedBestCandidate": {
+          "character": "明",
+          "textVi": "Mặt trời (日) và mặt trăng (月) cùng tỏa sáng (明)."
+        },
+        "rows/kanji-8A00/proposedBestCandidate": {
+          "character": "言",
+          "textVi": "Từ miệng (口) phát ra lời nói (言)."
+        },
+        "rows/kanji-6301/proposedBestCandidate": {
+          "character": "持",
+          "textVi": "Giữ (持) chiếc cốc thật vững để nước không đổ ra."
+        },
+        "rows/kanji-5B89/proposedBestCandidate": {
+          "character": "安",
+          "textVi": "Một căn phòng êm, đèn dịu, ai cũng thấy an tâm (安)."
+        },
+        "rows/kanji-6D77/proposedBestCandidate": {
+          "character": "海",
+          "textVi": "Đứng trước đường chân trời, bạn không thấy bờ bên kia: nước trải rộng thành biển (海)."
+        },
+        "rows/kanji-75C5/proposedBestCandidate": {
+          "character": "病",
+          "textVi": "Nhiệt kế báo sốt: nằm nghỉ vì bệnh (病)."
+        },
+        "rows/kanji-5F85/proposedBestCandidate": {
+          "character": "待",
+          "textVi": "Bạn nhìn đồng hồ ở điểm hẹn, mỗi phút trôi qua vẫn kiên nhẫn đứng chờ (待)."
+        },
+        "rows/kanji-554F/proposedBestCandidate": {
+          "character": "問",
+          "textVi": "Miệng (口) cất tiếng hỏi (問) ngay trong cổng (門)."
+        }
+      },
+      "files": {
+        "docs/research/phase10.5a/results/pilot-comparison.json": "81d1a40353c92705f38b86b97a9de9adb756c028ebc4a7a027dfad0d9461a264",
+        "docs/research/post105a/results/pilot-shape-calibration.json": "08431091d78367e794a32d2fb8c9f82c664f280655636d6c6fb30f702e815990"
+      }
+    },
+    "licensed-kai": {
+      "url": "https://github.com/binhbuithithanh/hanzi-sino-vietnamese/blob/49e5d28ce44ae737bcfc8c1de8f1b26cfdf6dbbd/data/characters.json",
+      "revision": "49e5d28ce44ae737bcfc8c1de8f1b26cfdf6dbbd",
+      "license": "CC-BY-4.0",
+      "attribution": "Kai Hanzi HSK × Sino-Vietnamese dataset, https://kaihanzi.com/chu, CC BY 4.0. Original source text unchanged.",
+      "scope": "Chinese-reference; Japanese compatibility reviewed separately",
+      "permittedRoles": [
+        "mnemonic-association"
+      ],
+      "redistributable": true,
+      "exactTexts": {
+        "data/characters.json#/27": {
+          "character": "体",
+          "textVi": "Cái gốc (本) của một con người (亻) chính là 'thân thể' = 体."
+        }
+      },
+      "files": {
+        "README.md": "a77ed3c6c7e7d6d34fc9935eb4eb0a8bdc9be7e97280a8a55aa0cc4c4378a81e",
+        "LICENSE": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "NOTICE.md": "572eb63aaeeb7df080ca4bf6182edd11179baf59a9b4172933c4c26bb2630b5f",
+        "data/meta.json": "c005d08281c86b8c363655cead1c26f420c79a2c6e39cdcf1e0824a1ce44268e",
+        "data/characters.json": "7beaccedeb83d8ed9b8b0d0aa697016fa7faf9de3ed7b79c6bffc25ddcb78ef4",
+        "data/radicals.json": "ec2e88679a8cb261f0ecf4f14de8820a2f98d09f25f7626676dad3f008e48870"
+      }
+    },
+    "kanji-db-data": {
+      "url": "https://github.com/uball/kanji-db-data/tree/a0ca332b153a7538d1f8fd93d515dea4088e87f6",
+      "revision": "a0ca332b153a7538d1f8fd93d515dea4088e87f6",
+      "license": "CC-BY-SA-4.0",
+      "attribution": "uball/kanji-db-data, selected phonetic-series.tsv facts; CC BY-SA 4.0, pinned source attribution retained.",
+      "scope": "Japanese",
+      "permittedRoles": [
+        "phonetic-relationship"
+      ],
+      "redistributable": true,
+      "exactTexts": {},
+      "files": {
+        "README.md": "3d25e944744df28a017c2abe3bf292df6b5bff64ebcad890680588411f5c06d9",
+        "ATTRIBUTION.md": "b96d76aad89be51847a44e00e2490c2735a39a885924f4930d1cb56f33896a73",
+        "LICENSE": "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5",
+        "data/datapackage.json": "2d15b1a575cfe860ccc722a60af8ef38f4b28fcb615c1934d41baa0c72012bac",
+        "data/phonetic-series.tsv": "74ba093c2824cca3d9b7e6e329f925c6d8f7026179453a33a96dcc614e3f5056",
+        "data/similar-kanji.tsv": "50dfff2c178e6ca2195e48e3c997007910c256c09f97b6ba24574be0f468e3f9",
+        "data/unlisted-variants.tsv": "4e6ead6676454172fc5743cc553e12a3a3de93cb47df8c5e5eda3eb75b39f87e"
+      }
+    },
+    "kanjium": {
+      "url": "https://github.com/mifunetoshiro/kanjium/tree/9ebca4589565c696e7c39e089e2e928ad65f678c",
+      "revision": "9ebca4589565c696e7c39e089e2e928ad65f678c",
+      "license": "CC-BY-SA-4.0",
+      "attribution": "Kanjium selected Japanese text tables, CC BY-SA 4.0; Uros O. and EDRDG upstream credits/exceptions retained. No origin images/fonts or unrelated third-party fields reused.",
+      "scope": "Japanese",
+      "permittedRoles": [
+        "phonetic-relationship"
+      ],
+      "redistributable": true,
+      "exactTexts": {},
+      "files": {
+        "README.md": "2ca73c9cfbe45f9e49db5ab80d514686a34dbcecde0b95040468c0da8ecde94f",
+        "LICENSE.txt": "638cc6f2d958b1add3883e8d5d73e32ae999ecdc0a4b4d1a83994b3d5b8e69e9",
+        "data/source_files/0_README.txt": "5d418ca98a4b6b178955a6578949e79f337bc8d9c97b9075bd7317c7512a8439",
+        "data/source_files/phonetics.txt": "a98e4ccec7bc379de9e035f0463ab481f05669850f9c39ff79a0f3b0fb8a18df",
+        "data/source_files/kanjidict.txt": "78afcdee20b3291268ef1a85595b2e33c415547beb98b02413097ac759886419",
+        "data/source_files/elements.txt": "bc8efa460a03a3d022771c71dd70a09b6b9e29cb034f8c3047ff3a1e5a6995e9"
+      }
+    }
+  },
+  "licensedKai": {
+    "不": {
+      "locator": "data/characters.json#/5",
+      "index": 5,
+      "character": "不",
+      "textVi": "Một vạch trời (一) chặn trên, mầm rễ đâm xuống đất không vươn lên nổi → 'không' = 不.",
+      "sinoViet": "Bất",
+      "meaningVi": "không (phủ định)",
+      "hskLevel": 1,
+      "strokeHint": "Viết ngang (一) → phẩy → sổ → chấm. Đúng 4 nét. Mẹo: trần ngang chặn, ba nét rũ xuống = không.",
+      "radicals": [
+        "不"
+      ],
+      "monolithic": true
+    },
+    "会": {
+      "locator": "data/characters.json#/25",
+      "index": 25,
+      "character": "会",
+      "textVi": "Người (人) tụ dưới mây (云) một chốc để bàn → 'họp/chốc' = 会.",
+      "sinoViet": "Hội",
+      "meaningVi": "biết; họp; chốc lát",
+      "hskLevel": 1,
+      "strokeHint": "Viết 人 trên (phẩy → mác) như mái, rồi 云 dưới (ngang → ngang → gập → chấm). Mẹo: người trùm trên, mây tụ dưới.",
+      "radicals": [
+        "人",
+        "云"
+      ],
+      "monolithic": false
+    },
+    "住": {
+      "locator": "data/characters.json#/26",
+      "index": 26,
+      "character": "住",
+      "textVi": "Người (亻) làm chủ (主) một mái nhà → định cư, 'ở' đó = 住.",
+      "sinoViet": "Trú",
+      "meaningVi": "ở, cư trú",
+      "hskLevel": 1,
+      "strokeHint": "Viết 亻 bên trái (phẩy → sổ), rồi 主 bên phải (chấm → ngang → ngang → sổ → ngang). Mẹo: người đứng cạnh ngọn đèn chủ.",
+      "radicals": [
+        "亻",
+        "主"
+      ],
+      "monolithic": false
+    },
+    "体": {
+      "locator": "data/characters.json#/27",
+      "index": 27,
+      "character": "体",
+      "textVi": "Cái gốc (本) của một con người (亻) chính là 'thân thể' = 体.",
+      "sinoViet": "Thể",
+      "meaningVi": "thân thể, cơ thể",
+      "hskLevel": 1,
+      "strokeHint": "Viết 亻 bên trái (phẩy → sổ), rồi 本 bên phải (一 → 木 → vạch gốc). Mẹo: người dựa vào cái gốc của mình.",
+      "radicals": [
+        "亻",
+        "本"
+      ],
+      "monolithic": false
+    },
+    "作": {
+      "locator": "data/characters.json#/28",
+      "index": 28,
+      "character": "作",
+      "textVi": "Một người (亻) bỗng ra tay (乍) bắt đầu → 'làm, tạo' = 作.",
+      "sinoViet": "Tác",
+      "meaningVi": "làm, tạo ra",
+      "hskLevel": 1,
+      "strokeHint": "Viết 亻 bên trái (phẩy → sổ), rồi 乍 bên phải (phẩy → sổ → ngang → ngang → ngang). Mẹo: người bắt tay vào việc.",
+      "radicals": [
+        "亻",
+        "乍"
+      ],
+      "monolithic": false
+    },
+    "写": {
+      "locator": "data/characters.json#/39",
+      "index": 39,
+      "character": "写",
+      "textVi": "Ngồi dưới mái (冖) đưa tay cùng bút (与) chép chữ → 'viết' = 写.",
+      "sinoViet": "Tả",
+      "meaningVi": "viết",
+      "hskLevel": 1,
+      "strokeHint": "Viết nắp 冖 trên (chấm → ngang-gập-móc), rồi 与 dưới (ngang → ngang-gập-móc → ngang). Mẹo: mái che trên, tay viết dưới.",
+      "radicals": [
+        "冖",
+        "与"
+      ],
+      "monolithic": false
+    },
+    "医": {
+      "locator": "data/characters.json#/45",
+      "index": 45,
+      "character": "医",
+      "textVi": "Trong hộp đồ nghề (匚) cất mũi tên (矢) gắp ra chữa thương → 'thầy thuốc, y' = 医.",
+      "sinoViet": "Y",
+      "meaningVi": "y học; chữa bệnh",
+      "hskLevel": 1,
+      "strokeHint": "Viết 矢 bên trong trước, rồi đóng khung 匚 (ngang trên → sổ → ngang đáy gập). Mẹo: tên trong hộp, đậy nắp sau.",
+      "radicals": [
+        "匚",
+        "矢"
+      ],
+      "monolithic": false
+    },
+    "去": {
+      "locator": "data/characters.json#/48",
+      "index": 48,
+      "character": "去",
+      "textVi": "Rời mảnh đất (土) riêng (厶) của mình mà bước → 'đi' = 去.",
+      "sinoViet": "Khứ",
+      "meaningVi": "đi, đi đến",
+      "hskLevel": 1,
+      "strokeHint": "Viết 土 trên trước (ngang → sổ → ngang), rồi 厶 dưới (phẩy-gập → chấm). Mẹo: đất trên, rời riêng dưới.",
+      "radicals": [
+        "土",
+        "厶"
+      ],
+      "monolithic": false
+    },
+    "口": {
+      "locator": "data/characters.json#/50",
+      "index": 50,
+      "character": "口",
+      "textVi": "Một ô vuông há ra - vừa là cái 'miệng', vừa là 'cửa, lối ra vào' = 口.",
+      "sinoViet": "Khẩu",
+      "meaningVi": "miệng; cửa, lối ra vào",
+      "hskLevel": 1,
+      "strokeHint": "Sổ bên trái → ngang-gập (trên + phải) → ngang đáy đóng lại. Đúng 3 nét. Mẹo: dựng khung rồi đóng đáy.",
+      "radicals": [
+        "口"
+      ],
+      "monolithic": true
+    },
+    "同": {
+      "locator": "data/characters.json#/54",
+      "index": 54,
+      "character": "同",
+      "textVi": "Trong một khung (冂) chung, mọi miệng (口) cùng nói một lời (一) → 'cùng, giống nhau' = 同.",
+      "sinoViet": "Đồng",
+      "meaningVi": "cùng, giống nhau",
+      "hskLevel": 1,
+      "strokeHint": "Viết khung 冂 (sổ trái → ngang-gập-móc), rồi bên trong ngang (一) → 口. Mẹo: chung một khung, chung một tiếng.",
+      "radicals": [
+        "冂",
+        "一",
+        "口"
+      ],
+      "monolithic": false
+    },
+    "多": {
+      "locator": "data/characters.json#/74",
+      "index": 74,
+      "character": "多",
+      "textVi": "Một chiều (夕) lại thêm một chiều (夕) chồng lên → ngày tháng 'nhiều' = 多.",
+      "sinoViet": "Đa",
+      "meaningVi": "nhiều",
+      "hskLevel": 1,
+      "strokeHint": "Viết 夕 trên (phẩy → ngang-gập-móc → chấm), rồi 夕 dưới y hệt. Mẹo: hai buổi chiều xếp chồng, trên trước dưới sau.",
+      "radicals": [
+        "夕"
+      ],
+      "monolithic": false
+    },
+    "字": {
+      "locator": "data/characters.json#/84",
+      "index": 84,
+      "character": "字",
+      "textVi": "Dưới mái nhà (宀) dạy con (子) tập viết → sinh ra 'chữ' = 字.",
+      "sinoViet": "Tự",
+      "meaningVi": "chữ, văn tự",
+      "hskLevel": 1,
+      "strokeHint": "Viết mái 宀 trước (chấm → chấm → ngang-móc), rồi 子 dưới (gập → sổ-móc → ngang). Mẹo: mái nhà trùm lên đứa con.",
+      "radicals": [
+        "宀",
+        "子"
+      ],
+      "monolithic": false
+    },
+    "家": {
+      "locator": "data/characters.json#/87",
+      "index": 87,
+      "character": "家",
+      "textVi": "Dưới mái nhà (宀) nuôi con lợn (豕) → nhà nông xưa có heo mới gọi là 'nhà' = 家.",
+      "sinoViet": "Gia",
+      "meaningVi": "nhà, gia đình",
+      "hskLevel": 1,
+      "strokeHint": "Viết mái 宀 trước (chấm → chấm → ngang-móc), rồi 豕 dưới (phẩy → nét cong → các phẩy chân). Mẹo: mái nhà trùm lên con lợn.",
+      "radicals": [
+        "宀",
+        "豕"
+      ],
+      "monolithic": false
+    },
+    "少": {
+      "locator": "data/characters.json#/90",
+      "index": 90,
+      "character": "少",
+      "textVi": "Lấy cái nhỏ (小) gạt bớt thêm một nét (丿) → còn lại 'ít' = 少.",
+      "sinoViet": "Thiểu",
+      "meaningVi": "ít",
+      "hskLevel": 1,
+      "strokeHint": "Viết sổ ở giữa → chấm trái → chấm phải (như 小), rồi phẩy dài kéo xuống. Đúng 4 nét. Mẹo: nhỏ rồi gạt bớt cho ít.",
+      "radicals": [
+        "小",
+        "丿"
+      ],
+      "monolithic": false
+    },
+    "工": {
+      "locator": "data/characters.json#/92",
+      "index": 92,
+      "character": "工",
+      "textVi": "Hình cái thước-đòn người thợ cầm → 'công việc' = 工.",
+      "sinoViet": "Công",
+      "meaningVi": "công việc; thợ",
+      "hskLevel": 1,
+      "strokeHint": "Ngang trên → sổ giữa → ngang đáy. Đúng 3 nét. Mẹo: nóc, cán, nền - như cái thước thợ.",
+      "radicals": [
+        "工"
+      ],
+      "monolithic": true
+    },
+    "店": {
+      "locator": "data/characters.json#/95",
+      "index": 95,
+      "character": "店",
+      "textVi": "Dưới mái hiên (广), người chiếm một chỗ (占) bày hàng bán → cái 'tiệm' = 店.",
+      "sinoViet": "Điếm",
+      "meaningVi": "cửa hàng, tiệm",
+      "hskLevel": 1,
+      "strokeHint": "Viết 广 bao ngoài (chấm → ngang → phẩy), rồi 占 bên trong (卜 → 口). Mẹo: dựng mái hiên, rồi giành chỗ mở quán.",
+      "radicals": [
+        "广",
+        "占"
+      ],
+      "monolithic": false
+    },
+    "明": {
+      "locator": "data/characters.json#/105",
+      "index": 105,
+      "character": "明",
+      "textVi": "Mặt trời (日) + mặt trăng (月) cùng chiếu - sáng rực cả ngày lẫn đêm → 'sáng suốt' → 明.",
+      "sinoViet": "Minh",
+      "meaningVi": "sáng, rõ ràng, thông suốt",
+      "hskLevel": 1,
+      "strokeHint": "Viết 日 bên trái trước (4 nét), rồi 月 bên phải (4 nét). Mặt trời trước, mặt trăng sau.",
+      "radicals": [
+        "日",
+        "月"
+      ],
+      "monolithic": false
+    },
+    "有": {
+      "locator": "data/characters.json#/110",
+      "index": 110,
+      "character": "有",
+      "textVi": "Bàn tay (𠂇) cầm chắc miếng thịt (月) → 'có' trong tay = 有.",
+      "sinoViet": "Hữu",
+      "meaningVi": "có, sở hữu",
+      "hskLevel": 1,
+      "strokeHint": "Viết ngang → phẩy (phần tay) trước, rồi 月 (sổ-phẩy → gập-móc → hai ngang). Mẹo: tay đưa ra, ôm lấy miếng thịt.",
+      "radicals": [
+        "𠂇",
+        "月"
+      ],
+      "monolithic": false
+    },
+    "服": {
+      "locator": "data/characters.json#/112",
+      "index": 112,
+      "character": "服",
+      "textVi": "Bàn tay (又) khoác đồ lên thân (月), người (卩) ngoan ngoãn → 'mặc / phục' → 服.",
+      "sinoViet": "Phục",
+      "meaningVi": "mặc; phục tùng; (trong 衣服)",
+      "hskLevel": 1,
+      "strokeHint": "Viết bộ 月 bên trái (4 nét), rồi bên phải: 卩 trên (phẩy-gập → sổ) và 又 dưới (phẩy-gập → mác). Mẹo: thân bên trái, tay khoác đồ bên phải.",
+      "radicals": [
+        "月",
+        "卩"
+      ],
+      "monolithic": false
+    },
+    "茶": {
+      "locator": "data/characters.json#/151",
+      "index": 151,
+      "character": "茶",
+      "textVi": "Lá non (艹) được người (人) hái từ cây (木) → đem pha thành 'trà' = 茶.",
+      "sinoViet": "Trà",
+      "meaningVi": "trà, chè",
+      "hskLevel": 1,
+      "strokeHint": "Viết 艹 trên cùng, rồi 人 (phẩy → mác) che, rồi 木 đáy. Mẹo: lá trên, người giữa, gốc cây dưới.",
+      "radicals": [
+        "艹",
+        "人",
+        "木"
+      ],
+      "monolithic": false
+    },
+    "起": {
+      "locator": "data/characters.json#/166",
+      "index": 166,
+      "character": "起",
+      "textVi": "Tự mình (己) cất bước chạy (走) lên → 'đứng dậy, khởi' = 起.",
+      "sinoViet": "Khởi",
+      "meaningVi": "đứng dậy, nổi lên, khởi đầu",
+      "hskLevel": 1,
+      "strokeHint": "Viết 走 bao bên trái-dưới trước (土 → phẩy → ngang-mác), rồi 己 bên phải (gập → ngang → sổ-cong-móc). Mẹo: chạy mang theo chính mình → bật dậy.",
+      "radicals": [
+        "走",
+        "己"
+      ],
+      "monolithic": false
+    },
+    "院": {
+      "locator": "data/characters.json#/176",
+      "index": 176,
+      "character": "院",
+      "textVi": "Bên bức tường đất (阝) một toà nhà hoàn chỉnh (完) có sân bao → 'viện, sân' = 院.",
+      "sinoViet": "Viện",
+      "meaningVi": "viện, sân; toà nhà công",
+      "hskLevel": 1,
+      "strokeHint": "Viết 阝 bên trái (gập-cong-móc → sổ), rồi 完 bên phải (宀 trên, 元 dưới). Mẹo: tường đất bên trái, nhà trọn bên phải.",
+      "radicals": [
+        "阝",
+        "完"
+      ],
+      "monolithic": false
+    },
+    "事": {
+      "locator": "data/characters.json#/186",
+      "index": 186,
+      "character": "事",
+      "textVi": "Một tay cầm bút (亅) xuyên qua sổ sách (口 và các vạch) ghi lại → 'việc' = 事.",
+      "sinoViet": "Sự",
+      "meaningVi": "việc, sự việc",
+      "hskLevel": 2,
+      "strokeHint": "Ngang trên → 口 → các vạch ngang → cuối cùng sổ-móc 亅 xuyên dọc từ trên xuống. 8 nét. Mẹo: ghi sổ rồi đóng cọc xuyên giữa.",
+      "radicals": [
+        "一",
+        "亅"
+      ],
+      "monolithic": false
+    },
+    "以": {
+      "locator": "data/characters.json#/189",
+      "index": 189,
+      "character": "以",
+      "textVi": "Một người (人) cầm lấy đồ vật (㠯) để 'dùng' mà làm việc → 以.",
+      "sinoViet": "Dĩ",
+      "meaningVi": "lấy, dùng; theo",
+      "hskLevel": 2,
+      "strokeHint": "Viết bên trái trước (sổ-phẩy → chấm), rồi 人 bên phải (phẩy → mác). Mẹo: người cầm đồ trong tay để dùng.",
+      "radicals": [
+        "丶",
+        "人"
+      ],
+      "monolithic": false
+    },
+    "公": {
+      "locator": "data/characters.json#/194",
+      "index": 194,
+      "character": "公",
+      "textVi": "Chia (八) bỏ cái riêng tư (厶) đi → còn lại của 'chung' = 公.",
+      "sinoViet": "Công",
+      "meaningVi": "chung, công cộng",
+      "hskLevel": 2,
+      "strokeHint": "Viết 八 trên (phẩy → mác), rồi 厶 dưới (gập-cong → chấm). Đúng 4 nét. Mẹo: chia ra, bỏ phần riêng.",
+      "radicals": [
+        "八",
+        "厶"
+      ],
+      "monolithic": false
+    },
+    "妹": {
+      "locator": "data/characters.json#/219",
+      "index": 219,
+      "character": "妹",
+      "textVi": "Người con gái (女) tuổi còn 'chưa' lớn (未) → 'em gái' nhỏ trong nhà = 妹.",
+      "sinoViet": "Muội",
+      "meaningVi": "em gái",
+      "hskLevel": 2,
+      "strokeHint": "Viết 女 bên trái (phẩy-gập → phẩy → ngang), rồi 未 bên phải (ngang ngắn → ngang dài → sổ → phẩy → mác). Mẹo: con gái bên trái, chữ 'chưa' bên phải.",
+      "radicals": [
+        "女",
+        "未"
+      ],
+      "monolithic": false
+    },
+    "始": {
+      "locator": "data/characters.json#/221",
+      "index": 221,
+      "character": "始",
+      "textVi": "Người mẹ (女) là cái nền (台) đầu tiên của mỗi người → 'khởi đầu' = 始.",
+      "sinoViet": "Thuỷ",
+      "meaningVi": "bắt đầu, khởi đầu",
+      "hskLevel": 2,
+      "strokeHint": "Viết 女 bên trái trước, rồi 台 bên phải (厶 trên → 口 dưới). Mẹo: người mẹ là nơi mọi thứ bắt đầu.",
+      "radicals": [
+        "女",
+        "台"
+      ],
+      "monolithic": false
+    },
+    "室": {
+      "locator": "data/characters.json#/227",
+      "index": 227,
+      "character": "室",
+      "textVi": "Dưới mái nhà (宀) là nơi đi tới (至) nghỉ ngơi → căn 'phòng' = 室.",
+      "sinoViet": "Thất",
+      "meaningVi": "phòng, gian phòng",
+      "hskLevel": 2,
+      "strokeHint": "Viết mái 宀 trước, rồi 至 dưới (ngang → phẩy → chấm → sổ → 2 ngang). Mẹo: mái nhà trùm lên chỗ ta về tới.",
+      "radicals": [
+        "宀",
+        "至"
+      ],
+      "monolithic": false
+    },
+    "度": {
+      "locator": "data/characters.json#/236",
+      "index": 236,
+      "character": "度",
+      "textVi": "Dưới mái (广) lấy tay (又) ướm đo → ra 'mức độ' = 度.",
+      "sinoViet": "Độ",
+      "meaningVi": "mức độ, chừng; lần",
+      "hskLevel": 2,
+      "strokeHint": "Viết 广 trùm trên-trái, rồi 廿 và 又 bên trong. Mẹo: dưới mái, tay đo từng chừng.",
+      "radicals": [
+        "广",
+        "廿",
+        "又"
+      ],
+      "monolithic": false
+    },
+    "弟": {
+      "locator": "data/characters.json#/237",
+      "index": 237,
+      "character": "弟",
+      "textVi": "Sợi dây quấn quanh cây cung (弓) theo thứ tự trên xuống dưới (丷) → người quấn theo sau là 'em' = 弟.",
+      "sinoViet": "Đệ",
+      "meaningVi": "em trai, em",
+      "hskLevel": 2,
+      "strokeHint": "Viết hai chấm rẽ trên (chấm trái → chấm phải), rồi thân giữa, phần 弓 và nét sổ-móc xuyên cuối. Mẹo: dây cuốn cung từ trên xuống.",
+      "radicals": [
+        "丷",
+        "弓"
+      ],
+      "monolithic": false
+    },
+    "思": {
+      "locator": "data/characters.json#/242",
+      "index": 242,
+      "character": "思",
+      "textVi": "Bộ não (田) đặt trên trái tim (心) cùng hoạt động → con người 'suy nghĩ' = 思.",
+      "sinoViet": "Tư",
+      "meaningVi": "nghĩ, suy nghĩ",
+      "hskLevel": 2,
+      "strokeHint": "Viết 田 trên (khung rồi thập bên trong), rồi 心 dưới. Mẹo: cái đầu trên, con tim dưới, cùng nghĩ.",
+      "radicals": [
+        "田",
+        "心"
+      ],
+      "monolithic": false
+    },
+    "意": {
+      "locator": "data/characters.json#/245",
+      "index": 245,
+      "character": "意",
+      "textVi": "Âm thanh (立+日 = 音) vang lên từ trái tim (心) → điều con tim muốn nói = 'ý' = 意.",
+      "sinoViet": "Ý",
+      "meaningVi": "ý nghĩ, ý muốn",
+      "hskLevel": 2,
+      "strokeHint": "Viết 立 trên → 日 giữa → 心 dưới. Mẹo: tiếng lòng (音) đặt trên trái tim (心).",
+      "radicals": [
+        "音",
+        "心"
+      ],
+      "monolithic": false
+    },
+    "手": {
+      "locator": "data/characters.json#/250",
+      "index": 250,
+      "character": "手",
+      "textVi": "Ba ngón (ba ngang) trên cổ tay móc (亅) → 'bàn tay' = 手.",
+      "sinoViet": "Thủ",
+      "meaningVi": "tay, bàn tay",
+      "hskLevel": 2,
+      "strokeHint": "Viết phẩy ngắn trên, rồi ba ngang, cuối là sổ-móc xuyên xuống. Đúng 4 nét. Mẹo: các ngón rồi cổ tay móc.",
+      "radicals": [
+        "手"
+      ],
+      "monolithic": true
+    },
+    "教": {
+      "locator": "data/characters.json#/255",
+      "index": 255,
+      "character": "教",
+      "textVi": "Cầm que (攵) đôn đốc con noi theo đạo hiếu (孝) → uốn nắn, 'dạy' = 教.",
+      "sinoViet": "Giáo",
+      "meaningVi": "dạy, giảng dạy",
+      "hskLevel": 2,
+      "strokeHint": "Viết 孝 bên trái (耂 → 子), rồi 攵 bên phải (phẩy → ngang → phẩy → mác). Mẹo: con học bên trái, thầy cầm que bên phải.",
+      "radicals": [
+        "孝",
+        "攵"
+      ],
+      "monolithic": false
+    },
+    "新": {
+      "locator": "data/characters.json#/257",
+      "index": 257,
+      "character": "新",
+      "textVi": "Lấy rìu (斤) đốn cây đứng (立 + 木) lấy gỗ tươi → đồ vừa làm còn 'mới' = 新.",
+      "sinoViet": "Tân",
+      "meaningVi": "mới, mới mẻ",
+      "hskLevel": 2,
+      "strokeHint": "Viết phần trái 立 trên 木 (gồm 亲) trước, rồi 斤 bên phải. Mẹo: cây mới đốn bên trái, rìu bên phải.",
+      "radicals": [
+        "亲",
+        "斤"
+      ],
+      "monolithic": false
+    },
+    "旅": {
+      "locator": "data/characters.json#/259",
+      "index": 259,
+      "character": "旅",
+      "textVi": "Một đoàn người đi theo lá cờ (方) phất ra mọi hướng → lên đường 'lữ hành' = 旅.",
+      "sinoViet": "Lữ",
+      "meaningVi": "đi xa, lữ hành; đoàn quân",
+      "hskLevel": 2,
+      "strokeHint": "Viết 方 bên trái (chấm → ngang → phẩy → gập-móc), rồi phần phải phía trên (phẩy → ngang), rồi đoàn người dưới (phẩy → sổ → phẩy → mác). Mẹo: dựng cờ trước, đoàn người theo sau.",
+      "radicals": [
+        "方",
+        "𭤓"
+      ],
+      "monolithic": false
+    },
+    "早": {
+      "locator": "data/characters.json#/261",
+      "index": 261,
+      "character": "早",
+      "textVi": "Mặt trời (日) vừa lên ngang ngọn cây/cọc (十) → trời còn 'sớm' = 早.",
+      "sinoViet": "Tảo",
+      "meaningVi": "sớm, buổi sáng",
+      "hskLevel": 2,
+      "strokeHint": "Viết 日 trên trước (sổ → gập → 2 ngang → ngang đáy), rồi 十 dưới (ngang → sổ dài). Mẹo: mặt trời trên, cọc cắm dưới.",
+      "radicals": [
+        "日",
+        "十"
+      ],
+      "monolithic": false
+    },
+    "歌": {
+      "locator": "data/characters.json#/268",
+      "index": 268,
+      "character": "歌",
+      "textVi": "Anh trai (哥) há miệng (欠) cất tiếng ngân nga → 'bài ca' = 歌.",
+      "sinoViet": "Ca",
+      "meaningVi": "bài hát, ca khúc",
+      "hskLevel": 2,
+      "strokeHint": "Viết 哥 bên trái (hai 可 chồng nhau), rồi 欠 bên phải (phẩy → ngang-móc → phẩy → mác). Mẹo: anh há miệng ngân nga.",
+      "radicals": [
+        "哥",
+        "欠"
+      ],
+      "monolithic": false
+    },
+    "正": {
+      "locator": "data/characters.json#/269",
+      "index": 269,
+      "character": "正",
+      "textVi": "Dừng (止) lại cho ngay ngắn theo một (一) vạch chuẩn → 'ngay thẳng' = 正.",
+      "sinoViet": "Chính",
+      "meaningVi": "ngay thẳng, chính, đúng",
+      "hskLevel": 2,
+      "strokeHint": "Viết ngang trên → sổ → ngang ngắn → sổ → ngang đáy dài. 5 nét. Mẹo: một vạch mốc, chân đứng vững dưới.",
+      "radicals": [
+        "一",
+        "止"
+      ],
+      "monolithic": false
+    },
+    "牛": {
+      "locator": "data/characters.json#/279",
+      "index": 279,
+      "character": "牛",
+      "textVi": "Phẩy trên là cặp sừng, một sổ dọc là sống lưng, hai ngang là mình → con 'bò' = 牛.",
+      "sinoViet": "Ngưu",
+      "meaningVi": "con bò, con trâu",
+      "hskLevel": 2,
+      "strokeHint": "Viết phẩy (sừng) → ngang → ngang → sổ dọc xuyên xuống. Mẹo: sừng trước, thân ngang, lưng dọc.",
+      "radicals": [
+        "牛"
+      ],
+      "monolithic": true
+    },
+    "病": {
+      "locator": "data/characters.json#/285",
+      "index": 285,
+      "character": "病",
+      "textVi": "Người sốt nóng như lửa (丙) phải nằm liệt trong gian bệnh (疒) → 'bệnh' = 病.",
+      "sinoViet": "Bệnh",
+      "meaningVi": "bệnh, ốm đau",
+      "hskLevel": 2,
+      "strokeHint": "Viết bộ 疒 trước (chấm → ngang → phẩy → 2 chấm), rồi 丙 bên trong (ngang → sổ → khung có 人). Mẹo: giường bệnh trùm lấy người sốt.",
+      "radicals": [
+        "疒",
+        "丙"
+      ],
+      "monolithic": false
+    },
+    "真": {
+      "locator": "data/characters.json#/289",
+      "index": 289,
+      "character": "真",
+      "textVi": "Mười (十) con mắt (目) cùng soi từ hai phía (八) → nhìn ra điều 'thật' = 真.",
+      "sinoViet": "Chân",
+      "meaningVi": "thật, chân thật",
+      "hskLevel": 2,
+      "strokeHint": "Viết 十 trên → 目 giữa (sổ → gập → ba ngang → ngang) → hai chấm 八 đáy. 10 nét. Mẹo: mười mắt soi, hai chân đỡ.",
+      "radicals": [
+        "十",
+        "具"
+      ],
+      "monolithic": false
+    },
+    "着": {
+      "locator": "data/characters.json#/291",
+      "index": 291,
+      "character": "着",
+      "textVi": "Con dê (⺶) đứng ngay trước mắt (目) - chạm tới, 'dính' vào tầm nhìn = 着.",
+      "sinoViet": "Trước",
+      "meaningVi": "dính, chạm tới; (trợ từ tiếp diễn)",
+      "hskLevel": 2,
+      "strokeHint": "Viết phần dê ⺶ trên (các ngang → phẩy → sổ), rồi 目 dưới. Mẹo: dê trên, mắt dưới nhìn theo.",
+      "radicals": [
+        "羊",
+        "目"
+      ],
+      "monolithic": false
+    },
+    "知": {
+      "locator": "data/characters.json#/293",
+      "index": 293,
+      "character": "知",
+      "textVi": "Lời nói ra từ miệng (口) trúng đích như mũi tên (矢) → đã hiểu, đã 'biết' = 知.",
+      "sinoViet": "Tri",
+      "meaningVi": "biết, hiểu",
+      "hskLevel": 2,
+      "strokeHint": "Viết 矢 bên trái (phẩy → ngang → ngang → phẩy → mác), rồi 口 bên phải (sổ → gập → ngang). Mẹo: mũi tên trái, miệng phải.",
+      "radicals": [
+        "矢",
+        "口"
+      ],
+      "monolithic": false
+    },
+    "考": {
+      "locator": "data/characters.json#/309",
+      "index": 309,
+      "character": "考",
+      "textVi": "Bậc lão làng (耂) ra câu hỏi hóc (丂) để 'khảo' người trẻ → 考.",
+      "sinoViet": "Khảo",
+      "meaningVi": "thi, khảo sát; kiểm tra",
+      "hskLevel": 2,
+      "strokeHint": "Viết phần 耂 trên (ngang → sổ → ngang → phẩy), rồi 丂 dưới (ngang → cong-móc). Mẹo: cụ già ra đề, nét móc như câu hỏi xoáy.",
+      "radicals": [
+        "耂",
+        "丂"
+      ],
+      "monolithic": false
+    },
+    "肉": {
+      "locator": "data/characters.json#/310",
+      "index": 310,
+      "character": "肉",
+      "textVi": "Trong khung (冂) treo hai thớ thịt (giống 人 chồng nhau) → miếng 'thịt' = 肉.",
+      "sinoViet": "Nhục",
+      "meaningVi": "thịt",
+      "hskLevel": 2,
+      "strokeHint": "Viết sổ trái → ngang-gập-móc tạo khung, rồi hai phần giống 人 bên trong, đóng đáy. Mẹo: khung treo, hai thớ thịt bên trong.",
+      "radicals": [
+        "冂",
+        "人"
+      ],
+      "monolithic": false
+    },
+    "自": {
+      "locator": "data/characters.json#/311",
+      "index": 311,
+      "character": "自",
+      "textVi": "Cái mũi (自) chỉ vào mình → 'tự, bản thân' = 自.",
+      "sinoViet": "Tự",
+      "meaningVi": "tự, mình; từ",
+      "hskLevel": 2,
+      "strokeHint": "Phẩy trên, rồi khung 目 với ba vạch ngang trong.",
+      "radicals": [
+        "自"
+      ],
+      "monolithic": true
+    },
+    "色": {
+      "locator": "data/characters.json#/313",
+      "index": 313,
+      "character": "色",
+      "textVi": "Người cúi (⺈) sát ngắm vật bám (巴) trước mặt → nhận ra 'màu sắc' của nó = 色.",
+      "sinoViet": "Sắc",
+      "meaningVi": "màu, sắc; sắc thái",
+      "hskLevel": 2,
+      "strokeHint": "Viết phần ⺈ trên (phẩy → gập), rồi 巴 dưới (sổ → gập → ngang → sổ-gập-móc). Mẹo: đầu cúi trên, thân cong đuôi dưới.",
+      "radicals": [
+        "⺈",
+        "巴"
+      ],
+      "monolithic": false
+    },
+    "走": {
+      "locator": "data/characters.json#/325",
+      "index": 325,
+      "character": "走",
+      "textVi": "Thân người trên đất (土) hạ thấp, hai chân (龰) sải dài về trước → đang 'đi' = 走.",
+      "sinoViet": "Tẩu",
+      "meaningVi": "đi, đi bộ, bước đi",
+      "hskLevel": 2,
+      "strokeHint": "Viết phần 土 trên (ngang → sổ → ngang), rồi phần chân dưới (sổ → ngang → phẩy → mác). Mẹo: thân trên, chân sải bước dưới.",
+      "radicals": [
+        "土",
+        "龰"
+      ],
+      "monolithic": false
+    },
+    "足": {
+      "locator": "data/characters.json#/326",
+      "index": 326,
+      "character": "足",
+      "textVi": "Trên là khớp gối (口), dưới là bàn chân (龰) đặt vững → cả cái 'chân', cũng là 'đủ' = 足.",
+      "sinoViet": "Túc",
+      "meaningVi": "chân; đủ, đầy đủ",
+      "hskLevel": 2,
+      "strokeHint": "Viết 口 trên trước (sổ → gập → ngang), rồi phần chân dưới (sổ → ngang → phẩy → mác). Mẹo: gối trên, bàn chân choãi ra dưới.",
+      "radicals": [
+        "口",
+        "龰"
+      ],
+      "monolithic": false
+    },
+    "近": {
+      "locator": "data/characters.json#/335",
+      "index": 335,
+      "character": "近",
+      "textVi": "Đi (辶) chỉ một quãng ném cái rìu (斤) tới là đến → khoảng cách 'gần' = 近.",
+      "sinoViet": "Cận",
+      "meaningVi": "gần",
+      "hskLevel": 2,
+      "strokeHint": "Viết 斤 bên trong trước (phẩy → ngang → sổ → sổ), rồi 辶 bao dưới-trái (chấm → cong → mác). Mẹo: rìu trước, đường đi bao sau.",
+      "radicals": [
+        "辶",
+        "斤"
+      ],
+      "monolithic": false
+    },
+    "送": {
+      "locator": "data/characters.json#/339",
+      "index": 339,
+      "character": "送",
+      "textVi": "Gói ghém món quà (关) rồi lên đường (辶) mang đi cho người → 'tặng, giao, tiễn' = 送.",
+      "sinoViet": "Tống",
+      "meaningVi": "giao, tặng, tiễn",
+      "hskLevel": 2,
+      "strokeHint": "Viết 关 bên trong trước (丷 → ngang → ngang → phẩy → mác), rồi bộ 辶 bao bên ngoài cuối cùng. Mẹo: gói quà trước, lên đường giao sau.",
+      "radicals": [
+        "辶",
+        "关"
+      ],
+      "monolithic": false
+    },
+    "道": {
+      "locator": "data/characters.json#/340",
+      "index": 340,
+      "character": "道",
+      "textVi": "Cái đầu (首) dẫn lối trên đường đi (辶) → 'con đường, đạo lý' = 道.",
+      "sinoViet": "Đạo",
+      "meaningVi": "con đường; đạo lý",
+      "hskLevel": 2,
+      "strokeHint": "Viết 首 trước (2 chấm → ngang → 自), RỒI mới viết 辶 bao bên dưới-trái cuối cùng. Mẹo: vẽ cái đầu trước, trải con đường sau.",
+      "radicals": [
+        "辶",
+        "首"
+      ],
+      "monolithic": false
+    },
+    "世": {
+      "locator": "data/characters.json#/358",
+      "index": 358,
+      "character": "世",
+      "textVi": "Ba mươi (卅) năm tính một (一) thế hệ → một 'đời' = 世.",
+      "sinoViet": "Thế",
+      "meaningVi": "đời, thời, thế gian",
+      "hskLevel": 3,
+      "strokeHint": "Viết ngang dài → ba nét sổ (trái, giữa, phải) → nét gập đáy bên phải. Đúng 5 nét. Mẹo: ngang nền trước, dựng ba cọc, khoá đáy.",
+      "radicals": [
+        "卅",
+        "一"
+      ],
+      "monolithic": false
+    },
+    "主": {
+      "locator": "data/characters.json#/360",
+      "index": 360,
+      "character": "主",
+      "textVi": "Ngọn lửa (丶) thắp trên giá nến (王) soi cả nhà → người 'chủ' đứng đầu = 主.",
+      "sinoViet": "Chủ",
+      "meaningVi": "chủ, người đứng đầu",
+      "hskLevel": 3,
+      "strokeHint": "Chấm trên đỉnh trước, rồi 王 (ngang → ngang → sổ → ngang). Đúng 5 nét. Mẹo: thắp đèn trên đầu vị vua.",
+      "radicals": [
+        "丶",
+        "王"
+      ],
+      "monolithic": false
+    },
+    "借": {
+      "locator": "data/characters.json#/368",
+      "index": 368,
+      "character": "借",
+      "textVi": "Người (亻) hẹn ngày trước (昔) sẽ hoàn lại món đồ → 'mượn' = 借.",
+      "sinoViet": "Tá",
+      "meaningVi": "mượn, cho mượn, nhờ",
+      "hskLevel": 3,
+      "strokeHint": "Viết 亻 bên trái (phẩy → sổ), rồi 昔 bên phải (廿 trên → 日 dưới). Mẹo: người trái, ngày xưa phải.",
+      "radicals": [
+        "亻",
+        "昔"
+      ],
+      "monolithic": false
+    },
+    "元": {
+      "locator": "data/characters.json#/372",
+      "index": 372,
+      "character": "元",
+      "textVi": "Hai vạch (二) gối lên đôi chân người (儿) → chỉ cái 'đứng đầu, gốc', mượn làm đơn vị 'đồng' = 元.",
+      "sinoViet": "Nguyên",
+      "meaningVi": "đồng tiền; khởi đầu, gốc",
+      "hskLevel": 3,
+      "strokeHint": "Viết 二 (ngang ngắn → ngang dài) trên, rồi 儿 (phẩy → sổ-cong-móc) dưới. Đúng 4 nét. Mẹo: hai vạch đè lên hai chân.",
+      "radicals": [
+        "二",
+        "儿"
+      ],
+      "monolithic": false
+    },
+    "冬": {
+      "locator": "data/characters.json#/376",
+      "index": 376,
+      "character": "冬",
+      "textVi": "Bước chân chậm chạp (夂) trên hai vệt băng tuyết (冫) → 'mùa đông' giá rét = 冬.",
+      "sinoViet": "Đông",
+      "meaningVi": "mùa đông",
+      "hskLevel": 3,
+      "strokeHint": "Viết 夂 trên (phẩy → mác → ngang-gập), rồi hai chấm 冫 dưới. Mẹo: chân lê trên, băng đọng dưới.",
+      "radicals": [
+        "夂",
+        "冫"
+      ],
+      "monolithic": false
+    },
+    "力": {
+      "locator": "data/characters.json#/385",
+      "index": 385,
+      "character": "力",
+      "textVi": "Hình cánh tay đang flexing - biểu tượng của 'sức lực' → 力.",
+      "sinoViet": "Lực",
+      "meaningVi": "sức mạnh, lực",
+      "hskLevel": 3,
+      "strokeHint": "Nét 1: phẩy cong xuống. Nét 2: sổ móc. Chỉ 2 nét, viết từ trên xuống dưới.",
+      "radicals": [
+        "力"
+      ],
+      "monolithic": true
+    },
+    "地": {
+      "locator": "data/characters.json#/415",
+      "index": 415,
+      "character": "地",
+      "textVi": "Mặt đất (土) cũng (也) chính là nơi ta đứng → 'đất, chỗ' = 地.",
+      "sinoViet": "Địa",
+      "meaningVi": "đất, mặt đất; nơi",
+      "hskLevel": 3,
+      "strokeHint": "Viết 土 bên trái (ngang → sổ → ngang), rồi 也 bên phải (gập → sổ → sổ-cong-móc). Mẹo: nền đất bên trái, chữ 也 bên phải.",
+      "radicals": [
+        "土",
+        "也"
+      ],
+      "monolithic": false
+    },
+    "夏": {
+      "locator": "data/characters.json#/421",
+      "index": 421,
+      "character": "夏",
+      "textVi": "Trời nóng, cái đầu (自) đổ mồ hôi, chân (夂) lê từng bước uể oải → 'mùa hè' = 夏.",
+      "sinoViet": "Hạ",
+      "meaningVi": "mùa hè",
+      "hskLevel": 3,
+      "strokeHint": "Viết ngang đầu → 自 (khuôn đầu) ở giữa → 夂 (chân lê) dưới cùng. Mẹo: đầu trên, chân lê dưới vì nóng.",
+      "radicals": [
+        "自",
+        "夂"
+      ],
+      "monolithic": false
+    },
+    "安": {
+      "locator": "data/characters.json#/428",
+      "index": 428,
+      "character": "安",
+      "textVi": "Người nữ (女) ngồi yên dưới mái nhà (宀) → 'an yên' = 安.",
+      "sinoViet": "An",
+      "meaningVi": "yên, an ổn",
+      "hskLevel": 3,
+      "strokeHint": "Viết mái 宀 trước (chấm → chấm → ngang-móc), rồi 女 dưới (gập-phẩy → phẩy → ngang). Mẹo: mái che trên, người ngồi yên dưới.",
+      "radicals": [
+        "宀",
+        "女"
+      ],
+      "monolithic": false
+    },
+    "心": {
+      "locator": "data/characters.json#/447",
+      "index": 447,
+      "character": "心",
+      "textVi": "Một móc cong ôm lấy ba chấm như giọt máu nóng → quả 'tim' = 心.",
+      "sinoViet": "Tâm",
+      "meaningVi": "tim, lòng, tâm",
+      "hskLevel": 3,
+      "strokeHint": "Viết nét móc cong (nằm) trước, rồi ba chấm: trái → giữa → phải. Mẹo: vẽ chiếc nôi tim rồi rắc ba nhịp đập.",
+      "radicals": [
+        "心"
+      ],
+      "monolithic": true
+    },
+    "急": {
+      "locator": "data/characters.json#/451",
+      "index": 451,
+      "character": "急",
+      "textVi": "Bàn tay (⺻) cố chộp lấy mà trái tim (心) đập thình thịch → lòng 'gấp gáp' = 急.",
+      "sinoViet": "Cấp",
+      "meaningVi": "gấp, vội; nóng lòng",
+      "hskLevel": 3,
+      "strokeHint": "Viết phần tay trên (phẩy → 2 gập), rồi 心 (trái tim) ở đáy: móc → 3 chấm. Mẹo: tay vội trên, tim đập dưới.",
+      "radicals": [
+        "刍",
+        "心"
+      ],
+      "monolithic": false
+    },
+    "文": {
+      "locator": "data/characters.json#/473",
+      "index": 473,
+      "character": "文",
+      "textVi": "Trên đỉnh (亠) có nét đan chéo (乂) như hoa văn → 'văn, chữ' = 文.",
+      "sinoViet": "Văn",
+      "meaningVi": "văn, chữ viết, văn vẻ",
+      "hskLevel": 3,
+      "strokeHint": "Viết chấm → ngang → phẩy → mác. Đúng 4 nét. Mẹo: chấm đầu, ngang vai, rồi đan chéo hai nét.",
+      "radicals": [
+        "亠",
+        "乂"
+      ],
+      "monolithic": false
+    },
+    "料": {
+      "locator": "data/characters.json#/474",
+      "index": 474,
+      "character": "料",
+      "textVi": "Lấy đấu (斗) đong gạo (米) → cân đo 'nguyên liệu' = 料.",
+      "sinoViet": "Liệu",
+      "meaningVi": "vật liệu, nguyên liệu; liệu trước",
+      "hskLevel": 3,
+      "strokeHint": "Viết 米 bên trái, rồi 斗 (đấu đong) bên phải. Mẹo: gạo trái, đấu đong phải.",
+      "radicals": [
+        "米",
+        "斗"
+      ],
+      "monolithic": false
+    },
+    "方": {
+      "locator": "data/characters.json#/475",
+      "index": 475,
+      "character": "方",
+      "textVi": "Cái nắp (亠) đặt ngay ngắn trên góc gập (𠃌), thêm nét phẩy → 'phương vuông' = 方.",
+      "sinoViet": "Phương",
+      "meaningVi": "phương, vuông; cách thức",
+      "hskLevel": 3,
+      "strokeHint": "Viết chấm → ngang → phẩy → gập-móc. Mẹo: nắp trên, góc vuông dưới.",
+      "radicals": [
+        "方"
+      ],
+      "monolithic": true
+    },
+    "春": {
+      "locator": "data/characters.json#/478",
+      "index": 478,
+      "character": "春",
+      "textVi": "Ba tia nắng (三) ấm, người (人) ra đồng dưới mặt trời (日) → 'mùa xuân' = 春.",
+      "sinoViet": "Xuân",
+      "meaningVi": "mùa xuân",
+      "hskLevel": 3,
+      "strokeHint": "Viết phần trên (ba ngang → phẩy → mác giao nhau), rồi 日 dưới. Mẹo: nắng và người trên, mặt trời dưới.",
+      "radicals": [
+        "三",
+        "人",
+        "日"
+      ],
+      "monolithic": false
+    },
+    "注": {
+      "locator": "data/characters.json#/496",
+      "index": 496,
+      "character": "注",
+      "textVi": "Dồn dòng nước (氵) vào đúng điểm chính (主) → 'rót, chú' vào → 注.",
+      "sinoViet": "Chú",
+      "meaningVi": "rót, dồn, chú vào",
+      "hskLevel": 3,
+      "strokeHint": "Viết 氵 bên trái (3 giọt), rồi 主 bên phải (chấm → ngang → ngang → sổ → ngang). Mẹo: nước rót vào tâm điểm.",
+      "radicals": [
+        "氵",
+        "主"
+      ],
+      "monolithic": false
+    },
+    "物": {
+      "locator": "data/characters.json#/511",
+      "index": 511,
+      "character": "物",
+      "textVi": "Con bò (牜) cũng là một 'sinh vật' - chớ (勿) coi thường mọi loài 'vật' = 物.",
+      "sinoViet": "Vật",
+      "meaningVi": "vật, đồ vật, sinh vật",
+      "hskLevel": 3,
+      "strokeHint": "Viết 牜 bên trái (phẩy → ngang → ngang → sổ), rồi 勿 bên phải (gập-móc → 3 phẩy xiên). Mẹo: con bò trái, lá cờ phất phải.",
+      "radicals": [
+        "牜",
+        "勿"
+      ],
+      "monolithic": false
+    },
+    "特": {
+      "locator": "data/characters.json#/512",
+      "index": 512,
+      "character": "特",
+      "textVi": "Con trâu (牜) nuôi riêng trong chùa (寺) để tế lễ → con vật 'đặc biệt' = 特.",
+      "sinoViet": "Đặc",
+      "meaningVi": "đặc biệt, riêng",
+      "hskLevel": 3,
+      "strokeHint": "Viết 牜 bên trái, rồi 寺 bên phải (土 → 寸). Mẹo: trâu cạnh chùa.",
+      "radicals": [
+        "牜",
+        "寺"
+      ],
+      "monolithic": false
+    },
+    "理": {
+      "locator": "data/characters.json#/514",
+      "index": 514,
+      "character": "理",
+      "textVi": "Mài ngọc (王) theo từng thớ bên trong (里) → 'sắp đặt cho có lý' = 理.",
+      "sinoViet": "Lý",
+      "meaningVi": "sắp xếp; lẽ phải, đạo lý",
+      "hskLevel": 3,
+      "strokeHint": "Viết 王 bên trái (3 ngang 1 sổ), rồi 里 bên phải (田 trên → 土 dưới). Mẹo: ngọc bên cạnh thớ vân làng.",
+      "radicals": [
+        "王",
+        "里"
+      ],
+      "monolithic": false
+    },
+    "用": {
+      "locator": "data/characters.json#/517",
+      "index": 517,
+      "character": "用",
+      "textVi": "Cái khung (冂) có thanh ngang dọc chia ngăn - như đồ vật mang ra 'dùng' = 用.",
+      "sinoViet": "Dụng",
+      "meaningVi": "dùng; cần",
+      "hskLevel": 3,
+      "strokeHint": "Viết phẩy → gập-móc (khung) → ngang trong → ngang trong → sổ dọc xuyên giữa. Đúng 5 nét. Mẹo: dựng khung rồi cắm thanh giữa.",
+      "radicals": [
+        "用"
+      ],
+      "monolithic": true
+    },
+    "画": {
+      "locator": "data/characters.json#/518",
+      "index": 518,
+      "character": "画",
+      "textVi": "Một nét (一) trên, thửa ruộng (田) khoanh trong khung (凵) → vạch ranh giới rồi tô = 'vẽ' = 画.",
+      "sinoViet": "Hoạ",
+      "meaningVi": "vẽ; tranh, bức hoạ",
+      "hskLevel": 3,
+      "strokeHint": "Viết ngang trên cùng → rồi 田 (sổ → gập → các vạch trong) → cuối đóng khung 凵 bằng sổ trái, ngang đáy. Mẹo: gạch trần, vẽ ruộng, đóng khung.",
+      "radicals": [
+        "田",
+        "凵"
+      ],
+      "monolithic": false
+    },
+    "界": {
+      "locator": "data/characters.json#/519",
+      "index": 519,
+      "character": "界",
+      "textVi": "Thửa ruộng (田) có cọc chia ranh (介) → 'ranh giới' = 界.",
+      "sinoViet": "Giới",
+      "meaningVi": "ranh giới, phạm vi",
+      "hskLevel": 3,
+      "strokeHint": "Viết 田 trên, rồi 介 dưới (phẩy → mác → phẩy → sổ). Mẹo: ruộng trên, vạch chia ranh dưới.",
+      "radicals": [
+        "田",
+        "介"
+      ],
+      "monolithic": false
+    },
+    "目": {
+      "locator": "data/characters.json#/525",
+      "index": 525,
+      "character": "目",
+      "textVi": "Con mắt dựng đứng, hai vạch ngang là tròng mắt → 'mắt, mục' = 目.",
+      "sinoViet": "Mục",
+      "meaningVi": "mắt; mục",
+      "hskLevel": 3,
+      "strokeHint": "Sổ → gập → hai ngang trong → ngang đáy. Mẹo: con mắt đứng có hai mí.",
+      "radicals": [
+        "目"
+      ],
+      "monolithic": true
+    },
+    "秋": {
+      "locator": "data/characters.json#/531",
+      "index": 531,
+      "character": "秋",
+      "textVi": "Cây lúa (禾) chín vàng dưới nắng nóng như lửa (火) → mùa gặt, 'mùa thu' = 秋.",
+      "sinoViet": "Thu",
+      "meaningVi": "mùa thu",
+      "hskLevel": 3,
+      "strokeHint": "Viết 禾 bên trái (phẩy → ngang → sổ → phẩy → chấm), rồi 火 bên phải (chấm → phẩy → phẩy → mác). Mẹo: lúa bên trái, nắng lửa bên phải.",
+      "radicals": [
+        "禾",
+        "火"
+      ],
+      "monolithic": false
+    },
+    "空": {
+      "locator": "data/characters.json#/534",
+      "index": 534,
+      "character": "空",
+      "textVi": "Cái hang (穴) do thợ (工) đào ra thì bên trong 'trống rỗng' → 空.",
+      "sinoViet": "Không",
+      "meaningVi": "trống rỗng; không khí, bầu trời",
+      "hskLevel": 3,
+      "strokeHint": "Viết 穴 trên trước (宀 → 八), rồi 工 dưới (ngang → sổ → ngang). Mẹo: hang trên, thước dưới.",
+      "radicals": [
+        "穴",
+        "工"
+      ],
+      "monolithic": false
+    },
+    "答": {
+      "locator": "data/characters.json#/536",
+      "index": 536,
+      "character": "答",
+      "textVi": "Viết trên thẻ tre (竹) hoặc dùng miệng (口) để 'đáp lại' câu hỏi → 答.",
+      "sinoViet": "Đáp",
+      "meaningVi": "đáp, trả lời",
+      "hskLevel": 3,
+      "strokeHint": "Viết bộ 竹 trên trước (hai nét phẩy + hai nét sổ-ngang), rồi phần giữa, cuối cùng 口 bên dưới.",
+      "radicals": [
+        "竹",
+        "合"
+      ],
+      "monolithic": false
+    },
+    "者": {
+      "locator": "data/characters.json#/549",
+      "index": 549,
+      "character": "者",
+      "textVi": "Người già (耂) kể chuyện ngày (日) xưa → chỉ 'kẻ, người, cái ấy' = 者.",
+      "sinoViet": "Giả",
+      "meaningVi": "(người/cái) ... ; kẻ làm gì",
+      "hskLevel": 3,
+      "strokeHint": "Viết 耂 trên (土 → phẩy), rồi 日 dưới. Mẹo: cụ già trên, ngày tháng dưới.",
+      "radicals": [
+        "耂",
+        "日"
+      ],
+      "monolithic": false
+    },
+    "花": {
+      "locator": "data/characters.json#/563",
+      "index": 563,
+      "character": "花",
+      "textVi": "Cây cỏ (艹) trải qua biến hoá (化) bung nở → đoá 'hoa' = 花.",
+      "sinoViet": "Hoa",
+      "meaningVi": "hoa; tiêu xài; hoa mắt",
+      "hskLevel": 3,
+      "strokeHint": "Viết 艹 trên trước (ngang dài, rồi hai nét sổ ngắn), sau đó tới 化 bên dưới: bộ Nhân đứng 亻 bên trái, 匕 bên phải. Mẹo: cỏ trùm lên trên, biến hoá ở dưới.",
+      "radicals": [
+        "艹",
+        "化"
+      ],
+      "monolithic": false
+    },
+    "重": {
+      "locator": "data/characters.json#/594",
+      "index": 594,
+      "character": "重",
+      "textVi": "Gánh nghìn (千) dặm (里) đường thì vai oằn → 'nặng/trọng' = 重.",
+      "sinoViet": "Trọng",
+      "meaningVi": "nặng, hệ trọng",
+      "hskLevel": 3,
+      "strokeHint": "Viết phẩy trên, rồi thân giữa nhiều ngang, cuối là ngang dài đáy. Mẹo: nghìn dặm chồng lên thành nặng.",
+      "radicals": [
+        "千",
+        "里"
+      ],
+      "monolithic": false
+    },
+    "音": {
+      "locator": "data/characters.json#/608",
+      "index": 608,
+      "character": "音",
+      "textVi": "Đứng thẳng (立) mở miệng (日 như khoang vang) ngân nga → 'âm' thanh = 音.",
+      "sinoViet": "Âm",
+      "meaningVi": "âm thanh, tiếng",
+      "hskLevel": 3,
+      "strokeHint": "Viết 立 trên (chấm → ngang → hai chấm → ngang dài), rồi 日 dưới. 9 nét. Mẹo: đứng hát trên, khoang vang dưới.",
+      "radicals": [
+        "立",
+        "日"
+      ],
+      "monolithic": false
+    },
+    "使": {
+      "locator": "data/characters.json#/630",
+      "index": 630,
+      "character": "使",
+      "textVi": "Người (亻) sai viên lại (吏) đi làm việc → sai khiến, sứ giả → 使.",
+      "sinoViet": "Sứ",
+      "meaningVi": "sai khiến, khiến; sứ giả",
+      "hskLevel": 4,
+      "strokeHint": "Viết 亻 bên trái, rồi 吏 bên phải. Mẹo: người sai quan lại đi.",
+      "radicals": [
+        "亻",
+        "吏"
+      ],
+      "monolithic": false
+    },
+    "切": {
+      "locator": "data/characters.json#/636",
+      "index": 636,
+      "character": "切",
+      "textVi": "Cầm dao (刀) cắt sát từng nhát (七) → 'thiết' sát thực, cắt = 切.",
+      "sinoViet": "Thiết",
+      "meaningVi": "thiết thực, sát; cắt",
+      "hskLevel": 4,
+      "strokeHint": "Viết 七 bên trái (ngang → sổ-gập-móc), rồi 刀 bên phải. Mẹo: dao cắt sát.",
+      "radicals": [
+        "七",
+        "刀"
+      ],
+      "monolithic": false
+    },
+    "建": {
+      "locator": "data/characters.json#/666",
+      "index": 666,
+      "character": "建",
+      "textVi": "Tay cầm bút 聿 vạch bản vẽ trên con đường 廴 (bước dài) - vẽ rồi dựng lên → 'kiến' - xây dựng.",
+      "sinoViet": "Kiến",
+      "meaningVi": "dựng, xây",
+      "hskLevel": 4,
+      "strokeHint": "Viết 聿 trước, nét 廴 ôm lấy bên dưới viết sau cùng.",
+      "radicals": [
+        "廴",
+        "聿"
+      ],
+      "monolithic": false
+    },
+    "持": {
+      "locator": "data/characters.json#/676",
+      "index": 676,
+      "character": "持",
+      "textVi": "Bàn tay (扌) nắm giữ như chùa (寺) gìn giữ hương khói → 'cầm giữ' = 持.",
+      "sinoViet": "Trì",
+      "meaningVi": "cầm, nắm giữ",
+      "hskLevel": 4,
+      "strokeHint": "Viết 扌 bên trái (ngang → sổ-móc → hất), rồi 寺 bên phải (土 trên, 寸 dưới). Mẹo: tay giữ chặt như giữ chùa.",
+      "radicals": [
+        "扌",
+        "寺"
+      ],
+      "monolithic": false
+    },
+    "止": {
+      "locator": "data/characters.json#/689",
+      "index": 689,
+      "character": "止",
+      "textVi": "Hình bàn chân in xuống đất, không bước nữa → 'dừng' = 止.",
+      "sinoViet": "Chỉ",
+      "meaningVi": "dừng, ngừng lại",
+      "hskLevel": 4,
+      "strokeHint": "Sổ → ngang ngắn → sổ ngắn → ngang đáy. Mẹo: bàn chân đứng vững một chỗ.",
+      "radicals": [
+        "止"
+      ],
+      "monolithic": true
+    },
+    "通": {
+      "locator": "data/characters.json#/725",
+      "index": 725,
+      "character": "通",
+      "textVi": "Đi (辶) qua lối ống (甬) không vướng → 'thông suốt' = 通.",
+      "sinoViet": "Thông",
+      "meaningVi": "thông suốt, lưu thông",
+      "hskLevel": 4,
+      "strokeHint": "Viết 甬 trước, rồi 辶 bao dưới-trái cuối. Mẹo: men theo lối ống mà đi thông.",
+      "radicals": [
+        "辶",
+        "甬"
+      ],
+      "monolithic": false
+    },
+    "屋": {
+      "locator": "data/characters.json#/744",
+      "index": 744,
+      "character": "屋",
+      "textVi": "Dưới mái (尸) là nơi người ta 'đi đến' (至) nghỉ ngơi → căn nhà = 屋.",
+      "sinoViet": "Ốc",
+      "meaningVi": "nhà, gian phòng",
+      "hskLevel": 5,
+      "strokeHint": "Viết 尸 (mái) trước, rồi 至 bên trong. Mẹo: lợp mái xong mới bước vào.",
+      "radicals": [
+        "尸",
+        "至"
+      ],
+      "monolithic": false
+    },
+    "立": {
+      "locator": "data/characters.json#/755",
+      "index": 755,
+      "character": "立",
+      "textVi": "Người dang tay đứng thẳng - nét ngang dưới đáy chính là mặt đất.",
+      "sinoViet": "Lập",
+      "meaningVi": "đứng, dựng",
+      "hskLevel": 5,
+      "strokeHint": "Chấm đầu, ngang trên, chấm và phẩy hai bên, ngang đáy sau cùng.",
+      "radicals": [
+        "立"
+      ],
+      "monolithic": true
+    }
+  },
+  "kanjiDbData": {
+    "phoneticClaims": [
+      {
+        "sourceId": "kanji-db-data",
+        "locator": "data/phonetic-series.tsv#line=2",
+        "subjectNodeId": "kanji-753A",
+        "subject": "町",
+        "component": "丁",
+        "sourceReadingKana": "ちょう",
+        "targetReadings": [
+          "チョウ"
+        ],
+        "componentReadings": [
+          "チョウ",
+          "テイ",
+          "チン",
+          "トウ",
+          "チ"
+        ],
+        "literalOnOverlap": [
+          "チョウ"
+        ],
+        "hasFullOccurrence": true,
+        "occurrenceId": "glyph-0753a:o2",
+        "sourceGroupIds": [
+          "kvg:0753a-g2"
+        ],
+        "eligibleForPhoneticRelationship": true
+      },
+      {
+        "sourceId": "kanji-db-data",
+        "locator": "data/phonetic-series.tsv#line=104",
+        "subjectNodeId": "kanji-75C5",
+        "subject": "病",
+        "component": "丙",
+        "sourceReadingKana": "へい",
+        "targetReadings": [
+          "ビョウ",
+          "ヘイ"
+        ],
+        "componentReadings": [
+          "ヘイ"
+        ],
+        "literalOnOverlap": [
+          "ヘイ"
+        ],
+        "hasFullOccurrence": true,
+        "occurrenceId": "glyph-075c5:o2",
+        "sourceGroupIds": [
+          "kvg:075c5-g2"
+        ],
+        "eligibleForPhoneticRelationship": true
+      },
+      {
+        "sourceId": "kanji-db-data",
+        "locator": "data/phonetic-series.tsv#line=154",
+        "subjectNodeId": "kanji-4F5C",
+        "subject": "作",
+        "component": "乍",
+        "sourceReadingKana": "さく",
+        "targetReadings": [
+          "サク",
+          "サ"
+        ],
+        "componentReadings": [],
+        "literalOnOverlap": [],
+        "hasFullOccurrence": true,
+        "occurrenceId": "glyph-04f5c:o2",
+        "sourceGroupIds": [
+          "kvg:04f5c-g2"
+        ],
+        "eligibleForPhoneticRelationship": false
+      },
+      {
+        "sourceId": "kanji-db-data",
+        "locator": "data/phonetic-series.tsv#line=171",
+        "subjectNodeId": "kanji-7A76",
+        "subject": "究",
+        "component": "九",
+        "sourceReadingKana": "きゅう",
+        "targetReadings": [
+          "キュウ",
+          "ク"
+        ],
+        "componentReadings": [
+          "キュウ",
+          "ク"
+        ],
+        "literalOnOverlap": [
+          "キュウ",
+          "ク"
+        ],
+        "hasFullOccurrence": true,
+        "occurrenceId": "glyph-07a76:o5",
+        "sourceGroupIds": [
+          "kvg:07a76-g5"
+        ],
+        "eligibleForPhoneticRelationship": true
+      },
+      {
+        "sourceId": "kanji-db-data",
+        "locator": "data/phonetic-series.tsv#line=389",
+        "subjectNodeId": "kanji-754C",
+        "subject": "界",
+        "component": "介",
+        "sourceReadingKana": "かい",
+        "targetReadings": [
+          "カイ"
+        ],
+        "componentReadings": [
+          "カイ"
+        ],
+        "literalOnOverlap": [
+          "カイ"
+        ],
+        "hasFullOccurrence": true,
+        "occurrenceId": "glyph-0754c:o2",
+        "sourceGroupIds": [
+          "kvg:0754c-g2"
+        ],
+        "eligibleForPhoneticRelationship": true
+      },
+      {
+        "sourceId": "kanji-db-data",
+        "locator": "data/phonetic-series.tsv#line=421",
+        "subjectNodeId": "kanji-8CB8",
+        "subject": "貸",
+        "component": "代",
+        "sourceReadingKana": "たい",
+        "targetReadings": [
+          "タイ"
+        ],
+        "componentReadings": [
+          "ダイ",
+          "タイ"
+        ],
+        "literalOnOverlap": [
+          "タイ"
+        ],
+        "hasFullOccurrence": true,
+        "occurrenceId": "glyph-08cb8:o1",
+        "sourceGroupIds": [
+          "kvg:08cb8-g1"
+        ],
+        "eligibleForPhoneticRelationship": true
+      },
+      {
+        "sourceId": "kanji-db-data",
+        "locator": "data/phonetic-series.tsv#line=930",
+        "subjectNodeId": "kanji-82B1",
+        "subject": "花",
+        "component": "化",
+        "sourceReadingKana": "か",
+        "targetReadings": [
+          "カ",
+          "ケ"
+        ],
+        "componentReadings": [
+          "カ",
+          "ケ"
+        ],
+        "literalOnOverlap": [
+          "カ",
+          "ケ"
+        ],
+        "hasFullOccurrence": true,
+        "occurrenceId": "glyph-082b1:o2",
+        "sourceGroupIds": [
+          "kvg:082b1-g2"
+        ],
+        "eligibleForPhoneticRelationship": true
+      },
+      {
+        "sourceId": "kanji-db-data",
+        "locator": "data/phonetic-series.tsv#line=1184",
+        "subjectNodeId": "kanji-98EF",
+        "subject": "飯",
+        "component": "反",
+        "sourceReadingKana": "はん",
+        "targetReadings": [
+          "ハン"
+        ],
+        "componentReadings": [
+          "ハン",
+          "ホン",
+          "タン",
+          "ホ"
+        ],
+        "literalOnOverlap": [
+          "ハン"
+        ],
+        "hasFullOccurrence": true,
+        "occurrenceId": "glyph-098ef:o2",
+        "sourceGroupIds": [
+          "kvg:098ef-g2"
+        ],
+        "eligibleForPhoneticRelationship": true
+      },
+      {
+        "sourceId": "kanji-db-data",
+        "locator": "data/phonetic-series.tsv#line=1519",
+        "subjectNodeId": "kanji-6B4C",
+        "subject": "歌",
+        "component": "哥",
+        "sourceReadingKana": "か",
+        "targetReadings": [
+          "カ"
+        ],
+        "componentReadings": [],
+        "literalOnOverlap": [],
+        "hasFullOccurrence": true,
+        "occurrenceId": "glyph-06b4c:o2",
+        "sourceGroupIds": [
+          "kvg:06b4c-g2"
+        ],
+        "eligibleForPhoneticRelationship": false
+      },
+      {
+        "sourceId": "kanji-db-data",
+        "locator": "data/phonetic-series.tsv#line=1991",
+        "subjectNodeId": "kanji-51C4",
+        "subject": "凄",
+        "component": "妻",
+        "sourceReadingKana": "さい",
+        "targetReadings": [
+          "セイ",
+          "サイ"
+        ],
+        "componentReadings": [
+          "サイ"
+        ],
+        "literalOnOverlap": [
+          "サイ"
+        ],
+        "hasFullOccurrence": true,
+        "occurrenceId": "glyph-051c4:o4",
+        "sourceGroupIds": [
+          "kvg:051c4-g4"
+        ],
+        "eligibleForPhoneticRelationship": true
+      },
+      {
+        "sourceId": "kanji-db-data",
+        "locator": "data/phonetic-series.tsv#line=2079",
+        "subjectNodeId": "kanji-6559",
+        "subject": "教",
+        "component": "孝",
+        "sourceReadingKana": "きょう",
+        "targetReadings": [
+          "キョウ"
+        ],
+        "componentReadings": [
+          "コウ",
+          "キョウ"
+        ],
+        "literalOnOverlap": [
+          "キョウ"
+        ],
+        "hasFullOccurrence": true,
+        "occurrenceId": "glyph-06559:o1",
+        "sourceGroupIds": [
+          "kvg:06559-g1"
+        ],
+        "eligibleForPhoneticRelationship": true
+      },
+      {
+        "sourceId": "kanji-db-data",
+        "locator": "data/phonetic-series.tsv#line=2173",
+        "subjectNodeId": "kanji-9928",
+        "subject": "館",
+        "component": "官",
+        "sourceReadingKana": "かん",
+        "targetReadings": [
+          "カン"
+        ],
+        "componentReadings": [
+          "カン"
+        ],
+        "literalOnOverlap": [
+          "カン"
+        ],
+        "hasFullOccurrence": true,
+        "occurrenceId": "glyph-09928:o2",
+        "sourceGroupIds": [
+          "kvg:09928-g2"
+        ],
+        "eligibleForPhoneticRelationship": true
+      },
+      {
+        "sourceId": "kanji-db-data",
+        "locator": "data/phonetic-series.tsv#line=2231",
+        "subjectNodeId": "kanji-6301",
+        "subject": "持",
+        "component": "寺",
+        "sourceReadingKana": "じ",
+        "targetReadings": [
+          "ジ"
+        ],
+        "componentReadings": [
+          "ジ"
+        ],
+        "literalOnOverlap": [
+          "ジ"
+        ],
+        "hasFullOccurrence": true,
+        "occurrenceId": "glyph-06301:o2",
+        "sourceGroupIds": [
+          "kvg:06301-g2"
+        ],
+        "eligibleForPhoneticRelationship": true
+      },
+      {
+        "sourceId": "kanji-db-data",
+        "locator": "data/phonetic-series.tsv#line=2516",
+        "subjectNodeId": "kanji-8D77",
+        "subject": "起",
+        "component": "己",
+        "sourceReadingKana": "き",
+        "targetReadings": [
+          "キ"
+        ],
+        "componentReadings": [
+          "コ",
+          "キ"
+        ],
+        "literalOnOverlap": [
+          "キ"
+        ],
+        "hasFullOccurrence": true,
+        "occurrenceId": "glyph-08d77:o4",
+        "sourceGroupIds": [
+          "kvg:08d77-g4"
+        ],
+        "eligibleForPhoneticRelationship": true
+      },
+      {
+        "sourceId": "kanji-db-data",
+        "locator": "data/phonetic-series.tsv#line=3290",
+        "subjectNodeId": "kanji-501F",
+        "subject": "借",
+        "component": "昔",
+        "sourceReadingKana": "しゃく",
+        "targetReadings": [
+          "シャク"
+        ],
+        "componentReadings": [
+          "セキ",
+          "シャク"
+        ],
+        "literalOnOverlap": [
+          "シャク"
+        ],
+        "hasFullOccurrence": true,
+        "occurrenceId": "glyph-0501f:o2",
+        "sourceGroupIds": [
+          "kvg:0501f-g2"
+        ],
+        "eligibleForPhoneticRelationship": true
+      },
+      {
+        "sourceId": "kanji-db-data",
+        "locator": "data/phonetic-series.tsv#line=3713",
+        "subjectNodeId": "kanji-7D19",
+        "subject": "紙",
+        "component": "氏",
+        "sourceReadingKana": "し",
+        "targetReadings": [
+          "シ"
+        ],
+        "componentReadings": [
+          "シ"
+        ],
+        "literalOnOverlap": [
+          "シ"
+        ],
+        "hasFullOccurrence": true,
+        "occurrenceId": "glyph-07d19:o2",
+        "sourceGroupIds": [
+          "kvg:07d19-g2"
+        ],
+        "eligibleForPhoneticRelationship": true
+      },
+      {
+        "sourceId": "kanji-db-data",
+        "locator": "data/phonetic-series.tsv#line=5366",
+        "subjectNodeId": "kanji-7406",
+        "subject": "理",
+        "component": "里",
+        "sourceReadingKana": "り",
+        "targetReadings": [
+          "リ"
+        ],
+        "componentReadings": [
+          "リ"
+        ],
+        "literalOnOverlap": [
+          "リ"
+        ],
+        "hasFullOccurrence": true,
+        "occurrenceId": "glyph-07406:o2",
+        "sourceGroupIds": [
+          "kvg:07406-g2"
+        ],
+        "eligibleForPhoneticRelationship": true
+      }
+    ],
+    "similarKanjiCount": 738
+  },
+  "kanjium": {
+    "phoneticClaims": [
+      {
+        "sourceId": "kanjium",
+        "locator": "data/source_files/kanjidict.txt#line=133",
+        "subjectNodeId": "kanji-6620",
+        "subject": "映",
+        "component": "央",
+        "kanjiumClass": "Phono-semantic compound",
+        "targetReadings": [
+          "エイ"
+        ],
+        "componentReadings": [
+          "オウ"
+        ],
+        "literalOnOverlap": [],
+        "hasFullOccurrence": true,
+        "occurrenceId": "glyph-06620:o2",
+        "sourceGroupIds": [
+          "kvg:06620-g2"
+        ],
+        "eligibleForPhoneticRelationship": false
+      },
+      {
+        "sourceId": "kanjium",
+        "locator": "data/source_files/kanjidict.txt#line=143",
+        "subjectNodeId": "kanji-82F1",
+        "subject": "英",
+        "component": "央",
+        "kanjiumClass": "Phono-semantic compound",
+        "targetReadings": [
+          "エイ"
+        ],
+        "componentReadings": [
+          "オウ"
+        ],
+        "literalOnOverlap": [],
+        "hasFullOccurrence": true,
+        "occurrenceId": "glyph-082f1:o2",
+        "sourceGroupIds": [
+          "kvg:082f1-g2"
+        ],
+        "eligibleForPhoneticRelationship": false
+      },
+      {
+        "sourceId": "kanjium",
+        "locator": "data/source_files/kanjidict.txt#line=234",
+        "subjectNodeId": "kanji-6B4C",
+        "subject": "歌",
+        "component": "可",
+        "kanjiumClass": "Phono-semantic compound",
+        "targetReadings": [
+          "カ"
+        ],
+        "componentReadings": [
+          "カ",
+          "コク"
+        ],
+        "literalOnOverlap": [
+          "カ"
+        ],
+        "hasFullOccurrence": false,
+        "occurrenceId": null,
+        "sourceGroupIds": [],
+        "eligibleForPhoneticRelationship": false
+      },
+      {
+        "sourceId": "kanjium",
+        "locator": "data/source_files/kanjidict.txt#line=242",
+        "subjectNodeId": "kanji-82B1",
+        "subject": "花",
+        "component": "化",
+        "kanjiumClass": "Phono-semantic compound",
+        "targetReadings": [
+          "カ",
+          "ケ"
+        ],
+        "componentReadings": [
+          "カ",
+          "ケ"
+        ],
+        "literalOnOverlap": [
+          "カ",
+          "ケ"
+        ],
+        "hasFullOccurrence": true,
+        "occurrenceId": "glyph-082b1:o2",
+        "sourceGroupIds": [
+          "kvg:082b1-g2"
+        ],
+        "eligibleForPhoneticRelationship": true
+      },
+      {
+        "sourceId": "kanjium",
+        "locator": "data/source_files/kanjidict.txt#line=286",
+        "subjectNodeId": "kanji-6D77",
+        "subject": "海",
+        "component": "毎",
+        "kanjiumClass": "Phono-semantic compound",
+        "targetReadings": [
+          "カイ"
+        ],
+        "componentReadings": [
+          "マイ"
+        ],
+        "literalOnOverlap": [],
+        "hasFullOccurrence": true,
+        "occurrenceId": "glyph-06d77:o2",
+        "sourceGroupIds": [
+          "kvg:06d77-g2"
+        ],
+        "eligibleForPhoneticRelationship": false
+      },
+      {
+        "sourceId": "kanjium",
+        "locator": "data/source_files/kanjidict.txt#line=288",
+        "subjectNodeId": "kanji-754C",
+        "subject": "界",
+        "component": "介",
+        "kanjiumClass": "Phono-semantic compound",
+        "targetReadings": [
+          "カイ"
+        ],
+        "componentReadings": [
+          "カイ"
+        ],
+        "literalOnOverlap": [
+          "カイ"
+        ],
+        "hasFullOccurrence": true,
+        "occurrenceId": "glyph-0754c:o2",
+        "sourceGroupIds": [
+          "kvg:0754c-g2"
+        ],
+        "eligibleForPhoneticRelationship": true
+      },
+      {
+        "sourceId": "kanjium",
+        "locator": "data/source_files/kanjidict.txt#line=435",
+        "subjectNodeId": "kanji-9928",
+        "subject": "館",
+        "component": "官",
+        "kanjiumClass": "Phono-semantic compound",
+        "targetReadings": [
+          "カン"
+        ],
+        "componentReadings": [
+          "カン"
+        ],
+        "literalOnOverlap": [
+          "カン"
+        ],
+        "hasFullOccurrence": true,
+        "occurrenceId": "glyph-09928:o2",
+        "sourceGroupIds": [
+          "kvg:09928-g2"
+        ],
+        "eligibleForPhoneticRelationship": true
+      },
+      {
+        "sourceId": "kanjium",
+        "locator": "data/source_files/kanjidict.txt#line=485",
+        "subjectNodeId": "kanji-8D77",
+        "subject": "起",
+        "component": "己",
+        "kanjiumClass": "Phono-semantic compound",
+        "targetReadings": [
+          "キ"
+        ],
+        "componentReadings": [
+          "コ",
+          "キ"
+        ],
+        "literalOnOverlap": [
+          "キ"
+        ],
+        "hasFullOccurrence": true,
+        "occurrenceId": "glyph-08d77:o4",
+        "sourceGroupIds": [
+          "kvg:08d77-g4"
+        ],
+        "eligibleForPhoneticRelationship": true
+      },
+      {
+        "sourceId": "kanjium",
+        "locator": "data/source_files/kanjidict.txt#line=540",
+        "subjectNodeId": "kanji-7A76",
+        "subject": "究",
+        "component": "九",
+        "kanjiumClass": "Phono-semantic compound",
+        "targetReadings": [
+          "キュウ",
+          "ク"
+        ],
+        "componentReadings": [
+          "キュウ",
+          "ク"
+        ],
+        "literalOnOverlap": [
+          "キュウ",
+          "ク"
+        ],
+        "hasFullOccurrence": true,
+        "occurrenceId": "glyph-07a76:o5",
+        "sourceGroupIds": [
+          "kvg:07a76-g5"
+        ],
+        "eligibleForPhoneticRelationship": true
+      },
+      {
+        "sourceId": "kanjium",
+        "locator": "data/source_files/kanjidict.txt#line=771",
+        "subjectNodeId": "kanji-9A13",
+        "subject": "験",
+        "component": "㑒",
+        "kanjiumClass": "Phono-semantic compound",
+        "targetReadings": [
+          "ケン",
+          "ゲン"
+        ],
+        "componentReadings": [],
+        "literalOnOverlap": [],
+        "hasFullOccurrence": false,
+        "occurrenceId": null,
+        "sourceGroupIds": [],
+        "eligibleForPhoneticRelationship": false
+      },
+      {
+        "sourceId": "kanjium",
+        "locator": "data/source_files/kanjidict.txt#line=1018",
+        "subjectNodeId": "kanji-4F5C",
+        "subject": "作",
+        "component": "乍",
+        "kanjiumClass": "Phono-semantic compound",
+        "targetReadings": [
+          "サク",
+          "サ"
+        ],
+        "componentReadings": [],
+        "literalOnOverlap": [],
+        "hasFullOccurrence": true,
+        "occurrenceId": "glyph-04f5c:o2",
+        "sourceGroupIds": [
+          "kvg:04f5c-g2"
+        ],
+        "eligibleForPhoneticRelationship": false
+      },
+      {
+        "sourceId": "kanjium",
+        "locator": "data/source_files/kanjidict.txt#line=1071",
+        "subjectNodeId": "kanji-4ED5",
+        "subject": "仕",
+        "component": "士",
+        "kanjiumClass": "Phono-semantic compound",
+        "targetReadings": [
+          "シ",
+          "ジ"
+        ],
+        "componentReadings": [
+          "シ"
+        ],
+        "literalOnOverlap": [
+          "シ"
+        ],
+        "hasFullOccurrence": true,
+        "occurrenceId": "glyph-04ed5:o2",
+        "sourceGroupIds": [
+          "kvg:04ed5-g2"
+        ],
+        "eligibleForPhoneticRelationship": true
+      },
+      {
+        "sourceId": "kanjium",
+        "locator": "data/source_files/kanjidict.txt#line=1074",
+        "subjectNodeId": "kanji-4F7F",
+        "subject": "使",
+        "component": "史",
+        "kanjiumClass": "Phono-semantic compound",
+        "targetReadings": [
+          "シ"
+        ],
+        "componentReadings": [
+          "シ"
+        ],
+        "literalOnOverlap": [
+          "シ"
+        ],
+        "hasFullOccurrence": false,
+        "occurrenceId": null,
+        "sourceGroupIds": [],
+        "eligibleForPhoneticRelationship": false
+      },
+      {
+        "sourceId": "kanjium",
+        "locator": "data/source_files/kanjidict.txt#line=1082",
+        "subjectNodeId": "kanji-59C9",
+        "subject": "姉",
+        "component": "市",
+        "kanjiumClass": "Phono-semantic compound",
+        "targetReadings": [
+          "シ"
+        ],
+        "componentReadings": [
+          "シ"
+        ],
+        "literalOnOverlap": [
+          "シ"
+        ],
+        "hasFullOccurrence": true,
+        "occurrenceId": "glyph-059c9:o2",
+        "sourceGroupIds": [
+          "kvg:059c9-g2"
+        ],
+        "eligibleForPhoneticRelationship": true
+      },
+      {
+        "sourceId": "kanjium",
+        "locator": "data/source_files/kanjidict.txt#line=1104",
+        "subjectNodeId": "kanji-7D19",
+        "subject": "紙",
+        "component": "氏",
+        "kanjiumClass": "Phono-semantic compound",
+        "targetReadings": [
+          "シ"
+        ],
+        "componentReadings": [
+          "シ"
+        ],
+        "literalOnOverlap": [
+          "シ"
+        ],
+        "hasFullOccurrence": true,
+        "occurrenceId": "glyph-07d19:o2",
+        "sourceGroupIds": [
+          "kvg:07d19-g2"
+        ],
+        "eligibleForPhoneticRelationship": true
+      },
+      {
+        "sourceId": "kanjium",
+        "locator": "data/source_files/kanjidict.txt#line=1127",
+        "subjectNodeId": "kanji-6301",
+        "subject": "持",
+        "component": "寺",
+        "kanjiumClass": "Phono-semantic compound",
+        "targetReadings": [
+          "ジ"
+        ],
+        "componentReadings": [
+          "ジ"
+        ],
+        "literalOnOverlap": [
+          "ジ"
+        ],
+        "hasFullOccurrence": true,
+        "occurrenceId": "glyph-06301:o2",
+        "sourceGroupIds": [
+          "kvg:06301-g2"
+        ],
+        "eligibleForPhoneticRelationship": true
+      },
+      {
+        "sourceId": "kanjium",
+        "locator": "data/source_files/kanjidict.txt#line=1186",
+        "subjectNodeId": "kanji-501F",
+        "subject": "借",
+        "component": "昔",
+        "kanjiumClass": "Phono-semantic compound",
+        "targetReadings": [
+          "シャク"
+        ],
+        "componentReadings": [
+          "セキ",
+          "シャク"
+        ],
+        "literalOnOverlap": [
+          "シャク"
+        ],
+        "hasFullOccurrence": true,
+        "occurrenceId": "glyph-0501f:o2",
+        "sourceGroupIds": [
+          "kvg:0501f-g2"
+        ],
+        "eligibleForPhoneticRelationship": true
+      },
+      {
+        "sourceId": "kanjium",
+        "locator": "data/source_files/kanjidict.txt#line=1243",
+        "subjectNodeId": "kanji-9031",
+        "subject": "週",
+        "component": "周",
+        "kanjiumClass": "Phono-semantic compound",
+        "targetReadings": [
+          "シュウ"
+        ],
+        "componentReadings": [
+          "シュウ"
+        ],
+        "literalOnOverlap": [
+          "シュウ"
+        ],
+        "hasFullOccurrence": true,
+        "occurrenceId": "glyph-09031:o1",
+        "sourceGroupIds": [
+          "kvg:09031-g1"
+        ],
+        "eligibleForPhoneticRelationship": true
+      },
+      {
+        "sourceId": "kanjium",
+        "locator": "data/source_files/kanjidict.txt#line=1433",
+        "subjectNodeId": "kanji-65B0",
+        "subject": "新",
+        "component": "亲",
+        "kanjiumClass": "Phono-semantic compound",
+        "targetReadings": [
+          "シン"
+        ],
+        "componentReadings": [],
+        "literalOnOverlap": [],
+        "hasFullOccurrence": false,
+        "occurrenceId": null,
+        "sourceGroupIds": [],
+        "eligibleForPhoneticRelationship": false
+      },
+      {
+        "sourceId": "kanjium",
+        "locator": "data/source_files/kanjidict.txt#line=1448",
+        "subjectNodeId": "kanji-89AA",
+        "subject": "親",
+        "component": "亲",
+        "kanjiumClass": "Phono-semantic compound",
+        "targetReadings": [
+          "シン"
+        ],
+        "componentReadings": [],
+        "literalOnOverlap": [],
+        "hasFullOccurrence": false,
+        "occurrenceId": null,
+        "sourceGroupIds": [],
+        "eligibleForPhoneticRelationship": false
+      },
+      {
+        "sourceId": "kanjium",
+        "locator": "data/source_files/kanjidict.txt#line=1512",
+        "subjectNodeId": "kanji-51C4",
+        "subject": "凄",
+        "component": "妻",
+        "kanjiumClass": "Phono-semantic compound",
+        "targetReadings": [
+          "セイ",
+          "サイ"
+        ],
+        "componentReadings": [
+          "サイ"
+        ],
+        "literalOnOverlap": [
+          "サイ"
+        ],
+        "hasFullOccurrence": true,
+        "occurrenceId": "glyph-051c4:o4",
+        "sourceGroupIds": [
+          "kvg:051c4-g4"
+        ],
+        "eligibleForPhoneticRelationship": true
+      },
+      {
+        "sourceId": "kanjium",
+        "locator": "data/source_files/kanjidict.txt#line=1671",
+        "subjectNodeId": "kanji-75E9",
+        "subject": "痩",
+        "component": "叟",
+        "kanjiumClass": "Phono-semantic compound",
+        "targetReadings": [
+          "ソウ",
+          "チュウ",
+          "シュウ",
+          "シュ"
+        ],
+        "componentReadings": [],
+        "literalOnOverlap": [],
+        "hasFullOccurrence": false,
+        "occurrenceId": null,
+        "sourceGroupIds": [],
+        "eligibleForPhoneticRelationship": false
+      },
+      {
+        "sourceId": "kanjium",
+        "locator": "data/source_files/kanjidict.txt#line=1755",
+        "subjectNodeId": "kanji-8CB8",
+        "subject": "貸",
+        "component": "代",
+        "kanjiumClass": "Phono-semantic compound",
+        "targetReadings": [
+          "タイ"
+        ],
+        "componentReadings": [
+          "ダイ",
+          "タイ"
+        ],
+        "literalOnOverlap": [
+          "タイ"
+        ],
+        "hasFullOccurrence": true,
+        "occurrenceId": "glyph-08cb8:o1",
+        "sourceGroupIds": [
+          "kvg:08cb8-g1"
+        ],
+        "eligibleForPhoneticRelationship": true
+      },
+      {
+        "sourceId": "kanjium",
+        "locator": "data/source_files/kanjidict.txt#line=1833",
+        "subjectNodeId": "kanji-5730",
+        "subject": "地",
+        "component": "也",
+        "kanjiumClass": "Phono-semantic compound",
+        "targetReadings": [
+          "チ",
+          "ジ"
+        ],
+        "componentReadings": [
+          "ヤ",
+          "エ"
+        ],
+        "literalOnOverlap": [],
+        "hasFullOccurrence": true,
+        "occurrenceId": "glyph-05730:o2",
+        "sourceGroupIds": [
+          "kvg:05730-g2"
+        ],
+        "eligibleForPhoneticRelationship": false
+      },
+      {
+        "sourceId": "kanjium",
+        "locator": "data/source_files/kanjidict.txt#line=1863",
+        "subjectNodeId": "kanji-6CE8",
+        "subject": "注",
+        "component": "主",
+        "kanjiumClass": "Phono-semantic compound",
+        "targetReadings": [
+          "チュウ"
+        ],
+        "componentReadings": [
+          "シュ",
+          "ス",
+          "シュウ"
+        ],
+        "literalOnOverlap": [],
+        "hasFullOccurrence": true,
+        "occurrenceId": "glyph-06ce8:o2",
+        "sourceGroupIds": [
+          "kvg:06ce8-g2"
+        ],
+        "eligibleForPhoneticRelationship": false
+      },
+      {
+        "sourceId": "kanjium",
+        "locator": "data/source_files/kanjidict.txt#line=1894",
+        "subjectNodeId": "kanji-753A",
+        "subject": "町",
+        "component": "丁",
+        "kanjiumClass": "Phono-semantic compound",
+        "targetReadings": [
+          "チョウ"
+        ],
+        "componentReadings": [
+          "チョウ",
+          "テイ",
+          "チン",
+          "トウ",
+          "チ"
+        ],
+        "literalOnOverlap": [
+          "チョウ"
+        ],
+        "hasFullOccurrence": true,
+        "occurrenceId": "glyph-0753a:o2",
+        "sourceGroupIds": [
+          "kvg:0753a-g2"
+        ],
+        "eligibleForPhoneticRelationship": true
+      },
+      {
+        "sourceId": "kanjium",
+        "locator": "data/source_files/kanjidict.txt#line=1924",
+        "subjectNodeId": "kanji-901A",
+        "subject": "通",
+        "component": "甬",
+        "kanjiumClass": "Phono-semantic compound",
+        "targetReadings": [
+          "ツウ",
+          "ツ"
+        ],
+        "componentReadings": [],
+        "literalOnOverlap": [],
+        "hasFullOccurrence": true,
+        "occurrenceId": "glyph-0901a:o1",
+        "sourceGroupIds": [
+          "kvg:0901a-g1"
+        ],
+        "eligibleForPhoneticRelationship": false
+      },
+      {
+        "sourceId": "kanjium",
+        "locator": "data/source_files/kanjidict.txt#line=1999",
+        "subjectNodeId": "kanji-5E97",
+        "subject": "店",
+        "component": "占",
+        "kanjiumClass": "Phono-semantic compound",
+        "targetReadings": [
+          "テン"
+        ],
+        "componentReadings": [
+          "セン"
+        ],
+        "literalOnOverlap": [],
+        "hasFullOccurrence": true,
+        "occurrenceId": "glyph-05e97:o3",
+        "sourceGroupIds": [
+          "kvg:05e97-g3"
+        ],
+        "eligibleForPhoneticRelationship": false
+      },
+      {
+        "sourceId": "kanjium",
+        "locator": "data/source_files/kanjidict.txt#line=2307",
+        "subjectNodeId": "kanji-98EF",
+        "subject": "飯",
+        "component": "反",
+        "kanjiumClass": "Phono-semantic compound",
+        "targetReadings": [
+          "ハン"
+        ],
+        "componentReadings": [
+          "ハン",
+          "ホン",
+          "タン",
+          "ホ"
+        ],
+        "literalOnOverlap": [
+          "ハン"
+        ],
+        "hasFullOccurrence": true,
+        "occurrenceId": "glyph-098ef:o2",
+        "sourceGroupIds": [
+          "kvg:098ef-g2"
+        ],
+        "eligibleForPhoneticRelationship": true
+      },
+      {
+        "sourceId": "kanjium",
+        "locator": "data/source_files/kanjidict.txt#line=2384",
+        "subjectNodeId": "kanji-75C5",
+        "subject": "病",
+        "component": "丙",
+        "kanjiumClass": "Phono-semantic compound",
+        "targetReadings": [
+          "ビョウ",
+          "ヘイ"
+        ],
+        "componentReadings": [
+          "ヘイ"
+        ],
+        "literalOnOverlap": [
+          "ヘイ"
+        ],
+        "hasFullOccurrence": true,
+        "occurrenceId": "glyph-075c5:o2",
+        "sourceGroupIds": [
+          "kvg:075c5-g2"
+        ],
+        "eligibleForPhoneticRelationship": true
+      },
+      {
+        "sourceId": "kanjium",
+        "locator": "data/source_files/kanjidict.txt#line=2501",
+        "subjectNodeId": "kanji-52C9",
+        "subject": "勉",
+        "component": "免",
+        "kanjiumClass": "Phono-semantic compound",
+        "targetReadings": [
+          "ベン"
+        ],
+        "componentReadings": [
+          "メン"
+        ],
+        "literalOnOverlap": [],
+        "hasFullOccurrence": true,
+        "occurrenceId": "glyph-052c9:o1",
+        "sourceGroupIds": [
+          "kvg:052c9-g1"
+        ],
+        "eligibleForPhoneticRelationship": false
+      },
+      {
+        "sourceId": "kanjium",
+        "locator": "data/source_files/kanjidict.txt#line=2561",
+        "subjectNodeId": "kanji-574A",
+        "subject": "坊",
+        "component": "方",
+        "kanjiumClass": "Phono-semantic compound",
+        "targetReadings": [
+          "ボウ",
+          "ボッ"
+        ],
+        "componentReadings": [
+          "ホウ"
+        ],
+        "literalOnOverlap": [],
+        "hasFullOccurrence": true,
+        "occurrenceId": "glyph-0574a:o2",
+        "sourceGroupIds": [
+          "kvg:0574a-g2"
+        ],
+        "eligibleForPhoneticRelationship": false
+      },
+      {
+        "sourceId": "kanjium",
+        "locator": "data/source_files/kanjidict.txt#line=2607",
+        "subjectNodeId": "kanji-59B9",
+        "subject": "妹",
+        "component": "未",
+        "kanjiumClass": "Phono-semantic compound",
+        "targetReadings": [
+          "マイ"
+        ],
+        "componentReadings": [
+          "ミ",
+          "ビ"
+        ],
+        "literalOnOverlap": [],
+        "hasFullOccurrence": true,
+        "occurrenceId": "glyph-059b9:o2",
+        "sourceGroupIds": [
+          "kvg:059b9-g2"
+        ],
+        "eligibleForPhoneticRelationship": false
+      },
+      {
+        "sourceId": "kanjium",
+        "locator": "data/source_files/kanjidict.txt#line=2635",
+        "subjectNodeId": "kanji-5473",
+        "subject": "味",
+        "component": "未",
+        "kanjiumClass": "Phono-semantic compound",
+        "targetReadings": [
+          "ミ"
+        ],
+        "componentReadings": [
+          "ミ",
+          "ビ"
+        ],
+        "literalOnOverlap": [
+          "ミ"
+        ],
+        "hasFullOccurrence": true,
+        "occurrenceId": "glyph-05473:o2",
+        "sourceGroupIds": [
+          "kvg:05473-g2"
+        ],
+        "eligibleForPhoneticRelationship": true
+      },
+      {
+        "sourceId": "kanjium",
+        "locator": "data/source_files/kanjidict.txt#line=2700",
+        "subjectNodeId": "kanji-554F",
+        "subject": "問",
+        "component": "門",
+        "kanjiumClass": "Phono-semantic compound",
+        "targetReadings": [
+          "モン"
+        ],
+        "componentReadings": [
+          "モン"
+        ],
+        "literalOnOverlap": [
+          "モン"
+        ],
+        "hasFullOccurrence": true,
+        "occurrenceId": "glyph-0554f:o1",
+        "sourceGroupIds": [
+          "kvg:0554f-g1"
+        ],
+        "eligibleForPhoneticRelationship": true
+      },
+      {
+        "sourceId": "kanjium",
+        "locator": "data/source_files/kanjidict.txt#line=2769",
+        "subjectNodeId": "kanji-66DC",
+        "subject": "曜",
+        "component": "翟",
+        "kanjiumClass": "Phono-semantic compound",
+        "targetReadings": [
+          "ヨウ"
+        ],
+        "componentReadings": [],
+        "literalOnOverlap": [],
+        "hasFullOccurrence": true,
+        "occurrenceId": "glyph-066dc:o2",
+        "sourceGroupIds": [
+          "kvg:066dc-g2"
+        ],
+        "eligibleForPhoneticRelationship": false
+      },
+      {
+        "sourceId": "kanjium",
+        "locator": "data/source_files/kanjidict.txt#line=2772",
+        "subjectNodeId": "kanji-6D0B",
+        "subject": "洋",
+        "component": "羊",
+        "kanjiumClass": "Phono-semantic compound",
+        "targetReadings": [
+          "ヨウ"
+        ],
+        "componentReadings": [
+          "ヨウ"
+        ],
+        "literalOnOverlap": [
+          "ヨウ"
+        ],
+        "hasFullOccurrence": true,
+        "occurrenceId": "glyph-06d0b:o2",
+        "sourceGroupIds": [
+          "kvg:06d0b-g2"
+        ],
+        "eligibleForPhoneticRelationship": true
+      }
+    ]
+  }
+}
