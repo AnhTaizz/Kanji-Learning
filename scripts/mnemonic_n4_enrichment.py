@@ -392,7 +392,7 @@ def compile_n4_item(spec, inputs, resolver, sources, batch_tag):
         'imageExceptionVi': image_exc,
         'limitationsVi': spec['limitationsVi'],
         'japaneseCompatibility': None,
-        'supersedes': {'id': leg0_id, 'revision': 1},
+        'supersedes': spec.get('supersedesSpec') or {'id': leg0_id, 'revision': 1},
         'derivation': {
             'sourceRef': source_ref,
             'originalTextSha256': mc.digest(src_excerpt['textVi'].encode('utf8')),
@@ -493,6 +493,14 @@ def render_phonetic_markdown(phon_doc):
         lines.append(f"- `{k}`: {v}")
     lines += [
         '',
+        '## Liên kết họ biểu âm N5–N4 nổi bật (giữ nguyên snapshot 85 primary đã xuất bản)',
+        '',
+        '- `寺 (ジ)`: **時** (`N5`, đã xuất bản ở `10.5d1-n5-batch1-approved`) ↔ **持** (`N4` Batch 2 candidate mới).',
+        '- `門 (モン)`: **聞** (`N5`, đã xuất bản ở `10.5b-approved-1`) ↔ **問** (`N4`, đã xuất bản ở `10.5b-approved-1`).',
+        '- `九 (キュウ・ク)`: **九** (`N5`, đã xuất bản ở `10.5d1-n5-batch2-approved`) ↔ **究** (`N4` Batch 2 candidate mới).',
+        '- `代 (タイ)`: **代** (`N4` Batch 1 candidate mới) ↔ **貸** (`N4` Batch 2 candidate mới).',
+        '- Lưu ý: không tự cập nhật snapshot của 85 primary đã xuất bản để thêm quan hệ mới và không suy diễn âm On chỉ từ thành phần tương tự.',
+        '',
         '## Các họ biểu âm hợp lệ trong N4 (kết nối N5 đã xuất bản nếu có)',
         '',
         '| Thành phần biểu âm | Cấp thành phần | Âm On thành phần | Chữ N4 (On trùng · nguồn) | Liên kết N5 liên quan |',
@@ -548,16 +556,48 @@ def render_review_markdown(doc):
 
     lines += [
         '',
-        f"<details><summary>Chi tiết kỹ thuật ({len(doc['rows'])} candidate — ID, nguồn &amp; giới hạn)</summary>",
+        f"<details><summary>Chi tiết kỹ thuật ({len(doc['rows'])} candidate — ID, bản v1 bảo toàn, nguồn &amp; giới hạn)</summary>",
         '',
-        '| # | Kanji (`nodeId`) | Trạng thái | ID candidate mới | Nguồn &amp; Giới hạn |',
-        '| --- | --- | --- | --- | --- |',
+        '| # | Kanji (`nodeId`) | Trạng thái | ID candidate mới | Bản v1 được bảo toàn | Nguồn &amp; Giới hạn |',
+        '| --- | --- | --- | --- | --- | --- |',
     ]
     for idx, r in enumerate(doc['rows'], 1):
         srcs = ', '.join(f"`{s['sourceId']}` (`{s['locator']}`)" for s in r['sourceRefs'])
-        lines.append(f"| {idx} | **{r['character']}** (`{r['nodeId']}`) | `{r['editorialStatus']}` | `{r['proposedCandidateId']}` | {srcs} — {na.escape_md(r['limitationsVi'])} |")
+        prior_id = f"`{r['supersededCandidateId']}`" if r.get('supersededCandidateId') else '—'
+        lines.append(f"| {idx} | **{r['character']}** (`{r['nodeId']}`) | `{r['editorialStatus']}` | `{r['proposedCandidateId']}` | {prior_id} | {srcs} — {na.escape_md(r['limitationsVi'])} |")
     lines += ['', '</details>', '']
     return '\n'.join(lines)
+
+
+def render_before_after_markdown(summary_doc):
+    edits = summary_doc['beforeAfterEdits']
+    resolved = summary_doc['resolvedFromNeedsEvidence']
+    lines = [
+        '# Bảng Before / After — Final N4 Editorial Review (Phase 10.5D.2)',
+        '',
+        f"- **Tổng candidate chỉnh sửa:** `{len(edits)}` chữ (toàn bộ `33` bản v1 cũ được bảo toàn nguyên văn với ID bất biến trong manifest).",
+        f"- **Giải quyết thêm từ `needs-evidence`:** `{len(resolved)}` chữ (`痩`, `験` phủ 100% nét full KanjiVG, `0` partial anchor).",
+        f"- **Giữ nguyên không đổi từ v1:** `{summary_doc['retainedUnchangedCount']}` chữ (`retained-v1`).",
+        '',
+        '## Bảng Before / After cho 33 câu đã chỉnh sửa',
+        '',
+        '| # | Batch | Chữ | Before (v1 được bảo toàn + ID) | After (v2 biên tập lại + ID mới) | Lý do chỉnh sửa |',
+        '| ---: | --- | :---: | --- | --- | --- |',
+    ]
+    for i, e in enumerate(edits, 1):
+        lines.append(
+            f"| {i} | `{e['batchKey']}` | **{e['character']}** | {na.escape_md(e['beforeTextVi'])}<br>`{e['beforeId']}` | {na.escape_md(e['afterTextVi'])}<br>`{e['afterId']}` | {na.escape_md(e['reasonVi'])} |"
+        )
+    lines += [
+        '',
+        '## 2 chữ được giải quyết từ `needs-evidence` vào Batch 5 (`resolved-needs-evidence`)',
+        '',
+        '| Chữ | Node ID | Candidate đề xuất (`resolved-needs-evidence`) | Căn cứ KanjiVG (0 partial) |',
+        '| :---: | --- | --- | --- |',
+    ]
+    for r in resolved:
+        lines.append(f"| **{r['character']}** | `{r['nodeId']}` | {na.escape_md(r['textVi'])}<br>`{r['id']}` | {na.escape_md(r['reasonVi'])} |")
+    return '\n'.join(lines) + '\n'
 
 
 def render_needs_evidence_markdown(editorial_doc, audit_doc):
@@ -566,24 +606,25 @@ def render_needs_evidence_markdown(editorial_doc, audit_doc):
     lines = [
         '# Khoảng trống chứng cứ N4 (`needs-evidence`) & Backlog N5 — Phase 10.5D.2',
         '',
-        f"- **Tổng N4 giữ tại `needs-evidence`:** `{len(ne)}/169` chữ (không ép viết candidate khi thiếu cấu trúc KanjiVG đầy đủ).",
+        f"- **Tổng N4 giữ tại `needs-evidence`:** `{len(ne)}/169` chữ (đã giải quyết `痩`, `験` vào Batch 5; giữ `飲`, `飯`, `鳥` vì thiếu căn cứ full component theo schema).",
         f"- **Backlog N5 (`無`):** Giữ nguyên trạng thái `{backlog['status']}`, không làm chậm tiến độ N4.",
         '',
-        '## 5 chữ N4 giữ trạng thái `needs-evidence`',
+        f'## {len(ne)} chữ N4 giữ trạng thái `needs-evidence`',
         '',
-        '| Chữ | Node ID | Số nét | Phân tích khoảng trống cấu trúc / nguồn | Ghi chú biểu âm nguồn |',
-        '| :---: | --- | ---: | --- | --- |',
+        '| Chữ | Node ID | Số nét | Định vị KanjiVG | Phân tích khoảng trống cấu trúc / nguồn | Ghi chú biểu âm nguồn |',
+        '| :---: | --- | ---: | --- | --- | --- |',
     ]
     by_nid = {r['nodeId']: r for r in audit_doc['dossiers']}
     for item in ne:
         d = by_nid[item['nodeId']]
         ph = '; '.join(item['phoneticNotes']) or '—'
-        lines.append(f"| {item['character']} | `{item['nodeId']}` | {d['strokeCount']} | {na.escape_md(item['reasonVi'])} | {na.escape_md(ph)} |")
+        kvg = item.get('kanjivgEvidence', 'data/upstream/kanjivg.zip')
+        lines.append(f"| {item['character']} | `{item['nodeId']}` | {d['strokeCount']} | `{na.escape_md(kvg)}` | {na.escape_md(item['reasonVi'])} | {na.escape_md(ph)} |")
     lines += [
         '',
         '## Backlog N5 (`無`)',
         '',
-        f"- **{backlog['character']} (`{backlog['nodeId']}`):** {backlog['notesVi']}",
+        f"- **{backlog['character']} (`{backlog['nodeId']}`):** `{backlog.get('kanjivgEvidence', '')}` — {backlog['notesVi']}",
         '',
     ]
     return '\n'.join(lines)
@@ -591,11 +632,12 @@ def render_needs_evidence_markdown(editorial_doc, audit_doc):
 
 def render_workload_markdown(summary_doc):
     c = summary_doc['classificationCounts169']
-    r = summary_doc['sourceReuse162']
+    r = summary_doc['sourceReuse']
     lines = [
         '# Thống kê nguồn & Khối lượng biên tập N4 — Phase 10.5D.2',
         '',
-        f"- **Phạm vi N4:** `{summary_doc['totalN4']}` chữ (`{summary_doc['retainedPublishedN4']}` đã xuất bản `問・明`, `{summary_doc['candidateCount']}` candidate mới trong 5 batch, `{summary_doc['needsEvidenceCount']}` giữ `needs-evidence`).",
+        f"- **Phạm vi N4:** `{summary_doc['totalN4']}` chữ (`{summary_doc['retainedPublishedN4']}` đã xuất bản `問・明`, `{summary_doc['candidateCount']}` candidate mới trong 5 batch gồm `{summary_doc['retainedUnchangedCount']}` `retained-v1` + `{summary_doc['editedCount']}` `edited-review` + `{len(summary_doc['resolvedFromNeedsEvidence'])}` `resolved-needs-evidence`, và `{summary_doc['needsEvidenceCount']}` giữ `needs-evidence`).",
+        f"- **Bản v1 được bảo toàn bất biến trong manifest:** `{summary_doc['preservedPriorCount']}` revision.",
         f"- **Thay đổi bản đã xuất bản:** `{summary_doc['publishedPrimaryChanges']}` · **Phê duyệt tự động:** `{summary_doc['automaticApprovals']}` · **External LLM API calls:** `{summary_doc['externalLlmApiCalls']}`.",
         f"- **Liên kết kiến thức N5-83:** `{summary_doc['n4WithApprovedN5LinksCount']}/169` chữ N4 sử dụng ít nhất 1 thành phần N5 đã xuất bản.",
         '',
@@ -608,7 +650,7 @@ def render_workload_markdown(summary_doc):
         lines.append(f"| `{k}` | `{b['manifestVersion']}` | {b['count']} | {na.escape_md(b['titleVi'])} |")
     lines += [
         '',
-        '## Thống kê tái sử dụng nguồn (`162` candidate mới)',
+        f"## Thống kê tái sử dụng nguồn (`{summary_doc['candidateCount']}` candidate mới)",
         '',
         f"- Biên tập tái sử dụng từ legacy project (`data/mnemonics-curated.json` & `data/enrichment-batches/10.4-mnemonics-001..004.tsv`): **`{r['derive-from-legacy']}`** chữ.",
         f"- Biên tập tái sử dụng từ nguồn mở `licensed-kai` (CC BY 4.0, đối chiếu nghĩa Nhật KANJIDIC2 & nét KanjiVG): **`{r['derive-from-licensed-kai']}`** chữ.",
@@ -640,6 +682,9 @@ def build_outputs(root=ROOT):
 
     ne_map = {x['nodeId']: x for x in editorial['retainedNeedsEvidence']}
     all_candidate_specs = []
+    all_prior_items = []
+    before_after_edits = []
+    resolved_rows = []
     batch_rows_all = {}
     manifests = {}
     review_docs = {}
@@ -650,8 +695,22 @@ def build_outputs(root=ROOT):
     for batch_key in ('batch1', 'batch2', 'batch3', 'batch4', 'batch5'):
         bcfg = editorial['batches'][batch_key]
         specs = bcfg['candidates']
+        prior_specs = bcfg.get('priorCandidates', [])
         mc.require(25 <= len(specs) <= 35, f'{batch_key} must have ~30-35 candidates (got {len(specs)})')
-        batch_sources = build_n4_batch_sources(root, inputs, specs, batch_key)
+        batch_sources = build_n4_batch_sources(root, inputs, specs + prior_specs, batch_key)
+
+        prior_items = []
+        prior_by_nid = {}
+        for pspec in prior_specs:
+            pnid = pspec['nodeId']
+            mc.require(pnid not in prior_by_nid, f'Duplicate prior candidate node {pnid} in {batch_key}')
+            pitem, _ = compile_n4_item(pspec, inputs, resolver, batch_sources, batch_key)
+            if pspec.get('preservedPriorId'):
+                mc.require(pitem['id'] == pspec['preservedPriorId'], f'Prior ID mismatch for {pspec["character"]}')
+            mc.require(pitem['review']['status'] == 'candidate' and pitem['review']['decisionRef'] == '', f'Prior auto-approval forbidden: {pspec["character"]}')
+            prior_items.append(pitem)
+            prior_by_nid[pnid] = pitem
+            all_prior_items.append(pitem)
 
         items = []
         rels = []
@@ -668,6 +727,32 @@ def build_outputs(root=ROOT):
             mc.require(item['review']['status'] == 'candidate' and item['review']['decisionRef'] == '', f'Auto-approval forbidden: {ch}')
             mc.require(item['shapeReview']['status'] == 'candidate' and item['shapeReview']['decisionRef'] == '', f'Auto shape-approval forbidden: {ch}')
             mc.require(mc.primary_eligible(item, ch, resolver, publishing=False), f'Candidate fails primary_eligible: {ch}')
+
+            ed_status = spec.get('editorialStatus', 'retained-v1')
+            sup_id = None
+            if ed_status == 'edited-review':
+                mc.require(nid in prior_by_nid, f'Missing preserved prior v1 for edited {ch}')
+                sup_id = prior_by_nid[nid]['id']
+                mc.require(item['supersedes'] == {'id': sup_id, 'revision': 1} and item['id'] != sup_id, f'Invalid supersedes on edited {ch}')
+                before_after_edits.append({
+                    'batchKey': batch_key,
+                    'nodeId': nid,
+                    'character': ch,
+                    'beforeId': sup_id,
+                    'beforeTextVi': prior_by_nid[nid]['textVi'],
+                    'afterId': item['id'],
+                    'afterTextVi': item['textVi'],
+                    'reasonVi': spec['reasonVi'],
+                })
+            elif ed_status == 'resolved-needs-evidence':
+                resolved_rows.append({
+                    'batchKey': batch_key,
+                    'nodeId': nid,
+                    'character': ch,
+                    'id': item['id'],
+                    'textVi': item['textVi'],
+                    'reasonVi': spec['reasonVi'],
+                })
 
             cand_by_nid[nid] = (item, reuse_kind, spec)
             reuse_counts[reuse_kind] += 1
@@ -694,7 +779,8 @@ def build_outputs(root=ROOT):
                 'itemClassification': item['classification'],
                 'imageBasis': spec.get('imageBasis', ''),
                 'reuseKind': reuse_kind,
-                'editorialStatus': spec.get('editorialStatus', 'candidate-new'),
+                'editorialStatus': ed_status,
+                'supersededCandidateId': sup_id,
                 'mnemonicAssociationAnchors': [
                     f"{a['conceptVi']} ({a['character']})"
                     for a in item['anchorSpans']
@@ -718,6 +804,7 @@ def build_outputs(root=ROOT):
         rows.sort(key=lambda r: r['dependencyRank'])
         order_idx = {r['nodeId']: i for i, r in enumerate(rows)}
         items.sort(key=lambda it: order_idx[it['nodeId']])
+        prior_items.sort(key=lambda it: order_idx[it['nodeId']])
 
         manifest = {
             'schemaVersion': 1,
@@ -729,7 +816,7 @@ def build_outputs(root=ROOT):
             'scopeLevels': ['N4'],
             'batchNodeIds': [r['nodeId'] for r in rows],
             'sources': batch_sources,
-            'items': items,
+            'items': prior_items + items,
             'preferences': {},
             'relationshipAssertions': rels,
         }
@@ -814,23 +901,29 @@ def build_outputs(root=ROOT):
 
     summary_doc = {
         'schemaVersion': 1,
-        'phase': '10.5D.2',
+        'phase': '10.5D.2-final-n4-editorial-review',
         'totalN4': 169,
         'retainedPublishedN4': 2,
         'candidateCount': len(all_candidate_specs),
+        'preservedPriorCount': len(all_prior_items),
+        'editedCount': len(before_after_edits),
+        'retainedUnchangedCount': len(all_candidate_specs) - len(before_after_edits) - len(resolved_rows),
         'needsEvidenceCount': len(ne_map),
         'classificationCounts169': audit_doc['classificationCounts'],
         'candidateCategoryCounts': dict(cat_counts),
-        'sourceReuse162': dict(reuse_counts),
+        'sourceReuse': dict(reuse_counts),
         'n4WithApprovedN5LinksCount': n4_with_n5_count,
         'mnemonicAssociationAnchorCount': sum(len(r['mnemonicAssociationAnchors']) for rows in batch_rows_all.values() for r in rows),
         'eligiblePhoneticClaimsInCandidates': sum(len(m['relationshipAssertions']) for m in manifests.values()),
         'eligiblePhoneticUniqueCharsInCandidates': sum(1 for rows in batch_rows_all.values() for r in rows if r['phoneticClaimsCount'] > 0),
+        'beforeAfterEdits': before_after_edits,
+        'resolvedFromNeedsEvidence': resolved_rows,
         'batchCounts': {
             k: {
                 'manifestVersion': manifests[k]['manifestVersion'],
                 'titleVi': editorial['batches'][k]['titleVi'],
                 'count': len(manifests[k]['batchNodeIds']),
+                'preservedPriorCount': len(editorial['batches'][k].get('priorCandidates', [])),
             }
             for k in ('batch1', 'batch2', 'batch3', 'batch4', 'batch5')
         },
@@ -849,6 +942,7 @@ def build_outputs(root=ROOT):
         'docs/research/phase10.5d2/N4_PHONETIC_FAMILIES.md': render_phonetic_markdown(phon_doc),
         'docs/research/phase10.5d2/n4-enrichment-summary.json': na.encode_json(summary_doc),
         'docs/research/phase10.5d2/WORKLOAD_AND_SOURCES_N4.md': render_workload_markdown(summary_doc),
+        'docs/research/phase10.5d2/N4_BEFORE_AFTER_EDITS.md': render_before_after_markdown(summary_doc),
         'docs/research/phase10.5d2/N4_NEEDS_EVIDENCE_AND_BACKLOG.md': render_needs_evidence_markdown(editorial, audit_doc),
     }
     for k in ('batch1', 'batch2', 'batch3', 'batch4', 'batch5'):
@@ -878,9 +972,11 @@ def main():
             'filesWritten': len(outputs),
             'totalN4': summary_doc['totalN4'],
             'candidateCount': summary_doc['candidateCount'],
+            'preservedPriorCount': summary_doc['preservedPriorCount'],
+            'editedCount': summary_doc['editedCount'],
             'needsEvidenceCount': summary_doc['needsEvidenceCount'],
             'classificationCounts169': summary_doc['classificationCounts169'],
-            'sourceReuse162': summary_doc['sourceReuse162'],
+            'sourceReuse': summary_doc['sourceReuse'],
             'publishedPrimaryChanges': 0,
             'automaticApprovals': 0,
             'externalLlmApiCalls': 0,

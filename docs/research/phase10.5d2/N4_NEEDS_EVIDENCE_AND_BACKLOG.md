@@ -1,18 +1,16 @@
 # Khoảng trống chứng cứ N4 (`needs-evidence`) & Backlog N5 — Phase 10.5D.2
 
-- **Tổng N4 giữ tại `needs-evidence`:** `5/169` chữ (không ép viết candidate khi thiếu cấu trúc KanjiVG đầy đủ).
+- **Tổng N4 giữ tại `needs-evidence`:** `3/169` chữ (đã giải quyết `痩`, `験` vào Batch 5; giữ `飲`, `飯`, `鳥` vì thiếu căn cứ full component theo schema).
 - **Backlog N5 (`無`):** Giữ nguyên trạng thái `needs-evidence`, không làm chậm tiến độ N4.
 
-## 5 chữ N4 giữ trạng thái `needs-evidence`
+## 3 chữ N4 giữ trạng thái `needs-evidence`
 
-| Chữ | Node ID | Số nét | Phân tích khoảng trống cấu trúc / nguồn | Ghi chú biểu âm nguồn |
-| :---: | --- | ---: | --- | --- |
-| 鳥 | `kanji-9CE5` | 11 | 7 nét phần thân chim phía trên không có node thành phần trong KanjiVG (chỉ có 灬 4 nét var=True có nghĩa Lửa ở dưới); tổng 11 nét (>6) nên không đạt simple-glyph và cũng không đạt no-useful-decomposition. | — |
-| 飲 | `kanji-98F2` | 12 | Bộ 飠 (8/12 nét = 67%) bị KanjiVG đánh dấu partial=true, chỉ còn 欠 (4 nét) là full occurrence; không đủ chứng cứ thành phần để tái tạo trọn chữ. | — |
-| 飯 | `kanji-98EF` | 12 | Bộ 飠 (8/12 nét = 67%) bị KanjiVG đánh dấu partial=true tương tự 飲; dù có nguồn biểu âm 反 (ハン) từ kanji-db-data & kanjium, vẫn giữ ở needs-evidence cho đến khi có occurrence 飠 đầy đủ. | kanji-db-data + kanjium ghi nhận 反 (ハン) với literal On overlap = [ハン]. |
-| 痩 | `kanji-75E9` | 12 | Phần 叟 (7 nét) và 日 (4 nét) bên phải bị đánh dấu partial=true, chỉ tách rời 申 + 又 thiếu liên kết nghĩa rõ ràng trong 12 nét. | — |
-| 験 | `kanji-9A13` | 18 | Phần 㑒 (8/18 nét) bên phải bị đánh dấu partial=true và chứa cụm 6 nét không nhãn trước khi tách vụn thành 人 + 一 + 口 + 人. | — |
+| Chữ | Node ID | Số nét | Định vị KanjiVG | Phân tích khoảng trống cấu trúc / nguồn | Ghi chú biểu âm nguồn |
+| :---: | --- | ---: | --- | --- | --- |
+| 飲 | `kanji-98F2` | 12 | `data/upstream/kanjivg.zip#kanji/098f2.svg (kvg:098f2-g1 kvg:element="飠" kvg:original="食" kvg:partial="true")` | KanjiVG đánh dấu bộ thực 飠 bên trái (kvg:098f2-g1, 8/12 nét = 67%, kvg:partial="true") nên không đủ full component; chỉ có 欠 (o2, 4s) ở phải là full occurrence và tổng 12 nét (>6) không đạt simple-glyph. | — |
+| 飯 | `kanji-98EF` | 12 | `data/upstream/kanjivg.zip#kanji/098ef.svg (kvg:098ef-g1 kvg:element="飠" kvg:original="食" kvg:partial="true")` | Tương tự 飲, bộ thực 飠 bên trái (kvg:098ef-g1, 8/12 nét = 67%) mang cờ kvg:partial="true" (khác với 館 có kvg:09928-g1 không partial). Không giả lập full component; giữ needs-evidence dù 反 (o2) có nguồn biểu âm. | kanji-db-data + kanjium ghi nhận 反 (ハン) với literal On overlap = [ハン]. |
+| 鳥 | `kanji-9CE5` | 11 | `data/upstream/kanjivg.zip#kanji/09ce5.svg (7 root strokes unlabeled + kvg:09ce5-g1 灬 var=true)` | 7 nét thân chim phía trên (s1..s7 trong kvg:09ce5) không có node thành phần KanjiVG; chỉ có 灬 (kvg:09ce5-g1, 4s, var=True, nghĩa "Lửa, bộ lửa") ở dưới. Tổng 11 nét (>6) không đạt simple-glyph lẫn no-useful-decomposition. | — |
 
 ## Backlog N5 (`無`)
 
-- **無 (`kanji-7121`):** Giữ nguyên trong backlog N5: 8/12 nét phần trên không có nhãn thành phần KanjiVG (chỉ có 灬 var=True ở dưới), tương đồng với 鳥 ở N4; chưa bổ sung candidate do không đạt simple-glyph (<=6 nét) lẫn no-useful-decomposition.
+- **無 (`kanji-7121`):** `data/upstream/kanjivg.zip#kanji/07121.svg (kvg:07121-g1 unnamed 8s + kvg:07121-g4 灬 4s var=true)` — Giữ nguyên trong backlog N5: cụm trên kvg:07121-g1 (8/12 nét) không mang nhãn thành phần (chỉ tách rời nét phụ 丿 o2, 一 o3) còn 灬 ở dưới mang nghĩa Lửa. Tổng 12 nét (>6) không đạt simple-glyph lẫn no-useful-decomposition; không làm chậm N4.

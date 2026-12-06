@@ -1,55 +1,413 @@
 {
   "schemaVersion": 1,
-  "phase": "10.5D.2",
+  "phase": "10.5D.2-final-n4-editorial-review",
   "totalN4": 169,
   "retainedPublishedN4": 2,
-  "candidateCount": 162,
-  "needsEvidenceCount": 5,
+  "candidateCount": 164,
+  "preservedPriorCount": 33,
+  "editedCount": 33,
+  "retainedUnchangedCount": 129,
+  "needsEvidenceCount": 3,
   "classificationCounts169": {
     "retain": 2,
     "format": 0,
     "licensed-reuse": 74,
-    "editorial-rework": 71,
+    "editorial-rework": 73,
     "shape-image": 17,
-    "needs-evidence": 5
+    "needs-evidence": 3
   },
   "candidateCategoryCounts": {
     "shape-image": 17,
-    "component-association": 145
+    "component-association": 147
   },
-  "sourceReuse162": {
+  "sourceReuse": {
     "derive-from-licensed-kai": 87,
-    "derive-from-legacy": 75
+    "derive-from-legacy": 77
   },
   "n4WithApprovedN5LinksCount": 106,
-  "mnemonicAssociationAnchorCount": 92,
+  "mnemonicAssociationAnchorCount": 105,
   "eligiblePhoneticClaimsInCandidates": 31,
   "eligiblePhoneticUniqueCharsInCandidates": 19,
+  "beforeAfterEdits": [
+    {
+      "batchKey": "batch1",
+      "nodeId": "kanji-5915",
+      "character": "夕",
+      "beforeId": "kanji-5915:mnemonic:10.5b:9f5990340b90b631",
+      "beforeTextVi": "Ba nét nghiêng ôm một chấm nhỏ bên trong như vầng trăng non lúc chiều tối (夕).",
+      "afterId": "kanji-5915:mnemonic:10.5b:8ae9921c3a1cf75e",
+      "afterTextVi": "Hai nét cong nghiêng ôm lấy một chấm nhỏ bên trong như vầng trăng non lúc chiều tối (夕).",
+      "reasonVi": "Sửa mô tả sai số nét (3 nét gồm 2 nét nghiêng + 1 chấm)."
+    },
+    {
+      "batchKey": "batch1",
+      "nodeId": "kanji-624B",
+      "character": "手",
+      "beforeId": "kanji-624B:mnemonic:10.5b:a498d4f06163f3cb",
+      "beforeTextVi": "Ba vạch cắt ngang trục sổ có móc ở đáy như lòng bàn tay (手) đang xòe các ngón.",
+      "afterId": "kanji-624B:mnemonic:10.5b:c9c24521fde09b8e",
+      "afterTextVi": "Một nét phẩy đỉnh cùng hai vạch ngang cắt qua trục sổ có móc ở giữa như bàn tay (手) xòe ngón.",
+      "reasonVi": "Phân biệt chính xác nét phẩy đỉnh và 2 nét ngang bên dưới."
+    },
+    {
+      "batchKey": "batch1",
+      "nodeId": "kanji-7ACB",
+      "character": "立",
+      "beforeId": "kanji-7ACB:mnemonic:10.5b:6ff49e52dbcfdae6",
+      "beforeTextVi": "Người dang hai chân đứng thẳng vững chãi trên nét ngang mặt đất tạo chữ đứng (立).",
+      "afterId": "kanji-7ACB:mnemonic:10.5b:911c35519880df5a",
+      "afterTextVi": "Đầu chấm và vai ngang phía trên hai nét đứng vững trên vạch ngang mặt đất tạo chữ đứng (立).",
+      "reasonVi": "Mô tả tường minh đủ 5 nét cho simple-glyph 立."
+    },
+    {
+      "batchKey": "batch1",
+      "nodeId": "kanji-4E16",
+      "character": "世",
+      "beforeId": "kanji-4E16:mnemonic:10.5b:605feb5252ad0bff",
+      "beforeTextVi": "Ba nét đứng nối hai thanh ngang thành nhiều nhịp năm nối tiếp tạo thế giới (世).",
+      "afterId": "kanji-4E16:mnemonic:10.5b:023734a61f24c9e8",
+      "afterTextVi": "Hai nét sổ đứng cắt qua vạch ngang trên, nối bằng nét ngang ngắn ở giữa và nét sổ trái gập ngang bao đáy tạo chữ thế giới (世).",
+      "reasonVi": "Sửa chính xác hình thái 5 nét của 世."
+    },
+    {
+      "batchKey": "batch1",
+      "nodeId": "kanji-4EE5",
+      "character": "以",
+      "beforeId": "kanji-4EE5:mnemonic:10.5b:b8d89ad9451581dc",
+      "beforeTextVi": "Một người (人) nghiêng mình cầm thêm công cụ hai vạch và một chấm để lấy làm phương tiện bằng (以).",
+      "afterId": "kanji-4EE5:mnemonic:10.5b:b2b77f1d3fd1477e",
+      "afterTextVi": "Bên trái có nét sổ hất lên kèm một chấm nhỏ (丶), bên phải là dáng người (人) cầm vật làm phương tiện bằng (以).",
+      "reasonVi": "Sửa mô tả 2 nét trái của 以 cho sát hình nét thực tế."
+    },
+    {
+      "batchKey": "batch1",
+      "nodeId": "kanji-5C11",
+      "character": "少",
+      "beforeId": "kanji-5C11:mnemonic:10.5b:4a397754152760b8",
+      "beforeTextVi": "Vốn đã nhỏ (小) lại bớt thêm một nét phẩy (丿) nên chỉ còn một ít (少).",
+      "afterId": "kanji-5C11:mnemonic:10.5b:e5998edb3821d50b",
+      "afterTextVi": "Chữ nhỏ (小) có thêm một nét phẩy dài (丿) quét chéo bên dưới như gạt bớt đi cho còn một ít (少).",
+      "reasonVi": "Làm rõ hình khối & vị trí nét 丿 quét chéo bên dưới 小."
+    },
+    {
+      "batchKey": "batch1",
+      "nodeId": "kanji-4E0D",
+      "character": "不",
+      "beforeId": "kanji-4E0D:mnemonic:10.5b:adb4731995265935",
+      "beforeTextVi": "Một (一) thanh chắn ngang đặt trên nét sổ (丨) và phẩy xiên (丿) chặn lại mang nghĩa không (不).",
+      "afterId": "kanji-4E0D:mnemonic:10.5b:015de27000eea4da",
+      "afterTextVi": "Dưới thanh ngang (一) có trục sổ (丨) đứng giữa, hai bên là nét phẩy (丿) và một nét chấm tỏa xuống chặn lối mang nghĩa không (不).",
+      "reasonVi": "Bổ sung nét chấm thứ 4 còn thiếu trong câu mẹo để tái tạo đủ 4/4 nét."
+    },
+    {
+      "batchKey": "batch2",
+      "nodeId": "kanji-7D19",
+      "character": "紙",
+      "beforeId": "kanji-7D19:mnemonic:10.5b:617d3c874dffd99f",
+      "beforeTextVi": "Các sợi chỉ (糸) dệt mịn ghép theo từng lớp họ hàng (氏) cán mỏng thành tờ giấy (紙).",
+      "afterId": "kanji-7D19:mnemonic:10.5b:50ee103f38ef004e",
+      "afterTextVi": "Từ những sợi chỉ (糸) mảnh ghép cạnh chữ dòng họ (氏) tạo thành tờ giấy (紙) ghi chép gia phả.",
+      "reasonVi": "Cải thiện tự nhiên ngữ nghĩa kết hợp với thành phần 氏 và biểu âm シ."
+    },
+    {
+      "batchKey": "batch2",
+      "nodeId": "kanji-670D",
+      "character": "服",
+      "beforeId": "kanji-670D:mnemonic:10.5b:ea897f64292bc7b0",
+      "beforeTextVi": "Bên phần thân hình trăng (月), bàn tay (又) cầm chiếc ấn (卩) chỉnh trang bộ quần áo (服).",
+      "afterId": "kanji-670D:mnemonic:10.5b:f1466c5745c27329",
+      "afterTextVi": "Bên khung hình trăng (月) là nét gập (卩) đặt trên bàn tay (又) đang chỉnh trang bộ quần áo (服).",
+      "reasonVi": "Tránh gán nghĩa \"chiếc ấn\" gây gượng trong ngữ cảnh mặc quần áo."
+    },
+    {
+      "batchKey": "batch3",
+      "nodeId": "kanji-8005",
+      "character": "者",
+      "beforeId": "kanji-8005:mnemonic:10.5b:e19d7d87e634d388",
+      "beforeTextVi": "Phía trên phần đất (土) kéo dài nét mũ xuống chiếu sáng xuống ngày (日) để chỉ người (者).",
+      "afterId": "kanji-8005:mnemonic:10.5b:f0d2e74c0e5949c6",
+      "afterTextVi": "Bên trên có chữ đất (土) kèm một nét phẩy dài vắt chéo, bên dưới đặt chữ ngày (日) để chỉ một người (者) làm việc.",
+      "reasonVi": "Cải thiện câu trực quan dễ viết đúng cả 8 nét không nhầm thành 土 + 日 (7 nét)."
+    },
+    {
+      "batchKey": "batch3",
+      "nodeId": "kanji-9752",
+      "character": "青",
+      "beforeId": "kanji-9752:mnemonic:10.5b:b0f0ca230f2bb5d6",
+      "beforeTextVi": "Bốn nét cành lá xanh mọc phía trên vầng trăng (月) tạo màu xanh lam (青).",
+      "afterId": "kanji-9752:mnemonic:10.5b:4f38342abcd26b5c",
+      "afterTextVi": "Ba vạch ngang xuyên trục sổ đứng ở trên cùng vầng trăng (月) ở dưới tạo màu xanh lam (青).",
+      "reasonVi": "Sửa mô tả không sát hình và tránh suy diễn nghĩa cho thành phần 龶 chưa có nghĩa."
+    },
+    {
+      "batchKey": "batch3",
+      "nodeId": "kanji-58F2",
+      "character": "売",
+      "beforeId": "kanji-58F2:mnemonic:10.5b:6d205a7c50de242d",
+      "beforeTextVi": "Phía trên quầy đứng (士) dưới mái che (冖) mở ra đôi chân (儿) bước chào bán (売).",
+      "afterId": "kanji-58F2:mnemonic:10.5b:bb0dd29d7e938565",
+      "afterTextVi": "Trên cùng là quầy đứng (士), giữa có mái che (冖), dưới cùng là đôi chân (儿) bước ra chào bán (売).",
+      "reasonVi": "Làm rõ phân tầng trên-giữa-dưới của 7 nét chữ 売."
+    },
+    {
+      "batchKey": "batch3",
+      "nodeId": "kanji-5207",
+      "character": "切",
+      "beforeId": "kanji-5207:mnemonic:10.5b:0cb4d2a9b655a274",
+      "beforeTextVi": "Vung lưỡi dao (刀) cắt dứt khoát qua số bảy (七) nét tạo thành hành động cắt (切).",
+      "afterId": "kanji-5207:mnemonic:10.5b:b790655603d707d1",
+      "afterTextVi": "Dùng lưỡi dao (刀) cắt dứt khoát món đồ thành bảy (七) phần rời nhau tạo chữ cắt (切).",
+      "reasonVi": "Thay câu \"cắt qua số bảy nét\" bằng diễn đạt tiếng Việt tự nhiên."
+    },
+    {
+      "batchKey": "batch3",
+      "nodeId": "kanji-697D",
+      "character": "楽",
+      "beforeId": "kanji-697D:mnemonic:10.5b:a3de526e3073c287",
+      "beforeTextVi": "Ô đèn trắng (白) có hai chấm vẩy (冫) treo trên tán cây (木) báo ngày hội vui (楽) vẻ.",
+      "afterId": "kanji-697D:mnemonic:10.5b:14cbcd733abae405",
+      "afterTextVi": "Ô đèn trắng (白) kẹp giữa hai chấm (冫) bên trái và cặp nét đối xứng bên phải, treo trên tán cây (木) báo ngày hội vui (楽).",
+      "reasonVi": "Làm rõ cặp nét đối xứng bên phải chữ 白 để tái tạo đủ 13 nét."
+    },
+    {
+      "batchKey": "batch3",
+      "nodeId": "kanji-958B",
+      "character": "開",
+      "beforeId": "kanji-958B:mnemonic:10.5b:7ecb5981cb652401",
+      "beforeTextVi": "Qua cánh cổng (門) thấy hai thanh chắn cài cột phơi (干) cùng một nét phẩy vừa được nhấc ra để mở (開).",
+      "afterId": "kanji-958B:mnemonic:10.5b:ef60e2922bf09ef2",
+      "afterTextVi": "Bên trong cánh cổng (門) có một nét phẩy bên trái ghép cùng hình chữ can (干) như hai tay đẩy then để mở (開).",
+      "reasonVi": "Sửa diễn đạt gượng \"hai thanh chắn cài cột phơi\"."
+    },
+    {
+      "batchKey": "batch3",
+      "nodeId": "kanji-9280",
+      "character": "銀",
+      "beforeId": "kanji-9280:mnemonic:10.5b:0186ab1ed4443554",
+      "beforeTextVi": "Thỏi kim loại quý màu vàng (金) nằm ở hướng dừng ánh (艮) lấp lánh ánh trắng của bạc (銀).",
+      "afterId": "kanji-9280:mnemonic:10.5b:871b1fe4a9625f57",
+      "afterTextVi": "Thứ kim loại quý (金) đứng ngay sau mức dừng (艮) dưới vàng chính là bạc (銀).",
+      "reasonVi": "Sửa diễn đạt khó hiểu \"hướng dừng ánh\", dùng mnemonic-association rõ ràng cho 金 và 艮."
+    },
+    {
+      "batchKey": "batch4",
+      "nodeId": "kanji-696D",
+      "character": "業",
+      "beforeId": "kanji-696D:mnemonic:10.5b:7b6fe8cf850c7999",
+      "beforeTextVi": "Dựng giá chổi trên bệ đứng (业) cùng các tầng ngang trên thân cây (木) tạo thành xưởng nghề nghiệp (業).",
+      "afterId": "kanji-696D:mnemonic:10.5b:7d0906347e43728b",
+      "afterTextVi": "Trên đỉnh là cụm bệ năm nét (业), giữa có hai nét chấm cùng hai vạch ngang xếp trên gốc cây (木) tạo nên xưởng nghề nghiệp (業).",
+      "reasonVi": "Bổ sung cụ thể 2 nét chấm + 2 vạch ngang nằm giữa 业 và 木."
+    },
+    {
+      "batchKey": "batch4",
+      "nodeId": "kanji-9B5A",
+      "character": "魚",
+      "beforeId": "kanji-9B5A:mnemonic:10.5b:4e22138dc366c760",
+      "beforeTextVi": "Đầu nhọn (𠂊) nối thân ruộng lúa (田) chia vảy và bốn chấm đuôi quẫy (灬) thành con cá (魚).",
+      "afterId": "kanji-9B5A:mnemonic:10.5b:97d2c215bbf57507",
+      "afterTextVi": "Đầu nhọn (𠂊) nối thân ô vảy như thửa ruộng (田) cùng bốn chấm đuôi quẫy (灬) thành con cá (魚).",
+      "reasonVi": "Cải thiện ngữ điệu câu mô tả tiếng Việt."
+    },
+    {
+      "batchKey": "batch4",
+      "nodeId": "kanji-54C1",
+      "character": "品",
+      "beforeId": "kanji-54C1:mnemonic:10.5b:5b861eafd2eeb645",
+      "beforeTextVi": "Ba ô miệng (口) xếp thành tháp kiểm tra chất lượng của từng món hàng hóa (品).",
+      "afterId": "kanji-54C1:mnemonic:10.5b:da311587bbcd9107",
+      "afterTextVi": "Ba ô miệng (口) xếp hình tam giác một trên hai dưới như các kiện hàng hóa (品).",
+      "reasonVi": "Bổ sung vị trí tam giác cho 3 ô 口 của 品."
+    },
+    {
+      "batchKey": "batch4",
+      "nodeId": "kanji-601D",
+      "character": "思",
+      "beforeId": "kanji-601D:mnemonic:10.5b:bdc3e099d85a8d3c",
+      "beforeTextVi": "Ô ruộng tâm trí (田) đặt ngay trên trái tim (心) cùng nhịp suy nghĩ (思).",
+      "afterId": "kanji-601D:mnemonic:10.5b:51d735ab7c6f382c",
+      "afterTextVi": "Mảnh ruộng (田) ý tưởng đặt ngay phía trên trái tim (心) để cùng suy nghĩ (思).",
+      "reasonVi": "Phân biệt nghĩa vật lý của 田 với liên tưởng ý tưởng, tiếng Việt tự nhiên hơn."
+    },
+    {
+      "batchKey": "batch4",
+      "nodeId": "kanji-671D",
+      "character": "朝",
+      "beforeId": "kanji-671D:mnemonic:10.5b:92006c7fc2e4935c",
+      "beforeTextVi": "Mười (十) tia bình minh rọi mặt trời (日) qua mười (十) vầng trăng (月) tàn báo buổi sáng (朝).",
+      "afterId": "kanji-671D:mnemonic:10.5b:79c387ed50046399",
+      "afterTextVi": "Trên và dưới mặt trời (日) đều có chữ mười (十), bên cạnh vẫn còn vầng trăng (月) mờ lúc buổi sáng (朝).",
+      "reasonVi": "Loại bỏ hình ảnh gượng ép \"mười vầng trăng\", giữ nguyên multi-occurrence 十 × 2 + 日 + 月."
+    },
+    {
+      "batchKey": "batch4",
+      "nodeId": "kanji-6B7B",
+      "character": "死",
+      "beforeId": "kanji-6B7B:mnemonic:10.5b:16900eddd7ee3ee5",
+      "beforeTextVi": "Mảnh xương tàn (歹) đặt cạnh chiếc thìa (匕) lật ngược báo hiệu sự ngừng thở là cái chết (死).",
+      "afterId": "kanji-6B7B:mnemonic:10.5b:4a7f85c875050c9c",
+      "afterTextVi": "Bên phần xương trơ (歹) có dáng nét gập ngồi (匕) lặng yên, báo hiệu cái chết (死).",
+      "reasonVi": "Loại bỏ hình ảnh gượng ép \"chiếc thìa lật ngược\", mô tả nét 匕 tự nhiên hơn."
+    },
+    {
+      "batchKey": "batch4",
+      "nodeId": "kanji-65B0",
+      "character": "新",
+      "beforeId": "kanji-65B0:mnemonic:10.5b:fd253df521023333",
+      "beforeTextVi": "Đứng (立) dùng rìu (斤) đẽo thân cây (木) tươi để tạo nên món đồ mới (新).",
+      "afterId": "kanji-65B0:mnemonic:10.5b:6299cfa23662d7f6",
+      "afterTextVi": "Bên trái có dáng đứng (立) trên thân cây (木), bên phải dùng chiếc rìu (斤) đẽo gỗ tươi làm đồ mới (新).",
+      "reasonVi": "Chỉ rõ vị trí trái-phải của 立/木 và 斤."
+    },
+    {
+      "batchKey": "batch4",
+      "nodeId": "kanji-5225",
+      "character": "別",
+      "beforeId": "kanji-5225:mnemonic:10.5b:04ce510249c23c1d",
+      "beforeTextVi": "Dùng lưỡi dao (刂) sắc tách phần miệng (口) khỏi khung bọc (勹) bên trái để phân tách ra (別).",
+      "afterId": "kanji-5225:mnemonic:10.5b:af56d116caa9c567",
+      "afterTextVi": "Bên trái có miệng (口) đặt trên khung gập (勹), bên phải dùng lưỡi dao (刂) cắt để tách ra (別).",
+      "reasonVi": "Mô tả đúng vị trí trên/dưới ở vế trái và lưỡi dao ở vế phải."
+    },
+    {
+      "batchKey": "batch5",
+      "nodeId": "kanji-65C5",
+      "character": "旅",
+      "beforeId": "kanji-65C5:mnemonic:10.5b:9788505835b7a85f",
+      "beforeTextVi": "Theo lá cờ chỉ phương hướng (方), một nhóm người (亻) đứng cạnh dấu vẫy (𠂉) xếp hàng hai nét dưới chân lên đường du lịch (旅).",
+      "afterId": "kanji-65C5:mnemonic:10.5b:491677e7ef64d841",
+      "afterTextVi": "Bên trái có cờ chỉ phương hướng (方), bên phải dưới nét mái nghiêng (𠂉) là người (亻) bước thêm hai nét chân đi du lịch (旅).",
+      "reasonVi": "Loại bỏ diễn đạt lủng củng ở v1, giúp tái tạo rõ nét 10 nét của 旅."
+    },
+    {
+      "batchKey": "batch5",
+      "nodeId": "kanji-5F37",
+      "character": "強",
+      "beforeId": "kanji-5F37:mnemonic:10.5b:5276a4bc6196d6f7",
+      "beforeTextVi": "Cây cung (弓) căng thẳng cùng góc giữ (厶) và thân sâu (虫) cuộn cứng biểu thị sức mạnh (強).",
+      "afterId": "kanji-5F37:mnemonic:10.5b:be63a0810c42b124",
+      "afterTextVi": "Bên trái là cây cung (弓) căng cứng, bên phải có nét gấp (厶) đặt trên con côn trùng (虫) biểu thị sự mạnh (強) mẽ.",
+      "reasonVi": "Sửa cụm \"cùng góc giữ và thân sâu cuộn cứng\" cho rõ vị trí trái-trên-dưới."
+    },
+    {
+      "batchKey": "batch5",
+      "nodeId": "kanji-65CF",
+      "character": "族",
+      "beforeId": "kanji-65CF:mnemonic:10.5b:c2b310daede85807",
+      "beforeTextVi": "Cả đội cùng đứng dưới ngọn cờ phương hướng (方), giương cao mũi tên (矢) bên dấu (𠂉) báo cùng gia đình (族).",
+      "afterId": "kanji-65CF:mnemonic:10.5b:a7e11083dc855301",
+      "afterTextVi": "Bên trái có lá cờ chỉ phương hướng (方), bên phải là nét mái nghiêng (𠂉) che trên mũi tên (矢) quy tụ cả gia đình (族).",
+      "reasonVi": "Sửa nhãn mơ hồ \"dấu (𠂉)\", mô tả rõ vị trí trái-trên-dưới."
+    },
+    {
+      "batchKey": "batch5",
+      "nodeId": "kanji-60AA",
+      "character": "悪",
+      "beforeId": "kanji-60AA:mnemonic:10.5b:bb50197340bc3d7b",
+      "beforeTextVi": "Đặt khối đứng sau (亜) nặng trĩu lên trên trái tim (心) sinh ra cảm xúc xấu (悪) xa.",
+      "afterId": "kanji-60AA:mnemonic:10.5b:5cc34b66185ca38f",
+      "afterTextVi": "Khối chữ á (亜) nặng nề đè thẳng lên trên trái tim (心) sinh ra điều xấu (悪).",
+      "reasonVi": "Loại bỏ nghĩa từ điển gượng \"khối đứng sau (亜)\"."
+    },
+    {
+      "batchKey": "batch5",
+      "nodeId": "kanji-5802",
+      "character": "堂",
+      "beforeId": "kanji-5802:mnemonic:10.5b:7321bdd838d2c04a",
+      "beforeTextVi": "Mái nhà rộng vẫn còn coi trọng (尚) dựng vững chãi trên nền đất (土) làm tòa hội trường (堂).",
+      "afterId": "kanji-5802:mnemonic:10.5b:60e5b669afa54ec9",
+      "afterTextVi": "Ba nét chóp (⺌) trên khung mái (冂) che khung cửa (口), tất cả dựng trên nền đất (土) thành hội trường (堂).",
+      "reasonVi": "Loại bỏ lỗi dịch nguyên nghĩa từ điển của 尚 thành câu tối nghĩa; tái tạo chính xác 11/11 nét."
+    },
+    {
+      "batchKey": "batch5",
+      "nodeId": "kanji-7740",
+      "character": "着",
+      "beforeId": "kanji-7740:mnemonic:10.5b:2cdec9c558d44ee5",
+      "beforeTextVi": "Chú cừu (羊) bước chầm chậm ngang phẩy (丿) chạm ngay trước con mắt (目) khi mặc (着) hay tới nơi.",
+      "afterId": "kanji-7740:mnemonic:10.5b:3f6d29bb3d38efcd",
+      "afterTextVi": "Bộ lông cừu (羊) khoác nghiêng theo nét phẩy dài (丿) phủ xuống che bên trên con mắt (目) như lúc mặc (着) áo.",
+      "reasonVi": "Tạo hình ảnh \"mặc áo\" tự nhiên gắn kết 羊 + 丿 + 目 và làm rõ hình dạng variant 羊."
+    },
+    {
+      "batchKey": "batch5",
+      "nodeId": "kanji-6F22",
+      "character": "漢",
+      "beforeId": "kanji-6F22:mnemonic:10.5b:1e58779ef231c843",
+      "beforeTextVi": "Bên dòng nước (氵) là dải cỏ (艹) mọc cạnh miệng (口) người (夫) nơi phát tích chữ Hán (漢).",
+      "afterId": "kanji-6F22:mnemonic:10.5b:cf9b54bb1a64b24b",
+      "afterTextVi": "Bên dòng nước (氵) là cụm cỏ (艹) xếp trên cái miệng (口) và dáng người (夫) tạo nên chữ Hán (漢).",
+      "reasonVi": "Làm rõ cấu trúc 3 tầng dọc ở bên phải chữ 漢."
+    },
+    {
+      "batchKey": "batch5",
+      "nodeId": "kanji-8CEA",
+      "character": "質",
+      "beforeId": "kanji-8CEA:mnemonic:10.5b:001ffbf32ded752b",
+      "beforeTextVi": "Đem hai chiếc rìu (斤) cân đo lại giá trị vật quý (貝) để thẩm định chất lượng (質).",
+      "afterId": "kanji-8CEA:mnemonic:10.5b:9746d18202d60fb3",
+      "afterTextVi": "Hai chiếc rìu (斤) xếp song song bên trên món vật quý (貝) để cân đo chất lượng (質).",
+      "reasonVi": "Xác định rõ vị trí hai chiếc rìu 斤 đặt song song bên trên 貝."
+    },
+    {
+      "batchKey": "batch5",
+      "nodeId": "kanji-89AA",
+      "character": "親",
+      "beforeId": "kanji-89AA:mnemonic:10.5b:f256dfe3559ea1e2",
+      "beforeTextVi": "Đứng (立) tựa bên gốc cây (木) ngóng mắt nhìn thấy (見) bóng dáng người thân (親) trở về.",
+      "afterId": "kanji-89AA:mnemonic:10.5b:8cea028c906e68c1",
+      "afterTextVi": "Bên trái có người đứng (立) trên tán cây (木), bên phải chăm chú nhìn thấy (見) bóng dáng người thân (親) từ xa.",
+      "reasonVi": "Chỉ rõ vị trí trái-trên-dưới của 立/木 và 見 ở bên phải."
+    }
+  ],
+  "resolvedFromNeedsEvidence": [
+    {
+      "batchKey": "batch5",
+      "nodeId": "kanji-75E9",
+      "character": "痩",
+      "id": "kanji-75E9:mnemonic:10.5b:55c63c59bce553d4",
+      "textVi": "Trong mái bệnh (疒), thân người mảnh khảnh như khung chữ thân (申) đặt trên bàn tay (又) nên ngày càng gầy đi (痩).",
+      "reasonVi": "Giải quyết từ needs-evidence nhờ 3 full occurrence 疒 (5s) + 申 (5s) + 又 (2s) = 12/12 nét."
+    },
+    {
+      "batchKey": "batch5",
+      "nodeId": "kanji-9A13",
+      "character": "験",
+      "id": "kanji-9A13:mnemonic:10.5b:4e0798e7bbddcf13",
+      "textVi": "Bên trái là con ngựa (馬), bên phải dưới mái người (人) có một (一) vạch ngang, cái miệng (口) hô lệnh và dáng người (人) chạy thử để kiểm chứng (験).",
+      "reasonVi": "Giải quyết từ needs-evidence nhờ 馬 (10s) + 人/一/口/人 (8s) phủ kín 18/18 nét không dùng partial."
+    }
+  ],
   "batchCounts": {
     "batch1": {
       "manifestVersion": "10.5d2-n4-batch1",
       "titleVi": "N4 Batch 1 — Nền tảng tầng 0 (11 chữ đơn 0-thành-phần + 6 gợi hình <=6 nét + 16 nền tảng N4)",
-      "count": 33
+      "count": 33,
+      "preservedPriorCount": 7
     },
     "batch2": {
       "manifestVersion": "10.5d2-n4-batch2",
       "titleVi": "N4 Batch 2 — Họ biểu âm có nguồn (19 chữ) & tổ hợp N5 nền tảng (14 chữ)",
-      "count": 33
+      "count": 33,
+      "preservedPriorCount": 2
     },
     "batch3": {
       "manifestVersion": "10.5d2-n4-batch3",
       "titleVi": "N4 Batch 3 — Tổ hợp tầng 0 mở rộng (33 chữ)",
-      "count": 33
+      "count": 33,
+      "preservedPriorCount": 7
     },
     "batch4": {
       "manifestVersion": "10.5d2-n4-batch4",
       "titleVi": "N4 Batch 4 — Chữ tầng 1 & đa vị trí N5+N4 (33 chữ)",
-      "count": 33
+      "count": 33,
+      "preservedPriorCount": 8
     },
     "batch5": {
       "manifestVersion": "10.5d2-n4-batch5",
       "titleVi": "N4 Batch 5 — Chữ tầng 1 hoàn thiện & tầng 2 phụ thuộc sâu (30 chữ)",
-      "count": 30
+      "count": 32,
+      "preservedPriorCount": 9
     }
   },
   "automaticApprovals": 0,
@@ -59,6 +417,7 @@
     "nodeId": "kanji-7121",
     "character": "無",
     "status": "needs-evidence",
-    "notesVi": "Giữ nguyên trong backlog N5: 8/12 nét phần trên không có nhãn thành phần KanjiVG (chỉ có 灬 var=True ở dưới), tương đồng với 鳥 ở N4; chưa bổ sung candidate do không đạt simple-glyph (<=6 nét) lẫn no-useful-decomposition."
+    "kanjivgEvidence": "data/upstream/kanjivg.zip#kanji/07121.svg (kvg:07121-g1 unnamed 8s + kvg:07121-g4 灬 4s var=true)",
+    "notesVi": "Giữ nguyên trong backlog N5: cụm trên kvg:07121-g1 (8/12 nét) không mang nhãn thành phần (chỉ tách rời nét phụ 丿 o2, 一 o3) còn 灬 ở dưới mang nghĩa Lửa. Tổng 12 nét (>6) không đạt simple-glyph lẫn no-useful-decomposition; không làm chậm N4."
   }
 }

@@ -12,6 +12,14 @@
 - `phonetic-relationship`: Quan hệ biểu âm có nguồn (kanji-db-data / kanjium CC BY-SA 4.0) kèm trùng âm On hiện đại KANJIDIC2 và 1 full KanjiVG occurrence.
 - `historical-etymology`: Lịch sử cấu tạo chữ Hán cổ — ngoài phạm vi suy diễn nếu thiếu nguồn Nhật chuẩn.
 
+## Liên kết họ biểu âm N5–N4 nổi bật (giữ nguyên snapshot 85 primary đã xuất bản)
+
+- `寺 (ジ)`: **時** (`N5`, đã xuất bản ở `10.5d1-n5-batch1-approved`) ↔ **持** (`N4` Batch 2 candidate mới).
+- `門 (モン)`: **聞** (`N5`, đã xuất bản ở `10.5b-approved-1`) ↔ **問** (`N4`, đã xuất bản ở `10.5b-approved-1`).
+- `九 (キュウ・ク)`: **九** (`N5`, đã xuất bản ở `10.5d1-n5-batch2-approved`) ↔ **究** (`N4` Batch 2 candidate mới).
+- `代 (タイ)`: **代** (`N4` Batch 1 candidate mới) ↔ **貸** (`N4` Batch 2 candidate mới).
+- Lưu ý: không tự cập nhật snapshot của 85 primary đã xuất bản để thêm quan hệ mới và không suy diễn âm On chỉ từ thành phần tương tự.
+
 ## Các họ biểu âm hợp lệ trong N4 (kết nối N5 đã xuất bản nếu có)
 
 | Thành phần biểu âm | Cấp thành phần | Âm On thành phần | Chữ N4 (On trùng · nguồn) | Liên kết N5 liên quan |

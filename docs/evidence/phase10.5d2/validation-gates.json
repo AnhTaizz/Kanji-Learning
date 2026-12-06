@@ -1,8 +1,8 @@
 {
   "checkedOn": "2026-12-06",
-  "phase": "10.5D.2-n4-mnemonic-enrichment-draft",
+  "phase": "10.5D.2-final-n4-editorial-review",
   "originMain": "c0f34cd078fc29781144b0ab19d0b3a2f7d96e9c",
-  "trackedFilesOnBaseline": 2500,
+  "reviewedBaselineCommit": "92816a2d38e674dfae31d2276d4561150602ba78",
   "activePublication": {
     "catalogVersion": "10.5d1-n5-batch4-approved",
     "publishedPrimary": 85,
@@ -15,34 +15,39 @@
   "n4Summary": {
     "totalN4": 169,
     "retainedPublishedN4": 2,
-    "candidateCount": 162,
-    "needsEvidenceCount": 5,
-    "retainedNeedsEvidenceCharacters": ["飲", "飯", "鳥", "痩", "験"],
+    "candidateCount": 164,
+    "retainedUnchangedCount": 129,
+    "editedCount": 33,
+    "preservedPriorCount": 33,
+    "resolvedNeedsEvidenceCount": 2,
+    "resolvedCharacters": ["痩", "験"],
+    "needsEvidenceCount": 3,
+    "retainedNeedsEvidenceCharacters": ["飲", "飯", "鳥"],
     "batchCounts": {
       "batch1": 33,
       "batch2": 33,
       "batch3": 33,
       "batch4": 33,
-      "batch5": 30
+      "batch5": 32
     },
     "classificationCounts169": {
       "retain": 2,
       "format": 0,
       "licensed-reuse": 74,
-      "editorial-rework": 71,
+      "editorial-rework": 73,
       "shape-image": 17,
-      "needs-evidence": 5
+      "needs-evidence": 3
     },
     "candidateCategoryCounts": {
       "shape-image": 17,
-      "component-association": 145
+      "component-association": 147
     },
-    "sourceReuse162": {
+    "sourceReuse": {
       "derive-from-licensed-kai": 87,
-      "derive-from-legacy": 75
+      "derive-from-legacy": 77
     },
     "n4WithApprovedN5LinksCount": 106,
-    "mnemonicAssociationAnchorCount": 92,
+    "mnemonicAssociationAnchorCount": 105,
     "eligiblePhoneticClaimsInCandidates": 31,
     "eligiblePhoneticUniqueCharsInCandidates": 19,
     "n5BacklogKept": ["無"],
@@ -62,30 +67,32 @@
       "unchanged": true
     },
     "manifests": {
-      "docs/research/phase10.5d2/n4-batch1-enrichment-manifest.json": "1694ca4c98980249c2851bae7200b94e33b5dc07bb7116f509daf24093dd3ab4",
-      "docs/research/phase10.5d2/n4-batch2-enrichment-manifest.json": "a36cf6ffabd868abcff4a1e96fdcc9526a159427d918e851c580ccfe8a1aa5b5",
-      "docs/research/phase10.5d2/n4-batch3-enrichment-manifest.json": "28c7206c6b914d503d49913571c68a23f60a4f1b39fc0b1e93fddb1f34493c3f",
-      "docs/research/phase10.5d2/n4-batch4-enrichment-manifest.json": "eece96993ce8c1c25ee13afbdba16c013d6a6224b4c58a289681fa146cdb0385",
-      "docs/research/phase10.5d2/n4-batch5-enrichment-manifest.json": "3a0e83de914195ea1cea8fc540dcd4970e16991694782fb47971d2e3f67cedff"
+      "docs/research/phase10.5d2/n4-batch1-enrichment-manifest.json": "ee56cf3496e1f4926eb7f7c8a7da1e965a7ecedb304e9cdd640eba1da26af9e0",
+      "docs/research/phase10.5d2/n4-batch2-enrichment-manifest.json": "b50a4c209ab9cd17b49321286ff1e9424ff2f1abdc3733f6d447751ba964ba7b",
+      "docs/research/phase10.5d2/n4-batch3-enrichment-manifest.json": "220edeef1cde4238e7895fc81d109b852869961be25bd09dab194c1e671f8ac3",
+      "docs/research/phase10.5d2/n4-batch4-enrichment-manifest.json": "785146742b95ce0e2663e2bbf3778a9ab68486521423716c892949511cc2c3ca",
+      "docs/research/phase10.5d2/n4-batch5-enrichment-manifest.json": "f09eb2c717e08c33c8de29e8cdaa936e01407367178b23f4daff122b815618b3"
     },
     "reviewAndResearchDocs": {
-      "docs/research/phase10.5d2/OWNER_REVIEW_N4_BATCH1.md": "a25166ba6b09eb0665a320160e02d5b74454ce708a569f783ce3bde006c80ba0",
-      "docs/research/phase10.5d2/OWNER_REVIEW_N4_BATCH2.md": "3a06ebacf8c339550971dcc856021f6b5029feab2411595bb1b95cb1e91b1df5",
-      "docs/research/phase10.5d2/OWNER_REVIEW_N4_BATCH3.md": "57274d045dce39dcbdd368803a0040c296f7f0ef528308a751f477b50465e282",
-      "docs/research/phase10.5d2/OWNER_REVIEW_N4_BATCH4.md": "223a3a40fc42556e59b74fc9a27284909ac3e0fc139763efff6b8947b44af37c",
-      "docs/research/phase10.5d2/OWNER_REVIEW_N4_BATCH5.md": "cadaa2b164fed3424ff48026b80360ef4414e7357c27f054b64947f2f88916d5",
-      "docs/research/phase10.5d2/N4_AUDIT_169.md": "ba9c9833509d03be6751ea532b993a6d4573432b38ac8054e36824abac875ff6",
+      "docs/research/phase10.5d2/OWNER_REVIEW_N4_BATCH1.md": "ff0e9c900cd1a0863bf59dde88913853fe589a892913278c832aa022fc824cc4",
+      "docs/research/phase10.5d2/OWNER_REVIEW_N4_BATCH2.md": "3a506858e2d578b806b19b30238d9ec94a0e9e4fbfc1216bf420f228494c3ae3",
+      "docs/research/phase10.5d2/OWNER_REVIEW_N4_BATCH3.md": "2c1098eb2e90eb17697cdf786d382ee0816231451df799e4e23068d060a36207",
+      "docs/research/phase10.5d2/OWNER_REVIEW_N4_BATCH4.md": "a0d002cf66d9dc34bd54a3c7d4173942730950161dd82711e2877db622ca4214",
+      "docs/research/phase10.5d2/OWNER_REVIEW_N4_BATCH5.md": "d37ab5e678802830224f55698f38e6f7320e25988c52d901c277116883835",
+      "docs/research/phase10.5d2/N4_AUDIT_169.md": "7bd411eee21f18d6fa1e93c17768fc7b9eec43d957780d5e4c319af6888ad51e",
       "docs/research/phase10.5d2/N4_DEPENDENCY_ORDER.md": "596ec1f7b1cda52de9eecc0a03d25d92d62b20030d4e78870b0c1108c821a8e2",
-      "docs/research/phase10.5d2/N4_PHONETIC_FAMILIES.md": "c6442760b6ff2b19262001009d00e73daa3a3ed91df7f6ddb5831a4e07ff4954",
-      "docs/research/phase10.5d2/N4_NEEDS_EVIDENCE_AND_BACKLOG.md": "514989f8decffef334ed21f6d137d126e6aa5f4509f29b31e3774d88d7de988e",
-      "docs/research/phase10.5d2/WORKLOAD_AND_SOURCES_N4.md": "c5eeca558579836eb029a1a68a184b1b329d3f887146b3000a95b9e09e31f658"
+      "docs/research/phase10.5d2/N4_PHONETIC_FAMILIES.md": "418edde5c71a7c490df095ffb1f8a184edd9296f6805610db0982bc489b6695e",
+      "docs/research/phase10.5d2/N4_BEFORE_AFTER_EDITS.md": "eb4196f5256e15f76613dc6aaac8f84f6572de0fe11bda14de53b66560262da2",
+      "docs/research/phase10.5d2/N4_NEEDS_EVIDENCE_AND_BACKLOG.md": "a073f3bf239b2e003a716a82b8318bc9ac87f94c3be82cd9b2caff8881add0e3",
+      "docs/research/phase10.5d2/WORKLOAD_AND_SOURCES_N4.md": "e1148ed2f3815e93179a4ad93eaf4cf73a1fda8b0898ee2851be04f88a5cff8f",
+      "docs/research/phase10.5d2/n4-enrichment-summary.json": "54da6b957ac282e0a1a75fde100c64352cb983e0322f151fca0e388ca26df915"
     }
   },
   "gates": [
-    { "suite": "scripts/mnemonic_n4_enrichment.py --check", "status": "PASS", "filesChecked": 19, "candidateCount": 162, "needsEvidenceCount": 5 },
+    { "suite": "scripts/mnemonic_n4_enrichment.py --check", "status": "PASS", "filesChecked": 20, "candidateCount": 164, "needsEvidenceCount": 3 },
     { "suite": "tests/phase10-5d2-n4-enrichment.py", "status": "PASS", "tests": 7, "includesSyntheticSequentialB1toB5": true },
     { "suite": "scripts/mnemonic_catalog.py --check", "status": "PASS", "publishedPrimary": 85, "publishedByLevel": { "N4": 2, "N5": 83 } },
-    { "suite": "scripts/mnemonic_catalog.py --check --enrichment (N5 B1..4 + N4 B1..5)", "status": "PASS", "enrichmentNodes": 241, "enrichmentItems": 332, "publishedPrimary": 85, "publishedByLevel": { "N4": 2, "N5": 83 } },
+    { "suite": "scripts/mnemonic_catalog.py --check --enrichment (N5 B1..4 + N4 B1..5)", "status": "PASS", "enrichmentNodes": 243, "enrichmentItems": 367, "publishedPrimary": 85, "publishedByLevel": { "N4": 2, "N5": 83 } },
     { "suite": "scripts/mnemonic_n5_audit.py --check", "status": "PASS", "n5Total": 84 },
     { "suite": "scripts/mnemonic_n5_batches24.py --check", "status": "PASS", "validCandidatesTotal": 59 },
     { "suite": "tests/mnemonic-catalog.py", "status": "PASS", "tests": 26 },
@@ -103,7 +110,7 @@
   "notRun": [
     "Owner content & shape approval and live publication of N4 Batches 1–5",
     "Non-mnemonic suites inside full 59-suite runner (canonical bundle, runtime JS, and shipped HTML untouched)",
-    "Resolution of 5 retained N4 needs-evidence chars (飲, 飯, 鳥, 痩, 験) and N5 backlog 無",
+    "Resolution of 3 retained N4 needs-evidence chars (飲, 飯, 鳥) and N5 backlog 無",
     "N3–N1 mnemonic content expansion",
     "Independent linguistic review and longitudinal human learner evaluation",
     "Merge, deployment, or external LLM API calls (0)"

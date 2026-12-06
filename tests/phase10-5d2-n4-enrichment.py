@@ -15,7 +15,15 @@ import mnemonic_publication as pub
 import mnemonic_n4_enrichment as n4
 
 PUBLISHED_N4_RETAIN = {'問', '明'}
-NEEDS_EVIDENCE_5 = {'飲', '飯', '鳥', '痩', '験'}
+NEEDS_EVIDENCE_3 = {'飲', '飯', '鳥'}
+RESOLVED_2 = {'痩', '験'}
+EDITED_33_CHARS = {
+    '夕', '手', '立', '世', '以', '少', '不',
+    '紙', '服',
+    '者', '青', '売', '切', '楽', '開', '銀',
+    '業', '魚', '品', '思', '朝', '死', '新', '別',
+    '旅', '強', '族', '悪', '堂', '着', '漢', '質', '親',
+}
 PHONETIC_19_CHARS = {
     '仕', '借', '凄', '味', '姉', '持', '教', '洋', '理', '町',
     '界', '病', '究', '紙', '花', '貸', '起', '週', '館',
@@ -67,11 +75,11 @@ class Phase105D2N4Tests(unittest.TestCase):
         self.assertEqual({self.resolver.nodes[n]['character'] for n in pub_n4_nids}, PUBLISHED_N4_RETAIN)
 
         batch_sets = [set(m['batchNodeIds']) for m in self.n4_manifests]
-        self.assertEqual([len(s) for s in batch_sets], [33, 33, 33, 33, 30])
-        self.assertEqual(sum(len(s) for s in batch_sets), 162)
+        self.assertEqual([len(s) for s in batch_sets], [33, 33, 33, 33, 32])
+        self.assertEqual(sum(len(s) for s in batch_sets), 164)
 
         ne_nids = {r['nodeId'] for r in self.inputs['editorial']['retainedNeedsEvidence']}
-        self.assertEqual({self.resolver.nodes[n]['character'] for n in ne_nids}, NEEDS_EVIDENCE_5)
+        self.assertEqual({self.resolver.nodes[n]['character'] for n in ne_nids}, NEEDS_EVIDENCE_3)
 
         groups = [pub_nids, ne_nids] + batch_sets
         for i in range(len(groups)):
@@ -97,15 +105,24 @@ class Phase105D2N4Tests(unittest.TestCase):
         self.assertEqual(len(self.phon['eligibleUniqueN4Chars']), 21)
         self.assertEqual(self.phon['ineligibleClaimCount'], 20)
 
-        all_items = {self.resolver.nodes[it['nodeId']]['character']: it for m in self.n4_manifests for it in m['items']}
+        # Verify only active non-prior items carry phonetic assertions cleanly
+        edits_by_char = {e['character']: e for e in self.summary['beforeAfterEdits']}
+        self.assertEqual(set(edits_by_char.keys()), EDITED_33_CHARS)
+        prior_ids = {e['beforeId'] for e in self.summary['beforeAfterEdits']}
+        all_items = {}
+        for m in self.n4_manifests:
+            for it in m['items']:
+                if it['id'] not in prior_ids:
+                    all_items[self.resolver.nodes[it['nodeId']]['character']] = it
+        self.assertEqual(len(all_items), 164)
         phon_items = {ch for ch, it in all_items.items() if any(r['type'] == 'phonetic-relationship' for r in it['relationships'])}
         self.assertEqual(phon_items, PHONETIC_19_CHARS)
 
-        # Verify rejected phonetic candidates (e.g. 海/毎, 注/主, 妹/未, 旅/方, 歌/可) have 0 phonetic claims
-        for ch in ('海', '注', '妹', '作', '歌', '英', '映', '地', '通', '店', '勉', '坊', '曜'):
+        # Verify rejected phonetic candidates (e.g. 海/毎, 注/主, 妹/未, 旅/方, 歌/可, 験/㑒, 痩/叟) have 0 phonetic claims
+        for ch in ('海', '注', '妹', '作', '歌', '英', '映', '地', '通', '店', '勉', '坊', '曜', '験', '痩'):
             self.assertEqual(all_items[ch]['relationships'], [])
 
-    def test_all_162_candidates_pass_schema_anchors_derivation_and_no_auto_approval(self):
+    def test_all_164_candidates_and_33_preserved_priors_pass_schema_and_no_auto_approval(self):
         res = mc.build_catalog(
             ROOT,
             self.inputs['bundle'],
@@ -117,14 +134,19 @@ class Phase105D2N4Tests(unittest.TestCase):
         self.assertEqual(len(res['published']['items']), 85)
         self.assertEqual(res['published']['catalogVersion'], '10.5d1-n5-batch4-approved')
 
-        all_items = [it for m in self.n4_manifests for it in m['items']]
-        self.assertEqual(len(all_items), 162)
+        all_manifest_items = [it for m in self.n4_manifests for it in m['items']]
+        self.assertEqual(len(all_manifest_items), 164 + 33)
+        prior_ids = {e['beforeId'] for e in self.summary['beforeAfterEdits']}
+        active_items = [it for it in all_manifest_items if it['id'] not in prior_ids]
+        prior_items = [it for it in all_manifest_items if it['id'] in prior_ids]
+        self.assertEqual(len(active_items), 164)
+        self.assertEqual(len(prior_items), 33)
         for m in self.n4_manifests:
             self.assertIsNone(m['releaseCatalogVersion'])
             self.assertEqual(m['preferences'], {})
             self.assertEqual(m['scopeLevels'], ['N4'])
 
-        for it in all_items:
+        for it in active_items + prior_items:
             ch = self.resolver.nodes[it['nodeId']]['character']
             self.assertEqual(it['revision'], 1)
             self.assertEqual(it['id'], mc.candidate_id(it['nodeId'], it['textVi']))
@@ -145,14 +167,26 @@ class Phase105D2N4Tests(unittest.TestCase):
                         self.assertFalse(occ['partial'])
                         self.assertEqual(occ['character'], a['character'])
 
-        # Multi-occurrence checks: 品 (口 x3) and 質 (斤 x2) and 歌 (可 x2)
-        by_char = {self.resolver.nodes[it['nodeId']]['character']: it for it in all_items}
+        by_char = {self.resolver.nodes[it['nodeId']]['character']: it for it in active_items}
+        # Verify resolved 痩 (12/12 strokes, 0 partial anchors) and 験 (18/18 strokes, 0 partial anchors)
+        for ch in RESOLVED_2:
+            it = by_char[ch]
+            stroke_cov = set()
+            for oid in it['shapeReview']['usefulAnchorOccurrenceIds']:
+                occ = next(o for o in self.resolver.dossier(it['nodeId'])['components'] if o['occurrenceId'] == oid)
+                self.assertFalse(occ['partial'])
+                stroke_cov.update(occ['strokeIds'])
+            self.assertEqual(len(stroke_cov), len(self.resolver.glyphs[it['nodeId']]['strokes']))
+
+        # Multi-occurrence checks: 品 (口 x3) and 質 (斤 x2) and 歌 (可 x2) and 朝 (十 x2) and 験 (人 x2 distinct spans)
         hin_kuchi = [a for a in by_char['品']['anchorSpans'] if a['character'] == '口'][0]
         self.assertEqual(len(hin_kuchi['occurrenceIds']), 3)
         shitsu_kin = [a for a in by_char['質']['anchorSpans'] if a['character'] == '斤'][0]
         self.assertEqual(len(shitsu_kin['occurrenceIds']), 2)
         uta_ka = [a for a in by_char['歌']['anchorSpans'] if a['character'] == '可'][0]
         self.assertEqual(len(uta_ka['occurrenceIds']), 2)
+        asa_juu = [a for a in by_char['朝']['anchorSpans'] if a['character'] == '十'][0]
+        self.assertEqual(len(asa_juu['occurrenceIds']), 2)
 
     def test_official_cli_validates_all_4_n5_and_5_n4_without_publishing(self):
         cmd = [sys.executable, 'scripts/mnemonic_catalog.py', '--check']
@@ -165,7 +199,8 @@ class Phase105D2N4Tests(unittest.TestCase):
         self.assertEqual(out['status'], 'PASS')
         self.assertEqual(out['publishedPrimary'], 85)
         self.assertEqual(out['publishedByLevel'], {'N4': 2, 'N5': 83})
-        self.assertEqual(out['enrichmentNodes'], 79 + 162)
+        self.assertEqual(out['enrichmentNodes'], 79 + 164)
+        self.assertEqual(out['enrichmentItems'], 170 + 197)
         self.assertEqual(out['enrichmentPublishedPrimary'], 79)
 
     def test_isolated_synthetic_sequential_n4_publication_b1_to_b5_preserves_releases_and_legacy(self):
@@ -174,13 +209,16 @@ class Phase105D2N4Tests(unittest.TestCase):
         prev_hist = copy.deepcopy(hist)
         prev_seal = copy.deepcopy(seal)
         base_enrichment = copy.deepcopy(self.n5_manifests)
+        prior_ids = {e['beforeId'] for e in self.summary['beforeAfterEdits']}
 
-        expected_totals = [85 + 33, 85 + 66, 85 + 99, 85 + 132, 85 + 162]
+        expected_totals = [85 + 33, 85 + 66, 85 + 99, 85 + 132, 85 + 164]
         for idx, bmanifest in enumerate(self.n4_manifests, 1):
             m = copy.deepcopy(bmanifest)
             rel_ver = f'synthetic-10.5d2-n4-b{idx}'
             m['releaseCatalogVersion'] = rel_ver
             for it in m['items']:
+                if it['id'] in prior_ids:
+                    continue
                 nid = it['nodeId']
                 it['review']['status'] = 'approved'
                 it['review']['authority'] = 'owner'
@@ -224,14 +262,17 @@ class Phase105D2N4Tests(unittest.TestCase):
             self.assertEqual(len(res['published']['items']), expected_totals[idx - 1])
             self.assertEqual(res['published']['archive'], {})
             self.assertEqual(res['catalog']['relationships'] and len(res['catalog']['items']) >= 7149, True)
+            # Preserved 33 prior v1 IDs remain unpublished
+            for pid in prior_ids:
+                self.assertNotIn(pid, res['published']['items'])
 
         self.assertEqual(len(hist['releases']), 10)
         self.assertEqual(len(seal['releaseHashes']), 10)
         # Prior 5 releases #0..#4 untouched
         self.assertEqual(hist['releases'][:5], prev_hist['releases'])
         self.assertEqual(seal['releaseHashes'][:5], prev_seal['releaseHashes'])
-        # Retained needs-evidence 5 N4 + 無 N5 remain unpublished
-        for ch in NEEDS_EVIDENCE_5 | {'無'}:
+        # Retained needs-evidence 3 N4 + 無 N5 remain unpublished
+        for ch in NEEDS_EVIDENCE_3 | {'無'}:
             nid = [r['id'] for r in self.inputs['bundle']['records'] if r['character'] == ch][0]
             self.assertNotIn(nid, res['published']['nodes'])
 

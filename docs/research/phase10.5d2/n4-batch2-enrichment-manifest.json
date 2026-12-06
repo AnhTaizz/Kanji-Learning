@@ -220,6 +220,290 @@
   },
   "items": [
     {
+      "id": "kanji-7D19:mnemonic:10.5b:617d3c874dffd99f",
+      "revision": 1,
+      "nodeId": "kanji-7D19",
+      "textVi": "Các sợi chỉ (糸) dệt mịn ghép theo từng lớp họ hàng (氏) cán mỏng thành tờ giấy (紙).",
+      "kind": "mnemonic-association",
+      "labelVi": "Cấu tạo & gợi hình",
+      "origin": "assistant-editorial",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch2",
+          "locator": "line 27 / 紙 / componentStory"
+        }
+      ],
+      "sourceChangeVi": "Biên tập súc tích từ legacy sợi mảnh tạo tờ giấy, giữ biểu âm nguồn 氏.",
+      "anchorSpans": [
+        {
+          "startCodepoint": 4,
+          "endCodepoint": 15,
+          "conceptVi": "sợi chỉ",
+          "character": "糸",
+          "referenceKind": "physical-component",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "07d19.svg#kvg:07d19-g1"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-07d19:o1"
+          ]
+        },
+        {
+          "startCodepoint": 43,
+          "endCodepoint": 54,
+          "conceptVi": "họ hàng",
+          "character": "氏",
+          "referenceKind": "physical-component",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "07d19.svg#kvg:07d19-g2"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-07d19:o2"
+          ]
+        },
+        {
+          "startCodepoint": 73,
+          "endCodepoint": 81,
+          "conceptVi": "giấy",
+          "character": "紙",
+          "referenceKind": "target",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjidic2",
+              "locator": "紙"
+            }
+          ],
+          "occurrenceIds": []
+        }
+      ],
+      "relationships": [
+        {
+          "type": "phonetic-relationship",
+          "subject": "kanji-7D19",
+          "object": "氏",
+          "glyphId": "glyph-07d19",
+          "occurrenceId": "glyph-07d19:o2",
+          "sourceGroupIds": [
+            "kvg:07d19-g2"
+          ],
+          "partial": false,
+          "variant": false,
+          "evidenceRefs": [
+            {
+              "sourceId": "kanji-db-data",
+              "locator": "data/phonetic-series.tsv#line=3713"
+            }
+          ],
+          "explicitClaim": "Phonetic relationship in the pinned selected Japanese table; literal present-day On overlap checked separately. Not a semantic role or historical etymology.",
+          "locale": "Japanese",
+          "status": "source-claim",
+          "targetReadings": [
+            "シ"
+          ],
+          "componentReadings": [
+            "シ"
+          ]
+        },
+        {
+          "type": "phonetic-relationship",
+          "subject": "kanji-7D19",
+          "object": "氏",
+          "glyphId": "glyph-07d19",
+          "occurrenceId": "glyph-07d19:o2",
+          "sourceGroupIds": [
+            "kvg:07d19-g2"
+          ],
+          "partial": false,
+          "variant": false,
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjium",
+              "locator": "data/source_files/kanjidict.txt#line=1104"
+            }
+          ],
+          "explicitClaim": "Phonetic relationship in the pinned selected Japanese table; literal present-day On overlap checked separately. Not a semantic role or historical etymology.",
+          "locale": "Japanese",
+          "status": "source-claim",
+          "targetReadings": [
+            "シ"
+          ],
+          "componentReadings": [
+            "シ"
+          ]
+        }
+      ],
+      "review": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner approval pending",
+        "date": "2026-12-06",
+        "decisionRef": "",
+        "rationaleVi": "Giúp tái tạo mặt chữ 紙 qua thành phần KanjiVG chính xác và target anchor."
+      },
+      "classification": "component-association",
+      "shapeLinkVi": "Bộ 糸 (6s) đứng bên 氏 (4s), phủ 10/10 nét; biểu âm 氏 (シ).",
+      "shapeReview": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner shape review pending",
+        "date": "2026-12-06",
+        "decisionRef": "",
+        "coverage": "sufficient",
+        "reconstructionVi": "Bộ 糸 (6s) đứng bên 氏 (4s), phủ 10/10 nét; biểu âm 氏 (シ).",
+        "usefulAnchorOccurrenceIds": [
+          "glyph-07d19:o1",
+          "glyph-07d19:o2"
+        ],
+        "featureStrokeIds": [],
+        "imageBasis": ""
+      },
+      "imageExceptionVi": "",
+      "limitationsVi": "Diễn giải cấu tạo & liên tưởng học tập từ legacy project, không phải từ nguyên lịch sử; chưa được owner phê duyệt.",
+      "japaneseCompatibility": null,
+      "supersedes": {
+        "id": "kanji-7D19:mnemonic:component-story",
+        "revision": 1
+      },
+      "derivation": {
+        "sourceRef": {
+          "sourceId": "project-legacy-n4-batch2",
+          "locator": "line 27 / 紙 / componentStory"
+        },
+        "originalTextSha256": "e11c9685d4db82f3eb9cb07eabb4ba71fe3231e250ace2952316ce5b6e1d4f2d",
+        "modificationsVi": "Biên tập súc tích từ legacy sợi mảnh tạo tờ giấy, giữ biểu âm nguồn 氏."
+      }
+    },
+    {
+      "id": "kanji-670D:mnemonic:10.5b:ea897f64292bc7b0",
+      "revision": 1,
+      "nodeId": "kanji-670D",
+      "textVi": "Bên phần thân hình trăng (月), bàn tay (又) cầm chiếc ấn (卩) chỉnh trang bộ quần áo (服).",
+      "kind": "mnemonic-association",
+      "labelVi": "Cấu tạo & gợi hình",
+      "origin": "assistant-editorial",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch2",
+          "locator": "data/characters.json#/112"
+        }
+      ],
+      "sourceChangeVi": "Biên tập tự nhiên từ Kai#112 và legacy theo nghĩa N4 (Quần áo, phục tùng).",
+      "anchorSpans": [
+        {
+          "startCodepoint": 14,
+          "endCodepoint": 28,
+          "conceptVi": "hình trăng",
+          "character": "月",
+          "referenceKind": "mnemonic-association",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "0670d.svg#kvg:0670d-g1"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-0670d:o1"
+          ]
+        },
+        {
+          "startCodepoint": 30,
+          "endCodepoint": 41,
+          "conceptVi": "bàn tay",
+          "character": "又",
+          "referenceKind": "mnemonic-association",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "0670d.svg#kvg:0670d-g4"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-0670d:o4"
+          ]
+        },
+        {
+          "startCodepoint": 46,
+          "endCodepoint": 58,
+          "conceptVi": "chiếc ấn",
+          "character": "卩",
+          "referenceKind": "physical-component",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "0670d.svg#kvg:0670d-g3"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-0670d:o3"
+          ]
+        },
+        {
+          "startCodepoint": 74,
+          "endCodepoint": 85,
+          "conceptVi": "quần áo",
+          "character": "服",
+          "referenceKind": "target",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjidic2",
+              "locator": "服"
+            }
+          ],
+          "occurrenceIds": []
+        }
+      ],
+      "relationships": [],
+      "review": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner approval pending",
+        "date": "2026-12-06",
+        "decisionRef": "",
+        "rationaleVi": "Giúp tái tạo mặt chữ 服 qua thành phần KanjiVG chính xác và target anchor."
+      },
+      "classification": "component-association",
+      "shapeLinkVi": "Thân 月 (4s, biến thể) bên phải có 卩 (2s) + 又 (2s), phủ 8/8 nét.",
+      "shapeReview": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner shape review pending",
+        "date": "2026-12-06",
+        "decisionRef": "",
+        "coverage": "sufficient",
+        "reconstructionVi": "Thân 月 (4s, biến thể) bên phải có 卩 (2s) + 又 (2s), phủ 8/8 nét.",
+        "usefulAnchorOccurrenceIds": [
+          "glyph-0670d:o1",
+          "glyph-0670d:o4",
+          "glyph-0670d:o3"
+        ],
+        "featureStrokeIds": [],
+        "imageBasis": ""
+      },
+      "imageExceptionVi": "",
+      "limitationsVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt.",
+      "japaneseCompatibility": null,
+      "supersedes": {
+        "id": "kanji-670D:mnemonic:component-story",
+        "revision": 1
+      },
+      "derivation": {
+        "sourceRef": {
+          "sourceId": "licensed-kai-n4-batch2",
+          "locator": "data/characters.json#/112"
+        },
+        "originalTextSha256": "2607773811b81df7dc2c9f851b341adb13d31a557c4bc730320751b54becc4b2",
+        "modificationsVi": "Biên tập tự nhiên từ Kai#112 và legacy theo nghĩa N4 (Quần áo, phục tùng)."
+      }
+    },
+    {
       "id": "kanji-4ED5:mnemonic:10.5b:5d6eee584b78a928",
       "revision": 1,
       "nodeId": "kanji-4ED5",
@@ -1274,10 +1558,10 @@
       }
     },
     {
-      "id": "kanji-7D19:mnemonic:10.5b:617d3c874dffd99f",
+      "id": "kanji-7D19:mnemonic:10.5b:50ee103f38ef004e",
       "revision": 1,
       "nodeId": "kanji-7D19",
-      "textVi": "Các sợi chỉ (糸) dệt mịn ghép theo từng lớp họ hàng (氏) cán mỏng thành tờ giấy (紙).",
+      "textVi": "Từ những sợi chỉ (糸) mảnh ghép cạnh chữ dòng họ (氏) tạo thành tờ giấy (紙) ghi chép gia phả.",
       "kind": "mnemonic-association",
       "labelVi": "Cấu tạo & gợi hình",
       "origin": "assistant-editorial",
@@ -1288,11 +1572,11 @@
           "locator": "line 27 / 紙 / componentStory"
         }
       ],
-      "sourceChangeVi": "Biên tập súc tích từ legacy sợi mảnh tạo tờ giấy, giữ biểu âm nguồn 氏.",
+      "sourceChangeVi": "Thay câu gượng ép (\"dệt theo lớp họ hàng\") bằng ngữ cảnh \"tờ giấy ghi chép gia phả\" giữ nguyên biểu âm 氏 (シ).",
       "anchorSpans": [
         {
-          "startCodepoint": 4,
-          "endCodepoint": 15,
+          "startCodepoint": 9,
+          "endCodepoint": 20,
           "conceptVi": "sợi chỉ",
           "character": "糸",
           "referenceKind": "physical-component",
@@ -1307,9 +1591,9 @@
           ]
         },
         {
-          "startCodepoint": 43,
-          "endCodepoint": 54,
-          "conceptVi": "họ hàng",
+          "startCodepoint": 40,
+          "endCodepoint": 51,
+          "conceptVi": "dòng họ",
           "character": "氏",
           "referenceKind": "physical-component",
           "evidenceRefs": [
@@ -1323,9 +1607,9 @@
           ]
         },
         {
-          "startCodepoint": 73,
-          "endCodepoint": 81,
-          "conceptVi": "giấy",
+          "startCodepoint": 62,
+          "endCodepoint": 73,
+          "conceptVi": "tờ giấy",
           "character": "紙",
           "referenceKind": "target",
           "evidenceRefs": [
@@ -1402,7 +1686,7 @@
         "rationaleVi": "Giúp tái tạo mặt chữ 紙 qua thành phần KanjiVG chính xác và target anchor."
       },
       "classification": "component-association",
-      "shapeLinkVi": "Bộ 糸 (6s) đứng bên 氏 (4s), phủ 10/10 nét; biểu âm 氏 (シ).",
+      "shapeLinkVi": "Bộ mịch 糸 (6s) bên trái ghép cạnh chữ thị 氏 (4s) bên phải, phủ 10/10 nét; biểu âm 氏 (シ).",
       "shapeReview": {
         "status": "candidate",
         "authority": "assistant-screening",
@@ -1410,7 +1694,7 @@
         "date": "2026-12-06",
         "decisionRef": "",
         "coverage": "sufficient",
-        "reconstructionVi": "Bộ 糸 (6s) đứng bên 氏 (4s), phủ 10/10 nét; biểu âm 氏 (シ).",
+        "reconstructionVi": "Bộ mịch 糸 (6s) bên trái ghép cạnh chữ thị 氏 (4s) bên phải, phủ 10/10 nét; biểu âm 氏 (シ).",
         "usefulAnchorOccurrenceIds": [
           "glyph-07d19:o1",
           "glyph-07d19:o2"
@@ -1422,7 +1706,7 @@
       "limitationsVi": "Diễn giải cấu tạo & liên tưởng học tập từ legacy project, không phải từ nguyên lịch sử; chưa được owner phê duyệt.",
       "japaneseCompatibility": null,
       "supersedes": {
-        "id": "kanji-7D19:mnemonic:component-story",
+        "id": "kanji-7D19:mnemonic:10.5b:617d3c874dffd99f",
         "revision": 1
       },
       "derivation": {
@@ -1431,7 +1715,7 @@
           "locator": "line 27 / 紙 / componentStory"
         },
         "originalTextSha256": "e11c9685d4db82f3eb9cb07eabb4ba71fe3231e250ace2952316ce5b6e1d4f2d",
-        "modificationsVi": "Biên tập súc tích từ legacy sợi mảnh tạo tờ giấy, giữ biểu âm nguồn 氏."
+        "modificationsVi": "Thay câu gượng ép (\"dệt theo lớp họ hàng\") bằng ngữ cảnh \"tờ giấy ghi chép gia phả\" giữ nguyên biểu âm 氏 (シ)."
       }
     },
     {
@@ -3085,10 +3369,10 @@
       }
     },
     {
-      "id": "kanji-670D:mnemonic:10.5b:ea897f64292bc7b0",
+      "id": "kanji-670D:mnemonic:10.5b:f1466c5745c27329",
       "revision": 1,
       "nodeId": "kanji-670D",
-      "textVi": "Bên phần thân hình trăng (月), bàn tay (又) cầm chiếc ấn (卩) chỉnh trang bộ quần áo (服).",
+      "textVi": "Bên khung hình trăng (月) là nét gập (卩) đặt trên bàn tay (又) đang chỉnh trang bộ quần áo (服).",
       "kind": "mnemonic-association",
       "labelVi": "Cấu tạo & gợi hình",
       "origin": "assistant-editorial",
@@ -3099,11 +3383,11 @@
           "locator": "data/characters.json#/112"
         }
       ],
-      "sourceChangeVi": "Biên tập tự nhiên từ Kai#112 và legacy theo nghĩa N4 (Quần áo, phục tùng).",
+      "sourceChangeVi": "Chuyển 卩 từ nghĩa gượng \"chiếc ấn\" sang mô tả hình nét gập và làm rõ vị trí trên/dưới với 又.",
       "anchorSpans": [
         {
-          "startCodepoint": 14,
-          "endCodepoint": 28,
+          "startCodepoint": 10,
+          "endCodepoint": 24,
           "conceptVi": "hình trăng",
           "character": "月",
           "referenceKind": "mnemonic-association",
@@ -3118,8 +3402,24 @@
           ]
         },
         {
-          "startCodepoint": 30,
-          "endCodepoint": 41,
+          "startCodepoint": 28,
+          "endCodepoint": 39,
+          "conceptVi": "nét gập",
+          "character": "卩",
+          "referenceKind": "mnemonic-association",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "0670d.svg#kvg:0670d-g3"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-0670d:o3"
+          ]
+        },
+        {
+          "startCodepoint": 49,
+          "endCodepoint": 60,
           "conceptVi": "bàn tay",
           "character": "又",
           "referenceKind": "mnemonic-association",
@@ -3134,24 +3434,8 @@
           ]
         },
         {
-          "startCodepoint": 46,
-          "endCodepoint": 58,
-          "conceptVi": "chiếc ấn",
-          "character": "卩",
-          "referenceKind": "physical-component",
-          "evidenceRefs": [
-            {
-              "sourceId": "kanjivg",
-              "locator": "0670d.svg#kvg:0670d-g3"
-            }
-          ],
-          "occurrenceIds": [
-            "glyph-0670d:o3"
-          ]
-        },
-        {
-          "startCodepoint": 74,
-          "endCodepoint": 85,
+          "startCodepoint": 81,
+          "endCodepoint": 92,
           "conceptVi": "quần áo",
           "character": "服",
           "referenceKind": "target",
@@ -3174,7 +3458,7 @@
         "rationaleVi": "Giúp tái tạo mặt chữ 服 qua thành phần KanjiVG chính xác và target anchor."
       },
       "classification": "component-association",
-      "shapeLinkVi": "Thân 月 (4s, biến thể) bên phải có 卩 (2s) + 又 (2s), phủ 8/8 nét.",
+      "shapeLinkVi": "Bộ nguyệt biến thể 月 (4s) bên trái cụm 卩 (2s) trên bàn tay 又 (2s), phủ 8/8 nét.",
       "shapeReview": {
         "status": "candidate",
         "authority": "assistant-screening",
@@ -3182,11 +3466,11 @@
         "date": "2026-12-06",
         "decisionRef": "",
         "coverage": "sufficient",
-        "reconstructionVi": "Thân 月 (4s, biến thể) bên phải có 卩 (2s) + 又 (2s), phủ 8/8 nét.",
+        "reconstructionVi": "Bộ nguyệt biến thể 月 (4s) bên trái cụm 卩 (2s) trên bàn tay 又 (2s), phủ 8/8 nét.",
         "usefulAnchorOccurrenceIds": [
           "glyph-0670d:o1",
-          "glyph-0670d:o4",
-          "glyph-0670d:o3"
+          "glyph-0670d:o3",
+          "glyph-0670d:o4"
         ],
         "featureStrokeIds": [],
         "imageBasis": ""
@@ -3195,7 +3479,7 @@
       "limitationsVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt.",
       "japaneseCompatibility": null,
       "supersedes": {
-        "id": "kanji-670D:mnemonic:component-story",
+        "id": "kanji-670D:mnemonic:10.5b:ea897f64292bc7b0",
         "revision": 1
       },
       "derivation": {
@@ -3204,7 +3488,7 @@
           "locator": "data/characters.json#/112"
         },
         "originalTextSha256": "2607773811b81df7dc2c9f851b341adb13d31a557c4bc730320751b54becc4b2",
-        "modificationsVi": "Biên tập tự nhiên từ Kai#112 và legacy theo nghĩa N4 (Quần áo, phục tùng)."
+        "modificationsVi": "Chuyển 卩 từ nghĩa gượng \"chiếc ấn\" sang mô tả hình nét gập và làm rõ vị trí trên/dưới với 又."
       }
     },
     {

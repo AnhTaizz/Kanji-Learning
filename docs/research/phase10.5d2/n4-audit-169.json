@@ -7,9 +7,9 @@
     "retain": 2,
     "format": 0,
     "licensed-reuse": 74,
-    "editorial-rework": 71,
+    "editorial-rework": 73,
     "shape-image": 17,
-    "needs-evidence": 5
+    "needs-evidence": 3
   },
   "dossiers": [
     {
@@ -882,7 +882,7 @@
       "legacyPrimaryId": "kanji-98EF:mnemonic:component-story",
       "licensedKaiLocator": null,
       "classification": "needs-evidence",
-      "evidenceGapVi": "Bộ 飠 (8/12 nét = 67%) bị KanjiVG đánh dấu partial=true tương tự 飲; dù có nguồn biểu âm 反 (ハン) từ kanji-db-data & kanjium, vẫn giữ ở needs-evidence cho đến khi có occurrence 飠 đầy đủ."
+      "evidenceGapVi": "Tương tự 飲, bộ thực 飠 bên trái (kvg:098ef-g1, 8/12 nét = 67%) mang cờ kvg:partial=\"true\" (khác với 館 có kvg:09928-g1 không partial). Không giả lập full component; giữ needs-evidence dù 反 (o2) có nguồn biểu âm."
     },
     {
       "dependencyRank": 25,
@@ -1457,7 +1457,7 @@
       "legacyPrimaryId": "kanji-9CE5:mnemonic:component-story",
       "licensedKaiLocator": null,
       "classification": "needs-evidence",
-      "evidenceGapVi": "7 nét phần thân chim phía trên không có node thành phần trong KanjiVG (chỉ có 灬 4 nét var=True có nghĩa Lửa ở dưới); tổng 11 nét (>6) nên không đạt simple-glyph và cũng không đạt no-useful-decomposition."
+      "evidenceGapVi": "7 nét thân chim phía trên (s1..s7 trong kvg:09ce5) không có node thành phần KanjiVG; chỉ có 灬 (kvg:09ce5-g1, 4s, var=True, nghĩa \"Lửa, bộ lửa\") ở dưới. Tổng 11 nét (>6) không đạt simple-glyph lẫn no-useful-decomposition."
     },
     {
       "dependencyRank": 40,
@@ -3678,7 +3678,7 @@
       "legacyPrimaryId": "kanji-98F2:mnemonic:component-story",
       "licensedKaiLocator": null,
       "classification": "needs-evidence",
-      "evidenceGapVi": "Bộ 飠 (8/12 nét = 67%) bị KanjiVG đánh dấu partial=true, chỉ còn 欠 (4 nét) là full occurrence; không đủ chứng cứ thành phần để tái tạo trọn chữ."
+      "evidenceGapVi": "KanjiVG đánh dấu bộ thực 飠 bên trái (kvg:098f2-g1, 8/12 nét = 67%, kvg:partial=\"true\") nên không đủ full component; chỉ có 欠 (o2, 4s) ở phải là full occurrence và tổng 12 nét (>6) không đạt simple-glyph."
     },
     {
       "dependencyRank": 96,
@@ -3717,8 +3717,8 @@
       "phoneticClaims": [],
       "legacyPrimaryId": "kanji-75E9:mnemonic:component-story",
       "licensedKaiLocator": null,
-      "classification": "needs-evidence",
-      "evidenceGapVi": "Phần 叟 (7 nét) và 日 (4 nét) bên phải bị đánh dấu partial=true, chỉ tách rời 申 + 又 thiếu liên kết nghĩa rõ ràng trong 12 nét."
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Liên tưởng cấu tạo dùng 3 full occurrence (疒, 申, 又) tránh partial 叟/日 trong KanjiVG; chưa được owner phê duyệt."
     },
     {
       "dependencyRank": 97,
@@ -6521,8 +6521,8 @@
       "phoneticClaims": [],
       "legacyPrimaryId": "kanji-9A13:mnemonic:component-story",
       "licensedKaiLocator": null,
-      "classification": "needs-evidence",
-      "evidenceGapVi": "Phần 㑒 (8/18 nét) bên phải bị đánh dấu partial=true và chứa cụm 6 nét không nhãn trước khi tách vụn thành 人 + 一 + 口 + 人."
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Tách vế phải thành 4 full component hợp lệ tránh partial 㑒 trong KanjiVG; chưa được owner phê duyệt."
     },
     {
       "dependencyRank": 164,
