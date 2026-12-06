@@ -1,0 +1,2885 @@
+{
+  "checkedOn": "2026-12-06",
+  "authority": "owner",
+  "decisionRef": "docs/evidence/phase10.5d2/n4-batches15-approved/OWNER_APPROVAL.md#owner-decision-2026-12-06",
+  "shapeDecisionRef": "docs/evidence/phase10.5d2/n4-batches15-approved/OWNER_APPROVAL.md#shape-review-2026-12-06",
+  "reviewedCommit": "c201e2e67a572abd860f5282b0674abccb982f88",
+  "reviewTablesSha256": {
+    "OWNER_REVIEW_N4_BATCH1.md": "ff0e9c900cd1a0863bf59dde88913853fe589a892913278c832aa022fc824cc4",
+    "OWNER_REVIEW_N4_BATCH2.md": "3a506858e2d578b806b19b30238d9ec94a0e9e4fbfc1216bf420f228494c3ae3",
+    "OWNER_REVIEW_N4_BATCH3.md": "2c1098eb2e90eb17697cdf786d382ee0816231451df799e4e23068d060a36207",
+    "OWNER_REVIEW_N4_BATCH4.md": "a0d002cf66d9dc34bd54a3c7d4173942730950161dd82711e2877db622ca4214",
+    "OWNER_REVIEW_N4_BATCH5.md": "d37ab5e678802830224f55698f38e6786f7320e25988c52d901c277116883835"
+  },
+  "draftManifestsSha256": {
+    "docs/research/phase10.5d2/n4-batch1-enrichment-manifest.json": "ee56cf3496e1f4926eb7f7c8a7da1e965a7ecedb304e9cdd640eba1da26af9e0",
+    "docs/research/phase10.5d2/n4-batch2-enrichment-manifest.json": "b50a4c209ab9cd17b49321286ff1e9424ff2f1abdc3733f6d447751ba964ba7b",
+    "docs/research/phase10.5d2/n4-batch3-enrichment-manifest.json": "220edeef1cde4238e7895fc81d109b852869961be25bd09dab194c1e671f8ac3",
+    "docs/research/phase10.5d2/n4-batch4-enrichment-manifest.json": "785146742b95ce0e2663e2bbf3778a9ab68486521423716c892949511cc2c3ca",
+    "docs/research/phase10.5d2/n4-batch5-enrichment-manifest.json": "f09eb2c717e08c33c8de29e8cdaa936e01407367178b23f4daff122b815618b3"
+  },
+  "manifestsSha256": {
+    "data/mnemonic-enrichment-batches/10.5d2-n4-batch1.json": "b4320eb932a2624b2d112c0466ff1017e57a27975af8465e0b0e01da07bee74c",
+    "data/mnemonic-enrichment-batches/10.5d2-n4-batch2.json": "e8b8e244aa73df4bc9d250685cc6e525cfdfbd73ed6912996d11a07af550673f",
+    "data/mnemonic-enrichment-batches/10.5d2-n4-batch3.json": "5cc562a27306648ae623f7d33c9618d08bee907dc837eebde0f53d1969125083",
+    "data/mnemonic-enrichment-batches/10.5d2-n4-batch4.json": "ab91071906516cb63f1ef089c22e6c3240aa4b64178a7b5dc4d23668e357b00e",
+    "data/mnemonic-enrichment-batches/10.5d2-n4-batch5.json": "2dd9deedf67fbc03a17e811cba7f5217b47acc627b7e5c77b96944a74dc6981e"
+  },
+  "catalogVersion": "10.5d2-n4-batch5-approved",
+  "approvedCount": 164,
+  "batchCounts": {
+    "batch1": 33,
+    "batch2": 33,
+    "batch3": 33,
+    "batch4": 33,
+    "batch5": 32
+  },
+  "totalActivePrimariesAfterRelease": 249,
+  "publishedByLevel": {
+    "N5": 83,
+    "N4": 166
+  },
+  "excludedCharacters": [
+    "飲",
+    "飯",
+    "鳥",
+    "無"
+  ],
+  "excludedSupersededCandidateIds": [
+    "kanji-4E0D:mnemonic:10.5b:adb4731995265935",
+    "kanji-4E16:mnemonic:10.5b:605feb5252ad0bff",
+    "kanji-4EE5:mnemonic:10.5b:b8d89ad9451581dc",
+    "kanji-5207:mnemonic:10.5b:0cb4d2a9b655a274",
+    "kanji-5225:mnemonic:10.5b:04ce510249c23c1d",
+    "kanji-54C1:mnemonic:10.5b:5b861eafd2eeb645",
+    "kanji-5802:mnemonic:10.5b:7321bdd838d2c04a",
+    "kanji-58F2:mnemonic:10.5b:6d205a7c50de242d",
+    "kanji-5915:mnemonic:10.5b:9f5990340b90b631",
+    "kanji-5C11:mnemonic:10.5b:4a397754152760b8",
+    "kanji-5F37:mnemonic:10.5b:5276a4bc6196d6f7",
+    "kanji-601D:mnemonic:10.5b:bdc3e099d85a8d3c",
+    "kanji-60AA:mnemonic:10.5b:bb50197340bc3d7b",
+    "kanji-624B:mnemonic:10.5b:a498d4f06163f3cb",
+    "kanji-65B0:mnemonic:10.5b:fd253df521023333",
+    "kanji-65C5:mnemonic:10.5b:9788505835b7a85f",
+    "kanji-65CF:mnemonic:10.5b:c2b310daede85807",
+    "kanji-670D:mnemonic:10.5b:ea897f64292bc7b0",
+    "kanji-671D:mnemonic:10.5b:92006c7fc2e4935c",
+    "kanji-696D:mnemonic:10.5b:7b6fe8cf850c7999",
+    "kanji-697D:mnemonic:10.5b:a3de526e3073c287",
+    "kanji-6B7B:mnemonic:10.5b:16900eddd7ee3ee5",
+    "kanji-6F22:mnemonic:10.5b:1e58779ef231c843",
+    "kanji-7740:mnemonic:10.5b:2cdec9c558d44ee5",
+    "kanji-7ACB:mnemonic:10.5b:6ff49e52dbcfdae6",
+    "kanji-7D19:mnemonic:10.5b:617d3c874dffd99f",
+    "kanji-8005:mnemonic:10.5b:e19d7d87e634d388",
+    "kanji-89AA:mnemonic:10.5b:f256dfe3559ea1e2",
+    "kanji-8CEA:mnemonic:10.5b:001ffbf32ded752b",
+    "kanji-9280:mnemonic:10.5b:0186ab1ed4443554",
+    "kanji-958B:mnemonic:10.5b:7ecb5981cb652401",
+    "kanji-9752:mnemonic:10.5b:b0f0ca230f2bb5d6",
+    "kanji-9B5A:mnemonic:10.5b:4e22138dc366c760"
+  ],
+  "releaseHashes": {
+    "release0_10_5b_approved_1": "40fa05da03f12a919e5c1e05e2a38832aa04a5746424564691a6f90170d25b45",
+    "release1_10_5d1_n5_batch1_approved": "d5e8c7b19f1ce4e1dc9b2891c6ebb3ce80a4bf8c689d89e355d991cbfd7f7b62",
+    "release2_10_5d1_n5_batch2_approved": "e2c567de1244472ebffdf0189ddd5a765a111359fa2f35ae99252ccaab3dc6af",
+    "release3_10_5d1_n5_batch3_approved": "1beee03e5f42b0219546840ba64fd610ba290da9f28ff6f0fd29c6d2474c8df9",
+    "release4_10_5d1_n5_batch4_approved": "a5542b77cff7fc1a66a84d30f5699b1f5b0f60ca8bb260eb68e481d690779f1e",
+    "release5_10_5d2_n4_batch1_approved": "1da15e09b2dfce22f0a753216d6e6d0ad392febb3aec21affac2bd06cb15784a",
+    "release6_10_5d2_n4_batch2_approved": "2a4066a448fc0456827644201724af39032b44b314a5074ef82bef638ce632da",
+    "release7_10_5d2_n4_batch3_approved": "8cf8e5c0d2fad1b86a194e1374fcad1e676b19e5411004361c3aced54c6c5526",
+    "release8_10_5d2_n4_batch4_approved": "73a2179c59b4b85bf5830de1f445323823c8231e332241fc0e127a300410ff8d",
+    "release9_10_5d2_n4_batch5_approved": "02ffc82027b49c0b5158acff82a28f1bea892dc47b9c976eb857737e2fc06d20"
+  },
+  "approved": [
+    {
+      "batch": "batch1",
+      "releaseCatalogVersion": "10.5d2-n4-batch1-approved",
+      "character": "口",
+      "nodeId": "kanji-53E3",
+      "id": "kanji-53E3:mnemonic:10.5b:0e4c4089c425356e",
+      "revision": 2,
+      "classification": "shape-image",
+      "editorialStatus": "retained-v1",
+      "textVi": "Đường khung vuông khép kín như khuôn miệng đang mở nói tạo chữ cái miệng (口).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch1",
+          "locator": "data/characters.json#/50"
+        }
+      ]
+    },
+    {
+      "batch": "batch1",
+      "releaseCatalogVersion": "10.5d2-n4-batch1-approved",
+      "character": "目",
+      "nodeId": "kanji-76EE",
+      "id": "kanji-76EE:mnemonic:10.5b:14e83f10320ad67a",
+      "revision": 2,
+      "classification": "shape-image",
+      "editorialStatus": "retained-v1",
+      "textVi": "Khung chữ nhật đứng chia bởi hai vạch ngang bên trong như lòng con mắt (目).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch1",
+          "locator": "data/characters.json#/525"
+        }
+      ]
+    },
+    {
+      "batch": "batch1",
+      "releaseCatalogVersion": "10.5d2-n4-batch1-approved",
+      "character": "田",
+      "nodeId": "kanji-7530",
+      "id": "kanji-7530:mnemonic:10.5b:886ebd7eaf981d4d",
+      "revision": 2,
+      "classification": "shape-image",
+      "editorialStatus": "retained-v1",
+      "textVi": "Khung vuông được một nét dọc và một nét ngang chia làm bốn ô ruộng lúa (田).",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch1",
+          "locator": "line 28 / 田 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch1",
+      "releaseCatalogVersion": "10.5d2-n4-batch1-approved",
+      "character": "心",
+      "nodeId": "kanji-5FC3",
+      "id": "kanji-5FC3:mnemonic:10.5b:a1f2b8db5595591c",
+      "revision": 2,
+      "classification": "shape-image",
+      "editorialStatus": "retained-v1",
+      "textVi": "Một nét cong có móc ôm lấy ba chấm nhỏ đang đập như trái tim (心).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch1",
+          "locator": "data/characters.json#/447"
+        }
+      ]
+    },
+    {
+      "batch": "batch1",
+      "releaseCatalogVersion": "10.5d2-n4-batch1-approved",
+      "character": "夕",
+      "nodeId": "kanji-5915",
+      "id": "kanji-5915:mnemonic:10.5b:8ae9921c3a1cf75e",
+      "revision": 2,
+      "classification": "shape-image",
+      "editorialStatus": "edited-review",
+      "textVi": "Hai nét cong nghiêng ôm lấy một chấm nhỏ bên trong như vầng trăng non lúc chiều tối (夕).",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch1",
+          "locator": "line 44 / 夕 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch1",
+      "releaseCatalogVersion": "10.5d2-n4-batch1-approved",
+      "character": "力",
+      "nodeId": "kanji-529B",
+      "id": "kanji-529B:mnemonic:10.5b:945870d34a057ae9",
+      "revision": 2,
+      "classification": "shape-image",
+      "editorialStatus": "retained-v1",
+      "textVi": "Nét ngang gập móc khỏe khoắn kết hợp một phẩy dài như cánh tay gồng sức mạnh (力).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch1",
+          "locator": "data/characters.json#/385"
+        }
+      ]
+    },
+    {
+      "batch": "batch1",
+      "releaseCatalogVersion": "10.5d2-n4-batch1-approved",
+      "character": "工",
+      "nodeId": "kanji-5DE5",
+      "id": "kanji-5DE5:mnemonic:10.5b:1cf4f618a22ad065",
+      "revision": 2,
+      "classification": "shape-image",
+      "editorialStatus": "retained-v1",
+      "textVi": "Hai nét ngang trên dưới được nối bởi một trụ dọc ở giữa như thước đo xây dựng (工).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch1",
+          "locator": "data/characters.json#/92"
+        }
+      ]
+    },
+    {
+      "batch": "batch1",
+      "releaseCatalogVersion": "10.5d2-n4-batch1-approved",
+      "character": "牛",
+      "nodeId": "kanji-725B",
+      "id": "kanji-725B:mnemonic:10.5b:695dccbbdc715e9c",
+      "revision": 2,
+      "classification": "shape-image",
+      "editorialStatus": "retained-v1",
+      "textVi": "Phẩy sừng nghiêng, hai nét ngang và trục dọc xuyên qua tạo hình con bò (牛).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch1",
+          "locator": "data/characters.json#/279"
+        }
+      ]
+    },
+    {
+      "batch": "batch1",
+      "releaseCatalogVersion": "10.5d2-n4-batch1-approved",
+      "character": "用",
+      "nodeId": "kanji-7528",
+      "id": "kanji-7528:mnemonic:10.5b:18dc6d38e16e9bad",
+      "revision": 2,
+      "classification": "shape-image",
+      "editorialStatus": "retained-v1",
+      "textVi": "Khung đứng có hai ngang và một sổ chia ngăn gọn gàng như hộp đồ sẵn để sử dụng (用).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch1",
+          "locator": "data/characters.json#/517"
+        }
+      ]
+    },
+    {
+      "batch": "batch1",
+      "releaseCatalogVersion": "10.5d2-n4-batch1-approved",
+      "character": "手",
+      "nodeId": "kanji-624B",
+      "id": "kanji-624B:mnemonic:10.5b:c9c24521fde09b8e",
+      "revision": 2,
+      "classification": "shape-image",
+      "editorialStatus": "edited-review",
+      "textVi": "Một nét phẩy đỉnh cùng hai vạch ngang cắt qua trục sổ có móc ở giữa như bàn tay (手) xòe ngón.",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch1",
+          "locator": "data/characters.json#/250"
+        }
+      ]
+    },
+    {
+      "batch": "batch1",
+      "releaseCatalogVersion": "10.5d2-n4-batch1-approved",
+      "character": "肉",
+      "nodeId": "kanji-8089",
+      "id": "kanji-8089:mnemonic:10.5b:fceb5d25d50d3de1",
+      "revision": 2,
+      "classification": "shape-image",
+      "editorialStatus": "retained-v1",
+      "textVi": "Khung ngoài bao lấy hai dáng người xếp chồng như từng thớ của miếng thịt (肉).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch1",
+          "locator": "data/characters.json#/310"
+        }
+      ]
+    },
+    {
+      "batch": "batch1",
+      "releaseCatalogVersion": "10.5d2-n4-batch1-approved",
+      "character": "立",
+      "nodeId": "kanji-7ACB",
+      "id": "kanji-7ACB:mnemonic:10.5b:911c35519880df5a",
+      "revision": 2,
+      "classification": "shape-image",
+      "editorialStatus": "edited-review",
+      "textVi": "Đầu chấm và vai ngang phía trên hai nét đứng vững trên vạch ngang mặt đất tạo chữ đứng (立).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch1",
+          "locator": "data/characters.json#/755"
+        }
+      ]
+    },
+    {
+      "batch": "batch1",
+      "releaseCatalogVersion": "10.5d2-n4-batch1-approved",
+      "character": "方",
+      "nodeId": "kanji-65B9",
+      "id": "kanji-65B9:mnemonic:10.5b:ee8c53b2d58f03ae",
+      "revision": 2,
+      "classification": "shape-image",
+      "editorialStatus": "retained-v1",
+      "textVi": "Đỉnh nắp ngang trên nét móc phẩy như lá cờ xoay chỉ rõ phương hướng (方).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch1",
+          "locator": "data/characters.json#/475"
+        }
+      ]
+    },
+    {
+      "batch": "batch1",
+      "releaseCatalogVersion": "10.5d2-n4-batch1-approved",
+      "character": "止",
+      "nodeId": "kanji-6B62",
+      "id": "kanji-6B62:mnemonic:10.5b:ba989ced53f9d639",
+      "revision": 2,
+      "classification": "shape-image",
+      "editorialStatus": "retained-v1",
+      "textVi": "Trục đứng cùng gạch ngang ngắn bám trên vạch đáy như bàn chân dừng lại (止).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch1",
+          "locator": "data/characters.json#/689"
+        }
+      ]
+    },
+    {
+      "batch": "batch1",
+      "releaseCatalogVersion": "10.5d2-n4-batch1-approved",
+      "character": "主",
+      "nodeId": "kanji-4E3B",
+      "id": "kanji-4E3B:mnemonic:10.5b:6ebae7db79bd207e",
+      "revision": 2,
+      "classification": "shape-image",
+      "editorialStatus": "retained-v1",
+      "textVi": "Chấm đèn nhỏ ở đỉnh rọi xuống ba vạch ngang xuyên trục thẳng của người chủ (主).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch1",
+          "locator": "data/characters.json#/360"
+        }
+      ]
+    },
+    {
+      "batch": "batch1",
+      "releaseCatalogVersion": "10.5d2-n4-batch1-approved",
+      "character": "少",
+      "nodeId": "kanji-5C11",
+      "id": "kanji-5C11:mnemonic:10.5b:e5998edb3821d50b",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "edited-review",
+      "textVi": "Chữ nhỏ (小) có thêm một nét phẩy dài (丿) quét chéo bên dưới như gạt bớt đi cho còn một ít (少).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch1",
+          "locator": "data/characters.json#/90"
+        }
+      ]
+    },
+    {
+      "batch": "batch1",
+      "releaseCatalogVersion": "10.5d2-n4-batch1-approved",
+      "character": "早",
+      "nodeId": "kanji-65E9",
+      "id": "kanji-65E9:mnemonic:10.5b:d62b3e0ca9099733",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Mặt trời (日) vừa nhô lên trên đỉnh cột mốc (十) báo trời còn sớm (早).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch1",
+          "locator": "data/characters.json#/261"
+        }
+      ]
+    },
+    {
+      "batch": "batch1",
+      "releaseCatalogVersion": "10.5d2-n4-batch1-approved",
+      "character": "走",
+      "nodeId": "kanji-8D70",
+      "id": "kanji-8D70:mnemonic:10.5b:c9ac01b91ee3229c",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Bước qua mặt đất (土) rồi vung hai chân (龰) sải dài phía dưới để chạy (走).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch1",
+          "locator": "data/characters.json#/325"
+        }
+      ]
+    },
+    {
+      "batch": "batch1",
+      "releaseCatalogVersion": "10.5d2-n4-batch1-approved",
+      "character": "重",
+      "nodeId": "kanji-91CD",
+      "id": "kanji-91CD:mnemonic:10.5b:f8da2afab7f8e2e4",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Gánh cả nghìn (千) bước đường làng (里) lên vai thấy vật thật nặng (重).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch1",
+          "locator": "data/characters.json#/594"
+        }
+      ]
+    },
+    {
+      "batch": "batch1",
+      "releaseCatalogVersion": "10.5d2-n4-batch1-approved",
+      "character": "元",
+      "nodeId": "kanji-5143",
+      "id": "kanji-5143:mnemonic:10.5b:17d69850973723a0",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Hai (二) vạch ngang đặt vững trên đôi chân người (儿) tạo điểm khởi nguồn ban đầu (元).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch1",
+          "locator": "data/characters.json#/372"
+        }
+      ]
+    },
+    {
+      "batch": "batch1",
+      "releaseCatalogVersion": "10.5d2-n4-batch1-approved",
+      "character": "代",
+      "nodeId": "kanji-4EE3",
+      "id": "kanji-4EE3:mnemonic:10.5b:e9d5d39f1917747b",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Một người (亻) đứng cạnh chiếc cọc thẻ (弋) để luân phiên thay thế (代) cho nhau.",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch1",
+          "locator": "line 20 / 代 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch1",
+      "releaseCatalogVersion": "10.5d2-n4-batch1-approved",
+      "character": "冬",
+      "nodeId": "kanji-51AC",
+      "id": "kanji-51AC:mnemonic:10.5b:610eb3716bd2edc6",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Bước chân đi chậm (夂) qua hai vệt băng lạnh (冫) gợi mùa đông (冬).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch1",
+          "locator": "data/characters.json#/376"
+        }
+      ]
+    },
+    {
+      "batch": "batch1",
+      "releaseCatalogVersion": "10.5d2-n4-batch1-approved",
+      "character": "文",
+      "nodeId": "kanji-6587",
+      "id": "kanji-6587:mnemonic:10.5b:92f2034729c8af1c",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Dưới nét đầu đề (亠) có hai nét đan chéo (乂) như hoa văn trang trí trên bài văn chương (文).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch1",
+          "locator": "data/characters.json#/473"
+        }
+      ]
+    },
+    {
+      "batch": "batch1",
+      "releaseCatalogVersion": "10.5d2-n4-batch1-approved",
+      "character": "犬",
+      "nodeId": "kanji-72AC",
+      "id": "kanji-72AC:mnemonic:10.5b:0d96a6b474900d4f",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Dáng to lớn (大) có thêm chấm nhỏ (丶) như chiếc tai vểnh thành con chó (犬).",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch1",
+          "locator": "line 11 / 犬 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch1",
+      "releaseCatalogVersion": "10.5d2-n4-batch1-approved",
+      "character": "有",
+      "nodeId": "kanji-6709",
+      "id": "kanji-6709:mnemonic:10.5b:eca77744e8c2c71e",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Cầm chặt miếng thịt (月) trong hai nét bàn tay vươn ra phía trên là đang có (有).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch1",
+          "locator": "data/characters.json#/110"
+        }
+      ]
+    },
+    {
+      "batch": "batch1",
+      "releaseCatalogVersion": "10.5d2-n4-batch1-approved",
+      "character": "公",
+      "nodeId": "kanji-516C",
+      "id": "kanji-516C:mnemonic:10.5b:7f53f4accd921da4",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Chia đôi (八) ranh giới riêng tư (厶) để mọi người dùng chung việc công cộng (公).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch1",
+          "locator": "data/characters.json#/194"
+        }
+      ]
+    },
+    {
+      "batch": "batch1",
+      "releaseCatalogVersion": "10.5d2-n4-batch1-approved",
+      "character": "去",
+      "nodeId": "kanji-53BB",
+      "id": "kanji-53BB:mnemonic:10.5b:8586e7b3c8776731",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Rời khỏi mảnh đất (土) của riêng mình (厶) bước đi gọi là rời đi (去).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch1",
+          "locator": "data/characters.json#/48"
+        }
+      ]
+    },
+    {
+      "batch": "batch1",
+      "releaseCatalogVersion": "10.5d2-n4-batch1-approved",
+      "character": "世",
+      "nodeId": "kanji-4E16",
+      "id": "kanji-4E16:mnemonic:10.5b:023734a61f24c9e8",
+      "revision": 2,
+      "classification": "shape-image",
+      "editorialStatus": "edited-review",
+      "textVi": "Hai nét sổ đứng cắt qua vạch ngang trên, nối bằng nét ngang ngắn ở giữa và nét sổ trái gập ngang bao đáy tạo chữ thế giới (世).",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch1",
+          "locator": "line 43 / 世 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch1",
+      "releaseCatalogVersion": "10.5d2-n4-batch1-approved",
+      "character": "不",
+      "nodeId": "kanji-4E0D",
+      "id": "kanji-4E0D:mnemonic:10.5b:015de27000eea4da",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "edited-review",
+      "textVi": "Dưới thanh ngang (一) có trục sổ (丨) đứng giữa, hai bên là nét phẩy (丿) và một nét chấm tỏa xuống chặn lối mang nghĩa không (不).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch1",
+          "locator": "data/characters.json#/5"
+        }
+      ]
+    },
+    {
+      "batch": "batch1",
+      "releaseCatalogVersion": "10.5d2-n4-batch1-approved",
+      "character": "広",
+      "nodeId": "kanji-5E83",
+      "id": "kanji-5E83:mnemonic:10.5b:8759b08e6c74d09f",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Mái nhà rộng (广) che lấy phần góc riêng (厶) tạo nên khoảng không gian rộng rãi (広).",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch1",
+          "locator": "line 24 / 広 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch1",
+      "releaseCatalogVersion": "10.5d2-n4-batch1-approved",
+      "character": "安",
+      "nodeId": "kanji-5B89",
+      "id": "kanji-5B89:mnemonic:10.5b:d65e61989e87fca3",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Người phụ nữ (女) ngồi nghỉ ngơi dưới mái che (宀) mang lại cảm giác yên ổn (安).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch1",
+          "locator": "data/characters.json#/428"
+        }
+      ]
+    },
+    {
+      "batch": "batch1",
+      "releaseCatalogVersion": "10.5d2-n4-batch1-approved",
+      "character": "以",
+      "nodeId": "kanji-4EE5",
+      "id": "kanji-4EE5:mnemonic:10.5b:b2b77f1d3fd1477e",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "edited-review",
+      "textVi": "Bên trái có nét sổ hất lên kèm một chấm nhỏ (丶), bên phải là dáng người (人) cầm vật làm phương tiện bằng (以).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch1",
+          "locator": "data/characters.json#/189"
+        }
+      ]
+    },
+    {
+      "batch": "batch1",
+      "releaseCatalogVersion": "10.5d2-n4-batch1-approved",
+      "character": "考",
+      "nodeId": "kanji-8003",
+      "id": "kanji-8003:mnemonic:10.5b:48341f89c5854ab8",
+      "revision": 2,
+      "classification": "shape-image",
+      "editorialStatus": "retained-v1",
+      "textVi": "Phần mũ nghiêng phía trên nối vào nét gập móc bên dưới như dáng người cúi suy nghĩ (考).",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch1",
+          "locator": "line 5 / 考 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch2",
+      "releaseCatalogVersion": "10.5d2-n4-batch2-approved",
+      "character": "仕",
+      "nodeId": "kanji-4ED5",
+      "id": "kanji-4ED5:mnemonic:10.5b:5d6eee584b78a928",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Một người (亻) nhận việc cùng người chỉ huy (士) để bắt đầu phục vụ (仕).",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch2",
+          "locator": "line 9 / 仕 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch2",
+      "releaseCatalogVersion": "10.5d2-n4-batch2-approved",
+      "character": "究",
+      "nodeId": "kanji-7A76",
+      "id": "kanji-7A76:mnemonic:10.5b:fbb03dee68d26b3c",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Chui sâu xuống cái hang (穴) chín (九) tầng để tìm tòi và nghiên cứu (究).",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch2",
+          "locator": "line 42 / 究 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch2",
+      "releaseCatalogVersion": "10.5d2-n4-batch2-approved",
+      "character": "花",
+      "nodeId": "kanji-82B1",
+      "id": "kanji-82B1:mnemonic:10.5b:46329175736b0c53",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Ngọn cỏ (艹) qua thời gian biến đổi (化) rồi bung cánh nở rộ thành bông hoa (花).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch2",
+          "locator": "data/characters.json#/563"
+        }
+      ]
+    },
+    {
+      "batch": "batch2",
+      "releaseCatalogVersion": "10.5d2-n4-batch2-approved",
+      "character": "姉",
+      "nodeId": "kanji-59C9",
+      "id": "kanji-59C9:mnemonic:10.5b:3e10af2d6d35c120",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Người phụ nữ (女) lớn tuổi thường dẫn em dạo chợ phố (市) chính là chị gái (姉).",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch2",
+          "locator": "line 13 / 姉 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch2",
+      "releaseCatalogVersion": "10.5d2-n4-batch2-approved",
+      "character": "持",
+      "nodeId": "kanji-6301",
+      "id": "kanji-6301:mnemonic:10.5b:6311dac3906b3b1d",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Bàn tay (扌) nâng niu giữ gìn báu vật trước sân chùa (寺) tượng trưng việc cầm giữ (持).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch2",
+          "locator": "data/characters.json#/676"
+        }
+      ]
+    },
+    {
+      "batch": "batch2",
+      "releaseCatalogVersion": "10.5d2-n4-batch2-approved",
+      "character": "洋",
+      "nodeId": "kanji-6D0B",
+      "id": "kanji-6D0B:mnemonic:10.5b:ae5ccc5a50075534",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Vùng nước (氵) bao la nhìn từ bãi cỏ có đàn cừu (羊) gợi cảnh đại dương (洋).",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch2",
+          "locator": "line 41 / 洋 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch2",
+      "releaseCatalogVersion": "10.5d2-n4-batch2-approved",
+      "character": "病",
+      "nodeId": "kanji-75C5",
+      "id": "kanji-75C5:mnemonic:10.5b:71bb366b2062bcf0",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Mái phòng dưỡng bệnh (疒) che cho người bên trong (丙) đang sốt cao khi mắc bệnh (病).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch2",
+          "locator": "data/characters.json#/285"
+        }
+      ]
+    },
+    {
+      "batch": "batch2",
+      "releaseCatalogVersion": "10.5d2-n4-batch2-approved",
+      "character": "紙",
+      "nodeId": "kanji-7D19",
+      "id": "kanji-7D19:mnemonic:10.5b:50ee103f38ef004e",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "edited-review",
+      "textVi": "Từ những sợi chỉ (糸) mảnh ghép cạnh chữ dòng họ (氏) tạo thành tờ giấy (紙) ghi chép gia phả.",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch2",
+          "locator": "line 27 / 紙 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch2",
+      "releaseCatalogVersion": "10.5d2-n4-batch2-approved",
+      "character": "借",
+      "nodeId": "kanji-501F",
+      "id": "kanji-501F:mnemonic:10.5b:e960f19e83d646ea",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Một người (亻) nhận đồ từ ngày xưa (昔) và hẹn hoàn lại đúng như khi mượn (借).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch2",
+          "locator": "data/characters.json#/368"
+        }
+      ]
+    },
+    {
+      "batch": "batch2",
+      "releaseCatalogVersion": "10.5d2-n4-batch2-approved",
+      "character": "凄",
+      "nodeId": "kanji-51C4",
+      "id": "kanji-51C4:mnemonic:10.5b:806d525a6cfd8c6f",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Gió lạnh như băng (冫) thổi qua căn nhà người vợ (妻) tạo cảm giác dữ dội (凄).",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch2",
+          "locator": "line 16 / 凄 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch2",
+      "releaseCatalogVersion": "10.5d2-n4-batch2-approved",
+      "character": "理",
+      "nodeId": "kanji-7406",
+      "id": "kanji-7406:mnemonic:10.5b:ad4606cf8a44ecef",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Bốn nét vạch ngọc bên trái cùng bản đồ làng (里) được sắp xếp mạch lạc tạo ra lý lẽ (理).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch2",
+          "locator": "data/characters.json#/514"
+        }
+      ]
+    },
+    {
+      "batch": "batch2",
+      "releaseCatalogVersion": "10.5d2-n4-batch2-approved",
+      "character": "教",
+      "nodeId": "kanji-6559",
+      "id": "kanji-6559:mnemonic:10.5b:39810a453338877e",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Người giữ đạo hiếu thảo (孝) cùng cây thước chỉ bảng (攵) truyền lại bài giảng để dạy (教).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch2",
+          "locator": "data/characters.json#/255"
+        }
+      ]
+    },
+    {
+      "batch": "batch2",
+      "releaseCatalogVersion": "10.5d2-n4-batch2-approved",
+      "character": "写",
+      "nodeId": "kanji-5199",
+      "id": "kanji-5199:mnemonic:10.5b:a09782f0cd7c4e98",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Đặt tờ giấy dưới mái che (冖) rồi đưa tay trao nét (与) để chép lại hay chụp ảnh (写).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch2",
+          "locator": "data/characters.json#/39"
+        }
+      ]
+    },
+    {
+      "batch": "batch2",
+      "releaseCatalogVersion": "10.5d2-n4-batch2-approved",
+      "character": "地",
+      "nodeId": "kanji-5730",
+      "id": "kanji-5730:mnemonic:10.5b:7b02b7138891482f",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Vùng đất (土) kéo dài thêm nét cong (也) chỉ chỗ đặt chân trên mặt đất (地).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch2",
+          "locator": "data/characters.json#/415"
+        }
+      ]
+    },
+    {
+      "batch": "batch2",
+      "releaseCatalogVersion": "10.5d2-n4-batch2-approved",
+      "character": "字",
+      "nodeId": "kanji-5B57",
+      "id": "kanji-5B57:mnemonic:10.5b:58e175fe2877eb5b",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Đặt trẻ em (子) ngồi học tập viết dưới mái che (宀) sẽ luyện thành con chữ (字).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch2",
+          "locator": "data/characters.json#/84"
+        }
+      ]
+    },
+    {
+      "batch": "batch2",
+      "releaseCatalogVersion": "10.5d2-n4-batch2-approved",
+      "character": "社",
+      "nodeId": "kanji-793E",
+      "id": "kanji-793E:mnemonic:10.5b:e371a310906abf91",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Biểu tượng tín ngưỡng (礻) dựng trên khoảnh đất (土) chung là đền thờ hay công ty (社).",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch2",
+          "locator": "line 6 / 社 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch2",
+      "releaseCatalogVersion": "10.5d2-n4-batch2-approved",
+      "character": "体",
+      "nodeId": "kanji-4F53",
+      "id": "kanji-4F53:mnemonic:10.5b:6ed0fc3f23159e8e",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Một người (亻) đứng vững trên phần gốc (本) vững chãi là hình ảnh của cơ thể (体).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch2",
+          "locator": "data/characters.json#/27"
+        }
+      ]
+    },
+    {
+      "batch": "batch2",
+      "releaseCatalogVersion": "10.5d2-n4-batch2-approved",
+      "character": "作",
+      "nodeId": "kanji-4F5C",
+      "id": "kanji-4F5C:mnemonic:10.5b:898fb1a9a1925af1",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Một người (亻) bắt tay ngay vào công cụ gấp khúc (乍) để làm (作) sản phẩm mới.",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch2",
+          "locator": "data/characters.json#/28"
+        }
+      ]
+    },
+    {
+      "batch": "batch2",
+      "releaseCatalogVersion": "10.5d2-n4-batch2-approved",
+      "character": "近",
+      "nodeId": "kanji-8FD1",
+      "id": "kanji-8FD1:mnemonic:10.5b:f2e5b199961115b5",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Đi trên lối bước (⻌) chỉ một quãng ngắn bằng tầm vung cái rìu (斤) là khoảng cách gần (近).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch2",
+          "locator": "data/characters.json#/335"
+        }
+      ]
+    },
+    {
+      "batch": "batch2",
+      "releaseCatalogVersion": "10.5d2-n4-batch2-approved",
+      "character": "私",
+      "nodeId": "kanji-79C1",
+      "id": "kanji-79C1:mnemonic:10.5b:9033af7430995541",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Ôm bó lúa (禾) về góc riêng tư (厶) giữ cho bản thân để tự nhận là tôi (私).",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch2",
+          "locator": "line 18 / 私 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch2",
+      "releaseCatalogVersion": "10.5d2-n4-batch2-approved",
+      "character": "医",
+      "nodeId": "kanji-533B",
+      "id": "kanji-533B:mnemonic:10.5b:92dbec006c533b72",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Trong chiếc hộp che giấu (匸) cất sẵn mũi tên (矢) gắp thương tích dành cho thầy thuốc (医).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch2",
+          "locator": "data/characters.json#/45"
+        }
+      ]
+    },
+    {
+      "batch": "batch2",
+      "releaseCatalogVersion": "10.5d2-n4-batch2-approved",
+      "character": "図",
+      "nodeId": "kanji-56F3",
+      "id": "kanji-56F3:mnemonic:10.5b:cdb5583b8f038f6c",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Trong khung vuông (囗) đánh dấu ba chấm nhỏ (⺍) và nét chéo (乂) phác thành bản đồ (図).",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch2",
+          "locator": "line 22 / 図 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch2",
+      "releaseCatalogVersion": "10.5d2-n4-batch2-approved",
+      "character": "服",
+      "nodeId": "kanji-670D",
+      "id": "kanji-670D:mnemonic:10.5b:f1466c5745c27329",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "edited-review",
+      "textVi": "Bên khung hình trăng (月) là nét gập (卩) đặt trên bàn tay (又) đang chỉnh trang bộ quần áo (服).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch2",
+          "locator": "data/characters.json#/112"
+        }
+      ]
+    },
+    {
+      "batch": "batch2",
+      "releaseCatalogVersion": "10.5d2-n4-batch2-approved",
+      "character": "妹",
+      "nodeId": "kanji-59B9",
+      "id": "kanji-59B9:mnemonic:10.5b:1335bf5cbab9cc37",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Người phụ nữ (女) trong nhà còn nhỏ tuổi và chưa (未) lớn bằng chị chính là em gái (妹).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch2",
+          "locator": "data/characters.json#/219"
+        }
+      ]
+    },
+    {
+      "batch": "batch2",
+      "releaseCatalogVersion": "10.5d2-n4-batch2-approved",
+      "character": "待",
+      "nodeId": "kanji-5F85",
+      "id": "kanji-5F85:mnemonic:10.5b:7832b05e9ed13bd9",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Dừng bước (彳) đứng đợi người quen ngay trước sân ngôi chùa (寺) gợi hành động chờ (待).",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch2",
+          "locator": "line 49 / 待 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch2",
+      "releaseCatalogVersion": "10.5d2-n4-batch2-approved",
+      "character": "映",
+      "nodeId": "kanji-6620",
+      "id": "kanji-6620:mnemonic:10.5b:7b27c858de966c5a",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Ánh nắng mặt trời (日) rọi thẳng vào chính tâm điểm (央) làm bức ảnh phản chiếu (映) rõ nét.",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch2",
+          "locator": "line 4 / 映 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch2",
+      "releaseCatalogVersion": "10.5d2-n4-batch2-approved",
+      "character": "町",
+      "nodeId": "kanji-753A",
+      "id": "kanji-753A:mnemonic:10.5b:430a07bdca7dfc20",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Cạnh thửa ruộng lúa (田) là góc phố (丁) có nhà cửa hợp thành khu thị trấn (町).",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch2",
+          "locator": "line 30 / 町 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch2",
+      "releaseCatalogVersion": "10.5d2-n4-batch2-approved",
+      "character": "味",
+      "nodeId": "kanji-5473",
+      "id": "kanji-5473:mnemonic:10.5b:8b48f24957d20cde",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Miệng (口) nếm thử thứ hương lạ chưa (未) từng biết để cảm nhận hương vị (味).",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch2",
+          "locator": "line 11 / 味 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch2",
+      "releaseCatalogVersion": "10.5d2-n4-batch2-approved",
+      "character": "界",
+      "nodeId": "kanji-754C",
+      "id": "kanji-754C:mnemonic:10.5b:ea4e2a1d78d9a073",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Trên cánh đồng ruộng lúa (田) đặt cột mốc phân ranh (介) xác định ranh giới (界).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch2",
+          "locator": "data/characters.json#/519"
+        }
+      ]
+    },
+    {
+      "batch": "batch2",
+      "releaseCatalogVersion": "10.5d2-n4-batch2-approved",
+      "character": "起",
+      "nodeId": "kanji-8D77",
+      "id": "kanji-8D77:mnemonic:10.5b:58ae56035f30a9c0",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Bản thân (己) tự bật bước chạy (走) ngay khi chuông reo để thức dậy (起).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch2",
+          "locator": "data/characters.json#/166"
+        }
+      ]
+    },
+    {
+      "batch": "batch2",
+      "releaseCatalogVersion": "10.5d2-n4-batch2-approved",
+      "character": "週",
+      "nodeId": "kanji-9031",
+      "id": "kanji-9031:mnemonic:10.5b:61b297f1bbe46ac5",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Chặng đường đi (⻌) xoay trọn một vòng quanh (周) bảy ngày thành một tuần (週).",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch2",
+          "locator": "line 23 / 週 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch2",
+      "releaseCatalogVersion": "10.5d2-n4-batch2-approved",
+      "character": "貸",
+      "nodeId": "kanji-8CB8",
+      "id": "kanji-8CB8:mnemonic:10.5b:170314c18a02ffde",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Giao phần thay thế (代) cùng tài sản (貝) cho người khác dùng tạm chính là cho mượn (貸).",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch2",
+          "locator": "line 49 / 貸 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch2",
+      "releaseCatalogVersion": "10.5d2-n4-batch2-approved",
+      "character": "館",
+      "nodeId": "kanji-9928",
+      "id": "kanji-9928:mnemonic:10.5b:2eb4df9bd68deaa7",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Nơi phục vụ ăn uống (飠) gắn với khu cơ quan (官) bề thế tạo thành tòa nhà lớn (館).",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch2",
+          "locator": "line 33 / 館 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch3",
+      "releaseCatalogVersion": "10.5d2-n4-batch3-approved",
+      "character": "者",
+      "nodeId": "kanji-8005",
+      "id": "kanji-8005:mnemonic:10.5b:f0d2e74c0e5949c6",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "edited-review",
+      "textVi": "Bên trên có chữ đất (土) kèm một nét phẩy dài vắt chéo, bên dưới đặt chữ ngày (日) để chỉ một người (者) làm việc.",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch3",
+          "locator": "data/characters.json#/549"
+        }
+      ]
+    },
+    {
+      "batch": "batch3",
+      "releaseCatalogVersion": "10.5d2-n4-batch3-approved",
+      "character": "青",
+      "nodeId": "kanji-9752",
+      "id": "kanji-9752:mnemonic:10.5b:4f38342abcd26b5c",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "edited-review",
+      "textVi": "Ba vạch ngang xuyên trục sổ đứng ở trên cùng vầng trăng (月) ở dưới tạo màu xanh lam (青).",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch3",
+          "locator": "line 32 / 青 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch3",
+      "releaseCatalogVersion": "10.5d2-n4-batch3-approved",
+      "character": "黒",
+      "nodeId": "kanji-9ED2",
+      "id": "kanji-9ED2:mnemonic:10.5b:cf0ca8f7649481b6",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Dưới mảnh làng (里) có bốn chấm lửa (灬) bốc khói bám muội biến thành màu đen (黒).",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch3",
+          "locator": "line 28 / 黒 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch3",
+      "releaseCatalogVersion": "10.5d2-n4-batch3-approved",
+      "character": "色",
+      "nodeId": "kanji-8272",
+      "id": "kanji-8272:mnemonic:10.5b:c92956d205f55fb2",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Nét nghiêng đầu (𠂊) ghé xuống quan sát phần cuộn móc (巴) để phân biệt màu sắc (色).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch3",
+          "locator": "data/characters.json#/313"
+        }
+      ]
+    },
+    {
+      "batch": "batch3",
+      "releaseCatalogVersion": "10.5d2-n4-batch3-approved",
+      "character": "売",
+      "nodeId": "kanji-58F2",
+      "id": "kanji-58F2:mnemonic:10.5b:bb0dd29d7e938565",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "edited-review",
+      "textVi": "Trên cùng là quầy đứng (士), giữa có mái che (冖), dưới cùng là đôi chân (儿) bước ra chào bán (売).",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch3",
+          "locator": "line 8 / 売 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch3",
+      "releaseCatalogVersion": "10.5d2-n4-batch3-approved",
+      "character": "赤",
+      "nodeId": "kanji-8D64",
+      "id": "kanji-8D64:mnemonic:10.5b:420844eb264da323",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Dưới ụ đất (土) có bốn nét tỏa ra như tàn lửa hắt sắc màu đỏ (赤).",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch3",
+          "locator": "line 31 / 赤 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch3",
+      "releaseCatalogVersion": "10.5d2-n4-batch3-approved",
+      "character": "建",
+      "nodeId": "kanji-5EFA",
+      "id": "kanji-5EFA:mnemonic:10.5b:8f42526a37d58ef3",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Cầm cây bút lông (聿) phác bản thiết kế trên vệt đường kéo dài (廴) để khởi công xây dựng (建).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch3",
+          "locator": "data/characters.json#/666"
+        }
+      ]
+    },
+    {
+      "batch": "batch3",
+      "releaseCatalogVersion": "10.5d2-n4-batch3-approved",
+      "character": "屋",
+      "nodeId": "kanji-5C4B",
+      "id": "kanji-5C4B:mnemonic:10.5b:a59dd4a72d304226",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Dưới mái hiên thấp (尸) là nơi mọi người đều tìm đến (至) gọi là căn nhà (屋).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch3",
+          "locator": "data/characters.json#/744"
+        }
+      ]
+    },
+    {
+      "batch": "batch3",
+      "releaseCatalogVersion": "10.5d2-n4-batch3-approved",
+      "character": "秋",
+      "nodeId": "kanji-79CB",
+      "id": "kanji-79CB:mnemonic:10.5b:4acb3d67a7f1263d",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Cây lúa (禾) ngả vàng dưới nắng ấm như ngọn lửa (火) báo hiệu mùa thu (秋).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch3",
+          "locator": "data/characters.json#/531"
+        }
+      ]
+    },
+    {
+      "batch": "batch3",
+      "releaseCatalogVersion": "10.5d2-n4-batch3-approved",
+      "character": "家",
+      "nodeId": "kanji-5BB6",
+      "id": "kanji-5BB6:mnemonic:10.5b:cc98815049ff846f",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Dưới mái che (宀) nuôi sẵn con lợn (豕) báo sự no đủ của một gia đình (家).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch3",
+          "locator": "data/characters.json#/87"
+        }
+      ]
+    },
+    {
+      "batch": "batch3",
+      "releaseCatalogVersion": "10.5d2-n4-batch3-approved",
+      "character": "切",
+      "nodeId": "kanji-5207",
+      "id": "kanji-5207:mnemonic:10.5b:b790655603d707d1",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "edited-review",
+      "textVi": "Dùng lưỡi dao (刀) cắt dứt khoát món đồ thành bảy (七) phần rời nhau tạo chữ cắt (切).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch3",
+          "locator": "data/characters.json#/636"
+        }
+      ]
+    },
+    {
+      "batch": "batch3",
+      "releaseCatalogVersion": "10.5d2-n4-batch3-approved",
+      "character": "会",
+      "nodeId": "kanji-4F1A",
+      "id": "kanji-4F1A:mnemonic:10.5b:58858809ccbf82f4",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Mọi người (人) tụ lại dưới tầng mây trò chuyện (云) để họp mặt gặp (会) nhau.",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch3",
+          "locator": "data/characters.json#/25"
+        }
+      ]
+    },
+    {
+      "batch": "batch3",
+      "releaseCatalogVersion": "10.5d2-n4-batch3-approved",
+      "character": "弟",
+      "nodeId": "kanji-5F1F",
+      "id": "kanji-5F1F:mnemonic:10.5b:4b09964433a751c5",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Hai chỏm đầu (八) nhô lên trên thân dây quấn quanh cây cung (弓) thành dáng người em trai (弟).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch3",
+          "locator": "data/characters.json#/237"
+        }
+      ]
+    },
+    {
+      "batch": "batch3",
+      "releaseCatalogVersion": "10.5d2-n4-batch3-approved",
+      "character": "英",
+      "nodeId": "kanji-82F1",
+      "id": "kanji-82F1:mnemonic:10.5b:926a6a017f425442",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Đóa hoa nở trên thảm cỏ (艹) mọc ngay chính giữa trung tâm (央) nổi bật như bậc anh tài nước Anh (英).",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch3",
+          "locator": "line 7 / 英 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch3",
+      "releaseCatalogVersion": "10.5d2-n4-batch3-approved",
+      "character": "発",
+      "nodeId": "kanji-767A",
+      "id": "kanji-767A:mnemonic:10.5b:ce5a1815d8e65cf0",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Phía trên là dáng lều mở (癶), bên dưới là hai (二) vạch nối đôi chân (儿) bật chạy khi khởi hành (発).",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch3",
+          "locator": "line 7 / 発 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch3",
+      "releaseCatalogVersion": "10.5d2-n4-batch3-approved",
+      "character": "度",
+      "nodeId": "kanji-5EA6",
+      "id": "kanji-5EA6:mnemonic:10.5b:097a047336ac170d",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Dưới mái hiên (广) có tay (又) cầm thước chia hai mươi (廿) vạch để đo mức độ (度).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch3",
+          "locator": "data/characters.json#/236"
+        }
+      ]
+    },
+    {
+      "batch": "batch3",
+      "releaseCatalogVersion": "10.5d2-n4-batch3-approved",
+      "character": "春",
+      "nodeId": "kanji-6625",
+      "id": "kanji-6625:mnemonic:10.5b:6d23f3fe6d0b0476",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Ba (三) tia nắng ấm chiếu xuống người (人) dạo dưới mặt trời (日) rạng rỡ báo mùa xuân (春).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch3",
+          "locator": "data/characters.json#/478"
+        }
+      ]
+    },
+    {
+      "batch": "batch3",
+      "releaseCatalogVersion": "10.5d2-n4-batch3-approved",
+      "character": "楽",
+      "nodeId": "kanji-697D",
+      "id": "kanji-697D:mnemonic:10.5b:14cbcd733abae405",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "edited-review",
+      "textVi": "Ô đèn trắng (白) kẹp giữa hai chấm (冫) bên trái và cặp nét đối xứng bên phải, treo trên tán cây (木) báo ngày hội vui (楽).",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch3",
+          "locator": "line 43 / 楽 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch3",
+      "releaseCatalogVersion": "10.5d2-n4-batch3-approved",
+      "character": "海",
+      "nodeId": "kanji-6D77",
+      "id": "kanji-6D77:mnemonic:10.5b:529514c9dd62c00e",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Làn nước (氵) dâng sóng lặp đi lặp lại mỗi (毎) ngày tạo nên mênh mông biển (海) lớn.",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch3",
+          "locator": "line 7 / 海 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch3",
+      "releaseCatalogVersion": "10.5d2-n4-batch3-approved",
+      "character": "送",
+      "nodeId": "kanji-9001",
+      "id": "kanji-9001:mnemonic:10.5b:2c518b6840bb45d8",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Đóng gói gọn ghẽ (关) rồi mang lên lối đường đi (⻌) để gửi (送) tận tay.",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch3",
+          "locator": "data/characters.json#/339"
+        }
+      ]
+    },
+    {
+      "batch": "batch3",
+      "releaseCatalogVersion": "10.5d2-n4-batch3-approved",
+      "character": "室",
+      "nodeId": "kanji-5BA4",
+      "id": "kanji-5BA4:mnemonic:10.5b:77256c87400667ce",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Dưới mái che (宀) có điểm nghỉ chân mỗi khi đi đến (至) là căn phòng (室) riêng.",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch3",
+          "locator": "data/characters.json#/227"
+        }
+      ]
+    },
+    {
+      "batch": "batch3",
+      "releaseCatalogVersion": "10.5d2-n4-batch3-approved",
+      "character": "昼",
+      "nodeId": "kanji-663C",
+      "id": "kanji-663C:mnemonic:10.5b:59eb73b4caf5d483",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Chiếc thước đo (尺) bóng nắng chiếu xuống buổi bình minh (旦) đánh dấu giữa ban ngày (昼).",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch3",
+          "locator": "line 5 / 昼 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch3",
+      "releaseCatalogVersion": "10.5d2-n4-batch3-approved",
+      "character": "茶",
+      "nodeId": "kanji-8336",
+      "id": "kanji-8336:mnemonic:10.5b:ba1501f24c201da4",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Đọt lá non (艹) được người (人) thu hái từ tán cây (木) xanh đem ủ thành trà (茶).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch3",
+          "locator": "data/characters.json#/151"
+        }
+      ]
+    },
+    {
+      "batch": "batch3",
+      "releaseCatalogVersion": "10.5d2-n4-batch3-approved",
+      "character": "料",
+      "nodeId": "kanji-6599",
+      "id": "kanji-6599:mnemonic:10.5b:2b50e76f20af07b1",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Dùng chiếc đấu (斗) đong từng hạt gạo (米) để tính đúng lượng nguyên liệu (料).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch3",
+          "locator": "data/characters.json#/474"
+        }
+      ]
+    },
+    {
+      "batch": "batch3",
+      "releaseCatalogVersion": "10.5d2-n4-batch3-approved",
+      "character": "帰",
+      "nodeId": "kanji-5E30",
+      "id": "kanji-5E30:mnemonic:10.5b:b102e73117b1fd69",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Dựng chiếc chổi (帚) gọn bên nét dao (刂) khi dọn dẹp xong nhà để trở về (帰).",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch3",
+          "locator": "line 18 / 帰 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch3",
+      "releaseCatalogVersion": "10.5d2-n4-batch3-approved",
+      "character": "野",
+      "nodeId": "kanji-91CE",
+      "id": "kanji-91CE:mnemonic:10.5b:e2ec7495ba0b31c7",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Rời ranh giới khu làng (里) quen thuộc tiến ra vùng dự định (予) phía trước là cánh đồng (野) rộng.",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch3",
+          "locator": "line 39 / 野 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch3",
+      "releaseCatalogVersion": "10.5d2-n4-batch3-approved",
+      "character": "転",
+      "nodeId": "kanji-8EE2",
+      "id": "kanji-8EE2:mnemonic:10.5b:e7835721d829b44d",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Bánh chiếc xe (車) cuộn tròn theo đám mây xoay (云) đưa ta chuyển (転) hướng đi mới.",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch3",
+          "locator": "line 39 / 転 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch3",
+      "releaseCatalogVersion": "10.5d2-n4-batch3-approved",
+      "character": "習",
+      "nodeId": "kanji-7FD2",
+      "id": "kanji-7FD2:mnemonic:10.5b:5c0f71122c7be097",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Đôi cánh lông vũ (羽) luyện vỗ đều hàng ngày trên trang giấy trắng (白) để luyện tập (習).",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch3",
+          "locator": "line 39 / 習 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch3",
+      "releaseCatalogVersion": "10.5d2-n4-batch3-approved",
+      "character": "場",
+      "nodeId": "kanji-5834",
+      "id": "kanji-5834:mnemonic:10.5b:97e02e93ed51c955",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Khoảng đất (土) bằng phẳng được nắng rọi mở rộng (昜) làm nơi địa điểm (場) tụ họp.",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch3",
+          "locator": "line 13 / 場 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch3",
+      "releaseCatalogVersion": "10.5d2-n4-batch3-approved",
+      "character": "開",
+      "nodeId": "kanji-958B",
+      "id": "kanji-958B:mnemonic:10.5b:ef60e2922bf09ef2",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "edited-review",
+      "textVi": "Bên trong cánh cổng (門) có một nét phẩy bên trái ghép cùng hình chữ can (干) như hai tay đẩy then để mở (開).",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch3",
+          "locator": "line 16 / 開 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch3",
+      "releaseCatalogVersion": "10.5d2-n4-batch3-approved",
+      "character": "集",
+      "nodeId": "kanji-96C6",
+      "id": "kanji-96C6:mnemonic:10.5b:8666089450de7a74",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Bầy chim (隹) từ khắp nơi bay về đậu kín trên một tán cây (木) tạo cảnh tập hợp (集).",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch3",
+          "locator": "line 11 / 集 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch3",
+      "releaseCatalogVersion": "10.5d2-n4-batch3-approved",
+      "character": "運",
+      "nodeId": "kanji-904B",
+      "id": "kanji-904B:mnemonic:10.5b:092b1159a8740505",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Cả đoàn xe quân đội (軍) rầm rộ di chuyển trên con đường (⻌) để vận chuyển (運) hàng hóa.",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch3",
+          "locator": "line 21 / 運 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch3",
+      "releaseCatalogVersion": "10.5d2-n4-batch3-approved",
+      "character": "銀",
+      "nodeId": "kanji-9280",
+      "id": "kanji-9280:mnemonic:10.5b:871b1fe4a9625f57",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "edited-review",
+      "textVi": "Thứ kim loại quý (金) đứng ngay sau mức dừng (艮) dưới vàng chính là bạc (銀).",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch3",
+          "locator": "line 2 / 銀 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch4",
+      "releaseCatalogVersion": "10.5d2-n4-batch4-approved",
+      "character": "業",
+      "nodeId": "kanji-696D",
+      "id": "kanji-696D:mnemonic:10.5b:7d0906347e43728b",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "edited-review",
+      "textVi": "Trên đỉnh là cụm bệ năm nét (业), giữa có hai nét chấm cùng hai vạch ngang xếp trên gốc cây (木) tạo nên xưởng nghề nghiệp (業).",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch4",
+          "locator": "line 10 / 業 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch4",
+      "releaseCatalogVersion": "10.5d2-n4-batch4-approved",
+      "character": "駅",
+      "nodeId": "kanji-99C5",
+      "id": "kanji-99C5:mnemonic:10.5b:8cfe5bdc7fcddef1",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Chú ngựa (馬) chở khách chạy tới điểm có thước đo (尺) cột mốc dừng lại làm nhà ga (駅).",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch4",
+          "locator": "line 40 / 駅 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch4",
+      "releaseCatalogVersion": "10.5d2-n4-batch4-approved",
+      "character": "曜",
+      "nodeId": "kanji-66DC",
+      "id": "kanji-66DC:mnemonic:10.5b:16c12fc6e6a6df4f",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Mặt trời (日) chiếu rọi qua bộ lông vũ (羽) và chim (隹) xoay vòng đánh dấu từng ngày trong tuần (曜).",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch4",
+          "locator": "line 46 / 曜 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch4",
+      "releaseCatalogVersion": "10.5d2-n4-batch4-approved",
+      "character": "言",
+      "nodeId": "kanji-8A00",
+      "id": "kanji-8A00:mnemonic:10.5b:87eb2b7d967d3047",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Bốn vạch sóng âm xếp chồng trên cái miệng (口) cất tiếng nói thành lời nói (言).",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch4",
+          "locator": "line 25 / 言 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch4",
+      "releaseCatalogVersion": "10.5d2-n4-batch4-approved",
+      "character": "自",
+      "nodeId": "kanji-81EA",
+      "id": "kanji-81EA:mnemonic:10.5b:34084fb3c0bb1163",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Thêm một chấm phẩy nhỏ trên đỉnh con mắt (目) trỏ về khuôn mặt chính bản thân (自).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch4",
+          "locator": "data/characters.json#/311"
+        }
+      ]
+    },
+    {
+      "batch": "batch4",
+      "releaseCatalogVersion": "10.5d2-n4-batch4-approved",
+      "character": "音",
+      "nodeId": "kanji-97F3",
+      "id": "kanji-97F3:mnemonic:10.5b:b1c147d107362a8d",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Đứng thẳng (立) trên khung ngày (日) để gõ vang một tiếng thử độ trong của âm thanh (音).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch4",
+          "locator": "data/characters.json#/608"
+        }
+      ]
+    },
+    {
+      "batch": "batch4",
+      "releaseCatalogVersion": "10.5d2-n4-batch4-approved",
+      "character": "台",
+      "nodeId": "kanji-53F0",
+      "id": "kanji-53F0:mnemonic:10.5b:7fa03da26c5a42b1",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Đặt khối vuông nhỏ (厶) ngay ngắn phía trên ô miệng (口) làm chiếc bệ (台) nâng đỡ.",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch4",
+          "locator": "line 23 / 台 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch4",
+      "releaseCatalogVersion": "10.5d2-n4-batch4-approved",
+      "character": "古",
+      "nodeId": "kanji-53E4",
+      "id": "kanji-53E4:mnemonic:10.5b:95ac606844fbcb89",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Mười (十) thế hệ nối nhau truyền qua cái miệng (口) thành câu chuyện xưa cũ (古).",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch4",
+          "locator": "records/kanji-53E4/variants/0"
+        }
+      ]
+    },
+    {
+      "batch": "batch4",
+      "releaseCatalogVersion": "10.5d2-n4-batch4-approved",
+      "character": "足",
+      "nodeId": "kanji-8DB3",
+      "id": "kanji-8DB3:mnemonic:10.5b:ab233e80f44188d0",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Dưới khớp đầu gối (口) là phần bước (龰) sải dài nâng đỡ cả đôi chân (足).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch4",
+          "locator": "data/characters.json#/326"
+        }
+      ]
+    },
+    {
+      "batch": "batch4",
+      "releaseCatalogVersion": "10.5d2-n4-batch4-approved",
+      "character": "兄",
+      "nodeId": "kanji-5144",
+      "id": "kanji-5144:mnemonic:10.5b:fd40c6fe592a9342",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Cái miệng (口) ở phía trên đôi chân (儿) bước dài là dáng người anh trai (兄) đang gọi em.",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch4",
+          "locator": "line 10 / 兄 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch4",
+      "releaseCatalogVersion": "10.5d2-n4-batch4-approved",
+      "character": "正",
+      "nodeId": "kanji-6B63",
+      "id": "kanji-6B63:mnemonic:10.5b:ee3d7af4f775548c",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Dừng lại (止) ngay dưới một (一) vạch thẳng chuẩn mực biểu thị điều đúng (正) đắn.",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch4",
+          "locator": "data/characters.json#/269"
+        }
+      ]
+    },
+    {
+      "batch": "batch4",
+      "releaseCatalogVersion": "10.5d2-n4-batch4-approved",
+      "character": "京",
+      "nodeId": "kanji-4EAC",
+      "id": "kanji-4EAC:mnemonic:10.5b:c5a655a16703d3d9",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Mái tháp đỉnh (亠) che phòng cửa (口) trên chân đế nhỏ (小) vươn cao giữa khu kinh đô (京).",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch4",
+          "locator": "line 22 / 京 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch4",
+      "releaseCatalogVersion": "10.5d2-n4-batch4-approved",
+      "character": "同",
+      "nodeId": "kanji-540C",
+      "id": "kanji-540C:mnemonic:10.5b:7df60409a43ef86f",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Trong cùng một khung mái (冂) chỉ một (一) lời nói phát ra từ cái miệng (口) là giống nhau (同).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch4",
+          "locator": "data/characters.json#/54"
+        }
+      ]
+    },
+    {
+      "batch": "batch4",
+      "releaseCatalogVersion": "10.5d2-n4-batch4-approved",
+      "character": "魚",
+      "nodeId": "kanji-9B5A",
+      "id": "kanji-9B5A:mnemonic:10.5b:97d2c215bbf57507",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "edited-review",
+      "textVi": "Đầu nhọn (𠂊) nối thân ô vảy như thửa ruộng (田) cùng bốn chấm đuôi quẫy (灬) thành con cá (魚).",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch4",
+          "locator": "line 9 / 魚 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch4",
+      "releaseCatalogVersion": "10.5d2-n4-batch4-approved",
+      "character": "品",
+      "nodeId": "kanji-54C1",
+      "id": "kanji-54C1:mnemonic:10.5b:da311587bbcd9107",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "edited-review",
+      "textVi": "Ba ô miệng (口) xếp hình tam giác một trên hai dưới như các kiện hàng hóa (品).",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch4",
+          "locator": "line 14 / 品 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch4",
+      "releaseCatalogVersion": "10.5d2-n4-batch4-approved",
+      "character": "歩",
+      "nodeId": "kanji-6B69",
+      "id": "kanji-6B69:mnemonic:10.5b:778fb3fafb676b91",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Chân vừa dừng lại (止) rồi chỉ bước nhích thêm một ít (少) gọi là từng bước đi bộ (歩).",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch4",
+          "locator": "line 25 / 歩 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch4",
+      "releaseCatalogVersion": "10.5d2-n4-batch4-approved",
+      "character": "風",
+      "nodeId": "kanji-98A8",
+      "id": "kanji-98A8:mnemonic:10.5b:f5c9dae343782052",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Trong khung đón gió (几), một nét phẩy cuốn cả con côn trùng (虫) bay vù trong cơn gió (風).",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch4",
+          "locator": "line 26 / 風 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch4",
+      "releaseCatalogVersion": "10.5d2-n4-batch4-approved",
+      "character": "真",
+      "nodeId": "kanji-771F",
+      "id": "kanji-771F:mnemonic:10.5b:d3bab5f8b372f6cd",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Mười (十) lần đưa con mắt (目) nhìn kỹ từ hai phía (八) dưới vạch đáy để thấy sự thật (真).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch4",
+          "locator": "data/characters.json#/289"
+        }
+      ]
+    },
+    {
+      "batch": "batch4",
+      "releaseCatalogVersion": "10.5d2-n4-batch4-approved",
+      "character": "知",
+      "nodeId": "kanji-77E5",
+      "id": "kanji-77E5:mnemonic:10.5b:e4e3e98c6087dbb3",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Lời nói bật ra từ miệng (口) chuẩn xác tựa mũi tên (矢) bắn trúng đích là đã hiểu biết (知).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch4",
+          "locator": "data/characters.json#/293"
+        }
+      ]
+    },
+    {
+      "batch": "batch4",
+      "releaseCatalogVersion": "10.5d2-n4-batch4-approved",
+      "character": "思",
+      "nodeId": "kanji-601D",
+      "id": "kanji-601D:mnemonic:10.5b:51d735ab7c6f382c",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "edited-review",
+      "textVi": "Mảnh ruộng (田) ý tưởng đặt ngay phía trên trái tim (心) để cùng suy nghĩ (思).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch4",
+          "locator": "data/characters.json#/242"
+        }
+      ]
+    },
+    {
+      "batch": "batch4",
+      "releaseCatalogVersion": "10.5d2-n4-batch4-approved",
+      "character": "員",
+      "nodeId": "kanji-54E1",
+      "id": "kanji-54E1:mnemonic:10.5b:3265541d554333ae",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Phía trên thẻ có ô ảnh (口) tròn và phía dưới ghi giá trị (貝) xác nhận thành viên (員).",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch4",
+          "locator": "line 14 / 員 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch4",
+      "releaseCatalogVersion": "10.5d2-n4-batch4-approved",
+      "character": "動",
+      "nodeId": "kanji-52D5",
+      "id": "kanji-52D5:mnemonic:10.5b:190d652961fea3d7",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Cần dốc sức mạnh (力) hợp lực mới đẩy nổi khối nặng (重) cho nó chuyển động (動).",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch4",
+          "locator": "records/kanji-52D5/variants/0"
+        }
+      ]
+    },
+    {
+      "batch": "batch4",
+      "releaseCatalogVersion": "10.5d2-n4-batch4-approved",
+      "character": "朝",
+      "nodeId": "kanji-671D",
+      "id": "kanji-671D:mnemonic:10.5b:79c387ed50046399",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "edited-review",
+      "textVi": "Trên và dưới mặt trời (日) đều có chữ mười (十), bên cạnh vẫn còn vầng trăng (月) mờ lúc buổi sáng (朝).",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch4",
+          "locator": "line 20 / 朝 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch4",
+      "releaseCatalogVersion": "10.5d2-n4-batch4-approved",
+      "character": "多",
+      "nodeId": "kanji-591A",
+      "id": "kanji-591A:mnemonic:10.5b:56fd30cc81b9b8b1",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Một buổi chiều tối (夕) rồi lại thêm một buổi chiều (夕) nữa chồng lên thành nhiều (多).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch4",
+          "locator": "data/characters.json#/74"
+        }
+      ]
+    },
+    {
+      "batch": "batch4",
+      "releaseCatalogVersion": "10.5d2-n4-batch4-approved",
+      "character": "死",
+      "nodeId": "kanji-6B7B",
+      "id": "kanji-6B7B:mnemonic:10.5b:4a7f85c875050c9c",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "edited-review",
+      "textVi": "Bên phần xương trơ (歹) có dáng nét gập ngồi (匕) lặng yên, báo hiệu cái chết (死).",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch4",
+          "locator": "line 16 / 死 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch4",
+      "releaseCatalogVersion": "10.5d2-n4-batch4-approved",
+      "character": "物",
+      "nodeId": "kanji-7269",
+      "id": "kanji-7269:mnemonic:10.5b:c6cbd550867e7141",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Từ giống con bò (牛) đến mọi thứ chớ (勿) xem nhẹ đều là những đồ vật (物) quanh ta.",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch4",
+          "locator": "data/characters.json#/511"
+        }
+      ]
+    },
+    {
+      "batch": "batch4",
+      "releaseCatalogVersion": "10.5d2-n4-batch4-approved",
+      "character": "空",
+      "nodeId": "kanji-7A7A",
+      "id": "kanji-7A7A:mnemonic:10.5b:9d41c636719a057d",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Khoảng rỗng dưới hang (穴) do người thợ xây dựng (工) đào thông nhìn thấu lên bầu trời (空).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch4",
+          "locator": "data/characters.json#/534"
+        }
+      ]
+    },
+    {
+      "batch": "batch4",
+      "releaseCatalogVersion": "10.5d2-n4-batch4-approved",
+      "character": "夜",
+      "nodeId": "kanji-591C",
+      "id": "kanji-591C:mnemonic:10.5b:7155bc5c939c97d3",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Dưới mái tối (亠), một người (亻) bước về giữa buổi chiều tối (夕) buông chấm sương thành ban đêm (夜).",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch4",
+          "locator": "line 15 / 夜 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch4",
+      "releaseCatalogVersion": "10.5d2-n4-batch4-approved",
+      "character": "新",
+      "nodeId": "kanji-65B0",
+      "id": "kanji-65B0:mnemonic:10.5b:6299cfa23662d7f6",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "edited-review",
+      "textVi": "Bên trái có dáng đứng (立) trên thân cây (木), bên phải dùng chiếc rìu (斤) đẽo gỗ tươi làm đồ mới (新).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch4",
+          "locator": "data/characters.json#/257"
+        }
+      ]
+    },
+    {
+      "batch": "batch4",
+      "releaseCatalogVersion": "10.5d2-n4-batch4-approved",
+      "character": "別",
+      "nodeId": "kanji-5225",
+      "id": "kanji-5225:mnemonic:10.5b:af56d116caa9c567",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "edited-review",
+      "textVi": "Bên trái có miệng (口) đặt trên khung gập (勹), bên phải dùng lưỡi dao (刂) cắt để tách ra (別).",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch4",
+          "locator": "line 12 / 別 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch4",
+      "releaseCatalogVersion": "10.5d2-n4-batch4-approved",
+      "character": "住",
+      "nodeId": "kanji-4F4F",
+      "id": "kanji-4F4F:mnemonic:10.5b:ce04dd645a7b94b5",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Một người (亻) dừng chân làm chủ (主) một mái ấm là đang cư trú (住) tại đó.",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch4",
+          "locator": "data/characters.json#/26"
+        }
+      ]
+    },
+    {
+      "batch": "batch4",
+      "releaseCatalogVersion": "10.5d2-n4-batch4-approved",
+      "character": "坊",
+      "nodeId": "kanji-574A",
+      "id": "kanji-574A:mnemonic:10.5b:7d9af83e89ee40c1",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Trên khoảng đất (土) đầu lối theo phương hướng (方) là chốn ở của một chú bé (坊).",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch4",
+          "locator": "line 15 / 坊 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch4",
+      "releaseCatalogVersion": "10.5d2-n4-batch4-approved",
+      "character": "事",
+      "nodeId": "kanji-4E8B",
+      "id": "kanji-4E8B:mnemonic:10.5b:a4224b3440f1cb22",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Một nét ngang đỉnh nối qua cái miệng (口), nét tay gập (⺕) và cây bút móc (亅) ghi chép mọi sự việc (事).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch4",
+          "locator": "data/characters.json#/186"
+        }
+      ]
+    },
+    {
+      "batch": "batch5",
+      "releaseCatalogVersion": "10.5d2-n4-batch5-approved",
+      "character": "痩",
+      "nodeId": "kanji-75E9",
+      "id": "kanji-75E9:mnemonic:10.5b:55c63c59bce553d4",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "resolved-needs-evidence",
+      "textVi": "Trong mái bệnh (疒), thân người mảnh khảnh như khung chữ thân (申) đặt trên bàn tay (又) nên ngày càng gầy đi (痩).",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch5",
+          "locator": "line 17 / 痩 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch5",
+      "releaseCatalogVersion": "10.5d2-n4-batch5-approved",
+      "character": "画",
+      "nodeId": "kanji-753B",
+      "id": "kanji-753B:mnemonic:10.5b:2fb4e981b79c9940",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Nét vạch (一) trên kẻ ranh thửa ruộng lúa (田) lồng trong khung mở (凵) thành bức tranh (画).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch5",
+          "locator": "data/characters.json#/518"
+        }
+      ]
+    },
+    {
+      "batch": "batch5",
+      "releaseCatalogVersion": "10.5d2-n4-batch5-approved",
+      "character": "使",
+      "nodeId": "kanji-4F7F",
+      "id": "kanji-4F7F:mnemonic:10.5b:a64d811a50d50a69",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Một người (亻) giao nhiệm vụ cho viên quan chức (吏) đi xử lý hay sử dụng (使) công cụ.",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch5",
+          "locator": "data/characters.json#/630"
+        }
+      ]
+    },
+    {
+      "batch": "batch5",
+      "releaseCatalogVersion": "10.5d2-n4-batch5-approved",
+      "character": "店",
+      "nodeId": "kanji-5E97",
+      "id": "kanji-5E97:mnemonic:10.5b:15ba64f7f4de06cf",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Dưới mái hiên (广) rộng, người bán chiếm giữ (占) một gian hàng để mở cửa hàng (店).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch5",
+          "locator": "data/characters.json#/95"
+        }
+      ]
+    },
+    {
+      "batch": "batch5",
+      "releaseCatalogVersion": "10.5d2-n4-batch5-approved",
+      "character": "注",
+      "nodeId": "kanji-6CE8",
+      "id": "kanji-6CE8:mnemonic:10.5b:a69ebfe658b0461c",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Rót dòng nước (氵) tập trung đúng vào điểm chính (主) để tưới tràn và chú ý (注).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch5",
+          "locator": "data/characters.json#/496"
+        }
+      ]
+    },
+    {
+      "batch": "batch5",
+      "releaseCatalogVersion": "10.5d2-n4-batch5-approved",
+      "character": "急",
+      "nodeId": "kanji-6025",
+      "id": "kanji-6025:mnemonic:10.5b:159010047a2fe17a",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Bàn tay cúi vội (𠂊) nắm thanh ngang (⺕) khiến trái tim (心) đập liên hồi lúc việc khẩn cấp (急).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch5",
+          "locator": "data/characters.json#/451"
+        }
+      ]
+    },
+    {
+      "batch": "batch5",
+      "releaseCatalogVersion": "10.5d2-n4-batch5-approved",
+      "character": "研",
+      "nodeId": "kanji-7814",
+      "id": "kanji-7814:mnemonic:10.5b:06b92134910d5955",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Bên viên đá (石), chà qua lại thanh ngang (干) cùng nét phẩy cạnh bên để tạo độ nhẵn khi nghiên cứu (研).",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch5",
+          "locator": "line 40 / 研 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch5",
+      "releaseCatalogVersion": "10.5d2-n4-batch5-approved",
+      "character": "通",
+      "nodeId": "kanji-901A",
+      "id": "kanji-901A:mnemonic:10.5b:ec2aacb470686a53",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Theo con đường (⻌) bước thẳng qua ống dẫn (甬) thông suốt không vướng để đi qua (通).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch5",
+          "locator": "data/characters.json#/725"
+        }
+      ]
+    },
+    {
+      "batch": "batch5",
+      "releaseCatalogVersion": "10.5d2-n4-batch5-approved",
+      "character": "院",
+      "nodeId": "kanji-9662",
+      "id": "kanji-9662:mnemonic:10.5b:53b0fda5b11e0f60",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Bên gò tường cao (⻖) là khu tòa nhà xây dựng hoàn thành (完) chỉnh tề làm học viện (院).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch5",
+          "locator": "data/characters.json#/176"
+        }
+      ]
+    },
+    {
+      "batch": "batch5",
+      "releaseCatalogVersion": "10.5d2-n4-batch5-approved",
+      "character": "特",
+      "nodeId": "kanji-7279",
+      "id": "kanji-7279:mnemonic:10.5b:78f2ccb3595bc2f8",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Con bò (牛) quý được nuôi dưỡng riêng nơi sân chùa (寺) tạo nên điều đặc biệt (特).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch5",
+          "locator": "data/characters.json#/512"
+        }
+      ]
+    },
+    {
+      "batch": "batch5",
+      "releaseCatalogVersion": "10.5d2-n4-batch5-approved",
+      "character": "旅",
+      "nodeId": "kanji-65C5",
+      "id": "kanji-65C5:mnemonic:10.5b:491677e7ef64d841",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "edited-review",
+      "textVi": "Bên trái có cờ chỉ phương hướng (方), bên phải dưới nét mái nghiêng (𠂉) là người (亻) bước thêm hai nét chân đi du lịch (旅).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch5",
+          "locator": "data/characters.json#/259"
+        }
+      ]
+    },
+    {
+      "batch": "batch5",
+      "releaseCatalogVersion": "10.5d2-n4-batch5-approved",
+      "character": "勉",
+      "nodeId": "kanji-52C9",
+      "id": "kanji-52C9:mnemonic:10.5b:b4fbae51e2bfabad",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Vượt qua cửa ải miễn trừ (免) đòi hỏi phải dồn thêm nhiều sức mạnh (力) để nỗ lực (勉).",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch5",
+          "locator": "line 3 / 勉 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch5",
+      "releaseCatalogVersion": "10.5d2-n4-batch5-approved",
+      "character": "強",
+      "nodeId": "kanji-5F37",
+      "id": "kanji-5F37:mnemonic:10.5b:be63a0810c42b124",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "edited-review",
+      "textVi": "Bên trái là cây cung (弓) căng cứng, bên phải có nét gấp (厶) đặt trên con côn trùng (虫) biểu thị sự mạnh (強) mẽ.",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch5",
+          "locator": "line 36 / 強 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch5",
+      "releaseCatalogVersion": "10.5d2-n4-batch5-approved",
+      "character": "終",
+      "nodeId": "kanji-7D42",
+      "id": "kanji-7D42:mnemonic:10.5b:842867f0855327df",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Sợi chỉ (糸) được thắt nút khóa lại khi bước sang cuối mùa đông (冬) báo hiệu kết thúc (終).",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch5",
+          "locator": "line 22 / 終 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch5",
+      "releaseCatalogVersion": "10.5d2-n4-batch5-approved",
+      "character": "族",
+      "nodeId": "kanji-65CF",
+      "id": "kanji-65CF:mnemonic:10.5b:a7e11083dc855301",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "edited-review",
+      "textVi": "Bên trái có lá cờ chỉ phương hướng (方), bên phải là nét mái nghiêng (𠂉) che trên mũi tên (矢) quy tụ cả gia đình (族).",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch5",
+          "locator": "line 51 / 族 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch5",
+      "releaseCatalogVersion": "10.5d2-n4-batch5-approved",
+      "character": "悪",
+      "nodeId": "kanji-60AA",
+      "id": "kanji-60AA:mnemonic:10.5b:5cc34b66185ca38f",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "edited-review",
+      "textVi": "Khối chữ á (亜) nặng nề đè thẳng lên trên trái tim (心) sinh ra điều xấu (悪).",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch5",
+          "locator": "line 21 / 悪 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch5",
+      "releaseCatalogVersion": "10.5d2-n4-batch5-approved",
+      "character": "堂",
+      "nodeId": "kanji-5802",
+      "id": "kanji-5802:mnemonic:10.5b:60e5b669afa54ec9",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "edited-review",
+      "textVi": "Ba nét chóp (⺌) trên khung mái (冂) che khung cửa (口), tất cả dựng trên nền đất (土) thành hội trường (堂).",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch5",
+          "locator": "line 50 / 堂 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch5",
+      "releaseCatalogVersion": "10.5d2-n4-batch5-approved",
+      "character": "着",
+      "nodeId": "kanji-7740",
+      "id": "kanji-7740:mnemonic:10.5b:3f6d29bb3d38efcd",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "edited-review",
+      "textVi": "Bộ lông cừu (羊) khoác nghiêng theo nét phẩy dài (丿) phủ xuống che bên trên con mắt (目) như lúc mặc (着) áo.",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch5",
+          "locator": "data/characters.json#/291"
+        }
+      ]
+    },
+    {
+      "batch": "batch5",
+      "releaseCatalogVersion": "10.5d2-n4-batch5-approved",
+      "character": "答",
+      "nodeId": "kanji-7B54",
+      "id": "kanji-7B54:mnemonic:10.5b:5365d1b049f50946",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Dùng thẻ tre (竹) chắp ghép hợp lại (合) từng mảnh ý kiến để viết nên đáp án (答).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch5",
+          "locator": "data/characters.json#/536"
+        }
+      ]
+    },
+    {
+      "batch": "batch5",
+      "releaseCatalogVersion": "10.5d2-n4-batch5-approved",
+      "character": "買",
+      "nodeId": "kanji-8CB7",
+      "id": "kanji-8CB7:mnemonic:10.5b:fc96c1678bc4c8cc",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Dùng lưới mắt (罒) soi xét chọn kỹ rồi mới trả vỏ tiền (貝) để mua (買) món đồ.",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch5",
+          "locator": "line 20 / 買 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch5",
+      "releaseCatalogVersion": "10.5d2-n4-batch5-approved",
+      "character": "漢",
+      "nodeId": "kanji-6F22",
+      "id": "kanji-6F22:mnemonic:10.5b:cf9b54bb1a64b24b",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "edited-review",
+      "textVi": "Bên dòng nước (氵) là cụm cỏ (艹) xếp trên cái miệng (口) và dáng người (夫) tạo nên chữ Hán (漢).",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch5",
+          "locator": "line 14 / 漢 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch5",
+      "releaseCatalogVersion": "10.5d2-n4-batch5-approved",
+      "character": "歌",
+      "nodeId": "kanji-6B4C",
+      "id": "kanji-6B4C:mnemonic:10.5b:f38737415eef21d9",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Hai lần cất tiếng có thể (可) nối liền trong một hơi dài há miệng (欠) tạo thành bài hát (歌).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch5",
+          "locator": "data/characters.json#/268"
+        }
+      ]
+    },
+    {
+      "batch": "batch5",
+      "releaseCatalogVersion": "10.5d2-n4-batch5-approved",
+      "character": "質",
+      "nodeId": "kanji-8CEA",
+      "id": "kanji-8CEA:mnemonic:10.5b:9746d18202d60fb3",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "edited-review",
+      "textVi": "Hai chiếc rìu (斤) xếp song song bên trên món vật quý (貝) để cân đo chất lượng (質).",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch5",
+          "locator": "line 48 / 質 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch5",
+      "releaseCatalogVersion": "10.5d2-n4-batch5-approved",
+      "character": "親",
+      "nodeId": "kanji-89AA",
+      "id": "kanji-89AA:mnemonic:10.5b:8cea028c906e68c1",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "edited-review",
+      "textVi": "Bên trái có người đứng (立) trên tán cây (木), bên phải chăm chú nhìn thấy (見) bóng dáng người thân (親) từ xa.",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch5",
+          "locator": "line 5 / 親 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch5",
+      "releaseCatalogVersion": "10.5d2-n4-batch5-approved",
+      "character": "題",
+      "nodeId": "kanji-984C",
+      "id": "kanji-984C:mnemonic:10.5b:697e22708c52f9f5",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Kiểm tra phần lý lẽ đúng phải (是) rồi đặt rõ lên từng trang tờ (頁) làm chủ đề (題).",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch5",
+          "locator": "line 30 / 題 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch5",
+      "releaseCatalogVersion": "10.5d2-n4-batch5-approved",
+      "character": "験",
+      "nodeId": "kanji-9A13",
+      "id": "kanji-9A13:mnemonic:10.5b:4e0798e7bbddcf13",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "resolved-needs-evidence",
+      "textVi": "Bên trái là con ngựa (馬), bên phải dưới mái người (人) có một (一) vạch ngang, cái miệng (口) hô lệnh và dáng người (人) chạy thử để kiểm chứng (験).",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch5",
+          "locator": "line 6 / 験 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch5",
+      "releaseCatalogVersion": "10.5d2-n4-batch5-approved",
+      "character": "意",
+      "nodeId": "kanji-610F",
+      "id": "kanji-610F:mnemonic:10.5b:6a4d731de5a87c61",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Lắng nghe âm thanh (音) vang vọng tận sâu trong trái tim (心) để hiểu đúng ý nghĩ (意).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch5",
+          "locator": "data/characters.json#/245"
+        }
+      ]
+    },
+    {
+      "batch": "batch5",
+      "releaseCatalogVersion": "10.5d2-n4-batch5-approved",
+      "character": "道",
+      "nodeId": "kanji-9053",
+      "id": "kanji-9053:mnemonic:10.5b:a71a8f762e7d13bf",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Ngẩng cổ (首) nhìn phía trước trên lối đi (⻌) dài tạo thành con đường (道).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch5",
+          "locator": "data/characters.json#/340"
+        }
+      ]
+    },
+    {
+      "batch": "batch5",
+      "releaseCatalogVersion": "10.5d2-n4-batch5-approved",
+      "character": "始",
+      "nodeId": "kanji-59CB",
+      "id": "kanji-59CB:mnemonic:10.5b:d6ceae7346a6f3bd",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Một người phụ nữ (女) bước lên chiếc bệ (台) cất lời mở màn để bắt đầu (始).",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch5",
+          "locator": "line 19 / 始 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch5",
+      "releaseCatalogVersion": "10.5d2-n4-batch5-approved",
+      "character": "計",
+      "nodeId": "kanji-8A08",
+      "id": "kanji-8A08:mnemonic:10.5b:5bf9010bc651b3fa",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Đọc to từng lời nói (言) rồi cộng gộp theo hàng mười (十) thành bảng tính kế hoạch (計).",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch5",
+          "locator": "line 15 / 計 / componentStory"
+        }
+      ]
+    },
+    {
+      "batch": "batch5",
+      "releaseCatalogVersion": "10.5d2-n4-batch5-approved",
+      "character": "夏",
+      "nodeId": "kanji-590F",
+      "id": "kanji-590F:mnemonic:10.5b:9feb057319c69a72",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Dưới vạch (一) nắng chói, bản thân (自) cúi mặt lê bước chậm chạp (夂) giữa trưa mùa hè (夏).",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n4-batch5",
+          "locator": "data/characters.json#/421"
+        }
+      ]
+    },
+    {
+      "batch": "batch5",
+      "releaseCatalogVersion": "10.5d2-n4-batch5-approved",
+      "character": "試",
+      "nodeId": "kanji-8A66",
+      "id": "kanji-8A66:mnemonic:10.5b:4782bd8d2fd2e127",
+      "revision": 2,
+      "classification": "component-association",
+      "editorialStatus": "retained-v1",
+      "textVi": "Ghi rõ lời nói (言) thành nghi thức (式) chuẩn mực trước khi cho chạy kiểm tra (試).",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n4-batch5",
+          "locator": "line 50 / 試 / componentStory"
+        }
+      ]
+    }
+  ]
+}

@@ -5,6 +5,7 @@ import copy
 import json
 import sys
 from pathlib import Path
+from unittest.mock import patch
 
 SCRIPTS_DIR = Path(__file__).resolve().parent
 ROOT = SCRIPTS_DIR.parent
@@ -25,23 +26,49 @@ AUDIT_CLASSIFICATIONS = (
 )
 
 
+def _release4_reader(root):
+    root = Path(root)
+    orig_read = mc.read
+    full_h = orig_read(root / 'data/mnemonic-publication-history.json')
+    full_s = orig_read(root / 'data/mnemonic-publication-seal.json')
+
+    def _read(path):
+        name = Path(path).name
+        if name == 'mnemonic-publication-history.json':
+            return {'schemaVersion': 1, 'releases': copy.deepcopy(full_h['releases'][:5])}
+        if name == 'mnemonic-publication-seal.json':
+            return {'schemaVersion': 1, 'releaseHashes': copy.deepcopy(full_s['releaseHashes'][:5])}
+        return orig_read(path)
+
+    return _read
+
+
+def _release4_baseline(root, bundle, legacy):
+    root = Path(root)
+    n5_manifests = [mc.read(root / f'data/mnemonic-enrichment-batches/10.5d1-n5-batch{i}.json') for i in (1, 2, 3, 4)]
+    with patch.object(mc, 'read', _release4_reader(root)):
+        return mc.build_catalog(root, bundle, legacy, write=False, enrichment=n5_manifests, use_registry=False)
+
+
 def load_n4_inputs(root=ROOT):
     root = Path(root)
     bundle = mc.read(root / 'data/kanji.json')
+    legacy = nb.load_mnemonic_variants(root, bundle)
+    rel4 = _release4_baseline(root, bundle, legacy)
     return {
         'bundle': bundle,
-        'legacy': nb.load_mnemonic_variants(root, bundle),
+        'legacy': legacy,
         'lock': mc.read(root / 'data/mnemonic-legacy-lock.json'),
         'curated': mc.read(root / 'data/mnemonic-engine-curated.json'),
-        'queue': mc.read(root / 'data/mnemonic-review-queue.json'),
-        'catalog': mc.read(root / 'data/mnemonic-catalog.json'),
-        'published': mc.read(root / 'data/mnemonic-published.json'),
+        'queue': rel4['queue'],
+        'catalog': rel4['catalog'],
+        'published': rel4['published'],
         'extracts': mc.read(root / 'docs/research/phase10.5d2/n4-source-extracts.json'),
         'editorial': mc.read(root / 'docs/research/phase10.5d2/n4-editorial-batches.json'),
     }
 
 
-def build_n4_dependency_order(bundle, resolver, extracts):
+def build_n4_dependency_order(bundle, resolver, extracts, pub=None):
     """Build acyclic topological dependency order across all 169 N4 Kanji, linking N5-83 and phonetic families."""
     recs = bundle['records']
     by_ch = {r['character']: r for r in recs}
@@ -49,8 +76,8 @@ def build_n4_dependency_order(bundle, resolver, extracts):
     n4_by_ch = {r['character']: r for r in n4_recs}
     n4_ids = {r['id'] for r in n4_recs}
 
-    n5_batch4_manifest = None
-    pub = mc.read(ROOT / 'data/mnemonic-published.json')
+    if pub is None:
+        pub = _release4_baseline(ROOT, bundle, nb.load_mnemonic_variants(ROOT, bundle))['published']
     pub_nids = set(pub['nodes'].keys())
     n5_approved = {r['character'] for r in recs if r['jlptLevel'] == 'N5' and r['id'] in pub_nids}
 
@@ -676,7 +703,7 @@ def build_outputs(root=ROOT):
     published_n5_nids = {nid for nid in pub_nids if by_nid[nid]['jlptLevel'] == 'N5'}
     mc.require(len(published_n5_nids) == 83, f'Expected 83 published N5 primaries, got {len(published_n5_nids)}')
 
-    dep_doc = build_n4_dependency_order(bundle, resolver, extracts)
+    dep_doc = build_n4_dependency_order(bundle, resolver, extracts, pub=published)
     rank_by_nid = {row['nodeId']: row for row in dep_doc['order']}
     phon_doc = build_phonetic_family_report(bundle, resolver, extracts, published_n5_nids)
 
@@ -890,10 +917,11 @@ def build_outputs(root=ROOT):
     }
     mc.require(sum(audit_doc['classificationCounts'].values()) == 169, 'Audit must cover exact 169 N4')
 
-    # Verify official multi-batch catalog pipeline compatibility (4 N5 + 5 N4)
+    # Verify official multi-batch catalog pipeline compatibility against Release #4 baseline (4 N5 + 5 draft N4)
     n5_manifests = [mc.read(root / f'data/mnemonic-enrichment-batches/10.5d1-n5-batch{i}.json') for i in (1, 2, 3, 4)]
     all_manifests = n5_manifests + [manifests[f'batch{i}'] for i in (1, 2, 3, 4, 5)]
-    res = mc.build_catalog(root, bundle, inputs['legacy'], write=False, enrichment=all_manifests)
+    with patch.object(mc, 'read', _release4_reader(root)):
+        res = mc.build_catalog(root, bundle, inputs['legacy'], write=False, enrichment=all_manifests, use_registry=False)
     catalog_out = res['catalog']
     mc.require(len(res['published']['items']) == 85, 'Official published count drifted from 85')
     mc.require(res['enrichment']['publishedByLevel'] == {'N4': 2, 'N5': 83}, 'Published level distribution drifted')

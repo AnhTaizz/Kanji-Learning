@@ -64,6 +64,21 @@ class Phase105D2N4Tests(unittest.TestCase):
         cls.phon = mc.read(cls.d_dir / 'n4-phonetic-families.json')
         cls.summary = mc.read(cls.d_dir / 'n4-enrichment-summary.json')
 
+    def _release4_reader(self):
+        original_read = mc.read
+        full_h = original_read(ROOT / 'data/mnemonic-publication-history.json')
+        full_s = original_read(ROOT / 'data/mnemonic-publication-seal.json')
+
+        def _reader(path):
+            name = Path(path).name
+            if name == 'mnemonic-publication-history.json':
+                return {'schemaVersion': 1, 'releases': copy.deepcopy(full_h['releases'][:5])}
+            if name == 'mnemonic-publication-seal.json':
+                return {'schemaVersion': 1, 'releaseHashes': copy.deepcopy(full_s['releaseHashes'][:5])}
+            return original_read(path)
+
+        return _reader, {'schemaVersion': 1, 'releases': copy.deepcopy(full_h['releases'][:5])}, {'schemaVersion': 1, 'releaseHashes': copy.deepcopy(full_s['releaseHashes'][:5])}
+
     def test_exact_169_n4_disjoint_partition_and_zero_overlap_with_active_85(self):
         n4_recs = [r for r in self.inputs['bundle']['records'] if r['jlptLevel'] == 'N4']
         n4_nids = {r['id'] for r in n4_recs}
@@ -123,14 +138,16 @@ class Phase105D2N4Tests(unittest.TestCase):
             self.assertEqual(all_items[ch]['relationships'], [])
 
     def test_all_164_candidates_and_33_preserved_priors_pass_schema_and_no_auto_approval(self):
-        res = mc.build_catalog(
-            ROOT,
-            self.inputs['bundle'],
-            self.inputs['legacy'],
-            write=False,
-            enrichment=self.n5_manifests + self.n4_manifests,
-            use_registry=False,
-        )
+        reader4, _, _ = self._release4_reader()
+        with patch.object(mc, 'read', reader4):
+            res = mc.build_catalog(
+                ROOT,
+                self.inputs['bundle'],
+                self.inputs['legacy'],
+                write=False,
+                enrichment=self.n5_manifests + self.n4_manifests,
+                use_registry=False,
+            )
         self.assertEqual(len(res['published']['items']), 85)
         self.assertEqual(res['published']['catalogVersion'], '10.5d1-n5-batch4-approved')
 
@@ -188,24 +205,28 @@ class Phase105D2N4Tests(unittest.TestCase):
         asa_juu = [a for a in by_char['朝']['anchorSpans'] if a['character'] == '十'][0]
         self.assertEqual(len(asa_juu['occurrenceIds']), 2)
 
-    def test_official_cli_validates_all_4_n5_and_5_n4_without_publishing(self):
+    def test_official_cli_validates_live_published_and_draft_check(self):
+        proc_live = subprocess.run([sys.executable, 'scripts/mnemonic_catalog.py', '--check'], cwd=ROOT, capture_output=True, text=True, check=True)
+        out_live = json.loads(proc_live.stdout)
+        self.assertEqual(out_live['status'], 'PASS')
+        self.assertEqual(out_live['catalogVersion'], '10.5d2-n4-batch5-approved')
+        self.assertEqual(out_live['publishedPrimary'], 249)
+        self.assertEqual(out_live['publishedByLevel'], {'N4': 166, 'N5': 83})
+        self.assertEqual(out_live['enrichmentNodes'], 79 + 164)
+        self.assertEqual(out_live['enrichmentItems'], 170 + 164 + 197)
+        self.assertEqual(out_live['enrichmentPublishedPrimary'], 79 + 164)
+
         cmd = [sys.executable, 'scripts/mnemonic_catalog.py', '--check']
         for i in (1, 2, 3, 4):
             cmd += ['--enrichment', f'data/mnemonic-enrichment-batches/10.5d1-n5-batch{i}.json']
         for i in (1, 2, 3, 4, 5):
             cmd += ['--enrichment', f'docs/research/phase10.5d2/n4-batch{i}-enrichment-manifest.json']
-        proc = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True, check=True)
-        out = json.loads(proc.stdout)
-        self.assertEqual(out['status'], 'PASS')
-        self.assertEqual(out['publishedPrimary'], 85)
-        self.assertEqual(out['publishedByLevel'], {'N4': 2, 'N5': 83})
-        self.assertEqual(out['enrichmentNodes'], 79 + 164)
-        self.assertEqual(out['enrichmentItems'], 170 + 197)
-        self.assertEqual(out['enrichmentPublishedPrimary'], 79)
+        # Ensure live CLI with draft N4 manifests is rejected cleanly unless release ledger is at Release #4
+        proc = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True)
+        self.assertNotEqual(proc.returncode, 0)
 
     def test_isolated_synthetic_sequential_n4_publication_b1_to_b5_preserves_releases_and_legacy(self):
-        hist = copy.deepcopy(mc.read(ROOT / 'data/mnemonic-publication-history.json'))
-        seal = copy.deepcopy(mc.read(ROOT / 'data/mnemonic-publication-seal.json'))
+        reader4, hist, seal = self._release4_reader()
         prev_hist = copy.deepcopy(hist)
         prev_seal = copy.deepcopy(seal)
         base_enrichment = copy.deepcopy(self.n5_manifests)
@@ -278,25 +299,29 @@ class Phase105D2N4Tests(unittest.TestCase):
 
     def test_negative_gates_fail_closed(self):
         resolver = self.resolver
+        reader4, _, _ = self._release4_reader()
         b1 = copy.deepcopy(self.n4_manifests[0])
         b1['items'][0]['review']['status'] = 'approved'
         b1['items'][0]['review']['authority'] = 'assistant-screening'
         b1['items'][0]['review']['decisionRef'] = ''
-        with self.assertRaises((ValueError, SystemExit)):
-            mc.build_catalog(ROOT, self.inputs['bundle'], self.inputs['legacy'], write=False, enrichment=self.n5_manifests + [b1], use_registry=False)
+        with patch.object(mc, 'read', reader4):
+            with self.assertRaises((ValueError, SystemExit)):
+                mc.build_catalog(ROOT, self.inputs['bundle'], self.inputs['legacy'], write=False, enrichment=self.n5_manifests + [b1], use_registry=False)
 
         # Tampered source sha256 fails closed
         b1_hash = copy.deepcopy(self.n4_manifests[0])
         b1_hash['items'][0]['derivation']['originalTextSha256'] = '0' * 64
-        with self.assertRaises((ValueError, SystemExit)):
-            mc.build_catalog(ROOT, self.inputs['bundle'], self.inputs['legacy'], write=False, enrichment=self.n5_manifests + [b1_hash], use_registry=False)
+        with patch.object(mc, 'read', reader4):
+            with self.assertRaises((ValueError, SystemExit)):
+                mc.build_catalog(ROOT, self.inputs['bundle'], self.inputs['legacy'], write=False, enrichment=self.n5_manifests + [b1_hash], use_registry=False)
 
         # Partial component anchor fails closed (e.g. 理 partial 王 = glyph-07406:o1)
         b2_partial = copy.deepcopy(self.n4_manifests[1])
         ri_item = next(it for it in b2_partial['items'] if it['nodeId'] == 'kanji-7406')
         ri_item['anchorSpans'][0]['occurrenceIds'] = ['glyph-07406:o1']
-        with self.assertRaises((ValueError, SystemExit)):
-            mc.build_catalog(ROOT, self.inputs['bundle'], self.inputs['legacy'], write=False, enrichment=self.n5_manifests + [b2_partial], use_registry=False)
+        with patch.object(mc, 'read', reader4):
+            with self.assertRaises((ValueError, SystemExit)):
+                mc.build_catalog(ROOT, self.inputs['bundle'], self.inputs['legacy'], write=False, enrichment=self.n5_manifests + [b2_partial], use_registry=False)
 
         # >6 stroke simple-glyph gate
         target_it = copy.deepcopy(self.n4_manifests[4]['items'][0])
@@ -310,7 +335,7 @@ class Phase105D2N4Tests(unittest.TestCase):
         self.assertEqual(json.loads(proc.stdout)['status'], 'PASS')
         self.assertEqual(
             mc.file_hash(ROOT / 'Kanji_N5-N1_Workspace.html'),
-            '3548202a0d59e44e0ef3882ee34123d7fa608cfd303471fa79303b3a23dbc325',
+            'e90be599f5e99ad41d4e3c22b41c8168b0bd4f291e21b5775f72d7e20fd8b52a',
         )
         stable_html = ROOT.parents[1] / '.work/stable-v0.10.4.1/Kanji_N5-N1_Workspace.html'
         if stable_html.exists():

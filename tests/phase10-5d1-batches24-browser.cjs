@@ -80,7 +80,7 @@ async function check(name, run) {
       await page.locator('.tile').first().waitFor();
       const rawStore = await page.evaluate(() => localStorage.getItem(STORE));
 
-      await check('Actual HTML contains release 10.5d1-n5-batch4-approved with exact 85 primaries (83 N5 + 2 N4), 無 excluded, and 0 superseded v1 published', async () => {
+      await check('Actual HTML contains release 10.5d2-n4-batch5-approved preserving exact 59 Batches 2-4 N5 primaries, 無 excluded, and 0 superseded v1 published', async () => {
         const info = await page.evaluate((excludedOldIds) => {
           const data = JSON.parse(document.getElementById('mnemonicCatalogDataset').textContent);
           const levels = {};
@@ -102,11 +102,11 @@ async function check(name, run) {
             leakedOld,
           };
         }, approvalRecord.excludedSupersededCandidateIds);
-        assert.equal(info.version, '10.5d1-n5-batch4-approved');
-        assert.equal(info.itemCount, 85);
-        assert.equal(info.nodeCount, 85);
+        assert.equal(info.version, '10.5d2-n4-batch5-approved');
+        assert.equal(info.itemCount, 249);
+        assert.equal(info.nodeCount, 249);
         assert.deepEqual(info.archive, {});
-        assert.deepEqual(info.levels, { N4: 2, N5: 83 });
+        assert.deepEqual(info.levels, { N4: 166, N5: 83 });
         assert.equal(info.hasMuNode, false);
         assert.equal(info.muReason, 'legacy-default');
         assert.deepEqual(info.leakedOld, []);

@@ -1,16 +1,24 @@
 {
   "checkedOn": "2026-12-06",
-  "phase": "10.5D.2-final-n4-editorial-review",
+  "phase": "10.5D.2-n4-batches15-published",
   "originMain": "c0f34cd078fc29781144b0ab19d0b3a2f7d96e9c",
   "reviewedBaselineCommit": "92816a2d38e674dfae31d2276d4561150602ba78",
   "activePublication": {
-    "catalogVersion": "10.5d1-n5-batch4-approved",
-    "publishedPrimary": 85,
+    "catalogVersion": "10.5d2-n4-batch5-approved",
+    "publishedPrimary": 249,
     "publishedByLevel": {
-      "N4": 2,
+      "N4": 166,
       "N5": 83
     },
-    "unchangedFromOriginMain": true
+    "releaseCount": 10,
+    "enrichmentManifests": 9,
+    "releaseHashes5To9": {
+      "release5_10_5d2_n4_batch1_approved": "1da15e09b2dfce22f0a753216d6e6d0ad392febb3aec21affac2bd06cb15784a",
+      "release6_10_5d2_n4_batch2_approved": "2a4066a448fc0456827644201724af39032b44b314a5074ef82bef638ce632da",
+      "release7_10_5d2_n4_batch3_approved": "8cf8e5c0d2fad1b86a194e1374fcad1e676b19e5411004361c3aced54c6c5526",
+      "release8_10_5d2_n4_batch4_approved": "73a2179c59b4b85bf5830de1f445323823c8231e332241fc0e127a300410ff8d",
+      "release9_10_5d2_n4_batch5_approved": "02ffc82027b49c0b5158acff82a28f1bea892dc47b9c976eb857737e2fc06d20"
+    }
   },
   "n4Summary": {
     "totalN4": 169,
@@ -20,9 +28,16 @@
     "editedCount": 33,
     "preservedPriorCount": 33,
     "resolvedNeedsEvidenceCount": 2,
-    "resolvedCharacters": ["痩", "験"],
+    "resolvedCharacters": [
+      "痩",
+      "験"
+    ],
     "needsEvidenceCount": 3,
-    "retainedNeedsEvidenceCharacters": ["飲", "飯", "鳥"],
+    "retainedNeedsEvidenceCharacters": [
+      "飲",
+      "飯",
+      "鳥"
+    ],
     "batchCounts": {
       "batch1": 33,
       "batch2": 33,
@@ -50,7 +65,9 @@
     "mnemonicAssociationAnchorCount": 105,
     "eligiblePhoneticClaimsInCandidates": 31,
     "eligiblePhoneticUniqueCharsInCandidates": 19,
-    "n5BacklogKept": ["無"],
+    "n5BacklogKept": [
+      "無"
+    ],
     "automaticApprovals": 0,
     "publishedPrimaryChanges": 0,
     "externalLlmApiCalls": 0
@@ -58,9 +75,9 @@
   "hashes": {
     "html": {
       "path": "Kanji_N5-N1_Workspace.html",
-      "bytes": 27210742,
-      "sha256": "3548202a0d59e44e0ef3882ee34123d7fa608cfd303471fa79303b3a23dbc325",
-      "unchanged": true
+      "bytes": 28048981,
+      "sha256": "e90be599f5e99ad41d4e3c22b41c8168b0bd4f291e21b5775f72d7e20fd8b52a",
+      "deterministicRebuild": true
     },
     "stableHtml": {
       "sha256": "086f620d0a38c56f472d0cde9a845b080020a8d852faf724fabcf526527809c6",
@@ -86,33 +103,46 @@
       "docs/research/phase10.5d2/N4_NEEDS_EVIDENCE_AND_BACKLOG.md": "a073f3bf239b2e003a716a82b8318bc9ac87f94c3be82cd9b2caff8881add0e3",
       "docs/research/phase10.5d2/WORKLOAD_AND_SOURCES_N4.md": "e1148ed2f3815e93179a4ad93eaf4cf73a1fda8b0898ee2851be04f88a5cff8f",
       "docs/research/phase10.5d2/n4-enrichment-summary.json": "54da6b957ac282e0a1a75fde100c64352cb983e0322f151fca0e388ca26df915"
+    },
+    "publishedManifests": {
+      "data/mnemonic-enrichment-batches/10.5d2-n4-batch1.json": "b4320eb932a2624b2d112c0466ff1017e57a27975af8465e0b0e01da07bee74c",
+      "data/mnemonic-enrichment-batches/10.5d2-n4-batch2.json": "e8b8e244aa73df4bc9d250685cc6e525cfdfbd73ed6912996d11a07af550673f",
+      "data/mnemonic-enrichment-batches/10.5d2-n4-batch3.json": "5cc562a27306648ae623f7d33c9618d08bee907dc837eebde0f53d1969125083",
+      "data/mnemonic-enrichment-batches/10.5d2-n4-batch4.json": "ab91071906516cb63f1ef089c22e6c3240aa4b64178a7b5dc4d23668e357b00e",
+      "data/mnemonic-enrichment-batches/10.5d2-n4-batch5.json": "2dd9deedf67fbc03a17e811cba7f5217b47acc627b7e5c77b96944a74dc6981e"
     }
   },
-  "gates": [
-    { "suite": "scripts/mnemonic_n4_enrichment.py --check", "status": "PASS", "filesChecked": 20, "candidateCount": 164, "needsEvidenceCount": 3 },
-    { "suite": "tests/phase10-5d2-n4-enrichment.py", "status": "PASS", "tests": 7, "includesSyntheticSequentialB1toB5": true },
-    { "suite": "scripts/mnemonic_catalog.py --check", "status": "PASS", "publishedPrimary": 85, "publishedByLevel": { "N4": 2, "N5": 83 } },
-    { "suite": "scripts/mnemonic_catalog.py --check --enrichment (N5 B1..4 + N4 B1..5)", "status": "PASS", "enrichmentNodes": 243, "enrichmentItems": 367, "publishedPrimary": 85, "publishedByLevel": { "N4": 2, "N5": 83 } },
-    { "suite": "scripts/mnemonic_n5_audit.py --check", "status": "PASS", "n5Total": 84 },
-    { "suite": "scripts/mnemonic_n5_batches24.py --check", "status": "PASS", "validCandidatesTotal": 59 },
-    { "suite": "tests/mnemonic-catalog.py", "status": "PASS", "tests": 26 },
-    { "suite": "tests/dictionary-integration.py", "status": "PASS", "tests": 6 },
-    { "suite": "tests/phase10-5d1-n5-audit.py", "status": "PASS", "tests": 10 },
-    { "suite": "tests/phase10-5d1-n5-batches24.py", "status": "PASS", "tests": 7 },
-    { "suite": "tests/mnemonic-engine.cjs", "status": "PASS" },
-    { "suite": "tests/mnemonic-browser.cjs", "status": "PASS" },
-    { "suite": "tests/mnemonic-approved-pack-browser.cjs", "status": "PASS", "checks": 16 },
-    { "suite": "tests/phase10-5c-mnemonic-ui-browser.cjs", "status": "PASS", "checks": 16, "errors": 0, "http": 0 },
-    { "suite": "tests/phase10-5d1-batch1-browser.cjs", "status": "PASS", "checks": 8, "errors": 0, "http": 0 },
-    { "suite": "tests/phase10-5d1-batches24-browser.cjs", "status": "PASS", "checks": 10, "errors": 0, "http": 0 },
-    { "suite": "tests/rebuild.py", "status": "PASS" }
-  ],
+  "gates": {
+    "totalSuites": 66,
+    "pass": 66,
+    "fail": 0,
+    "masterRunner": {
+      "pass": 59,
+      "fail": 0,
+      "pending": 0
+    },
+    "standaloneSuites": [
+      "tests/phase10-5d1-n5-audit.py",
+      "tests/phase10-5d1-n5-batches24.py",
+      "tests/phase10-5d2-n4-enrichment.py",
+      "tests/phase10-5c-mnemonic-ui-browser.cjs",
+      "tests/phase10-5d1-batch1-browser.cjs",
+      "tests/phase10-5d1-batches24-browser.cjs",
+      "tests/phase10-5d2-n4-batches15-browser.cjs"
+    ],
+    "cliValidators": [
+      "python scripts/mnemonic_catalog.py --check",
+      "python scripts/mnemonic_n5_audit.py --check",
+      "python scripts/mnemonic_n5_batches24.py --check",
+      "python scripts/mnemonic_n4_enrichment.py --check"
+    ]
+  },
   "notRun": [
-    "Owner content & shape approval and live publication of N4 Batches 1–5",
-    "Non-mnemonic suites inside full 59-suite runner (canonical bundle, runtime JS, and shipped HTML untouched)",
-    "Resolution of 3 retained N4 needs-evidence chars (飲, 飯, 鳥) and N5 backlog 無",
-    "N3–N1 mnemonic content expansion",
-    "Independent linguistic review and longitudinal human learner evaluation",
-    "Merge, deployment, or external LLM API calls (0)"
-  ]
+    "Remaining 3 N4 Kanji (飲, 飯, 鳥) and 1 N5 Kanji (無) retained in needs-evidence pending non-partial KanjiVG component evidence",
+    "N3-N1 mnemonic content expansion (aside from already-published 休, 聞 in 10.5b)",
+    "Independent human linguistic accreditation outside source-grounded checks",
+    "Longitudinal human learner evaluation",
+    "PR #26 merge, production deployment, or release tagging"
+  ],
+  "reviewedHeadCommit": "c201e2e67a572abd860f5282b0674abccb982f88"
 }
