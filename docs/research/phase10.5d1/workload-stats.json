@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "phase": "10.5D.1",
+  "generatedOn": "2026-12-06",
+  "n5Total": 84,
+  "classificationCountsN5": {
+    "retain": 4,
+    "format": 0,
+    "licensed-reuse": 20,
+    "editorial-rework": 20,
+    "shape-image": 26,
+    "needs-evidence": 14
+  },
+  "reuseKindCountsN5": {
+    "already-approved": 4,
+    "derive-from-legacy": 40,
+    "derive-from-licensed-kai": 20,
+    "derive-from-pilot": 2,
+    "needs-evidence": 14,
+    "reuse-pilot-verbatim": 4
+  },
+  "alreadyApprovedN5Count": 4,
+  "kaiReferenceCoverageN5": 57,
+  "sourcedShapeSimilarityCoverageN5": 55,
+  "verifiedPhoneticClaimKanjiN5": [
+    "何",
+    "時",
+    "校",
+    "聞",
+    "語"
+  ],
+  "formatOnlyEligibleN5Count": 0,
+  "dependencyLayerCounts": {
+    "0": 49,
+    "1": 32,
+    "2": 3
+  },
+  "batch1": {
+    "candidateCount": 20,
+    "classificationCounts": {
+      "editorial-rework": 7,
+      "licensed-reuse": 5,
+      "shape-image": 8
+    },
+    "reuseKindCounts": {
+      "derive-from-legacy": 9,
+      "derive-from-licensed-kai": 5,
+      "derive-from-pilot": 2,
+      "reuse-pilot-verbatim": 4
+    },
+    "editorialStatusCounts": {
+      "edited-finalization": 6,
+      "retained-from-batch1-v1": 14
+    },
+    "verbatimPilotReusedCount": 4,
+    "derivedFromPilotCount": 2,
+    "derivedFromKaiCount": 5,
+    "derivedFromLegacyCount": 9,
+    "editedInFinalizationCount": 6,
+    "retainedFromInitialBatch1Count": 14,
+    "preservedPriorRevisionsCount": 6,
+    "withSourcedPhoneticClaims": [
+      "時",
+      "校"
+    ]
+  },
+  "remainingUnbatchedN5": {
+    "total": 60,
+    "byClassification": {
+      "format": 0,
+      "licensed-reuse": 15,
+      "editorial-rework": 13,
+      "shape-image": 18,
+      "needs-evidence": 14
+    }
+  },
+  "officialCatalogValidated": true,
+  "externalLlmApiCalls": 0,
+  "autoApprovedCount": 0,
+  "publishedChangesCount": 0,
+  "n4ToN1Expanded": false
+}

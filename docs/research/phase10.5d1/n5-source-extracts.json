@@ -1,0 +1,2048 @@
+{
+  "schemaVersion": 1,
+  "phase": "10.5D.1",
+  "verifiedAgainstSourceLock": "docs/research/phase10.5a/source-lock.json",
+  "excludedUnclearSources": [
+    "edrdg-phonetics",
+    "wanikani-userscripts",
+    "makemeahanzi"
+  ],
+  "sources": {
+    "phase105a-pilot": {
+      "url": "docs/research/phase10.5a/results/pilot-comparison.json",
+      "revision": "76a48ec2c58baeb99d2f4e18c16aaae299ea9fb4",
+      "license": "CC-BY-SA-4.0",
+      "attribution": "Kanji-Learning project-authored research prose and owner examples only. External Kai prose is separately pinned and credited under licensed-kai; no new narrative prose in 10.5B.",
+      "scope": "project-association",
+      "permittedRoles": [
+        "mnemonic-association"
+      ],
+      "redistributable": true,
+      "files": {
+        "docs/research/phase10.5a/results/pilot-comparison.json": "81d1a40353c92705f38b86b97a9de9adb756c028ebc4a7a027dfad0d9461a264",
+        "docs/research/post105a/results/pilot-shape-calibration.json": "08431091d78367e794a32d2fb8c9f82c664f280655636d6c6fb30f702e815990"
+      }
+    },
+    "licensed-kai": {
+      "url": "https://github.com/binhbuithithanh/hanzi-sino-vietnamese/blob/49e5d28ce44ae737bcfc8c1de8f1b26cfdf6dbbd/data/characters.json",
+      "revision": "49e5d28ce44ae737bcfc8c1de8f1b26cfdf6dbbd",
+      "license": "CC-BY-4.0",
+      "attribution": "Kai Hanzi HSK × Sino-Vietnamese dataset, https://kaihanzi.com/chu, CC BY 4.0. Original source text unchanged.",
+      "scope": "Chinese-reference; Japanese compatibility reviewed separately",
+      "permittedRoles": [
+        "mnemonic-association"
+      ],
+      "redistributable": true,
+      "files": {
+        "README.md": "a77ed3c6c7e7d6d34fc9935eb4eb0a8bdc9be7e97280a8a55aa0cc4c4378a81e",
+        "LICENSE": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "NOTICE.md": "572eb63aaeeb7df080ca4bf6182edd11179baf59a9b4172933c4c26bb2630b5f",
+        "data/meta.json": "c005d08281c86b8c363655cead1c26f420c79a2c6e39cdcf1e0824a1ce44268e",
+        "data/characters.json": "7beaccedeb83d8ed9b8b0d0aa697016fa7faf9de3ed7b79c6bffc25ddcb78ef4",
+        "data/radicals.json": "ec2e88679a8cb261f0ecf4f14de8820a2f98d09f25f7626676dad3f008e48870"
+      }
+    },
+    "kanji-db-data": {
+      "url": "https://github.com/uball/kanji-db-data/tree/a0ca332b153a7538d1f8fd93d515dea4088e87f6",
+      "revision": "a0ca332b153a7538d1f8fd93d515dea4088e87f6",
+      "license": "CC-BY-SA-4.0",
+      "attribution": "uball/kanji-db-data, selected phonetic-series.tsv facts; CC BY-SA 4.0, pinned source attribution retained.",
+      "scope": "Japanese",
+      "permittedRoles": [
+        "phonetic-relationship"
+      ],
+      "redistributable": true,
+      "files": {
+        "README.md": "3d25e944744df28a017c2abe3bf292df6b5bff64ebcad890680588411f5c06d9",
+        "ATTRIBUTION.md": "b96d76aad89be51847a44e00e2490c2735a39a885924f4930d1cb56f33896a73",
+        "LICENSE": "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5",
+        "data/datapackage.json": "2d15b1a575cfe860ccc722a60af8ef38f4b28fcb615c1934d41baa0c72012bac",
+        "data/phonetic-series.tsv": "74ba093c2824cca3d9b7e6e329f925c6d8f7026179453a33a96dcc614e3f5056",
+        "data/similar-kanji.tsv": "50dfff2c178e6ca2195e48e3c997007910c256c09f97b6ba24574be0f468e3f9",
+        "data/unlisted-variants.tsv": "4e6ead6676454172fc5743cc553e12a3a3de93cb47df8c5e5eda3eb75b39f87e"
+      }
+    },
+    "kanjium": {
+      "url": "https://github.com/mifunetoshiro/kanjium/tree/9ebca4589565c696e7c39e089e2e928ad65f678c",
+      "revision": "9ebca4589565c696e7c39e089e2e928ad65f678c",
+      "license": "CC-BY-SA-4.0",
+      "attribution": "Kanjium selected Japanese text tables, CC BY-SA 4.0; Uros O. and EDRDG upstream credits/exceptions retained. No origin images/fonts or unrelated third-party fields reused.",
+      "scope": "Japanese",
+      "permittedRoles": [
+        "phonetic-relationship"
+      ],
+      "redistributable": true,
+      "files": {
+        "README.md": "2ca73c9cfbe45f9e49db5ab80d514686a34dbcecde0b95040468c0da8ecde94f",
+        "LICENSE.txt": "638cc6f2d958b1add3883e8d5d73e32ae999ecdc0a4b4d1a83994b3d5b8e69e9",
+        "data/source_files/0_README.txt": "5d418ca98a4b6b178955a6578949e79f337bc8d9c97b9075bd7317c7512a8439",
+        "data/source_files/phonetics.txt": "a98e4ccec7bc379de9e035f0463ab481f05669850f9c39ff79a0f3b0fb8a18df",
+        "data/source_files/kanjidict.txt": "78afcdee20b3291268ef1a85595b2e33c415547beb98b02413097ac759886419",
+        "data/source_files/elements.txt": "bc8efa460a03a3d022771c71dd70a09b6b9e29cb034f8c3047ff3a1e5a6995e9"
+      }
+    }
+  },
+  "licensedKai": {
+    "一": {
+      "locator": "data/characters.json#/0",
+      "index": 0,
+      "character": "一",
+      "textVi": "Một nét ngang duy nhất, nằm ngang như mặt đất - chữ ít nét nhất tiếng Trung. Cùng lối với 二 (hai vạch) và 三 (ba vạch): đếm vạch là ra số.",
+      "textSha256": "0410626d6d7d4f384525fe0a8df3ec4bf19d8eaf08a8fae015e61de62324edf0",
+      "sinoViet": "Nhất",
+      "meaningVi": "một, số một",
+      "hskLevel": 1
+    },
+    "七": {
+      "locator": "data/characters.json#/1",
+      "index": 1,
+      "character": "七",
+      "textVi": "Một ngang bị một nét gập-móc cắt chéo lên → con số 'bảy' = 七.",
+      "textSha256": "3d1a1c22c0c958d33b32a1d880bfc2f0497e7d5a3177a3c393c5f3ccc80e5734",
+      "sinoViet": "Thất",
+      "meaningVi": "bảy, số 7",
+      "hskLevel": 1
+    },
+    "三": {
+      "locator": "data/characters.json#/2",
+      "index": 2,
+      "character": "三",
+      "textVi": "Ba vạch ngang song song, đếm vạch là ra số → 'ba' = 三. Cùng một lối với 一 (một vạch) và 二 (hai vạch): số nét chính là con số.",
+      "textSha256": "29ad58c4d724fd55da06c14f97b39cbf10a83b6d483358086b66c444a5c3f1f1",
+      "sinoViet": "Tam",
+      "meaningVi": "ba (số 3)",
+      "hskLevel": 1
+    },
+    "上": {
+      "locator": "data/characters.json#/3",
+      "index": 3,
+      "character": "上",
+      "textVi": "Một vật (卜) nhô lên cao khỏi vạch mặt đất (一) → 'ở trên' = 上.",
+      "textSha256": "2ccc6fdff35e5072178e52321fef5ab230dfbc9abdab8b29cd565ab541dccb64",
+      "sinoViet": "Thượng",
+      "meaningVi": "trên; lên",
+      "hskLevel": 1
+    },
+    "下": {
+      "locator": "data/characters.json#/4",
+      "index": 4,
+      "character": "下",
+      "textVi": "Dưới vạch ngang (一) có nét chỉ thẳng xuống (卜) → 'phía dưới, xuống' = 下.",
+      "textSha256": "f12777b7bd150f6b0ff7b3cb3de0f49acae84f5236da4e44694c3222d15e9530",
+      "sinoViet": "Hạ",
+      "meaningVi": "dưới, xuống",
+      "hskLevel": 1
+    },
+    "中": {
+      "locator": "data/characters.json#/8",
+      "index": 8,
+      "character": "中",
+      "textVi": "Một nét sổ (丨) xuyên ngay chính giữa ô vuông (口) → 'giữa, trung' = 中.",
+      "textSha256": "0fb832ac2256608befad39e70cb8893e8d5159962b9f72b8e359eb9ba26fdb97",
+      "sinoViet": "Trung",
+      "meaningVi": "giữa, trung tâm; trung học",
+      "hskLevel": 1
+    },
+    "九": {
+      "locator": "data/characters.json#/10",
+      "index": 10,
+      "character": "九",
+      "textVi": "Một phẩy ngắn móc với một nét cong hất lên → con số 'chín' = 九.",
+      "textSha256": "35895c8683561dd8f9d2995cf05e1fdad6140ade4179f0bd90631d2483a7a3d0",
+      "sinoViet": "Cửu",
+      "meaningVi": "chín, số 9",
+      "hskLevel": 1
+    },
+    "二": {
+      "locator": "data/characters.json#/16",
+      "index": 16,
+      "character": "二",
+      "textVi": "Hai vạch ngang, vạch trên ngắn vạch dưới dài → số 'hai' = 二.",
+      "textSha256": "52d82af68867e49f735ccf282894ebe6bdb54bbe787ce2addc05e8730458d4dd",
+      "sinoViet": "Nhị",
+      "meaningVi": "hai, số 2",
+      "hskLevel": 1
+    },
+    "五": {
+      "locator": "data/characters.json#/17",
+      "index": 17,
+      "character": "五",
+      "textVi": "Giữa trời và đất (二) đan một nét gập chéo → con số 'năm' = 五.",
+      "textSha256": "844d216456c5444028f20f62271ec8d5358b15d7ddd9e0c0c47ec639daa02759",
+      "sinoViet": "Ngũ",
+      "meaningVi": "năm, số 5",
+      "hskLevel": 1
+    },
+    "人": {
+      "locator": "data/characters.json#/20",
+      "index": 20,
+      "character": "人",
+      "textVi": "Một phẩy một mác dựa vào nhau - như hai chân đứng vững → 'người' = 人.",
+      "textSha256": "c6ec91aa242a6a56ca794adea7c967304a1435ef39e4c4e978839324490081ff",
+      "sinoViet": "Nhân",
+      "meaningVi": "người",
+      "hskLevel": 1
+    },
+    "今": {
+      "locator": "data/characters.json#/22",
+      "index": 22,
+      "character": "今",
+      "textVi": "Dưới mái che (人) ghim một dấu chấm ngay khoảnh khắc này → 'bây giờ, nay' = 今.",
+      "textSha256": "0a427aa13db3bb0edca373bc74179e41eea720f1c356809d3c43162ad3de8f12",
+      "sinoViet": "Kim",
+      "meaningVi": "nay, hiện tại",
+      "hskLevel": 1
+    },
+    "先": {
+      "locator": "data/characters.json#/33",
+      "index": 33,
+      "character": "先",
+      "textVi": "Bàn chân người (儿) đặt lên gò đất nhú mầm (土) bước ra → kẻ đi 'trước' = 先.",
+      "textSha256": "63864827266c99b797cafc4968140ca2b98d9b1508bca0cf7b01384c66b64195",
+      "sinoViet": "Tiên",
+      "meaningVi": "trước, đầu tiên",
+      "hskLevel": 1
+    },
+    "八": {
+      "locator": "data/characters.json#/34",
+      "index": 34,
+      "character": "八",
+      "textVi": "Một phẩy một mác tách rời hai phía → con số 'tám' = 八.",
+      "textSha256": "62b33d6f6d83135bb8b63b1069f566c7c91a242e30c6ca3a0ec76b3057a37982",
+      "sinoViet": "Bát",
+      "meaningVi": "tám, số 8",
+      "hskLevel": 1
+    },
+    "六": {
+      "locator": "data/characters.json#/35",
+      "index": 35,
+      "character": "六",
+      "textVi": "Cái nắp (亠) đậy trên, hai chân (八) chống dưới → mái nhà nhỏ, con số 'sáu' = 六.",
+      "textSha256": "82289f78c411efbb3f2f03acf0a5212df4f414bca327d05e87c5e510a60a6f39",
+      "sinoViet": "Lục",
+      "meaningVi": "sáu, số 6",
+      "hskLevel": 1
+    },
+    "出": {
+      "locator": "data/characters.json#/42",
+      "index": 42,
+      "character": "出",
+      "textVi": "Núi chồng núi (山 trên 凵) nhô lên khỏi mặt đất → 'đi ra' = 出.",
+      "textSha256": "fe8b36527295fcb7bcfa1644e80dd9b4669773f185c2606c6fdf0f50f187fd38",
+      "sinoViet": "Xuất",
+      "meaningVi": "ra, đi ra",
+      "hskLevel": 1
+    },
+    "分": {
+      "locator": "data/characters.json#/43",
+      "index": 43,
+      "character": "分",
+      "textVi": "Con dao (刀) bổ xuống, tách (八) vật làm đôi → 'chia/phút' = 分.",
+      "textSha256": "1a6782faf8622fc5ca696fe37b1fe4ffbc53be3c5766eafe2bf4de39705dcadf",
+      "sinoViet": "Phân",
+      "meaningVi": "phút; chia ra",
+      "hskLevel": 1
+    },
+    "前": {
+      "locator": "data/characters.json#/44",
+      "index": 44,
+      "character": "前",
+      "textVi": "Mũi thuyền (丷) trên thân thuyền (月) rẽ nước bằng mái chèo (刂) → lướt về phía 'trước' = 前.",
+      "textSha256": "202ea5408b43ae16177fcb374ac155b640cac7ff29902fa9bcfccb010b06c5f3",
+      "sinoViet": "Tiền",
+      "meaningVi": "phía trước; trước đây",
+      "hskLevel": 1
+    },
+    "十": {
+      "locator": "data/characters.json#/46",
+      "index": 46,
+      "character": "十",
+      "textVi": "Một ngang cắt một sổ thành dấu cộng → số 'mười' trọn = 十.",
+      "textSha256": "12fc336427e00de491bcd7667d9a909a1cc495a0c2b8715d74ca5c0d2be1368a",
+      "sinoViet": "Thập",
+      "meaningVi": "mười; trọn vẹn",
+      "hskLevel": 1
+    },
+    "午": {
+      "locator": "data/characters.json#/47",
+      "index": 47,
+      "character": "午",
+      "textVi": "Cây cọc (十) cắm thẳng, bóng đổ ngắn nhất (丿) lúc mặt trời đỉnh đầu → giờ 'trưa' = 午.",
+      "textSha256": "a5be86fe889c78db469eaa7075fec97d8403282c38e9b7836eebb310d4ecf5e8",
+      "sinoViet": "Ngọ",
+      "meaningVi": "giờ Ngọ, buổi trưa",
+      "hskLevel": 1
+    },
+    "友": {
+      "locator": "data/characters.json#/49",
+      "index": 49,
+      "character": "友",
+      "textVi": "Tay trái (𠂇) và tay phải (又) nắm chặt lấy nhau → tình 'bạn bè' = 友.",
+      "textSha256": "9614d43ed233d9c57a83e10efb55f331e29bfa77aded21fd1378202444324d33",
+      "sinoViet": "Hữu",
+      "meaningVi": "bạn, thân thiết",
+      "hskLevel": 1
+    },
+    "名": {
+      "locator": "data/characters.json#/55",
+      "index": 55,
+      "character": "名",
+      "textVi": "Trời tối (夕) không thấy mặt, phải dùng miệng (口) gọi 'tên' nhau → 名.",
+      "textSha256": "b35e2e6561e0fb97b248fb7ad1356a2c3bbc87cf327646b90ff34e679161ba02",
+      "sinoViet": "Danh",
+      "meaningVi": "tên gọi, danh tiếng",
+      "hskLevel": 1
+    },
+    "四": {
+      "locator": "data/characters.json#/68",
+      "index": 68,
+      "character": "四",
+      "textVi": "Trong khung kín (囗) chia hai vách (儿) thành các ô → con số 'bốn' = 四.",
+      "textSha256": "2c73b829ea030208fab695e315babbfc761632d48fbded5a491209e609d153ce",
+      "sinoViet": "Tứ",
+      "meaningVi": "bốn, số 4",
+      "hskLevel": 1
+    },
+    "国": {
+      "locator": "data/characters.json#/70",
+      "index": 70,
+      "character": "国",
+      "textVi": "Trong vòng biên giới (囗) cất giữ viên ngọc quý (玉) → 'đất nước' = 国.",
+      "textSha256": "617797473b78541aa636ac06fe3b0c3b4bab6402219bfa3557a06a710ffceeec",
+      "sinoViet": "Quốc",
+      "meaningVi": "nước, quốc gia",
+      "hskLevel": 1
+    },
+    "大": {
+      "locator": "data/characters.json#/75",
+      "index": 75,
+      "character": "大",
+      "textVi": "Người dang tay (一) chân (人) hết cỡ → to lớn = 大.",
+      "textSha256": "0dfd1f1d02bd394a530f1d86a1335a273c30f7a25f046e468b8abacaac7d69ca",
+      "sinoViet": "Đại",
+      "meaningVi": "to, lớn",
+      "hskLevel": 1
+    },
+    "天": {
+      "locator": "data/characters.json#/76",
+      "index": 76,
+      "character": "天",
+      "textVi": "Người to lớn (大) đội thêm một vạch (一) trên đầu - cái gì cao hơn cả người? 'Bầu trời' = 天.",
+      "textSha256": "54e7363ac903642a3045eb125ab80442d8555db39d6a47146cca11c7b08a08f6",
+      "sinoViet": "Thiên",
+      "meaningVi": "trời, bầu trời; ngày",
+      "hskLevel": 1
+    },
+    "女": {
+      "locator": "data/characters.json#/78",
+      "index": 78,
+      "character": "女",
+      "textVi": "Hình một phụ nữ ngồi vắt tay khoan thai - ba nét gọn → 'nữ' = 女.",
+      "textSha256": "1a34e29030e43f64ac9730425d7ce03e4814e81550dc1c6f900236f8f56d2aec",
+      "sinoViet": "Nữ",
+      "meaningVi": "nữ, phụ nữ, con gái",
+      "hskLevel": 1
+    },
+    "子": {
+      "locator": "data/characters.json#/83",
+      "index": 83,
+      "character": "子",
+      "textVi": "Hình em bé quấn tã, một ngang giang tay → 子, ở đây làm đuôi từ.",
+      "textSha256": "055da0d023bb2ea639bf692b8484113cc25d645258b842e31f5c3a858b328cd4",
+      "sinoViet": "Tử",
+      "meaningVi": "(hậu tố danh từ)",
+      "hskLevel": 1
+    },
+    "学": {
+      "locator": "data/characters.json#/85",
+      "index": 85,
+      "character": "学",
+      "textVi": "Đứa trẻ (子) ngồi dưới mái trường (冖), trên rắc chữ nghĩa → 'học' = 学.",
+      "textSha256": "5f0ed09293dc98954f1a1784b6228a78268e935c935d003f7d562bc3baa45648",
+      "sinoViet": "Học",
+      "meaningVi": "học",
+      "hskLevel": 1
+    },
+    "小": {
+      "locator": "data/characters.json#/89",
+      "index": 89,
+      "character": "小",
+      "textVi": "Một nét móc ở giữa, hai chấm tí xíu hai bên → vật 'nhỏ bé' = 小.",
+      "textSha256": "7f12baa5fd38be8143fbe6896da7f82cd3602f0437382d3cd4b0eca7b0538e0e",
+      "sinoViet": "Tiểu",
+      "meaningVi": "nhỏ, bé",
+      "hskLevel": 1
+    },
+    "年": {
+      "locator": "data/characters.json#/94",
+      "index": 94,
+      "character": "年",
+      "textVi": "Người gánh bó lúa (𠂉) trên cái đòn (干) đem về sau mỗi mùa gặt - một mùa là một 'năm' = 年.",
+      "textSha256": "4c188f54b3a0d70d0ceddd340fb5104c77df43fe8fb9185338e59dbab6e1c3b8",
+      "sinoViet": "Niên",
+      "meaningVi": "năm",
+      "hskLevel": 1
+    },
+    "月": {
+      "locator": "data/characters.json#/109",
+      "index": 109,
+      "character": "月",
+      "textVi": "Khung cong như lưỡi liềm, hai vạch trong là bóng → vầng 'trăng' = 月.",
+      "textSha256": "16b5fe7c1b413f3733329f203d5fa33e1ca812bc312ceca4e6c5f9b10f50ba75",
+      "sinoViet": "Nguyệt",
+      "meaningVi": "trăng; tháng",
+      "hskLevel": 1
+    },
+    "本": {
+      "locator": "data/characters.json#/114",
+      "index": 114,
+      "character": "本",
+      "textVi": "Thêm một vạch (一) ngay phần rễ cây (木) để chỉ 'gốc' → cũng là lượng từ 'quyển' = 本.",
+      "textSha256": "a5f54468b381e3bd747885b01888a5a76985b8c63896911dcb5957c403398f18",
+      "sinoViet": "Bản",
+      "meaningVi": "gốc; quyển (sách)",
+      "hskLevel": 1
+    },
+    "来": {
+      "locator": "data/characters.json#/116",
+      "index": 116,
+      "character": "来",
+      "textVi": "Cây lúa (木) trổ hai bông (丷) mời ta lại gặt → 'đến' = 来.",
+      "textSha256": "e89071a66b77767736899a04f3b0b7deddb00a8f9191cf68c9d15a8ac75110b8",
+      "sinoViet": "Lai",
+      "meaningVi": "đến, tới",
+      "hskLevel": 1
+    },
+    "校": {
+      "locator": "data/characters.json#/119",
+      "index": 119,
+      "character": "校",
+      "textVi": "Dưới hàng cây (木) các bạn 'giao lưu' (交) học tập → trường = 校.",
+      "textSha256": "73c03fd6b00f7bd2408cb4bff2a0f6ac28d0757d1c079f67c3872ecdbe341d24",
+      "sinoViet": "Hiệu",
+      "meaningVi": "trường học",
+      "hskLevel": 1
+    },
+    "水": {
+      "locator": "data/characters.json#/125",
+      "index": 125,
+      "character": "水",
+      "textVi": "Dòng nước giữa chảy thẳng, hai bên sóng vỗ → nước = 水.",
+      "textSha256": "2935b11e3b6acdfc26fe7c759d6227210dc3add4675d1783ee7d34ba5bd5f55b",
+      "sinoViet": "Thuỷ",
+      "meaningVi": "nước",
+      "hskLevel": 1
+    },
+    "生": {
+      "locator": "data/characters.json#/136",
+      "index": 136,
+      "character": "生",
+      "textVi": "Mầm (丿) vươn lên khỏi đất (土) → sự sống 'nảy sinh' = 生.",
+      "textSha256": "9dfb396d93ebb7ae76cc874a84c4f021f8dcc3ff476273db25fe28789853114d",
+      "sinoViet": "Sinh",
+      "meaningVi": "sinh ra, nảy sinh; sống",
+      "hskLevel": 1
+    },
+    "西": {
+      "locator": "data/characters.json#/154",
+      "index": 154,
+      "character": "西",
+      "textVi": "Như cái tổ chim (覀) - chim về tổ lúc mặt trời lặn hướng 'tây' → 西.",
+      "textSha256": "6037ef3f826cf017fdcfed46be7fd8beeb6389775234042feca056581e5f51ea",
+      "sinoViet": "Tây",
+      "meaningVi": "phía tây",
+      "hskLevel": 1
+    },
+    "雨": {
+      "locator": "data/characters.json#/177",
+      "index": 177,
+      "character": "雨",
+      "textVi": "Đám mây thành khung, bốn giọt nước treo bên trong rơi xuống → 'mưa' = 雨.",
+      "textSha256": "9b786fa4ea97ce96a611b4d13c54ec40627ce8f48712e4190e57a1056245123a",
+      "sinoViet": "Vũ",
+      "meaningVi": "mưa",
+      "hskLevel": 1
+    },
+    "高": {
+      "locator": "data/characters.json#/181",
+      "index": 181,
+      "character": "高",
+      "textVi": "Nóc (亠) trên đỉnh, tầng cửa (口) chồng lên gian dưới (冋) → toà nhà 'cao' = 高.",
+      "textSha256": "566303338114b838ace924a96afaf9c6d9759945ea39178f9e5eb54830211d4d",
+      "sinoViet": "Cao",
+      "meaningVi": "cao",
+      "hskLevel": 1
+    },
+    "丈": {
+      "locator": "data/characters.json#/182",
+      "index": 182,
+      "character": "丈",
+      "textVi": "Một vạch (一) ngang trên dáng người sải (㐅) → người cao 'một trượng', đàn ông trưởng thành = 丈.",
+      "textSha256": "d2001f72586b15b873683a8b7a1efdfb5c5f3338dfc213be0431640e853d9e38",
+      "sinoViet": "Trượng",
+      "meaningVi": "trượng (đơn vị đo); bậc nam giới lớn",
+      "hskLevel": 2
+    },
+    "休": {
+      "locator": "data/characters.json#/191",
+      "index": 191,
+      "character": "休",
+      "textVi": "Một người (亻) ngả lưng vào gốc cây (木) cho mát → 'nghỉ' = 休.",
+      "textSha256": "e25a50a3988c3d1d29f345f6bccc846dd452f15063e23b4beb1d1d80566d01ec",
+      "sinoViet": "Hưu",
+      "meaningVi": "nghỉ, ngừng",
+      "hskLevel": 2
+    },
+    "千": {
+      "locator": "data/characters.json#/203",
+      "index": 203,
+      "character": "千",
+      "textVi": "Thêm một phẩy (丿) lên trên chữ mười (十) → bội lên thành 'nghìn' = 千.",
+      "textSha256": "967ddbcd69dbd17dd5f505b074a1d1109a1e9ba8b0125df29f89c34bf13442eb",
+      "sinoViet": "Thiên",
+      "meaningVi": "nghìn",
+      "hskLevel": 2
+    },
+    "右": {
+      "locator": "data/characters.json#/205",
+      "index": 205,
+      "character": "右",
+      "textVi": "Tay (𠂇) phải đưa thức ăn lên miệng (口) → quen dùng tay 'phải' = 右.",
+      "textSha256": "0fcb700403fb42e5af3c7cd3a48d254848cb2cc7dc24105ccce36ac709453c93",
+      "sinoViet": "Hữu",
+      "meaningVi": "bên phải, phía phải",
+      "hskLevel": 2
+    },
+    "外": {
+      "locator": "data/characters.json#/216",
+      "index": 216,
+      "character": "外",
+      "textVi": "Đến chiều tối (夕) mà còn ra ngoài đi bói (卜) → việc ở 'bên ngoài' = 外.",
+      "textSha256": "43287ba52234cd7e7e4f6cb5c8bf6ecbb324482596949dbfaac18ce109b357d2",
+      "sinoViet": "Ngoại",
+      "meaningVi": "ngoài, bên ngoài",
+      "hskLevel": 2
+    },
+    "左": {
+      "locator": "data/characters.json#/230",
+      "index": 230,
+      "character": "左",
+      "textVi": "Bàn tay (𠂇) trái cầm cây thước thợ (工) → tay làm việc là 'bên trái' = 左.",
+      "textSha256": "7c16ca065d830a08126abc324168661c75c2272b9f4104453b4095bcdc305a80",
+      "sinoViet": "Tả",
+      "meaningVi": "bên trái",
+      "hskLevel": 2
+    },
+    "日": {
+      "locator": "data/characters.json#/260",
+      "index": 260,
+      "character": "日",
+      "textVi": "Vòng tròn mặt trời vẽ vuông lại, thêm vạch giữa làm tâm → 'ngày' = 日.",
+      "textSha256": "a8ff30199bfa8b86d5f6a5577946006054a519de1a70dcf468eeafb5b7c7e151",
+      "sinoViet": "Nhật",
+      "meaningVi": "ngày; mặt trời",
+      "hskLevel": 2
+    },
+    "火": {
+      "locator": "data/characters.json#/277",
+      "index": 277,
+      "character": "火",
+      "textVi": "Một sổ làm thân lửa, hai chấm hai bên là tia lửa bắn ra, dưới có phẩy-mác đỡ → ngọn 'lửa' = 火.",
+      "textSha256": "97496883207d9f653bde6d1d7ea32b837edaca9be15848ceedafed0c58719e50",
+      "sinoViet": "Hoả",
+      "meaningVi": "lửa",
+      "hskLevel": 2
+    },
+    "男": {
+      "locator": "data/characters.json#/284",
+      "index": 284,
+      "character": "男",
+      "textVi": "Người dồn sức (力) cày cấy ngoài ruộng (田) → việc của 'đàn ông' = 男.",
+      "textSha256": "424e3c3a3f64c14af34c8074d9ba50deb00e94b6e70a9cae036583ff2d254769",
+      "sinoViet": "Nam",
+      "meaningVi": "nam giới, con trai",
+      "hskLevel": 2
+    },
+    "白": {
+      "locator": "data/characters.json#/286",
+      "index": 286,
+      "character": "白",
+      "textVi": "Một tia nắng (丿) rọi lên mặt trời (日) → sáng loá đến 'trắng' tinh = 白.",
+      "textSha256": "bc2f5af64df7e6916b5b92f4ad151debd355e0b6937a0d65d81dd2fcbdcde7e1",
+      "sinoViet": "Bạch",
+      "meaningVi": "trắng; rõ ràng",
+      "hskLevel": 2
+    },
+    "百": {
+      "locator": "data/characters.json#/287",
+      "index": 287,
+      "character": "百",
+      "textVi": "Một (一) gộp với trắng (白) → đếm rõ tới con số 'trăm' = 百.",
+      "textSha256": "35496438dd11d2f116178982553d11cd45d8328d4832b5ea121aef41a327bc0c",
+      "sinoViet": "Bách",
+      "meaningVi": "trăm",
+      "hskLevel": 2
+    },
+    "行": {
+      "locator": "data/characters.json#/317",
+      "index": 317,
+      "character": "行",
+      "textVi": "Hai bước chân (彳 và 亍) thay nhau bước → việc 'đi', 'được' = 行.",
+      "textSha256": "becbc528692c34ff5e071d6ade0caae818fdcfbd5e306853b8d6e2b9189045d6",
+      "sinoViet": "Hành",
+      "meaningVi": "đi, được; thực hành",
+      "hskLevel": 2
+    },
+    "万": {
+      "locator": "data/characters.json#/356",
+      "index": 356,
+      "character": "万",
+      "textVi": "Một vạch ngang (一) đè lên nét gập-móc và phẩy vắt chéo → gọn trong 3 nét mà thành 'mười nghìn' = 万.",
+      "textSha256": "6dd90440ba99f3152498c53bc7c6f6788c03f74c0fd48993e1d62802a31e4ea7",
+      "sinoViet": "Vạn",
+      "meaningVi": "vạn, mười nghìn",
+      "hskLevel": 3
+    },
+    "北": {
+      "locator": "data/characters.json#/391",
+      "index": 391,
+      "character": "北",
+      "textVi": "Hai người (丬 và 匕) đứng quay lưng vào nhau → xưa nhà quay lưng về hướng lạnh = 'Bắc' = 北.",
+      "textSha256": "b90d6237c0aab798c81088572bd52b65550b1fc1853406eba2f884ca02b6488c",
+      "sinoViet": "Bắc",
+      "meaningVi": "hướng Bắc",
+      "hskLevel": 3
+    },
+    "半": {
+      "locator": "data/characters.json#/392",
+      "index": 392,
+      "character": "半",
+      "textVi": "Lấy nhát dao (丷) bổ cái trọn vẹn (十) làm đôi → còn lại một 'nửa' = 半.",
+      "textSha256": "f7c156f7172c411a25311facdf93926e191fdddb1cd93b7665cb455d18f544d0",
+      "sinoViet": "Bán",
+      "meaningVi": "nửa, một nửa",
+      "hskLevel": 3
+    },
+    "南": {
+      "locator": "data/characters.json#/394",
+      "index": 394,
+      "character": "南",
+      "textVi": "Trên đỉnh có thập (十), trong khung (冂) giấu một mầm (干) - mặt trời chỉ về hướng ấm = 'Nam'.",
+      "textSha256": "79d6123306fdef8a435c29a92b9a3d845803aeea48b1c1730bd4f354822ecf28",
+      "sinoViet": "Nam",
+      "meaningVi": "hướng Nam",
+      "hskLevel": 3
+    },
+    "山": {
+      "locator": "data/characters.json#/435",
+      "index": 435,
+      "character": "山",
+      "textVi": "Ba đỉnh nhọn nhô lên từ mặt đất → 'núi' = 山.",
+      "textSha256": "5a9e9172d802645883614c8683e671e02aa79f27a8c8015f5cb7828f8c435105",
+      "sinoViet": "Sơn",
+      "meaningVi": "núi",
+      "hskLevel": 3
+    },
+    "何": {
+      "locator": "data/characters.json#/629",
+      "index": 629,
+      "character": "何",
+      "textVi": "Một người (亻) đứng hỏi 'có được không' (可) → rốt cuộc là 'gì, sao' = 何.",
+      "textSha256": "373a7977367cd2941814d4dfeb15b28a92fbc5e4ec9e45ecd7acddd36d4b0c2a",
+      "sinoViet": "Hà",
+      "meaningVi": "gì, sao, nào",
+      "hskLevel": 4
+    }
+  },
+  "kanjiDbData": {
+    "phoneticClaims": [
+      {
+        "sourceId": "kanji-db-data",
+        "locator": "data/phonetic-series.tsv#line=289",
+        "subjectNodeId": "kanji-6821",
+        "subject": "校",
+        "component": "交",
+        "sourceReadingKana": "こう",
+        "targetReadings": [
+          "コウ",
+          "キョウ"
+        ],
+        "componentReadings": [
+          "コウ"
+        ],
+        "literalOnOverlap": [
+          "コウ"
+        ],
+        "hasFullOccurrence": true,
+        "occurrenceId": "glyph-06821:o2",
+        "sourceGroupIds": [
+          "kvg:06821-g2"
+        ],
+        "eligibleForPhoneticRelationship": true
+      },
+      {
+        "sourceId": "kanji-db-data",
+        "locator": "data/phonetic-series.tsv#line=1331",
+        "subjectNodeId": "kanji-4F55",
+        "subject": "何",
+        "component": "可",
+        "sourceReadingKana": "か",
+        "targetReadings": [
+          "カ"
+        ],
+        "componentReadings": [
+          "カ"
+        ],
+        "literalOnOverlap": [
+          "カ"
+        ],
+        "hasFullOccurrence": true,
+        "occurrenceId": "glyph-04f55:o2",
+        "sourceGroupIds": [
+          "kvg:04f55-g2"
+        ],
+        "eligibleForPhoneticRelationship": true
+      },
+      {
+        "sourceId": "kanji-db-data",
+        "locator": "data/phonetic-series.tsv#line=1430",
+        "subjectNodeId": "kanji-8A9E",
+        "subject": "語",
+        "component": "吾",
+        "sourceReadingKana": "ご",
+        "targetReadings": [
+          "ゴ"
+        ],
+        "componentReadings": [],
+        "literalOnOverlap": [],
+        "hasFullOccurrence": true,
+        "occurrenceId": "glyph-08a9e:o3",
+        "sourceGroupIds": [
+          "kvg:08a9e-g3"
+        ],
+        "eligibleForPhoneticRelationship": false
+      },
+      {
+        "sourceId": "kanji-db-data",
+        "locator": "data/phonetic-series.tsv#line=2230",
+        "subjectNodeId": "kanji-6642",
+        "subject": "時",
+        "component": "寺",
+        "sourceReadingKana": "じ",
+        "targetReadings": [
+          "ジ"
+        ],
+        "componentReadings": [
+          "ジ"
+        ],
+        "literalOnOverlap": [
+          "ジ"
+        ],
+        "hasFullOccurrence": true,
+        "occurrenceId": "glyph-06642:o2",
+        "sourceGroupIds": [
+          "kvg:06642-g2"
+        ],
+        "eligibleForPhoneticRelationship": true
+      }
+    ],
+    "similarKanji": {
+      "七": [
+        {
+          "locator": "data/similar-kanji.tsv#line=291",
+          "similar": "乜",
+          "kind": "one-part"
+        }
+      ],
+      "万": [
+        {
+          "locator": "data/similar-kanji.tsv#line=295",
+          "similar": "方",
+          "kind": "one-part"
+        }
+      ],
+      "丈": [
+        {
+          "locator": "data/similar-kanji.tsv#line=296",
+          "similar": "乂",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=297",
+          "similar": "刄",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=298",
+          "similar": "夊",
+          "kind": "one-part"
+        }
+      ],
+      "三": [
+        {
+          "locator": "data/similar-kanji.tsv#line=299",
+          "similar": "亖",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=300",
+          "similar": "亗",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=301",
+          "similar": "夳",
+          "kind": "one-part"
+        }
+      ],
+      "上": [
+        {
+          "locator": "data/similar-kanji.tsv#line=302",
+          "similar": "占",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=303",
+          "similar": "攴",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=304",
+          "similar": "歺",
+          "kind": "one-part"
+        }
+      ],
+      "下": [
+        {
+          "locator": "data/similar-kanji.tsv#line=305",
+          "similar": "卞",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=306",
+          "similar": "卡",
+          "kind": "one-part"
+        }
+      ],
+      "中": [
+        {
+          "locator": "data/similar-kanji.tsv#line=339",
+          "similar": "十",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=340",
+          "similar": "申",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=341",
+          "similar": "丯",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=342",
+          "similar": "屮",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=343",
+          "similar": "巾",
+          "kind": "one-part"
+        }
+      ],
+      "九": [
+        {
+          "locator": "data/similar-kanji.tsv#line=382",
+          "similar": "力",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=383",
+          "similar": "乂",
+          "kind": "one-part"
+        }
+      ],
+      "今": [
+        {
+          "locator": "data/similar-kanji.tsv#line=463",
+          "similar": "令",
+          "kind": "one-part"
+        }
+      ],
+      "休": [
+        {
+          "locator": "data/similar-kanji.tsv#line=535",
+          "similar": "林",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=536",
+          "similar": "沐",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=537",
+          "similar": "牀",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=538",
+          "similar": "狇",
+          "kind": "one-part"
+        }
+      ],
+      "先": [
+        {
+          "locator": "data/similar-kanji.tsv#line=1357",
+          "similar": "告",
+          "kind": "one-part"
+        }
+      ],
+      "入": [
+        {
+          "locator": "data/similar-kanji.tsv#line=1376",
+          "similar": "才",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=1377",
+          "similar": "刀",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=1378",
+          "similar": "乃",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=1379",
+          "similar": "丌",
+          "kind": "one-part"
+        }
+      ],
+      "八": [
+        {
+          "locator": "data/similar-kanji.tsv#line=1383",
+          "similar": "小",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=1384",
+          "similar": "川",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=1385",
+          "similar": "儿",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=1386",
+          "similar": "勹",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=1387",
+          "similar": "𠂉",
+          "kind": "one-part"
+        }
+      ],
+      "六": [
+        {
+          "locator": "data/similar-kanji.tsv#line=1397",
+          "similar": "穴",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=1398",
+          "similar": "只",
+          "kind": "one-part"
+        }
+      ],
+      "円": [
+        {
+          "locator": "data/similar-kanji.tsv#line=1440",
+          "similar": "同",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=1441",
+          "similar": "冃",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=1442",
+          "similar": "冋",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=1443",
+          "similar": "囘",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=1444",
+          "similar": "罓",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=1445",
+          "similar": "𦉰",
+          "kind": "one-part"
+        }
+      ],
+      "出": [
+        {
+          "locator": "data/similar-kanji.tsv#line=1627",
+          "similar": "缶",
+          "kind": "one-part"
+        }
+      ],
+      "分": [
+        {
+          "locator": "data/similar-kanji.tsv#line=1645",
+          "similar": "公",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=1646",
+          "similar": "父",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=1647",
+          "similar": "㕣",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=1648",
+          "similar": "兮",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=1649",
+          "similar": "叧",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=1650",
+          "similar": "尣",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=1651",
+          "similar": "屶",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=1652",
+          "similar": "芀",
+          "kind": "one-part"
+        }
+      ],
+      "前": [
+        {
+          "locator": "data/similar-kanji.tsv#line=1707",
+          "similar": "首",
+          "kind": "one-part"
+        }
+      ],
+      "十": [
+        {
+          "locator": "data/similar-kanji.tsv#line=1871",
+          "similar": "中",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=1872",
+          "similar": "丯",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=1873",
+          "similar": "屮",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=1874",
+          "similar": "巾",
+          "kind": "one-part"
+        }
+      ],
+      "午": [
+        {
+          "locator": "data/similar-kanji.tsv#line=1878",
+          "similar": "年",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=1879",
+          "similar": "毎",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=1880",
+          "similar": "矢",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=1881",
+          "similar": "乞",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=1882",
+          "similar": "尓",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=1883",
+          "similar": "攵",
+          "kind": "one-part"
+        }
+      ],
+      "半": [
+        {
+          "locator": "data/similar-kanji.tsv#line=1889",
+          "similar": "米",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=1890",
+          "similar": "夫",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=1891",
+          "similar": "丰",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=1892",
+          "similar": "冄",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=1893",
+          "similar": "聿",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=1894",
+          "similar": "𠔉",
+          "kind": "one-part"
+        }
+      ],
+      "友": [
+        {
+          "locator": "data/similar-kanji.tsv#line=2046",
+          "similar": "反",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=2047",
+          "similar": "有",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=2048",
+          "similar": "右",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=2049",
+          "similar": "左",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=2050",
+          "similar": "布",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=2051",
+          "similar": "灰",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=2052",
+          "similar": "厷",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=2053",
+          "similar": "夂",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=2054",
+          "similar": "𠬝",
+          "kind": "one-part"
+        }
+      ],
+      "右": [
+        {
+          "locator": "data/similar-kanji.tsv#line=2147",
+          "similar": "有",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=2148",
+          "similar": "石",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=2149",
+          "similar": "友",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=2150",
+          "similar": "左",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=2151",
+          "similar": "布",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=2152",
+          "similar": "灰",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=2153",
+          "similar": "厷",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=2154",
+          "similar": "启",
+          "kind": "one-part"
+        }
+      ],
+      "名": [
+        {
+          "locator": "data/similar-kanji.tsv#line=2195",
+          "similar": "多",
+          "kind": "one-part"
+        }
+      ],
+      "土": [
+        {
+          "locator": "data/similar-kanji.tsv#line=3060",
+          "similar": "士",
+          "kind": "same-structure"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=3061",
+          "similar": "支",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=3062",
+          "similar": "古",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=3063",
+          "similar": "卉",
+          "kind": "one-part"
+        }
+      ],
+      "外": [
+        {
+          "locator": "data/similar-kanji.tsv#line=3714",
+          "similar": "朴",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=3715",
+          "similar": "舛",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=3716",
+          "similar": "仆",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=3717",
+          "similar": "圤",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=3718",
+          "similar": "夘",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=3719",
+          "similar": "忄",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=3720",
+          "similar": "扑",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=3721",
+          "similar": "斘",
+          "kind": "one-part"
+        }
+      ],
+      "大": [
+        {
+          "locator": "data/similar-kanji.tsv#line=3743",
+          "similar": "内",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=3744",
+          "similar": "夫",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=3745",
+          "similar": "火",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=3746",
+          "similar": "央",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=3747",
+          "similar": "夬",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=3748",
+          "similar": "𡗗",
+          "kind": "one-part"
+        }
+      ],
+      "子": [
+        {
+          "locator": "data/similar-kanji.tsv#line=4378",
+          "similar": "孑",
+          "kind": "one-part"
+        }
+      ],
+      "学": [
+        {
+          "locator": "data/similar-kanji.tsv#line=4430",
+          "similar": "労",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=4431",
+          "similar": "栄",
+          "kind": "one-part"
+        }
+      ],
+      "小": [
+        {
+          "locator": "data/similar-kanji.tsv#line=4639",
+          "similar": "八",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=4640",
+          "similar": "川",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=4641",
+          "similar": "儿",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=4642",
+          "similar": "勹",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=4643",
+          "similar": "𠂉",
+          "kind": "one-part"
+        }
+      ],
+      "山": [
+        {
+          "locator": "data/similar-kanji.tsv#line=4744",
+          "similar": "凶",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=4745",
+          "similar": "凷",
+          "kind": "one-part"
+        }
+      ],
+      "川": [
+        {
+          "locator": "data/similar-kanji.tsv#line=5048",
+          "similar": "八",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=5049",
+          "similar": "小",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=5050",
+          "similar": "儿",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=5051",
+          "similar": "勹",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=5052",
+          "similar": "𠂉",
+          "kind": "one-part"
+        }
+      ],
+      "左": [
+        {
+          "locator": "data/similar-kanji.tsv#line=5061",
+          "similar": "有",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=5062",
+          "similar": "右",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=5063",
+          "similar": "友",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=5064",
+          "similar": "布",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=5065",
+          "similar": "灰",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=5066",
+          "similar": "厷",
+          "kind": "one-part"
+        }
+      ],
+      "年": [
+        {
+          "locator": "data/similar-kanji.tsv#line=5222",
+          "similar": "午",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=5223",
+          "similar": "毎",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=5224",
+          "similar": "矢",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=5225",
+          "similar": "夅",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=5226",
+          "similar": "尓",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=5227",
+          "similar": "攵",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=5228",
+          "similar": "每",
+          "kind": "one-part"
+        }
+      ],
+      "日": [
+        {
+          "locator": "data/similar-kanji.tsv#line=7749",
+          "similar": "曰",
+          "kind": "same-structure"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=7750",
+          "similar": "甘",
+          "kind": "one-part"
+        }
+      ],
+      "時": [
+        {
+          "locator": "data/similar-kanji.tsv#line=7873",
+          "similar": "持",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=7874",
+          "similar": "特",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=7875",
+          "similar": "待",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=7876",
+          "similar": "侍",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=7877",
+          "similar": "峙",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=7878",
+          "similar": "恃",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=7879",
+          "similar": "畤",
+          "kind": "one-part"
+        }
+      ],
+      "書": [
+        {
+          "locator": "data/similar-kanji.tsv#line=8173",
+          "similar": "晝",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=8174",
+          "similar": "畫",
+          "kind": "one-part"
+        }
+      ],
+      "月": [
+        {
+          "locator": "data/similar-kanji.tsv#line=8185",
+          "similar": "用",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=8186",
+          "similar": "冃",
+          "kind": "one-part"
+        }
+      ],
+      "木": [
+        {
+          "locator": "data/similar-kanji.tsv#line=8265",
+          "similar": "本",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=8266",
+          "similar": "末",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=8267",
+          "similar": "未",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=8268",
+          "similar": "朱",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=8269",
+          "similar": "丰",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=8270",
+          "similar": "朿",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=8271",
+          "similar": "耒",
+          "kind": "one-part"
+        }
+      ],
+      "本": [
+        {
+          "locator": "data/similar-kanji.tsv#line=8282",
+          "similar": "木",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=8283",
+          "similar": "車",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=8284",
+          "similar": "丰",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=8285",
+          "similar": "朿",
+          "kind": "one-part"
+        }
+      ],
+      "来": [
+        {
+          "locator": "data/similar-kanji.tsv#line=8410",
+          "similar": "東",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=8411",
+          "similar": "來",
+          "kind": "one-part"
+        }
+      ],
+      "東": [
+        {
+          "locator": "data/similar-kanji.tsv#line=8429",
+          "similar": "来",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=8430",
+          "similar": "來",
+          "kind": "one-part"
+        }
+      ],
+      "毎": [
+        {
+          "locator": "data/similar-kanji.tsv#line=10142",
+          "similar": "年",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=10143",
+          "similar": "午",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=10144",
+          "similar": "矢",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=10145",
+          "similar": "尓",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=10146",
+          "similar": "攵",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=10147",
+          "similar": "每",
+          "kind": "one-part"
+        }
+      ],
+      "気": [
+        {
+          "locator": "data/similar-kanji.tsv#line=10232",
+          "similar": "氙",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=10233",
+          "similar": "氛",
+          "kind": "one-part"
+        }
+      ],
+      "水": [
+        {
+          "locator": "data/similar-kanji.tsv#line=10309",
+          "similar": "氷",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=10310",
+          "similar": "氺",
+          "kind": "one-part"
+        }
+      ],
+      "火": [
+        {
+          "locator": "data/similar-kanji.tsv#line=11612",
+          "similar": "大",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=11613",
+          "similar": "内",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=11614",
+          "similar": "夫",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=11615",
+          "similar": "央",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=11616",
+          "similar": "夬",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=11617",
+          "similar": "𡗗",
+          "kind": "one-part"
+        }
+      ],
+      "父": [
+        {
+          "locator": "data/similar-kanji.tsv#line=12003",
+          "similar": "分",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=12004",
+          "similar": "公",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=12005",
+          "similar": "文",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=12006",
+          "similar": "㕣",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=12007",
+          "similar": "兮",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=12008",
+          "similar": "尣",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=12009",
+          "similar": "攵",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=12010",
+          "similar": "爻",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=12011",
+          "similar": "艾",
+          "kind": "one-part"
+        }
+      ],
+      "男": [
+        {
+          "locator": "data/similar-kanji.tsv#line=13299",
+          "similar": "思",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=13300",
+          "similar": "界",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=13301",
+          "similar": "胃",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=13302",
+          "similar": "毘",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=13303",
+          "similar": "甼",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=13304",
+          "similar": "畀",
+          "kind": "one-part"
+        }
+      ],
+      "百": [
+        {
+          "locator": "data/similar-kanji.tsv#line=13510",
+          "similar": "而",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=13511",
+          "similar": "靣",
+          "kind": "one-part"
+        }
+      ],
+      "見": [
+        {
+          "locator": "data/similar-kanji.tsv#line=18450",
+          "similar": "貝",
+          "kind": "one-part"
+        }
+      ],
+      "話": [
+        {
+          "locator": "data/similar-kanji.tsv#line=18643",
+          "similar": "聒",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=18644",
+          "similar": "蛞",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=18645",
+          "similar": "銛",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=18646",
+          "similar": "餂",
+          "kind": "one-part"
+        }
+      ],
+      "読": [
+        {
+          "locator": "data/similar-kanji.tsv#line=18705",
+          "similar": "続",
+          "kind": "one-part"
+        }
+      ],
+      "車": [
+        {
+          "locator": "data/similar-kanji.tsv#line=19493",
+          "similar": "本",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=19494",
+          "similar": "重",
+          "kind": "one-part"
+        },
+        {
+          "locator": "data/similar-kanji.tsv#line=19495",
+          "similar": "朿",
+          "kind": "one-part"
+        }
+      ],
+      "食": [
+        {
+          "locator": "data/similar-kanji.tsv#line=21030",
+          "similar": "莨",
+          "kind": "one-part"
+        }
+      ],
+      "高": [
+        {
+          "locator": "data/similar-kanji.tsv#line=21307",
+          "similar": "亮",
+          "kind": "one-part"
+        }
+      ]
+    }
+  },
+  "kanjium": {
+    "phoneticClaims": [
+      {
+        "sourceId": "kanjium",
+        "locator": "data/source_files/kanjidict.txt#line=219",
+        "subjectNodeId": "kanji-4F55",
+        "subject": "何",
+        "component": "可",
+        "kanjiumClass": "Phono-semantic compound",
+        "targetReadings": [
+          "カ"
+        ],
+        "componentReadings": [
+          "カ"
+        ],
+        "literalOnOverlap": [
+          "カ"
+        ],
+        "hasFullOccurrence": true,
+        "occurrenceId": "glyph-04f55:o2",
+        "sourceGroupIds": [
+          "kvg:04f55-g2"
+        ],
+        "eligibleForPhoneticRelationship": true
+      },
+      {
+        "sourceId": "kanjium",
+        "locator": "data/source_files/kanjidict.txt#line=430",
+        "subjectNodeId": "kanji-9593",
+        "subject": "間",
+        "component": "門",
+        "kanjiumClass": "Phono-semantic compound",
+        "targetReadings": [
+          "カン",
+          "ケン"
+        ],
+        "componentReadings": [],
+        "literalOnOverlap": [],
+        "hasFullOccurrence": true,
+        "occurrenceId": "glyph-09593:o1",
+        "sourceGroupIds": [
+          "kvg:09593-g1"
+        ],
+        "eligibleForPhoneticRelationship": false
+      },
+      {
+        "sourceId": "kanjium",
+        "locator": "data/source_files/kanjidict.txt#line=474",
+        "subjectNodeId": "kanji-6C17",
+        "subject": "気",
+        "component": "气",
+        "kanjiumClass": "Phono-semantic compound",
+        "targetReadings": [
+          "キ",
+          "ケ"
+        ],
+        "componentReadings": [],
+        "literalOnOverlap": [],
+        "hasFullOccurrence": true,
+        "occurrenceId": "glyph-06c17:o1",
+        "sourceGroupIds": [
+          "kvg:06c17-g1"
+        ],
+        "eligibleForPhoneticRelationship": false
+      },
+      {
+        "sourceId": "kanjium",
+        "locator": "data/source_files/kanjidict.txt#line=828",
+        "subjectNodeId": "kanji-8A9E",
+        "subject": "語",
+        "component": "五",
+        "kanjiumClass": "Phono-semantic compound",
+        "targetReadings": [
+          "ゴ"
+        ],
+        "componentReadings": [
+          "ゴ"
+        ],
+        "literalOnOverlap": [
+          "ゴ"
+        ],
+        "hasFullOccurrence": true,
+        "occurrenceId": "glyph-08a9e:o4",
+        "sourceGroupIds": [
+          "kvg:08a9e-g4"
+        ],
+        "eligibleForPhoneticRelationship": true
+      },
+      {
+        "sourceId": "kanjium",
+        "locator": "data/source_files/kanjidict.txt#line=873",
+        "subjectNodeId": "kanji-6821",
+        "subject": "校",
+        "component": "交",
+        "kanjiumClass": "Phono-semantic compound",
+        "targetReadings": [
+          "コウ",
+          "キョウ"
+        ],
+        "componentReadings": [
+          "コウ"
+        ],
+        "literalOnOverlap": [
+          "コウ"
+        ],
+        "hasFullOccurrence": true,
+        "occurrenceId": "glyph-06821:o2",
+        "sourceGroupIds": [
+          "kvg:06821-g2"
+        ],
+        "eligibleForPhoneticRelationship": true
+      },
+      {
+        "sourceId": "kanjium",
+        "locator": "data/source_files/kanjidict.txt#line=1128",
+        "subjectNodeId": "kanji-6642",
+        "subject": "時",
+        "component": "寺",
+        "kanjiumClass": "Phono-semantic compound",
+        "targetReadings": [
+          "ジ"
+        ],
+        "componentReadings": [
+          "ジ"
+        ],
+        "literalOnOverlap": [
+          "ジ"
+        ],
+        "hasFullOccurrence": true,
+        "occurrenceId": "glyph-06642:o2",
+        "sourceGroupIds": [
+          "kvg:06642-g2"
+        ],
+        "eligibleForPhoneticRelationship": true
+      },
+      {
+        "sourceId": "kanjium",
+        "locator": "data/source_files/kanjidict.txt#line=2469",
+        "subjectNodeId": "kanji-805E",
+        "subject": "聞",
+        "component": "門",
+        "kanjiumClass": "Phono-semantic compound",
+        "targetReadings": [
+          "ブン",
+          "モン"
+        ],
+        "componentReadings": [
+          "モン"
+        ],
+        "literalOnOverlap": [
+          "モン"
+        ],
+        "hasFullOccurrence": true,
+        "occurrenceId": "glyph-0805e:o1",
+        "sourceGroupIds": [
+          "kvg:0805e-g1"
+        ],
+        "eligibleForPhoneticRelationship": true
+      }
+    ]
+  }
+}

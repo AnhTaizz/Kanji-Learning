@@ -1,0 +1,1682 @@
+{
+  "schemaVersion": 1,
+  "phase": "10.5D.1",
+  "generatedOn": "2026-12-06",
+  "totalN5Kanji": 84,
+  "layerCounts": {
+    "0": 49,
+    "1": 32,
+    "2": 3
+  },
+  "canonicalGraphMutated": false,
+  "jlptLabelsMutated": false,
+  "assumesLearnerMastery": false,
+  "orderingRuleVi": "Sắp xếp topo theo phụ thuộc thành phần N5 không bị partial trong KanjiVG; ưu tiên chữ đơn trước ở tầng 0, sau đó theo tần suất tái sử dụng trong N5, toàn bộ 2.383 chữ và số nét. Thứ tự này chỉ gợi ý trình tự review/học và không coi là bằng chứng người học đã thuộc thành phần.",
+  "order": [
+    {
+      "rank": 1,
+      "layer": 0,
+      "nodeId": "kanji-4E00",
+      "character": "一",
+      "hanViet": "Nhất",
+      "strokeCount": 1,
+      "frequency": 2,
+      "n5Prerequisites": [],
+      "allFullComponents": [],
+      "atomicSimpleGlyph": true,
+      "n5UsageCount": 12,
+      "allKanjiUsageCount": 303,
+      "variantNotes": [],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 2,
+      "layer": 0,
+      "nodeId": "kanji-65E5",
+      "character": "日",
+      "hanViet": "Nhật",
+      "strokeCount": 4,
+      "frequency": 1,
+      "n5Prerequisites": [],
+      "allFullComponents": [],
+      "atomicSimpleGlyph": true,
+      "n5UsageCount": 7,
+      "allKanjiUsageCount": 276,
+      "variantNotes": [],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 3,
+      "layer": 0,
+      "nodeId": "kanji-6728",
+      "character": "木",
+      "hanViet": "Mộc",
+      "strokeCount": 4,
+      "frequency": 317,
+      "n5Prerequisites": [],
+      "allFullComponents": [],
+      "atomicSimpleGlyph": true,
+      "n5UsageCount": 5,
+      "allKanjiUsageCount": 243,
+      "variantNotes": [],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 4,
+      "layer": 0,
+      "nodeId": "kanji-5341",
+      "character": "十",
+      "hanViet": "Thập",
+      "strokeCount": 2,
+      "frequency": 8,
+      "n5Prerequisites": [],
+      "allFullComponents": [],
+      "atomicSimpleGlyph": true,
+      "n5UsageCount": 5,
+      "allKanjiUsageCount": 227,
+      "variantNotes": [],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 5,
+      "layer": 0,
+      "nodeId": "kanji-516B",
+      "character": "八",
+      "hanViet": "Bát",
+      "strokeCount": 2,
+      "frequency": 92,
+      "n5Prerequisites": [],
+      "allFullComponents": [],
+      "atomicSimpleGlyph": true,
+      "n5UsageCount": 4,
+      "allKanjiUsageCount": 211,
+      "variantNotes": [],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 6,
+      "layer": 0,
+      "nodeId": "kanji-4E8C",
+      "character": "二",
+      "hanViet": "Nhị",
+      "strokeCount": 2,
+      "frequency": 9,
+      "n5Prerequisites": [],
+      "allFullComponents": [],
+      "atomicSimpleGlyph": true,
+      "n5UsageCount": 3,
+      "allKanjiUsageCount": 71,
+      "variantNotes": [],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 7,
+      "layer": 0,
+      "nodeId": "kanji-571F",
+      "character": "土",
+      "hanViet": "Thổ",
+      "strokeCount": 3,
+      "frequency": 307,
+      "n5Prerequisites": [],
+      "allFullComponents": [],
+      "atomicSimpleGlyph": true,
+      "n5UsageCount": 1,
+      "allKanjiUsageCount": 155,
+      "variantNotes": [],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 8,
+      "layer": 0,
+      "nodeId": "kanji-4EBA",
+      "character": "人",
+      "hanViet": "Nhân",
+      "strokeCount": 2,
+      "frequency": 5,
+      "n5Prerequisites": [],
+      "allFullComponents": [],
+      "atomicSimpleGlyph": true,
+      "n5UsageCount": 1,
+      "allKanjiUsageCount": 133,
+      "variantNotes": [],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 9,
+      "layer": 0,
+      "nodeId": "kanji-5927",
+      "character": "大",
+      "hanViet": "Đại",
+      "strokeCount": 3,
+      "frequency": 7,
+      "n5Prerequisites": [],
+      "allFullComponents": [],
+      "atomicSimpleGlyph": true,
+      "n5UsageCount": 1,
+      "allKanjiUsageCount": 133,
+      "variantNotes": [],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 10,
+      "layer": 0,
+      "nodeId": "kanji-6708",
+      "character": "月",
+      "hanViet": "Nguyệt",
+      "strokeCount": 4,
+      "frequency": 23,
+      "n5Prerequisites": [],
+      "allFullComponents": [],
+      "atomicSimpleGlyph": true,
+      "n5UsageCount": 1,
+      "allKanjiUsageCount": 133,
+      "variantNotes": [],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 11,
+      "layer": 0,
+      "nodeId": "kanji-5C71",
+      "character": "山",
+      "hanViet": "Sơn",
+      "strokeCount": 3,
+      "frequency": 131,
+      "n5Prerequisites": [],
+      "allFullComponents": [],
+      "atomicSimpleGlyph": true,
+      "n5UsageCount": 1,
+      "allKanjiUsageCount": 47,
+      "variantNotes": [],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 12,
+      "layer": 0,
+      "nodeId": "kanji-5B50",
+      "character": "子",
+      "hanViet": "Tử",
+      "strokeCount": 3,
+      "frequency": 72,
+      "n5Prerequisites": [],
+      "allFullComponents": [],
+      "atomicSimpleGlyph": true,
+      "n5UsageCount": 1,
+      "allKanjiUsageCount": 28,
+      "variantNotes": [],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 13,
+      "layer": 0,
+      "nodeId": "kanji-96E8",
+      "character": "雨",
+      "hanViet": "Vũ",
+      "strokeCount": 8,
+      "frequency": 950,
+      "n5Prerequisites": [],
+      "allFullComponents": [],
+      "atomicSimpleGlyph": true,
+      "n5UsageCount": 1,
+      "allKanjiUsageCount": 17,
+      "variantNotes": [],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 14,
+      "layer": 0,
+      "nodeId": "kanji-7236",
+      "character": "父",
+      "hanViet": "Phụ",
+      "strokeCount": 4,
+      "frequency": 646,
+      "n5Prerequisites": [],
+      "allFullComponents": [],
+      "atomicSimpleGlyph": true,
+      "n5UsageCount": 1,
+      "allKanjiUsageCount": 7,
+      "variantNotes": [],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 15,
+      "layer": 0,
+      "nodeId": "kanji-5C0F",
+      "character": "小",
+      "hanViet": "Tiểu",
+      "strokeCount": 3,
+      "frequency": 114,
+      "n5Prerequisites": [],
+      "allFullComponents": [],
+      "atomicSimpleGlyph": true,
+      "n5UsageCount": 0,
+      "allKanjiUsageCount": 56,
+      "variantNotes": [],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 16,
+      "layer": 0,
+      "nodeId": "kanji-5973",
+      "character": "女",
+      "hanViet": "Nữ",
+      "strokeCount": 3,
+      "frequency": 151,
+      "n5Prerequisites": [],
+      "allFullComponents": [],
+      "atomicSimpleGlyph": true,
+      "n5UsageCount": 0,
+      "allKanjiUsageCount": 52,
+      "variantNotes": [],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 17,
+      "layer": 0,
+      "nodeId": "kanji-91D1",
+      "character": "金",
+      "hanViet": "Kim",
+      "strokeCount": 8,
+      "frequency": 53,
+      "n5Prerequisites": [],
+      "allFullComponents": [],
+      "atomicSimpleGlyph": true,
+      "n5UsageCount": 0,
+      "allKanjiUsageCount": 35,
+      "variantNotes": [],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 18,
+      "layer": 0,
+      "nodeId": "kanji-8ECA",
+      "character": "車",
+      "hanViet": "Xa",
+      "strokeCount": 7,
+      "frequency": 333,
+      "n5Prerequisites": [],
+      "allFullComponents": [],
+      "atomicSimpleGlyph": true,
+      "n5UsageCount": 0,
+      "allKanjiUsageCount": 27,
+      "variantNotes": [],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 19,
+      "layer": 0,
+      "nodeId": "kanji-706B",
+      "character": "火",
+      "hanViet": "Hỏa",
+      "strokeCount": 4,
+      "frequency": 574,
+      "n5Prerequisites": [],
+      "allFullComponents": [],
+      "atomicSimpleGlyph": true,
+      "n5UsageCount": 0,
+      "allKanjiUsageCount": 23,
+      "variantNotes": [],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 20,
+      "layer": 0,
+      "nodeId": "kanji-897F",
+      "character": "西",
+      "hanViet": "Tây",
+      "strokeCount": 6,
+      "frequency": 259,
+      "n5Prerequisites": [],
+      "allFullComponents": [],
+      "atomicSimpleGlyph": true,
+      "n5UsageCount": 0,
+      "allKanjiUsageCount": 19,
+      "variantNotes": [],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 21,
+      "layer": 0,
+      "nodeId": "kanji-5DDD",
+      "character": "川",
+      "hanViet": "Xuyên",
+      "strokeCount": 3,
+      "frequency": 181,
+      "n5Prerequisites": [],
+      "allFullComponents": [],
+      "atomicSimpleGlyph": true,
+      "n5UsageCount": 0,
+      "allKanjiUsageCount": 13,
+      "variantNotes": [],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 22,
+      "layer": 0,
+      "nodeId": "kanji-6C34",
+      "character": "水",
+      "hanViet": "Thủy",
+      "strokeCount": 4,
+      "frequency": 223,
+      "n5Prerequisites": [],
+      "allFullComponents": [],
+      "atomicSimpleGlyph": true,
+      "n5UsageCount": 0,
+      "allKanjiUsageCount": 9,
+      "variantNotes": [],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 23,
+      "layer": 0,
+      "nodeId": "kanji-751F",
+      "character": "生",
+      "hanViet": "Sinh",
+      "strokeCount": 5,
+      "frequency": 29,
+      "n5Prerequisites": [],
+      "allFullComponents": [],
+      "atomicSimpleGlyph": true,
+      "n5UsageCount": 0,
+      "allKanjiUsageCount": 8,
+      "variantNotes": [],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 24,
+      "layer": 0,
+      "nodeId": "kanji-5165",
+      "character": "入",
+      "hanViet": "Nhập",
+      "strokeCount": 2,
+      "frequency": 56,
+      "n5Prerequisites": [],
+      "allFullComponents": [],
+      "atomicSimpleGlyph": true,
+      "n5UsageCount": 0,
+      "allKanjiUsageCount": 6,
+      "variantNotes": [],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 25,
+      "layer": 0,
+      "nodeId": "kanji-9577",
+      "character": "長",
+      "hanViet": "Trường",
+      "strokeCount": 8,
+      "frequency": 12,
+      "n5Prerequisites": [],
+      "allFullComponents": [],
+      "atomicSimpleGlyph": true,
+      "n5UsageCount": 0,
+      "allKanjiUsageCount": 4,
+      "variantNotes": [],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 26,
+      "layer": 0,
+      "nodeId": "kanji-98DF",
+      "character": "食",
+      "hanViet": "Thực",
+      "strokeCount": 9,
+      "frequency": 328,
+      "n5Prerequisites": [],
+      "allFullComponents": [],
+      "atomicSimpleGlyph": true,
+      "n5UsageCount": 0,
+      "allKanjiUsageCount": 1,
+      "variantNotes": [],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 27,
+      "layer": 0,
+      "nodeId": "kanji-4E2D",
+      "character": "中",
+      "hanViet": "Trung",
+      "strokeCount": 4,
+      "frequency": 11,
+      "n5Prerequisites": [],
+      "allFullComponents": [
+        "丨",
+        "口"
+      ],
+      "atomicSimpleGlyph": false,
+      "n5UsageCount": 0,
+      "allKanjiUsageCount": 30,
+      "variantNotes": [],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 28,
+      "layer": 0,
+      "nodeId": "kanji-4E5D",
+      "character": "九",
+      "hanViet": "Cửu",
+      "strokeCount": 2,
+      "frequency": 55,
+      "n5Prerequisites": [],
+      "allFullComponents": [
+        "丿",
+        "乙"
+      ],
+      "atomicSimpleGlyph": false,
+      "n5UsageCount": 0,
+      "allKanjiUsageCount": 18,
+      "variantNotes": [],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 29,
+      "layer": 0,
+      "nodeId": "kanji-898B",
+      "character": "見",
+      "hanViet": "Kiến",
+      "strokeCount": 7,
+      "frequency": 22,
+      "n5Prerequisites": [],
+      "allFullComponents": [
+        "儿",
+        "目"
+      ],
+      "atomicSimpleGlyph": false,
+      "n5UsageCount": 0,
+      "allKanjiUsageCount": 9,
+      "variantNotes": [],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 30,
+      "layer": 0,
+      "nodeId": "kanji-53CB",
+      "character": "友",
+      "hanViet": "Hữu",
+      "strokeCount": 4,
+      "frequency": 622,
+      "n5Prerequisites": [],
+      "allFullComponents": [
+        "又",
+        "𠂇"
+      ],
+      "atomicSimpleGlyph": false,
+      "n5UsageCount": 0,
+      "allKanjiUsageCount": 6,
+      "variantNotes": [],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 31,
+      "layer": 0,
+      "nodeId": "kanji-884C",
+      "character": "行",
+      "hanViet": "Hành",
+      "strokeCount": 6,
+      "frequency": 20,
+      "n5Prerequisites": [],
+      "allFullComponents": [
+        "亻",
+        "彳"
+      ],
+      "atomicSimpleGlyph": false,
+      "n5UsageCount": 0,
+      "allKanjiUsageCount": 6,
+      "variantNotes": [
+        "亻 (glyph-0884c:o2, biến thể nguồn)"
+      ],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 32,
+      "layer": 0,
+      "nodeId": "kanji-6BCE",
+      "character": "毎",
+      "hanViet": "Mỗi",
+      "strokeCount": 6,
+      "frequency": 436,
+      "n5Prerequisites": [],
+      "allFullComponents": [
+        "丿",
+        "𠂉"
+      ],
+      "atomicSimpleGlyph": false,
+      "n5UsageCount": 0,
+      "allKanjiUsageCount": 6,
+      "variantNotes": [],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 33,
+      "layer": 0,
+      "nodeId": "kanji-53F3",
+      "character": "右",
+      "hanViet": "Hữu",
+      "strokeCount": 5,
+      "frequency": 602,
+      "n5Prerequisites": [],
+      "allFullComponents": [
+        "丆",
+        "口"
+      ],
+      "atomicSimpleGlyph": false,
+      "n5UsageCount": 0,
+      "allKanjiUsageCount": 5,
+      "variantNotes": [],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 34,
+      "layer": 0,
+      "nodeId": "kanji-7537",
+      "character": "男",
+      "hanViet": "Nam",
+      "strokeCount": 7,
+      "frequency": 240,
+      "n5Prerequisites": [],
+      "allFullComponents": [
+        "力",
+        "田"
+      ],
+      "atomicSimpleGlyph": false,
+      "n5UsageCount": 0,
+      "allKanjiUsageCount": 3,
+      "variantNotes": [],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 35,
+      "layer": 0,
+      "nodeId": "kanji-5DE6",
+      "character": "左",
+      "hanViet": "Tả",
+      "strokeCount": 5,
+      "frequency": 630,
+      "n5Prerequisites": [],
+      "allFullComponents": [
+        "工"
+      ],
+      "atomicSimpleGlyph": false,
+      "n5UsageCount": 0,
+      "allKanjiUsageCount": 2,
+      "variantNotes": [],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 36,
+      "layer": 0,
+      "nodeId": "kanji-5148",
+      "character": "先",
+      "hanViet": "Tiên",
+      "strokeCount": 6,
+      "frequency": 173,
+      "n5Prerequisites": [],
+      "allFullComponents": [
+        "丿",
+        "儿"
+      ],
+      "atomicSimpleGlyph": false,
+      "n5UsageCount": 0,
+      "allKanjiUsageCount": 2,
+      "variantNotes": [],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 37,
+      "layer": 0,
+      "nodeId": "kanji-9AD8",
+      "character": "高",
+      "hanViet": "Cao",
+      "strokeCount": 10,
+      "frequency": 65,
+      "n5Prerequisites": [],
+      "allFullComponents": [
+        "亠",
+        "冂",
+        "冋",
+        "口"
+      ],
+      "atomicSimpleGlyph": false,
+      "n5UsageCount": 0,
+      "allKanjiUsageCount": 2,
+      "variantNotes": [],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 38,
+      "layer": 0,
+      "nodeId": "kanji-5317",
+      "character": "北",
+      "hanViet": "Bắc",
+      "strokeCount": 5,
+      "frequency": 153,
+      "n5Prerequisites": [],
+      "allFullComponents": [
+        "匕"
+      ],
+      "atomicSimpleGlyph": false,
+      "n5UsageCount": 0,
+      "allKanjiUsageCount": 1,
+      "variantNotes": [],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 39,
+      "layer": 0,
+      "nodeId": "kanji-540D",
+      "character": "名",
+      "hanViet": "Danh",
+      "strokeCount": 6,
+      "frequency": 177,
+      "n5Prerequisites": [],
+      "allFullComponents": [
+        "口",
+        "夕"
+      ],
+      "atomicSimpleGlyph": false,
+      "n5UsageCount": 0,
+      "allKanjiUsageCount": 1,
+      "variantNotes": [],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 40,
+      "layer": 0,
+      "nodeId": "kanji-5186",
+      "character": "円",
+      "hanViet": "Viên",
+      "strokeCount": 4,
+      "frequency": 69,
+      "n5Prerequisites": [],
+      "allFullComponents": [
+        "冂"
+      ],
+      "atomicSimpleGlyph": false,
+      "n5UsageCount": 0,
+      "allKanjiUsageCount": 0,
+      "variantNotes": [],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 41,
+      "layer": 0,
+      "nodeId": "kanji-56DB",
+      "character": "四",
+      "hanViet": "Tứ",
+      "strokeCount": 5,
+      "frequency": 47,
+      "n5Prerequisites": [],
+      "allFullComponents": [
+        "丿",
+        "儿",
+        "囗"
+      ],
+      "atomicSimpleGlyph": false,
+      "n5UsageCount": 0,
+      "allKanjiUsageCount": 0,
+      "variantNotes": [],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 42,
+      "layer": 0,
+      "nodeId": "kanji-5916",
+      "character": "外",
+      "hanViet": "Ngoại",
+      "strokeCount": 5,
+      "frequency": 81,
+      "n5Prerequisites": [],
+      "allFullComponents": [
+        "卜",
+        "夕"
+      ],
+      "atomicSimpleGlyph": false,
+      "n5UsageCount": 0,
+      "allKanjiUsageCount": 0,
+      "variantNotes": [],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 43,
+      "layer": 0,
+      "nodeId": "kanji-6BCD",
+      "character": "母",
+      "hanViet": "Mẫu",
+      "strokeCount": 5,
+      "frequency": 570,
+      "n5Prerequisites": [],
+      "allFullComponents": [
+        "毋"
+      ],
+      "atomicSimpleGlyph": false,
+      "n5UsageCount": 0,
+      "allKanjiUsageCount": 0,
+      "variantNotes": [
+        "毋 (glyph-06bcd:o1, biến thể nguồn)"
+      ],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 44,
+      "layer": 0,
+      "nodeId": "kanji-6C17",
+      "character": "気",
+      "hanViet": "Khí",
+      "strokeCount": 6,
+      "frequency": 113,
+      "n5Prerequisites": [],
+      "allFullComponents": [
+        "丿",
+        "乂",
+        "气",
+        "𠂉"
+      ],
+      "atomicSimpleGlyph": false,
+      "n5UsageCount": 0,
+      "allKanjiUsageCount": 0,
+      "variantNotes": [],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 45,
+      "layer": 0,
+      "nodeId": "kanji-56FD",
+      "character": "国",
+      "hanViet": "Quốc",
+      "strokeCount": 8,
+      "frequency": 3,
+      "n5Prerequisites": [],
+      "allFullComponents": [
+        "丶",
+        "囗",
+        "玉"
+      ],
+      "atomicSimpleGlyph": false,
+      "n5UsageCount": 0,
+      "allKanjiUsageCount": 0,
+      "variantNotes": [],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 46,
+      "layer": 0,
+      "nodeId": "kanji-5F8C",
+      "character": "後",
+      "hanViet": "Hậu",
+      "strokeCount": 9,
+      "frequency": 26,
+      "n5Prerequisites": [],
+      "allFullComponents": [
+        "亻",
+        "夂",
+        "幺",
+        "彳"
+      ],
+      "atomicSimpleGlyph": false,
+      "n5UsageCount": 0,
+      "allKanjiUsageCount": 0,
+      "variantNotes": [
+        "亻 (glyph-05f8c:o2, biến thể nguồn)"
+      ],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 47,
+      "layer": 0,
+      "nodeId": "kanji-805E",
+      "character": "聞",
+      "hanViet": "Văn",
+      "strokeCount": 14,
+      "frequency": 319,
+      "n5Prerequisites": [],
+      "allFullComponents": [
+        "耳",
+        "門"
+      ],
+      "atomicSimpleGlyph": false,
+      "n5UsageCount": 0,
+      "allKanjiUsageCount": 0,
+      "variantNotes": [],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 48,
+      "layer": 0,
+      "nodeId": "kanji-8AAD",
+      "character": "読",
+      "hanViet": "Độc",
+      "strokeCount": 14,
+      "frequency": 618,
+      "n5Prerequisites": [],
+      "allFullComponents": [
+        "丿",
+        "儿",
+        "冖",
+        "口",
+        "士",
+        "売",
+        "言"
+      ],
+      "atomicSimpleGlyph": false,
+      "n5UsageCount": 0,
+      "allKanjiUsageCount": 0,
+      "variantNotes": [],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 49,
+      "layer": 0,
+      "nodeId": "kanji-8AB0",
+      "character": "誰",
+      "hanViet": "Thùy",
+      "strokeCount": 15,
+      "frequency": 1933,
+      "n5Prerequisites": [],
+      "allFullComponents": [
+        "亻",
+        "口",
+        "言",
+        "隹"
+      ],
+      "atomicSimpleGlyph": false,
+      "n5UsageCount": 0,
+      "allKanjiUsageCount": 0,
+      "variantNotes": [
+        "亻 (glyph-08ab0:o4, biến thể nguồn)"
+      ],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 50,
+      "layer": 1,
+      "nodeId": "kanji-767D",
+      "character": "白",
+      "hanViet": "Bạch",
+      "strokeCount": 5,
+      "frequency": 483,
+      "n5Prerequisites": [
+        "日"
+      ],
+      "allFullComponents": [
+        "日"
+      ],
+      "atomicSimpleGlyph": false,
+      "n5UsageCount": 1,
+      "allKanjiUsageCount": 30,
+      "variantNotes": [],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 51,
+      "layer": 1,
+      "nodeId": "kanji-5343",
+      "character": "千",
+      "hanViet": "Thiên",
+      "strokeCount": 3,
+      "frequency": 195,
+      "n5Prerequisites": [
+        "十"
+      ],
+      "allFullComponents": [
+        "丿",
+        "十"
+      ],
+      "atomicSimpleGlyph": false,
+      "n5UsageCount": 1,
+      "allKanjiUsageCount": 23,
+      "variantNotes": [],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 52,
+      "layer": 1,
+      "nodeId": "kanji-4E94",
+      "character": "五",
+      "hanViet": "Ngũ",
+      "strokeCount": 4,
+      "frequency": 31,
+      "n5Prerequisites": [
+        "一",
+        "二"
+      ],
+      "allFullComponents": [
+        "一",
+        "二"
+      ],
+      "atomicSimpleGlyph": false,
+      "n5UsageCount": 1,
+      "allKanjiUsageCount": 4,
+      "variantNotes": [],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 53,
+      "layer": 1,
+      "nodeId": "kanji-4E09",
+      "character": "三",
+      "hanViet": "Tam",
+      "strokeCount": 3,
+      "frequency": 14,
+      "n5Prerequisites": [
+        "一"
+      ],
+      "allFullComponents": [
+        "一"
+      ],
+      "atomicSimpleGlyph": false,
+      "n5UsageCount": 0,
+      "allKanjiUsageCount": 44,
+      "variantNotes": [],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 54,
+      "layer": 1,
+      "nodeId": "kanji-5929",
+      "character": "天",
+      "hanViet": "Thiên",
+      "strokeCount": 4,
+      "frequency": 512,
+      "n5Prerequisites": [
+        "一",
+        "大"
+      ],
+      "allFullComponents": [
+        "一",
+        "大"
+      ],
+      "atomicSimpleGlyph": false,
+      "n5UsageCount": 0,
+      "allKanjiUsageCount": 24,
+      "variantNotes": [],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 55,
+      "layer": 1,
+      "nodeId": "kanji-4E03",
+      "character": "七",
+      "hanViet": "Thất",
+      "strokeCount": 2,
+      "frequency": 115,
+      "n5Prerequisites": [
+        "一"
+      ],
+      "allFullComponents": [
+        "一",
+        "乙"
+      ],
+      "atomicSimpleGlyph": false,
+      "n5UsageCount": 0,
+      "allKanjiUsageCount": 15,
+      "variantNotes": [
+        "乙 (glyph-04e03:o2, biến thể nguồn)"
+      ],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 56,
+      "layer": 1,
+      "nodeId": "kanji-4ECA",
+      "character": "今",
+      "hanViet": "Kim",
+      "strokeCount": 4,
+      "frequency": 49,
+      "n5Prerequisites": [
+        "一",
+        "人"
+      ],
+      "allFullComponents": [
+        "一",
+        "人"
+      ],
+      "atomicSimpleGlyph": false,
+      "n5UsageCount": 0,
+      "allKanjiUsageCount": 9,
+      "variantNotes": [],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 57,
+      "layer": 1,
+      "nodeId": "kanji-5206",
+      "character": "分",
+      "hanViet": "Phân",
+      "strokeCount": 4,
+      "frequency": 24,
+      "n5Prerequisites": [
+        "八"
+      ],
+      "allFullComponents": [
+        "八",
+        "刀"
+      ],
+      "atomicSimpleGlyph": false,
+      "n5UsageCount": 0,
+      "allKanjiUsageCount": 7,
+      "variantNotes": [],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 58,
+      "layer": 1,
+      "nodeId": "kanji-4E0A",
+      "character": "上",
+      "hanViet": "Thượng",
+      "strokeCount": 3,
+      "frequency": 35,
+      "n5Prerequisites": [
+        "一"
+      ],
+      "allFullComponents": [
+        "一",
+        "卜"
+      ],
+      "atomicSimpleGlyph": false,
+      "n5UsageCount": 0,
+      "allKanjiUsageCount": 6,
+      "variantNotes": [],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 59,
+      "layer": 1,
+      "nodeId": "kanji-516D",
+      "character": "六",
+      "hanViet": "Lục",
+      "strokeCount": 4,
+      "frequency": 93,
+      "n5Prerequisites": [
+        "八"
+      ],
+      "allFullComponents": [
+        "亠",
+        "八"
+      ],
+      "atomicSimpleGlyph": false,
+      "n5UsageCount": 0,
+      "allKanjiUsageCount": 6,
+      "variantNotes": [],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 60,
+      "layer": 1,
+      "nodeId": "kanji-6771",
+      "character": "東",
+      "hanViet": "Đông",
+      "strokeCount": 8,
+      "frequency": 37,
+      "n5Prerequisites": [
+        "日",
+        "木"
+      ],
+      "allFullComponents": [
+        "丿",
+        "日",
+        "木"
+      ],
+      "atomicSimpleGlyph": false,
+      "n5UsageCount": 0,
+      "allKanjiUsageCount": 6,
+      "variantNotes": [],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 61,
+      "layer": 1,
+      "nodeId": "kanji-51FA",
+      "character": "出",
+      "hanViet": "Xuất",
+      "strokeCount": 5,
+      "frequency": 13,
+      "n5Prerequisites": [
+        "山"
+      ],
+      "allFullComponents": [
+        "丨",
+        "凵",
+        "山"
+      ],
+      "atomicSimpleGlyph": false,
+      "n5UsageCount": 0,
+      "allKanjiUsageCount": 5,
+      "variantNotes": [],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 62,
+      "layer": 1,
+      "nodeId": "kanji-5348",
+      "character": "午",
+      "hanViet": "Ngọ",
+      "strokeCount": 4,
+      "frequency": 154,
+      "n5Prerequisites": [
+        "十"
+      ],
+      "allFullComponents": [
+        "丿",
+        "十",
+        "干"
+      ],
+      "atomicSimpleGlyph": false,
+      "n5UsageCount": 0,
+      "allKanjiUsageCount": 3,
+      "variantNotes": [],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 63,
+      "layer": 1,
+      "nodeId": "kanji-534A",
+      "character": "半",
+      "hanViet": "Bán",
+      "strokeCount": 5,
+      "frequency": 224,
+      "n5Prerequisites": [
+        "十",
+        "二"
+      ],
+      "allFullComponents": [
+        "丶",
+        "二",
+        "十"
+      ],
+      "atomicSimpleGlyph": false,
+      "n5UsageCount": 0,
+      "allKanjiUsageCount": 3,
+      "variantNotes": [],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 64,
+      "layer": 1,
+      "nodeId": "kanji-4E07",
+      "character": "万",
+      "hanViet": "Vạn",
+      "strokeCount": 3,
+      "frequency": 375,
+      "n5Prerequisites": [
+        "一"
+      ],
+      "allFullComponents": [
+        "一"
+      ],
+      "atomicSimpleGlyph": false,
+      "n5UsageCount": 0,
+      "allKanjiUsageCount": 2,
+      "variantNotes": [],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 65,
+      "layer": 1,
+      "nodeId": "kanji-4E08",
+      "character": "丈",
+      "hanViet": "Trượng",
+      "strokeCount": 3,
+      "frequency": 1375,
+      "n5Prerequisites": [
+        "一"
+      ],
+      "allFullComponents": [
+        "一",
+        "丿",
+        "乂"
+      ],
+      "atomicSimpleGlyph": false,
+      "n5UsageCount": 0,
+      "allKanjiUsageCount": 2,
+      "variantNotes": [],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 66,
+      "layer": 1,
+      "nodeId": "kanji-672C",
+      "character": "本",
+      "hanViet": "Bản",
+      "strokeCount": 5,
+      "frequency": 10,
+      "n5Prerequisites": [
+        "木"
+      ],
+      "allFullComponents": [
+        "丨",
+        "木"
+      ],
+      "atomicSimpleGlyph": false,
+      "n5UsageCount": 0,
+      "allKanjiUsageCount": 2,
+      "variantNotes": [],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 67,
+      "layer": 1,
+      "nodeId": "kanji-5357",
+      "character": "南",
+      "hanViet": "Nam",
+      "strokeCount": 9,
+      "frequency": 341,
+      "n5Prerequisites": [
+        "十"
+      ],
+      "allFullComponents": [
+        "冂",
+        "十",
+        "干"
+      ],
+      "atomicSimpleGlyph": false,
+      "n5UsageCount": 0,
+      "allKanjiUsageCount": 2,
+      "variantNotes": [],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 68,
+      "layer": 1,
+      "nodeId": "kanji-4E0B",
+      "character": "下",
+      "hanViet": "Hạ",
+      "strokeCount": 3,
+      "frequency": 97,
+      "n5Prerequisites": [
+        "一"
+      ],
+      "allFullComponents": [
+        "一",
+        "卜"
+      ],
+      "atomicSimpleGlyph": false,
+      "n5UsageCount": 0,
+      "allKanjiUsageCount": 1,
+      "variantNotes": [
+        "卜 (glyph-04e0b:o2, biến thể nguồn)"
+      ],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 69,
+      "layer": 1,
+      "nodeId": "kanji-4F55",
+      "character": "何",
+      "hanViet": "Hà",
+      "strokeCount": 7,
+      "frequency": 340,
+      "n5Prerequisites": [
+        "一"
+      ],
+      "allFullComponents": [
+        "一",
+        "丁",
+        "亅",
+        "亻",
+        "口",
+        "可"
+      ],
+      "atomicSimpleGlyph": false,
+      "n5UsageCount": 0,
+      "allKanjiUsageCount": 1,
+      "variantNotes": [],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 70,
+      "layer": 1,
+      "nodeId": "kanji-524D",
+      "character": "前",
+      "hanViet": "Tiền",
+      "strokeCount": 9,
+      "frequency": 27,
+      "n5Prerequisites": [
+        "八",
+        "月"
+      ],
+      "allFullComponents": [
+        "八",
+        "刂",
+        "月"
+      ],
+      "atomicSimpleGlyph": false,
+      "n5UsageCount": 0,
+      "allKanjiUsageCount": 1,
+      "variantNotes": [
+        "八 (glyph-0524d:o2, biến thể nguồn)",
+        "刂 (glyph-0524d:o5, biến thể nguồn)",
+        "月 (glyph-0524d:o4, biến thể nguồn)"
+      ],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 71,
+      "layer": 1,
+      "nodeId": "kanji-6642",
+      "character": "時",
+      "hanViet": "Thời",
+      "strokeCount": 10,
+      "frequency": 16,
+      "n5Prerequisites": [
+        "日",
+        "土"
+      ],
+      "allFullComponents": [
+        "土",
+        "寸",
+        "寺",
+        "日"
+      ],
+      "atomicSimpleGlyph": false,
+      "n5UsageCount": 0,
+      "allKanjiUsageCount": 1,
+      "variantNotes": [],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 72,
+      "layer": 1,
+      "nodeId": "kanji-9593",
+      "character": "間",
+      "hanViet": "Gian",
+      "strokeCount": 12,
+      "frequency": 33,
+      "n5Prerequisites": [
+        "日"
+      ],
+      "allFullComponents": [
+        "日",
+        "門"
+      ],
+      "atomicSimpleGlyph": false,
+      "n5UsageCount": 0,
+      "allKanjiUsageCount": 1,
+      "variantNotes": [],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 73,
+      "layer": 1,
+      "nodeId": "kanji-5E74",
+      "character": "年",
+      "hanViet": "Niên",
+      "strokeCount": 6,
+      "frequency": 6,
+      "n5Prerequisites": [
+        "十"
+      ],
+      "allFullComponents": [
+        "丿",
+        "十",
+        "干"
+      ],
+      "atomicSimpleGlyph": false,
+      "n5UsageCount": 0,
+      "allKanjiUsageCount": 0,
+      "variantNotes": [],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 74,
+      "layer": 1,
+      "nodeId": "kanji-4F11",
+      "character": "休",
+      "hanViet": "Hưu",
+      "strokeCount": 6,
+      "frequency": 642,
+      "n5Prerequisites": [
+        "木"
+      ],
+      "allFullComponents": [
+        "亻",
+        "木"
+      ],
+      "atomicSimpleGlyph": false,
+      "n5UsageCount": 0,
+      "allKanjiUsageCount": 0,
+      "variantNotes": [
+        "亻 (glyph-04f11:o1, biến thể nguồn)"
+      ],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 75,
+      "layer": 1,
+      "nodeId": "kanji-6765",
+      "character": "来",
+      "hanViet": "Lai",
+      "strokeCount": 7,
+      "frequency": 102,
+      "n5Prerequisites": [
+        "木"
+      ],
+      "allFullComponents": [
+        "丿",
+        "木",
+        "米"
+      ],
+      "atomicSimpleGlyph": false,
+      "n5UsageCount": 0,
+      "allKanjiUsageCount": 0,
+      "variantNotes": [],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 76,
+      "layer": 1,
+      "nodeId": "kanji-5B66",
+      "character": "学",
+      "hanViet": "Học",
+      "strokeCount": 8,
+      "frequency": 63,
+      "n5Prerequisites": [
+        "子"
+      ],
+      "allFullComponents": [
+        "⺍",
+        "冖",
+        "子"
+      ],
+      "atomicSimpleGlyph": false,
+      "n5UsageCount": 0,
+      "allKanjiUsageCount": 0,
+      "variantNotes": [],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 77,
+      "layer": 1,
+      "nodeId": "kanji-66F8",
+      "character": "書",
+      "hanViet": "Thư",
+      "strokeCount": 10,
+      "frequency": 169,
+      "n5Prerequisites": [
+        "日"
+      ],
+      "allFullComponents": [
+        "⺕",
+        "丨",
+        "日",
+        "聿"
+      ],
+      "atomicSimpleGlyph": false,
+      "n5UsageCount": 0,
+      "allKanjiUsageCount": 0,
+      "variantNotes": [
+        "⺕ (glyph-066f8:o2, biến thể nguồn)"
+      ],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 78,
+      "layer": 1,
+      "nodeId": "kanji-6821",
+      "character": "校",
+      "hanViet": "Hiệu",
+      "strokeCount": 10,
+      "frequency": 294,
+      "n5Prerequisites": [
+        "木",
+        "父"
+      ],
+      "allFullComponents": [
+        "亠",
+        "交",
+        "木",
+        "父"
+      ],
+      "atomicSimpleGlyph": false,
+      "n5UsageCount": 0,
+      "allKanjiUsageCount": 0,
+      "variantNotes": [],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 79,
+      "layer": 1,
+      "nodeId": "kanji-7121",
+      "character": "無",
+      "hanViet": "Vô",
+      "strokeCount": 12,
+      "frequency": 274,
+      "n5Prerequisites": [
+        "一"
+      ],
+      "allFullComponents": [
+        "一",
+        "丿",
+        "灬"
+      ],
+      "atomicSimpleGlyph": false,
+      "n5UsageCount": 0,
+      "allKanjiUsageCount": 0,
+      "variantNotes": [
+        "灬 (glyph-07121:o4, biến thể nguồn)"
+      ],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 80,
+      "layer": 1,
+      "nodeId": "kanji-8CBC",
+      "character": "貼",
+      "hanViet": "Thiếp",
+      "strokeCount": 12,
+      "frequency": 2444,
+      "n5Prerequisites": [
+        "八"
+      ],
+      "allFullComponents": [
+        "八",
+        "卜",
+        "占",
+        "口",
+        "目",
+        "貝"
+      ],
+      "atomicSimpleGlyph": false,
+      "n5UsageCount": 0,
+      "allKanjiUsageCount": 0,
+      "variantNotes": [
+        "卜 (glyph-08cbc:o5, biến thể nguồn)"
+      ],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 81,
+      "layer": 1,
+      "nodeId": "kanji-96FB",
+      "character": "電",
+      "hanViet": "Điện",
+      "strokeCount": 13,
+      "frequency": 268,
+      "n5Prerequisites": [
+        "日",
+        "雨"
+      ],
+      "allFullComponents": [
+        "日",
+        "雨"
+      ],
+      "atomicSimpleGlyph": false,
+      "n5UsageCount": 0,
+      "allKanjiUsageCount": 0,
+      "variantNotes": [
+        "雨 (glyph-096fb:o1, biến thể nguồn)"
+      ],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 82,
+      "layer": 2,
+      "nodeId": "kanji-767E",
+      "character": "百",
+      "hanViet": "Bách",
+      "strokeCount": 6,
+      "frequency": 163,
+      "n5Prerequisites": [
+        "一",
+        "日",
+        "白"
+      ],
+      "allFullComponents": [
+        "一",
+        "日",
+        "白"
+      ],
+      "atomicSimpleGlyph": false,
+      "n5UsageCount": 0,
+      "allKanjiUsageCount": 4,
+      "variantNotes": [],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 83,
+      "layer": 2,
+      "nodeId": "kanji-8A71",
+      "character": "話",
+      "hanViet": "Thoại",
+      "strokeCount": 13,
+      "frequency": 134,
+      "n5Prerequisites": [
+        "千"
+      ],
+      "allFullComponents": [
+        "千",
+        "口",
+        "舌",
+        "言"
+      ],
+      "atomicSimpleGlyph": false,
+      "n5UsageCount": 0,
+      "allKanjiUsageCount": 0,
+      "variantNotes": [],
+      "assumesLearnerMastery": false
+    },
+    {
+      "rank": 84,
+      "layer": 2,
+      "nodeId": "kanji-8A9E",
+      "character": "語",
+      "hanViet": "Ngữ",
+      "strokeCount": 14,
+      "frequency": 301,
+      "n5Prerequisites": [
+        "二",
+        "五"
+      ],
+      "allFullComponents": [
+        "二",
+        "五",
+        "口",
+        "吾",
+        "言"
+      ],
+      "atomicSimpleGlyph": false,
+      "n5UsageCount": 0,
+      "allKanjiUsageCount": 0,
+      "variantNotes": [],
+      "assumesLearnerMastery": false
+    }
+  ]
+}

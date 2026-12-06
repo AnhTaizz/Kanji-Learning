@@ -1,5 +1,5 @@
 """Shape-first schema/evidence/publication gates. Synthetic approvals never modify production inputs."""
-import copy,hashlib,json,os,re,subprocess,sys,tempfile,unittest
+import collections,copy,hashlib,json,os,re,subprocess,sys,tempfile,unittest
 from pathlib import Path
 from unittest.mock import patch
 ROOT=Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT/'scripts'))
@@ -29,7 +29,7 @@ class CatalogTests(unittest.TestCase):
    if Path(path).name=='mnemonic-publication-history.json' and history is not None:return copy.deepcopy(history)
    if Path(path).name=='mnemonic-publication-seal.json' and seal is not None:return copy.deepcopy(seal)
    return original(path)
-  with patch.object(m,'read',read):return m.build_catalog(ROOT,self.bundle,legacy or self.legacy,write=False)
+  with patch.object(m,'read',read):return m.build_catalog(ROOT,self.bundle,legacy or self.legacy,write=False,use_registry=False)
  def approved(self):
   p=copy.deepcopy(self.pack);item=next(i for i in p['items'] if i['nodeId']=='kanji-4F11')
   item['review'].update(status='approved',authority='owner',reviewer='SYNTHETIC OWNER FIXTURE',decisionRef='test-only, never production')
@@ -54,9 +54,17 @@ class CatalogTests(unittest.TestCase):
   self.assertTrue(all(not x['automaticApproval'] for x in r['queue']['rows']))
   self.assertEqual(r['published']['archive'],{})
  def test_real_first_pack_is_exactly_six_unchanged_owner_approved_revisions(self):
-  expected={'休','聞','読','明','問','本'};r=m.build_catalog(ROOT,self.bundle,self.legacy,write=False)
-  sources=r['catalog']['sources'];published=r['published'];self.assertEqual(len(published['items']),6);self.assertEqual(len(published['nodes']),6);self.assertEqual(published['archive'],{})
-  self.assertEqual({self.resolver.nodes[n]['character'] for n in published['nodes']},expected)
+  expected={'休','聞','読','明','問','本'}
+  original_read=m.read;full_h=original_read(ROOT/'data/mnemonic-publication-history.json');full_s=original_read(ROOT/'data/mnemonic-publication-seal.json')
+  # 1) Protect exact historical 6-primary pack independently (without enrichment batches)
+  def read_first_only(path):
+   if Path(path).name=='mnemonic-publication-history.json':return {'schemaVersion':1,'releases':copy.deepcopy(full_h['releases'][:1])}
+   if Path(path).name=='mnemonic-publication-seal.json':return {'schemaVersion':1,'releaseHashes':copy.deepcopy(full_s['releaseHashes'][:1])}
+   return original_read(path)
+  with patch.object(m,'read',read_first_only):
+   r_first=m.build_catalog(ROOT,self.bundle,self.legacy,write=False,use_registry=False)
+  first_pub=r_first['published'];self.assertEqual(len(first_pub['items']),6);self.assertEqual(len(first_pub['nodes']),6);self.assertEqual(first_pub['archive'],{})
+  self.assertEqual({self.resolver.nodes[n]['character'] for n in first_pub['nodes']},expected)
   original=json.loads(subprocess.check_output(['git','show','a797c7d:data/mnemonic-engine-curated.json'],cwd=ROOT))
   self.assertEqual(self.productionPack['items'][:len(original['items'])],original['items'])
   approval=m.read(ROOT/'docs/evidence/phase10.5b/first-approved-pack/approval-record.json')
@@ -64,19 +72,39 @@ class CatalogTests(unittest.TestCase):
   self.assertEqual(hashlib.sha256(table).hexdigest(),approval['reviewTableSha256'])
   earliest={i['id']:i for i in original['items']}
   latest={i['id']:i for i in self.productionPack['items']}
-  for iid,item in published['items'].items():
+  for iid,item in first_pub['items'].items():
    self.assertEqual(item['revision'],2);self.assertEqual(item['textVi'],earliest[iid]['textVi']);self.assertEqual(item['sourceRefs'],earliest[iid]['sourceRefs'])
    self.assertEqual(item['review']['authority'],'owner');self.assertEqual(item['review']['status'],'approved');self.assertEqual(item['shapeReview']['status'],'accepted')
    self.assertTrue(m.primary_eligible(item,self.resolver.nodes[item['nodeId']]['character'],self.resolver,True))
    self.assertIn('first-approved-pack/OWNER_APPROVAL.md',item['review']['decisionRef'])
    self.assertNotIn('owner chưa duyệt',item['limitationsVi'])
-   self.assertEqual(r['catalog']['items'][iid][0],earliest[iid])
+   self.assertEqual(r_first['catalog']['items'][iid][0],earliest[iid])
   for iid,item in latest.items():
    if self.resolver.nodes[item['nodeId']]['character'] not in expected:self.assertEqual(item,earliest[iid]);self.assertNotEqual(item['review']['status'],'approved')
   self.assertEqual(self.productionPack['sources'],original['sources']);self.assertEqual(self.productionPack['pilotNodeIds'],original['pilotNodeIds'])
+
+  # 2) Verify full live release (10.5b-approved-1 + 10.5d1-n5-batch1-approved) preserves all 6 original primaries + adds 20 Batch-1 primaries = 26 (24 N5 + 2 N4)
+  r=m.build_catalog(ROOT,self.bundle,self.legacy,write=False)
+  published=r['published'];self.assertEqual(len(published['items']),26);self.assertEqual(len(published['nodes']),26);self.assertEqual(published['archive'],{})
+  for iid,item in first_pub['items'].items():self.assertEqual(published['items'][iid],item)
+  b1_approval=m.read(ROOT/'docs/evidence/phase10.5d1/n5-batch1-approved/approval-record.json')
+  b1_table=subprocess.check_output(['git','show',b1_approval['reviewedCommit']+':docs/research/phase10.5d1/OWNER_REVIEW_BATCH1_20.md'],cwd=ROOT)
+  self.assertEqual(hashlib.sha256(b1_table).hexdigest(),b1_approval['reviewTableSha256'])
+  b1_chars={row['character'] for row in b1_approval['approved']}
+  self.assertEqual(len(b1_chars),20);self.assertFalse(expected & b1_chars)
+  self.assertEqual({self.resolver.nodes[n]['character'] for n in published['nodes']},expected | b1_chars)
+  self.assertEqual(collections.Counter(self.resolver.nodes[n]['jlptLevel'] for n in published['nodes']),{'N5':24,'N4':2})
+  for row in b1_approval['approved']:
+   item=published['items'][row['id']]
+   self.assertEqual(item['revision'],2);self.assertEqual(item['textVi'],row['textVi']);self.assertEqual(item['sourceRefs'],row['sourceRefs'])
+   self.assertEqual(item['review']['authority'],'owner');self.assertEqual(item['review']['status'],'approved');self.assertEqual(item['shapeReview']['status'],'accepted')
+   self.assertIn('n5-batch1-approved/OWNER_APPROVAL.md',item['review']['decisionRef'])
+   self.assertNotIn('chưa được owner phê duyệt',item['limitationsVi']);self.assertNotIn('owner chưa duyệt',item['limitationsVi'])
+   self.assertTrue(m.primary_eligible(item,row['character'],self.resolver,True))
   history=m.read(ROOT/'data/mnemonic-publication-history.json');seal=m.read(ROOT/'data/mnemonic-publication-seal.json')
-  self.assertEqual(len(history['releases']),1);self.assertEqual(set(pub.validate(history,seal)),set(published['items']))
+  self.assertEqual(len(history['releases']),2);self.assertEqual(set(pub.validate(history,seal)),set(published['items']))
   self.assertEqual(approval['publicationReleaseHash'],seal['releaseHashes'][0])
+  self.assertEqual(b1_approval['publicationReleaseHash'],seal['releaseHashes'][1])
  def test_publication_a_to_b_preserves_exact_x_snapshot_and_attribution(self):
   f=publication_fixture.fixtures();x=f['x'];y=f['y'];a=f['a'];b=f['b']
   self.assertEqual(a['nodes'][x['nodeId']]['preferredPrimaryId'],x['id']);self.assertEqual(b['nodes'][x['nodeId']]['preferredPrimaryId'],y['id'])
@@ -175,7 +203,7 @@ class CatalogTests(unittest.TestCase):
   with self.assertRaisesRegex(ValueError,'exceeds 30'):self.build(p)
  def test_stable_canonical_data_research_goldens_progress_and_fsrs_sources_are_unchanged(self):
   changed=subprocess.check_output(['git','diff','--name-only',m.BASELINE,'--','data'],cwd=ROOT,text=True).splitlines()
-  allowed={'data/mnemonic-'+n+'.json' for n in ['engine-curated','legacy-lock','catalog','published','review-queue','pilot','publication-history','publication-seal']}
+  allowed={'data/mnemonic-'+n+'.json' for n in ['engine-curated','legacy-lock','catalog','published','review-queue','pilot','publication-history','publication-seal','enrichment-registry']} | {'data/mnemonic-enrichment-batches/10.5d1-n5-batch1.json'}
   self.assertFalse(set(changed)-allowed)
   self.assertFalse(subprocess.check_output(['git','diff','--name-only',m.BASELINE,'--','scripts/research','docs/research/phase10.5a','docs/research/post105a'],cwd=ROOT).strip())
   for name in ['practice-engine.js','practice-store.js','personal-learning.js','personal-integrity.js','personal-files.js','history-archive.js','graph-engine.js','graph-ui.js','workspace-shell.js']:

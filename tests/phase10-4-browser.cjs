@@ -40,7 +40,8 @@ async function test(name,fn){try{await fn();results.push({name,status:'PASS'});c
  await test('Legacy mnemonic index remains readable; choosing a variant stores stable ID and preserves unknown fields',async()=>{
   await page.evaluate(()=>{progress['日']={...record('日'),selectedMnemonicIndex:2,futureFixture:{keep:true},personalMnemonicVi:''};KanjiWorkspace.openKanji('日');KanjiWorkspace.tab('mnemonic');});
   assert.match(await page.locator('[data-detail-section="mnemonic"] blockquote').innerText(),/日本|nhật|Nhật/);
-  await page.locator('[data-detail-section="mnemonic"] [data-mnemonic-cycle]').click();const r=await page.evaluate(()=>record('日'));assert.equal(r.selectedMnemonicId,'kanji-65E5:mnemonic:component-story');assert.deepEqual(r.futureFixture,{keep:true});assert.equal(await page.locator('.personal-mnemonic-editor').first().getAttribute('open'),null);
+  await page.locator('[data-detail-section="mnemonic"] [data-mnemonic-cycle]').click();const r=await page.evaluate(()=>record('日'));assert.equal(r.selectedMnemonicId,'kanji-65E5:mnemonic:10.5b:f75201d351fd469f');assert.deepEqual(r.futureFixture,{keep:true});assert.equal(await page.locator('.personal-mnemonic-editor').first().getAttribute('open'),null);
+  await page.locator('[data-detail-section="mnemonic"] [data-mnemonic-cycle]').click();const r2=await page.evaluate(()=>record('日'));assert.equal(r2.selectedMnemonicId,'kanji-65E5:mnemonic:component-story');assert.deepEqual(r2.futureFixture,{keep:true});
  });
  await test('Mobile DNA opens with its root visible and Back preserves both scroll axes',async()=>{
   await page.setViewportSize({width:390,height:844});await page.evaluate(()=>KanjiGraphUI.open('語'));await page.click('[data-graph-mode="dna"]');

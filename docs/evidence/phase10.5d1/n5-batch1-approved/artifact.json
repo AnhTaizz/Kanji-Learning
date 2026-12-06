@@ -1,0 +1,84 @@
+{
+  "checkedOn": "2026-12-06",
+  "phase": "10.5D.1-n5-batch1-approved",
+  "catalogVersion": "10.5d1-n5-batch1-approved",
+  "ownerReviewedCommit": "8f6c1e636dd160192cddc58b2e389034b5da032c",
+  "ownerReviewedSource": "docs/research/phase10.5d1/OWNER_REVIEW_BATCH1_20.md",
+  "ownerReviewedSourceSha256": "b811ec9663edc98815a9fd1abf03094a9afa096bff97b12233fd5133f50ac4d2",
+  "htmlArtifact": {
+    "path": "Kanji_N5-N1_Workspace.html",
+    "bytes": 26935855,
+    "sha256": "91d0ee3d9104a748fb806b6369610b8f099c95dfef183721f314e547b87ed859",
+    "deterministicRebuild": true
+  },
+  "publication": {
+    "releaseCount": 2,
+    "release0": {
+      "catalogVersion": "10.5b-approved-1",
+      "releaseHash": "40fa05da03f12a919e5c1e05e2a38832aa04a5746424564691a6f90170d25b45",
+      "primaryCount": 6,
+      "characters": ["休", "聞", "読", "明", "問", "本"]
+    },
+    "release1": {
+      "catalogVersion": "10.5d1-n5-batch1-approved",
+      "releaseHash": "d5e8c7b19f1ce4e1dc9b2891c6ebb3ce80a4bf8c689d89e355d991cbfd7f7b62",
+      "batchFile": "data/mnemonic-enrichment-batches/10.5d1-n5-batch1.json",
+      "batchFileSha256": "13a6e77086aa269679cec503bffcd52c34f1014df743d573caf313d9d6285209",
+      "addedPrimaryCount": 20,
+      "characters": ["日", "木", "人", "月", "山", "火", "川", "水", "中", "見", "男", "名", "国", "天", "分", "東", "時", "間", "校", "話"]
+    },
+    "publishedPrimaryTotal": 26,
+    "publishedByLevel": {
+      "N4": 2,
+      "N5": 24
+    },
+    "unapprovedRemainingN5Count": 60,
+    "supersededV1ApprovedCount": 0,
+    "archiveCount": 0
+  },
+  "suites": {
+    "totalSuites": 62,
+    "pass": 62,
+    "fail": 0,
+    "runDictionaryIntegrationSummary": {
+      "pass": 59,
+      "fail": 0,
+      "pending": 0,
+      "reportPath": "docs/evidence/phase10.5d1/n5-batch1-approved/release-quality-gates.json"
+    },
+    "additionalSuites": [
+      { "suite": "tests/phase10-5d1-n5-audit.py", "status": "PASS", "tests": 10 },
+      { "suite": "tests/phase10-5c-mnemonic-ui-browser.cjs", "status": "PASS", "checks": 16, "errors": 0, "http": 0 },
+      { "suite": "tests/phase10-5d1-batch1-browser.cjs", "status": "PASS", "checks": 8, "errors": 0, "http": 0, "reportPath": "docs/evidence/phase10.5d1/n5-batch1-approved/batch1-browser-results.json" }
+    ],
+    "cliValidators": [
+      { "command": "python scripts/mnemonic_catalog.py --check", "status": "PASS", "publishedPrimary": 26, "publishedByLevel": { "N4": 2, "N5": 24 } },
+      { "command": "python scripts/mnemonic_n5_audit.py --check", "status": "PASS", "n5Total": 84, "autoApprovedCount": 0 }
+    ]
+  },
+  "preservation": {
+    "originalSixPrimariesPreserved": true,
+    "release0SnapshotPreserved": true,
+    "legacyIdsPreserved": 7149,
+    "frozenScriptsAndFsrsUnchanged": true,
+    "personalMnemonicsAndSelectionsPreserved": true,
+    "exportImportAndArchivePreserved": true,
+    "canonicalGraphAndJlptUnchanged": true,
+    "stableHtmlSha256": "086f620d0a38c56f472d0cde9a845b080020a8d852faf724fabcf526527809c6"
+  },
+  "screenshots": [
+    "1366-batch1-6708-tsuki.png",
+    "1366-batch1-56FD-kuni.png",
+    "1366-batch1-6642-toki.png",
+    "1366-batch1-6821-kou.png",
+    "390-batch1-6642-toki.png",
+    "390-batch1-5206-bun.png"
+  ],
+  "notRun": [
+    "Remaining 60 N5 Kanji (Batch 2+) or N4-N1 mnemonic expansion",
+    "Independent linguistic review outside source-grounded checks",
+    "Human learner longitudinal retention evaluation",
+    "Merge, production deployment, or release tagging",
+    "External LLM API calls (0)"
+  ]
+}

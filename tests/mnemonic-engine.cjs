@@ -17,13 +17,22 @@ test('Every one of 7149 legacy IDs and frozen indices resolves its exact origina
   assert.equal(engine.resolve(nid,{selectedMnemonicIndex:index}).current.id,v.id);n++;
  });assert.equal(n,7149);
 });
-test('Actual owner-approved pack defaults only the six allowed characters and preserves source/legacy choices',()=>{
- const approved=new Set(['休','聞','読','明','問','本']);assert.equal(Object.keys(publicData.items).length,6);
+test('Actual owner-approved pack defaults all six first-pack + twenty N5 Batch-1 primaries (24 N5 + 2 N4) and preserves source/legacy choices',()=>{
+ const firstSix=new Set(['休','聞','読','明','問','本']);
+ const batchOne=new Set(['日','木','人','月','山','火','川','水','中','見','男','名','国','天','分','東','時','間','校','話']);
+ const approved=new Set([...firstSix,...batchOne]);
+ assert.equal(Object.keys(publicData.items).length,26);
+ assert.equal(Object.keys(publicData.nodes).length,26);
+ const levels={};
  for(const n of b.records){
   const current=engine.project(n.id,{}).current;
-  if(approved.has(n.character)){assert.equal(current.id,publicData.nodes[n.id].preferredPrimaryId);assert.equal(current.review.authority,'owner');assert.equal(current.shapeReview.status,'accepted');assert.equal(current.revision,2);assert(engine.provenance(current.id).every(s=>s.attribution&&s.license))}
+  if(approved.has(n.character)){
+   levels[n.jlptLevel]=(levels[n.jlptLevel]||0)+1;
+   assert.equal(current.id,publicData.nodes[n.id].preferredPrimaryId);assert.equal(current.review.authority,'owner');assert.equal(current.shapeReview.status,'accepted');assert.equal(current.revision,2);assert(engine.provenance(current.id).every(s=>s.attribution&&s.license));
+  }
   else assert.equal(current.id,legacy.records[n.id].variants[0].id);
  }
+ assert.deepEqual(levels,{N4:2,N5:24});
  assert.deepEqual(publicData.archive,{});
 });
 test('Personal and explicit legacy choices outrank a synthetic approved new default without mutation',()=>{
