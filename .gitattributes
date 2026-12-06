@@ -12,3 +12,4 @@
 /data/reviews/phase104/*.json -text whitespace=trailing-space,space-before-tab,cr-at-eol
 # New catalog inputs/outputs must retain deterministic LF bytes on Windows checkout.
 /data/mnemonic-*.json text eol=lf
+/data/mnemonic-enrichment-batches/*.json text eol=lf

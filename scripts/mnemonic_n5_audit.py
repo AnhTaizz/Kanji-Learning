@@ -493,8 +493,19 @@ def build_batch1_and_manifest(root, inputs, resolver, sources, dep_order):
         'relationshipAssertions': enrichment_relationships,
     }
 
-    # Validate via the OFFICIAL catalog pipeline (never just standalone checks)
-    official_result = mc.build_catalog(root, bundle, inputs['legacy'], write=False, enrichment=manifest)
+    # Validate draft manifest via the OFFICIAL catalog pipeline against Release-0 baseline (use_registry=False)
+    from unittest.mock import patch
+    original_read = mc.read
+    full_h = original_read(Path(root) / 'data/mnemonic-publication-history.json')
+    full_s = original_read(Path(root) / 'data/mnemonic-publication-seal.json')
+    def read_release0(path):
+        if Path(path).name == 'mnemonic-publication-history.json':
+            return {'schemaVersion': 1, 'releases': copy.deepcopy(full_h['releases'][:1])}
+        if Path(path).name == 'mnemonic-publication-seal.json':
+            return {'schemaVersion': 1, 'releaseHashes': copy.deepcopy(full_s['releaseHashes'][:1])}
+        return original_read(path)
+    with patch.object(mc, 'read', read_release0):
+        official_result = mc.build_catalog(root, bundle, inputs['legacy'], write=False, enrichment=manifest, use_registry=False)
     mc.require(len(official_result['published']['items']) == 6, 'Approved publication count must remain 6')
     mc.require(official_result['pilot']['pilotKanji'] == 29, 'Historical pilot must remain untouched')
     for row in review_rows:
@@ -533,6 +544,9 @@ def build_audit_84(inputs, resolver, dep_order, batch1):
     editorial = inputs['editorial']
 
     decisions = editorial['auditDecisions']
+    curated_by_cid = {}
+    for item in inputs['curated']['items']:
+        curated_by_cid[item['id']] = item
     n5_recs = [r for r in bundle['records'] if r['jlptLevel'] == 'N5']
     mc.require(len(n5_recs) == 84, f'Expected 84 N5 Kanji, found {len(n5_recs)}')
     mc.require(set(decisions) == {r['id'] for r in n5_recs}, 'Audit decisions must match exact 84 N5 nodeIds')
@@ -556,8 +570,8 @@ def build_audit_84(inputs, resolver, dep_order, batch1):
         d = q['dossier']
         dec = decisions[nid]
         mc.require(dec['category'] in AUDIT_CLASSIFICATIONS, f'Invalid classification for {ch}: {dec["category"]}')
-        if q['published']:
-            mc.require(dec['category'] == 'retain', f'Published N5 must be retain: {ch}')
+        if dec['category'] == 'retain':
+            mc.require(ch in {'本', '聞', '読', '休'}, f'Retain N5 must only be pre-existing approved primary: {ch}')
         if nid in batch_by_nid:
             mc.require(dec['category'] == batch_by_nid[nid]['classification'], f'Classification mismatch vs Batch 1 for {ch}')
 
@@ -603,7 +617,7 @@ def build_audit_84(inputs, resolver, dep_order, batch1):
 
         pilot_info = None
         if q['reviewedForPilot']:
-            cand = catalog['items'][q['assessment']['candidateId']][-1]
+            cand = curated_by_cid.get(q['assessment']['candidateId'], catalog['items'][q['assessment']['candidateId']][-1])
             pilot_info = {
                 'route': q['assessment']['route'],
                 'candidateId': cand['id'],
@@ -647,7 +661,7 @@ def build_audit_84(inputs, resolver, dep_order, batch1):
             'kunyomi': rec.get('kunyomi', []),
             'strokeCount': rec['strokeCount'],
             'frequency': rec.get('frequency'),
-            'alreadyApprovedPrimary': q['published'],
+            'alreadyApprovedPrimary': dec['category'] == 'retain',
             'classification': dec['category'],
             'reuseKind': dec['reuseKind'],
             'reasonVi': dec['reasonVi'],

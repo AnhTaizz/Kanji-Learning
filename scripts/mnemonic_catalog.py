@@ -244,7 +244,32 @@ def register_source_map(extra_sources, sources):
         sources[sid] = source
 
 
-def build_catalog(root, bundle, legacy, write=True, publication_decision=None, enrichment=None):
+def load_enrichment_registry(root):
+    """Load versioned multi-batch enrichment manifests pinned in data/mnemonic-enrichment-registry.json."""
+    reg_path = Path(root) / 'data/mnemonic-enrichment-registry.json'
+    if not reg_path.exists():
+        return None, []
+    reg = read(reg_path)
+    exact(reg, 'schemaVersion baselineCommit activeCatalogVersion manifests', 'enrichment registry')
+    require(reg['schemaVersion'] == 1 and reg['baselineCommit'] == BASELINE, 'Invalid enrichment registry schema/baseline')
+    require(isinstance(reg['activeCatalogVersion'], str) and bool(re.fullmatch(r'[A-Za-z0-9.-]+', reg['activeCatalogVersion'])), 'Invalid activeCatalogVersion')
+    require(isinstance(reg['manifests'], list), 'Invalid enrichment manifests list')
+    seen_versions = set(); seen_paths = set(); loaded = []
+    for entry in reg['manifests']:
+        exact(entry, 'manifestVersion path sha256', 'enrichment registry entry')
+        require(isinstance(entry['path'], str) and entry['path'].startswith('data/mnemonic-enrichment-batches/') and entry['path'].endswith('.json'), 'Invalid enrichment manifest path')
+        require(entry['manifestVersion'] not in seen_versions and entry['path'] not in seen_paths, 'Duplicate enrichment manifest entry')
+        seen_versions.add(entry['manifestVersion']); seen_paths.add(entry['path'])
+        mpath = Path(root) / entry['path']
+        require(mpath.exists(), 'Missing enrichment manifest: ' + entry['path'])
+        require(file_hash(mpath) == entry['sha256'], 'Enrichment manifest checksum drift: ' + entry['manifestVersion'])
+        manifest = read(mpath)
+        require(manifest.get('manifestVersion') == entry['manifestVersion'], 'Manifest version mismatch: ' + entry['manifestVersion'])
+        loaded.append(manifest)
+    return reg['activeCatalogVersion'], loaded
+
+
+def build_catalog(root, bundle, legacy, write=True, publication_decision=None, enrichment=None, use_registry=True):
     require(publication_decision is None or (write is False and isinstance(publication_decision,str) and bool(publication_decision.strip())),'Release preparation is explicit and read-only; an owner decision reference is required')
     root=Path(root);pack=read(root/'data/mnemonic-engine-curated.json');lock=read(root/'data/mnemonic-legacy-lock.json')
     exact(pack,'version catalogVersion baselineCommit seed samplePerLevel pilotNodeIds sources items preferences assessments relationshipAssertions','engine input')
@@ -253,14 +278,24 @@ def build_catalog(root, bundle, legacy, write=True, publication_decision=None, e
     require(all(isinstance(pack[k],dict) for k in ['sources','preferences','assessments']) and all(isinstance(pack[k],list) for k in ['items','pilotNodeIds','relationshipAssertions']),'Invalid input collections')
     require(lock=={'version':1,'baselineCommit':BASELINE,'kanji':2383,'variants':7149,'legacySha256':legacy_identity(legacy),'sourceRegistrySha256':digest(encoded(pack['sources']))}, 'Frozen legacy ID/order/text or pinned source registry drift')
     if enrichment is not None:
-        exact(enrichment,'schemaVersion manifestVersion releaseCatalogVersion baselineCommit legacySha256 sourceRegistrySha256 scopeLevels batchNodeIds sources items preferences relationshipAssertions','enrichment manifest')
-        require(enrichment['schemaVersion']==1 and isinstance(enrichment['manifestVersion'],str) and bool(re.fullmatch(r'[A-Za-z0-9.-]+',enrichment['manifestVersion'])),'Invalid enrichment manifest version')
-        require(enrichment['releaseCatalogVersion'] is None or (isinstance(enrichment['releaseCatalogVersion'],str) and bool(re.fullmatch(r'[A-Za-z0-9.-]+',enrichment['releaseCatalogVersion']))),'Invalid enrichment release version')
-        require(enrichment['baselineCommit']==BASELINE and enrichment['legacySha256']==lock['legacySha256'],'Unsupported enrichment baseline/legacy')
-        require(isinstance(enrichment['sources'],dict) and enrichment['sourceRegistrySha256']==digest(encoded(enrichment['sources'])),'Enrichment source registry drift')
-        require(isinstance(enrichment['scopeLevels'],list) and enrichment['scopeLevels'] and set(enrichment['scopeLevels'])<={'N5','N4'},'Enrichment scope must stay within N5/N4')
-        require(isinstance(enrichment['batchNodeIds'],list) and len(set(enrichment['batchNodeIds']))==len(enrichment['batchNodeIds']),'Duplicate enrichment node')
-        require(all(isinstance(enrichment[k],list) for k in ['items','relationshipAssertions']) and isinstance(enrichment['preferences'],dict),'Invalid enrichment collections')
+        registry_version = None
+        manifests = enrichment if isinstance(enrichment, list) else [enrichment]
+    elif use_registry:
+        registry_version, manifests = load_enrichment_registry(root)
+    else:
+        registry_version, manifests = None, []
+    seen_manifest_versions = set()
+    for m in manifests:
+        exact(m,'schemaVersion manifestVersion releaseCatalogVersion baselineCommit legacySha256 sourceRegistrySha256 scopeLevels batchNodeIds sources items preferences relationshipAssertions','enrichment manifest')
+        require(m['schemaVersion']==1 and isinstance(m['manifestVersion'],str) and bool(re.fullmatch(r'[A-Za-z0-9.-]+',m['manifestVersion'])),'Invalid enrichment manifest version')
+        require(m['manifestVersion'] not in seen_manifest_versions,'Duplicate enrichment manifest version')
+        seen_manifest_versions.add(m['manifestVersion'])
+        require(m['releaseCatalogVersion'] is None or (isinstance(m['releaseCatalogVersion'],str) and bool(re.fullmatch(r'[A-Za-z0-9.-]+',m['releaseCatalogVersion']))),'Invalid enrichment release version')
+        require(m['baselineCommit']==BASELINE and m['legacySha256']==lock['legacySha256'],'Unsupported enrichment baseline/legacy')
+        require(isinstance(m['sources'],dict) and m['sourceRegistrySha256']==digest(encoded(m['sources'])),'Enrichment source registry drift')
+        require(isinstance(m['scopeLevels'],list) and m['scopeLevels'] and set(m['scopeLevels'])<={'N5','N4'},'Enrichment scope must stay within N5/N4')
+        require(isinstance(m['batchNodeIds'],list) and len(set(m['batchNodeIds']))==len(m['batchNodeIds']),'Duplicate enrichment node')
+        require(all(isinstance(m[k],list) for k in ['items','relationshipAssertions']) and isinstance(m['preferences'],dict),'Invalid enrichment collections')
     resolver=Resolver(bundle);sources={}
     for sid,source in bundle['sources'].items():
         sources[sid]={'url':source['url'],'revision':source['version'],'license':source['license'],'attribution':source.get('attribution',''), 'scope':'Japanese' if sid in {'kanjivg','kanjidic2'} else 'project-reference', 'permittedRoles':['physical-component'] if sid=='kanjivg' else [],'redistributable':True,'exactTexts':{}}
@@ -275,8 +310,8 @@ def build_catalog(root, bundle, legacy, write=True, publication_decision=None, e
         with (root/batch['path']).open(encoding='utf8',newline='') as stream:
             for line,row in enumerate(csv.DictReader(stream,delimiter='\t'),2):
                 providers[row['character']]=(sid,line,row)
-    if enrichment is not None:
-        register_source_map(enrichment['sources'], sources)
+    for m in manifests:
+        register_source_map(m['sources'], sources)
     for nid,entry in legacy['records'].items():
         nodes[nid]={'nodeId':nid,'preferredPrimaryId':None,'optionalHintIds':[],'legacyOrder':[v['id'] for v in entry['variants']]}
         for index,v in enumerate(entry['variants']):
@@ -310,12 +345,13 @@ def build_catalog(root, bundle, legacy, write=True, publication_decision=None, e
         if revisions:require(item['textVi']==revisions[0]['textVi'] and item['nodeId']==revisions[0]['nodeId'],'ID cannot be reassigned to new prose/node')
         revisions.append(item)
     enrichment_batch=set()
-    if enrichment is not None:
-        allowed_enrichment_nodes={r['id'] for r in population if r['jlptLevel'] in set(enrichment['scopeLevels'])}
-        enrichment_batch=set(enrichment['batchNodeIds'])
-        require(enrichment_batch<=allowed_enrichment_nodes,'Enrichment node outside allowed scope')
-        for item in enrichment['items']:
-            require(item['nodeId'] in enrichment_batch,'Enrichment item outside declared batch')
+    for m in manifests:
+        allowed_m={r['id'] for r in population if r['jlptLevel'] in set(m['scopeLevels'])}
+        mbatch=set(m['batchNodeIds'])
+        require(mbatch<=allowed_m,'Enrichment node outside allowed scope')
+        enrichment_batch|=mbatch
+        for item in m['items']:
+            require(item['nodeId'] in mbatch,'Enrichment item outside declared batch')
             validate_item(item,resolver,sources,originals)
             revisions=items.setdefault(item['id'],[])
             require(item['revision']==len(revisions)+1,'Revision must append without gaps/overwriting')
@@ -325,11 +361,12 @@ def build_catalog(root, bundle, legacy, write=True, publication_decision=None, e
     for relation in pack['relationshipAssertions']:
         require(relation['subject'] in {r['id'] for r in population},'Relationship rollout outside N5/N4')
         validate_relationship(relation,resolver,sources)
-    if enrichment is not None:
-        for relation in enrichment['relationshipAssertions']:
-            require(relation['subject'] in enrichment_batch,'Enrichment relationship outside declared batch')
+    for m in manifests:
+        mbatch=set(m['batchNodeIds'])
+        for relation in m['relationshipAssertions']:
+            require(relation['subject'] in mbatch,'Enrichment relationship outside declared batch')
             validate_relationship(relation,resolver,sources)
-        all_relationships.extend(enrichment['relationshipAssertions'])
+        all_relationships.extend(m['relationshipAssertions'])
     for revisions in items.values():
         for item in revisions:
             if item['supersedes'] is not None and item['supersedes']['id'] in items:
@@ -338,11 +375,12 @@ def build_catalog(root, bundle, legacy, write=True, publication_decision=None, e
     by_node=collections.defaultdict(list)
     for revisions in items.values():by_node[revisions[-1]['nodeId']].append(revisions[-1])
     effective_preferences=copy.deepcopy(pack['preferences'])
-    if enrichment is not None:
-        for nid,pref in enrichment['preferences'].items():
-            require(nid in enrichment_batch,'Enrichment preference outside declared batch')
-            if nid in pack['preferences'] and pack['preferences'][nid].get('preferredPrimaryId'):
-                old_id=pack['preferences'][nid]['preferredPrimaryId'];new_id=pref.get('preferredPrimaryId')
+    for m in manifests:
+        mbatch=set(m['batchNodeIds'])
+        for nid,pref in m['preferences'].items():
+            require(nid in mbatch,'Enrichment preference outside declared batch')
+            if nid in effective_preferences and effective_preferences[nid].get('preferredPrimaryId'):
+                old_id=effective_preferences[nid]['preferredPrimaryId'];new_id=pref.get('preferredPrimaryId')
                 require(new_id and new_id in items and items[new_id][-1]['supersedes'] is not None and items[new_id][-1]['supersedes']['id']==old_id,'Overwriting active pack preference requires explicit supersedes')
             effective_preferences[nid]=copy.deepcopy(pref)
     for nid,pref in effective_preferences.items():
@@ -354,7 +392,8 @@ def build_catalog(root, bundle, legacy, write=True, publication_decision=None, e
         if pref['preferredPrimaryId']:require(primary_eligible(approved[pref['preferredPrimaryId']],resolver.nodes[nid]['character'],resolver,True),'Meaning hint/insufficient shape evidence or target anchor cannot be primary')
         require(pref['preferredPrimaryId'] not in pref['optionalHintIds'],'Primary duplicated in optional hints')
         nodes[nid].update(pref)
-    effective_catalog_version=(enrichment['releaseCatalogVersion'] if enrichment is not None and enrichment['releaseCatalogVersion'] else pack['catalogVersion'])
+    explicit_versions=[m['releaseCatalogVersion'] for m in manifests if m['releaseCatalogVersion']]
+    effective_catalog_version=(explicit_versions[-1] if explicit_versions else (registry_version or pack['catalogVersion']))
     queue=[]
     for node in population:
         nid=node['id'];dossier=resolver.dossier(nid);assessment=pack['assessments'].get(nid)
@@ -398,8 +437,10 @@ def build_catalog(root, bundle, legacy, write=True, publication_decision=None, e
     catalog={'schemaVersion':1,'catalogVersion':effective_catalog_version,'legacySha256':lock['legacySha256'],'baselineCommit':BASELINE,'nodes':nodes,'items':items,'sources':sources,'relationships':all_relationships,'previouslyPublishedIds':sorted(historical)}
     report={'schemaVersion':1,'seed':pack['seed'],'samplingMethod':'Lowest SHA256(seed + NUL + nodeId), separately within each canonical level; fixed before editorial screening','samplePerLevel':pack['samplePerLevel'],'sampleNodeIds':sample,'pilotNodeIds':pilot,'pilotKanji':len(pilot),'population':{'N5':84,'N4':169},'sampleRoutingCounts':{k:sum(r['proposedRoute']==k for r in sample_rows) for k in sorted(ROUTES)},'pilotRoutingCounts':{k:sum(pack['assessments'][nid]['route']==k for nid in pilot) for k in sorted(ROUTES)},'reviewDispositionCounts':dict(sorted(collections.Counter(items[pack['assessments'][nid]['candidateId']][-1]['review']['status'] for nid in pilot).items())),'publishedPrimaryCount':sum(bool(pack['preferences'].get(nid,{}).get('preferredPrimaryId')) for nid in nodes),'externalLlmApiCalls':0,'newAssistantNarrativeProse':0,'populationTokenSavingsEstimate':None,'qualification':'Routing is assistant screening, not owner approval or measured learning quality. No extrapolation from this small sample. Existing research prose is reused with attribution; no mass prose generation.'}
     result={'catalog':catalog,'published':public,'queue':{'schemaVersion':1,'catalogVersion':effective_catalog_version,'legacySha256':lock['legacySha256'],'rows':queue},'pilot':report}
-    if enrichment is not None:
-        result['enrichment']={'schemaVersion':1,'manifestVersion':enrichment['manifestVersion'],'releaseCatalogVersion':enrichment['releaseCatalogVersion'],'scopeLevels':enrichment['scopeLevels'],'batchNodeCount':len(enrichment['batchNodeIds']),'itemCount':len(enrichment['items']),'relationshipCount':len(enrichment['relationshipAssertions']),'sourceRegistrySha256':enrichment['sourceRegistrySha256'],'publishedPrimaryCount':sum(bool(nodes[nid]['preferredPrimaryId']) for nid in enrichment['batchNodeIds'])}
+    if manifests:
+        published_by_level=dict(sorted(collections.Counter(resolver.nodes[nid]['jlptLevel'] for nid,n in nodes.items() if n['preferredPrimaryId']).items()))
+        enrichment_published=sum(bool(nodes[nid]['preferredPrimaryId']) for nid in enrichment_batch)
+        result['enrichment']={'schemaVersion':1,'manifestVersions':[m['manifestVersion'] for m in manifests],'manifestVersion':manifests[-1]['manifestVersion'],'releaseCatalogVersion':effective_catalog_version,'activeCatalogVersion':effective_catalog_version,'scopeLevels':sorted({lvl for m in manifests for lvl in m['scopeLevels']}),'batchNodeCount':len(enrichment_batch),'itemCount':sum(len(m['items']) for m in manifests),'relationshipCount':sum(len(m['relationshipAssertions']) for m in manifests),'sourceRegistrySha256':[m['sourceRegistrySha256'] for m in manifests] if len(manifests)>1 else manifests[0]['sourceRegistrySha256'],'publishedPrimaryCount':enrichment_published,'enrichmentPublishedPrimaryCount':enrichment_published,'totalPublishedPrimaryCount':len(published_ids),'publishedByLevel':published_by_level}
     if publication_decision is not None:result['publicationPreparation']={'history':history,'seal':seal,'status':'PROPOSED INPUTS ONLY; owner must review and persist before release'}
     if write:
         for key,name in [('catalog','mnemonic-catalog'),('published','mnemonic-published'),('queue','mnemonic-review-queue'),('pilot','mnemonic-pilot')]:
@@ -421,11 +462,12 @@ if __name__=='__main__':
         require(args.check,'--enrichment validation requires --check (read-only)')
     bundle=read(root/'data/kanji.json');legacy=load_mnemonic_variants(root,bundle)
     enrichment=read(args.enrichment) if args.enrichment else None
-    result=build_catalog(root,bundle,legacy,write=not args.check,enrichment=enrichment)
+    result=build_catalog(root,bundle,legacy,write=not args.check,enrichment=enrichment,use_registry=(enrichment is None))
     if args.check and enrichment is None:
         for key,name in [('catalog','mnemonic-catalog'),('published','mnemonic-published'),('queue','mnemonic-review-queue'),('pilot','mnemonic-pilot')]:
             require((root/'data'/(name+'.json')).read_bytes()==encoded(result[key])+b'\n','Generated catalog drift: '+name)
-    out={'status':'PASS','legacyIds':7149,'queue':253,'pilot':result['pilot']['pilotKanji'],'publishedPrimary':result['pilot']['publishedPrimaryCount']}
-    if enrichment is not None:
-        out.update({'enrichmentManifest':result['enrichment']['manifestVersion'],'enrichmentNodes':result['enrichment']['batchNodeCount'],'enrichmentItems':result['enrichment']['itemCount'],'enrichmentPublishedPrimary':result['enrichment']['publishedPrimaryCount']})
+    out={'status':'PASS','legacyIds':7149,'queue':253,'pilot':result['pilot']['pilotKanji'],'publishedPrimary':len(result['published']['items']),'pilotPublishedPrimary':result['pilot']['publishedPrimaryCount'],'catalogVersion':result['published']['catalogVersion']}
+    if result.get('enrichment'):
+        e=result['enrichment']
+        out.update({'enrichmentManifest':e['manifestVersion'],'enrichmentManifests':e['manifestVersions'],'enrichmentNodes':e['batchNodeCount'],'enrichmentItems':e['itemCount'],'enrichmentPublishedPrimary':e['publishedPrimaryCount'],'publishedByLevel':e['publishedByLevel']})
     print(json.dumps(out,ensure_ascii=False))

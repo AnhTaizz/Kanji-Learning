@@ -24,7 +24,7 @@ def fixtures():
     def build(p,h=empty,s=empty_seal):
         values={'mnemonic-engine-curated.json':p,'mnemonic-publication-history.json':h,'mnemonic-publication-seal.json':s}
         def read(path):return copy.deepcopy(values[Path(path).name]) if Path(path).name in values else original_read(path)
-        with patch.object(m,'read',read):return m.build_catalog(ROOT,bundle,legacy,write=False)
+        with patch.object(m,'read',read):return m.build_catalog(ROOT,bundle,legacy,write=False,use_registry=False)
     nid='kanji-4F11';a=copy.deepcopy(pack);a['catalogVersion']='SYNTHETIC-A'
     x=next(i for i in a['items'] if i['nodeId']==nid)
     x['review'].update(status='approved',authority='owner',decisionRef='SYNTHETIC OWNER FIXTURE ONLY')

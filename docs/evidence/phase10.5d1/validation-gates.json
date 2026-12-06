@@ -1,31 +1,37 @@
 {
   "checkedOn": "2026-12-06",
-  "phase": "10.5D.1-finalization",
+  "phase": "10.5D.1-n5-batch1-approved",
   "baselineOriginMain": "6be4d979c7cd31fb794e6427f468f29d1bcbf2a6",
-  "batch1Summary": {
-    "retained": 14,
-    "editedNewRevisions": 6,
-    "preservedPriorRevisions": 6,
-    "officialCatalogPublishedLeakage": 0,
-    "syntheticPublicationTotalPrimaries": 26
+  "ownerReviewedHead": "8f6c1e636dd160192cddc58b2e389034b5da032c",
+  "publicationSummary": {
+    "catalogVersion": "10.5d1-n5-batch1-approved",
+    "release0CatalogVersion": "10.5b-approved-1",
+    "release0Hash": "40fa05da03f12a919e5c1e05e2a38832aa04a5746424564691a6f90170d25b45",
+    "release1Hash": "d5e8c7b19f1ce4e1dc9b2891c6ebb3ce80a4bf8c689d89e355d991cbfd7f7b62",
+    "publishedPrimaryTotal": 26,
+    "publishedByLevel": {
+      "N4": 2,
+      "N5": 24
+    },
+    "pilotPublishedPrimary": 6,
+    "enrichmentPublishedPrimary": 20,
+    "supersededV1Approved": 0,
+    "remainingUnapprovedN5": 60,
+    "htmlBytes": 26935855,
+    "htmlSha256": "91d0ee3d9104a748fb806b6369610b8f099c95dfef183721f314e547b87ed859"
   },
   "gates": [
-    { "suite": "scripts/mnemonic_n5_audit.py --check", "status": "PASS" },
-    { "suite": "scripts/mnemonic_catalog.py --check", "status": "PASS", "legacyIds": 7149, "queue": 253, "pilot": 29, "publishedPrimary": 6 },
-    { "suite": "scripts/mnemonic_catalog.py --check --enrichment docs/research/phase10.5d1/n5-batch1-enrichment-manifest.json", "status": "PASS", "enrichmentManifest": "10.5d1-n5-batch1", "enrichmentNodes": 20, "enrichmentItems": 20, "enrichmentPublishedPrimary": 0 },
-    { "suite": "tests/phase10-5d1-n5-audit.py", "status": "PASS", "tests": 8, "includesSynthetic20ItemPublication": true },
-    { "suite": "tests/mnemonic-catalog.py", "status": "PASS", "tests": 26 },
-    { "suite": "tests/dictionary-integration.py", "status": "PASS", "tests": 6 },
-    { "suite": "tests/mnemonic-engine.cjs", "status": "PASS", "checks": 8 },
-    { "suite": "tests/mnemonic-browser.cjs", "status": "PASS", "checks": 8 },
-    { "suite": "tests/mnemonic-approved-pack-browser.cjs", "status": "PASS", "checks": 16 },
+    { "suite": "scripts/mnemonic_n5_audit.py --check", "status": "PASS", "n5Total": 84, "autoApprovedCount": 0 },
+    { "suite": "scripts/mnemonic_catalog.py --check", "status": "PASS", "legacyIds": 7149, "queue": 253, "pilot": 29, "publishedPrimary": 26, "publishedByLevel": { "N4": 2, "N5": 24 } },
+    { "suite": "tests/phase10-5d1-n5-audit.py", "status": "PASS", "tests": 10 },
+    { "suite": "tests/run-dictionary-integration.py --with-mnemonic-engine", "status": "PASS", "suitesPassed": 59, "suitesFailed": 0, "pending": 0 },
     { "suite": "tests/phase10-5c-mnemonic-ui-browser.cjs", "status": "PASS", "checks": 16, "consoleErrors": 0, "networkRequests": 0 },
-    { "suite": "tests/rebuild.py", "status": "PASS" }
+    { "suite": "tests/phase10-5d1-batch1-browser.cjs", "status": "PASS", "checks": 8, "consoleErrors": 0, "networkRequests": 0 },
+    { "suite": "tests/rebuild.py", "status": "PASS", "includedIn59SuiteRun": true }
   ],
   "preservation": {
-    "dataDirectoryChanged": false,
-    "htmlChanged": false,
-    "ledgerAndSealUnchanged": true,
+    "ledgerAndSealAppendOnly": true,
+    "release0SnapshotPreserved": true,
     "approvedSixUnchanged": true,
     "legacyIdsPreserved": 7149,
     "frozenScriptsAndFsrsUnchanged": true,
@@ -33,10 +39,10 @@
     "stableHtmlSha256": "086f620d0a38c56f472d0cde9a845b080020a8d852faf724fabcf526527809c6"
   },
   "notRun": [
-    "Owner approval / real publication of Batch 1",
-    "Remaining 60 unbatched N5 Kanji and N4-N1 expansion",
+    "Remaining 60 unbatched N5 Kanji (Batch 2+) and N4-N1 expansion",
     "Human learner retention evaluation",
     "Independent linguistic review",
+    "Merge, deployment, or branch cleanup",
     "External LLM API calls (0)"
   ]
 }

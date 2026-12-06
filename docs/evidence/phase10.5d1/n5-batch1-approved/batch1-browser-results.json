@@ -1,0 +1,51 @@
+{
+  "catalogVersion": "10.5d1-n5-batch1-approved",
+  "results": [
+    {
+      "name": "Actual HTML contains release 10.5d1-n5-batch1-approved with 26 primaries (24 N5 + 2 N4) and intact 6 originals",
+      "status": "PASS"
+    },
+    {
+      "name": "All 8 Batch-1 shape-image primaries render exact SVG strokes, target anchors and zero invented components",
+      "status": "PASS"
+    },
+    {
+      "name": "All 12 Batch-1 component-association primaries sync strokes and open Quick Inspector on every component anchor",
+      "status": "PASS"
+    },
+    {
+      "name": "Sourced phonetic series render on 時 (寺/ジ) and 校 (交/コウ), and stay absent on 間 (門)",
+      "status": "PASS"
+    },
+    {
+      "name": "Viewing all 20 Batch-1 primaries leaves localStorage and FSRS uninitialized",
+      "status": "PASS"
+    },
+    {
+      "name": "Legacy ID/index, personal mnemonic, nonempty FSRS/archive and export/import survive unchanged across Batch 1 + original 6",
+      "status": "PASS"
+    },
+    {
+      "name": "Mobile 390x844 Batch 1 時 (phonetic 寺/ジ) & 分 (derived) fit with zero horizontal overflow",
+      "status": "PASS"
+    },
+    {
+      "name": "Zero runtime HTTP requests and zero console/page errors across all Batch 1 production checks",
+      "status": "PASS"
+    }
+  ],
+  "screenshots": [
+    "1366-batch1-6708-tsuki.png",
+    "1366-batch1-56FD-kuni.png",
+    "1366-batch1-6642-toki.png",
+    "1366-batch1-6821-kou.png",
+    "390-batch1-6642-toki.png",
+    "390-batch1-5206-bun.png"
+  ],
+  "errors": [],
+  "http": [],
+  "summary": {
+    "pass": 8,
+    "fail": 0
+  }
+}
