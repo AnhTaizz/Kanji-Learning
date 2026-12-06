@@ -1,0 +1,23 @@
+{
+  "checkedOn": "2026-12-06",
+  "phase": "10.5D.1-complete-n5-batches-2-4",
+  "originMain": "ddea0e2b01f13b4469d091288690ca52edef84cc",
+  "approvedHead1507e2fMatchesOriginMain": true,
+  "trackedFiles": 2471,
+  "catalogVersion": "10.5d1-n5-batch1-approved",
+  "publishedPrimary": 26,
+  "publishedByLevel": {
+    "N4": 2,
+    "N5": 24
+  },
+  "legacyIdsPreserved": 7149,
+  "htmlBytes": 26935855,
+  "htmlSha256": "91d0ee3d9104a748fb806b6369610b8f099c95dfef183721f314e547b87ed859",
+  "stableHtmlSha256": "086f620d0a38c56f472d0cde9a845b080020a8d852faf724fabcf526527809c6",
+  "checks": [
+    { "suite": "scripts/mnemonic_catalog.py --check", "status": "PASS" },
+    { "suite": "scripts/mnemonic_n5_audit.py --check", "status": "PASS" },
+    { "suite": "tests/dictionary-integration.py", "status": "PASS", "tests": 6 },
+    { "suite": "tests/phase10-5d1-batch1-browser.cjs", "status": "PASS", "checks": 8, "errors": 0, "http": 0 }
+  ]
+}

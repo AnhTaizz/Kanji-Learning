@@ -1,0 +1,2222 @@
+{
+  "schemaVersion": 1,
+  "phase": "10.5D.1-final-review",
+  "generatedOn": "2026-12-06",
+  "publishedBaseline": {
+    "total": 26,
+    "N5": 24,
+    "N4": 2
+  },
+  "remainingN5": 60,
+  "validCandidatesTotal": 59,
+  "preservedPriorCandidatesTotal": 12,
+  "retainedNeedsEvidenceTotal": 1,
+  "batchCounts": {
+    "batch2": 20,
+    "batch3": 20,
+    "batch4": 19
+  },
+  "editorialStatusCounts": {
+    "edited-review": 12,
+    "resolved-needs-evidence": 4,
+    "retained-v1": 43
+  },
+  "classificationCountsB24": {
+    "component-association": 34,
+    "shape-image": 25
+  },
+  "reuseCountsB24": {
+    "derive-from-legacy": 39,
+    "derive-from-licensed-kai": 20
+  },
+  "mnemonicAssociationAnchorCount": 4,
+  "phoneticClaimsAdded": 2,
+  "multiOccurrenceAnchors": 1,
+  "needsEvidence14Outcome": {
+    "investigated": 14,
+    "promotedToBatch4": 13,
+    "retainedNeedsEvidence": 1,
+    "retainedCharacters": [
+      "無"
+    ]
+  },
+  "officialCatalogValidated": true,
+  "externalLlmApiCalls": 0,
+  "automaticApprovals": 0,
+  "publishedPrimaryChanges": 0,
+  "batch2Rows": [
+    {
+      "dependencyRank": 1,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-4E00",
+      "character": "一",
+      "hanViet": "Nhất",
+      "meaningVi": [
+        "Một",
+        "Tên bộ Nhất (bộ số 1)"
+      ],
+      "structureLabel": "Chữ đơn 1 nét",
+      "auditCategory": "shape-image",
+      "itemClassification": "shape-image",
+      "imageBasis": "simple-glyph",
+      "reuseKind": "derive-from-legacy",
+      "editorialStatus": "retained-v1",
+      "supersededCandidateId": null,
+      "mnemonicAssociationAnchors": [],
+      "variantFlagsInAnchors": [],
+      "legacyTextVi": "Chỉ đúng một nét ngang duy nhất, không thêm nét phụ nào.",
+      "proposedCandidateId": "kanji-4E00:mnemonic:10.5b:5ecfa30daa7bdf97",
+      "proposedTextVi": "Đúng một nét ngang duy nhất nằm thẳng trên mặt giấy gợi nhớ số một (一).",
+      "anchorCount": 1,
+      "anchoredStrokesCount": 0,
+      "totalStrokesCount": 1,
+      "phoneticClaimsCount": 0,
+      "reasonVi": "Tầng 0 ưu tiên cao nhất (nền tảng cho 12 chữ N5) với 1 nét rõ ràng.",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n5-batch2",
+          "locator": "records/kanji-4E00/variants/0"
+        }
+      ],
+      "limitationsVi": "Liên tưởng hình dạng học tập (simple-glyph 1 nét), không tách thành phần; chưa được owner phê duyệt.",
+      "batchOrder": 1
+    },
+    {
+      "dependencyRank": 4,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-5341",
+      "character": "十",
+      "hanViet": "Thập",
+      "meaningVi": [
+        "Mười"
+      ],
+      "structureLabel": "Chữ đơn 2 nét",
+      "auditCategory": "shape-image",
+      "itemClassification": "shape-image",
+      "imageBasis": "simple-glyph",
+      "reuseKind": "derive-from-licensed-kai",
+      "editorialStatus": "retained-v1",
+      "supersededCandidateId": null,
+      "mnemonicAssociationAnchors": [],
+      "variantFlagsInAnchors": [],
+      "legacyTextVi": "Một nét ngang cắt qua một nét sổ thẳng tạo thành dấu cộng tròn chục.",
+      "proposedCandidateId": "kanji-5341:mnemonic:10.5b:c9362e111cf2a46b",
+      "proposedTextVi": "Một nét ngang cắt qua một nét sổ thẳng thành dấu cộng gọn gàng gợi nhớ số mười (十).",
+      "anchorCount": 1,
+      "anchoredStrokesCount": 0,
+      "totalStrokesCount": 2,
+      "phoneticClaimsCount": 0,
+      "reasonVi": "Chữ đơn 2 nét tầng 0 tái sử dụng hình dấu cộng từ Kai CC BY 4.0.",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n5-batch2",
+          "locator": "data/characters.json#/46"
+        }
+      ],
+      "limitationsVi": "Liên tưởng hình dạng học tập từ nguồn Kai CC BY 4.0 được kiểm tra theo nghĩa Nhật KANJIDIC2; chưa được owner phê duyệt.",
+      "batchOrder": 2
+    },
+    {
+      "dependencyRank": 5,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-516B",
+      "character": "八",
+      "hanViet": "Bát",
+      "meaningVi": [
+        "Tám",
+        "Tên bộ Bát (bộ số 12)"
+      ],
+      "structureLabel": "Chữ đơn 2 nét",
+      "auditCategory": "shape-image",
+      "itemClassification": "shape-image",
+      "imageBasis": "simple-glyph",
+      "reuseKind": "derive-from-licensed-kai",
+      "editorialStatus": "retained-v1",
+      "supersededCandidateId": null,
+      "mnemonicAssociationAnchors": [],
+      "variantFlagsInAnchors": [],
+      "legacyTextVi": "Hai nét mở rộng sang hai bên, tách rời nhau như cánh cửa mở tám hướng.",
+      "proposedCandidateId": "kanji-516B:mnemonic:10.5b:97050c9d7dfe0a2c",
+      "proposedTextVi": "Hai nét phẩy và mác tách mở rộng ra hai phía gợi nhớ số tám (八).",
+      "anchorCount": 1,
+      "anchoredStrokesCount": 0,
+      "totalStrokesCount": 2,
+      "phoneticClaimsCount": 0,
+      "reasonVi": "Chữ đơn 2 nét tầng 0 dùng lại ý hai nét mở rộng từ Kai CC BY 4.0.",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n5-batch2",
+          "locator": "data/characters.json#/34"
+        }
+      ],
+      "limitationsVi": "Liên tưởng hình dạng học tập (simple-glyph 2 nét); KanjiVG không gán node thành phần cho hai nét rời; chưa được owner phê duyệt.",
+      "batchOrder": 3
+    },
+    {
+      "dependencyRank": 6,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-4E8C",
+      "character": "二",
+      "hanViet": "Nhị",
+      "meaningVi": [
+        "Hai",
+        "Tên bộ Nhị (bộ số 7)"
+      ],
+      "structureLabel": "Chữ đơn 2 nét",
+      "auditCategory": "shape-image",
+      "itemClassification": "shape-image",
+      "imageBasis": "simple-glyph",
+      "reuseKind": "derive-from-licensed-kai",
+      "editorialStatus": "retained-v1",
+      "supersededCandidateId": null,
+      "mnemonicAssociationAnchors": [],
+      "variantFlagsInAnchors": [],
+      "legacyTextVi": "Hai nét ngang xếp song song, nét trên ngắn hơn nét dưới một chút.",
+      "proposedCandidateId": "kanji-4E8C:mnemonic:10.5b:e8f9e8f237869b4d",
+      "proposedTextVi": "Hai nét ngang xếp song song, nét trên ngắn hơn nét dưới gợi nhớ số hai (二).",
+      "anchorCount": 1,
+      "anchoredStrokesCount": 0,
+      "totalStrokesCount": 2,
+      "phoneticClaimsCount": 0,
+      "reasonVi": "Chữ đơn 2 nét tầng 0 có tái sử dụng trực tiếp từ Kai CC BY 4.0.",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n5-batch2",
+          "locator": "data/characters.json#/16"
+        }
+      ],
+      "limitationsVi": "Liên tưởng hình dạng học tập (simple-glyph 2 nét); chưa được owner phê duyệt.",
+      "batchOrder": 4
+    },
+    {
+      "dependencyRank": 7,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-571F",
+      "character": "土",
+      "hanViet": "Thổ",
+      "meaningVi": [
+        "Đất",
+        "Mặt đất",
+        "Thổ Nhĩ Kỳ (cách viết tắt)"
+      ],
+      "structureLabel": "Chữ đơn 3 nét",
+      "auditCategory": "shape-image",
+      "itemClassification": "shape-image",
+      "imageBasis": "simple-glyph",
+      "reuseKind": "derive-from-legacy",
+      "editorialStatus": "retained-v1",
+      "supersededCandidateId": null,
+      "mnemonicAssociationAnchors": [],
+      "variantFlagsInAnchors": [],
+      "legacyTextVi": "Một nét ngang ngắn trên nét ngang dài làm mặt đất, trục đứng vươn lên từ lòng đất.",
+      "proposedCandidateId": "kanji-571F:mnemonic:10.5b:29046bd54b4986bc",
+      "proposedTextVi": "Nét ngang ngắn trên nét ngang dài có trục đứng vươn lên như mô đất (土).",
+      "anchorCount": 1,
+      "anchoredStrokesCount": 0,
+      "totalStrokesCount": 3,
+      "phoneticClaimsCount": 0,
+      "reasonVi": "Chữ đơn 3 nét tầng 0 kế thừa trực tiếp từ legacy.",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n5-batch2",
+          "locator": "records/kanji-571F/variants/0"
+        }
+      ],
+      "limitationsVi": "Liên tưởng hình dạng học tập (simple-glyph 3 nét); chưa được owner phê duyệt.",
+      "batchOrder": 5
+    },
+    {
+      "dependencyRank": 9,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-5927",
+      "character": "大",
+      "hanViet": "Đại",
+      "meaningVi": [
+        "To",
+        "lớn"
+      ],
+      "structureLabel": "Chữ đơn 3 nét",
+      "auditCategory": "shape-image",
+      "itemClassification": "shape-image",
+      "imageBasis": "simple-glyph",
+      "reuseKind": "derive-from-legacy",
+      "editorialStatus": "retained-v1",
+      "supersededCandidateId": null,
+      "mnemonicAssociationAnchors": [],
+      "variantFlagsInAnchors": [],
+      "legacyTextVi": "Một người (人) dang thẳng hai tay sang ngang (一) để khoe kích thước to lớn.",
+      "proposedCandidateId": "kanji-5927:mnemonic:10.5b:764a0bde2639d24d",
+      "proposedTextVi": "Dáng người dang rộng hai tay hai chân hết cỡ gợi nhớ sự to lớn (大).",
+      "anchorCount": 1,
+      "anchoredStrokesCount": 0,
+      "totalStrokesCount": 3,
+      "phoneticClaimsCount": 0,
+      "reasonVi": "Chữ đơn 3 nét tầng 0 sửa từ legacy bảo đảm đúng phạm vi KanjiVG.",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n5-batch2",
+          "locator": "records/kanji-5927/variants/0"
+        }
+      ],
+      "limitationsVi": "Liên tưởng hình dạng học tập (simple-glyph 3 nét); KanjiVG xếp nguyên khối không tách thành phần 人/一; chưa được owner phê duyệt.",
+      "batchOrder": 6
+    },
+    {
+      "dependencyRank": 12,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-5B50",
+      "character": "子",
+      "hanViet": "Tử",
+      "meaningVi": [
+        "Con",
+        "Trẻ em",
+        "Chi Tý",
+        "Giờ Tý (23 giờ–1 giờ)"
+      ],
+      "structureLabel": "Chữ đơn 3 nét",
+      "auditCategory": "shape-image",
+      "itemClassification": "shape-image",
+      "imageBasis": "simple-glyph",
+      "reuseKind": "derive-from-legacy",
+      "editorialStatus": "retained-v1",
+      "supersededCandidateId": null,
+      "mnemonicAssociationAnchors": [],
+      "variantFlagsInAnchors": [],
+      "legacyTextVi": "Đầu tròn ở trên, thân cong ở giữa và nét ngang như hai cánh tay dang ra đòi bế.",
+      "proposedCandidateId": "kanji-5B50:mnemonic:10.5b:c9b4da933cc53a55",
+      "proposedTextVi": "Đầu nhỏ trên thân cong và nét ngang như hai cánh tay dang ra gợi nhớ trẻ em (子).",
+      "anchorCount": 1,
+      "anchoredStrokesCount": 0,
+      "totalStrokesCount": 3,
+      "phoneticClaimsCount": 0,
+      "reasonVi": "Chữ đơn 3 nét tầng 0 kế thừa trực tiếp từ legacy.",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n5-batch2",
+          "locator": "records/kanji-5B50/variants/0"
+        }
+      ],
+      "limitationsVi": "Liên tưởng hình dạng học tập (simple-glyph 3 nét); chưa được owner phê duyệt.",
+      "batchOrder": 7
+    },
+    {
+      "dependencyRank": 13,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-96E8",
+      "character": "雨",
+      "hanViet": "Vũ",
+      "meaningVi": [
+        "Mưa"
+      ],
+      "structureLabel": "Chữ đơn 8 nét",
+      "auditCategory": "shape-image",
+      "itemClassification": "shape-image",
+      "imageBasis": "no-useful-decomposition",
+      "reuseKind": "derive-from-legacy",
+      "editorialStatus": "retained-v1",
+      "supersededCandidateId": null,
+      "mnemonicAssociationAnchors": [],
+      "variantFlagsInAnchors": [],
+      "legacyTextVi": "Nét ngang trên cùng là bầu trời, khung vòm là đám mây và bốn chấm nhỏ là hạt mưa rơi.",
+      "proposedCandidateId": "kanji-96E8:mnemonic:10.5b:b7a9e09abb9d4c14",
+      "proposedTextVi": "Nét ngang trên cùng che khung vòm như đám mây với bốn chấm nhỏ rơi xuống thành cơn mưa (雨).",
+      "anchorCount": 1,
+      "anchoredStrokesCount": 0,
+      "totalStrokesCount": 8,
+      "phoneticClaimsCount": 0,
+      "reasonVi": "Chữ đơn tầng 0 có bản pilot sẵn, chỉ cần chuẩn hóa target anchor.",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n5-batch2",
+          "locator": "records/kanji-96E8/variants/0"
+        }
+      ],
+      "limitationsVi": "Liên tưởng hình dạng học tập (no-useful-decomposition, 8 nét không có thành phần con); chưa được owner phê duyệt.",
+      "batchOrder": 8
+    },
+    {
+      "dependencyRank": 14,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-7236",
+      "character": "父",
+      "hanViet": "Phụ",
+      "meaningVi": [
+        "Cha",
+        "bố"
+      ],
+      "structureLabel": "Chữ đơn 4 nét",
+      "auditCategory": "shape-image",
+      "itemClassification": "shape-image",
+      "imageBasis": "simple-glyph",
+      "reuseKind": "derive-from-legacy",
+      "editorialStatus": "retained-v1",
+      "supersededCandidateId": null,
+      "mnemonicAssociationAnchors": [],
+      "variantFlagsInAnchors": [],
+      "legacyTextVi": "Hai nét trên mở ra như đôi mày nghiêm nghị, hai nét chéo dưới như đôi tay cầm rìu gánh vác gia đình.",
+      "proposedCandidateId": "kanji-7236:mnemonic:10.5b:15b00ea69f9cf464",
+      "proposedTextVi": "Hai nét trên mở rộng cùng hai nét bắt chéo bên dưới như đôi mày và vòng tay vững chãi của người cha (父).",
+      "anchorCount": 1,
+      "anchoredStrokesCount": 0,
+      "totalStrokesCount": 4,
+      "phoneticClaimsCount": 0,
+      "reasonVi": "Chữ đơn 4 nét tầng 0 biên tập nhẹ từ legacy.",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n5-batch2",
+          "locator": "records/kanji-7236/variants/0"
+        }
+      ],
+      "limitationsVi": "Liên tưởng hình dạng học tập (simple-glyph 4 nét); hai nhóm nét nguồn không có node thành phần riêng; chưa được owner phê duyệt.",
+      "batchOrder": 9
+    },
+    {
+      "dependencyRank": 15,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-5C0F",
+      "character": "小",
+      "hanViet": "Tiểu",
+      "meaningVi": [
+        "Nhỏ",
+        "bé"
+      ],
+      "structureLabel": "Chữ đơn 3 nét",
+      "auditCategory": "shape-image",
+      "itemClassification": "shape-image",
+      "imageBasis": "simple-glyph",
+      "reuseKind": "derive-from-licensed-kai",
+      "editorialStatus": "retained-v1",
+      "supersededCandidateId": null,
+      "mnemonicAssociationAnchors": [],
+      "variantFlagsInAnchors": [],
+      "legacyTextVi": "Nét móc ở giữa chia hai chấm nhỏ sang hai bên cho thật bé lại.",
+      "proposedCandidateId": "kanji-5C0F:mnemonic:10.5b:9afba3d535c8fa88",
+      "proposedTextVi": "Một nét móc ở giữa tách hai chấm li ti sang hai bên gợi nhớ vật nhỏ bé (小).",
+      "anchorCount": 1,
+      "anchoredStrokesCount": 0,
+      "totalStrokesCount": 3,
+      "phoneticClaimsCount": 0,
+      "reasonVi": "Chữ đơn 3 nét tầng 0 tái sử dụng từ Kai CC BY 4.0.",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n5-batch2",
+          "locator": "data/characters.json#/89"
+        }
+      ],
+      "limitationsVi": "Liên tưởng hình dạng học tập (simple-glyph 3 nét); chưa được owner phê duyệt.",
+      "batchOrder": 10
+    },
+    {
+      "dependencyRank": 16,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-5973",
+      "character": "女",
+      "hanViet": "Nữ",
+      "meaningVi": [
+        "Phụ nữ",
+        "nữ giới"
+      ],
+      "structureLabel": "Chữ đơn 3 nét",
+      "auditCategory": "shape-image",
+      "itemClassification": "shape-image",
+      "imageBasis": "simple-glyph",
+      "reuseKind": "derive-from-legacy",
+      "editorialStatus": "retained-v1",
+      "supersededCandidateId": null,
+      "mnemonicAssociationAnchors": [],
+      "variantFlagsInAnchors": [],
+      "legacyTextVi": "Ba nét uốn lượn mềm mại giao nhau tạo dáng người phụ nữ đang ngồi duyên dáng.",
+      "proposedCandidateId": "kanji-5973:mnemonic:10.5b:3427ee253f7fbad4",
+      "proposedTextVi": "Ba nét uốn lượn mềm mại đan chéo tạo dáng ngồi duyên dáng của người phụ nữ (女).",
+      "anchorCount": 1,
+      "anchoredStrokesCount": 0,
+      "totalStrokesCount": 3,
+      "phoneticClaimsCount": 0,
+      "reasonVi": "Chữ đơn 3 nét tầng 0 kế thừa trực tiếp từ legacy.",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n5-batch2",
+          "locator": "records/kanji-5973/variants/0"
+        }
+      ],
+      "limitationsVi": "Liên tưởng hình dạng học tập (simple-glyph 3 nét); chưa được owner phê duyệt.",
+      "batchOrder": 11
+    },
+    {
+      "dependencyRank": 17,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-91D1",
+      "character": "金",
+      "hanViet": "Kim",
+      "meaningVi": [
+        "Vàng"
+      ],
+      "structureLabel": "Chữ đơn 8 nét",
+      "auditCategory": "shape-image",
+      "itemClassification": "shape-image",
+      "imageBasis": "no-useful-decomposition",
+      "reuseKind": "derive-from-legacy",
+      "editorialStatus": "retained-v1",
+      "supersededCandidateId": null,
+      "mnemonicAssociationAnchors": [],
+      "variantFlagsInAnchors": [],
+      "legacyTextVi": "Mái lều trên đỉnh che lấy thỏi kim loại có hai hạt vàng lấp lánh hai bên.",
+      "proposedCandidateId": "kanji-91D1:mnemonic:10.5b:f9413c96808803f6",
+      "proposedTextVi": "Mái che trên đỉnh bao lấy thân kim loại với hai chấm lấp lánh hai bên gợi nhớ vàng (金).",
+      "anchorCount": 1,
+      "anchoredStrokesCount": 0,
+      "totalStrokesCount": 8,
+      "phoneticClaimsCount": 0,
+      "reasonVi": "Ngoại lệ chữ đơn 8 nét tầng 0 kế thừa từ legacy.",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n5-batch2",
+          "locator": "records/kanji-91D1/variants/0"
+        }
+      ],
+      "limitationsVi": "Liên tưởng hình dạng học tập (no-useful-decomposition 8 nét); KanjiVG không gán nhãn bộ phận có nghĩa; chưa được owner phê duyệt.",
+      "batchOrder": 12
+    },
+    {
+      "dependencyRank": 18,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-8ECA",
+      "character": "車",
+      "hanViet": "Xa",
+      "meaningVi": [
+        "Xe",
+        "ô tô"
+      ],
+      "structureLabel": "Chữ đơn 7 nét",
+      "auditCategory": "shape-image",
+      "itemClassification": "shape-image",
+      "imageBasis": "no-useful-decomposition",
+      "reuseKind": "derive-from-legacy",
+      "editorialStatus": "retained-v1",
+      "supersededCandidateId": null,
+      "mnemonicAssociationAnchors": [],
+      "variantFlagsInAnchors": [],
+      "legacyTextVi": "Thân xe ở giữa, hai trục bánh nằm trên dưới và thanh sắt xuyên suốt chính giữa.",
+      "proposedCandidateId": "kanji-8ECA:mnemonic:10.5b:e1587532bfbe2913",
+      "proposedTextVi": "Khung hộp ở giữa với hai trục ngang trên dưới và trục đứng xuyên tâm nhìn như chiếc xe (車).",
+      "anchorCount": 1,
+      "anchoredStrokesCount": 0,
+      "totalStrokesCount": 7,
+      "phoneticClaimsCount": 0,
+      "reasonVi": "Ngoại lệ chữ đơn 7 nét tầng 0 kế thừa từ legacy.",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n5-batch2",
+          "locator": "records/kanji-8ECA/variants/0"
+        }
+      ],
+      "limitationsVi": "Liên tưởng hình dạng học tập (no-useful-decomposition 7 nét); KanjiVG xếp nguyên khối không tách 日; chưa được owner phê duyệt.",
+      "batchOrder": 13
+    },
+    {
+      "dependencyRank": 20,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-897F",
+      "character": "西",
+      "hanViet": "Tây",
+      "meaningVi": [
+        "Phía tây",
+        "Tây Ban Nha (cách viết tắt)"
+      ],
+      "structureLabel": "Chữ đơn 6 nét",
+      "auditCategory": "shape-image",
+      "itemClassification": "shape-image",
+      "imageBasis": "simple-glyph",
+      "reuseKind": "derive-from-legacy",
+      "editorialStatus": "edited-review",
+      "supersededCandidateId": "kanji-897F:mnemonic:10.5b:18f1f9d55004665a",
+      "mnemonicAssociationAnchors": [],
+      "variantFlagsInAnchors": [],
+      "legacyTextVi": "Khung hộp có nắp trên và hai nét cong bên trong như tổ chim chiều tối.",
+      "proposedCandidateId": "kanji-897F:mnemonic:10.5b:af5cd32e48d03e13",
+      "proposedTextVi": "Vạch ngang trên đỉnh che khung hộp có hai nét rủ vào trong như tổ chim đón chiều tà ở phía tây (西).",
+      "anchorCount": 1,
+      "anchoredStrokesCount": 0,
+      "totalStrokesCount": 6,
+      "phoneticClaimsCount": 0,
+      "reasonVi": "Hoàn thiện diễn đạt cho chữ đơn 6 nét và bảo toàn bản v1.",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n5-batch2",
+          "locator": "records/kanji-897F/variants/0"
+        }
+      ],
+      "limitationsVi": "Liên tưởng hình dạng học tập (simple-glyph 6 nét); hình ảnh tổ chim buổi chiều tà giúp nhớ mặt chữ mà không coi là từ nguyên chắc chắn; chưa được owner phê duyệt.",
+      "batchOrder": 14
+    },
+    {
+      "dependencyRank": 23,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-751F",
+      "character": "生",
+      "hanViet": "Sinh",
+      "meaningVi": [
+        "Sống",
+        "Sinh ra",
+        "Sự sống",
+        "Nguyên, chưa qua chế biến (tùy từ ghép)"
+      ],
+      "structureLabel": "Chữ đơn 5 nét",
+      "auditCategory": "shape-image",
+      "itemClassification": "shape-image",
+      "imageBasis": "simple-glyph",
+      "reuseKind": "derive-from-legacy",
+      "editorialStatus": "edited-review",
+      "supersededCandidateId": "kanji-751F:mnemonic:10.5b:5cea9bb81eb1a734",
+      "mnemonicAssociationAnchors": [],
+      "variantFlagsInAnchors": [],
+      "legacyTextVi": "Các nét ngang như lớp đất, nét sổ vươn thẳng lên thành chồi non đang đâm lá.",
+      "proposedCandidateId": "kanji-751F:mnemonic:10.5b:8f913d3d99a4bfbf",
+      "proposedTextVi": "Trục đứng xuyên qua ba tầng ngang cùng một nét phẩy bên trái như chồi non đâm lá vươn lên sống (生).",
+      "anchorCount": 1,
+      "anchoredStrokesCount": 0,
+      "totalStrokesCount": 5,
+      "phoneticClaimsCount": 0,
+      "reasonVi": "Hoàn thiện câu tiếng Việt tự nhiên cho chữ đơn 5 nét tầng 0 và bảo toàn bản v1.",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n5-batch2",
+          "locator": "records/kanji-751F/variants/0"
+        }
+      ],
+      "limitationsVi": "Liên tưởng hình dạng học tập (simple-glyph 5 nét); KanjiVG không tách thành phần con; chưa được owner phê duyệt.",
+      "batchOrder": 15
+    },
+    {
+      "dependencyRank": 24,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-5165",
+      "character": "入",
+      "hanViet": "Nhập",
+      "meaningVi": [
+        "Đi vào",
+        "đưa vào"
+      ],
+      "structureLabel": "Chữ đơn 2 nét",
+      "auditCategory": "shape-image",
+      "itemClassification": "shape-image",
+      "imageBasis": "simple-glyph",
+      "reuseKind": "derive-from-legacy",
+      "editorialStatus": "retained-v1",
+      "supersededCandidateId": null,
+      "mnemonicAssociationAnchors": [],
+      "variantFlagsInAnchors": [],
+      "legacyTextVi": "Nét phải dài hơn đổ nghiêng vào trong, như bước chân cúi đầu đi qua cửa.",
+      "proposedCandidateId": "kanji-5165:mnemonic:10.5b:1796ab5ca08c0ed0",
+      "proposedTextVi": "Nét phải dài hơn đổ nghiêng vào trong như bước chân cúi đầu đi vào (入).",
+      "anchorCount": 1,
+      "anchoredStrokesCount": 0,
+      "totalStrokesCount": 2,
+      "phoneticClaimsCount": 0,
+      "reasonVi": "Chữ đơn 2 nét tầng 0 kế thừa trực tiếp từ legacy.",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n5-batch2",
+          "locator": "records/kanji-5165/variants/0"
+        }
+      ],
+      "limitationsVi": "Liên tưởng hình dạng học tập (simple-glyph 2 nét); chưa được owner phê duyệt.",
+      "batchOrder": 16
+    },
+    {
+      "dependencyRank": 25,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-9577",
+      "character": "長",
+      "hanViet": "Trường",
+      "meaningVi": [
+        "Dài",
+        "Người đứng đầu",
+        "Cấp trên",
+        "Người có thâm niên"
+      ],
+      "structureLabel": "Chữ đơn 8 nét",
+      "auditCategory": "shape-image",
+      "itemClassification": "shape-image",
+      "imageBasis": "no-useful-decomposition",
+      "reuseKind": "derive-from-legacy",
+      "editorialStatus": "retained-v1",
+      "supersededCandidateId": null,
+      "mnemonicAssociationAnchors": [],
+      "variantFlagsInAnchors": [],
+      "legacyTextVi": "Các nét ngang xếp tầng trên phần khung mở rộng bên dưới kéo dài mượt xuống.",
+      "proposedCandidateId": "kanji-9577:mnemonic:10.5b:60d30c6ec210780c",
+      "proposedTextVi": "Các nét ngang xếp tầng trên khung mở rộng buông dài mượt xuống gợi nhớ dáng dài (長).",
+      "anchorCount": 1,
+      "anchoredStrokesCount": 0,
+      "totalStrokesCount": 8,
+      "phoneticClaimsCount": 0,
+      "reasonVi": "Ngoại lệ chữ đơn 8 nét tầng 0 kế thừa từ legacy.",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n5-batch2",
+          "locator": "records/kanji-9577/variants/0"
+        }
+      ],
+      "limitationsVi": "Liên tưởng hình dạng học tập (no-useful-decomposition 8 nét); chưa được owner phê duyệt.",
+      "batchOrder": 17
+    },
+    {
+      "dependencyRank": 26,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-98DF",
+      "character": "食",
+      "hanViet": "Thực",
+      "meaningVi": [
+        "Ăn",
+        "thức ăn"
+      ],
+      "structureLabel": "Chữ đơn 9 nét",
+      "auditCategory": "shape-image",
+      "itemClassification": "shape-image",
+      "imageBasis": "no-useful-decomposition",
+      "reuseKind": "derive-from-legacy",
+      "editorialStatus": "retained-v1",
+      "supersededCandidateId": null,
+      "mnemonicAssociationAnchors": [],
+      "variantFlagsInAnchors": [],
+      "legacyTextVi": "Mái nhà che trên chiếc bát đầy cơm và chân đế nâng lên: bữa ăn ấm cúng.",
+      "proposedCandidateId": "kanji-98DF:mnemonic:10.5b:d27a663f65215ad6",
+      "proposedTextVi": "Mái che phía trên chiếc bát cơm đầy đặt trên chân đế gợi nhớ bữa ăn (食).",
+      "anchorCount": 1,
+      "anchoredStrokesCount": 0,
+      "totalStrokesCount": 9,
+      "phoneticClaimsCount": 0,
+      "reasonVi": "Ngoại lệ chữ đơn 9 nét tầng 0 kế thừa từ legacy.",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n5-batch2",
+          "locator": "records/kanji-98DF/variants/0"
+        }
+      ],
+      "limitationsVi": "Liên tưởng hình dạng học tập (no-useful-decomposition 9 nét); KanjiVG không tách thành phần con cho 食; chưa được owner phê duyệt.",
+      "batchOrder": 18
+    },
+    {
+      "dependencyRank": 28,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-4E5D",
+      "character": "九",
+      "hanViet": "Cửu",
+      "meaningVi": [
+        "Chín"
+      ],
+      "structureLabel": "丿 + 乙",
+      "auditCategory": "shape-image",
+      "itemClassification": "shape-image",
+      "imageBasis": "simple-glyph",
+      "reuseKind": "derive-from-licensed-kai",
+      "editorialStatus": "retained-v1",
+      "supersededCandidateId": null,
+      "mnemonicAssociationAnchors": [],
+      "variantFlagsInAnchors": [],
+      "legacyTextVi": "Nét phẩy dài 丿 cắt qua nét cong móc 乙 vươn lên như cánh tay gập khuỷu.",
+      "proposedCandidateId": "kanji-4E5D:mnemonic:10.5b:22e4292610793496",
+      "proposedTextVi": "Một nét phẩy cắt qua nét cong móc vươn lên gọn trong hai nét gợi nhớ số chín (九).",
+      "anchorCount": 1,
+      "anchoredStrokesCount": 0,
+      "totalStrokesCount": 2,
+      "phoneticClaimsCount": 0,
+      "reasonVi": "Chữ 2 nét đơn giản đạt chuẩn simple-glyph rõ nghĩa nhất.",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n5-batch2",
+          "locator": "data/characters.json#/10"
+        }
+      ],
+      "limitationsVi": "Liên tưởng hình dạng học tập (simple-glyph 2 nét); giữ mô tả tổng thể 2 nét vì nhãn từ điển của 乙 ('bên sau, thứ hai') dễ gây nhầm số 9; chưa được owner phê duyệt.",
+      "batchOrder": 19
+    },
+    {
+      "dependencyRank": 30,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-53CB",
+      "character": "友",
+      "hanViet": "Hữu",
+      "meaningVi": [
+        "Bạn",
+        "bạn bè"
+      ],
+      "structureLabel": "𠂇 + 又",
+      "auditCategory": "licensed-reuse",
+      "itemClassification": "component-association",
+      "imageBasis": "",
+      "reuseKind": "derive-from-licensed-kai",
+      "editorialStatus": "edited-review",
+      "supersededCandidateId": "kanji-53CB:mnemonic:10.5b:4609112c07cbe64b",
+      "mnemonicAssociationAnchors": [
+        "bàn tay kia (又)"
+      ],
+      "variantFlagsInAnchors": [],
+      "legacyTextVi": "Hai bàn tay 𠂇 và 又 bắt chặt lấy nhau: cử chỉ thân thiết của bạn bè.",
+      "proposedCandidateId": "kanji-53CB:mnemonic:10.5b:66d3f2c8c50a86ce",
+      "proposedTextVi": "Bàn tay trái (𠂇) nắm chặt bàn tay kia (又) gắn kết thành bạn bè (友).",
+      "anchorCount": 3,
+      "anchoredStrokesCount": 4,
+      "totalStrokesCount": 4,
+      "phoneticClaimsCount": 0,
+      "reasonVi": "Chỉnh theo feedback editorial của 友 và bảo toàn bản v1.",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n5-batch2",
+          "locator": "data/characters.json#/49"
+        }
+      ],
+      "limitationsVi": "Liên tưởng mnemonic-association gán hình 'bàn tay kia' cho 又 trong ngữ cảnh chữ 友 (nghĩa từ điển độc lập của 又 là 'Lại, thêm nữa'); không suy diễn ngoài chữ này; chưa được owner phê duyệt.",
+      "batchOrder": 20
+    }
+  ],
+  "batch3Rows": [
+    {
+      "dependencyRank": 37,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-9AD8",
+      "character": "高",
+      "hanViet": "Cao",
+      "meaningVi": [
+        "Cao",
+        "cao lớn",
+        "đắt"
+      ],
+      "structureLabel": "冋",
+      "auditCategory": "licensed-reuse",
+      "itemClassification": "component-association",
+      "imageBasis": "",
+      "reuseKind": "derive-from-licensed-kai",
+      "editorialStatus": "retained-v1",
+      "supersededCandidateId": null,
+      "mnemonicAssociationAnchors": [],
+      "variantFlagsInAnchors": [],
+      "legacyTextVi": "Nóc nhọn ở trên cùng, thân tháp nhiều tầng và cổng vòm 冋 ở dưới: một tòa tháp rất cao.",
+      "proposedCandidateId": "kanji-9AD8:mnemonic:10.5b:8f8af96288092df1",
+      "proposedTextVi": "Nóc nhọn (亠) trên cửa sổ (口) chồng lên gian vòm rộng (冋) dựng thành tòa tháp cao (高).",
+      "anchorCount": 4,
+      "anchoredStrokesCount": 10,
+      "totalStrokesCount": 10,
+      "phoneticClaimsCount": 0,
+      "reasonVi": "Tái sử dụng hình ảnh tòa tháp nhiều tầng từ Kai CC BY 4.0 khớp 100% KanjiVG.",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n5-batch3",
+          "locator": "data/characters.json#/181"
+        }
+      ],
+      "limitationsVi": "Liên tưởng học tập tầng tháp; 亠/口 nằm ở mức lồng trong bọc o1 của KanjiVG nhưng đều là full occurrence có vị trí rõ; chưa được owner phê duyệt.",
+      "batchOrder": 1
+    },
+    {
+      "dependencyRank": 41,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-56DB",
+      "character": "四",
+      "hanViet": "Tứ",
+      "meaningVi": [
+        "Bốn"
+      ],
+      "structureLabel": "囗 + 儿",
+      "auditCategory": "licensed-reuse",
+      "itemClassification": "component-association",
+      "imageBasis": "",
+      "reuseKind": "derive-from-licensed-kai",
+      "editorialStatus": "retained-v1",
+      "supersededCandidateId": null,
+      "mnemonicAssociationAnchors": [],
+      "variantFlagsInAnchors": [],
+      "legacyTextVi": "Khung vuông 囗 đóng kín bốn cạnh, bên trong có hai nét cong 儿 như cửa sổ chia ô.",
+      "proposedCandidateId": "kanji-56DB:mnemonic:10.5b:2496987f4e88116d",
+      "proposedTextVi": "Khung vuông khép kín (囗) ôm hai nét chân cong (儿) bên trong chia ô thành số bốn (四).",
+      "anchorCount": 3,
+      "anchoredStrokesCount": 5,
+      "totalStrokesCount": 5,
+      "phoneticClaimsCount": 0,
+      "reasonVi": "Ghép trực tiếp 2 thành phần đầy đủ 囗 + 儿.",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n5-batch3",
+          "locator": "data/characters.json#/68"
+        }
+      ],
+      "limitationsVi": "Liên tưởng hình dạng học tập; chưa được owner phê duyệt.",
+      "batchOrder": 2
+    },
+    {
+      "dependencyRank": 42,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-5916",
+      "character": "外",
+      "hanViet": "Ngoại",
+      "meaningVi": [
+        "Bên ngoài"
+      ],
+      "structureLabel": "夕 + 卜",
+      "auditCategory": "licensed-reuse",
+      "itemClassification": "component-association",
+      "imageBasis": "",
+      "reuseKind": "derive-from-licensed-kai",
+      "editorialStatus": "retained-v1",
+      "supersededCandidateId": null,
+      "mnemonicAssociationAnchors": [],
+      "variantFlagsInAnchors": [],
+      "legacyTextVi": "Buổi tối 夕 mà vẫn cầm que bói 卜 bước ra ngoài sân xem sao.",
+      "proposedCandidateId": "kanji-5916:mnemonic:10.5b:b24dacbc2afb5c34",
+      "proposedTextVi": "Đến buổi chiều tối (夕) vẫn cầm que bói (卜) bước ra phía bên ngoài (外).",
+      "anchorCount": 3,
+      "anchoredStrokesCount": 5,
+      "totalStrokesCount": 5,
+      "phoneticClaimsCount": 0,
+      "reasonVi": "Tái sử dụng mạch lạc từ Kai CC BY 4.0 phủ đủ 5/5 nét.",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n5-batch3",
+          "locator": "data/characters.json#/216"
+        }
+      ],
+      "limitationsVi": "Liên tưởng học tập giúp nhớ hai thành phần trái/phải, không phải giải thích từ nguyên học; chưa được owner phê duyệt.",
+      "batchOrder": 3
+    },
+    {
+      "dependencyRank": 44,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-6C17",
+      "character": "気",
+      "hanViet": "Khí",
+      "meaningVi": [
+        "Tinh thần",
+        "Tâm trạng",
+        "Không khí",
+        "Tâm trí",
+        "Bầu không khí"
+      ],
+      "structureLabel": "气 + 乂",
+      "auditCategory": "editorial-rework",
+      "itemClassification": "component-association",
+      "imageBasis": "",
+      "reuseKind": "derive-from-legacy",
+      "editorialStatus": "retained-v1",
+      "supersededCandidateId": null,
+      "mnemonicAssociationAnchors": [],
+      "variantFlagsInAnchors": [],
+      "legacyTextVi": "Trên là hơi nước bốc lên 气, bên dưới là dấu chéo 乂 giữ luồng năng lượng bên trong.",
+      "proposedCandidateId": "kanji-6C17:mnemonic:10.5b:0ca39ea028ce262f",
+      "proposedTextVi": "Luồng hơi (气) bao lấy dấu chéo (乂) bên trong giữ đầy tinh thần (気).",
+      "anchorCount": 3,
+      "anchoredStrokesCount": 6,
+      "totalStrokesCount": 6,
+      "phoneticClaimsCount": 0,
+      "reasonVi": "Kế thừa legacy phủ 100% nét và không suy diễn biểu âm.",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n5-batch3",
+          "locator": "records/kanji-6C17/variants/0"
+        }
+      ],
+      "limitationsVi": "Liên tưởng học tập; Kanjium có liệt kê 气 nhưng hai chữ không dùng chung âm On nên không tạo claim biểu âm; chưa được owner phê duyệt.",
+      "batchOrder": 4
+    },
+    {
+      "dependencyRank": 49,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-8AB0",
+      "character": "誰",
+      "hanViet": "Thùy",
+      "meaningVi": [
+        "Ai",
+        "người nào đó"
+      ],
+      "structureLabel": "言 + 隹",
+      "auditCategory": "editorial-rework",
+      "itemClassification": "component-association",
+      "imageBasis": "",
+      "reuseKind": "derive-from-legacy",
+      "editorialStatus": "retained-v1",
+      "supersededCandidateId": null,
+      "mnemonicAssociationAnchors": [],
+      "variantFlagsInAnchors": [],
+      "legacyTextVi": "Lời nói 言 hỏi con chim nhỏ 隹 đang hót ngoài cửa sổ: \"Ai đang kêu đấy?\"",
+      "proposedCandidateId": "kanji-8AB0:mnemonic:10.5b:2b54364f12d8a3c3",
+      "proposedTextVi": "Cất lời nói (言) hỏi chú chim nhỏ (隹) đang hót ngoài cửa sổ xem là ai (誰).",
+      "anchorCount": 3,
+      "anchoredStrokesCount": 15,
+      "totalStrokesCount": 15,
+      "phoneticClaimsCount": 0,
+      "reasonVi": "Biên tập rất nhẹ từ legacy, phủ đủ 15/15 nét.",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n5-batch3",
+          "locator": "records/kanji-8AB0/variants/0"
+        }
+      ],
+      "limitationsVi": "Liên tưởng học tập; chưa được owner phê duyệt.",
+      "batchOrder": 5
+    },
+    {
+      "dependencyRank": 50,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-767D",
+      "character": "白",
+      "hanViet": "Bạch",
+      "meaningVi": [
+        "Trắng"
+      ],
+      "structureLabel": "日",
+      "auditCategory": "licensed-reuse",
+      "itemClassification": "component-association",
+      "imageBasis": "",
+      "reuseKind": "derive-from-licensed-kai",
+      "editorialStatus": "retained-v1",
+      "supersededCandidateId": null,
+      "mnemonicAssociationAnchors": [],
+      "variantFlagsInAnchors": [],
+      "legacyTextVi": "Một tia sáng nhỏ phẩy trên đầu mặt trời 日: ánh nắng trắng tinh chói lòa.",
+      "proposedCandidateId": "kanji-767D:mnemonic:10.5b:7546adeb4f79192f",
+      "proposedTextVi": "Một tia phẩy nhỏ trên đầu mặt trời (日) rọi ánh sáng trắng (白).",
+      "anchorCount": 2,
+      "anchoredStrokesCount": 4,
+      "totalStrokesCount": 5,
+      "phoneticClaimsCount": 0,
+      "reasonVi": "Tái sử dụng chính xác hình ảnh từ Kai CC BY 4.0 theo đúng KanjiVG.",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n5-batch3",
+          "locator": "data/characters.json#/286"
+        }
+      ],
+      "limitationsVi": "Nét phẩy đầu o1 trong KanjiVG không có nodeId độc lập nên chỉ neo 日 và mô tả nét trên như dấu hiệu thị giác; chưa được owner phê duyệt.",
+      "batchOrder": 6
+    },
+    {
+      "dependencyRank": 51,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-5343",
+      "character": "千",
+      "hanViet": "Thiên",
+      "meaningVi": [
+        "Một nghìn"
+      ],
+      "structureLabel": "丿 + 十",
+      "auditCategory": "licensed-reuse",
+      "itemClassification": "component-association",
+      "imageBasis": "",
+      "reuseKind": "derive-from-licensed-kai",
+      "editorialStatus": "retained-v1",
+      "supersededCandidateId": null,
+      "mnemonicAssociationAnchors": [],
+      "variantFlagsInAnchors": [],
+      "legacyTextVi": "Chữ mười 十 có thêm nét phẩy 丿 trên đỉnh biến thành một nghìn.",
+      "proposedCandidateId": "kanji-5343:mnemonic:10.5b:d7d4bc87b6399764",
+      "proposedTextVi": "Thêm một nét phẩy (丿) trên đỉnh số mười (十) nhân bội thành một nghìn (千).",
+      "anchorCount": 3,
+      "anchoredStrokesCount": 3,
+      "totalStrokesCount": 3,
+      "phoneticClaimsCount": 0,
+      "reasonVi": "Ghép trực tiếp 2 thành phần đầy đủ 丿 + 十, phụ thuộc chữ 十 ở Batch 2.",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n5-batch3",
+          "locator": "data/characters.json#/203"
+        }
+      ],
+      "limitationsVi": "Liên tưởng học tập giữa mặt chữ 千 và 十; chưa được owner phê duyệt.",
+      "batchOrder": 7
+    },
+    {
+      "dependencyRank": 52,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-4E94",
+      "character": "五",
+      "hanViet": "Ngũ",
+      "meaningVi": [
+        "Năm (số 5)"
+      ],
+      "structureLabel": "二",
+      "auditCategory": "licensed-reuse",
+      "itemClassification": "component-association",
+      "imageBasis": "",
+      "reuseKind": "derive-from-licensed-kai",
+      "editorialStatus": "retained-v1",
+      "supersededCandidateId": null,
+      "mnemonicAssociationAnchors": [],
+      "variantFlagsInAnchors": [],
+      "legacyTextVi": "Giữa hai nét ngang 二 là nét sổ và nét gập như bàn tay khép mở đủ năm ngón.",
+      "proposedCandidateId": "kanji-4E94:mnemonic:10.5b:732a733ec21cf646",
+      "proposedTextVi": "Giữa hai vạch ngang (二) có nét sổ và nét gập nối liền tạo dáng số năm (五).",
+      "anchorCount": 2,
+      "anchoredStrokesCount": 2,
+      "totalStrokesCount": 4,
+      "phoneticClaimsCount": 0,
+      "reasonVi": "Tái sử dụng mạch lạc từ Kai CC BY 4.0 đúng cấu trúc KanjiVG.",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n5-batch3",
+          "locator": "data/characters.json#/17"
+        }
+      ],
+      "limitationsVi": "Liên tưởng hình dạng học tập; hai nét nối ở giữa trong KanjiVG không có nodeId độc lập nên chỉ mô tả làm dấu hiệu hình nét bên trong 二; chưa được owner phê duyệt.",
+      "batchOrder": 8
+    },
+    {
+      "dependencyRank": 53,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-4E09",
+      "character": "三",
+      "hanViet": "Tam",
+      "meaningVi": [
+        "Ba"
+      ],
+      "structureLabel": "一",
+      "auditCategory": "editorial-rework",
+      "itemClassification": "component-association",
+      "imageBasis": "",
+      "reuseKind": "derive-from-legacy",
+      "editorialStatus": "retained-v1",
+      "supersededCandidateId": null,
+      "mnemonicAssociationAnchors": [],
+      "variantFlagsInAnchors": [],
+      "legacyTextVi": "Ba nét ngang xếp chồng đều đặn từ trên xuống dưới.",
+      "proposedCandidateId": "kanji-4E09:mnemonic:10.5b:a9e9e3eb5a0dfd2d",
+      "proposedTextVi": "Xếp ba nét ngang (一) song song từ trên xuống dưới thành số ba (三).",
+      "anchorCount": 2,
+      "anchoredStrokesCount": 3,
+      "totalStrokesCount": 3,
+      "phoneticClaimsCount": 0,
+      "reasonVi": "Kế thừa legacy phủ trọn 3/3 nét qua 3 occurrence thực tế của 一.",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n5-batch3",
+          "locator": "records/kanji-4E09/variants/0"
+        }
+      ],
+      "limitationsVi": "Liên tưởng hình dạng học tập theo đúng 3 nét ngang xếp tầng; o3/o4 nằm trong nhóm o2 lồng nhau trong KanjiVG; chưa được owner phê duyệt.",
+      "batchOrder": 9
+    },
+    {
+      "dependencyRank": 56,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-4ECA",
+      "character": "今",
+      "hanViet": "Kim",
+      "meaningVi": [
+        "Bây giờ",
+        "hiện tại"
+      ],
+      "structureLabel": "人",
+      "auditCategory": "editorial-rework",
+      "itemClassification": "component-association",
+      "imageBasis": "",
+      "reuseKind": "derive-from-legacy",
+      "editorialStatus": "retained-v1",
+      "supersededCandidateId": null,
+      "mnemonicAssociationAnchors": [],
+      "variantFlagsInAnchors": [],
+      "legacyTextVi": "Mái nhọn 人 úp xuống che lấy nét chấm và nét móc bên dưới: gom khoảnh khắc ngay tại đây.",
+      "proposedCandidateId": "kanji-4ECA:mnemonic:10.5b:6f1afa72d7951b81",
+      "proposedTextVi": "Dưới mái người (人) có vạch một (一) và nét gập móc ghim trọn khoảnh khắc bây giờ (今).",
+      "anchorCount": 3,
+      "anchoredStrokesCount": 3,
+      "totalStrokesCount": 4,
+      "phoneticClaimsCount": 0,
+      "reasonVi": "Sửa nhẹ từ legacy đúng phạm vi KanjiVG.",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n5-batch3",
+          "locator": "records/kanji-4ECA/variants/0"
+        }
+      ],
+      "limitationsVi": "Nét cuối s4 dưới cùng không có nodeId riêng trong KanjiVG nên chỉ nêu mô tả dấu hiệu nét ngang gập; chưa được owner phê duyệt.",
+      "batchOrder": 10
+    },
+    {
+      "dependencyRank": 58,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-4E0A",
+      "character": "上",
+      "hanViet": "Thượng",
+      "meaningVi": [
+        "Phía trên",
+        "lên"
+      ],
+      "structureLabel": "卜 + 一",
+      "auditCategory": "licensed-reuse",
+      "itemClassification": "component-association",
+      "imageBasis": "",
+      "reuseKind": "derive-from-licensed-kai",
+      "editorialStatus": "retained-v1",
+      "supersededCandidateId": null,
+      "mnemonicAssociationAnchors": [],
+      "variantFlagsInAnchors": [],
+      "legacyTextVi": "Một nét ngang 一 làm mặt đất, bên trên có vạch chỉ 卜 hướng thẳng lên cao.",
+      "proposedCandidateId": "kanji-4E0A:mnemonic:10.5b:a8e870f5da54a9ab",
+      "proposedTextVi": "Trên vạch mặt đất (一) có cọc đứng (卜) vươn thẳng lên phía trên (上).",
+      "anchorCount": 3,
+      "anchoredStrokesCount": 3,
+      "totalStrokesCount": 3,
+      "phoneticClaimsCount": 0,
+      "reasonVi": "Tái sử dụng câu đơn giản từ Kai CC BY 4.0 có ghi rõ ranh giới nghĩa của 卜.",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n5-batch3",
+          "locator": "data/characters.json#/3"
+        }
+      ],
+      "limitationsVi": "Thành phần 卜 có nhãn từ điển là 'bói toán', ở đây chỉ liên hệ hình cọc đứng trên vạch ngang để tránh nhầm lẫn nghĩa; chưa được owner phê duyệt.",
+      "batchOrder": 11
+    },
+    {
+      "dependencyRank": 59,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-516D",
+      "character": "六",
+      "hanViet": "Lục",
+      "meaningVi": [
+        "Sáu"
+      ],
+      "structureLabel": "亠 + 八",
+      "auditCategory": "licensed-reuse",
+      "itemClassification": "component-association",
+      "imageBasis": "",
+      "reuseKind": "derive-from-licensed-kai",
+      "editorialStatus": "retained-v1",
+      "supersededCandidateId": null,
+      "mnemonicAssociationAnchors": [],
+      "variantFlagsInAnchors": [],
+      "legacyTextVi": "Đỉnh nhọn 亠 đứng trên hai chân xòe 八 như chiếc lều cắm trại vững vàng.",
+      "proposedCandidateId": "kanji-516D:mnemonic:10.5b:4e2782bfc27b33c4",
+      "proposedTextVi": "Chiếc nắp (亠) đậy trên hai chân tách đôi (八) gợi nhớ số sáu (六).",
+      "anchorCount": 3,
+      "anchoredStrokesCount": 4,
+      "totalStrokesCount": 4,
+      "phoneticClaimsCount": 0,
+      "reasonVi": "Tái sử dụng ngắn gọn từ Kai CC BY 4.0.",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n5-batch3",
+          "locator": "data/characters.json#/35"
+        }
+      ],
+      "limitationsVi": "Liên tưởng học tập; chưa được owner phê duyệt.",
+      "batchOrder": 12
+    },
+    {
+      "dependencyRank": 61,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-51FA",
+      "character": "出",
+      "hanViet": "Xuất",
+      "meaningVi": [
+        "Ra",
+        "Đi ra",
+        "Đưa ra",
+        "Rời đi",
+        "Xuất hiện",
+        "Nhô ra"
+      ],
+      "structureLabel": "山 + 凵",
+      "auditCategory": "licensed-reuse",
+      "itemClassification": "component-association",
+      "imageBasis": "",
+      "reuseKind": "derive-from-licensed-kai",
+      "editorialStatus": "retained-v1",
+      "supersededCandidateId": null,
+      "mnemonicAssociationAnchors": [],
+      "variantFlagsInAnchors": [],
+      "legacyTextVi": "Hình chữ có hai tầng nét vươn lên: tưởng tượng mầm cây nhô khỏi lớp đất để đi ra ngoài.",
+      "proposedCandidateId": "kanji-51FA:mnemonic:10.5b:9bad3938e20bfa1e",
+      "proposedTextVi": "Ngọn núi (山) nhô lên khỏi khung mở (凵) như mầm non vươn đi ra (出).",
+      "anchorCount": 3,
+      "anchoredStrokesCount": 5,
+      "totalStrokesCount": 5,
+      "phoneticClaimsCount": 0,
+      "reasonVi": "Tái sử dụng chuẩn xác từ Kai CC BY 4.0 với 100% nét được neo.",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n5-batch3",
+          "locator": "data/characters.json#/42"
+        }
+      ],
+      "limitationsVi": "Liên tưởng hình ảnh học tập (khác với cách nhìn 'hai núi chồng'); chưa được owner phê duyệt.",
+      "batchOrder": 13
+    },
+    {
+      "dependencyRank": 62,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-5348",
+      "character": "午",
+      "hanViet": "Ngọ",
+      "meaningVi": [
+        "Buổi trưa",
+        "Chi Ngọ",
+        "Giờ Ngọ (11 giờ–13 giờ)"
+      ],
+      "structureLabel": "干",
+      "auditCategory": "editorial-rework",
+      "itemClassification": "component-association",
+      "imageBasis": "",
+      "reuseKind": "derive-from-legacy",
+      "editorialStatus": "retained-v1",
+      "supersededCandidateId": null,
+      "mnemonicAssociationAnchors": [],
+      "variantFlagsInAnchors": [],
+      "legacyTextVi": "Nét phẩy trên đầu chạm vào khung 干 ở dưới như kim đồng hồ đứng thẳng lúc chính ngọ.",
+      "proposedCandidateId": "kanji-5348:mnemonic:10.5b:462bd39a93f9ab01",
+      "proposedTextVi": "Nét phẩy nghiêng (丿) phía trên khung thẳng (干) như bóng nắng thu gọn vào buổi trưa (午).",
+      "anchorCount": 3,
+      "anchoredStrokesCount": 4,
+      "totalStrokesCount": 4,
+      "phoneticClaimsCount": 0,
+      "reasonVi": "Kế thừa legacy phủ 100% nét qua 丿 + 干.",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n5-batch3",
+          "locator": "records/kanji-5348/variants/0"
+        }
+      ],
+      "limitationsVi": "Liên tưởng hình dạng học tập (không gán nhãn riêng cho nhóm 2 nét trên khi chưa có nodeId); chưa được owner phê duyệt.",
+      "batchOrder": 14
+    },
+    {
+      "dependencyRank": 63,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-534A",
+      "character": "半",
+      "hanViet": "Bán",
+      "meaningVi": [
+        "Một nửa",
+        "Nửa",
+        "Giữa",
+        "Một phần",
+        "Số lẻ (trong ngữ cảnh đối với số chẵn)"
+      ],
+      "structureLabel": "丶 + 二 + 十",
+      "auditCategory": "shape-image",
+      "itemClassification": "shape-image",
+      "imageBasis": "simple-glyph",
+      "reuseKind": "derive-from-legacy",
+      "editorialStatus": "edited-review",
+      "supersededCandidateId": "kanji-534A:mnemonic:10.5b:c1b932b62d3609de",
+      "mnemonicAssociationAnchors": [],
+      "variantFlagsInAnchors": [],
+      "legacyTextVi": "Một trục dọc 十 cắt đôi hai nét ngang 二 và hai chấm trên cùng thành hai nửa cân xứng.",
+      "proposedCandidateId": "kanji-534A:mnemonic:10.5b:8af10289d22de6e1",
+      "proposedTextVi": "Hai nét chấm phẩy trên đầu, hai vạch ngang ở giữa bị một trục đứng chẻ đôi thành một nửa (半).",
+      "anchorCount": 1,
+      "anchoredStrokesCount": 0,
+      "totalStrokesCount": 5,
+      "phoneticClaimsCount": 0,
+      "reasonVi": "Tái tạo trọn vẹn 5 nét ở cấp simple-glyph thay vì ép vai trò component.",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n5-batch3",
+          "locator": "records/kanji-534A/variants/0"
+        }
+      ],
+      "limitationsVi": "Không buộc gán vai trò ngữ nghĩa cho 丶/二/十 vì KanjiVG bỏ sót s2 khỏi 丶 và lồng s4 vào cả 二 lẫn 十; đánh giá trực tiếp toàn hình 5 nét; chưa được owner phê duyệt.",
+      "batchOrder": 15
+    },
+    {
+      "dependencyRank": 64,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-4E07",
+      "character": "万",
+      "hanViet": "Vạn",
+      "meaningVi": [
+        "Mười nghìn (10.000)"
+      ],
+      "structureLabel": "一",
+      "auditCategory": "editorial-rework",
+      "itemClassification": "component-association",
+      "imageBasis": "",
+      "reuseKind": "derive-from-licensed-kai",
+      "editorialStatus": "retained-v1",
+      "supersededCandidateId": null,
+      "mnemonicAssociationAnchors": [],
+      "variantFlagsInAnchors": [],
+      "legacyTextVi": "Nét ngang 一 phủ rộng trên khung móc gọn gàng, đại diện cho con số rất lớn mười nghìn.",
+      "proposedCandidateId": "kanji-4E07:mnemonic:10.5b:64176063e7153958",
+      "proposedTextVi": "Một nét ngang rộng (一) phủ trên nét gập móc và nét phẩy gọn trong ba nét thành mười nghìn (万).",
+      "anchorCount": 2,
+      "anchoredStrokesCount": 1,
+      "totalStrokesCount": 3,
+      "phoneticClaimsCount": 0,
+      "reasonVi": "Tái sử dụng câu rõ nét từ Kai CC BY 4.0.",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n5-batch3",
+          "locator": "data/characters.json#/356"
+        }
+      ],
+      "limitationsVi": "Hai nét dưới không có node thành phần trong KanjiVG nên chỉ mô tả trực quan mà không tạo anchor giả; chưa được owner phê duyệt.",
+      "batchOrder": 16
+    },
+    {
+      "dependencyRank": 65,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-4E08",
+      "character": "丈",
+      "hanViet": "Trượng",
+      "meaningVi": [
+        "Chiều cao",
+        "Độ dài",
+        "Vóc dáng",
+        "Tất cả",
+        "Chỉ",
+        "Mười thước shaku",
+        "Lối xưng gọi ông, bà trong từ cổ"
+      ],
+      "structureLabel": "一 + 乂",
+      "auditCategory": "licensed-reuse",
+      "itemClassification": "component-association",
+      "imageBasis": "",
+      "reuseKind": "derive-from-legacy",
+      "editorialStatus": "retained-v1",
+      "supersededCandidateId": null,
+      "mnemonicAssociationAnchors": [],
+      "variantFlagsInAnchors": [],
+      "legacyTextVi": "Nét ngang 一 kết hợp nét chéo 乂 như dáng người trưởng thành đo đạc chiều cao vững chãi.",
+      "proposedCandidateId": "kanji-4E08:mnemonic:10.5b:8156da20444d4fa1",
+      "proposedTextVi": "Một vạch ngang (一) bắt ngang nét chéo vững chãi (乂) gợi thước đo chiều cao (丈).",
+      "anchorCount": 3,
+      "anchoredStrokesCount": 3,
+      "totalStrokesCount": 3,
+      "phoneticClaimsCount": 0,
+      "reasonVi": "Kế thừa legacy sửa gọn, giải quyết rõ gap khác biệt HSK vs tiếng Nhật.",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n5-batch3",
+          "locator": "records/kanji-4E08/variants/0"
+        }
+      ],
+      "limitationsVi": "Chặn chuyển nghĩa tiếng Trung của Kai; sử dụng hoàn toàn theo nghĩa N5 trong KANJIDIC2; chưa được owner phê duyệt.",
+      "batchOrder": 17
+    },
+    {
+      "dependencyRank": 67,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-5357",
+      "character": "南",
+      "hanViet": "Nam",
+      "meaningVi": [
+        "Phía nam"
+      ],
+      "structureLabel": "十",
+      "auditCategory": "editorial-rework",
+      "itemClassification": "component-association",
+      "imageBasis": "",
+      "reuseKind": "derive-from-licensed-kai",
+      "editorialStatus": "edited-review",
+      "supersededCandidateId": "kanji-5357:mnemonic:10.5b:148621b6f889eccd",
+      "mnemonicAssociationAnchors": [
+        "chữ thập (十)"
+      ],
+      "variantFlagsInAnchors": [],
+      "legacyTextVi": "Chữ thập 十 trên mái vòm ấm áp, bên trong có khung che nắng gió phương nam.",
+      "proposedCandidateId": "kanji-5357:mnemonic:10.5b:c4fa42aa190e79c5",
+      "proposedTextVi": "Trên đỉnh là chữ thập (十), dưới có khung vòm (冂) che hai chấm phẩy cùng giàn phơi (干) đón nắng ấm phía nam (南).",
+      "anchorCount": 4,
+      "anchoredStrokesCount": 7,
+      "totalStrokesCount": 9,
+      "phoneticClaimsCount": 0,
+      "reasonVi": "Bổ sung hình nét giữa cho đủ 9 nét dễ nhớ và bảo toàn bản v1.",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n5-batch3",
+          "locator": "data/characters.json#/394"
+        }
+      ],
+      "limitationsVi": "Chú rõ 'chữ thập (十)' mang referenceKind=mnemonic-association vì vai trò định hình khác nghĩa số 10; hai nét chấm–phẩy s5–s6 được mô tả làm dấu hiệu hình nét bên trong o2; chưa được owner phê duyệt.",
+      "batchOrder": 18
+    },
+    {
+      "dependencyRank": 69,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-4F55",
+      "character": "何",
+      "hanViet": "Hà",
+      "meaningVi": [
+        "Cái gì",
+        "gì"
+      ],
+      "structureLabel": "亻 + 可",
+      "auditCategory": "licensed-reuse",
+      "itemClassification": "component-association",
+      "imageBasis": "",
+      "reuseKind": "derive-from-licensed-kai",
+      "editorialStatus": "retained-v1",
+      "supersededCandidateId": null,
+      "mnemonicAssociationAnchors": [],
+      "variantFlagsInAnchors": [],
+      "legacyTextVi": "Người 亻 bên trái đang gánh trên vai một vật nặng 可 và hỏi: \"Cái gì thế này?\"",
+      "proposedCandidateId": "kanji-4F55:mnemonic:10.5b:c506abd06cbc0ad7",
+      "proposedTextVi": "Một người (亻) đứng hỏi liệu có thể (可) làm vậy không, rốt cuộc là cái gì (何).",
+      "anchorCount": 3,
+      "anchoredStrokesCount": 7,
+      "totalStrokesCount": 7,
+      "phoneticClaimsCount": 2,
+      "reasonVi": "Tái sử dụng câu hỏi ngắn rất tự nhiên từ Kai CC BY 4.0 cùng claim biểu âm đã xác nhận.",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n5-batch3",
+          "locator": "data/characters.json#/629"
+        }
+      ],
+      "limitationsVi": "Liên tưởng học tập + claim biểu âm có nguồn trên 可 (âm On カ trùng trong kanji-db-data và kanjium); chưa được owner phê duyệt.",
+      "batchOrder": 19
+    },
+    {
+      "dependencyRank": 73,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-5E74",
+      "character": "年",
+      "hanViet": "Niên",
+      "meaningVi": [
+        "Năm",
+        "Đơn vị đếm năm"
+      ],
+      "structureLabel": "丿 + 干",
+      "auditCategory": "editorial-rework",
+      "itemClassification": "component-association",
+      "imageBasis": "",
+      "reuseKind": "derive-from-legacy",
+      "editorialStatus": "retained-v1",
+      "supersededCandidateId": null,
+      "mnemonicAssociationAnchors": [],
+      "variantFlagsInAnchors": [],
+      "legacyTextVi": "Nét phẩy trên đầu che xuống phần 干 bên dưới như mùa màng gặt hái trọn một vòng năm.",
+      "proposedCandidateId": "kanji-5E74:mnemonic:10.5b:b40095e5eb735ce6",
+      "proposedTextVi": "Nét phẩy (丿) cùng nét gập phía trên che khung cột (干) như mùa gặt khép trọn một năm (年).",
+      "anchorCount": 3,
+      "anchoredStrokesCount": 4,
+      "totalStrokesCount": 6,
+      "phoneticClaimsCount": 0,
+      "reasonVi": "Kế thừa từ legacy và giải quyết triệt để gap phân rã giữa Kai và KanjiVG.",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n5-batch3",
+          "locator": "records/kanji-5E74/variants/0"
+        }
+      ],
+      "limitationsVi": "Khác với Kai giả định có 𠂉, KanjiVG tách trực tiếp 丿 và 干 (sổ dọc ngắn bên trái tạo bước tầng chữ 年); chưa được owner phê duyệt.",
+      "batchOrder": 20
+    }
+  ],
+  "batch4Rows": [
+    {
+      "dependencyRank": 31,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-884C",
+      "character": "行",
+      "hanViet": "Hành",
+      "meaningVi": [
+        "Đi",
+        "Thực hiện",
+        "Hành trình",
+        "Hành động",
+        "Hàng, dãy",
+        "Ngân hàng (trong từ ghép)"
+      ],
+      "structureLabel": "彳",
+      "auditCategory": "editorial-rework",
+      "itemClassification": "component-association",
+      "imageBasis": "",
+      "reuseKind": "derive-from-legacy",
+      "editorialStatus": "retained-v1",
+      "supersededCandidateId": null,
+      "mnemonicAssociationAnchors": [],
+      "variantFlagsInAnchors": [],
+      "legacyTextVi": "Nhìn 彳 bên trái như bước chân, phần bên phải như mép đường: tưởng tượng đang bước đi.",
+      "proposedCandidateId": "kanji-884C:mnemonic:10.5b:2509ef7be76131c0",
+      "proposedTextVi": "Bước chân (彳) tiến dọc hai nét ngang cùng nét móc bên phải để bước đi (行).",
+      "anchorCount": 2,
+      "anchoredStrokesCount": 3,
+      "totalStrokesCount": 6,
+      "phoneticClaimsCount": 0,
+      "reasonVi": "Phục hồi từ needs-evidence bằng cách tách rõ full component 彳 và stroke cue bên phải.",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n5-batch4",
+          "locator": "records/kanji-884C/variants/0"
+        }
+      ],
+      "limitationsVi": "Nhóm bên phải o3 (3 nét) trong KanjiVG là fragment chưa gán nodeId (không sử dụng 亍 như Kai); chưa được owner phê duyệt.",
+      "batchOrder": 1
+    },
+    {
+      "dependencyRank": 32,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-6BCE",
+      "character": "毎",
+      "hanViet": "Mỗi",
+      "meaningVi": [
+        "Mỗi",
+        "mọi"
+      ],
+      "structureLabel": "𠂉 + 毋(P)",
+      "auditCategory": "shape-image",
+      "itemClassification": "shape-image",
+      "imageBasis": "simple-glyph",
+      "reuseKind": "derive-from-legacy",
+      "editorialStatus": "resolved-needs-evidence",
+      "supersededCandidateId": null,
+      "mnemonicAssociationAnchors": [],
+      "variantFlagsInAnchors": [],
+      "legacyTextVi": "Nhóm 𠂉 đặt trên nhóm 毋 trong nét nguồn: tưởng tượng một chiếc mũ được đội đều đặn mỗi ngày; 毋 không phải chữ mẹ 母.",
+      "proposedCandidateId": "kanji-6BCE:mnemonic:10.5b:0b2a02eb3b6d7a77",
+      "proposedTextVi": "Mái phẩy ngang đội trên khung chữ nhật có vạch dọc và nét ngang xuyên qua như tờ lịch lật đều mỗi (毎) ngày.",
+      "anchorCount": 1,
+      "anchoredStrokesCount": 0,
+      "totalStrokesCount": 6,
+      "phoneticClaimsCount": 0,
+      "reasonVi": "Nghiên cứu bổ sung giải quyết được bằng simple-glyph 6 nét khớp trọn s1–s6.",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n5-batch4",
+          "locator": "records/kanji-6BCE/variants/0"
+        }
+      ],
+      "limitationsVi": "Giải trình needs-evidence: 𠂉 thiếu nghĩa Việt trong kanji.json và 毋 bị đánh dấu partial=true nên dùng ngoại lệ simple-glyph 6 nét, không tạo anchor giả hay liên hệ nghĩa từ nguyên với 'mẹ'; chưa được owner phê duyệt.",
+      "batchOrder": 2
+    },
+    {
+      "dependencyRank": 33,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-53F3",
+      "character": "右",
+      "hanViet": "Hữu",
+      "meaningVi": [
+        "Bên phải"
+      ],
+      "structureLabel": "丆 + 口",
+      "auditCategory": "editorial-rework",
+      "itemClassification": "component-association",
+      "imageBasis": "",
+      "reuseKind": "derive-from-legacy",
+      "editorialStatus": "edited-review",
+      "supersededCandidateId": "kanji-53F3:mnemonic:10.5b:965caf53e4bace2a",
+      "mnemonicAssociationAnchors": [],
+      "variantFlagsInAnchors": [],
+      "legacyTextVi": "Phần nét phía trên đặt gần 口: tưởng tượng tay phải đưa thìa lên miệng; đây là liên tưởng hình ảnh.",
+      "proposedCandidateId": "kanji-53F3:mnemonic:10.5b:e9598d82e0e675d5",
+      "proposedTextVi": "Dưới hai nét chéo là miệng (口): tay đưa thức ăn lên miệng là bên phải (右), khác với bên trái cầm thước thợ.",
+      "anchorCount": 2,
+      "anchoredStrokesCount": 3,
+      "totalStrokesCount": 5,
+      "phoneticClaimsCount": 0,
+      "reasonVi": "Tạo cặp mẹo đối chiếu giữa 右 (miệng) và 左 (thước thợ), bảo toàn bản v1.",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n5-batch4",
+          "locator": "records/kanji-53F3/variants/0"
+        }
+      ],
+      "limitationsVi": "Chỉ neo thành phần 口 và target 右; giữ phần đối chiếu 左 bằng văn bản để không nhồi anchor phụ; lưu ý thứ tự nét s1–s2 (phẩy rồi ngang) khác với 左; chưa được owner phê duyệt.",
+      "batchOrder": 3
+    },
+    {
+      "dependencyRank": 35,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-5DE6",
+      "character": "左",
+      "hanViet": "Tả",
+      "meaningVi": [
+        "Bên trái"
+      ],
+      "structureLabel": "工",
+      "auditCategory": "editorial-rework",
+      "itemClassification": "component-association",
+      "imageBasis": "",
+      "reuseKind": "derive-from-legacy",
+      "editorialStatus": "edited-review",
+      "supersededCandidateId": "kanji-5DE6:mnemonic:10.5b:e3454dd8582b9429",
+      "mnemonicAssociationAnchors": [
+        "thước thợ (工)"
+      ],
+      "variantFlagsInAnchors": [],
+      "legacyTextVi": "Bàn tay kết hợp với thước thợ 工: tay trái giữ thước/vật liệu khi làm việc thủ công.",
+      "proposedCandidateId": "kanji-5DE6:mnemonic:10.5b:699d0d3e3d234e28",
+      "proposedTextVi": "Dưới hai nét chéo là thước thợ (工): tay giữ thước làm việc là bên trái (左), khác với bên phải đưa lên miệng.",
+      "anchorCount": 2,
+      "anchoredStrokesCount": 3,
+      "totalStrokesCount": 5,
+      "phoneticClaimsCount": 0,
+      "reasonVi": "Cặp đối chiếu rõ với 右 và minh bạch mnemonic-association cho 工, bảo toàn bản v1.",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n5-batch4",
+          "locator": "records/kanji-5DE6/variants/0"
+        }
+      ],
+      "limitationsVi": "Không neo fragment o1 như 𠂇; neo 'thước thợ (工)' thuộc mnemonic-association liên hệ từ nghĩa 'Chế tác, Xây dựng'; lưu ý thứ tự nét s1–s2 (ngang rồi phẩy) khác với 右; chưa được owner phê duyệt.",
+      "batchOrder": 4
+    },
+    {
+      "dependencyRank": 36,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-5148",
+      "character": "先",
+      "hanViet": "Tiên",
+      "meaningVi": [
+        "Trước",
+        "Đi trước",
+        "Phía trước",
+        "Trước đó",
+        "Sự ưu tiên",
+        "Tương lai (tùy ngữ cảnh)"
+      ],
+      "structureLabel": "儿",
+      "auditCategory": "editorial-rework",
+      "itemClassification": "component-association",
+      "imageBasis": "",
+      "reuseKind": "derive-from-legacy",
+      "editorialStatus": "resolved-needs-evidence",
+      "supersededCandidateId": null,
+      "mnemonicAssociationAnchors": [],
+      "variantFlagsInAnchors": [],
+      "legacyTextVi": "Phần trên vươn lên trước trên đôi chân 儿 bước nhanh: người luôn đi trước dẫn đường.",
+      "proposedCandidateId": "kanji-5148:mnemonic:10.5b:b3fd50a6dfc288de",
+      "proposedTextVi": "Phía trên là nét phẩy tựa cạnh trục chữ thập có nét đáy ngang, bên dưới đôi chân (儿) sải bước đi trước (先).",
+      "anchorCount": 2,
+      "anchoredStrokesCount": 2,
+      "totalStrokesCount": 6,
+      "phoneticClaimsCount": 0,
+      "reasonVi": "Giải quyết được bằng component 儿 + stroke cue 4 nét đầu chính xác.",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n5-batch4",
+          "locator": "records/kanji-5148/variants/0"
+        }
+      ],
+      "limitationsVi": "Giải trình needs-evidence: nhóm 4 nét trên o1 là fragment trong KanjiVG (không chứa 土 như Kai) nên giữ nguyên dạng stroke cue mô tả hình nét mà không gán nodeId giả; chưa được owner phê duyệt.",
+      "batchOrder": 5
+    },
+    {
+      "dependencyRank": 38,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-5317",
+      "character": "北",
+      "hanViet": "Bắc",
+      "meaningVi": [
+        "Phía bắc"
+      ],
+      "structureLabel": "匕",
+      "auditCategory": "shape-image",
+      "itemClassification": "shape-image",
+      "imageBasis": "simple-glyph",
+      "reuseKind": "derive-from-legacy",
+      "editorialStatus": "resolved-needs-evidence",
+      "supersededCandidateId": null,
+      "mnemonicAssociationAnchors": [],
+      "variantFlagsInAnchors": [],
+      "legacyTextVi": "Phần bên phải có 匕; hãy nhìn hai phía như hai người quay lưng tựa nhau tránh gió bắc.",
+      "proposedCandidateId": "kanji-5317:mnemonic:10.5b:c4d9ce2ef9e67512",
+      "proposedTextVi": "Bên trái là nét ngang, sổ đứng và nét hất; bên phải là nét phẩy và móc cong quay lưng vào nhau chắn gió phía bắc (北).",
+      "anchorCount": 1,
+      "anchoredStrokesCount": 0,
+      "totalStrokesCount": 5,
+      "phoneticClaimsCount": 0,
+      "reasonVi": "Giải quyết hợp lệ bằng simple-glyph 5 nét không gán sai nghĩa 'thìa' cho 匕.",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n5-batch4",
+          "locator": "records/kanji-5317/variants/0"
+        }
+      ],
+      "limitationsVi": "Giải trình needs-evidence: nhóm trái o1 chưa gán nodeId trong KanjiVG còn o2 (匕) có nghĩa từ điển là 'thìa, muỗng' không khớp nghĩa hướng Bắc; chuyển sang simple-glyph 5 nét giúp nhớ đủ 5 nét mà không bịa component; chưa được owner phê duyệt.",
+      "batchOrder": 6
+    },
+    {
+      "dependencyRank": 40,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-5186",
+      "character": "円",
+      "hanViet": "Viên",
+      "meaningVi": [
+        "Hình tròn",
+        "đồng yên",
+        "tròn"
+      ],
+      "structureLabel": "冂",
+      "auditCategory": "editorial-rework",
+      "itemClassification": "component-association",
+      "imageBasis": "",
+      "reuseKind": "derive-from-legacy",
+      "editorialStatus": "retained-v1",
+      "supersededCandidateId": null,
+      "mnemonicAssociationAnchors": [],
+      "variantFlagsInAnchors": [],
+      "legacyTextVi": "Khung vòm 冂 ôm gọn khoang chia đều bên trong như đồng xu đúc chuẩn.",
+      "proposedCandidateId": "kanji-5186:mnemonic:10.5b:47cf022427b87e86",
+      "proposedTextVi": "Khung hộp úp (冂) ôm hai nét chia khoang gọn gàng như quầy đổi đồng yên (円).",
+      "anchorCount": 2,
+      "anchoredStrokesCount": 2,
+      "totalStrokesCount": 4,
+      "phoneticClaimsCount": 0,
+      "reasonVi": "Phục hồi hợp lệ từ needs-evidence bằng thành phần 冂 + mô tả 2 nét trong.",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n5-batch4",
+          "locator": "records/kanji-5186/variants/0"
+        }
+      ],
+      "limitationsVi": "Hai nét chia khoang bên trong o2 là fragment không mang nodeId trong KanjiVG; chưa được owner phê duyệt.",
+      "batchOrder": 7
+    },
+    {
+      "dependencyRank": 43,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-6BCD",
+      "character": "母",
+      "hanViet": "Mẫu",
+      "meaningVi": [
+        "Mẹ"
+      ],
+      "structureLabel": "毋(V)",
+      "auditCategory": "shape-image",
+      "itemClassification": "shape-image",
+      "imageBasis": "simple-glyph",
+      "reuseKind": "derive-from-legacy",
+      "editorialStatus": "retained-v1",
+      "supersededCandidateId": null,
+      "mnemonicAssociationAnchors": [],
+      "variantFlagsInAnchors": [],
+      "legacyTextVi": "Khung chữ ôm hai chấm ở trong: hãy tưởng tượng vòng tay người mẹ che chở đứa con.",
+      "proposedCandidateId": "kanji-6BCD:mnemonic:10.5b:44f739ce4c8730bb",
+      "proposedTextVi": "Khung tròn ôm hai chấm và vạch ngang ở giữa như vòng tay dịu dàng của người mẹ (母).",
+      "anchorCount": 1,
+      "anchoredStrokesCount": 0,
+      "totalStrokesCount": 5,
+      "phoneticClaimsCount": 0,
+      "reasonVi": "Phục hồi an toàn sang shape-image simple-glyph 5 nét.",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n5-batch4",
+          "locator": "records/kanji-6BCD/variants/0"
+        }
+      ],
+      "limitationsVi": "Không neo 毋 (mang cờ variant và có nghĩa 'đừng, không được' ngược với 'Mẹ'); chọn đường shape-image 5 nét khớp nguyên bản legacy; chưa được owner phê duyệt.",
+      "batchOrder": 8
+    },
+    {
+      "dependencyRank": 46,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-5F8C",
+      "character": "後",
+      "hanViet": "Hậu",
+      "meaningVi": [
+        "Phía sau",
+        "sau",
+        "về sau"
+      ],
+      "structureLabel": "彳",
+      "auditCategory": "editorial-rework",
+      "itemClassification": "component-association",
+      "imageBasis": "",
+      "reuseKind": "derive-from-legacy",
+      "editorialStatus": "retained-v1",
+      "supersededCandidateId": null,
+      "mnemonicAssociationAnchors": [],
+      "variantFlagsInAnchors": [],
+      "legacyTextVi": "Bước chân 彳 ở bên trái, bên phải là sợi dây kéo dài và bước đi chậm lại ở phía sau.",
+      "proposedCandidateId": "kanji-5F8C:mnemonic:10.5b:0c3d1864c31e3480",
+      "proposedTextVi": "Đang bước đi (彳) mà vướng sợi chỉ (幺) khiến chân chậm lại (夂) tụt về phía sau (後).",
+      "anchorCount": 4,
+      "anchoredStrokesCount": 9,
+      "totalStrokesCount": 9,
+      "phoneticClaimsCount": 0,
+      "reasonVi": "Phục hồi xuất sắc từ needs-evidence khi phủ đủ 9/9 nét.",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n5-batch4",
+          "locator": "records/kanji-5F8C/variants/0"
+        }
+      ],
+      "limitationsVi": "Tuy 幺 và 夂 nằm ở mức lồng trong bọc o3 nhưng đều có nghĩa Việt chuẩn xác trong kanji.json; câu chuyện gắn 3 thành phần có nguồn; chưa được owner phê duyệt.",
+      "batchOrder": 9
+    },
+    {
+      "dependencyRank": 55,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-4E03",
+      "character": "七",
+      "hanViet": "Thất",
+      "meaningVi": [
+        "Bảy"
+      ],
+      "structureLabel": "一 + 乙(V)",
+      "auditCategory": "shape-image",
+      "itemClassification": "shape-image",
+      "imageBasis": "simple-glyph",
+      "reuseKind": "derive-from-legacy",
+      "editorialStatus": "retained-v1",
+      "supersededCandidateId": null,
+      "mnemonicAssociationAnchors": [],
+      "variantFlagsInAnchors": [],
+      "legacyTextVi": "Một nét ngang hơi xiên cắt qua nét móc 乙 như số 7 lật ngược.",
+      "proposedCandidateId": "kanji-4E03:mnemonic:10.5b:3c3922860f23eb4a",
+      "proposedTextVi": "Một nét ngang hơi xiên cắt qua nét móc gập như số 7 lật ngược gợi nhớ số bảy (七).",
+      "anchorCount": 1,
+      "anchoredStrokesCount": 0,
+      "totalStrokesCount": 2,
+      "phoneticClaimsCount": 0,
+      "reasonVi": "Phục hồi từ needs-evidence sang simple-glyph 2 nét hợp lý.",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n5-batch4",
+          "locator": "records/kanji-4E03/variants/0"
+        }
+      ],
+      "limitationsVi": "Không neo component 乙 (mang cờ variant và có nghĩa 'thứ hai' dễ gây nhầm số); xử lý theo shape-image 2 nét; chưa được owner phê duyệt.",
+      "batchOrder": 10
+    },
+    {
+      "dependencyRank": 68,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-4E0B",
+      "character": "下",
+      "hanViet": "Hạ",
+      "meaningVi": [
+        "Dưới",
+        "Xuống",
+        "Hạ xuống",
+        "Thấp",
+        "Kém hơn",
+        "Cho (trong cách dùng như 下さる)"
+      ],
+      "structureLabel": "一 + 卜(V)",
+      "auditCategory": "shape-image",
+      "itemClassification": "shape-image",
+      "imageBasis": "simple-glyph",
+      "reuseKind": "derive-from-legacy",
+      "editorialStatus": "retained-v1",
+      "supersededCandidateId": null,
+      "mnemonicAssociationAnchors": [],
+      "variantFlagsInAnchors": [],
+      "legacyTextVi": "Nét ngang 一 ở trên cùng làm trần nhà, nét 卜 bên dưới chỉ thẳng xuống đất.",
+      "proposedCandidateId": "kanji-4E0B:mnemonic:10.5b:9dcfdcfaa8db2669",
+      "proposedTextVi": "Dưới vạch ngang trên cùng có nét sổ cùng nét chấm chĩa xuống gợi nhớ phía dưới (下).",
+      "anchorCount": 1,
+      "anchoredStrokesCount": 0,
+      "totalStrokesCount": 3,
+      "phoneticClaimsCount": 0,
+      "reasonVi": "Phục hồi triệt để trường hợp pilot needs-evidence sang shape-image 3 nét.",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n5-batch4",
+          "locator": "records/kanji-4E0B/variants/0"
+        }
+      ],
+      "limitationsVi": "Nét dưới có thẻ variant 卜 mang nghĩa từ điển 'bói, xem vận' nên không neo component; đánh giá theo simple-glyph 3 nét; chưa được owner phê duyệt.",
+      "batchOrder": 11
+    },
+    {
+      "dependencyRank": 70,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-524D",
+      "character": "前",
+      "hanViet": "Tiền",
+      "meaningVi": [
+        "Phía trước",
+        "trước"
+      ],
+      "structureLabel": "Chữ đơn 9 nét",
+      "auditCategory": "editorial-rework",
+      "itemClassification": "component-association",
+      "imageBasis": "",
+      "reuseKind": "derive-from-legacy",
+      "editorialStatus": "edited-review",
+      "supersededCandidateId": "kanji-524D:mnemonic:10.5b:0225fea0ac9b9d33",
+      "mnemonicAssociationAnchors": [
+        "khung dọc (月)"
+      ],
+      "variantFlagsInAnchors": [
+        "刂",
+        "月"
+      ],
+      "legacyTextVi": "Hai nét trên như đôi sừng hướng thẳng về phía trước, bên dưới có 月 và dao 刂 cắt mở lối.",
+      "proposedCandidateId": "kanji-524D:mnemonic:10.5b:ea4beecef87ed74c",
+      "proposedTextVi": "Dưới hai nét chấm trên vạch ngang, khung dọc (月) cùng lưỡi dao (刂) cắt mở lối tiến về phía trước (前).",
+      "anchorCount": 3,
+      "anchoredStrokesCount": 6,
+      "totalStrokesCount": 9,
+      "phoneticClaimsCount": 0,
+      "reasonVi": "Sửa trực tiếp anchor variant 月 theo phản hồi review và bảo toàn bản v1.",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n5-batch4",
+          "locator": "records/kanji-524D/variants/0"
+        }
+      ],
+      "limitationsVi": "Lưu ý review: 月 (o4) và 刂 (o5) đều mang cờ variant=True ở mức lồng trong KanjiVG; 月 được gắn nhãn hình dạng 'khung dọc' với referenceKind=mnemonic-association để tuyệt đối không đồng nhất thành 'mặt trăng'; chưa được owner phê duyệt.",
+      "batchOrder": 12
+    },
+    {
+      "dependencyRank": 75,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-6765",
+      "character": "来",
+      "hanViet": "Lai",
+      "meaningVi": [
+        "Đến",
+        "Sắp tới",
+        "Đến hạn",
+        "Tiếp theo",
+        "Gây ra, trở thành (tùy từ ghép)"
+      ],
+      "structureLabel": "米",
+      "auditCategory": "editorial-rework",
+      "itemClassification": "component-association",
+      "imageBasis": "",
+      "reuseKind": "derive-from-legacy",
+      "editorialStatus": "edited-review",
+      "supersededCandidateId": "kanji-6765:mnemonic:10.5b:c7e3ffcb0be08c4d",
+      "mnemonicAssociationAnchors": [],
+      "variantFlagsInAnchors": [],
+      "legacyTextVi": "Dựa trên dáng cây lúa 米 có thêm nét ngang trên cùng: mùa gặt đến rồi.",
+      "proposedCandidateId": "kanji-6765:mnemonic:10.5b:73afb7fd8ce1f642",
+      "proposedTextVi": "Một nét ngang phủ trên chữ gạo (米) như cánh đồng lúa chín báo mùa thu hoạch sắp đến (来).",
+      "anchorCount": 2,
+      "anchoredStrokesCount": 6,
+      "totalStrokesCount": 7,
+      "phoneticClaimsCount": 0,
+      "reasonVi": "Làm mượt câu tiếng Việt từ bản v1 và bảo toàn bản v1.",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n5-batch4",
+          "locator": "records/kanji-6765/variants/0"
+        }
+      ],
+      "limitationsVi": "Dựa theo cây cấu tạo KanjiVG (nét ngang + 米) thay cho cây tách 木 của Kai; 'cánh đồng lúa chín' là liên tưởng từ gạo (米); chưa được owner phê duyệt.",
+      "batchOrder": 13
+    },
+    {
+      "dependencyRank": 76,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-5B66",
+      "character": "学",
+      "hanViet": "Học",
+      "meaningVi": [
+        "Học",
+        "việc học",
+        "khoa học"
+      ],
+      "structureLabel": "子",
+      "auditCategory": "licensed-reuse",
+      "itemClassification": "component-association",
+      "imageBasis": "",
+      "reuseKind": "derive-from-licensed-kai",
+      "editorialStatus": "retained-v1",
+      "supersededCandidateId": null,
+      "mnemonicAssociationAnchors": [],
+      "variantFlagsInAnchors": [],
+      "legacyTextVi": "Đứa trẻ 子 ngồi học ngay ngắn dưới mái trường có ba tia sáng ý tưởng lóe lên trên đầu.",
+      "proposedCandidateId": "kanji-5B66:mnemonic:10.5b:b24522165464f469",
+      "proposedTextVi": "Đứa trẻ (子) ngồi dưới mái che (冖) có ba nét nhỏ (⺍) trên đầu chăm chỉ học (学).",
+      "anchorCount": 4,
+      "anchoredStrokesCount": 8,
+      "totalStrokesCount": 8,
+      "phoneticClaimsCount": 0,
+      "reasonVi": "Tái sử dụng câu quen thuộc từ Kai CC BY 4.0 đã chuẩn hóa theo KanjiVG.",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n5-batch4",
+          "locator": "data/characters.json#/85"
+        }
+      ],
+      "limitationsVi": "Khối trên o1 bọc trung gian phân rã ngay bên dưới thành ⺍ và 冖; sử dụng đúng 3 occurrence đầy đủ trong KanjiVG; chưa được owner phê duyệt.",
+      "batchOrder": 14
+    },
+    {
+      "dependencyRank": 77,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-66F8",
+      "character": "書",
+      "hanViet": "Thư",
+      "meaningVi": [
+        "Viết"
+      ],
+      "structureLabel": "聿 + 日",
+      "auditCategory": "editorial-rework",
+      "itemClassification": "component-association",
+      "imageBasis": "",
+      "reuseKind": "derive-from-legacy",
+      "editorialStatus": "edited-review",
+      "supersededCandidateId": "kanji-66F8:mnemonic:10.5b:8f208e796b656c1a",
+      "mnemonicAssociationAnchors": [],
+      "variantFlagsInAnchors": [],
+      "legacyTextVi": "Bàn tay cầm bút 聿 đặt trên trang giấy/mặt trời 日: ngồi viết chữ dưới ánh sáng.",
+      "proposedCandidateId": "kanji-66F8:mnemonic:10.5b:a5f3a68919243d34",
+      "proposedTextVi": "Tay cầm bút lông (聿) ghi chép từng dòng mỗi ngày (日) để viết (書).",
+      "anchorCount": 3,
+      "anchoredStrokesCount": 10,
+      "totalStrokesCount": 10,
+      "phoneticClaimsCount": 0,
+      "reasonVi": "Thay thế lối diễn đạt phi tự nhiên ở bản v1 và bảo toàn bản v1.",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n5-batch4",
+          "locator": "records/kanji-66F8/variants/0"
+        }
+      ],
+      "limitationsVi": "Dùng đúng nghĩa từ điển 'Ngày' của component 日 trong cụm 'mỗi ngày' thay cho hình ảnh gượng ép; không biến thành lịch sử từ nguyên; chưa được owner phê duyệt.",
+      "batchOrder": 15
+    },
+    {
+      "dependencyRank": 80,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-8CBC",
+      "character": "貼",
+      "hanViet": "Thiếp",
+      "meaningVi": [
+        "Dán",
+        "dán lên",
+        "áp lên"
+      ],
+      "structureLabel": "貝 + 占",
+      "auditCategory": "editorial-rework",
+      "itemClassification": "component-association",
+      "imageBasis": "",
+      "reuseKind": "derive-from-legacy",
+      "editorialStatus": "edited-review",
+      "supersededCandidateId": "kanji-8CBC:mnemonic:10.5b:15a2f0d3cf04e074",
+      "mnemonicAssociationAnchors": [],
+      "variantFlagsInAnchors": [],
+      "legacyTextVi": "Vỏ sò/tiền 貝 đi cùng 占 (chiếm chỗ): dán tem hoặc nhãn giá lên món hàng.",
+      "proposedCandidateId": "kanji-8CBC:mnemonic:10.5b:613c080c5892a18b",
+      "proposedTextVi": "Bên trái là vỏ sò (貝), bên phải chiếm (占) một góc gọn như chiếc tem giá được dán (貼) lên món hàng.",
+      "anchorCount": 3,
+      "anchoredStrokesCount": 12,
+      "totalStrokesCount": 12,
+      "phoneticClaimsCount": 0,
+      "reasonVi": "Nâng cao độ tự nhiên tiếng Việt và gợi rõ vị trí trái/phải so với bản v1.",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n5-batch4",
+          "locator": "records/kanji-8CBC/variants/0"
+        }
+      ],
+      "limitationsVi": "Liên tưởng học tập bám sát nghĩa nguồn 貝 ('Động vật có vỏ, sò') và 占 ('Chiếm, bói toán'); chưa được owner phê duyệt.",
+      "batchOrder": 16
+    },
+    {
+      "dependencyRank": 81,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-96FB",
+      "character": "電",
+      "hanViet": "Điện",
+      "meaningVi": [
+        "Điện"
+      ],
+      "structureLabel": "雨(V)",
+      "auditCategory": "editorial-rework",
+      "itemClassification": "component-association",
+      "imageBasis": "",
+      "reuseKind": "derive-from-legacy",
+      "editorialStatus": "resolved-needs-evidence",
+      "supersededCandidateId": null,
+      "mnemonicAssociationAnchors": [],
+      "variantFlagsInAnchors": [
+        "雨"
+      ],
+      "legacyTextVi": "Trên là mây mưa 雨, dưới là tia chớp uốn cong có đuôi móc: sấm sét tạo ra điện.",
+      "proposedCandidateId": "kanji-96FB:mnemonic:10.5b:b713f36bec38c6c1",
+      "proposedTextVi": "Trên là đám mưa (雨), bên dưới có khung bốn nét bị một nét sổ cong móc đuôi xuyên qua như tia sét tạo ra điện (電).",
+      "anchorCount": 2,
+      "anchoredStrokesCount": 8,
+      "totalStrokesCount": 13,
+      "phoneticClaimsCount": 0,
+      "reasonVi": "Giải quyết hợp lệ bằng 雨 (var:True) + stroke cue 5 nét dưới đúng đề xuất pilot.",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n5-batch4",
+          "locator": "records/kanji-96FB/variants/0"
+        }
+      ],
+      "limitationsVi": "Giải trình needs-evidence: phần dưới o2 là fragment 5 nét (chứa 日 ở mức lồng nhưng không mang vai trò mặt trời) nên chỉ mô tả ở mức dấu hiệu hình nét; lưu ý 雨 (o1) mang cờ variant=True trong KanjiVG; chưa được owner phê duyệt.",
+      "batchOrder": 17
+    },
+    {
+      "dependencyRank": 82,
+      "dependencyLayer": 2,
+      "nodeId": "kanji-767E",
+      "character": "百",
+      "hanViet": "Bách",
+      "meaningVi": [
+        "Một trăm"
+      ],
+      "structureLabel": "一 + 白",
+      "auditCategory": "licensed-reuse",
+      "itemClassification": "component-association",
+      "imageBasis": "",
+      "reuseKind": "derive-from-licensed-kai",
+      "editorialStatus": "edited-review",
+      "supersededCandidateId": "kanji-767E:mnemonic:10.5b:4a7a5dae66aa9dab",
+      "mnemonicAssociationAnchors": [],
+      "variantFlagsInAnchors": [],
+      "legacyTextVi": "Một nét 一 đặt trên chữ trắng 白: một tờ giấy trắng tròn trịa điểm 100.",
+      "proposedCandidateId": "kanji-767E:mnemonic:10.5b:1dcf0c95895e1b9d",
+      "proposedTextVi": "Nét một (一) phủ trên nền trắng (白) ghi rõ con số một trăm (百).",
+      "anchorCount": 3,
+      "anchoredStrokesCount": 6,
+      "totalStrokesCount": 6,
+      "phoneticClaimsCount": 0,
+      "reasonVi": "Rút gọn tự nhiên so với bản v1 và bảo toàn bản v1.",
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n5-batch4",
+          "locator": "data/characters.json#/287"
+        }
+      ],
+      "limitationsVi": "Liên tưởng học tập ngắn gọn (không phải từ nguyên); dùng component 白 đang review ở Batch 3; chưa được owner phê duyệt.",
+      "batchOrder": 18
+    },
+    {
+      "dependencyRank": 84,
+      "dependencyLayer": 2,
+      "nodeId": "kanji-8A9E",
+      "character": "語",
+      "hanViet": "Ngữ",
+      "meaningVi": [
+        "Từ",
+        "lời nói",
+        "ngôn ngữ"
+      ],
+      "structureLabel": "言 + 吾",
+      "auditCategory": "editorial-rework",
+      "itemClassification": "component-association",
+      "imageBasis": "",
+      "reuseKind": "derive-from-legacy",
+      "editorialStatus": "retained-v1",
+      "supersededCandidateId": null,
+      "mnemonicAssociationAnchors": [],
+      "variantFlagsInAnchors": [],
+      "legacyTextVi": "Bên trái là lời nói 言, bên phải là chữ 吾 (ngũ 五 + khẩu 口): dùng lời nói truyền đạt ngôn ngữ.",
+      "proposedCandidateId": "kanji-8A9E:mnemonic:10.5b:28f2a524e06bf4c8",
+      "proposedTextVi": "Dùng lời nói (言) bày tỏ tiếng lòng của tôi (吾) làm nên ngôn ngữ (語).",
+      "anchorCount": 3,
+      "anchoredStrokesCount": 14,
+      "totalStrokesCount": 14,
+      "phoneticClaimsCount": 0,
+      "reasonVi": "Kế thừa legacy với bộ 言 đã biết và xử lý đúng conflict nguồn.",
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n5-batch4",
+          "locator": "records/kanji-8A9E/variants/0"
+        }
+      ],
+      "limitationsVi": "Tồn tại xung đột giữa kanji-db-data (nêu 吾 nhưng chưa khớp âm On literal) và kanjium (nêu thành phần lồng 五 cùng âm ゴ); giữ ranh giới nghiêm ngặt không hiển thị claim biểu âm cho tới khi có thẩm định riêng; chưa được owner phê duyệt.",
+      "batchOrder": 19
+    }
+  ],
+  "retainedNeedsEvidence": [
+    {
+      "nodeId": "kanji-7121",
+      "character": "無",
+      "investigationVerdict": "retained-needs-evidence",
+      "gapReasonVi": "8/12 nét phần trên là fragment lớn không có thành phần cấp 1 ngoài các nét đơn 丿/一 lồng bên trong, và nhóm 灬 bên dưới mang cờ variant; không thể mô tả gọn mà không rơi vào đoán mò.",
+      "nextActionVi": "Chờ tách cấu trúc hoặc ghi chú sư phạm chuẩn cho phần trên 8 nét."
+    }
+  ]
+}

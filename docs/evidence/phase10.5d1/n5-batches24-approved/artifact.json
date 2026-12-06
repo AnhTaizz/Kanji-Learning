@@ -1,0 +1,123 @@
+{
+  "checkedOn": "2026-12-06",
+  "phase": "10.5D.1-n5-batches24-approved",
+  "catalogVersion": "10.5d1-n5-batch4-approved",
+  "ownerReviewedCommit": "c5e899cb00fde3712cd694878e7b2643107f22a9",
+  "ownerApprovalDoc": "docs/evidence/phase10.5d1/n5-batches24-approved/OWNER_APPROVAL.md",
+  "ownerApprovalRecord": "docs/evidence/phase10.5d1/n5-batches24-approved/approval-record.json",
+  "ownerReviewedSourcesSha256": {
+    "docs/research/phase10.5d1/OWNER_REVIEW_BATCH2.md": "557049abf9e9d456b779d96d7655c2125d120ce40a82cc9888d16391cc121541",
+    "docs/research/phase10.5d1/OWNER_REVIEW_BATCH3.md": "cd34dd891b25d0447178f5ad8e3a52151a4430be0916898c94eb41bbedf9ff0a",
+    "docs/research/phase10.5d1/OWNER_REVIEW_BATCH4.md": "0c03bfdde0c4e371d811b0ef8cbae9624fc5c8abdc2771c5c50771a0e9ab9c80"
+  },
+  "htmlArtifact": {
+    "path": "Kanji_N5-N1_Workspace.html",
+    "bytes": 27210742,
+    "sha256": "3548202a0d59e44e0ef3882ee34123d7fa608cfd303471fa79303b3a23dbc325",
+    "deterministicRebuild": true
+  },
+  "publication": {
+    "releaseCount": 5,
+    "release0": {
+      "catalogVersion": "10.5b-approved-1",
+      "releaseHash": "40fa05da03f12a919e5c1e05e2a38832aa04a5746424564691a6f90170d25b45",
+      "primaryCount": 6,
+      "characters": ["休", "聞", "読", "明", "問", "本"]
+    },
+    "release1": {
+      "catalogVersion": "10.5d1-n5-batch1-approved",
+      "releaseHash": "d5e8c7b19f1ce4e1dc9b2891c6ebb3ce80a4bf8c689d89e355d991cbfd7f7b62",
+      "batchFile": "data/mnemonic-enrichment-batches/10.5d1-n5-batch1.json",
+      "addedPrimaryCount": 20,
+      "primaryTotalAfterRelease": 26,
+      "characters": ["日", "木", "人", "月", "山", "火", "川", "水", "中", "見", "男", "名", "国", "天", "分", "東", "時", "間", "校", "話"]
+    },
+    "release2": {
+      "catalogVersion": "10.5d1-n5-batch2-approved",
+      "releaseHash": "e2c567de1244472ebffdf0189ddd5a765a111359fa2f35ae99252ccaab3dc6af",
+      "batchFile": "data/mnemonic-enrichment-batches/10.5d1-n5-batch2.json",
+      "batchFileSha256": "82fea330393db6875738aa63f2cdc29d1f8f04d81a5d1577f9fa19150681d6c6",
+      "addedPrimaryCount": 20,
+      "primaryTotalAfterRelease": 46,
+      "characters": ["一", "十", "八", "二", "土", "大", "子", "雨", "父", "小", "女", "金", "車", "西", "生", "入", "長", "食", "九", "友"]
+    },
+    "release3": {
+      "catalogVersion": "10.5d1-n5-batch3-approved",
+      "releaseHash": "1beee03e5f42b0219546840ba64fd610ba290da9f28ff6f0fd29c6d2474c8df9",
+      "batchFile": "data/mnemonic-enrichment-batches/10.5d1-n5-batch3.json",
+      "batchFileSha256": "a70c89b4692fd98b29239dbc897ee1498deeabccf57c5fc4782d89b5ef0746d6",
+      "addedPrimaryCount": 20,
+      "primaryTotalAfterRelease": 66,
+      "characters": ["高", "四", "外", "気", "誰", "白", "千", "五", "三", "今", "上", "六", "出", "午", "半", "万", "丈", "南", "何", "年"]
+    },
+    "release4": {
+      "catalogVersion": "10.5d1-n5-batch4-approved",
+      "releaseHash": "a5542b77cff7fc1a66a84d30f5699b1f5b0f60ca8bb260eb68e481d690779f1e",
+      "batchFile": "data/mnemonic-enrichment-batches/10.5d1-n5-batch4.json",
+      "batchFileSha256": "c51fb4bf251c055662e3aab48b4589193bc3229f5dd715e1021cecbf7102c1f9",
+      "addedPrimaryCount": 19,
+      "primaryTotalAfterRelease": 85,
+      "characters": ["行", "毎", "右", "左", "先", "北", "円", "母", "後", "七", "下", "前", "来", "学", "書", "貼", "電", "百", "語"]
+    },
+    "publishedPrimaryTotal": 85,
+    "publishedByLevel": {
+      "N4": 2,
+      "N5": 83
+    },
+    "n5Coverage": "83/84",
+    "retainedNeedsEvidenceCount": 1,
+    "retainedNeedsEvidenceCharacters": ["無"],
+    "supersededV1ApprovedCount": 0,
+    "supersededV1ExcludedCount": 12,
+    "archiveCount": 0
+  },
+  "suites": {
+    "totalSuites": 64,
+    "pass": 64,
+    "fail": 0,
+    "runDictionaryIntegrationSummary": {
+      "pass": 59,
+      "fail": 0,
+      "pending": 0,
+      "reportPath": "docs/evidence/phase10.5d1/n5-batches24-approved/release-quality-gates.json"
+    },
+    "additionalSuites": [
+      { "suite": "tests/phase10-5d1-n5-audit.py", "status": "PASS", "tests": 10 },
+      { "suite": "tests/phase10-5d1-n5-batches24.py", "status": "PASS", "tests": 7 },
+      { "suite": "tests/phase10-5c-mnemonic-ui-browser.cjs", "status": "PASS", "checks": 16, "errors": 0, "http": 0 },
+      { "suite": "tests/phase10-5d1-batch1-browser.cjs", "status": "PASS", "checks": 8, "errors": 0, "http": 0 },
+      { "suite": "tests/phase10-5d1-batches24-browser.cjs", "status": "PASS", "checks": 10, "errors": 0, "http": 0, "reportPath": "docs/evidence/phase10.5d1/n5-batches24-approved/batches24-browser-results.json" }
+    ],
+    "cliValidators": [
+      { "command": "python scripts/mnemonic_catalog.py --check", "status": "PASS", "publishedPrimary": 85, "publishedByLevel": { "N4": 2, "N5": 83 } },
+      { "command": "python scripts/mnemonic_n5_audit.py --check", "status": "PASS", "n5Total": 84, "autoApprovedCount": 0 },
+      { "command": "python scripts/mnemonic_n5_batches24.py --check", "status": "PASS", "validCandidatesTotal": 59, "retainedNeedsEvidenceTotal": 1, "automaticApprovals": 0 }
+    ]
+  },
+  "preservation": {
+    "originalSixPrimariesPreserved": true,
+    "release0And1SnapshotsPreserved": true,
+    "legacyIdsPreserved": 7149,
+    "frozenScriptsAndFsrsUnchanged": true,
+    "personalMnemonicsAndSelectionsPreserved": true,
+    "exportImportAndArchivePreserved": true,
+    "canonicalGraphAndJlptUnchanged": true,
+    "stableHtmlSha256": "086f620d0a38c56f472d0cde9a845b080020a8d852faf724fabcf526527809c6"
+  },
+  "screenshots": [
+    "1366-light-96FB-den.png",
+    "1366-light-4E09-san.png",
+    "1366-light-4F55-nani.png",
+    "1366-dark-524D-mae.png",
+    "390-light-534A-han.png",
+    "390-dark-4F55-nani.png"
+  ],
+  "notRun": [
+    "Remaining 1 N5 Kanji 無 (`kanji-7121`, retained in needs-evidence pending stronger source evidence)",
+    "N4-N1 mnemonic content expansion (aside from already-published 休・聞 in 10.5b)",
+    "Independent linguistic review outside source-grounded checks",
+    "Human learner longitudinal retention evaluation",
+    "Merge, production deployment, or release tagging",
+    "External LLM API calls (0)"
+  ]
+}

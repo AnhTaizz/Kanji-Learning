@@ -1,0 +1,24 @@
+# Điều tra 14 Kanji N5 thuộc nhóm `needs-evidence` (Cập nhật Final Review)
+
+Kiểm tra cấu tạo thực tế trên KanjiVG (phân biệt `full component`, `variant`, `partial`, và `fragment / stroke cue`), đối chiếu với KANJIDIC2, `n5-source-extracts.json` và `pilot` lịch sử.
+
+- **Tổng số điều tra:** `14` chữ
+- **Đủ cơ sở đề xuất vào Batch 4 (bao gồm `shape-image` và `stroke cue` hợp chuẩn):** `13` chữ (`行・右・左・円・母・後・七・下・前・毎・先・北・電`)
+- **Giữ nguyên `needs-evidence` (không ép đủ 60):** `1` chữ (`無`)
+
+| Kanji | Full component (KanjiVG) | Variant / Partial | Nhóm nét chưa gán nhãn (fragment) | Kết luận | Giải trình & đề xuất |
+| --- | --- | --- | --- | --- | --- |
+| **行** (`kanji-884C`) | 彳(3n) | 亻(V,2n) | o3(3n) | **Giải quyết vào Batch 4** (`component-association`) | Tách rõ full component 彳 (3 nét) + 3 nét mô tả trực quan bên phải (loại bỏ 亍 không có trong KanjiVG). → Đề xuất: "Bước chân (彳) tiến dọc hai nét ngang cùng nét móc bên phải để bước đi (行)." |
+| **右** (`kanji-53F3`) | 丆(2n), 口(3n) | — | — | **Giải quyết vào Batch 4** (`component-association`) | Neo chính xác 口 (3 nét) + mô tả 2 nét trên làm dấu hiệu hình nét (không neo 𠂇 hay 丆 thiếu nghĩa). → Đề xuất: "Dưới hai nét chéo là miệng (口): tay đưa thức ăn lên miệng là bên phải (右), khác với bên trái cầm thước thợ." |
+| **左** (`kanji-5DE6`) | 工(3n) | — | o1(2n) | **Giải quyết vào Batch 4** (`component-association`) | Neo chính xác 工 (3 nét) + mô tả 2 nét trên làm dấu hiệu hình nét (không neo fragment 𠂇). → Đề xuất: "Dưới hai nét chéo là thước thợ (工): tay giữ thước làm việc là bên trái (左), khác với bên phải đưa lên miệng." |
+| **円** (`kanji-5186`) | 冂(2n) | — | o2(2n) | **Giải quyết vào Batch 4** (`component-association`) | Neo full component 冂 (2 nét) + mô tả 2 nét chia khoang bên trong. → Đề xuất: "Khung hộp úp (冂) ôm hai nét chia khoang gọn gàng như quầy đổi đồng yên (円)." |
+| **母** (`kanji-6BCD`) | — | 毋(V,3n) | — | **Giải quyết vào Batch 4** (`shape-image`) | Chuyển sang shape-image simple-glyph (5 nét) tránh xung đột nghĩa của variant 毋 ('đừng'). → Đề xuất: "Khung tròn ôm hai chấm và vạch ngang ở giữa như vòng tay dịu dàng của người mẹ (母)." |
+| **後** (`kanji-5F8C`) | 彳(3n), 幺(lồng,3n), 夂(lồng,3n) | 亻(V,2n) | o3(6n) | **Giải quyết vào Batch 4** (`component-association`) | KanjiVG chứa đủ 3 full non-variant component có nghĩa là 彳 + 幺 + 夂 (9/9 nét). → Đề xuất: "Đang bước đi (彳) mà vướng sợi chỉ (幺) khiến chân chậm lại (夂) tụt về phía sau (後)." |
+| **七** (`kanji-4E03`) | 一(1n) | 乙(V,1n) | — | **Giải quyết vào Batch 4** (`shape-image`) | Chuyển sang shape-image simple-glyph (2 nét) tránh gán nghĩa 'thứ hai' từ variant 乙. → Đề xuất: "Một nét ngang hơi xiên cắt qua nét móc gập như số 7 lật ngược gợi nhớ số bảy (七)." |
+| **下** (`kanji-4E0B`) | 一(1n) | 卜(V,2n) | — | **Giải quyết vào Batch 4** (`shape-image`) | Chuyển sang shape-image simple-glyph (3 nét) đáp ứng nhận xét pilot về variant 卜. → Đề xuất: "Dưới vạch ngang trên cùng có nét sổ cùng nét chấm chĩa xuống gợi nhớ phía dưới (下)." |
+| **前** (`kanji-524D`) | — | 八(V,2n), 月(V,4n), 刂(V,2n) | o1(3n), o3(6n) | **Giải quyết vào Batch 4** (`component-association`) | Neo 2 thành phần lồng 月 + 刂 (đều đánh dấu variant=true rõ ràng để owner review) + mô tả 3 nét đầu. → Đề xuất: "Dưới hai nét chấm trên vạch ngang, khung dọc (月) cùng lưỡi dao (刂) cắt mở lối tiến về phía trước (前)." |
+| **毎** (`kanji-6BCE`) | 𠂉(2n), 丿(lồng,1n) | 毋(P,4n) | — | **Giải quyết vào Batch 4** (`shape-image`) | Chuyển sang shape-image simple-glyph (6 nét s1–s6), không neo partial 毋 hay 𠂉 rỗng nghĩa. → Đề xuất: "Mái phẩy ngang đội trên khung chữ nhật có vạch dọc và nét ngang xuyên qua như tờ lịch lật đều mỗi (毎) ngày." |
+| **先** (`kanji-5148`) | 儿(2n), 丿(lồng,1n) | — | o1(4n) | **Giải quyết vào Batch 4** (`component-association`) | Neo full component 儿 (2 nét) + mô tả 4 nét đầu ở mức stroke cue chính xác (không bịa 土). → Đề xuất: "Phía trên là nét phẩy tựa cạnh trục chữ thập có nét đáy ngang, bên dưới đôi chân (儿) sải bước đi trước (先)." |
+| **北** (`kanji-5317`) | 匕(2n) | — | o1(3n) | **Giải quyết vào Batch 4** (`shape-image`) | Chuyển sang shape-image simple-glyph (5 nét trái/phải), không neo 丬 giả hay 匕 ('thìa'). → Đề xuất: "Bên trái là nét ngang, sổ đứng và nét hất; bên phải là nét phẩy và móc cong quay lưng vào nhau chắn gió phía bắc (北)." |
+| **無** (`kanji-7121`) | 丿(lồng,1n), 一(lồng,1n) | 灬(V,4n) | o1(8n) | **Giữ `needs-evidence`** | 8/12 nét phần trên là fragment lớn không có thành phần cấp 1 ngoài các nét đơn 丿/一 lồng bên trong, và nhóm 灬 bên dưới mang cờ variant; không thể mô tả gọn mà không rơi vào đoán mò. |
+| **電** (`kanji-96FB`) | 日(lồng,4n) | 雨(V,8n) | o2(5n) | **Giải quyết vào Batch 4** (`component-association`) | Neo 雨 (8 nét, var:True) + stroke cue 5 nét dưới đúng khuyến nghị pilot (không bịa thành phần tia chớp). → Đề xuất: "Trên là đám mưa (雨), bên dưới có khung bốn nét bị một nét sổ cong móc đuôi xuyên qua như tia sét tạo ra điện (電)." |
