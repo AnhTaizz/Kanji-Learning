@@ -1,0 +1,39 @@
+# Owner Content & Shape Review — N5 Batch 4 — Chữ ghép nâng cao & nhóm phục hồi từ needs-evidence (15 candidate + 5 giữ needs-evidence)
+
+- **Manifest:** `10.5d1-n5-batch4` (`15` candidate N5)
+- **Phê duyệt tự động:** `0` (`review.status: candidate`, `shapeReview.status: candidate`, `decisionRef: ""`)
+- **Thay đổi bản đã xuất bản:** `0` (giữ nguyên `26` primary: `24 N5 + 2 N4` của gói `10.5d1-n5-batch1-approved`)
+
+| # | Layer/Rank | Kanji | HV / Nghĩa chính | Loại | Cấu tạo KanjiVG | Đề xuất mnemonic tiếng Việt (có anchor) | Nguồn & Lưu ý review | ID candidate |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | L0/#31 | **行** (`kanji-884C`) | **Hành**<br>Đi, Thực hiện, Hành trình | `component-association` | 彳 | Bước chân (彳) tiến dọc hai nét ngang cùng nét móc bên phải để bước đi (行). | `project-legacy-n5-batch4` — Phục hồi từ needs-evidence bằng cách tách rõ full component 彳 và stroke cue bên phải. | `kanji-884C:mnemonic:10.5b:2509ef7be76131c0` |
+| 2 | L0/#33 | **右** (`kanji-53F3`) | **Hữu**<br>Bên phải | `component-association` | 丆 + 口 | Hai nét chéo phía trên đưa gần miệng (口), nhớ ngay phía bên phải (右). | `project-legacy-n5-batch4` — Phục hồi từ needs-evidence bằng mô tả hai nét trên và neo chính xác 口. | `kanji-53F3:mnemonic:10.5b:965caf53e4bace2a` |
+| 3 | L0/#35 | **左** (`kanji-5DE6`) | **Tả**<br>Bên trái | `component-association` | 工 | Hai nét chéo phía trên tựa vào thước thợ (工), nhớ ngay phía bên trái (左). | `project-legacy-n5-batch4` — Phục hồi từ needs-evidence bằng thành phần có nguồn 工. | `kanji-5DE6:mnemonic:10.5b:e3454dd8582b9429` |
+| 4 | L0/#40 | **円** (`kanji-5186`) | **Viên**<br>Hình tròn, đồng yên, tròn | `component-association` | 冂 | Khung hộp úp (冂) ôm hai nét chia khoang gọn gàng như quầy đổi đồng yên (円). | `project-legacy-n5-batch4` — Phục hồi hợp lệ từ needs-evidence bằng thành phần 冂 + mô tả 2 nét trong. | `kanji-5186:mnemonic:10.5b:47cf022427b87e86` |
+| 5 | L0/#43 | **母** (`kanji-6BCD`) | **Mẫu**<br>Mẹ | `shape-image` (`simple-glyph`) | 毋(V) | Khung tròn ôm hai chấm và vạch ngang ở giữa như vòng tay dịu dàng của người mẹ (母). | `project-legacy-n5-batch4` — Phục hồi an toàn sang shape-image simple-glyph 5 nét. | `kanji-6BCD:mnemonic:10.5b:44f739ce4c8730bb` |
+| 6 | L0/#46 | **後** (`kanji-5F8C`) | **Hậu**<br>Phía sau, sau, về sau | `component-association` | 彳 | Đang bước đi (彳) mà vướng sợi chỉ (幺) khiến chân chậm lại (夂) tụt về phía sau (後). | `project-legacy-n5-batch4` — Phục hồi xuất sắc từ needs-evidence khi phủ đủ 9/9 nét. | `kanji-5F8C:mnemonic:10.5b:0c3d1864c31e3480` |
+| 7 | L1/#55 | **七** (`kanji-4E03`) | **Thất**<br>Bảy | `shape-image` (`simple-glyph`) | 一 + 乙(V) | Một nét ngang hơi xiên cắt qua nét móc gập như số 7 lật ngược gợi nhớ số bảy (七). | `project-legacy-n5-batch4` — Phục hồi từ needs-evidence sang simple-glyph 2 nét hợp lý. | `kanji-4E03:mnemonic:10.5b:3c3922860f23eb4a` |
+| 8 | L1/#68 | **下** (`kanji-4E0B`) | **Hạ**<br>Dưới, Xuống, Hạ xuống | `shape-image` (`simple-glyph`) | 一 + 卜(V) | Dưới vạch ngang trên cùng có nét sổ cùng nét chấm chĩa xuống gợi nhớ phía dưới (下). | `project-legacy-n5-batch4` — Phục hồi triệt để trường hợp pilot needs-evidence sang shape-image 3 nét. | `kanji-4E0B:mnemonic:10.5b:9dcfdcfaa8db2669` |
+| 9 | L1/#70 | **前** (`kanji-524D`) | **Tiền**<br>Phía trước, trước | `component-association` | Chữ đơn 9 nét | Dưới hai nét chấm trên vạch ngang, con dao (刂) mở lối dưới vầng trăng (月) tiến về phía trước (前). | `project-legacy-n5-batch4` · Variant neo: 刂,月 — Phục hồi có gắn cờ cảnh báo variant minh bạch cho owner review Batch 4. ⚠️ Lưu ý review đặc biệt: hai thành phần được neo 月 (o4) và 刂 (o5) đều mang cờ variant:True trong KanjiVG (dạng cổ/nằm ở phần lồng); không gán ngữ nghĩa 'đôi sừng' hay 'số tám' cho phần đỉnh; chờ owner cân nhắc khi duyệt Batch 4. | `kanji-524D:mnemonic:10.5b:0225fea0ac9b9d33` |
+| 10 | L1/#75 | **来** (`kanji-6765`) | **Lai**<br>Đến, Sắp tới, Đến hạn | `component-association` | 米 | Trên dáng bông gạo (米) thêm một nét ngang trên đỉnh báo mùa gặt sắp đến (来). | `project-legacy-n5-batch4` — Kế thừa legacy giải quyết đúng bất đồng phân rã với Kai. | `kanji-6765:mnemonic:10.5b:c7e3ffcb0be08c4d` |
+| 11 | L1/#76 | **学** (`kanji-5B66`) | **Học**<br>Học, việc học, khoa học | `component-association` | 子 | Đứa trẻ (子) ngồi dưới mái che (冖) có ba nét nhỏ (⺍) trên đầu chăm chỉ học (学). | `licensed-kai-n5-batch4` — Tái sử dụng câu quen thuộc từ Kai CC BY 4.0 đã chuẩn hóa theo KanjiVG. | `kanji-5B66:mnemonic:10.5b:b24522165464f469` |
+| 12 | L1/#77 | **書** (`kanji-66F8`) | **Thư**<br>Viết | `component-association` | 聿 + 日 | Cầm cây bút lông (聿) đặt trên ánh mặt trời (日) để ngồi viết (書). | `project-legacy-n5-batch4` — Kế thừa legacy đáp ứng đầy đủ nhận xét thẩm định từ Phase 10.5A/B. | `kanji-66F8:mnemonic:10.5b:8f208e796b656c1a` |
+| 13 | L1/#80 | **貼** (`kanji-8CBC`) | **Thiếp**<br>Dán, dán lên, áp lên | `component-association` | 貝 + 占 | Vỏ sò (貝) đi cùng dấu chiếm chỗ (占) như nhãn giá được dán (貼) lên món hàng. | `project-legacy-n5-batch4` — Kế thừa trực tiếp từ legacy với độ khớp 100%. | `kanji-8CBC:mnemonic:10.5b:15a2f0d3cf04e074` |
+| 14 | L2/#82 | **百** (`kanji-767E`) | **Bách**<br>Một trăm | `component-association` | 一 + 白 | Đặt nét một (一) lên trên chữ trắng (白) như bài giấy trắng đạt tròn một trăm (百). | `licensed-kai-n5-batch4` — Tái sử dụng mạch lạc từ Kai CC BY 4.0 theo cấu trúc 一 + 白. | `kanji-767E:mnemonic:10.5b:4a7a5dae66aa9dab` |
+| 15 | L2/#84 | **語** (`kanji-8A9E`) | **Ngữ**<br>Từ, lời nói, ngôn ngữ | `component-association` | 言 + 吾 | Dùng lời nói (言) bày tỏ tiếng lòng của tôi (吾) làm nên ngôn ngữ (語). | `project-legacy-n5-batch4` — Kế thừa legacy với bộ 言 đã biết và xử lý đúng conflict nguồn. | `kanji-8A9E:mnemonic:10.5b:28f2a524e06bf4c8` |
+
+## 5 Kanji N5 giữ nguyên trạng thái `needs-evidence` (chưa đưa vào manifest Batch 4)
+
+| Kanji | Lý do chưa đủ cơ sở nguồn | Hướng xử lý tiếp theo |
+| --- | --- | --- |
+| **毎** (`kanji-6BCE`) | Trong KanjiVG gồm 𠂉 (o1, 2 nét — rỗng meaningVi trong kanji.json) và 毋 (o3, 4 nét — mang cờ partial=true và thiếu nghĩa Việt phù hợp); không thể dựng anchor hợp lệ mà không suy diễn. | Chờ bổ sung nhãn nghĩa nguồn cho 𠂉 hoặc quy chuẩn xem xét nhóm biến thể của 毋. |
+| **先** (`kanji-5148`) | 4 nét phía trên là fragment không gán nodeId trong KanjiVG (chữ 土 của Kai không tồn tại trong KanjiVG của 先); chỉ có 儿 (2 nét chân) ở dưới nên nếu tách chỉ dựa vào 儿 dễ lẫn với 元/兄. | Cần thêm nguồn hoặc review riêng cho hình dáng phần trên 4 nét. |
+| **北** (`kanji-5317`) | 3 nét bên trái là fragment không có nodeId (tránh bịa là 丬 như Kai), còn bên phải 匕 có nghĩa từ điển nguồn là 'thìa, muỗng' không khớp nghĩa hướng Bắc hay câu quay lưng cổ. | Giữ needs-evidence để tránh gán nghĩa sai cho 匕 hoặc sáng tác thành phần bên trái. |
+| **無** (`kanji-7121`) | 8/12 nét phần trên là fragment lớn không có thành phần cấp 1 ngoài các nét đơn 丿/一 lồng bên trong, và nhóm 灬 bên dưới mang cờ variant; không thể mô tả gọn mà không rơi vào đoán mò. | Chờ tách cấu trúc hoặc ghi chú sư phạm chuẩn cho phần trên 8 nét. |
+| **電** (`kanji-96FB`) | Pilot Phase 10.5A/B đã ghi rõ needs-evidence: dù có 雨 (variant, 8 nét) và 日 (lồng bên trong), 5 nét uốn cong phía dưới là fragment không có nghĩa tia chớp hay từ điển xác nhận. | Giữ nguyên quyết định pilot: không nâng nhóm nét dưới thành thành phần 'tia chớp' khi thiếu nguồn. |
+
+## Tiêu chí quyết định của Owner
+
+1. **Mẹo nhớ:** Ngắn, tiếng Việt tự nhiên, liên kết trực tiếp mặt chữ và nghĩa Nhật (không trộn nghĩa HSK hay từ nguyên suy diễn).
+2. **Shape review:** Với `shape-image` xác nhận ngoại lệ đơn khối là dễ nhớ; với `component-association` xác nhận các anchor phản ánh đúng nhóm nét thực tế (đặc biệt lưu ý `前` có cờ `variant` trên `月` và `刂`).
+3. Chỉ những chữ được Owner phê duyệt nguyên văn sau bước review mới được xuất bản ở phase tiếp theo.

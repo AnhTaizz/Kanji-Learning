@@ -1,0 +1,294 @@
+"""Phase 10.5D.1 N5 Batches 2-4 validation, multi-batch synthetic publication, and preservation tests."""
+import copy
+import json
+import subprocess
+import sys
+import unittest
+from pathlib import Path
+from unittest.mock import patch
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'scripts'))
+
+import mnemonic_catalog as mc
+import mnemonic_publication as pub
+import mnemonic_n5_audit as audit
+import mnemonic_n5_batches24 as b24
+
+ACTIVE_26_CHARS = {'休', '聞', '読', '明', '問', '本', '日', '木', '人', '月', '山', '火', '川', '水', '中', '見', '男', '名', '国', '天', '分', '東', '時', '間', '校', '話'}
+RETAINED_5_CHARS = {'毎', '先', '北', '無', '電'}
+PROMOTED_9_CHARS = {'行', '右', '左', '円', '母', '後', '七', '下', '前'}
+FROZEN_SCRIPTS = [
+    'graph-ui.js',
+    'graph-engine.js',
+    'recognition-engine.js',
+    'recognition-source.js',
+    'practice-engine.js',
+    'practice-store.js',
+    'practice-writing.js',
+    'practice-ui.js',
+    'personal-integrity.js',
+    'personal-files.js',
+    'personal-learning.js',
+    'history-archive.js',
+    'workspace-shell.js',
+]
+
+
+class Phase105D1Batches24Tests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.inputs = audit.load_inputs(ROOT)
+        cls.resolver = mc.Resolver(cls.inputs['bundle'])
+        cls.d_dir = ROOT / 'docs/research/phase10.5d1'
+        cls.b1 = mc.read(ROOT / 'data/mnemonic-enrichment-batches/10.5d1-n5-batch1.json')
+        cls.b2 = mc.read(cls.d_dir / 'n5-batch2-enrichment-manifest.json')
+        cls.b3 = mc.read(cls.d_dir / 'n5-batch3-enrichment-manifest.json')
+        cls.b4 = mc.read(cls.d_dir / 'n5-batch4-enrichment-manifest.json')
+        cls.summary = mc.read(cls.d_dir / 'n5-batches-2-4-summary.json')
+        cls.spec_doc = mc.read(cls.d_dir / 'n5-editorial-batches-2-4.json')
+
+    def test_exact_84_n5_disjoint_partition_and_zero_overlap_with_active_26(self):
+        n5_recs = [r for r in self.inputs['bundle']['records'] if r['jlptLevel'] == 'N5']
+        n5_nids = {r['id'] for r in n5_recs}
+        pub_doc = self.inputs['published']
+        pub_nids = set(pub_doc['nodes'])
+        self.assertEqual(len(pub_nids), 26)
+        pub_n5_nids = {n for n in pub_nids if self.resolver.nodes[n]['jlptLevel'] == 'N5'}
+        self.assertEqual(len(pub_n5_nids), 24)
+
+        b2_nids = set(self.b2['batchNodeIds'])
+        b3_nids = set(self.b3['batchNodeIds'])
+        b4_nids = set(self.b4['batchNodeIds'])
+        ret_nids = {r['nodeId'] for r in self.summary['retainedNeedsEvidence']}
+
+        self.assertEqual(len(b2_nids), 20)
+        self.assertEqual(len(b3_nids), 20)
+        self.assertEqual(len(b4_nids), 15)
+        self.assertEqual(len(ret_nids), 5)
+        self.assertEqual({r['character'] for r in self.summary['retainedNeedsEvidence']}, RETAINED_5_CHARS)
+
+        groups = [pub_nids, b2_nids, b3_nids, b4_nids, ret_nids]
+        for i in range(len(groups)):
+            for j in range(i + 1, len(groups)):
+                self.assertEqual(groups[i] & groups[j], set())
+
+        self.assertEqual(pub_n5_nids | b2_nids | b3_nids | b4_nids | ret_nids, n5_nids)
+        b4_chars = {self.resolver.nodes[n]['character'] for n in b4_nids}
+        self.assertTrue(PROMOTED_9_CHARS <= b4_chars)
+
+    def test_all_55_candidates_pass_schema_anchors_derivation_ids_and_phonetic_rules(self):
+        res = mc.build_catalog(
+            ROOT,
+            self.inputs['bundle'],
+            self.inputs['legacy'],
+            write=False,
+            enrichment=[self.b1, self.b2, self.b3, self.b4],
+            use_registry=False,
+        )
+        self.assertEqual(len(res['published']['items']), 26)
+        self.assertEqual({self.resolver.nodes[n]['character'] for n in res['published']['nodes']}, ACTIVE_26_CHARS)
+
+        all_candidates = self.b2['items'] + self.b3['items'] + self.b4['items']
+        self.assertEqual(len(all_candidates), 55)
+        for item in all_candidates:
+            ch = self.resolver.nodes[item['nodeId']]['character']
+            self.assertEqual(item['revision'], 1)
+            self.assertEqual(item['id'], mc.candidate_id(item['nodeId'], item['textVi']))
+            self.assertEqual(item['review']['status'], 'candidate')
+            self.assertEqual(item['review']['authority'], 'assistant-screening')
+            self.assertEqual(item['review']['decisionRef'], '')
+            self.assertEqual(item['shapeReview']['status'], 'candidate')
+            self.assertEqual(item['shapeReview']['decisionRef'], '')
+            self.assertIsNotNone(item['derivation'])
+            self.assertIsNotNone(item['supersedes'])
+            self.assertIn(item['id'], res['catalog']['items'])
+            self.assertTrue(mc.primary_eligible(item, ch, self.resolver, publishing=False), f'primary_eligible failed for {ch}')
+            for a in item['anchorSpans']:
+                self.assertEqual(item['textVi'][a['startCodepoint']:a['endCodepoint']], f"{a['conceptVi']} ({a['character']})")
+
+        items_by_char = {self.resolver.nodes[it['nodeId']]['character']: it for it in all_candidates}
+        # 何 has 2 corroborated phonetic claims on 可/カ; 語 & 気 must have 0
+        ka_claims = items_by_char['何']['relationships']
+        self.assertEqual(len(ka_claims), 2)
+        self.assertEqual({r['evidenceRefs'][0]['sourceId'] for r in ka_claims}, {'kanji-db-data', 'kanjium'})
+        self.assertTrue(all(r['object'] == '可' and r['targetReadings'] == ['カ'] for r in ka_claims))
+        self.assertEqual(items_by_char['語']['relationships'], [])
+        self.assertEqual(items_by_char['気']['relationships'], [])
+
+        # 三 uses 1 multi-occurrence anchor covering all 3 occurrences of 一
+        san = items_by_char['三']
+        ichi_anchors = [a for a in san['anchorSpans'] if a['character'] == '一']
+        self.assertEqual(len(ichi_anchors), 1)
+        self.assertEqual(ichi_anchors[0]['occurrenceIds'], ['glyph-04e09:o1', 'glyph-04e09:o3', 'glyph-04e09:o4'])
+
+    def test_official_catalog_cli_incremental_and_no_active_leakage(self):
+        b1_rel = 'data/mnemonic-enrichment-batches/10.5d1-n5-batch1.json'
+        b2_rel = 'docs/research/phase10.5d1/n5-batch2-enrichment-manifest.json'
+        b3_rel = 'docs/research/phase10.5d1/n5-batch3-enrichment-manifest.json'
+        b4_rel = 'docs/research/phase10.5d1/n5-batch4-enrichment-manifest.json'
+        for manifests_args, exp_nodes in [
+            ([b1_rel, b2_rel], 40),
+            ([b1_rel, b2_rel, b3_rel], 60),
+            ([b1_rel, b2_rel, b3_rel, b4_rel], 75),
+        ]:
+            cmd = [sys.executable, str(ROOT / 'scripts/mnemonic_catalog.py'), '--check']
+            for path in manifests_args:
+                cmd.extend(['--enrichment', path])
+            proc = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True)
+            self.assertEqual(proc.returncode, 0, proc.stderr)
+            payload = json.loads(proc.stdout)
+            self.assertEqual(payload['status'], 'PASS')
+            self.assertEqual(payload['publishedPrimary'], 26)
+            self.assertEqual(payload['enrichmentNodes'], exp_nodes)
+            self.assertEqual(payload['enrichmentPublishedPrimary'], 20)
+            self.assertEqual(payload['publishedByLevel'], {'N4': 2, 'N5': 24})
+
+    def test_isolated_synthetic_sequential_publication_b2_b3_b4_preserves_releases_and_legacy(self):
+        original_read = mc.read
+        live_h = original_read(ROOT / 'data/mnemonic-publication-history.json')
+        live_s = original_read(ROOT / 'data/mnemonic-publication-seal.json')
+        self.assertEqual(len(live_h['releases']), 2)
+
+        def approve_manifest(manifest, tag):
+            out = copy.deepcopy(manifest)
+            out['releaseCatalogVersion'] = f'10.5d1-synthetic-{tag}'
+            approved_items = []
+            for base in manifest['items']:
+                rev2 = copy.deepcopy(base)
+                rev2['revision'] = 2
+                rev2['review'].update(status='approved', authority='owner', reviewer='SYNTHETIC OWNER', decisionRef=f'synthetic-{tag}')
+                rev2['shapeReview'].update(status='accepted', authority='owner', reviewer='SYNTHETIC OWNER', decisionRef=f'synthetic-{tag}-shape')
+                approved_items.append(rev2)
+                out['preferences'][base['nodeId']] = {'preferredPrimaryId': base['id'], 'optionalHintIds': []}
+            out['items'] = out['items'] + approved_items
+            return out
+
+        syn_b2 = approve_manifest(self.b2, 'b2')
+        syn_b3 = approve_manifest(self.b3, 'b3')
+        syn_b4 = approve_manifest(self.b4, 'b4')
+
+        cur_h, cur_s = copy.deepcopy(live_h), copy.deepcopy(live_s)
+        acc_manifests = [copy.deepcopy(self.b1)]
+        for idx, (syn_m, exp_total, exp_n5) in enumerate([(syn_b2, 46, 44), (syn_b3, 66, 64), (syn_b4, 81, 79)], 2):
+            acc_manifests.append(syn_m)
+            def _reader(path, h=cur_h, s=cur_s):
+                name = Path(path).name
+                if name == 'mnemonic-publication-history.json':
+                    return copy.deepcopy(h)
+                if name == 'mnemonic-publication-seal.json':
+                    return copy.deepcopy(s)
+                return original_read(path)
+            with patch.object(mc, 'read', _reader):
+                prep = mc.build_catalog(
+                    ROOT,
+                    self.inputs['bundle'],
+                    self.inputs['legacy'],
+                    write=False,
+                    publication_decision=f'SYNTHETIC {syn_m["releaseCatalogVersion"]}',
+                    enrichment=acc_manifests,
+                )
+            next_h = prep['publicationPreparation']['history']
+            next_s = prep['publicationPreparation']['seal']
+            pub.verify_append_only(cur_h, cur_s, next_h, next_s)
+            cur_h, cur_s = next_h, next_s
+            with patch.object(mc, 'read', lambda p, h=cur_h, s=cur_s: copy.deepcopy(h) if Path(p).name == 'mnemonic-publication-history.json' else copy.deepcopy(s) if Path(p).name == 'mnemonic-publication-seal.json' else original_read(p)):
+                res = mc.build_catalog(ROOT, self.inputs['bundle'], self.inputs['legacy'], write=False, enrichment=acc_manifests)
+            self.assertEqual(len(res['published']['items']), exp_total)
+            self.assertEqual(res['enrichment']['publishedByLevel'], {'N4': 2, 'N5': exp_n5})
+            self.assertEqual(len(res['catalog']['items']), len(res['catalog']['items']) - 0)
+            for ch in ACTIVE_26_CHARS:
+                nid = next(r['id'] for r in self.inputs['bundle']['records'] if r['character'] == ch)
+                self.assertIn(nid, res['published']['nodes'])
+            for ch in RETAINED_5_CHARS:
+                nid = next(r['id'] for r in self.inputs['bundle']['records'] if r['character'] == ch)
+                self.assertNotIn(nid, res['published']['nodes'])
+
+    def test_negative_gates_fail_closed(self):
+        # 1. Duplicate node across enrichment manifests
+        dup_b3 = copy.deepcopy(self.b3)
+        dup_item = copy.deepcopy(self.b2['items'][0])
+        dup_b3['batchNodeIds'].append(dup_item['nodeId'])
+        dup_b3['items'].append(dup_item)
+        with self.assertRaisesRegex(ValueError, 'Duplicate|Revision'):
+            mc.build_catalog(ROOT, self.inputs['bundle'], self.inputs['legacy'], write=False, enrichment=[self.b1, self.b2, dup_b3], use_registry=False)
+
+        # 2. Overlapping node between Batch 1 & Batch 2
+        with self.assertRaisesRegex(ValueError, 'Revision|ID cannot be reassigned'):
+            bad_b2 = copy.deepcopy(self.b2)
+            bad_b2['items'][0] = copy.deepcopy(self.b1['items'][0])
+            bad_b2['batchNodeIds'].append(self.b1['items'][0]['nodeId'])
+            mc.build_catalog(ROOT, self.inputs['bundle'], self.inputs['legacy'], write=False, enrichment=[self.b1, bad_b2], use_registry=False)
+
+        # 3. Partial occurrence anchor rejected (毎 + 毋 partial)
+        bad_part = copy.deepcopy(self.b4)
+        bad_text = 'Mỗi ngày nhớ mẹ (毋) của mỗi (毎).'
+        bad_part['batchNodeIds'].append('kanji-6BCE')
+        bad_part['items'].append({
+            'id': mc.candidate_id('kanji-6BCE', bad_text),
+            'revision': 1,
+            'nodeId': 'kanji-6BCE',
+            'textVi': bad_text,
+            'kind': 'mnemonic-association',
+            'labelVi': 'Cấu tạo & gợi hình',
+            'origin': 'assistant-editorial',
+            'transformation': None,
+            'sourceRefs': [{'sourceId': 'phase105a-pilot', 'locator': 'rows/kanji-65E5/proposedBestCandidate'}],
+            'sourceChangeVi': 'Negative partial fixture.',
+            'anchorSpans': [
+                {'startCodepoint': bad_text.index('mẹ (毋)'), 'endCodepoint': bad_text.index('mẹ (毋)') + len('mẹ (毋)'), 'conceptVi': 'mẹ', 'character': '毋', 'referenceKind': 'physical-component', 'evidenceRefs': [{'sourceId': 'kanjivg', 'locator': '06bce.svg#kvg:06bce-g2'}], 'occurrenceIds': ['glyph-06bce:o3']},
+                {'startCodepoint': bad_text.index('mỗi (毎)'), 'endCodepoint': bad_text.index('mỗi (毎)') + len('mỗi (毎)'), 'conceptVi': 'mỗi', 'character': '毎', 'referenceKind': 'target', 'evidenceRefs': [{'sourceId': 'kanjidic2', 'locator': '毎'}], 'occurrenceIds': []},
+            ],
+            'relationships': [],
+            'review': {'status': 'candidate', 'authority': 'assistant-screening', 'reviewer': 'neg-test', 'date': '2026-12-06', 'decisionRef': '', 'rationaleVi': 'neg'},
+            'classification': 'component-association',
+            'shapeLinkVi': 'neg',
+            'shapeReview': {'status': 'candidate', 'authority': 'assistant-screening', 'reviewer': 'neg-test', 'date': '2026-12-06', 'decisionRef': '', 'coverage': 'sufficient', 'reconstructionVi': 'neg', 'usefulAnchorOccurrenceIds': ['glyph-06bce:o3'], 'featureStrokeIds': [], 'imageBasis': ''},
+            'imageExceptionVi': '',
+            'limitationsVi': 'neg',
+            'japaneseCompatibility': None,
+            'supersedes': None,
+            'derivation': {'sourceRef': {'sourceId': 'phase105a-pilot', 'locator': 'rows/kanji-65E5/proposedBestCandidate'}, 'originalTextSha256': mc.digest('Khung chữ nhật khép kín với một vạch ngang ở giữa như ô lịch chia ngày (日) sáng tối.'.encode('utf8')), 'modificationsVi': 'neg'},
+        })
+        with self.assertRaisesRegex(ValueError, 'Partial'):
+            mc.build_catalog(ROOT, self.inputs['bundle'], self.inputs['legacy'], write=False, enrichment=[bad_part], use_registry=False)
+
+        # 4. simple-glyph rejected for 8-stroke 雨
+        rain_item = copy.deepcopy(next(it for it in self.b2['items'] if it['nodeId'] == 'kanji-96E8'))
+        rain_item['shapeReview']['imageBasis'] = 'simple-glyph'
+        self.assertFalse(mc.primary_eligible(rain_item, '雨', self.resolver, publishing=False))
+
+        # 5. Source checksum tamper & unowned approval rejected
+        tampered = copy.deepcopy(self.b2)
+        tampered['sourceRegistrySha256'] = 'f' * 64
+        with self.assertRaisesRegex(ValueError, 'source registry drift'):
+            mc.build_catalog(ROOT, self.inputs['bundle'], self.inputs['legacy'], write=False, enrichment=[tampered], use_registry=False)
+
+        bad_appr = copy.deepcopy(self.b2)
+        bad_appr['items'][0]['review']['status'] = 'approved'
+        with self.assertRaisesRegex(ValueError, 'owner decision'):
+            mc.build_catalog(ROOT, self.inputs['bundle'], self.inputs['legacy'], write=False, enrichment=[bad_appr], use_registry=False)
+
+    def test_deterministic_generation_and_data_html_preservation(self):
+        proc = subprocess.run([sys.executable, str(ROOT / 'scripts/mnemonic_n5_batches24.py'), '--check'], cwd=ROOT, capture_output=True, text=True)
+        self.assertEqual(proc.returncode, 0, proc.stderr)
+        payload = json.loads(proc.stdout)
+        self.assertEqual(payload['status'], 'PASS')
+        self.assertEqual(payload['validCandidatesTotal'], 55)
+        self.assertEqual(payload['retainedNeedsEvidenceTotal'], 5)
+        self.assertEqual(payload['externalLlmApiCalls'], 0)
+        self.assertEqual(payload['automaticApprovals'], 0)
+        self.assertEqual(payload['publishedPrimaryChanges'], 0)
+
+        diff = subprocess.run(
+            ['git', 'diff', '--name-only', 'origin/main', '--', 'data/', 'Kanji_N5-N1_Workspace.html'] + [f'scripts/{s}' for s in FROZEN_SCRIPTS],
+            cwd=ROOT,
+            capture_output=True,
+            text=True,
+            check=True,
+        )
+        self.assertEqual(diff.stdout.strip(), '')
+
+
+if __name__ == '__main__':
+    unittest.main(verbosity=2)

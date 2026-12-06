@@ -450,7 +450,7 @@ def build_catalog(root, bundle, legacy, write=True, publication_decision=None, e
 if __name__=='__main__':
     import argparse
     from mnemonic_data import load_mnemonic_variants
-    parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--check',action='store_true');parser.add_argument('--review',metavar='CHARACTER');parser.add_argument('--enrichment',metavar='PATH');args=parser.parse_args()
+    parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--check',action='store_true');parser.add_argument('--review',metavar='CHARACTER');parser.add_argument('--enrichment',metavar='PATH',action='append');args=parser.parse_args()
     root=Path(__file__).resolve().parents[1]
     if args.review:
         require(len(args.review)==1,'Review one exact Unicode character, without variant substitution')
@@ -461,7 +461,7 @@ if __name__=='__main__':
     if args.enrichment:
         require(args.check,'--enrichment validation requires --check (read-only)')
     bundle=read(root/'data/kanji.json');legacy=load_mnemonic_variants(root,bundle)
-    enrichment=read(args.enrichment) if args.enrichment else None
+    enrichment=[read(p) for p in args.enrichment] if args.enrichment else None
     result=build_catalog(root,bundle,legacy,write=not args.check,enrichment=enrichment,use_registry=(enrichment is None))
     if args.check and enrichment is None:
         for key,name in [('catalog','mnemonic-catalog'),('published','mnemonic-published'),('queue','mnemonic-review-queue'),('pilot','mnemonic-pilot')]:

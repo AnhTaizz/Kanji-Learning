@@ -1,0 +1,89 @@
+{
+  "checkedOn": "2026-12-06",
+  "phase": "10.5D.1-complete-n5-batches-2-4-review",
+  "originMain": "ddea0e2b01f13b4469d091288690ca52edef84cc",
+  "activePublication": {
+    "catalogVersion": "10.5d1-n5-batch1-approved",
+    "publishedPrimary": 26,
+    "publishedByLevel": {
+      "N4": 2,
+      "N5": 24
+    },
+    "unchangedFromOriginMain": true
+  },
+  "batches24Summary": {
+    "remainingN5": 60,
+    "validCandidatesTotal": 55,
+    "retainedNeedsEvidenceTotal": 5,
+    "batchCounts": {
+      "batch2": 20,
+      "batch3": 20,
+      "batch4": 15
+    },
+    "needsEvidence14Outcome": {
+      "investigated": 14,
+      "promotedToBatch4": 9,
+      "retainedNeedsEvidence": 5,
+      "retainedCharacters": ["毎", "先", "北", "無", "電"]
+    },
+    "classificationCountsB24": {
+      "component-association": 33,
+      "shape-image": 22
+    },
+    "reuseCountsB24": {
+      "derive-from-legacy": 35,
+      "derive-from-licensed-kai": 20
+    },
+    "phoneticClaimsAdded": 2,
+    "multiOccurrenceAnchors": 1,
+    "automaticApprovals": 0,
+    "publishedPrimaryChanges": 0,
+    "externalLlmApiCalls": 0
+  },
+  "hashes": {
+    "html": {
+      "path": "Kanji_N5-N1_Workspace.html",
+      "bytes": 26935855,
+      "sha256": "91d0ee3d9104a748fb806b6369610b8f099c95dfef183721f314e547b87ed859"
+    },
+    "stableHtml": {
+      "bytes": 26750779,
+      "sha256": "086f620d0a38c56f472d0cde9a845b080020a8d852faf724fabcf526527809c6"
+    },
+    "manifests": {
+      "docs/research/phase10.5d1/n5-batch2-enrichment-manifest.json": "ab435345e5a05aa22d7fe556af044a3f318b83e9e8ad4c32f217404da4086803",
+      "docs/research/phase10.5d1/n5-batch3-enrichment-manifest.json": "03f5df7eefaa5cdc9aca89eb5879a71d1331bfcc631786981767a30642e1ec1b",
+      "docs/research/phase10.5d1/n5-batch4-enrichment-manifest.json": "f48cc9f03e5a7eea2e861c71e7dbeb866eb2ef5ee3b8cd5f1ad1963efbfb3e18"
+    },
+    "reviewDocs": {
+      "docs/research/phase10.5d1/OWNER_REVIEW_BATCH2.md": "768ea1c6d5e6d0462db14cff621b468bd9e89773e928a1d68a4c639aa3e84f7b",
+      "docs/research/phase10.5d1/OWNER_REVIEW_BATCH3.md": "fdaec79c24fcc8406cf0bc1a7e97728e5534ae070c5c9b22f312842a6dc4791c",
+      "docs/research/phase10.5d1/OWNER_REVIEW_BATCH4.md": "d4e36685437574ce0178f22678b0b8dd64472d5ff120c4deb708cd47407d0c80",
+      "docs/research/phase10.5d1/NEEDS_EVIDENCE_14_INVESTIGATION.md": "4f86d64b76d2e6ecb732757af9c50723b239009f5d1f92bd2b9d4704c5dc5d81",
+      "docs/research/phase10.5d1/WORKLOAD_AND_SOURCES_BATCHES_2_4.md": "bdae388a2d3913b70212098ca32229c14210858453717805b0d8250adb60cdb1"
+    }
+  },
+  "gates": [
+    { "suite": "scripts/mnemonic_n5_batches24.py --check", "status": "PASS", "validCandidatesTotal": 55, "retainedNeedsEvidenceTotal": 5 },
+    { "suite": "scripts/mnemonic_catalog.py --check", "status": "PASS", "publishedPrimary": 26, "publishedByLevel": { "N4": 2, "N5": 24 } },
+    { "suite": "scripts/mnemonic_catalog.py --check --enrichment b1 b2 b3 b4", "status": "PASS", "enrichmentNodes": 75, "enrichmentItems": 95, "enrichmentPublishedPrimary": 20 },
+    { "suite": "tests/phase10-5d1-n5-batches24.py", "status": "PASS", "tests": 6, "includesSyntheticSequentialB2B3B4": true },
+    { "suite": "scripts/mnemonic_n5_audit.py --check", "status": "PASS", "n5Total": 84 },
+    { "suite": "tests/phase10-5d1-n5-audit.py", "status": "PASS", "tests": 10 },
+    { "suite": "tests/mnemonic-catalog.py", "status": "PASS", "tests": 26 },
+    { "suite": "tests/dictionary-integration.py", "status": "PASS", "tests": 6 },
+    { "suite": "tests/mnemonic-engine.cjs", "status": "PASS" },
+    { "suite": "tests/mnemonic-browser.cjs", "status": "PASS" },
+    { "suite": "tests/mnemonic-approved-pack-browser.cjs", "status": "PASS", "checks": 16 },
+    { "suite": "tests/phase10-5c-mnemonic-ui-browser.cjs", "status": "PASS", "checks": 16, "errors": 0, "http": 0 },
+    { "suite": "tests/phase10-5d1-batch1-browser.cjs", "status": "PASS", "checks": 8, "errors": 0, "http": 0 },
+    { "suite": "tests/rebuild.py", "status": "PASS" }
+  ],
+  "notRun": [
+    "Owner approval and live publication of Batches 2, 3, and 4",
+    "Non-mnemonic / full 59-suite runner (run-dictionary-integration.py) not re-run because no canonical bundle, recognition, practice, graph, or HTML runtime JS changed; mnemonic, integration, browser, and rebuild suites ran directly",
+    "N4-N1 mnemonic content expansion",
+    "Independent linguistic review and longitudinal learner retention study",
+    "Merge, deployment, or external LLM API calls (0)"
+  ]
+}
