@@ -1,0 +1,15 @@
+{
+  "checkedOn": "2026-12-06",
+  "originMain": "6be4d979c7cd31fb794e6427f468f29d1bcbf2a6",
+  "approvedHead": "1b787baae2f8177b9db734160b1a1ea2e4647be7",
+  "trackedFiles": 2439,
+  "catalogVersion": "10.5b-approved-1",
+  "checks": {
+    "mnemonic_catalog_check": "PASS (legacyIds=7149, queue=253, pilot=29, publishedPrimary=6)",
+    "dictionary_integration": "PASS (6/6)",
+    "mnemonic_catalog_tests": "PASS (26/26)",
+    "mnemonic_engine": "PASS (8/8)",
+    "mnemonic_approved_pack_browser": "PASS (16/16)",
+    "phase10_5c_mnemonic_ui_browser": "PASS (16/16)"
+  }
+}

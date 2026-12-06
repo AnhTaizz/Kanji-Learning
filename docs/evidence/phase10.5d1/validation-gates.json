@@ -1,0 +1,33 @@
+{
+  "checkedOn": "2026-12-06",
+  "phase": "10.5D.1",
+  "baselineOriginMain": "6be4d979c7cd31fb794e6427f468f29d1bcbf2a6",
+  "gates": [
+    { "suite": "scripts/mnemonic_n5_audit.py --check", "status": "PASS" },
+    { "suite": "tests/phase10-5d1-n5-audit.py", "status": "PASS", "tests": 5 },
+    { "suite": "scripts/mnemonic_catalog.py --check", "status": "PASS", "legacyIds": 7149, "queue": 253, "pilot": 29, "publishedPrimary": 6 },
+    { "suite": "tests/mnemonic-catalog.py", "status": "PASS", "tests": 26 },
+    { "suite": "tests/dictionary-integration.py", "status": "PASS", "tests": 6 },
+    { "suite": "tests/mnemonic-engine.cjs", "status": "PASS", "checks": 8 },
+    { "suite": "tests/mnemonic-browser.cjs", "status": "PASS", "checks": 8 },
+    { "suite": "tests/mnemonic-approved-pack-browser.cjs", "status": "PASS", "checks": 16 },
+    { "suite": "tests/phase10-5c-mnemonic-ui-browser.cjs", "status": "PASS", "checks": 16 },
+    { "suite": "tests/rebuild.py", "status": "PASS" }
+  ],
+  "preservation": {
+    "dataDirectoryChanged": false,
+    "htmlChanged": false,
+    "ledgerAndSealUnchanged": true,
+    "approvedSixUnchanged": true,
+    "legacyIdsPreserved": 7149,
+    "frozenScriptsAndFsrsUnchanged": true,
+    "canonicalGraphAndJlptUnchanged": true
+  },
+  "notRun": [
+    "Owner content approval / publication",
+    "Remaining 60 unbatched N5 Kanji and N4-N1 expansion",
+    "Human learner retention evaluation",
+    "Independent linguistic review",
+    "External LLM API calls (0)"
+  ]
+}
