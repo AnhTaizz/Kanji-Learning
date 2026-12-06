@@ -16,8 +16,9 @@ import mnemonic_n5_audit as audit
 import mnemonic_n5_batches24 as b24
 
 ACTIVE_26_CHARS = {'休', '聞', '読', '明', '問', '本', '日', '木', '人', '月', '山', '火', '川', '水', '中', '見', '男', '名', '国', '天', '分', '東', '時', '間', '校', '話'}
-RETAINED_5_CHARS = {'毎', '先', '北', '無', '電'}
-PROMOTED_9_CHARS = {'行', '右', '左', '円', '母', '後', '七', '下', '前'}
+RETAINED_1_CHARS = {'無'}
+PROMOTED_13_CHARS = {'行', '右', '左', '円', '母', '後', '七', '下', '前', '毎', '先', '北', '電'}
+EDITED_12_CHARS = {'生', '友', '右', '左', '書', '来', '百', '西', '半', '前', '貼', '南'}
 FROZEN_SCRIPTS = [
     'graph-ui.js',
     'graph-engine.js',
@@ -64,9 +65,9 @@ class Phase105D1Batches24Tests(unittest.TestCase):
 
         self.assertEqual(len(b2_nids), 20)
         self.assertEqual(len(b3_nids), 20)
-        self.assertEqual(len(b4_nids), 15)
-        self.assertEqual(len(ret_nids), 5)
-        self.assertEqual({r['character'] for r in self.summary['retainedNeedsEvidence']}, RETAINED_5_CHARS)
+        self.assertEqual(len(b4_nids), 19)
+        self.assertEqual(len(ret_nids), 1)
+        self.assertEqual({r['character'] for r in self.summary['retainedNeedsEvidence']}, RETAINED_1_CHARS)
 
         groups = [pub_nids, b2_nids, b3_nids, b4_nids, ret_nids]
         for i in range(len(groups)):
@@ -75,9 +76,9 @@ class Phase105D1Batches24Tests(unittest.TestCase):
 
         self.assertEqual(pub_n5_nids | b2_nids | b3_nids | b4_nids | ret_nids, n5_nids)
         b4_chars = {self.resolver.nodes[n]['character'] for n in b4_nids}
-        self.assertTrue(PROMOTED_9_CHARS <= b4_chars)
+        self.assertTrue(PROMOTED_13_CHARS <= b4_chars)
 
-    def test_all_55_candidates_pass_schema_anchors_derivation_ids_and_phonetic_rules(self):
+    def test_all_59_candidates_pass_schema_anchors_derivation_ids_and_editorial_invariants(self):
         res = mc.build_catalog(
             ROOT,
             self.inputs['bundle'],
@@ -89,9 +90,21 @@ class Phase105D1Batches24Tests(unittest.TestCase):
         self.assertEqual(len(res['published']['items']), 26)
         self.assertEqual({self.resolver.nodes[n]['character'] for n in res['published']['nodes']}, ACTIVE_26_CHARS)
 
-        all_candidates = self.b2['items'] + self.b3['items'] + self.b4['items']
-        self.assertEqual(len(all_candidates), 55)
-        for item in all_candidates:
+        all_rows = self.summary['batch2Rows'] + self.summary['batch3Rows'] + self.summary['batch4Rows']
+        active_cids = {r['proposedCandidateId'] for r in all_rows}
+        superseded_cids = {r['supersededCandidateId'] for r in all_rows if r['supersededCandidateId']}
+        self.assertEqual(len(active_cids), 59)
+        self.assertEqual(len(superseded_cids), 12)
+        self.assertEqual({r['character'] for r in all_rows if r['supersededCandidateId']}, EDITED_12_CHARS)
+
+        all_manifest_items = self.b2['items'] + self.b3['items'] + self.b4['items']
+        self.assertEqual(len(all_manifest_items), 71)
+        active_items = [it for it in all_manifest_items if it['id'] in active_cids]
+        prior_items = [it for it in all_manifest_items if it['id'] in superseded_cids]
+        self.assertEqual(len(active_items), 59)
+        self.assertEqual(len(prior_items), 12)
+
+        for item in active_items + prior_items:
             ch = self.resolver.nodes[item['nodeId']]['character']
             self.assertEqual(item['revision'], 1)
             self.assertEqual(item['id'], mc.candidate_id(item['nodeId'], item['textVi']))
@@ -107,7 +120,7 @@ class Phase105D1Batches24Tests(unittest.TestCase):
             for a in item['anchorSpans']:
                 self.assertEqual(item['textVi'][a['startCodepoint']:a['endCodepoint']], f"{a['conceptVi']} ({a['character']})")
 
-        items_by_char = {self.resolver.nodes[it['nodeId']]['character']: it for it in all_candidates}
+        items_by_char = {self.resolver.nodes[it['nodeId']]['character']: it for it in active_items}
         # 何 has 2 corroborated phonetic claims on 可/カ; 語 & 気 must have 0
         ka_claims = items_by_char['何']['relationships']
         self.assertEqual(len(ka_claims), 2)
@@ -122,6 +135,36 @@ class Phase105D1Batches24Tests(unittest.TestCase):
         self.assertEqual(len(ichi_anchors), 1)
         self.assertEqual(ichi_anchors[0]['occurrenceIds'], ['glyph-04e09:o1', 'glyph-04e09:o3', 'glyph-04e09:o4'])
 
+        # Editorial polish invariants
+        tomo = items_by_char['友']
+        mata_anchor = next(a for a in tomo['anchorSpans'] if a['character'] == '又')
+        self.assertEqual(mata_anchor['referenceKind'], 'mnemonic-association')
+
+        han = items_by_char['半']
+        self.assertEqual(han['classification'], 'shape-image')
+        self.assertEqual(han['shapeReview']['imageBasis'], 'simple-glyph')
+
+        mae = items_by_char['前']
+        tsuki_anchor = next(a for a in mae['anchorSpans'] if a['character'] == '月')
+        self.assertEqual(tsuki_anchor['referenceKind'], 'mnemonic-association')
+        self.assertNotIn('mặt trăng', mae['textVi'])
+        self.assertNotIn('vầng trăng', mae['textVi'])
+
+        sho = items_by_char['書']
+        self.assertNotIn('ánh mặt trời', sho['textVi'])
+
+        # Paired 右 & 左 cross-reference each other explicitly
+        self.assertIn('thước thợ', items_by_char['右']['textVi'])
+        self.assertIn('miệng', items_by_char['左']['textVi'])
+        self.assertEqual(next(a for a in items_by_char['左']['anchorSpans'] if a['character'] == '工')['referenceKind'], 'mnemonic-association')
+
+        # 毎・先・北・電 resolutions respect KanjiVG without inventing components
+        for ch in ('毎', '北'):
+            self.assertEqual(items_by_char[ch]['classification'], 'shape-image')
+            self.assertEqual(items_by_char[ch]['shapeReview']['imageBasis'], 'simple-glyph')
+        self.assertEqual([a['character'] for a in items_by_char['先']['anchorSpans'] if a['referenceKind'] != 'target'], ['儿'])
+        self.assertEqual([a['character'] for a in items_by_char['電']['anchorSpans'] if a['referenceKind'] != 'target'], ['雨'])
+
     def test_official_catalog_cli_incremental_and_no_active_leakage(self):
         b1_rel = 'data/mnemonic-enrichment-batches/10.5d1-n5-batch1.json'
         b2_rel = 'docs/research/phase10.5d1/n5-batch2-enrichment-manifest.json'
@@ -130,7 +173,7 @@ class Phase105D1Batches24Tests(unittest.TestCase):
         for manifests_args, exp_nodes in [
             ([b1_rel, b2_rel], 40),
             ([b1_rel, b2_rel, b3_rel], 60),
-            ([b1_rel, b2_rel, b3_rel, b4_rel], 75),
+            ([b1_rel, b2_rel, b3_rel, b4_rel], 79),
         ]:
             cmd = [sys.executable, str(ROOT / 'scripts/mnemonic_catalog.py'), '--check']
             for path in manifests_args:
@@ -150,11 +193,19 @@ class Phase105D1Batches24Tests(unittest.TestCase):
         live_s = original_read(ROOT / 'data/mnemonic-publication-seal.json')
         self.assertEqual(len(live_h['releases']), 2)
 
-        def approve_manifest(manifest, tag):
+        superseded_all = {
+            r['supersededCandidateId']
+            for r in (self.summary['batch2Rows'] + self.summary['batch3Rows'] + self.summary['batch4Rows'])
+            if r['supersededCandidateId']
+        }
+
+        def approve_manifest(manifest, tag, active_cids):
             out = copy.deepcopy(manifest)
             out['releaseCatalogVersion'] = f'10.5d1-synthetic-{tag}'
             approved_items = []
             for base in manifest['items']:
+                if base['id'] not in active_cids:
+                    continue
                 rev2 = copy.deepcopy(base)
                 rev2['revision'] = 2
                 rev2['review'].update(status='approved', authority='owner', reviewer='SYNTHETIC OWNER', decisionRef=f'synthetic-{tag}')
@@ -164,13 +215,13 @@ class Phase105D1Batches24Tests(unittest.TestCase):
             out['items'] = out['items'] + approved_items
             return out
 
-        syn_b2 = approve_manifest(self.b2, 'b2')
-        syn_b3 = approve_manifest(self.b3, 'b3')
-        syn_b4 = approve_manifest(self.b4, 'b4')
+        syn_b2 = approve_manifest(self.b2, 'b2', {r['proposedCandidateId'] for r in self.summary['batch2Rows']})
+        syn_b3 = approve_manifest(self.b3, 'b3', {r['proposedCandidateId'] for r in self.summary['batch3Rows']})
+        syn_b4 = approve_manifest(self.b4, 'b4', {r['proposedCandidateId'] for r in self.summary['batch4Rows']})
 
         cur_h, cur_s = copy.deepcopy(live_h), copy.deepcopy(live_s)
         acc_manifests = [copy.deepcopy(self.b1)]
-        for idx, (syn_m, exp_total, exp_n5) in enumerate([(syn_b2, 46, 44), (syn_b3, 66, 64), (syn_b4, 81, 79)], 2):
+        for syn_m, exp_total, exp_n5 in [(syn_b2, 46, 44), (syn_b3, 66, 64), (syn_b4, 85, 83)]:
             acc_manifests.append(syn_m)
             def _reader(path, h=cur_h, s=cur_s):
                 name = Path(path).name
@@ -196,13 +247,14 @@ class Phase105D1Batches24Tests(unittest.TestCase):
                 res = mc.build_catalog(ROOT, self.inputs['bundle'], self.inputs['legacy'], write=False, enrichment=acc_manifests)
             self.assertEqual(len(res['published']['items']), exp_total)
             self.assertEqual(res['enrichment']['publishedByLevel'], {'N4': 2, 'N5': exp_n5})
-            self.assertEqual(len(res['catalog']['items']), len(res['catalog']['items']) - 0)
             for ch in ACTIVE_26_CHARS:
                 nid = next(r['id'] for r in self.inputs['bundle']['records'] if r['character'] == ch)
                 self.assertIn(nid, res['published']['nodes'])
-            for ch in RETAINED_5_CHARS:
+            for ch in RETAINED_1_CHARS:
                 nid = next(r['id'] for r in self.inputs['bundle']['records'] if r['character'] == ch)
                 self.assertNotIn(nid, res['published']['nodes'])
+            for old_id in superseded_all:
+                self.assertNotIn(old_id, res['published']['items'])
 
     def test_negative_gates_fail_closed(self):
         # 1. Duplicate node across enrichment manifests
@@ -221,7 +273,7 @@ class Phase105D1Batches24Tests(unittest.TestCase):
             mc.build_catalog(ROOT, self.inputs['bundle'], self.inputs['legacy'], write=False, enrichment=[self.b1, bad_b2], use_registry=False)
 
         # 3. Partial occurrence anchor rejected (毎 + 毋 partial)
-        bad_part = copy.deepcopy(self.b4)
+        bad_part = copy.deepcopy(self.b2)
         bad_text = 'Mỗi ngày nhớ mẹ (毋) của mỗi (毎).'
         bad_part['batchNodeIds'].append('kanji-6BCE')
         bad_part['items'].append({
@@ -274,8 +326,8 @@ class Phase105D1Batches24Tests(unittest.TestCase):
         self.assertEqual(proc.returncode, 0, proc.stderr)
         payload = json.loads(proc.stdout)
         self.assertEqual(payload['status'], 'PASS')
-        self.assertEqual(payload['validCandidatesTotal'], 55)
-        self.assertEqual(payload['retainedNeedsEvidenceTotal'], 5)
+        self.assertEqual(payload['validCandidatesTotal'], 59)
+        self.assertEqual(payload['retainedNeedsEvidenceTotal'], 1)
         self.assertEqual(payload['externalLlmApiCalls'], 0)
         self.assertEqual(payload['automaticApprovals'], 0)
         self.assertEqual(payload['publishedPrimaryChanges'], 0)

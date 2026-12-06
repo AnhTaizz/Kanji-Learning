@@ -175,6 +175,7 @@ def compile_batch_item(spec, inputs, resolver, sources, batch_tag):
         }
         image_exc = ''
 
+    supersedes = spec.get('supersedesSpec') or {'id': leg0_id, 'revision': 1}
     item = {
         'id': mc.candidate_id(nid, spec['textVi']),
         'revision': 1,
@@ -202,7 +203,7 @@ def compile_batch_item(spec, inputs, resolver, sources, batch_tag):
         'imageExceptionVi': image_exc,
         'limitationsVi': spec['limitationsVi'],
         'japaneseCompatibility': None,
-        'supersedes': {'id': leg0_id, 'revision': 1},
+        'supersedes': supersedes,
         'derivation': {
             'sourceRef': source_ref,
             'originalTextSha256': mc.digest(src_excerpt['textVi'].encode('utf8')),
@@ -231,6 +232,7 @@ def build_outputs(root=ROOT):
     mc.require(len(published_n5_nids) == 24, f'Expected 24 published N5 primaries, got {len(published_n5_nids)}')
 
     all_candidate_nids = []
+    all_prior_items = []
     manifests = {}
     review_docs = {}
     batch_rows_all = {}
@@ -238,8 +240,22 @@ def build_outputs(root=ROOT):
     for batch_key in ('batch2', 'batch3', 'batch4'):
         bcfg = spec_doc['batches'][batch_key]
         specs = bcfg['candidates']
+        prior_specs = bcfg.get('priorCandidates', [])
         mc.require(1 <= len(specs) <= 20, f'{batch_key} must contain 1..20 items')
-        batch_sources = build_batch_sources(root, inputs, specs, batch_key)
+        batch_sources = build_batch_sources(root, inputs, specs + prior_specs, batch_key)
+
+        prior_items = []
+        prior_by_nid = {}
+        for pspec in prior_specs:
+            pnid = pspec['nodeId']
+            mc.require(pnid not in prior_by_nid, f'Duplicate prior candidate node {pnid} in {batch_key}')
+            pitem, _ = compile_batch_item(pspec, inputs, resolver, batch_sources, batch_key)
+            if pspec.get('preservedPriorId'):
+                mc.require(pitem['id'] == pspec['preservedPriorId'], f'Prior ID mismatch for {pspec["character"]}')
+            mc.require(pitem['review']['status'] == 'candidate' and pitem['review']['decisionRef'] == '', f'Prior auto-approval forbidden: {pspec["character"]}')
+            prior_items.append(pitem)
+            prior_by_nid[pnid] = pitem
+            all_prior_items.append(pitem)
 
         items = []
         rels = []
@@ -255,6 +271,12 @@ def build_outputs(root=ROOT):
             item, reuse_kind = compile_batch_item(spec, inputs, resolver, batch_sources, batch_key)
             mc.require(item['review']['status'] == 'candidate' and item['review']['decisionRef'] == '', f'Auto-approval forbidden: {ch}')
             mc.require(item['shapeReview']['status'] == 'candidate' and item['shapeReview']['decisionRef'] == '', f'Auto shape-approval forbidden: {ch}')
+            ed_status = spec.get('editorialStatus', 'retained-v1')
+            sup_id = None
+            if ed_status == 'edited-review':
+                mc.require(nid in prior_by_nid, f'Missing preserved prior candidate for edited {ch}')
+                sup_id = prior_by_nid[nid]['id']
+                mc.require(item['supersedes'] == {'id': sup_id, 'revision': 1} and item['id'] != sup_id, f'Invalid supersedes link on edited {ch}')
             items.append(item)
             rels.extend(item['relationships'])
 
@@ -277,6 +299,13 @@ def build_outputs(root=ROOT):
                 'itemClassification': item['classification'],
                 'imageBasis': spec.get('imageBasis', ''),
                 'reuseKind': reuse_kind,
+                'editorialStatus': ed_status,
+                'supersededCandidateId': sup_id,
+                'mnemonicAssociationAnchors': [
+                    f"{a['conceptVi']} ({a['character']})"
+                    for a in item['anchorSpans']
+                    if a['referenceKind'] == 'mnemonic-association'
+                ],
                 'variantFlagsInAnchors': sorted({
                     c['character']
                     for a in item['anchorSpans']
@@ -299,6 +328,7 @@ def build_outputs(root=ROOT):
         rows.sort(key=lambda r: r['dependencyRank'])
         order_idx = {r['nodeId']: i for i, r in enumerate(rows)}
         items.sort(key=lambda it: order_idx[it['nodeId']])
+        prior_items.sort(key=lambda it: order_idx[it['nodeId']])
         for idx, r in enumerate(rows, 1):
             r['batchOrder'] = idx
 
@@ -312,7 +342,7 @@ def build_outputs(root=ROOT):
             'scopeLevels': ['N5'],
             'batchNodeIds': [r['nodeId'] for r in rows],
             'sources': batch_sources,
-            'items': items,
+            'items': prior_items + items,
             'preferences': {},
             'relationshipAssertions': rels,
         }
@@ -325,6 +355,7 @@ def build_outputs(root=ROOT):
             'manifestVersion': bcfg['manifestVersion'],
             'titleVi': bcfg['titleVi'],
             'candidateCount': len(rows),
+            'preservedPriorCount': len(prior_items),
             'automaticApprovals': 0,
             'publishedChanges': 0,
             'rows': rows,
@@ -332,8 +363,9 @@ def build_outputs(root=ROOT):
 
     retained = spec_doc['retainedNeedsEvidence']
     retained_nids = [r['nodeId'] for r in retained]
-    mc.require(len(all_candidate_nids) == len(set(all_candidate_nids)) == 55, 'Expected 55 distinct candidate nodes')
-    mc.require(len(retained_nids) == len(set(retained_nids)) == 5, 'Expected 5 distinct retained needs-evidence nodes')
+    mc.require(len(all_candidate_nids) == len(set(all_candidate_nids)) == 59, f'Expected 59 distinct candidate nodes, got {len(all_candidate_nids)}')
+    mc.require(len(all_prior_items) == 12, f'Expected 12 preserved prior candidate revisions, got {len(all_prior_items)}')
+    mc.require(len(retained_nids) == len(set(retained_nids)) == 1, f'Expected 1 retained needs-evidence node, got {len(retained_nids)}')
     mc.require(not (set(all_candidate_nids) & set(retained_nids)), 'Overlap between candidates and retained needs-evidence')
     all_n5_nids = {r['id'] for r in bundle['records'] if r['jlptLevel'] == 'N5'}
     mc.require(published_n5_nids | set(all_candidate_nids) | set(retained_nids) == all_n5_nids, 'Exact 84 N5 partition mismatch')
@@ -354,32 +386,39 @@ def build_outputs(root=ROOT):
             mc.require(cid in official_res['catalog']['items'], f'Candidate missing from catalog: {cid}')
             citem = official_res['catalog']['items'][cid][-1]
             mc.require(mc.primary_eligible(citem, row['character'], resolver, publishing=False), f'primary_eligible failed for {row["character"]}')
+            if row['supersededCandidateId']:
+                mc.require(row['supersededCandidateId'] in official_res['catalog']['items'], f'Preserved prior revision missing from catalog: {row["supersededCandidateId"]}')
+                mc.require(official_res['catalog']['items'][row['supersededCandidateId']][-1]['review']['status'] == 'candidate', 'Prior candidate must stay unapproved')
 
     # Verify investigation coverage of all 14 audit needs-evidence Kanji
     audit_needs = {d['nodeId'] for d in audit_84['dossiers'] if d['classification'] == 'needs-evidence'}
     inv14 = spec_doc['investigated14Summary']
     mc.require({x['nodeId'] for x in inv14} == audit_needs and len(audit_needs) == 14, 'Expected exact 14 needs-evidence items investigated')
     promoted_ids = {x['nodeId'] for x in inv14 if x['verdict'] == 'promoted-batch4'}
-    mc.require(promoted_ids == ({x['nodeId'] for x in batch_rows_all['batch4']} & audit_needs) and len(promoted_ids) == 9, 'Expected 9 promoted in Batch 4')
-    mc.require({x['nodeId'] for x in inv14 if x['verdict'] == 'retained-needs-evidence'} == set(retained_nids), 'Expected 5 retained needs-evidence')
+    mc.require(promoted_ids == ({x['nodeId'] for x in batch_rows_all['batch4']} & audit_needs) and len(promoted_ids) == 13, 'Expected 13 promoted in Batch 4')
+    mc.require({x['nodeId'] for x in inv14 if x['verdict'] == 'retained-needs-evidence'} == set(retained_nids), 'Expected 1 retained needs-evidence (無)')
 
     # Workload & source summary
-    all_items_b24 = [it for k in ('batch2', 'batch3', 'batch4') for it in manifests[k]['items']]
     all_rows_b24 = [r for k in ('batch2', 'batch3', 'batch4') for r in batch_rows_all[k]]
+    active_cids = {r['proposedCandidateId'] for r in all_rows_b24}
+    all_active_items_b24 = [it for k in ('batch2', 'batch3', 'batch4') for it in manifests[k]['items'] if it['id'] in active_cids]
     summary = {
         'schemaVersion': 1,
-        'phase': '10.5D.1',
+        'phase': '10.5D.1-final-review',
         'generatedOn': GENERATED_DATE,
         'publishedBaseline': {'total': 26, 'N5': 24, 'N4': 2},
         'remainingN5': 60,
-        'validCandidatesTotal': len(all_items_b24),
+        'validCandidatesTotal': len(all_active_items_b24),
+        'preservedPriorCandidatesTotal': len(all_prior_items),
         'retainedNeedsEvidenceTotal': len(retained),
-        'batchCounts': {k: len(manifests[k]['items']) for k in ('batch2', 'batch3', 'batch4')},
-        'classificationCountsB24': dict(sorted(collections.Counter(it['classification'] for it in all_items_b24).items())),
+        'batchCounts': {k: len(batch_rows_all[k]) for k in ('batch2', 'batch3', 'batch4')},
+        'editorialStatusCounts': dict(sorted(collections.Counter(r['editorialStatus'] for r in all_rows_b24).items())),
+        'classificationCountsB24': dict(sorted(collections.Counter(it['classification'] for it in all_active_items_b24).items())),
         'reuseCountsB24': dict(sorted(collections.Counter(r['reuseKind'] for r in all_rows_b24).items())),
+        'mnemonicAssociationAnchorCount': sum(len(r['mnemonicAssociationAnchors']) for r in all_rows_b24),
         'phoneticClaimsAdded': sum(r['phoneticClaimsCount'] for r in all_rows_b24),
-        'multiOccurrenceAnchors': sum(1 for it in all_items_b24 for a in it['anchorSpans'] if len(a['occurrenceIds']) > 1),
-        'needsEvidence14Outcome': {'investigated': 14, 'promotedToBatch4': 9, 'retainedNeedsEvidence': 5},
+        'multiOccurrenceAnchors': sum(1 for it in all_active_items_b24 for a in it['anchorSpans'] if len(a['occurrenceIds']) > 1),
+        'needsEvidence14Outcome': {'investigated': 14, 'promotedToBatch4': 13, 'retainedNeedsEvidence': 1, 'retainedCharacters': [r['character'] for r in retained]},
         'officialCatalogValidated': True,
         'externalLlmApiCalls': 0,
         'automaticApprovals': 0,
@@ -408,31 +447,58 @@ def render_batch_review_md(doc, retained=None):
     lines = [
         f"# Owner Content & Shape Review — {doc['titleVi']}",
         '',
-        f"- **Manifest:** `{doc['manifestVersion']}` (`{doc['candidateCount']}` candidate N5)",
+        f"- **Manifest:** `{doc['manifestVersion']}` (`{doc['candidateCount']}` candidate N5 · bảo toàn `{doc.get('preservedPriorCount', 0)}` bản v1 cũ chưa xuất bản)",
         '- **Phê duyệt tự động:** `0` (`review.status: candidate`, `shapeReview.status: candidate`, `decisionRef: ""`)',
         '- **Thay đổi bản đã xuất bản:** `0` (giữ nguyên `26` primary: `24 N5 + 2 N4` của gói `10.5d1-n5-batch1-approved`)',
         '',
-        '| # | Layer/Rank | Kanji | HV / Nghĩa chính | Loại | Cấu tạo KanjiVG | Đề xuất mnemonic tiếng Việt (có anchor) | Nguồn & Lưu ý review | ID candidate |',
-        '| --- | --- | --- | --- | --- | --- | --- | --- | --- |',
+        '## Bảng duyệt nhanh (ưu tiên Kanji, Cấu tạo & Mẹo nhớ)',
+        '',
+        '| # | Kanji (Hán Việt · Nghĩa) | Cấu tạo / Dạng chữ | Mẹo nhớ tiếng Việt đề xuất | Ghi chú duyệt |',
+        '| --- | --- | --- | --- | --- |',
     ]
     for r in doc['rows']:
         m = ', '.join(r['meaningVi'][:3])
-        hv_m = f"**{na.escape_md(r['hanViet'])}**<br>{na.escape_md(m)}"
-        kind = f"`{r['itemClassification']}`" + (f" (`{r['imageBasis']}`)" if r['imageBasis'] else '')
-        flags = f" · Variant neo: {','.join(r['variantFlagsInAnchors'])}" if r['variantFlagsInAnchors'] else ''
-        phon = f" · Biểu âm nguồn: `{r['phoneticClaimsCount']}`" if r['phoneticClaimsCount'] else ''
-        src = r['sourceRefs'][0]['sourceId']
-        note = f"`{src}`{phon}{flags} — {na.escape_md(r['reasonVi'])}"
+        kanji_col = f"**{r['character']}**<br>{na.escape_md(r['hanViet'])} · {na.escape_md(m)}"
+        kind_badge = '`simple-glyph`' if r['imageBasis'] == 'simple-glyph' else ('`no-useful-decomp`' if r['imageBasis'] else '`component-association`')
+        struct_col = f"{na.escape_md(r['structureLabel'])}<br>{kind_badge}"
+        notes = []
+        if r['editorialStatus'] == 'edited-review':
+            notes.append('Đã biên tập lại (bảo toàn v1)')
+        elif r['editorialStatus'] == 'resolved-needs-evidence':
+            notes.append('Giải quyết từ `needs-evidence`')
+        else:
+            notes.append('Giữ bản v1')
+        if r['mnemonicAssociationAnchors']:
+            notes.append('`mnemonic-association`: ' + na.escape_md(', '.join(r['mnemonicAssociationAnchors'])))
+        if r['phoneticClaimsCount']:
+            notes.append(f"Biểu âm nguồn: `{r['phoneticClaimsCount']}`")
         if r['variantFlagsInAnchors']:
-            note += f" ⚠️ {na.escape_md(r['limitationsVi'])}"
+            notes.append('⚠️ variant `' + ','.join(r['variantFlagsInAnchors']) + '`')
+        notes.append(na.escape_md(r['reasonVi']))
         lines.append(
-            f"| {r['batchOrder']} | L{r['dependencyLayer']}/#{r['dependencyRank']} | **{r['character']}** (`{r['nodeId']}`) | {hv_m} | {kind} | {na.escape_md(r['structureLabel'])} | {na.escape_md(r['proposedTextVi'])} | {note} | `{r['proposedCandidateId']}` |"
+            f"| {r['batchOrder']} | {kanji_col} | {struct_col} | {na.escape_md(r['proposedTextVi'])} | {' · '.join(notes)} |"
         )
+
+    lines.extend([
+        '',
+        '<details>',
+        f"<summary>Chi tiết kỹ thuật ({doc['candidateCount']} candidate — ID, bản v1 được bảo toàn, nguồn &amp; giới hạn)</summary>",
+        '',
+        '| # | Kanji (`nodeId`) | Trạng thái biên tập | ID candidate mới | Bản v1 được bảo toàn (`candidate`) | Nguồn &amp; Giới hạn |',
+        '| --- | --- | --- | --- | --- | --- |',
+    ])
+    for r in doc['rows']:
+        sup = f"`{r['supersededCandidateId']}`" if r['supersededCandidateId'] else '—'
+        src = r['sourceRefs'][0]['sourceId']
+        lines.append(
+            f"| {r['batchOrder']} | **{r['character']}** (`{r['nodeId']}`) | `{r['editorialStatus']}` | `{r['proposedCandidateId']}` | {sup} | `{src}` — {na.escape_md(r['limitationsVi'])} |"
+        )
+    lines.extend(['', '</details>'])
 
     if retained:
         lines.extend([
             '',
-            '## 5 Kanji N5 giữ nguyên trạng thái `needs-evidence` (chưa đưa vào manifest Batch 4)',
+            f"## {len(retained)} Kanji N5 giữ nguyên trạng thái `needs-evidence` (chưa đưa vào manifest Batch 4)",
             '',
             '| Kanji | Lý do chưa đủ cơ sở nguồn | Hướng xử lý tiếp theo |',
             '| --- | --- | --- |',
@@ -447,7 +513,7 @@ def render_batch_review_md(doc, retained=None):
         '## Tiêu chí quyết định của Owner',
         '',
         '1. **Mẹo nhớ:** Ngắn, tiếng Việt tự nhiên, liên kết trực tiếp mặt chữ và nghĩa Nhật (không trộn nghĩa HSK hay từ nguyên suy diễn).',
-        '2. **Shape review:** Với `shape-image` xác nhận ngoại lệ đơn khối là dễ nhớ; với `component-association` xác nhận các anchor phản ánh đúng nhóm nét thực tế (đặc biệt lưu ý `前` có cờ `variant` trên `月` và `刂`).',
+        '2. **Shape review & Anchor role:** Với `shape-image` xác nhận ngoại lệ đơn khối là dễ nhớ; phân biệt rõ anchor `mnemonic-association` (`友: bàn tay kia (又)`, `南: chữ thập (十)`, `左: thước thợ (工)`, `前: khung dọc (月)`) với nghĩa từ điển; lưu ý cờ `variant` ở `前` (`月`, `刂`) và `電` (`雨`).',
         '3. Chỉ những chữ được Owner phê duyệt nguyên văn sau bước review mới được xuất bản ở phase tiếp theo.',
         '',
     ])
@@ -455,18 +521,17 @@ def render_batch_review_md(doc, retained=None):
 
 
 def render_needs14_md(spec_doc, audit_84, resolver, batch4_rows):
-    by_nid_audit = {d['nodeId']: d for d in audit_84['dossiers']}
     b4_by_nid = {r['nodeId']: r for r in batch4_rows}
     ret_by_nid = {r['nodeId']: r for r in spec_doc['retainedNeedsEvidence']}
 
     lines = [
-        '# Điều tra 14 Kanji N5 thuộc nhóm `needs-evidence`',
+        '# Điều tra 14 Kanji N5 thuộc nhóm `needs-evidence` (Cập nhật Final Review)',
         '',
         'Kiểm tra cấu tạo thực tế trên KanjiVG (phân biệt `full component`, `variant`, `partial`, và `fragment / stroke cue`), đối chiếu với KANJIDIC2, `n5-source-extracts.json` và `pilot` lịch sử.',
         '',
         '- **Tổng số điều tra:** `14` chữ',
-        '- **Đủ cơ sở đề xuất vào Batch 4 (kèm ranh giới minh bạch):** `9` chữ (`行・右・左・円・母・後・七・下・前`)',
-        '- **Giữ nguyên `needs-evidence` (không ép đủ 60):** `5` chữ (`毎・先・北・無・電`)',
+        '- **Đủ cơ sở đề xuất vào Batch 4 (bao gồm `shape-image` và `stroke cue` hợp chuẩn):** `13` chữ (`行・右・左・円・母・後・七・下・前・毎・先・北・電`)',
+        '- **Giữ nguyên `needs-evidence` (không ép đủ 60):** `1` chữ (`無`)',
         '',
         '| Kanji | Full component (KanjiVG) | Variant / Partial | Nhóm nét chưa gán nhãn (fragment) | Kết luận | Giải trình & đề xuất |',
         '| --- | --- | --- | --- | --- | --- |',
@@ -479,7 +544,7 @@ def render_needs14_md(spec_doc, audit_84, resolver, batch4_rows):
         vp = [f"{c['character']}({'P' if c['partial'] else 'V'},{len(c['strokeIds'])}n)" for c in d['components'] if c['character'] and (c['variant'] or c['partial'])]
         frag = [f"{c['occurrenceId'].split(':')[1]}({len(c['strokeIds'])}n)" for c in d['components'] if c['direct'] and not c['character']]
         if nid in b4_by_nid:
-            verdict_text = f"**Phục hồi vào Batch 4** (`{b4_by_nid[nid]['itemClassification']}`)"
+            verdict_text = f"**Giải quyết vào Batch 4** (`{b4_by_nid[nid]['itemClassification']}`)"
             detail = f"{item['basisVi']} → Đề xuất: \"{b4_by_nid[nid]['proposedTextVi']}\""
         else:
             verdict_text = '**Giữ `needs-evidence`**'
@@ -493,25 +558,27 @@ def render_needs14_md(spec_doc, audit_84, resolver, batch4_rows):
 
 def render_workload_md(summary, manifests):
     lines = [
-        '# Báo cáo nguồn dữ liệu & Workload — N5 Batches 2–4',
+        '# Báo cáo nguồn dữ liệu & Workload — N5 Batches 2–4 (Final Review)',
         '',
         f"- **Baseline đang xuất bản:** `{summary['publishedBaseline']['total']}` primary (`{summary['publishedBaseline']['N5']} N5` + `{summary['publishedBaseline']['N4']} N4`).",
-        f"- **Số N5 còn lại đã rà soát:** `{summary['remainingN5']}` chữ (`{summary['validCandidatesTotal']}` candidate hợp lệ + `{summary['retainedNeedsEvidenceTotal']}` giữ `needs-evidence`).",
+        f"- **Số N5 còn lại đã rà soát:** `{summary['remainingN5']}` chữ (`{summary['validCandidatesTotal']}` candidate hợp lệ + `{summary['preservedPriorCandidatesTotal']}` bản v1 bảo toàn + `{summary['retainedNeedsEvidenceTotal']}` giữ `needs-evidence`: `{'・'.join(summary['needsEvidence14Outcome']['retainedCharacters'])}`).",
         f"- **Phân bổ Batch:** Batch 2 = `{summary['batchCounts']['batch2']}`, Batch 3 = `{summary['batchCounts']['batch3']}`, Batch 4 = `{summary['batchCounts']['batch4']}`.",
+        f"- **Trạng thái biên tập:** `{summary['editorialStatusCounts']}`.",
         f"- **Phân loại đề xuất:** `component-association` = `{summary['classificationCountsB24'].get('component-association', 0)}`, `shape-image` = `{summary['classificationCountsB24'].get('shape-image', 0)}`.",
+        f"- **Anchor `mnemonic-association` tách khỏi nghĩa từ điển:** `{summary['mnemonicAssociationAnchorCount']}`.",
         f"- **Tái sử dụng nguồn:** `{summary['reuseCountsB24']}` (`0` external LLM API calls, `0` tự phê duyệt, `0` thay đổi bản đã xuất bản).",
         f"- **Quan hệ biểu âm có nguồn bổ sung:** `{summary['phoneticClaimsAdded']}` (`何`: `可/カ` đồng thuận `kanji-db-data` & `kanjium`; `語` & `気` chặn suy diễn).",
         f"- **Anchor đa vị trí (multi-occurrence):** `{summary['multiOccurrenceAnchors']}` (`三` neo đủ 3 occurrence của `一`).",
         '',
         '## Manifest & Checksum nguồn tách biệt (chưa kích hoạt xuất bản)',
         '',
-        '| Batch | Manifest Version | Nodes | Source IDs | Source Registry SHA-256 |',
-        '| --- | --- | ---: | --- | --- |',
+        '| Batch | Manifest Version | Nodes | Items (Prior+Active) | Source IDs | Source Registry SHA-256 |',
+        '| --- | --- | ---: | ---: | --- | --- |',
     ]
     for bkey in ('batch2', 'batch3', 'batch4'):
         m = manifests[bkey]
         lines.append(
-            f"| {bkey.upper()} | `{m['manifestVersion']}` | {len(m['batchNodeIds'])} | {', '.join(sorted(m['sources'].keys()))} | `{m['sourceRegistrySha256']}` |"
+            f"| {bkey.upper()} | `{m['manifestVersion']}` | {len(m['batchNodeIds'])} | {len(m['items'])} | {', '.join(sorted(m['sources'].keys()))} | `{m['sourceRegistrySha256']}` |"
         )
     lines.append('')
     return '\n'.join(lines)

@@ -4,14 +4,17 @@
   "releaseCatalogVersion": null,
   "baselineCommit": "791d3eec339726b7773190df06a68d4efd7295ce",
   "legacySha256": "fee9300e00ccdfb6962dc4b912b29c35e22c25d2643f817aaabf0c2390872753",
-  "sourceRegistrySha256": "d08cebd78ae2e3ba111fe5b1540f4dbd85ec1e667d3f4c36680c890be963683e",
+  "sourceRegistrySha256": "8343a1cc7ffdbd88bcb21e62d7a92679b5cde0574bfe4052fb99f7a7a11cb1f1",
   "scopeLevels": [
     "N5"
   ],
   "batchNodeIds": [
     "kanji-884C",
+    "kanji-6BCE",
     "kanji-53F3",
     "kanji-5DE6",
+    "kanji-5148",
+    "kanji-5317",
     "kanji-5186",
     "kanji-6BCD",
     "kanji-5F8C",
@@ -22,6 +25,7 @@
     "kanji-5B66",
     "kanji-66F8",
     "kanji-8CBC",
+    "kanji-96FB",
     "kanji-767E",
     "kanji-8A9E"
   ],
@@ -89,6 +93,22 @@
         "records/kanji-524D/variants/0": {
           "character": "前",
           "textVi": "Hai nét trên như đôi sừng hướng thẳng về phía trước, bên dưới có 月 và dao 刂 cắt mở lối."
+        },
+        "records/kanji-6BCE/variants/0": {
+          "character": "毎",
+          "textVi": "Nhóm 𠂉 đặt trên nhóm 毋 trong nét nguồn: tưởng tượng một chiếc mũ được đội đều đặn mỗi ngày; 毋 không phải chữ mẹ 母."
+        },
+        "records/kanji-5148/variants/0": {
+          "character": "先",
+          "textVi": "Phần trên vươn lên trước trên đôi chân 儿 bước nhanh: người luôn đi trước dẫn đường."
+        },
+        "records/kanji-5317/variants/0": {
+          "character": "北",
+          "textVi": "Phần bên phải có 匕; hãy nhìn hai phía như hai người quay lưng tựa nhau tránh gió bắc."
+        },
+        "records/kanji-96FB/variants/0": {
+          "character": "電",
+          "textVi": "Trên là mây mưa 雨, dưới là tia chớp uốn cong có đuôi móc: sấm sét tạo ra điện."
         }
       },
       "files": {
@@ -126,95 +146,6 @@
     }
   },
   "items": [
-    {
-      "id": "kanji-884C:mnemonic:10.5b:2509ef7be76131c0",
-      "revision": 1,
-      "nodeId": "kanji-884C",
-      "textVi": "Bước chân (彳) tiến dọc hai nét ngang cùng nét móc bên phải để bước đi (行).",
-      "kind": "mnemonic-association",
-      "labelVi": "Cấu tạo & gợi hình",
-      "origin": "assistant-editorial",
-      "transformation": null,
-      "sourceRefs": [
-        {
-          "sourceId": "project-legacy-n5-batch4",
-          "locator": "records/kanji-884C/variants/0"
-        }
-      ],
-      "sourceChangeVi": "Nâng cấp từ trạng thái needs-evidence: giữ nguyên ý bước chân của legacy nhưng KHÔNG tự tạo thành phần 亍 như Kai vì nhóm phải o3 không có nodeId trong KanjiVG; mô tả 3 nét phải như dấu hiệu hình nét, neo 彳 (o1) + đi (行).",
-      "anchorSpans": [
-        {
-          "startCodepoint": 0,
-          "endCodepoint": 13,
-          "conceptVi": "Bước chân",
-          "character": "彳",
-          "referenceKind": "physical-component",
-          "evidenceRefs": [
-            {
-              "sourceId": "kanjivg",
-              "locator": "0884c.svg#kvg:0884c-g1"
-            }
-          ],
-          "occurrenceIds": [
-            "glyph-0884c:o1"
-          ]
-        },
-        {
-          "startCodepoint": 67,
-          "endCodepoint": 73,
-          "conceptVi": "đi",
-          "character": "行",
-          "referenceKind": "target",
-          "evidenceRefs": [
-            {
-              "sourceId": "kanjidic2",
-              "locator": "行"
-            }
-          ],
-          "occurrenceIds": []
-        }
-      ],
-      "relationships": [],
-      "review": {
-        "status": "candidate",
-        "authority": "assistant-screening",
-        "reviewer": "coding-assistant; owner approval pending",
-        "date": "2026-12-06",
-        "decisionRef": "",
-        "rationaleVi": "Tận dụng trọn vẹn thành phần có nguồn 彳 và giữ phần phải ở mức mô tả hình nét hợp chuẩn."
-      },
-      "classification": "component-association",
-      "shapeLinkVi": "Bên trái 彳 (3 nét, non-variant) đi cùng phần bên phải (hai nét ngang và một nét sổ móc chưa gán nhãn trong KanjiVG).",
-      "shapeReview": {
-        "status": "candidate",
-        "authority": "assistant-screening",
-        "reviewer": "coding-assistant; owner shape review pending",
-        "date": "2026-12-06",
-        "decisionRef": "",
-        "coverage": "sufficient",
-        "reconstructionVi": "Bên trái 彳 (3 nét, non-variant) đi cùng phần bên phải (hai nét ngang và một nét sổ móc chưa gán nhãn trong KanjiVG).",
-        "usefulAnchorOccurrenceIds": [
-          "glyph-0884c:o1"
-        ],
-        "featureStrokeIds": [],
-        "imageBasis": ""
-      },
-      "imageExceptionVi": "",
-      "limitationsVi": "Nhóm bên phải o3 (3 nét) trong KanjiVG là fragment chưa gán nodeId (không sử dụng 亍 như Kai); chưa được owner phê duyệt.",
-      "japaneseCompatibility": null,
-      "supersedes": {
-        "id": "kanji-884C:mnemonic:component-story",
-        "revision": 1
-      },
-      "derivation": {
-        "sourceRef": {
-          "sourceId": "project-legacy-n5-batch4",
-          "locator": "records/kanji-884C/variants/0"
-        },
-        "originalTextSha256": "8d56839cf7ebb196c7fbc70545de7c59530153fb4b7448983f711c2a4bf2c799",
-        "modificationsVi": "Nâng cấp từ trạng thái needs-evidence: giữ nguyên ý bước chân của legacy nhưng KHÔNG tự tạo thành phần 亍 như Kai vì nhóm phải o3 không có nodeId trong KanjiVG; mô tả 3 nét phải như dấu hiệu hình nét, neo 彳 (o1) + đi (行)."
-      }
-    },
     {
       "id": "kanji-53F3:mnemonic:10.5b:965caf53e4bace2a",
       "revision": 1,
@@ -391,6 +322,1030 @@
         },
         "originalTextSha256": "755406efa87660592c67ff1f6c2b5bf6d7269c446404b69fa7250e6b53d5beb1",
         "modificationsVi": "Nâng cấp từ needs-evidence theo legacy: KHÔNG neo 𠂇 như Kai vì nhóm trên o1 là fragment trong KanjiVG; giữ mô tả hai nét chéo trên và neo đầy đủ thước thợ 工 (3 nét), gắn bên trái (左)."
+      }
+    },
+    {
+      "id": "kanji-524D:mnemonic:10.5b:0225fea0ac9b9d33",
+      "revision": 1,
+      "nodeId": "kanji-524D",
+      "textVi": "Dưới hai nét chấm trên vạch ngang, con dao (刂) mở lối dưới vầng trăng (月) tiến về phía trước (前).",
+      "kind": "mnemonic-association",
+      "labelVi": "Cấu tạo & gợi hình",
+      "origin": "assistant-editorial",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n5-batch4",
+          "locator": "records/kanji-524D/variants/0"
+        }
+      ],
+      "sourceChangeVi": "Nâng cấp từ needs-evidence dựa theo legacy: dùng đúng mô tả hình nét cho phần đỉnh (hai nét chấm trên vạch ngang 3 nét vì 八 là variant ở nhóm o1) và neo 2 thành phần lồng có vị trí rõ là 月 (Batch 1, có cờ variant nguồn trên thân chữ cổ) + 刂 (con dao, có cờ variant), gắn phía trước (前).",
+      "anchorSpans": [
+        {
+          "startCodepoint": 35,
+          "endCodepoint": 46,
+          "conceptVi": "con dao",
+          "character": "刂",
+          "referenceKind": "physical-component",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "0524d.svg#kvg:0524d-g5"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-0524d:o5"
+          ]
+        },
+        {
+          "startCodepoint": 59,
+          "endCodepoint": 73,
+          "conceptVi": "vầng trăng",
+          "character": "月",
+          "referenceKind": "physical-component",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "0524d.svg#kvg:0524d-g4"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-0524d:o4"
+          ]
+        },
+        {
+          "startCodepoint": 82,
+          "endCodepoint": 96,
+          "conceptVi": "phía trước",
+          "character": "前",
+          "referenceKind": "target",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjidic2",
+              "locator": "前"
+            }
+          ],
+          "occurrenceIds": []
+        }
+      ],
+      "relationships": [],
+      "review": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner approval pending",
+        "date": "2026-12-06",
+        "decisionRef": "",
+        "rationaleVi": "Phủ trọn 9 nét với hai hình ảnh quen thuộc từ legacy và công khai rõ cờ variant nguồn để owner quyết định."
+      },
+      "classification": "component-association",
+      "shapeLinkVi": "Phần đầu o1 (hai nét chấm + nét ngang = 3 nét), góc dưới trái 月 (o4, 4 nét, var:True) và góc dưới phải 刂 (o5, 2 nét, var:True), đủ 9/9 nét.",
+      "shapeReview": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner shape review pending",
+        "date": "2026-12-06",
+        "decisionRef": "",
+        "coverage": "sufficient",
+        "reconstructionVi": "Phần đầu o1 (hai nét chấm + nét ngang = 3 nét), góc dưới trái 月 (o4, 4 nét, var:True) và góc dưới phải 刂 (o5, 2 nét, var:True), đủ 9/9 nét.",
+        "usefulAnchorOccurrenceIds": [
+          "glyph-0524d:o5",
+          "glyph-0524d:o4"
+        ],
+        "featureStrokeIds": [],
+        "imageBasis": ""
+      },
+      "imageExceptionVi": "",
+      "limitationsVi": "Lưu ý review đặc biệt: hai thành phần được neo 月 (o4) và 刂 (o5) đều mang cờ variant:True trong KanjiVG (dạng cổ/nằm ở phần lồng); không gán ngữ nghĩa 'đôi sừng' hay 'số tám' cho phần đỉnh; chờ owner cân nhắc khi duyệt Batch 4.",
+      "japaneseCompatibility": null,
+      "supersedes": {
+        "id": "kanji-524D:mnemonic:component-story",
+        "revision": 1
+      },
+      "derivation": {
+        "sourceRef": {
+          "sourceId": "project-legacy-n5-batch4",
+          "locator": "records/kanji-524D/variants/0"
+        },
+        "originalTextSha256": "2e13370e2fedde6130a01588567cc633bf5959f00ecee581a55e98157b3a3f28",
+        "modificationsVi": "Nâng cấp từ needs-evidence dựa theo legacy: dùng đúng mô tả hình nét cho phần đỉnh (hai nét chấm trên vạch ngang 3 nét vì 八 là variant ở nhóm o1) và neo 2 thành phần lồng có vị trí rõ là 月 (Batch 1, có cờ variant nguồn trên thân chữ cổ) + 刂 (con dao, có cờ variant), gắn phía trước (前)."
+      }
+    },
+    {
+      "id": "kanji-6765:mnemonic:10.5b:c7e3ffcb0be08c4d",
+      "revision": 1,
+      "nodeId": "kanji-6765",
+      "textVi": "Trên dáng bông gạo (米) thêm một nét ngang trên đỉnh báo mùa gặt sắp đến (来).",
+      "kind": "mnemonic-association",
+      "labelVi": "Cấu tạo & gợi hình",
+      "origin": "assistant-editorial",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n5-batch4",
+          "locator": "records/kanji-6765/variants/0"
+        }
+      ],
+      "sourceChangeVi": "Chỉnh gọn từ legacy neo thành phần trực tiếp duy nhất trong KanjiVG là 米 (6 nét) và nêu nét ngang đầu tiên s1 như dấu hiệu hình nét, gắn đến (来).",
+      "anchorSpans": [
+        {
+          "startCodepoint": 10,
+          "endCodepoint": 22,
+          "conceptVi": "bông gạo",
+          "character": "米",
+          "referenceKind": "physical-component",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "06765.svg#kvg:06765-g1"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-06765:o1"
+          ]
+        },
+        {
+          "startCodepoint": 68,
+          "endCodepoint": 75,
+          "conceptVi": "đến",
+          "character": "来",
+          "referenceKind": "target",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjidic2",
+              "locator": "来"
+            }
+          ],
+          "occurrenceIds": []
+        }
+      ],
+      "relationships": [],
+      "review": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner approval pending",
+        "date": "2026-12-06",
+        "decisionRef": "",
+        "rationaleVi": "Theo sát cây cấu tạo KanjiVG để click vào 米 là sáng đúng 6 nét của 米."
+      },
+      "classification": "component-association",
+      "shapeLinkVi": "Nét ngang trên cùng (s1) phủ lên khối 米 (6 nét gồm nét chấm–phẩy trên thân 木), đủ 7/7 nét.",
+      "shapeReview": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner shape review pending",
+        "date": "2026-12-06",
+        "decisionRef": "",
+        "coverage": "sufficient",
+        "reconstructionVi": "Nét ngang trên cùng (s1) phủ lên khối 米 (6 nét gồm nét chấm–phẩy trên thân 木), đủ 7/7 nét.",
+        "usefulAnchorOccurrenceIds": [
+          "glyph-06765:o1"
+        ],
+        "featureStrokeIds": [],
+        "imageBasis": ""
+      },
+      "imageExceptionVi": "",
+      "limitationsVi": "Giải quyết mâu thuẫn giữa Kai (coi là 木) và KanjiVG (phân rã trực tiếp là nét ngang + 米); chưa được owner phê duyệt.",
+      "japaneseCompatibility": null,
+      "supersedes": {
+        "id": "kanji-6765:mnemonic:component-story",
+        "revision": 1
+      },
+      "derivation": {
+        "sourceRef": {
+          "sourceId": "project-legacy-n5-batch4",
+          "locator": "records/kanji-6765/variants/0"
+        },
+        "originalTextSha256": "0c88840e8c5319a6cb09483e44a855fb1a31e1cef8be5c4b98ad2cde236a01b2",
+        "modificationsVi": "Chỉnh gọn từ legacy neo thành phần trực tiếp duy nhất trong KanjiVG là 米 (6 nét) và nêu nét ngang đầu tiên s1 như dấu hiệu hình nét, gắn đến (来)."
+      }
+    },
+    {
+      "id": "kanji-66F8:mnemonic:10.5b:8f208e796b656c1a",
+      "revision": 1,
+      "nodeId": "kanji-66F8",
+      "textVi": "Cầm cây bút lông (聿) đặt trên ánh mặt trời (日) để ngồi viết (書).",
+      "kind": "mnemonic-association",
+      "labelVi": "Cấu tạo & gợi hình",
+      "origin": "assistant-editorial",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n5-batch4",
+          "locator": "records/kanji-66F8/variants/0"
+        }
+      ],
+      "sourceChangeVi": "Theo ghi chú pilot Phase 10.5A/B bỏ sự đánh đồng trang giấy để giữ nguyên nhãn vật lý thật của 聿 (bút lông) và 日 (mặt trời, Batch 1), gắn viết (書).",
+      "anchorSpans": [
+        {
+          "startCodepoint": 4,
+          "endCodepoint": 20,
+          "conceptVi": "cây bút lông",
+          "character": "聿",
+          "referenceKind": "physical-component",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "066f8.svg#kvg:066f8-g1"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-066f8:o1"
+          ]
+        },
+        {
+          "startCodepoint": 34,
+          "endCodepoint": 46,
+          "conceptVi": "mặt trời",
+          "character": "日",
+          "referenceKind": "physical-component",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "066f8.svg#kvg:066f8-g4"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-066f8:o4"
+          ]
+        },
+        {
+          "startCodepoint": 55,
+          "endCodepoint": 63,
+          "conceptVi": "viết",
+          "character": "書",
+          "referenceKind": "target",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjidic2",
+              "locator": "書"
+            }
+          ],
+          "occurrenceIds": []
+        }
+      ],
+      "relationships": [],
+      "review": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner approval pending",
+        "date": "2026-12-06",
+        "decisionRef": "",
+        "rationaleVi": "Khắc phục đúng điểm cảnh báo của pilot và tận dụng 日 đã xuất bản ở Batch 1."
+      },
+      "classification": "component-association",
+      "shapeLinkVi": "Phần trên 聿 (6 nét), phần dưới 日 (4 nét, Batch 1), phủ đủ 10/10 nét.",
+      "shapeReview": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner shape review pending",
+        "date": "2026-12-06",
+        "decisionRef": "",
+        "coverage": "sufficient",
+        "reconstructionVi": "Phần trên 聿 (6 nét), phần dưới 日 (4 nét, Batch 1), phủ đủ 10/10 nét.",
+        "usefulAnchorOccurrenceIds": [
+          "glyph-066f8:o1",
+          "glyph-066f8:o4"
+        ],
+        "featureStrokeIds": [],
+        "imageBasis": ""
+      },
+      "imageExceptionVi": "",
+      "limitationsVi": "Liên tưởng học tập giữ đúng nghĩa nhãn vật lý nguồn (không suy diễn 日 là trang giấy); chưa được owner phê duyệt.",
+      "japaneseCompatibility": null,
+      "supersedes": {
+        "id": "kanji-66F8:mnemonic:component-story",
+        "revision": 1
+      },
+      "derivation": {
+        "sourceRef": {
+          "sourceId": "project-legacy-n5-batch4",
+          "locator": "records/kanji-66F8/variants/0"
+        },
+        "originalTextSha256": "2cc465d3a728ee55b479f452a5c9d8c8d56bb409fb8eef8e93e8ca5fba424546",
+        "modificationsVi": "Theo ghi chú pilot Phase 10.5A/B bỏ sự đánh đồng trang giấy để giữ nguyên nhãn vật lý thật của 聿 (bút lông) và 日 (mặt trời, Batch 1), gắn viết (書)."
+      }
+    },
+    {
+      "id": "kanji-8CBC:mnemonic:10.5b:15a2f0d3cf04e074",
+      "revision": 1,
+      "nodeId": "kanji-8CBC",
+      "textVi": "Vỏ sò (貝) đi cùng dấu chiếm chỗ (占) như nhãn giá được dán (貼) lên món hàng.",
+      "kind": "mnemonic-association",
+      "labelVi": "Cấu tạo & gợi hình",
+      "origin": "assistant-editorial",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n5-batch4",
+          "locator": "records/kanji-8CBC/variants/0"
+        }
+      ],
+      "sourceChangeVi": "Giữ nguyên hình ảnh vỏ sò 貝 + chiếm chỗ 占 từ legacy và gắn đầy đủ 2 anchor thành phần + target anchor dán (貼).",
+      "anchorSpans": [
+        {
+          "startCodepoint": 0,
+          "endCodepoint": 9,
+          "conceptVi": "Vỏ sò",
+          "character": "貝",
+          "referenceKind": "physical-component",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "08cbc.svg#kvg:08cbc-g1"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-08cbc:o1"
+          ]
+        },
+        {
+          "startCodepoint": 18,
+          "endCodepoint": 35,
+          "conceptVi": "dấu chiếm chỗ",
+          "character": "占",
+          "referenceKind": "physical-component",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "08cbc.svg#kvg:08cbc-g4"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-08cbc:o4"
+          ]
+        },
+        {
+          "startCodepoint": 54,
+          "endCodepoint": 61,
+          "conceptVi": "dán",
+          "character": "貼",
+          "referenceKind": "target",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjidic2",
+              "locator": "貼"
+            }
+          ],
+          "occurrenceIds": []
+        }
+      ],
+      "relationships": [],
+      "review": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner approval pending",
+        "date": "2026-12-06",
+        "decisionRef": "",
+        "rationaleVi": "Câu ngắn rõ, neo đủ cả hai nửa 7 + 5 = 12 nét."
+      },
+      "classification": "component-association",
+      "shapeLinkVi": "Bên trái 貝 (7 nét), bên phải 占 (5 nét = 卜 + 口), phủ trọn 12/12 nét.",
+      "shapeReview": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner shape review pending",
+        "date": "2026-12-06",
+        "decisionRef": "",
+        "coverage": "sufficient",
+        "reconstructionVi": "Bên trái 貝 (7 nét), bên phải 占 (5 nét = 卜 + 口), phủ trọn 12/12 nét.",
+        "usefulAnchorOccurrenceIds": [
+          "glyph-08cbc:o1",
+          "glyph-08cbc:o4"
+        ],
+        "featureStrokeIds": [],
+        "imageBasis": ""
+      },
+      "imageExceptionVi": "",
+      "limitationsVi": "Liên tưởng học tập theo nghĩa từ điển của 貝 ('động vật có vỏ, sò') và 占 ('chiếm, bói toán'); chưa được owner phê duyệt.",
+      "japaneseCompatibility": null,
+      "supersedes": {
+        "id": "kanji-8CBC:mnemonic:component-story",
+        "revision": 1
+      },
+      "derivation": {
+        "sourceRef": {
+          "sourceId": "project-legacy-n5-batch4",
+          "locator": "records/kanji-8CBC/variants/0"
+        },
+        "originalTextSha256": "a7dd6ee6485af490a1236a73728c76a65833d5930648a4a25b7d8b8b0edd7560",
+        "modificationsVi": "Giữ nguyên hình ảnh vỏ sò 貝 + chiếm chỗ 占 từ legacy và gắn đầy đủ 2 anchor thành phần + target anchor dán (貼)."
+      }
+    },
+    {
+      "id": "kanji-767E:mnemonic:10.5b:4a7a5dae66aa9dab",
+      "revision": 1,
+      "nodeId": "kanji-767E",
+      "textVi": "Đặt nét một (一) lên trên chữ trắng (白) như bài giấy trắng đạt tròn một trăm (百).",
+      "kind": "mnemonic-association",
+      "labelVi": "Cấu tạo & gợi hình",
+      "origin": "assistant-editorial",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n5-batch4",
+          "locator": "data/characters.json#/287"
+        }
+      ],
+      "sourceChangeVi": "Kết hợp ý 一 + 白 từ Kai CC BY 4.0 với hình ảnh bài giấy trắng điểm 100 quen thuộc của legacy, gắn một trăm (百).",
+      "anchorSpans": [
+        {
+          "startCodepoint": 4,
+          "endCodepoint": 15,
+          "conceptVi": "nét một",
+          "character": "一",
+          "referenceKind": "physical-component",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "0767e.svg#kvg:0767e-g1"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-0767e:o1"
+          ]
+        },
+        {
+          "startCodepoint": 29,
+          "endCodepoint": 38,
+          "conceptVi": "trắng",
+          "character": "白",
+          "referenceKind": "physical-component",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "0767e.svg#kvg:0767e-g2"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-0767e:o2"
+          ]
+        },
+        {
+          "startCodepoint": 67,
+          "endCodepoint": 79,
+          "conceptVi": "một trăm",
+          "character": "百",
+          "referenceKind": "target",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjidic2",
+              "locator": "百"
+            }
+          ],
+          "occurrenceIds": []
+        }
+      ],
+      "relationships": [],
+      "review": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner approval pending",
+        "date": "2026-12-06",
+        "decisionRef": "",
+        "rationaleVi": "Phủ trọn 6/6 nét với hình ảnh gần gũi."
+      },
+      "classification": "component-association",
+      "shapeLinkVi": "Nét ngang trên cùng 一 (o1, 1 nét) đặt trên thành phần 白 (o2, 5 nét), phủ trọn 6/6 nét.",
+      "shapeReview": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner shape review pending",
+        "date": "2026-12-06",
+        "decisionRef": "",
+        "coverage": "sufficient",
+        "reconstructionVi": "Nét ngang trên cùng 一 (o1, 1 nét) đặt trên thành phần 白 (o2, 5 nét), phủ trọn 6/6 nét.",
+        "usefulAnchorOccurrenceIds": [
+          "glyph-0767e:o1",
+          "glyph-0767e:o2"
+        ],
+        "featureStrokeIds": [],
+        "imageBasis": ""
+      },
+      "imageExceptionVi": "",
+      "limitationsVi": "Liên tưởng học tập dùng thành phần 白 (được review ở Batch 3); chưa được owner phê duyệt.",
+      "japaneseCompatibility": null,
+      "supersedes": {
+        "id": "kanji-767E:mnemonic:component-story",
+        "revision": 1
+      },
+      "derivation": {
+        "sourceRef": {
+          "sourceId": "licensed-kai-n5-batch4",
+          "locator": "data/characters.json#/287"
+        },
+        "originalTextSha256": "35496438dd11d2f116178982553d11cd45d8328d4832b5ea121aef41a327bc0c",
+        "modificationsVi": "Kết hợp ý 一 + 白 từ Kai CC BY 4.0 với hình ảnh bài giấy trắng điểm 100 quen thuộc của legacy, gắn một trăm (百)."
+      }
+    },
+    {
+      "id": "kanji-884C:mnemonic:10.5b:2509ef7be76131c0",
+      "revision": 1,
+      "nodeId": "kanji-884C",
+      "textVi": "Bước chân (彳) tiến dọc hai nét ngang cùng nét móc bên phải để bước đi (行).",
+      "kind": "mnemonic-association",
+      "labelVi": "Cấu tạo & gợi hình",
+      "origin": "assistant-editorial",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n5-batch4",
+          "locator": "records/kanji-884C/variants/0"
+        }
+      ],
+      "sourceChangeVi": "Nâng cấp từ trạng thái needs-evidence: giữ nguyên ý bước chân của legacy nhưng KHÔNG tự tạo thành phần 亍 như Kai vì nhóm phải o3 không có nodeId trong KanjiVG; mô tả 3 nét phải như dấu hiệu hình nét, neo 彳 (o1) + đi (行).",
+      "anchorSpans": [
+        {
+          "startCodepoint": 0,
+          "endCodepoint": 13,
+          "conceptVi": "Bước chân",
+          "character": "彳",
+          "referenceKind": "physical-component",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "0884c.svg#kvg:0884c-g1"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-0884c:o1"
+          ]
+        },
+        {
+          "startCodepoint": 67,
+          "endCodepoint": 73,
+          "conceptVi": "đi",
+          "character": "行",
+          "referenceKind": "target",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjidic2",
+              "locator": "行"
+            }
+          ],
+          "occurrenceIds": []
+        }
+      ],
+      "relationships": [],
+      "review": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner approval pending",
+        "date": "2026-12-06",
+        "decisionRef": "",
+        "rationaleVi": "Tận dụng trọn vẹn thành phần có nguồn 彳 và giữ phần phải ở mức mô tả hình nét hợp chuẩn."
+      },
+      "classification": "component-association",
+      "shapeLinkVi": "Bên trái 彳 (3 nét, non-variant) đi cùng phần bên phải (hai nét ngang và một nét sổ móc chưa gán nhãn trong KanjiVG).",
+      "shapeReview": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner shape review pending",
+        "date": "2026-12-06",
+        "decisionRef": "",
+        "coverage": "sufficient",
+        "reconstructionVi": "Bên trái 彳 (3 nét, non-variant) đi cùng phần bên phải (hai nét ngang và một nét sổ móc chưa gán nhãn trong KanjiVG).",
+        "usefulAnchorOccurrenceIds": [
+          "glyph-0884c:o1"
+        ],
+        "featureStrokeIds": [],
+        "imageBasis": ""
+      },
+      "imageExceptionVi": "",
+      "limitationsVi": "Nhóm bên phải o3 (3 nét) trong KanjiVG là fragment chưa gán nodeId (không sử dụng 亍 như Kai); chưa được owner phê duyệt.",
+      "japaneseCompatibility": null,
+      "supersedes": {
+        "id": "kanji-884C:mnemonic:component-story",
+        "revision": 1
+      },
+      "derivation": {
+        "sourceRef": {
+          "sourceId": "project-legacy-n5-batch4",
+          "locator": "records/kanji-884C/variants/0"
+        },
+        "originalTextSha256": "8d56839cf7ebb196c7fbc70545de7c59530153fb4b7448983f711c2a4bf2c799",
+        "modificationsVi": "Nâng cấp từ trạng thái needs-evidence: giữ nguyên ý bước chân của legacy nhưng KHÔNG tự tạo thành phần 亍 như Kai vì nhóm phải o3 không có nodeId trong KanjiVG; mô tả 3 nét phải như dấu hiệu hình nét, neo 彳 (o1) + đi (行)."
+      }
+    },
+    {
+      "id": "kanji-6BCE:mnemonic:10.5b:0b2a02eb3b6d7a77",
+      "revision": 1,
+      "nodeId": "kanji-6BCE",
+      "textVi": "Mái phẩy ngang đội trên khung chữ nhật có vạch dọc và nét ngang xuyên qua như tờ lịch lật đều mỗi (毎) ngày.",
+      "kind": "visual-association",
+      "labelVi": "Gợi hình",
+      "origin": "assistant-editorial",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n5-batch4",
+          "locator": "records/kanji-6BCE/variants/0"
+        }
+      ],
+      "sourceChangeVi": "Giải quyết từ needs-evidence sang shape-image (simple-glyph 6 nét): dùng mô tả đủ cả 6 nét (mái phẩy–ngang s1–s2 và khung bốn nét phía dưới s3–s6) gắn hình tờ lịch lật đều mỗi (毎) ngày; KHÔNG neo partial 毋 hay 𠂉 rỗng nghĩa nguồn.",
+      "anchorSpans": [
+        {
+          "startCodepoint": 94,
+          "endCodepoint": 101,
+          "conceptVi": "mỗi",
+          "character": "毎",
+          "referenceKind": "target",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjidic2",
+              "locator": "毎"
+            }
+          ],
+          "occurrenceIds": []
+        }
+      ],
+      "relationships": [],
+      "review": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner approval pending",
+        "date": "2026-12-06",
+        "decisionRef": "",
+        "rationaleVi": "Chuyển hợp lệ bằng simple-glyph 6 nét bám đúng cấu tạo từng nét s1–s6 mà không nới lỏng validation."
+      },
+      "classification": "shape-image",
+      "shapeLinkVi": "Chữ đơn 6 nét (simple-glyph): mái phẩy–ngang (s1–s2) đội trên khung chữ nhật gập–móc có trục dọc và nét ngang xuyên giữa (s3–s6).",
+      "shapeReview": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner shape review pending",
+        "date": "2026-12-06",
+        "decisionRef": "",
+        "coverage": "sufficient",
+        "reconstructionVi": "Chữ đơn 6 nét (simple-glyph): mái phẩy–ngang (s1–s2) đội trên khung chữ nhật gập–móc có trục dọc và nét ngang xuyên giữa (s3–s6).",
+        "usefulAnchorOccurrenceIds": [],
+        "featureStrokeIds": [
+          "kvg:06bce-s1",
+          "kvg:06bce-s2",
+          "kvg:06bce-s3",
+          "kvg:06bce-s4",
+          "kvg:06bce-s5",
+          "kvg:06bce-s6"
+        ],
+        "imageBasis": "simple-glyph"
+      },
+      "imageExceptionVi": "Chữ đơn 6 nét (simple-glyph): mái phẩy–ngang (s1–s2) đội trên khung chữ nhật gập–móc có trục dọc và nét ngang xuyên giữa (s3–s6).",
+      "limitationsVi": "Giải trình needs-evidence: 𠂉 thiếu nghĩa Việt trong kanji.json và 毋 bị đánh dấu partial=true nên dùng ngoại lệ simple-glyph 6 nét, không tạo anchor giả hay liên hệ nghĩa từ nguyên với 'mẹ'; chưa được owner phê duyệt.",
+      "japaneseCompatibility": null,
+      "supersedes": {
+        "id": "kanji-6BCE:mnemonic:component-story",
+        "revision": 1
+      },
+      "derivation": {
+        "sourceRef": {
+          "sourceId": "project-legacy-n5-batch4",
+          "locator": "records/kanji-6BCE/variants/0"
+        },
+        "originalTextSha256": "cbb6ccab1f7bd8ced8e55be280741bac4e503429d82fa3b1f03d8079e9855264",
+        "modificationsVi": "Giải quyết từ needs-evidence sang shape-image (simple-glyph 6 nét): dùng mô tả đủ cả 6 nét (mái phẩy–ngang s1–s2 và khung bốn nét phía dưới s3–s6) gắn hình tờ lịch lật đều mỗi (毎) ngày; KHÔNG neo partial 毋 hay 𠂉 rỗng nghĩa nguồn."
+      }
+    },
+    {
+      "id": "kanji-53F3:mnemonic:10.5b:e9598d82e0e675d5",
+      "revision": 1,
+      "nodeId": "kanji-53F3",
+      "textVi": "Dưới hai nét chéo là miệng (口): tay đưa thức ăn lên miệng là bên phải (右), khác với bên trái cầm thước thợ.",
+      "kind": "mnemonic-association",
+      "labelVi": "Cấu tạo & gợi hình",
+      "origin": "assistant-editorial",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n5-batch4",
+          "locator": "records/kanji-53F3/variants/0"
+        }
+      ],
+      "sourceChangeVi": "Biên tập thành cặp đối chiếu trực tiếp với 左 theo phản hồi review: phân biệt miệng (口) của bên phải (右) với thước thợ (工) của bên trái; giữ hai nét chéo trên ở mức dấu hiệu nét vì 丆 chưa có nghĩa Việt nguồn; bảo toàn bản v1.",
+      "anchorSpans": [
+        {
+          "startCodepoint": 21,
+          "endCodepoint": 30,
+          "conceptVi": "miệng",
+          "character": "口",
+          "referenceKind": "physical-component",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "053f3.svg#kvg:053f3-g2"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-053f3:o2"
+          ]
+        },
+        {
+          "startCodepoint": 61,
+          "endCodepoint": 73,
+          "conceptVi": "bên phải",
+          "character": "右",
+          "referenceKind": "target",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjidic2",
+              "locator": "右"
+            }
+          ],
+          "occurrenceIds": []
+        }
+      ],
+      "relationships": [],
+      "review": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner approval pending",
+        "date": "2026-12-06",
+        "decisionRef": "",
+        "rationaleVi": "Tạo cặp đối chiếu trực quan giúp phân biệt hai chữ hay nhầm 右 / 左."
+      },
+      "classification": "component-association",
+      "shapeLinkVi": "Hai nét phẩy–ngang phía trên (o1 丆 trong KanjiVG thiếu nghĩa Việt nên mô tả như nét chéo, viết phẩy trước ngang sau) đặt trên thành phần đầy đủ 口 (3 nét).",
+      "shapeReview": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner shape review pending",
+        "date": "2026-12-06",
+        "decisionRef": "",
+        "coverage": "sufficient",
+        "reconstructionVi": "Hai nét phẩy–ngang phía trên (o1 丆 trong KanjiVG thiếu nghĩa Việt nên mô tả như nét chéo, viết phẩy trước ngang sau) đặt trên thành phần đầy đủ 口 (3 nét).",
+        "usefulAnchorOccurrenceIds": [
+          "glyph-053f3:o2"
+        ],
+        "featureStrokeIds": [],
+        "imageBasis": ""
+      },
+      "imageExceptionVi": "",
+      "limitationsVi": "Chỉ neo thành phần 口 và target 右; giữ phần đối chiếu 左 bằng văn bản để không nhồi anchor phụ; lưu ý thứ tự nét s1–s2 (phẩy rồi ngang) khác với 左; chưa được owner phê duyệt.",
+      "japaneseCompatibility": null,
+      "supersedes": {
+        "id": "kanji-53F3:mnemonic:10.5b:965caf53e4bace2a",
+        "revision": 1
+      },
+      "derivation": {
+        "sourceRef": {
+          "sourceId": "project-legacy-n5-batch4",
+          "locator": "records/kanji-53F3/variants/0"
+        },
+        "originalTextSha256": "2835381f23c758e524d196d42004b675f07be97271f98e37790e86195e949df5",
+        "modificationsVi": "Biên tập thành cặp đối chiếu trực tiếp với 左 theo phản hồi review: phân biệt miệng (口) của bên phải (右) với thước thợ (工) của bên trái; giữ hai nét chéo trên ở mức dấu hiệu nét vì 丆 chưa có nghĩa Việt nguồn; bảo toàn bản v1."
+      }
+    },
+    {
+      "id": "kanji-5DE6:mnemonic:10.5b:699d0d3e3d234e28",
+      "revision": 1,
+      "nodeId": "kanji-5DE6",
+      "textVi": "Dưới hai nét chéo là thước thợ (工): tay giữ thước làm việc là bên trái (左), khác với bên phải đưa lên miệng.",
+      "kind": "mnemonic-association",
+      "labelVi": "Cấu tạo & gợi hình",
+      "origin": "assistant-editorial",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n5-batch4",
+          "locator": "records/kanji-5DE6/variants/0"
+        }
+      ],
+      "sourceChangeVi": "Biên tập thành cặp đối chiếu trực tiếp với 右 theo phản hồi review: gắn thước thợ (工, referenceKind=mnemonic-association dựa trên nghĩa 'Chế tác, Xây dựng') cho bên trái (左) đối lập với miệng (右); không neo fragment o1 ở trên; bảo toàn bản v1.",
+      "anchorSpans": [
+        {
+          "startCodepoint": 21,
+          "endCodepoint": 34,
+          "conceptVi": "thước thợ",
+          "character": "工",
+          "referenceKind": "mnemonic-association",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "05de6.svg#kvg:05de6-g2"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-05de6:o2"
+          ]
+        },
+        {
+          "startCodepoint": 62,
+          "endCodepoint": 74,
+          "conceptVi": "bên trái",
+          "character": "左",
+          "referenceKind": "target",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjidic2",
+              "locator": "左"
+            }
+          ],
+          "occurrenceIds": []
+        }
+      ],
+      "relationships": [],
+      "review": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner approval pending",
+        "date": "2026-12-06",
+        "decisionRef": "",
+        "rationaleVi": "Hoàn thiện cặp đối chiếu song hành với 右 để chống nhầm lẫn."
+      },
+      "classification": "component-association",
+      "shapeLinkVi": "Hai nét ngang–phẩy phía trên (o1 là fragment 2 nét, viết ngang trước phẩy sau) đặt trên thành phần đầy đủ 工 (3 nét).",
+      "shapeReview": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner shape review pending",
+        "date": "2026-12-06",
+        "decisionRef": "",
+        "coverage": "sufficient",
+        "reconstructionVi": "Hai nét ngang–phẩy phía trên (o1 là fragment 2 nét, viết ngang trước phẩy sau) đặt trên thành phần đầy đủ 工 (3 nét).",
+        "usefulAnchorOccurrenceIds": [
+          "glyph-05de6:o2"
+        ],
+        "featureStrokeIds": [],
+        "imageBasis": ""
+      },
+      "imageExceptionVi": "",
+      "limitationsVi": "Không neo fragment o1 như 𠂇; neo 'thước thợ (工)' thuộc mnemonic-association liên hệ từ nghĩa 'Chế tác, Xây dựng'; lưu ý thứ tự nét s1–s2 (ngang rồi phẩy) khác với 右; chưa được owner phê duyệt.",
+      "japaneseCompatibility": null,
+      "supersedes": {
+        "id": "kanji-5DE6:mnemonic:10.5b:e3454dd8582b9429",
+        "revision": 1
+      },
+      "derivation": {
+        "sourceRef": {
+          "sourceId": "project-legacy-n5-batch4",
+          "locator": "records/kanji-5DE6/variants/0"
+        },
+        "originalTextSha256": "755406efa87660592c67ff1f6c2b5bf6d7269c446404b69fa7250e6b53d5beb1",
+        "modificationsVi": "Biên tập thành cặp đối chiếu trực tiếp với 右 theo phản hồi review: gắn thước thợ (工, referenceKind=mnemonic-association dựa trên nghĩa 'Chế tác, Xây dựng') cho bên trái (左) đối lập với miệng (右); không neo fragment o1 ở trên; bảo toàn bản v1."
+      }
+    },
+    {
+      "id": "kanji-5148:mnemonic:10.5b:b3fd50a6dfc288de",
+      "revision": 1,
+      "nodeId": "kanji-5148",
+      "textVi": "Phía trên là nét phẩy tựa cạnh trục chữ thập có nét đáy ngang, bên dưới đôi chân (儿) sải bước đi trước (先).",
+      "kind": "mnemonic-association",
+      "labelVi": "Cấu tạo & gợi hình",
+      "origin": "assistant-editorial",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n5-batch4",
+          "locator": "records/kanji-5148/variants/0"
+        }
+      ],
+      "sourceChangeVi": "Giải quyết từ needs-evidence bằng component-association + stroke cue chính xác: giữ phần chân 儿 (o2, 2 nét có nghĩa 'Bộ dạng chân') từ legacy/KanjiVG và mô tả tường minh 4 nét đầu o1 ở mức dấu hiệu hình nét ('nét phẩy tựa cạnh trục chữ thập có nét đáy ngang'), KHÔNG tự tạo thành phần 土 hay 𠂉 không có trong KanjiVG.",
+      "anchorSpans": [
+        {
+          "startCodepoint": 72,
+          "endCodepoint": 84,
+          "conceptVi": "đôi chân",
+          "character": "儿",
+          "referenceKind": "physical-component",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "05148.svg#kvg:05148-g2"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-05148:o2"
+          ]
+        },
+        {
+          "startCodepoint": 94,
+          "endCodepoint": 106,
+          "conceptVi": "đi trước",
+          "character": "先",
+          "referenceKind": "target",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjidic2",
+              "locator": "先"
+            }
+          ],
+          "occurrenceIds": []
+        }
+      ],
+      "relationships": [],
+      "review": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner approval pending",
+        "date": "2026-12-06",
+        "decisionRef": "",
+        "rationaleVi": "Tái tạo chính xác đủ 6 nét của 先 đồng thời tôn trọng tuyệt đối phân rã fragment o1 + full 儿 của KanjiVG."
+      },
+      "classification": "component-association",
+      "shapeLinkVi": "Nhóm trên o1 là fragment 4 nét (s1 phẩy, s2 ngang, s3 sổ, s4 ngang đáy dài) trên thành phần đầy đủ 儿 (o2, s5–s6 = 2 nét), đủ 6/6 nét.",
+      "shapeReview": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner shape review pending",
+        "date": "2026-12-06",
+        "decisionRef": "",
+        "coverage": "sufficient",
+        "reconstructionVi": "Nhóm trên o1 là fragment 4 nét (s1 phẩy, s2 ngang, s3 sổ, s4 ngang đáy dài) trên thành phần đầy đủ 儿 (o2, s5–s6 = 2 nét), đủ 6/6 nét.",
+        "usefulAnchorOccurrenceIds": [
+          "glyph-05148:o2"
+        ],
+        "featureStrokeIds": [],
+        "imageBasis": ""
+      },
+      "imageExceptionVi": "",
+      "limitationsVi": "Giải trình needs-evidence: nhóm 4 nét trên o1 là fragment trong KanjiVG (không chứa 土 như Kai) nên giữ nguyên dạng stroke cue mô tả hình nét mà không gán nodeId giả; chưa được owner phê duyệt.",
+      "japaneseCompatibility": null,
+      "supersedes": {
+        "id": "kanji-5148:mnemonic:component-story",
+        "revision": 1
+      },
+      "derivation": {
+        "sourceRef": {
+          "sourceId": "project-legacy-n5-batch4",
+          "locator": "records/kanji-5148/variants/0"
+        },
+        "originalTextSha256": "dab848dd46656bcdbd6ebd319716088dcd3ef59d788b9bb7434ba636f3741ecf",
+        "modificationsVi": "Giải quyết từ needs-evidence bằng component-association + stroke cue chính xác: giữ phần chân 儿 (o2, 2 nét có nghĩa 'Bộ dạng chân') từ legacy/KanjiVG và mô tả tường minh 4 nét đầu o1 ở mức dấu hiệu hình nét ('nét phẩy tựa cạnh trục chữ thập có nét đáy ngang'), KHÔNG tự tạo thành phần 土 hay 𠂉 không có trong KanjiVG."
+      }
+    },
+    {
+      "id": "kanji-5317:mnemonic:10.5b:c4d9ce2ef9e67512",
+      "revision": 1,
+      "nodeId": "kanji-5317",
+      "textVi": "Bên trái là nét ngang, sổ đứng và nét hất; bên phải là nét phẩy và móc cong quay lưng vào nhau chắn gió phía bắc (北).",
+      "kind": "visual-association",
+      "labelVi": "Gợi hình",
+      "origin": "assistant-editorial",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n5-batch4",
+          "locator": "records/kanji-5317/variants/0"
+        }
+      ],
+      "sourceChangeVi": "Giải quyết từ needs-evidence sang shape-image (simple-glyph 5 nét): giữ ý 'hai phía quay lưng chắn gió bắc' của legacy nhưng mô tả tường minh đủ 5 nét trái/phải của chữ 北 để KHÔNG tạo component giả 丬 cho o1 và KHÔNG gán nghĩa sai từ 匕 ('Thìa, muỗng').",
+      "anchorSpans": [
+        {
+          "startCodepoint": 104,
+          "endCodepoint": 116,
+          "conceptVi": "phía bắc",
+          "character": "北",
+          "referenceKind": "target",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjidic2",
+              "locator": "北"
+            }
+          ],
+          "occurrenceIds": []
+        }
+      ],
+      "relationships": [],
+      "review": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner approval pending",
+        "date": "2026-12-06",
+        "decisionRef": "",
+        "rationaleVi": "Đạt được cả khả năng tái tạo 5/5 nét lẫn độ trung thực với KanjiVG và KANJIDIC2."
+      },
+      "classification": "shape-image",
+      "shapeLinkVi": "Chữ đơn 5 nét (simple-glyph): nửa trái gồm ngang ngắn–sổ đứng–hất (s1–s3, fragment o1) đứng quay lưng với nửa phải gồm phẩy–sổ cong móc (s4–s5).",
+      "shapeReview": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner shape review pending",
+        "date": "2026-12-06",
+        "decisionRef": "",
+        "coverage": "sufficient",
+        "reconstructionVi": "Chữ đơn 5 nét (simple-glyph): nửa trái gồm ngang ngắn–sổ đứng–hất (s1–s3, fragment o1) đứng quay lưng với nửa phải gồm phẩy–sổ cong móc (s4–s5).",
+        "usefulAnchorOccurrenceIds": [],
+        "featureStrokeIds": [
+          "kvg:05317-s1",
+          "kvg:05317-s2",
+          "kvg:05317-s3",
+          "kvg:05317-s4",
+          "kvg:05317-s5"
+        ],
+        "imageBasis": "simple-glyph"
+      },
+      "imageExceptionVi": "Chữ đơn 5 nét (simple-glyph): nửa trái gồm ngang ngắn–sổ đứng–hất (s1–s3, fragment o1) đứng quay lưng với nửa phải gồm phẩy–sổ cong móc (s4–s5).",
+      "limitationsVi": "Giải trình needs-evidence: nhóm trái o1 chưa gán nodeId trong KanjiVG còn o2 (匕) có nghĩa từ điển là 'thìa, muỗng' không khớp nghĩa hướng Bắc; chuyển sang simple-glyph 5 nét giúp nhớ đủ 5 nét mà không bịa component; chưa được owner phê duyệt.",
+      "japaneseCompatibility": null,
+      "supersedes": {
+        "id": "kanji-5317:mnemonic:component-story",
+        "revision": 1
+      },
+      "derivation": {
+        "sourceRef": {
+          "sourceId": "project-legacy-n5-batch4",
+          "locator": "records/kanji-5317/variants/0"
+        },
+        "originalTextSha256": "c8efb8b89aabbc27549a067aae7aad19061637dd85fbc1e023f82c080105443a",
+        "modificationsVi": "Giải quyết từ needs-evidence sang shape-image (simple-glyph 5 nét): giữ ý 'hai phía quay lưng chắn gió bắc' của legacy nhưng mô tả tường minh đủ 5 nét trái/phải của chữ 北 để KHÔNG tạo component giả 丬 cho o1 và KHÔNG gán nghĩa sai từ 匕 ('Thìa, muỗng')."
       }
     },
     {
@@ -832,10 +1787,10 @@
       }
     },
     {
-      "id": "kanji-524D:mnemonic:10.5b:0225fea0ac9b9d33",
+      "id": "kanji-524D:mnemonic:10.5b:ea4beecef87ed74c",
       "revision": 1,
       "nodeId": "kanji-524D",
-      "textVi": "Dưới hai nét chấm trên vạch ngang, con dao (刂) mở lối dưới vầng trăng (月) tiến về phía trước (前).",
+      "textVi": "Dưới hai nét chấm trên vạch ngang, khung dọc (月) cùng lưỡi dao (刂) cắt mở lối tiến về phía trước (前).",
       "kind": "mnemonic-association",
       "labelVi": "Cấu tạo & gợi hình",
       "origin": "assistant-editorial",
@@ -846,12 +1801,28 @@
           "locator": "records/kanji-524D/variants/0"
         }
       ],
-      "sourceChangeVi": "Nâng cấp từ needs-evidence dựa theo legacy: dùng đúng mô tả hình nét cho phần đỉnh (hai nét chấm trên vạch ngang 3 nét vì 八 là variant ở nhóm o1) và neo 2 thành phần lồng có vị trí rõ là 月 (Batch 1, có cờ variant nguồn trên thân chữ cổ) + 刂 (con dao, có cờ variant), gắn phía trước (前).",
+      "sourceChangeVi": "Sửa theo yêu cầu review: KHÔNG mặc định variant 月 mang nghĩa 'mặt trăng/vầng trăng'; neo 月 là 'khung dọc (月)' với referenceKind=mnemonic-association (ghi rõ cờ variant nguồn) đi cùng lưỡi dao (刂) và phần đỉnh 3 nét mô tả trực quan; bảo toàn bản v1.",
       "anchorSpans": [
         {
           "startCodepoint": 35,
-          "endCodepoint": 46,
-          "conceptVi": "con dao",
+          "endCodepoint": 48,
+          "conceptVi": "khung dọc",
+          "character": "月",
+          "referenceKind": "mnemonic-association",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "0524d.svg#kvg:0524d-g4"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-0524d:o4"
+          ]
+        },
+        {
+          "startCodepoint": 54,
+          "endCodepoint": 66,
+          "conceptVi": "lưỡi dao",
           "character": "刂",
           "referenceKind": "physical-component",
           "evidenceRefs": [
@@ -865,24 +1836,8 @@
           ]
         },
         {
-          "startCodepoint": 59,
-          "endCodepoint": 73,
-          "conceptVi": "vầng trăng",
-          "character": "月",
-          "referenceKind": "physical-component",
-          "evidenceRefs": [
-            {
-              "sourceId": "kanjivg",
-              "locator": "0524d.svg#kvg:0524d-g4"
-            }
-          ],
-          "occurrenceIds": [
-            "glyph-0524d:o4"
-          ]
-        },
-        {
-          "startCodepoint": 82,
-          "endCodepoint": 96,
+          "startCodepoint": 86,
+          "endCodepoint": 100,
           "conceptVi": "phía trước",
           "character": "前",
           "referenceKind": "target",
@@ -902,10 +1857,10 @@
         "reviewer": "coding-assistant; owner approval pending",
         "date": "2026-12-06",
         "decisionRef": "",
-        "rationaleVi": "Phủ trọn 9 nét với hai hình ảnh quen thuộc từ legacy và công khai rõ cờ variant nguồn để owner quyết định."
+        "rationaleVi": "Giải quyết triệt để cảnh báo không gán nghĩa mặt trăng cho variant 月 trong 前."
       },
       "classification": "component-association",
-      "shapeLinkVi": "Phần đầu o1 (hai nét chấm + nét ngang = 3 nét), góc dưới trái 月 (o4, 4 nét, var:True) và góc dưới phải 刂 (o5, 2 nét, var:True), đủ 9/9 nét.",
+      "shapeLinkVi": "Phần đỉnh o1 (2 nét chấm + 1 nét ngang, 3 nét), góc dưới trái 月 (o4, 4 nét, var:True — dạng chữ thân dọc, không dùng nghĩa mặt trăng) và góc dưới phải 刂 (o5, 2 nét, var:True), đủ 9/9 nét.",
       "shapeReview": {
         "status": "candidate",
         "authority": "assistant-screening",
@@ -913,19 +1868,19 @@
         "date": "2026-12-06",
         "decisionRef": "",
         "coverage": "sufficient",
-        "reconstructionVi": "Phần đầu o1 (hai nét chấm + nét ngang = 3 nét), góc dưới trái 月 (o4, 4 nét, var:True) và góc dưới phải 刂 (o5, 2 nét, var:True), đủ 9/9 nét.",
+        "reconstructionVi": "Phần đỉnh o1 (2 nét chấm + 1 nét ngang, 3 nét), góc dưới trái 月 (o4, 4 nét, var:True — dạng chữ thân dọc, không dùng nghĩa mặt trăng) và góc dưới phải 刂 (o5, 2 nét, var:True), đủ 9/9 nét.",
         "usefulAnchorOccurrenceIds": [
-          "glyph-0524d:o5",
-          "glyph-0524d:o4"
+          "glyph-0524d:o4",
+          "glyph-0524d:o5"
         ],
         "featureStrokeIds": [],
         "imageBasis": ""
       },
       "imageExceptionVi": "",
-      "limitationsVi": "Lưu ý review đặc biệt: hai thành phần được neo 月 (o4) và 刂 (o5) đều mang cờ variant:True trong KanjiVG (dạng cổ/nằm ở phần lồng); không gán ngữ nghĩa 'đôi sừng' hay 'số tám' cho phần đỉnh; chờ owner cân nhắc khi duyệt Batch 4.",
+      "limitationsVi": "Lưu ý review: 月 (o4) và 刂 (o5) đều mang cờ variant=True ở mức lồng trong KanjiVG; 月 được gắn nhãn hình dạng 'khung dọc' với referenceKind=mnemonic-association để tuyệt đối không đồng nhất thành 'mặt trăng'; chưa được owner phê duyệt.",
       "japaneseCompatibility": null,
       "supersedes": {
-        "id": "kanji-524D:mnemonic:component-story",
+        "id": "kanji-524D:mnemonic:10.5b:0225fea0ac9b9d33",
         "revision": 1
       },
       "derivation": {
@@ -934,14 +1889,14 @@
           "locator": "records/kanji-524D/variants/0"
         },
         "originalTextSha256": "2e13370e2fedde6130a01588567cc633bf5959f00ecee581a55e98157b3a3f28",
-        "modificationsVi": "Nâng cấp từ needs-evidence dựa theo legacy: dùng đúng mô tả hình nét cho phần đỉnh (hai nét chấm trên vạch ngang 3 nét vì 八 là variant ở nhóm o1) và neo 2 thành phần lồng có vị trí rõ là 月 (Batch 1, có cờ variant nguồn trên thân chữ cổ) + 刂 (con dao, có cờ variant), gắn phía trước (前)."
+        "modificationsVi": "Sửa theo yêu cầu review: KHÔNG mặc định variant 月 mang nghĩa 'mặt trăng/vầng trăng'; neo 月 là 'khung dọc (月)' với referenceKind=mnemonic-association (ghi rõ cờ variant nguồn) đi cùng lưỡi dao (刂) và phần đỉnh 3 nét mô tả trực quan; bảo toàn bản v1."
       }
     },
     {
-      "id": "kanji-6765:mnemonic:10.5b:c7e3ffcb0be08c4d",
+      "id": "kanji-6765:mnemonic:10.5b:73afb7fd8ce1f642",
       "revision": 1,
       "nodeId": "kanji-6765",
-      "textVi": "Trên dáng bông gạo (米) thêm một nét ngang trên đỉnh báo mùa gặt sắp đến (来).",
+      "textVi": "Một nét ngang phủ trên chữ gạo (米) như cánh đồng lúa chín báo mùa thu hoạch sắp đến (来).",
       "kind": "mnemonic-association",
       "labelVi": "Cấu tạo & gợi hình",
       "origin": "assistant-editorial",
@@ -952,12 +1907,12 @@
           "locator": "records/kanji-6765/variants/0"
         }
       ],
-      "sourceChangeVi": "Chỉnh gọn từ legacy neo thành phần trực tiếp duy nhất trong KanjiVG là 米 (6 nét) và nêu nét ngang đầu tiên s1 như dấu hiệu hình nét, gắn đến (来).",
+      "sourceChangeVi": "Biên tập tự nhiên và rõ nét hơn từ v1/legacy: giữ một nét ngang s1 trên đỉnh + component đầy đủ gạo (米) của KanjiVG với hình ảnh mùa thu hoạch sắp đến (来); bảo toàn bản v1.",
       "anchorSpans": [
         {
-          "startCodepoint": 10,
-          "endCodepoint": 22,
-          "conceptVi": "bông gạo",
+          "startCodepoint": 27,
+          "endCodepoint": 34,
+          "conceptVi": "gạo",
           "character": "米",
           "referenceKind": "physical-component",
           "evidenceRefs": [
@@ -971,8 +1926,8 @@
           ]
         },
         {
-          "startCodepoint": 68,
-          "endCodepoint": 75,
+          "startCodepoint": 80,
+          "endCodepoint": 87,
           "conceptVi": "đến",
           "character": "来",
           "referenceKind": "target",
@@ -992,10 +1947,10 @@
         "reviewer": "coding-assistant; owner approval pending",
         "date": "2026-12-06",
         "decisionRef": "",
-        "rationaleVi": "Theo sát cây cấu tạo KanjiVG để click vào 米 là sáng đúng 6 nét của 米."
+        "rationaleVi": "Mạch lạc, tự nhiên và khớp 100% nét viết s1 + 米."
       },
       "classification": "component-association",
-      "shapeLinkVi": "Nét ngang trên cùng (s1) phủ lên khối 米 (6 nét gồm nét chấm–phẩy trên thân 木), đủ 7/7 nét.",
+      "shapeLinkVi": "Nét ngang trên cùng (s1) phủ lên thành phần 米 (o1, s2–s7 = 6 nét), đủ 7/7 nét.",
       "shapeReview": {
         "status": "candidate",
         "authority": "assistant-screening",
@@ -1003,7 +1958,7 @@
         "date": "2026-12-06",
         "decisionRef": "",
         "coverage": "sufficient",
-        "reconstructionVi": "Nét ngang trên cùng (s1) phủ lên khối 米 (6 nét gồm nét chấm–phẩy trên thân 木), đủ 7/7 nét.",
+        "reconstructionVi": "Nét ngang trên cùng (s1) phủ lên thành phần 米 (o1, s2–s7 = 6 nét), đủ 7/7 nét.",
         "usefulAnchorOccurrenceIds": [
           "glyph-06765:o1"
         ],
@@ -1011,10 +1966,10 @@
         "imageBasis": ""
       },
       "imageExceptionVi": "",
-      "limitationsVi": "Giải quyết mâu thuẫn giữa Kai (coi là 木) và KanjiVG (phân rã trực tiếp là nét ngang + 米); chưa được owner phê duyệt.",
+      "limitationsVi": "Dựa theo cây cấu tạo KanjiVG (nét ngang + 米) thay cho cây tách 木 của Kai; 'cánh đồng lúa chín' là liên tưởng từ gạo (米); chưa được owner phê duyệt.",
       "japaneseCompatibility": null,
       "supersedes": {
-        "id": "kanji-6765:mnemonic:component-story",
+        "id": "kanji-6765:mnemonic:10.5b:c7e3ffcb0be08c4d",
         "revision": 1
       },
       "derivation": {
@@ -1023,7 +1978,7 @@
           "locator": "records/kanji-6765/variants/0"
         },
         "originalTextSha256": "0c88840e8c5319a6cb09483e44a855fb1a31e1cef8be5c4b98ad2cde236a01b2",
-        "modificationsVi": "Chỉnh gọn từ legacy neo thành phần trực tiếp duy nhất trong KanjiVG là 米 (6 nét) và nêu nét ngang đầu tiên s1 như dấu hiệu hình nét, gắn đến (来)."
+        "modificationsVi": "Biên tập tự nhiên và rõ nét hơn từ v1/legacy: giữ một nét ngang s1 trên đỉnh + component đầy đủ gạo (米) của KanjiVG với hình ảnh mùa thu hoạch sắp đến (来); bảo toàn bản v1."
       }
     },
     {
@@ -1150,10 +2105,10 @@
       }
     },
     {
-      "id": "kanji-66F8:mnemonic:10.5b:8f208e796b656c1a",
+      "id": "kanji-66F8:mnemonic:10.5b:a5f3a68919243d34",
       "revision": 1,
       "nodeId": "kanji-66F8",
-      "textVi": "Cầm cây bút lông (聿) đặt trên ánh mặt trời (日) để ngồi viết (書).",
+      "textVi": "Tay cầm bút lông (聿) ghi chép từng dòng mỗi ngày (日) để viết (書).",
       "kind": "mnemonic-association",
       "labelVi": "Cấu tạo & gợi hình",
       "origin": "assistant-editorial",
@@ -1164,12 +2119,12 @@
           "locator": "records/kanji-66F8/variants/0"
         }
       ],
-      "sourceChangeVi": "Theo ghi chú pilot Phase 10.5A/B bỏ sự đánh đồng trang giấy để giữ nguyên nhãn vật lý thật của 聿 (bút lông) và 日 (mặt trời, Batch 1), gắn viết (書).",
+      "sourceChangeVi": "Sửa theo phản hồi review tránh lối nói phi tự nhiên 'đặt bút lên ánh mặt trời': dùng trực tiếp nghĩa có nguồn của 日 là 'ngày' ('ghi chép từng dòng mỗi ngày') cạnh bút lông 聿 để tạo câu viết (書) tự nhiên; bảo toàn bản v1.",
       "anchorSpans": [
         {
-          "startCodepoint": 4,
+          "startCodepoint": 8,
           "endCodepoint": 20,
-          "conceptVi": "cây bút lông",
+          "conceptVi": "bút lông",
           "character": "聿",
           "referenceKind": "physical-component",
           "evidenceRefs": [
@@ -1183,9 +2138,9 @@
           ]
         },
         {
-          "startCodepoint": 34,
-          "endCodepoint": 46,
-          "conceptVi": "mặt trời",
+          "startCodepoint": 44,
+          "endCodepoint": 52,
+          "conceptVi": "ngày",
           "character": "日",
           "referenceKind": "physical-component",
           "evidenceRefs": [
@@ -1199,8 +2154,8 @@
           ]
         },
         {
-          "startCodepoint": 55,
-          "endCodepoint": 63,
+          "startCodepoint": 56,
+          "endCodepoint": 64,
           "conceptVi": "viết",
           "character": "書",
           "referenceKind": "target",
@@ -1220,10 +2175,10 @@
         "reviewer": "coding-assistant; owner approval pending",
         "date": "2026-12-06",
         "decisionRef": "",
-        "rationaleVi": "Khắc phục đúng điểm cảnh báo của pilot và tận dụng 日 đã xuất bản ở Batch 1."
+        "rationaleVi": "Tự nhiên bằng tiếng Việt, bám sát cả mặt chữ 聿 + 日 lẫn nghĩa nguồn từng thành phần."
       },
       "classification": "component-association",
-      "shapeLinkVi": "Phần trên 聿 (6 nét), phần dưới 日 (4 nét, Batch 1), phủ đủ 10/10 nét.",
+      "shapeLinkVi": "Phần trên 聿 (o1, 6 nét), phần dưới 日 (o4, 4 nét, Batch 1), phủ trọn 10/10 nét.",
       "shapeReview": {
         "status": "candidate",
         "authority": "assistant-screening",
@@ -1231,7 +2186,7 @@
         "date": "2026-12-06",
         "decisionRef": "",
         "coverage": "sufficient",
-        "reconstructionVi": "Phần trên 聿 (6 nét), phần dưới 日 (4 nét, Batch 1), phủ đủ 10/10 nét.",
+        "reconstructionVi": "Phần trên 聿 (o1, 6 nét), phần dưới 日 (o4, 4 nét, Batch 1), phủ trọn 10/10 nét.",
         "usefulAnchorOccurrenceIds": [
           "glyph-066f8:o1",
           "glyph-066f8:o4"
@@ -1240,10 +2195,10 @@
         "imageBasis": ""
       },
       "imageExceptionVi": "",
-      "limitationsVi": "Liên tưởng học tập giữ đúng nghĩa nhãn vật lý nguồn (không suy diễn 日 là trang giấy); chưa được owner phê duyệt.",
+      "limitationsVi": "Dùng đúng nghĩa từ điển 'Ngày' của component 日 trong cụm 'mỗi ngày' thay cho hình ảnh gượng ép; không biến thành lịch sử từ nguyên; chưa được owner phê duyệt.",
       "japaneseCompatibility": null,
       "supersedes": {
-        "id": "kanji-66F8:mnemonic:component-story",
+        "id": "kanji-66F8:mnemonic:10.5b:8f208e796b656c1a",
         "revision": 1
       },
       "derivation": {
@@ -1252,14 +2207,14 @@
           "locator": "records/kanji-66F8/variants/0"
         },
         "originalTextSha256": "2cc465d3a728ee55b479f452a5c9d8c8d56bb409fb8eef8e93e8ca5fba424546",
-        "modificationsVi": "Theo ghi chú pilot Phase 10.5A/B bỏ sự đánh đồng trang giấy để giữ nguyên nhãn vật lý thật của 聿 (bút lông) và 日 (mặt trời, Batch 1), gắn viết (書)."
+        "modificationsVi": "Sửa theo phản hồi review tránh lối nói phi tự nhiên 'đặt bút lên ánh mặt trời': dùng trực tiếp nghĩa có nguồn của 日 là 'ngày' ('ghi chép từng dòng mỗi ngày') cạnh bút lông 聿 để tạo câu viết (書) tự nhiên; bảo toàn bản v1."
       }
     },
     {
-      "id": "kanji-8CBC:mnemonic:10.5b:15a2f0d3cf04e074",
+      "id": "kanji-8CBC:mnemonic:10.5b:613c080c5892a18b",
       "revision": 1,
       "nodeId": "kanji-8CBC",
-      "textVi": "Vỏ sò (貝) đi cùng dấu chiếm chỗ (占) như nhãn giá được dán (貼) lên món hàng.",
+      "textVi": "Bên trái là vỏ sò (貝), bên phải chiếm (占) một góc gọn như chiếc tem giá được dán (貼) lên món hàng.",
       "kind": "mnemonic-association",
       "labelVi": "Cấu tạo & gợi hình",
       "origin": "assistant-editorial",
@@ -1270,12 +2225,12 @@
           "locator": "records/kanji-8CBC/variants/0"
         }
       ],
-      "sourceChangeVi": "Giữ nguyên hình ảnh vỏ sò 貝 + chiếm chỗ 占 từ legacy và gắn đầy đủ 2 anchor thành phần + target anchor dán (貼).",
+      "sourceChangeVi": "Biên tập trôi chảy hơn từ v1 và legacy: mô tả rõ vị trí trái–phải của vỏ sò (貝) và chiếm (占) rồi kết nối hình chiếc tem giá được dán (貼); bảo toàn bản v1.",
       "anchorSpans": [
         {
-          "startCodepoint": 0,
-          "endCodepoint": 9,
-          "conceptVi": "Vỏ sò",
+          "startCodepoint": 12,
+          "endCodepoint": 21,
+          "conceptVi": "vỏ sò",
           "character": "貝",
           "referenceKind": "physical-component",
           "evidenceRefs": [
@@ -1289,9 +2244,9 @@
           ]
         },
         {
-          "startCodepoint": 18,
-          "endCodepoint": 35,
-          "conceptVi": "dấu chiếm chỗ",
+          "startCodepoint": 32,
+          "endCodepoint": 41,
+          "conceptVi": "chiếm",
           "character": "占",
           "referenceKind": "physical-component",
           "evidenceRefs": [
@@ -1305,8 +2260,8 @@
           ]
         },
         {
-          "startCodepoint": 54,
-          "endCodepoint": 61,
+          "startCodepoint": 77,
+          "endCodepoint": 84,
           "conceptVi": "dán",
           "character": "貼",
           "referenceKind": "target",
@@ -1326,10 +2281,10 @@
         "reviewer": "coding-assistant; owner approval pending",
         "date": "2026-12-06",
         "decisionRef": "",
-        "rationaleVi": "Câu ngắn rõ, neo đủ cả hai nửa 7 + 5 = 12 nét."
+        "rationaleVi": "Vị trí trái/phải rõ ràng, giúp tái tạo đủ 12 nét dễ dàng."
       },
       "classification": "component-association",
-      "shapeLinkVi": "Bên trái 貝 (7 nét), bên phải 占 (5 nét = 卜 + 口), phủ trọn 12/12 nét.",
+      "shapeLinkVi": "Bên trái 貝 (o1, 7 nét), bên phải 占 (o4, 5 nét), phủ trọn 12/12 nét.",
       "shapeReview": {
         "status": "candidate",
         "authority": "assistant-screening",
@@ -1337,7 +2292,7 @@
         "date": "2026-12-06",
         "decisionRef": "",
         "coverage": "sufficient",
-        "reconstructionVi": "Bên trái 貝 (7 nét), bên phải 占 (5 nét = 卜 + 口), phủ trọn 12/12 nét.",
+        "reconstructionVi": "Bên trái 貝 (o1, 7 nét), bên phải 占 (o4, 5 nét), phủ trọn 12/12 nét.",
         "usefulAnchorOccurrenceIds": [
           "glyph-08cbc:o1",
           "glyph-08cbc:o4"
@@ -1346,10 +2301,10 @@
         "imageBasis": ""
       },
       "imageExceptionVi": "",
-      "limitationsVi": "Liên tưởng học tập theo nghĩa từ điển của 貝 ('động vật có vỏ, sò') và 占 ('chiếm, bói toán'); chưa được owner phê duyệt.",
+      "limitationsVi": "Liên tưởng học tập bám sát nghĩa nguồn 貝 ('Động vật có vỏ, sò') và 占 ('Chiếm, bói toán'); chưa được owner phê duyệt.",
       "japaneseCompatibility": null,
       "supersedes": {
-        "id": "kanji-8CBC:mnemonic:component-story",
+        "id": "kanji-8CBC:mnemonic:10.5b:15a2f0d3cf04e074",
         "revision": 1
       },
       "derivation": {
@@ -1358,14 +2313,103 @@
           "locator": "records/kanji-8CBC/variants/0"
         },
         "originalTextSha256": "a7dd6ee6485af490a1236a73728c76a65833d5930648a4a25b7d8b8b0edd7560",
-        "modificationsVi": "Giữ nguyên hình ảnh vỏ sò 貝 + chiếm chỗ 占 từ legacy và gắn đầy đủ 2 anchor thành phần + target anchor dán (貼)."
+        "modificationsVi": "Biên tập trôi chảy hơn từ v1 và legacy: mô tả rõ vị trí trái–phải của vỏ sò (貝) và chiếm (占) rồi kết nối hình chiếc tem giá được dán (貼); bảo toàn bản v1."
       }
     },
     {
-      "id": "kanji-767E:mnemonic:10.5b:4a7a5dae66aa9dab",
+      "id": "kanji-96FB:mnemonic:10.5b:b713f36bec38c6c1",
+      "revision": 1,
+      "nodeId": "kanji-96FB",
+      "textVi": "Trên là đám mưa (雨), bên dưới có khung bốn nét bị một nét sổ cong móc đuôi xuyên qua như tia sét tạo ra điện (電).",
+      "kind": "mnemonic-association",
+      "labelVi": "Cấu tạo & gợi hình",
+      "origin": "assistant-editorial",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n5-batch4",
+          "locator": "records/kanji-96FB/variants/0"
+        }
+      ],
+      "sourceChangeVi": "Giải quyết từ needs-evidence bằng component-association + stroke cue chính xác theo gợi ý pilot: neo thành phần đầy đủ có thật 雨 (o1, var:True, 8 nét trên) và mô tả 5 nét phía dưới o2 đúng như hình dạng nét ('khung bốn nét bị nét sổ cong móc đuôi xuyên qua như tia sét') mà KHÔNG dựng thành phần giả 'tia chớp' và KHÔNG ép 日 ('mặt trời') vào ý điện.",
+      "anchorSpans": [
+        {
+          "startCodepoint": 12,
+          "endCodepoint": 19,
+          "conceptVi": "mưa",
+          "character": "雨",
+          "referenceKind": "physical-component",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "096fb.svg#kvg:096fb-g1"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-096fb:o1"
+          ]
+        },
+        {
+          "startCodepoint": 104,
+          "endCodepoint": 112,
+          "conceptVi": "điện",
+          "character": "電",
+          "referenceKind": "target",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjidic2",
+              "locator": "電"
+            }
+          ],
+          "occurrenceIds": []
+        }
+      ],
+      "relationships": [],
+      "review": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner approval pending",
+        "date": "2026-12-06",
+        "decisionRef": "",
+        "rationaleVi": "Phục hồi từ khóa trọng điểm N5 bằng cách bám sát đề xuất pilot: neo 雨 và diễn giải 5 nét dưới như hình tia sét."
+      },
+      "classification": "component-association",
+      "shapeLinkVi": "Trên là 雨 (o1, 8 nét, var:True trong KanjiVG), dưới là fragment 5 nét (o2: khung 4 nét s9–s12 và nét sổ cong móc s13), phủ trọn 13/13 nét.",
+      "shapeReview": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner shape review pending",
+        "date": "2026-12-06",
+        "decisionRef": "",
+        "coverage": "sufficient",
+        "reconstructionVi": "Trên là 雨 (o1, 8 nét, var:True trong KanjiVG), dưới là fragment 5 nét (o2: khung 4 nét s9–s12 và nét sổ cong móc s13), phủ trọn 13/13 nét.",
+        "usefulAnchorOccurrenceIds": [
+          "glyph-096fb:o1"
+        ],
+        "featureStrokeIds": [],
+        "imageBasis": ""
+      },
+      "imageExceptionVi": "",
+      "limitationsVi": "Giải trình needs-evidence: phần dưới o2 là fragment 5 nét (chứa 日 ở mức lồng nhưng không mang vai trò mặt trời) nên chỉ mô tả ở mức dấu hiệu hình nét; lưu ý 雨 (o1) mang cờ variant=True trong KanjiVG; chưa được owner phê duyệt.",
+      "japaneseCompatibility": null,
+      "supersedes": {
+        "id": "kanji-96FB:mnemonic:component-story",
+        "revision": 1
+      },
+      "derivation": {
+        "sourceRef": {
+          "sourceId": "project-legacy-n5-batch4",
+          "locator": "records/kanji-96FB/variants/0"
+        },
+        "originalTextSha256": "0c0e6e296387afe46885f9f7d67d8b977dfe68c230ee31e0ee307cd002ed7e2f",
+        "modificationsVi": "Giải quyết từ needs-evidence bằng component-association + stroke cue chính xác theo gợi ý pilot: neo thành phần đầy đủ có thật 雨 (o1, var:True, 8 nét trên) và mô tả 5 nét phía dưới o2 đúng như hình dạng nét ('khung bốn nét bị nét sổ cong móc đuôi xuyên qua như tia sét') mà KHÔNG dựng thành phần giả 'tia chớp' và KHÔNG ép 日 ('mặt trời') vào ý điện."
+      }
+    },
+    {
+      "id": "kanji-767E:mnemonic:10.5b:1dcf0c95895e1b9d",
       "revision": 1,
       "nodeId": "kanji-767E",
-      "textVi": "Đặt nét một (一) lên trên chữ trắng (白) như bài giấy trắng đạt tròn một trăm (百).",
+      "textVi": "Nét một (一) phủ trên nền trắng (白) ghi rõ con số một trăm (百).",
       "kind": "mnemonic-association",
       "labelVi": "Cấu tạo & gợi hình",
       "origin": "assistant-editorial",
@@ -1376,12 +2420,12 @@
           "locator": "data/characters.json#/287"
         }
       ],
-      "sourceChangeVi": "Kết hợp ý 一 + 白 từ Kai CC BY 4.0 với hình ảnh bài giấy trắng điểm 100 quen thuộc của legacy, gắn một trăm (百).",
+      "sourceChangeVi": "Rút gọn thanh thoát hơn từ v1 và Kai CC BY 4.0: loại bỏ từ thừa 'bài giấy trắng đạt tròn' để tập trung đúng cấu tạo 一 + 白 thành một trăm (百); bảo toàn bản v1.",
       "anchorSpans": [
         {
-          "startCodepoint": 4,
-          "endCodepoint": 15,
-          "conceptVi": "nét một",
+          "startCodepoint": 0,
+          "endCodepoint": 11,
+          "conceptVi": "Nét một",
           "character": "一",
           "referenceKind": "physical-component",
           "evidenceRefs": [
@@ -1395,8 +2439,8 @@
           ]
         },
         {
-          "startCodepoint": 29,
-          "endCodepoint": 38,
+          "startCodepoint": 25,
+          "endCodepoint": 34,
           "conceptVi": "trắng",
           "character": "白",
           "referenceKind": "physical-component",
@@ -1411,8 +2455,8 @@
           ]
         },
         {
-          "startCodepoint": 67,
-          "endCodepoint": 79,
+          "startCodepoint": 49,
+          "endCodepoint": 61,
           "conceptVi": "một trăm",
           "character": "百",
           "referenceKind": "target",
@@ -1432,10 +2476,10 @@
         "reviewer": "coding-assistant; owner approval pending",
         "date": "2026-12-06",
         "decisionRef": "",
-        "rationaleVi": "Phủ trọn 6/6 nét với hình ảnh gần gũi."
+        "rationaleVi": "Ngắn, súc tích và giữ thẳng trọng tâm mặt chữ 一 + 白."
       },
       "classification": "component-association",
-      "shapeLinkVi": "Nét ngang trên cùng 一 (o1, 1 nét) đặt trên thành phần 白 (o2, 5 nét), phủ trọn 6/6 nét.",
+      "shapeLinkVi": "Nét ngang trên đỉnh 一 (o1, 1 nét) đặt trên thành phần 白 (o2, 5 nét), phủ trọn 6/6 nét.",
       "shapeReview": {
         "status": "candidate",
         "authority": "assistant-screening",
@@ -1443,7 +2487,7 @@
         "date": "2026-12-06",
         "decisionRef": "",
         "coverage": "sufficient",
-        "reconstructionVi": "Nét ngang trên cùng 一 (o1, 1 nét) đặt trên thành phần 白 (o2, 5 nét), phủ trọn 6/6 nét.",
+        "reconstructionVi": "Nét ngang trên đỉnh 一 (o1, 1 nét) đặt trên thành phần 白 (o2, 5 nét), phủ trọn 6/6 nét.",
         "usefulAnchorOccurrenceIds": [
           "glyph-0767e:o1",
           "glyph-0767e:o2"
@@ -1452,10 +2496,10 @@
         "imageBasis": ""
       },
       "imageExceptionVi": "",
-      "limitationsVi": "Liên tưởng học tập dùng thành phần 白 (được review ở Batch 3); chưa được owner phê duyệt.",
+      "limitationsVi": "Liên tưởng học tập ngắn gọn (không phải từ nguyên); dùng component 白 đang review ở Batch 3; chưa được owner phê duyệt.",
       "japaneseCompatibility": null,
       "supersedes": {
-        "id": "kanji-767E:mnemonic:component-story",
+        "id": "kanji-767E:mnemonic:10.5b:4a7a5dae66aa9dab",
         "revision": 1
       },
       "derivation": {
@@ -1464,7 +2508,7 @@
           "locator": "data/characters.json#/287"
         },
         "originalTextSha256": "35496438dd11d2f116178982553d11cd45d8328d4832b5ea121aef41a327bc0c",
-        "modificationsVi": "Kết hợp ý 一 + 白 từ Kai CC BY 4.0 với hình ảnh bài giấy trắng điểm 100 quen thuộc của legacy, gắn một trăm (百)."
+        "modificationsVi": "Rút gọn thanh thoát hơn từ v1 và Kai CC BY 4.0: loại bỏ từ thừa 'bài giấy trắng đạt tròn' để tập trung đúng cấu tạo 一 + 白 thành một trăm (百); bảo toàn bản v1."
       }
     },
     {

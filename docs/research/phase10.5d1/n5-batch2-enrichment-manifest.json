@@ -152,6 +152,267 @@
   },
   "items": [
     {
+      "id": "kanji-897F:mnemonic:10.5b:18f1f9d55004665a",
+      "revision": 1,
+      "nodeId": "kanji-897F",
+      "textVi": "Khung hộp có nắp trên và hai nét cong bên trong như tổ chim đón hoàng hôn ở phía tây (西).",
+      "kind": "visual-association",
+      "labelVi": "Gợi hình",
+      "origin": "assistant-editorial",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n5-batch2",
+          "locator": "records/kanji-897F/variants/0"
+        }
+      ],
+      "sourceChangeVi": "Giữ nguyên mô tả khung nắp + hai nét bên trong từ legacy và gắn target anchor phía tây (西).",
+      "anchorSpans": [
+        {
+          "startCodepoint": 76,
+          "endCodepoint": 88,
+          "conceptVi": "phía tây",
+          "character": "西",
+          "referenceKind": "target",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjidic2",
+              "locator": "西"
+            }
+          ],
+          "occurrenceIds": []
+        }
+      ],
+      "relationships": [],
+      "review": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner approval pending",
+        "date": "2026-12-06",
+        "decisionRef": "",
+        "rationaleVi": "Liên hệ trực tiếp cả bố cục 6 nét lẫn nghĩa phương tây."
+      },
+      "classification": "shape-image",
+      "shapeLinkVi": "Chữ đơn 6 nét (simple-glyph): nắp ngang (s1), hộp bao (s2–s3, s6) và hai nét cong gập bên trong (s4–s5).",
+      "shapeReview": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner shape review pending",
+        "date": "2026-12-06",
+        "decisionRef": "",
+        "coverage": "sufficient",
+        "reconstructionVi": "Chữ đơn 6 nét (simple-glyph): nắp ngang (s1), hộp bao (s2–s3, s6) và hai nét cong gập bên trong (s4–s5).",
+        "usefulAnchorOccurrenceIds": [],
+        "featureStrokeIds": [
+          "kvg:0897f-s1",
+          "kvg:0897f-s2",
+          "kvg:0897f-s3",
+          "kvg:0897f-s4",
+          "kvg:0897f-s5",
+          "kvg:0897f-s6"
+        ],
+        "imageBasis": "simple-glyph"
+      },
+      "imageExceptionVi": "Chữ đơn 6 nét (simple-glyph): nắp ngang (s1), hộp bao (s2–s3, s6) và hai nét cong gập bên trong (s4–s5).",
+      "limitationsVi": "Liên tưởng hình dạng học tập (simple-glyph 6 nét); chưa được owner phê duyệt.",
+      "japaneseCompatibility": null,
+      "supersedes": {
+        "id": "kanji-897F:mnemonic:component-story",
+        "revision": 1
+      },
+      "derivation": {
+        "sourceRef": {
+          "sourceId": "project-legacy-n5-batch2",
+          "locator": "records/kanji-897F/variants/0"
+        },
+        "originalTextSha256": "ac9e87f45f44179584b3ffa01b850f95fbc060da0a1d6f697346343ee1a5ca77",
+        "modificationsVi": "Giữ nguyên mô tả khung nắp + hai nét bên trong từ legacy và gắn target anchor phía tây (西)."
+      }
+    },
+    {
+      "id": "kanji-751F:mnemonic:10.5b:5cea9bb81eb1a734",
+      "revision": 1,
+      "nodeId": "kanji-751F",
+      "textVi": "Ba nét ngang xếp lớp cùng trục đứng và nét phẩy vươn lên như mầm non nảy sống (生).",
+      "kind": "visual-association",
+      "labelVi": "Gợi hình",
+      "origin": "assistant-editorial",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n5-batch2",
+          "locator": "records/kanji-751F/variants/0"
+        }
+      ],
+      "sourceChangeVi": "Làm rõ đủ 5 nét (nét phẩy s1, ba nét ngang s2/s4/s5 và trục đứng s3) từ legacy, gắn sống (生).",
+      "anchorSpans": [
+        {
+          "startCodepoint": 73,
+          "endCodepoint": 81,
+          "conceptVi": "sống",
+          "character": "生",
+          "referenceKind": "target",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjidic2",
+              "locator": "生"
+            }
+          ],
+          "occurrenceIds": []
+        }
+      ],
+      "relationships": [],
+      "review": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner approval pending",
+        "date": "2026-12-06",
+        "decisionRef": "",
+        "rationaleVi": "Mô tả chính xác 5 nét tránh lẫn lộn số vạch ngang."
+      },
+      "classification": "shape-image",
+      "shapeLinkVi": "Chữ đơn 5 nét nguyên khối trong KanjiVG (simple-glyph): nét phẩy mở đầu (s1), trục đứng (s3) xuyên qua ba nét ngang (s2, s4, s5).",
+      "shapeReview": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner shape review pending",
+        "date": "2026-12-06",
+        "decisionRef": "",
+        "coverage": "sufficient",
+        "reconstructionVi": "Chữ đơn 5 nét nguyên khối trong KanjiVG (simple-glyph): nét phẩy mở đầu (s1), trục đứng (s3) xuyên qua ba nét ngang (s2, s4, s5).",
+        "usefulAnchorOccurrenceIds": [],
+        "featureStrokeIds": [
+          "kvg:0751f-s1",
+          "kvg:0751f-s2",
+          "kvg:0751f-s3",
+          "kvg:0751f-s4",
+          "kvg:0751f-s5"
+        ],
+        "imageBasis": "simple-glyph"
+      },
+      "imageExceptionVi": "Chữ đơn 5 nét nguyên khối trong KanjiVG (simple-glyph): nét phẩy mở đầu (s1), trục đứng (s3) xuyên qua ba nét ngang (s2, s4, s5).",
+      "limitationsVi": "Liên tưởng hình dạng học tập (simple-glyph 5 nét); KanjiVG không tách 土 hay 丿 riêng; chưa được owner phê duyệt.",
+      "japaneseCompatibility": null,
+      "supersedes": {
+        "id": "kanji-751F:mnemonic:component-story",
+        "revision": 1
+      },
+      "derivation": {
+        "sourceRef": {
+          "sourceId": "project-legacy-n5-batch2",
+          "locator": "records/kanji-751F/variants/0"
+        },
+        "originalTextSha256": "82323683db8a35faf3af916066e7a4d60792ac584e765d88c81a443fcc80916e",
+        "modificationsVi": "Làm rõ đủ 5 nét (nét phẩy s1, ba nét ngang s2/s4/s5 và trục đứng s3) từ legacy, gắn sống (生)."
+      }
+    },
+    {
+      "id": "kanji-53CB:mnemonic:10.5b:4609112c07cbe64b",
+      "revision": 1,
+      "nodeId": "kanji-53CB",
+      "textVi": "Bàn tay trái (𠂇) gặp lại (又) nắm chặt nhau thành bạn bè (友).",
+      "kind": "mnemonic-association",
+      "labelVi": "Cấu tạo & gợi hình",
+      "origin": "assistant-editorial",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n5-batch2",
+          "locator": "data/characters.json#/49"
+        }
+      ],
+      "sourceChangeVi": "Biên tập từ Kai CC BY 4.0 bám đúng 2 thành phần đầy đủ của KanjiVG là 𠂇 (Trái; tay trái) và 又 (Lại, thêm nữa), gắn bạn bè (友).",
+      "anchorSpans": [
+        {
+          "startCodepoint": 0,
+          "endCodepoint": 16,
+          "conceptVi": "Bàn tay trái",
+          "character": "𠂇",
+          "referenceKind": "physical-component",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "053cb.svg#kvg:053cb-g1"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-053cb:o1"
+          ]
+        },
+        {
+          "startCodepoint": 21,
+          "endCodepoint": 28,
+          "conceptVi": "lại",
+          "character": "又",
+          "referenceKind": "physical-component",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "053cb.svg#kvg:053cb-g2"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-053cb:o2"
+          ]
+        },
+        {
+          "startCodepoint": 49,
+          "endCodepoint": 59,
+          "conceptVi": "bạn bè",
+          "character": "友",
+          "referenceKind": "target",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjidic2",
+              "locator": "友"
+            }
+          ],
+          "occurrenceIds": []
+        }
+      ],
+      "relationships": [],
+      "review": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner approval pending",
+        "date": "2026-12-06",
+        "decisionRef": "",
+        "rationaleVi": "Cả 𠂇 và 又 đều là thành phần đầy đủ (4/4 nét) có nghĩa Việt rõ trong dữ liệu."
+      },
+      "classification": "component-association",
+      "shapeLinkVi": "Ghép trực tiếp 𠂇 (phẩy + ngang trên) và 又 (phần ngang gập + mác dưới), phủ trọn 4/4 nét.",
+      "shapeReview": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner shape review pending",
+        "date": "2026-12-06",
+        "decisionRef": "",
+        "coverage": "sufficient",
+        "reconstructionVi": "Ghép trực tiếp 𠂇 (phẩy + ngang trên) và 又 (phần ngang gập + mác dưới), phủ trọn 4/4 nét.",
+        "usefulAnchorOccurrenceIds": [
+          "glyph-053cb:o1",
+          "glyph-053cb:o2"
+        ],
+        "featureStrokeIds": [],
+        "imageBasis": ""
+      },
+      "imageExceptionVi": "",
+      "limitationsVi": "Liên tưởng học tập (không phải từ nguyên học đầy đủ); sử dụng đúng nghĩa từ điển của 𠂇 và 又; chưa được owner phê duyệt.",
+      "japaneseCompatibility": null,
+      "supersedes": {
+        "id": "kanji-53CB:mnemonic:component-story",
+        "revision": 1
+      },
+      "derivation": {
+        "sourceRef": {
+          "sourceId": "licensed-kai-n5-batch2",
+          "locator": "data/characters.json#/49"
+        },
+        "originalTextSha256": "9614d43ed233d9c57a83e10efb55f331e29bfa77aded21fd1378202444324d33",
+        "modificationsVi": "Biên tập từ Kai CC BY 4.0 bám đúng 2 thành phần đầy đủ của KanjiVG là 𠂇 (Trái; tay trái) và 又 (Lại, thêm nữa), gắn bạn bè (友)."
+      }
+    },
+    {
       "id": "kanji-4E00:mnemonic:10.5b:5ecfa30daa7bdf97",
       "revision": 1,
       "nodeId": "kanji-4E00",
@@ -1137,10 +1398,10 @@
       }
     },
     {
-      "id": "kanji-897F:mnemonic:10.5b:18f1f9d55004665a",
+      "id": "kanji-897F:mnemonic:10.5b:af5cd32e48d03e13",
       "revision": 1,
       "nodeId": "kanji-897F",
-      "textVi": "Khung hộp có nắp trên và hai nét cong bên trong như tổ chim đón hoàng hôn ở phía tây (西).",
+      "textVi": "Vạch ngang trên đỉnh che khung hộp có hai nét rủ vào trong như tổ chim đón chiều tà ở phía tây (西).",
       "kind": "visual-association",
       "labelVi": "Gợi hình",
       "origin": "assistant-editorial",
@@ -1151,11 +1412,11 @@
           "locator": "records/kanji-897F/variants/0"
         }
       ],
-      "sourceChangeVi": "Giữ nguyên mô tả khung nắp + hai nét bên trong từ legacy và gắn target anchor phía tây (西).",
+      "sourceChangeVi": "Biên tập tự nhiên hơn từ bản v1 và legacy: làm rõ vạch ngang trên đỉnh (s1), khung hộp (s2–s3, s6) và hai nét rủ vào trong (s4–s5) gắn phía tây (西); bảo toàn bản v1.",
       "anchorSpans": [
         {
-          "startCodepoint": 76,
-          "endCodepoint": 88,
+          "startCodepoint": 86,
+          "endCodepoint": 98,
           "conceptVi": "phía tây",
           "character": "西",
           "referenceKind": "target",
@@ -1175,10 +1436,10 @@
         "reviewer": "coding-assistant; owner approval pending",
         "date": "2026-12-06",
         "decisionRef": "",
-        "rationaleVi": "Liên hệ trực tiếp cả bố cục 6 nét lẫn nghĩa phương tây."
+        "rationaleVi": "Diễn đạt tự nhiên, giúp phân biệt hai nét rủ bên trong (西 khác với hai chân thẳng ở 四)."
       },
       "classification": "shape-image",
-      "shapeLinkVi": "Chữ đơn 6 nét (simple-glyph): nắp ngang (s1), hộp bao (s2–s3, s6) và hai nét cong gập bên trong (s4–s5).",
+      "shapeLinkVi": "Chữ đơn 6 nét (simple-glyph): vạch ngang đỉnh (s1), khung hộp khép kín (s2, s3, s6) và hai nét rủ cong bên trong (s4, s5).",
       "shapeReview": {
         "status": "candidate",
         "authority": "assistant-screening",
@@ -1186,7 +1447,7 @@
         "date": "2026-12-06",
         "decisionRef": "",
         "coverage": "sufficient",
-        "reconstructionVi": "Chữ đơn 6 nét (simple-glyph): nắp ngang (s1), hộp bao (s2–s3, s6) và hai nét cong gập bên trong (s4–s5).",
+        "reconstructionVi": "Chữ đơn 6 nét (simple-glyph): vạch ngang đỉnh (s1), khung hộp khép kín (s2, s3, s6) và hai nét rủ cong bên trong (s4, s5).",
         "usefulAnchorOccurrenceIds": [],
         "featureStrokeIds": [
           "kvg:0897f-s1",
@@ -1198,11 +1459,11 @@
         ],
         "imageBasis": "simple-glyph"
       },
-      "imageExceptionVi": "Chữ đơn 6 nét (simple-glyph): nắp ngang (s1), hộp bao (s2–s3, s6) và hai nét cong gập bên trong (s4–s5).",
-      "limitationsVi": "Liên tưởng hình dạng học tập (simple-glyph 6 nét); chưa được owner phê duyệt.",
+      "imageExceptionVi": "Chữ đơn 6 nét (simple-glyph): vạch ngang đỉnh (s1), khung hộp khép kín (s2, s3, s6) và hai nét rủ cong bên trong (s4, s5).",
+      "limitationsVi": "Liên tưởng hình dạng học tập (simple-glyph 6 nét); hình ảnh tổ chim buổi chiều tà giúp nhớ mặt chữ mà không coi là từ nguyên chắc chắn; chưa được owner phê duyệt.",
       "japaneseCompatibility": null,
       "supersedes": {
-        "id": "kanji-897F:mnemonic:component-story",
+        "id": "kanji-897F:mnemonic:10.5b:18f1f9d55004665a",
         "revision": 1
       },
       "derivation": {
@@ -1211,14 +1472,14 @@
           "locator": "records/kanji-897F/variants/0"
         },
         "originalTextSha256": "ac9e87f45f44179584b3ffa01b850f95fbc060da0a1d6f697346343ee1a5ca77",
-        "modificationsVi": "Giữ nguyên mô tả khung nắp + hai nét bên trong từ legacy và gắn target anchor phía tây (西)."
+        "modificationsVi": "Biên tập tự nhiên hơn từ bản v1 và legacy: làm rõ vạch ngang trên đỉnh (s1), khung hộp (s2–s3, s6) và hai nét rủ vào trong (s4–s5) gắn phía tây (西); bảo toàn bản v1."
       }
     },
     {
-      "id": "kanji-751F:mnemonic:10.5b:5cea9bb81eb1a734",
+      "id": "kanji-751F:mnemonic:10.5b:8f913d3d99a4bfbf",
       "revision": 1,
       "nodeId": "kanji-751F",
-      "textVi": "Ba nét ngang xếp lớp cùng trục đứng và nét phẩy vươn lên như mầm non nảy sống (生).",
+      "textVi": "Trục đứng xuyên qua ba tầng ngang cùng một nét phẩy bên trái như chồi non đâm lá vươn lên sống (生).",
       "kind": "visual-association",
       "labelVi": "Gợi hình",
       "origin": "assistant-editorial",
@@ -1229,11 +1490,11 @@
           "locator": "records/kanji-751F/variants/0"
         }
       ],
-      "sourceChangeVi": "Làm rõ đủ 5 nét (nét phẩy s1, ba nét ngang s2/s4/s5 và trục đứng s3) từ legacy, gắn sống (生).",
+      "sourceChangeVi": "Biên tập rõ hình ảnh từ v1 và legacy: giữ đúng 5 nét nguyên khối (trục đứng xuyên ba tầng ngang + nét phẩy trái) gợi chồi non vươn lên sống (生); bảo toàn bản v1.",
       "anchorSpans": [
         {
-          "startCodepoint": 73,
-          "endCodepoint": 81,
+          "startCodepoint": 90,
+          "endCodepoint": 98,
           "conceptVi": "sống",
           "character": "生",
           "referenceKind": "target",
@@ -1253,10 +1514,10 @@
         "reviewer": "coding-assistant; owner approval pending",
         "date": "2026-12-06",
         "decisionRef": "",
-        "rationaleVi": "Mô tả chính xác 5 nét tránh lẫn lộn số vạch ngang."
+        "rationaleVi": "Câu văn tự nhiên hơn, bám sát đúng đủ 5 nét theo thứ tự hình chữ."
       },
       "classification": "shape-image",
-      "shapeLinkVi": "Chữ đơn 5 nét nguyên khối trong KanjiVG (simple-glyph): nét phẩy mở đầu (s1), trục đứng (s3) xuyên qua ba nét ngang (s2, s4, s5).",
+      "shapeLinkVi": "Chữ đơn 5 nét (simple-glyph): nét phẩy bên trái (s1), trục đứng chính giữa (s3) xuyên qua ba nét ngang (s2, s4, s5).",
       "shapeReview": {
         "status": "candidate",
         "authority": "assistant-screening",
@@ -1264,7 +1525,7 @@
         "date": "2026-12-06",
         "decisionRef": "",
         "coverage": "sufficient",
-        "reconstructionVi": "Chữ đơn 5 nét nguyên khối trong KanjiVG (simple-glyph): nét phẩy mở đầu (s1), trục đứng (s3) xuyên qua ba nét ngang (s2, s4, s5).",
+        "reconstructionVi": "Chữ đơn 5 nét (simple-glyph): nét phẩy bên trái (s1), trục đứng chính giữa (s3) xuyên qua ba nét ngang (s2, s4, s5).",
         "usefulAnchorOccurrenceIds": [],
         "featureStrokeIds": [
           "kvg:0751f-s1",
@@ -1275,11 +1536,11 @@
         ],
         "imageBasis": "simple-glyph"
       },
-      "imageExceptionVi": "Chữ đơn 5 nét nguyên khối trong KanjiVG (simple-glyph): nét phẩy mở đầu (s1), trục đứng (s3) xuyên qua ba nét ngang (s2, s4, s5).",
-      "limitationsVi": "Liên tưởng hình dạng học tập (simple-glyph 5 nét); KanjiVG không tách 土 hay 丿 riêng; chưa được owner phê duyệt.",
+      "imageExceptionVi": "Chữ đơn 5 nét (simple-glyph): nét phẩy bên trái (s1), trục đứng chính giữa (s3) xuyên qua ba nét ngang (s2, s4, s5).",
+      "limitationsVi": "Liên tưởng hình dạng học tập (simple-glyph 5 nét); KanjiVG không tách thành phần con; chưa được owner phê duyệt.",
       "japaneseCompatibility": null,
       "supersedes": {
-        "id": "kanji-751F:mnemonic:component-story",
+        "id": "kanji-751F:mnemonic:10.5b:5cea9bb81eb1a734",
         "revision": 1
       },
       "derivation": {
@@ -1288,7 +1549,7 @@
           "locator": "records/kanji-751F/variants/0"
         },
         "originalTextSha256": "82323683db8a35faf3af916066e7a4d60792ac584e765d88c81a443fcc80916e",
-        "modificationsVi": "Làm rõ đủ 5 nét (nét phẩy s1, ba nét ngang s2/s4/s5 và trục đứng s3) từ legacy, gắn sống (生)."
+        "modificationsVi": "Biên tập rõ hình ảnh từ v1 và legacy: giữ đúng 5 nét nguyên khối (trục đứng xuyên ba tầng ngang + nét phẩy trái) gợi chồi non vươn lên sống (生); bảo toàn bản v1."
       }
     },
     {
@@ -1601,10 +1862,10 @@
       }
     },
     {
-      "id": "kanji-53CB:mnemonic:10.5b:4609112c07cbe64b",
+      "id": "kanji-53CB:mnemonic:10.5b:66d3f2c8c50a86ce",
       "revision": 1,
       "nodeId": "kanji-53CB",
-      "textVi": "Bàn tay trái (𠂇) gặp lại (又) nắm chặt nhau thành bạn bè (友).",
+      "textVi": "Bàn tay trái (𠂇) nắm chặt bàn tay kia (又) gắn kết thành bạn bè (友).",
       "kind": "mnemonic-association",
       "labelVi": "Cấu tạo & gợi hình",
       "origin": "assistant-editorial",
@@ -1615,7 +1876,7 @@
           "locator": "data/characters.json#/49"
         }
       ],
-      "sourceChangeVi": "Biên tập từ Kai CC BY 4.0 bám đúng 2 thành phần đầy đủ của KanjiVG là 𠂇 (Trái; tay trái) và 又 (Lại, thêm nữa), gắn bạn bè (友).",
+      "sourceChangeVi": "Biên tập lại từ Kai CC BY 4.0 theo owner feedback: dùng hình hai bàn tay nắm nhau gần gũi; đánh dấu anchor bàn tay kia (又) là mnemonic-association để tách bạch khỏi nghĩa từ điển ('Lại, thêm nữa') của 又; bảo toàn bản v1.",
       "anchorSpans": [
         {
           "startCodepoint": 0,
@@ -1634,11 +1895,11 @@
           ]
         },
         {
-          "startCodepoint": 21,
-          "endCodepoint": 28,
-          "conceptVi": "lại",
+          "startCodepoint": 26,
+          "endCodepoint": 41,
+          "conceptVi": "bàn tay kia",
           "character": "又",
-          "referenceKind": "physical-component",
+          "referenceKind": "mnemonic-association",
           "evidenceRefs": [
             {
               "sourceId": "kanjivg",
@@ -1650,8 +1911,8 @@
           ]
         },
         {
-          "startCodepoint": 49,
-          "endCodepoint": 59,
+          "startCodepoint": 56,
+          "endCodepoint": 66,
           "conceptVi": "bạn bè",
           "character": "友",
           "referenceKind": "target",
@@ -1671,10 +1932,10 @@
         "reviewer": "coding-assistant; owner approval pending",
         "date": "2026-12-06",
         "decisionRef": "",
-        "rationaleVi": "Cả 𠂇 và 又 đều là thành phần đầy đủ (4/4 nét) có nghĩa Việt rõ trong dữ liệu."
+        "rationaleVi": "Phân tách rạch ròi giữa mnemonic-association (bàn tay kia ở 又) và nghĩa từ điển của component."
       },
       "classification": "component-association",
-      "shapeLinkVi": "Ghép trực tiếp 𠂇 (phẩy + ngang trên) và 又 (phần ngang gập + mác dưới), phủ trọn 4/4 nét.",
+      "shapeLinkVi": "Trên trái 𠂇 (o1, 2 nét: ngang + phẩy), dưới phải 又 (o2, 2 nét: ngang gập + mác), phủ trọn 4/4 nét.",
       "shapeReview": {
         "status": "candidate",
         "authority": "assistant-screening",
@@ -1682,7 +1943,7 @@
         "date": "2026-12-06",
         "decisionRef": "",
         "coverage": "sufficient",
-        "reconstructionVi": "Ghép trực tiếp 𠂇 (phẩy + ngang trên) và 又 (phần ngang gập + mác dưới), phủ trọn 4/4 nét.",
+        "reconstructionVi": "Trên trái 𠂇 (o1, 2 nét: ngang + phẩy), dưới phải 又 (o2, 2 nét: ngang gập + mác), phủ trọn 4/4 nét.",
         "usefulAnchorOccurrenceIds": [
           "glyph-053cb:o1",
           "glyph-053cb:o2"
@@ -1691,10 +1952,10 @@
         "imageBasis": ""
       },
       "imageExceptionVi": "",
-      "limitationsVi": "Liên tưởng học tập (không phải từ nguyên học đầy đủ); sử dụng đúng nghĩa từ điển của 𠂇 và 又; chưa được owner phê duyệt.",
+      "limitationsVi": "Liên tưởng mnemonic-association gán hình 'bàn tay kia' cho 又 trong ngữ cảnh chữ 友 (nghĩa từ điển độc lập của 又 là 'Lại, thêm nữa'); không suy diễn ngoài chữ này; chưa được owner phê duyệt.",
       "japaneseCompatibility": null,
       "supersedes": {
-        "id": "kanji-53CB:mnemonic:component-story",
+        "id": "kanji-53CB:mnemonic:10.5b:4609112c07cbe64b",
         "revision": 1
       },
       "derivation": {
@@ -1703,7 +1964,7 @@
           "locator": "data/characters.json#/49"
         },
         "originalTextSha256": "9614d43ed233d9c57a83e10efb55f331e29bfa77aded21fd1378202444324d33",
-        "modificationsVi": "Biên tập từ Kai CC BY 4.0 bám đúng 2 thành phần đầy đủ của KanjiVG là 𠂇 (Trái; tay trái) và 又 (Lại, thêm nữa), gắn bạn bè (友)."
+        "modificationsVi": "Biên tập lại từ Kai CC BY 4.0 theo owner feedback: dùng hình hai bàn tay nắm nhau gần gũi; đánh dấu anchor bàn tay kia (又) là mnemonic-association để tách bạch khỏi nghĩa từ điển ('Lại, thêm nữa') của 又; bảo toàn bản v1."
       }
     }
   ],

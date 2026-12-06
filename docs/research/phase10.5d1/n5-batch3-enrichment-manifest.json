@@ -152,6 +152,252 @@
   },
   "items": [
     {
+      "id": "kanji-534A:mnemonic:10.5b:c1b932b62d3609de",
+      "revision": 1,
+      "nodeId": "kanji-534A",
+      "textVi": "Trục dọc mười (十) cùng nét chấm (丶) chia đôi hai vạch ngang (二) thành một nửa (半).",
+      "kind": "mnemonic-association",
+      "labelVi": "Cấu tạo & gợi hình",
+      "origin": "assistant-editorial",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n5-batch3",
+          "locator": "records/kanji-534A/variants/0"
+        }
+      ],
+      "sourceChangeVi": "Kế thừa câu legacy mô tả trục 十, nét chấm 丶 và hai vạch ngang 二 theo đúng 3 thành phần KanjiVG, gắn một nửa (半).",
+      "anchorSpans": [
+        {
+          "startCodepoint": 9,
+          "endCodepoint": 17,
+          "conceptVi": "mười",
+          "character": "十",
+          "referenceKind": "physical-component",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "0534a.svg#kvg:0534a-g3"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-0534a:o3"
+          ]
+        },
+        {
+          "startCodepoint": 23,
+          "endCodepoint": 35,
+          "conceptVi": "nét chấm",
+          "character": "丶",
+          "referenceKind": "physical-component",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "0534a.svg#kvg:0534a-g1"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-0534a:o1"
+          ]
+        },
+        {
+          "startCodepoint": 45,
+          "endCodepoint": 63,
+          "conceptVi": "hai vạch ngang",
+          "character": "二",
+          "referenceKind": "physical-component",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "0534a.svg#kvg:0534a-g2,kvg:0534a-g4"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-0534a:o2"
+          ]
+        },
+        {
+          "startCodepoint": 70,
+          "endCodepoint": 81,
+          "conceptVi": "một nửa",
+          "character": "半",
+          "referenceKind": "target",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjidic2",
+              "locator": "半"
+            }
+          ],
+          "occurrenceIds": []
+        }
+      ],
+      "relationships": [],
+      "review": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner approval pending",
+        "date": "2026-12-06",
+        "decisionRef": "",
+        "rationaleVi": "Neo cả 3 thành phần cấp 1 trong KanjiVG không sót nét nào."
+      },
+      "classification": "component-association",
+      "shapeLinkVi": "Chấm trên trái 丶 (o1), hai vạch ngang 二 (o2) và nét phẩy+sổ giữa được nhóm vào 十 (o3) theo phân rã KanjiVG.",
+      "shapeReview": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner shape review pending",
+        "date": "2026-12-06",
+        "decisionRef": "",
+        "coverage": "sufficient",
+        "reconstructionVi": "Chấm trên trái 丶 (o1), hai vạch ngang 二 (o2) và nét phẩy+sổ giữa được nhóm vào 十 (o3) theo phân rã KanjiVG.",
+        "usefulAnchorOccurrenceIds": [
+          "glyph-0534a:o3",
+          "glyph-0534a:o1",
+          "glyph-0534a:o2"
+        ],
+        "featureStrokeIds": [],
+        "imageBasis": ""
+      },
+      "imageExceptionVi": "",
+      "limitationsVi": "Lưu ý trong KanjiVG nét chấm phải và trục dọc nằm trong nhóm 十/二 của chữ 半; giữ đúng ranh giới occurrence nguồn; chưa được owner phê duyệt.",
+      "japaneseCompatibility": null,
+      "supersedes": {
+        "id": "kanji-534A:mnemonic:component-story",
+        "revision": 1
+      },
+      "derivation": {
+        "sourceRef": {
+          "sourceId": "project-legacy-n5-batch3",
+          "locator": "records/kanji-534A/variants/0"
+        },
+        "originalTextSha256": "048bffcfb07ed478d91968318f4fc10c8f8c50b0013a8f8a7625bab1e4abb5bd",
+        "modificationsVi": "Kế thừa câu legacy mô tả trục 十, nét chấm 丶 và hai vạch ngang 二 theo đúng 3 thành phần KanjiVG, gắn một nửa (半)."
+      }
+    },
+    {
+      "id": "kanji-5357:mnemonic:10.5b:148621b6f889eccd",
+      "revision": 1,
+      "nodeId": "kanji-5357",
+      "textVi": "Trên đỉnh có dấu thập (十), bên dưới khung vòm (冂) ôm khung thẳng (干) che ấm phía nam (南).",
+      "kind": "mnemonic-association",
+      "labelVi": "Cấu tạo & gợi hình",
+      "origin": "assistant-editorial",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n5-batch3",
+          "locator": "data/characters.json#/394"
+        }
+      ],
+      "sourceChangeVi": "Biên tập gọn từ Kai CC BY 4.0 theo đúng 3 thành phần KanjiVG ở tầng trên và tầng lồng dưới là 十 (o1), 冂 (o3) và 干 (o4) (gồm hai nét trong cùng 羊 ngắn gọn trong khung), gắn phía nam (南).",
+      "anchorSpans": [
+        {
+          "startCodepoint": 13,
+          "endCodepoint": 25,
+          "conceptVi": "dấu thập",
+          "character": "十",
+          "referenceKind": "physical-component",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "05357.svg#kvg:05357-g1"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-05357:o1"
+          ]
+        },
+        {
+          "startCodepoint": 36,
+          "endCodepoint": 49,
+          "conceptVi": "khung vòm",
+          "character": "冂",
+          "referenceKind": "physical-component",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "05357.svg#kvg:05357-g3"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-05357:o3"
+          ]
+        },
+        {
+          "startCodepoint": 53,
+          "endCodepoint": 68,
+          "conceptVi": "khung thẳng",
+          "character": "干",
+          "referenceKind": "physical-component",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "05357.svg#kvg:05357-g4"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-05357:o4"
+          ]
+        },
+        {
+          "startCodepoint": 76,
+          "endCodepoint": 88,
+          "conceptVi": "phía nam",
+          "character": "南",
+          "referenceKind": "target",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjidic2",
+              "locator": "南"
+            }
+          ],
+          "occurrenceIds": []
+        }
+      ],
+      "relationships": [],
+      "review": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner approval pending",
+        "date": "2026-12-06",
+        "decisionRef": "",
+        "rationaleVi": "Giúp ghi nhớ rõ từng phần trên–ngoài–trong của 9 nét chữ 南."
+      },
+      "classification": "component-association",
+      "shapeLinkVi": "Chữ thập 十 trên đỉnh (o1) đặt trên khối vòm 冂 (o3) và khung trong 干 (o4, có hai nét phẩy–chấm mở đầu trong o2 theo nét KanjiVG).",
+      "shapeReview": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner shape review pending",
+        "date": "2026-12-06",
+        "decisionRef": "",
+        "coverage": "sufficient",
+        "reconstructionVi": "Chữ thập 十 trên đỉnh (o1) đặt trên khối vòm 冂 (o3) và khung trong 干 (o4, có hai nét phẩy–chấm mở đầu trong o2 theo nét KanjiVG).",
+        "usefulAnchorOccurrenceIds": [
+          "glyph-05357:o1",
+          "glyph-05357:o3",
+          "glyph-05357:o4"
+        ],
+        "featureStrokeIds": [],
+        "imageBasis": ""
+      },
+      "imageExceptionVi": "",
+      "limitationsVi": "Khối bao o2 dưới là nhóm bọc trung gian tách nhãn ở mức lồng 冂 và 干; không bịa nghĩa lịch sử; chưa được owner phê duyệt.",
+      "japaneseCompatibility": null,
+      "supersedes": {
+        "id": "kanji-5357:mnemonic:component-story",
+        "revision": 1
+      },
+      "derivation": {
+        "sourceRef": {
+          "sourceId": "licensed-kai-n5-batch3",
+          "locator": "data/characters.json#/394"
+        },
+        "originalTextSha256": "79d6123306fdef8a435c29a92b9a3d845803aeea48b1c1730bd4f354822ecf28",
+        "modificationsVi": "Biên tập gọn từ Kai CC BY 4.0 theo đúng 3 thành phần KanjiVG ở tầng trên và tầng lồng dưới là 十 (o1), 冂 (o3) và 干 (o4) (gồm hai nét trong cùng 羊 ngắn gọn trong khung), gắn phía nam (南)."
+      }
+    },
+    {
       "id": "kanji-9AD8:mnemonic:10.5b:8f8af96288092df1",
       "revision": 1,
       "nodeId": "kanji-9AD8",
@@ -1614,12 +1860,12 @@
       }
     },
     {
-      "id": "kanji-534A:mnemonic:10.5b:c1b932b62d3609de",
+      "id": "kanji-534A:mnemonic:10.5b:8af10289d22de6e1",
       "revision": 1,
       "nodeId": "kanji-534A",
-      "textVi": "Trục dọc mười (十) cùng nét chấm (丶) chia đôi hai vạch ngang (二) thành một nửa (半).",
-      "kind": "mnemonic-association",
-      "labelVi": "Cấu tạo & gợi hình",
+      "textVi": "Hai nét chấm phẩy trên đầu, hai vạch ngang ở giữa bị một trục đứng chẻ đôi thành một nửa (半).",
+      "kind": "visual-association",
+      "labelVi": "Gợi hình",
       "origin": "assistant-editorial",
       "transformation": null,
       "sourceRefs": [
@@ -1628,59 +1874,11 @@
           "locator": "records/kanji-534A/variants/0"
         }
       ],
-      "sourceChangeVi": "Kế thừa câu legacy mô tả trục 十, nét chấm 丶 và hai vạch ngang 二 theo đúng 3 thành phần KanjiVG, gắn một nửa (半).",
+      "sourceChangeVi": "Chuyển từ component-association sang shape-image (simple-glyph 5 nét) theo rà soát cuối cùng: mô tả toàn bộ 5 nét thực tế (2 nét chấm–phẩy đầu s1–s2, 2 vạch ngang s3–s4 và trục đứng chẻ đôi s5) thay vì gán vai trò gượng ép cho 丶/二/十 (khi KanjiVG nhóm chéo s2 vào s1/s3); bảo toàn bản v1.",
       "anchorSpans": [
         {
-          "startCodepoint": 9,
-          "endCodepoint": 17,
-          "conceptVi": "mười",
-          "character": "十",
-          "referenceKind": "physical-component",
-          "evidenceRefs": [
-            {
-              "sourceId": "kanjivg",
-              "locator": "0534a.svg#kvg:0534a-g3"
-            }
-          ],
-          "occurrenceIds": [
-            "glyph-0534a:o3"
-          ]
-        },
-        {
-          "startCodepoint": 23,
-          "endCodepoint": 35,
-          "conceptVi": "nét chấm",
-          "character": "丶",
-          "referenceKind": "physical-component",
-          "evidenceRefs": [
-            {
-              "sourceId": "kanjivg",
-              "locator": "0534a.svg#kvg:0534a-g1"
-            }
-          ],
-          "occurrenceIds": [
-            "glyph-0534a:o1"
-          ]
-        },
-        {
-          "startCodepoint": 45,
-          "endCodepoint": 63,
-          "conceptVi": "hai vạch ngang",
-          "character": "二",
-          "referenceKind": "physical-component",
-          "evidenceRefs": [
-            {
-              "sourceId": "kanjivg",
-              "locator": "0534a.svg#kvg:0534a-g2,kvg:0534a-g4"
-            }
-          ],
-          "occurrenceIds": [
-            "glyph-0534a:o2"
-          ]
-        },
-        {
-          "startCodepoint": 70,
-          "endCodepoint": 81,
+          "startCodepoint": 81,
+          "endCodepoint": 92,
           "conceptVi": "một nửa",
           "character": "半",
           "referenceKind": "target",
@@ -1700,10 +1898,10 @@
         "reviewer": "coding-assistant; owner approval pending",
         "date": "2026-12-06",
         "decisionRef": "",
-        "rationaleVi": "Neo cả 3 thành phần cấp 1 trong KanjiVG không sót nét nào."
+        "rationaleVi": "Phản ánh chính xác cả 5 nét s1..s5 mà không làm người học rối bởi ranh giới occurrence chéo của KanjiVG."
       },
-      "classification": "component-association",
-      "shapeLinkVi": "Chấm trên trái 丶 (o1), hai vạch ngang 二 (o2) và nét phẩy+sổ giữa được nhóm vào 十 (o3) theo phân rã KanjiVG.",
+      "classification": "shape-image",
+      "shapeLinkVi": "Chữ đơn 5 nét (simple-glyph): chấm trên trái (s1) và phẩy trên phải (s2), hai vạch ngang ở giữa (s3, s4) và trục sổ thẳng chẻ đôi từ trên xuống (s5).",
       "shapeReview": {
         "status": "candidate",
         "authority": "assistant-screening",
@@ -1711,20 +1909,22 @@
         "date": "2026-12-06",
         "decisionRef": "",
         "coverage": "sufficient",
-        "reconstructionVi": "Chấm trên trái 丶 (o1), hai vạch ngang 二 (o2) và nét phẩy+sổ giữa được nhóm vào 十 (o3) theo phân rã KanjiVG.",
-        "usefulAnchorOccurrenceIds": [
-          "glyph-0534a:o3",
-          "glyph-0534a:o1",
-          "glyph-0534a:o2"
+        "reconstructionVi": "Chữ đơn 5 nét (simple-glyph): chấm trên trái (s1) và phẩy trên phải (s2), hai vạch ngang ở giữa (s3, s4) và trục sổ thẳng chẻ đôi từ trên xuống (s5).",
+        "usefulAnchorOccurrenceIds": [],
+        "featureStrokeIds": [
+          "kvg:0534a-s1",
+          "kvg:0534a-s2",
+          "kvg:0534a-s3",
+          "kvg:0534a-s4",
+          "kvg:0534a-s5"
         ],
-        "featureStrokeIds": [],
-        "imageBasis": ""
+        "imageBasis": "simple-glyph"
       },
-      "imageExceptionVi": "",
-      "limitationsVi": "Lưu ý trong KanjiVG nét chấm phải và trục dọc nằm trong nhóm 十/二 của chữ 半; giữ đúng ranh giới occurrence nguồn; chưa được owner phê duyệt.",
+      "imageExceptionVi": "Chữ đơn 5 nét (simple-glyph): chấm trên trái (s1) và phẩy trên phải (s2), hai vạch ngang ở giữa (s3, s4) và trục sổ thẳng chẻ đôi từ trên xuống (s5).",
+      "limitationsVi": "Không buộc gán vai trò ngữ nghĩa cho 丶/二/十 vì KanjiVG bỏ sót s2 khỏi 丶 và lồng s4 vào cả 二 lẫn 十; đánh giá trực tiếp toàn hình 5 nét; chưa được owner phê duyệt.",
       "japaneseCompatibility": null,
       "supersedes": {
-        "id": "kanji-534A:mnemonic:component-story",
+        "id": "kanji-534A:mnemonic:10.5b:c1b932b62d3609de",
         "revision": 1
       },
       "derivation": {
@@ -1733,7 +1933,7 @@
           "locator": "records/kanji-534A/variants/0"
         },
         "originalTextSha256": "048bffcfb07ed478d91968318f4fc10c8f8c50b0013a8f8a7625bab1e4abb5bd",
-        "modificationsVi": "Kế thừa câu legacy mô tả trục 十, nét chấm 丶 và hai vạch ngang 二 theo đúng 3 thành phần KanjiVG, gắn một nửa (半)."
+        "modificationsVi": "Chuyển từ component-association sang shape-image (simple-glyph 5 nét) theo rà soát cuối cùng: mô tả toàn bộ 5 nét thực tế (2 nét chấm–phẩy đầu s1–s2, 2 vạch ngang s3–s4 và trục đứng chẻ đôi s5) thay vì gán vai trò gượng ép cho 丶/二/十 (khi KanjiVG nhóm chéo s2 vào s1/s3); bảo toàn bản v1."
       }
     },
     {
@@ -1932,10 +2132,10 @@
       }
     },
     {
-      "id": "kanji-5357:mnemonic:10.5b:148621b6f889eccd",
+      "id": "kanji-5357:mnemonic:10.5b:c4fa42aa190e79c5",
       "revision": 1,
       "nodeId": "kanji-5357",
-      "textVi": "Trên đỉnh có dấu thập (十), bên dưới khung vòm (冂) ôm khung thẳng (干) che ấm phía nam (南).",
+      "textVi": "Trên đỉnh là chữ thập (十), dưới có khung vòm (冂) che hai chấm phẩy cùng giàn phơi (干) đón nắng ấm phía nam (南).",
       "kind": "mnemonic-association",
       "labelVi": "Cấu tạo & gợi hình",
       "origin": "assistant-editorial",
@@ -1946,14 +2146,14 @@
           "locator": "data/characters.json#/394"
         }
       ],
-      "sourceChangeVi": "Biên tập gọn từ Kai CC BY 4.0 theo đúng 3 thành phần KanjiVG ở tầng trên và tầng lồng dưới là 十 (o1), 冂 (o3) và 干 (o4) (gồm hai nét trong cùng 羊 ngắn gọn trong khung), gắn phía nam (南).",
+      "sourceChangeVi": "Tinh chỉnh từ v1 và Kai CC BY 4.0: nêu đủ cả hai nét chấm–phẩy nhỏ s5–s6 bên trong khung 冂 trên giàn phơi 干 để tái tạo chuẩn trọn vẹn 9/9 nét; bảo toàn bản v1.",
       "anchorSpans": [
         {
           "startCodepoint": 13,
           "endCodepoint": 25,
-          "conceptVi": "dấu thập",
+          "conceptVi": "chữ thập",
           "character": "十",
-          "referenceKind": "physical-component",
+          "referenceKind": "mnemonic-association",
           "evidenceRefs": [
             {
               "sourceId": "kanjivg",
@@ -1965,8 +2165,8 @@
           ]
         },
         {
-          "startCodepoint": 36,
-          "endCodepoint": 49,
+          "startCodepoint": 35,
+          "endCodepoint": 48,
           "conceptVi": "khung vòm",
           "character": "冂",
           "referenceKind": "physical-component",
@@ -1981,9 +2181,9 @@
           ]
         },
         {
-          "startCodepoint": 53,
-          "endCodepoint": 68,
-          "conceptVi": "khung thẳng",
+          "startCodepoint": 72,
+          "endCodepoint": 85,
+          "conceptVi": "giàn phơi",
           "character": "干",
           "referenceKind": "physical-component",
           "evidenceRefs": [
@@ -1997,8 +2197,8 @@
           ]
         },
         {
-          "startCodepoint": 76,
-          "endCodepoint": 88,
+          "startCodepoint": 98,
+          "endCodepoint": 110,
           "conceptVi": "phía nam",
           "character": "南",
           "referenceKind": "target",
@@ -2018,10 +2218,10 @@
         "reviewer": "coding-assistant; owner approval pending",
         "date": "2026-12-06",
         "decisionRef": "",
-        "rationaleVi": "Giúp ghi nhớ rõ từng phần trên–ngoài–trong của 9 nét chữ 南."
+        "rationaleVi": "Không bỏ sót s5–s6 khi người học viết lại 9 nét chữ 南."
       },
       "classification": "component-association",
-      "shapeLinkVi": "Chữ thập 十 trên đỉnh (o1) đặt trên khối vòm 冂 (o3) và khung trong 干 (o4, có hai nét phẩy–chấm mở đầu trong o2 theo nét KanjiVG).",
+      "shapeLinkVi": "Đỉnh chữ thập 十 (o1, s1–s2), khung vòm 冂 (o3, s3–s4), hai nét chấm–phẩy nhỏ bên trong (s5–s6 không tách node) và giàn phơi 干 (o4, s7–s9), đủ 9/9 nét.",
       "shapeReview": {
         "status": "candidate",
         "authority": "assistant-screening",
@@ -2029,7 +2229,7 @@
         "date": "2026-12-06",
         "decisionRef": "",
         "coverage": "sufficient",
-        "reconstructionVi": "Chữ thập 十 trên đỉnh (o1) đặt trên khối vòm 冂 (o3) và khung trong 干 (o4, có hai nét phẩy–chấm mở đầu trong o2 theo nét KanjiVG).",
+        "reconstructionVi": "Đỉnh chữ thập 十 (o1, s1–s2), khung vòm 冂 (o3, s3–s4), hai nét chấm–phẩy nhỏ bên trong (s5–s6 không tách node) và giàn phơi 干 (o4, s7–s9), đủ 9/9 nét.",
         "usefulAnchorOccurrenceIds": [
           "glyph-05357:o1",
           "glyph-05357:o3",
@@ -2039,10 +2239,10 @@
         "imageBasis": ""
       },
       "imageExceptionVi": "",
-      "limitationsVi": "Khối bao o2 dưới là nhóm bọc trung gian tách nhãn ở mức lồng 冂 và 干; không bịa nghĩa lịch sử; chưa được owner phê duyệt.",
+      "limitationsVi": "Chú rõ 'chữ thập (十)' mang referenceKind=mnemonic-association vì vai trò định hình khác nghĩa số 10; hai nét chấm–phẩy s5–s6 được mô tả làm dấu hiệu hình nét bên trong o2; chưa được owner phê duyệt.",
       "japaneseCompatibility": null,
       "supersedes": {
-        "id": "kanji-5357:mnemonic:component-story",
+        "id": "kanji-5357:mnemonic:10.5b:148621b6f889eccd",
         "revision": 1
       },
       "derivation": {
@@ -2051,7 +2251,7 @@
           "locator": "data/characters.json#/394"
         },
         "originalTextSha256": "79d6123306fdef8a435c29a92b9a3d845803aeea48b1c1730bd4f354822ecf28",
-        "modificationsVi": "Biên tập gọn từ Kai CC BY 4.0 theo đúng 3 thành phần KanjiVG ở tầng trên và tầng lồng dưới là 十 (o1), 冂 (o3) và 干 (o4) (gồm hai nét trong cùng 羊 ngắn gọn trong khung), gắn phía nam (南)."
+        "modificationsVi": "Tinh chỉnh từ v1 và Kai CC BY 4.0: nêu đủ cả hai nét chấm–phẩy nhỏ s5–s6 bên trong khung 冂 trên giàn phơi 干 để tái tạo chuẩn trọn vẹn 9/9 nét; bảo toàn bản v1."
       }
     },
     {
