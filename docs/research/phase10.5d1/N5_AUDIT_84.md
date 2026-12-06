@@ -18,7 +18,7 @@ Rà soát toàn bộ **84 Kanji N5** từ dữ liệu nguồn đã khóa (`data/
 | # (D2) | Tầng | Chữ | Hán Việt | Nghĩa Việt chính | Trực tiếp (KanjiVG) | Phân loại | Nguồn tái sử dụng / Pilot | Khoảng trống & ghi chú nguồn |
 | ---: | ---: | :---: | --- | --- | --- | --- | --- | --- |
 | 1 | 0 | 一 | Nhất | Một; Tên bộ Nhất (bộ số 1) | Chữ đơn | `shape-image` | derive-from-legacy · Kai#0 | Chưa có thành phần đầy đủ với nghĩa Việt; không tự gán nghĩa cho nhóm nét. Không có thành phần cấu tạo độc lập. |
-| 2 | 0 | 日 | Nhật | Ngày; Mặt trời; Nhật Bản | Chữ đơn | `shape-image` | reuse-pilot-verbatim · **Batch 1** · Kai#260 | Chưa có thành phần đầy đủ với nghĩa Việt; không tự gán nghĩa cho nhóm nét. |
+| 2 | 0 | 日 | Nhật | Ngày; Mặt trời; Nhật Bản | Chữ đơn | `shape-image` | derive-from-pilot · **Batch 1** · Kai#260 | Chưa có thành phần đầy đủ với nghĩa Việt; không tự gán nghĩa cho nhóm nét. |
 | 3 | 0 | 木 | Mộc | Cây; gỗ | Chữ đơn | `shape-image` | reuse-pilot-verbatim · **Batch 1** | Chưa có thành phần đầy đủ với nghĩa Việt; không tự gán nghĩa cho nhóm nét. |
 | 4 | 0 | 十 | Thập | Mười | Chữ đơn | `shape-image` | derive-from-legacy · Kai#46 | Chưa có thành phần đầy đủ với nghĩa Việt; không tự gán nghĩa cho nhóm nét. Không có thành phần cấu tạo độc lập. |
 | 5 | 0 | 八 | Bát | Tám; Tên bộ Bát (bộ số 12) | ?, ? | `shape-image` | derive-from-legacy · Kai#34 | Chưa có thành phần đầy đủ với nghĩa Việt; không tự gán nghĩa cho nhóm nét. Hai nét tách đôi trong KanjiVG không mang nodeId thành phần riêng. |
@@ -26,7 +26,7 @@ Rà soát toàn bộ **84 Kanji N5** từ dữ liệu nguồn đã khóa (`data/
 | 7 | 0 | 土 | Thổ | Đất; Mặt đất; Thổ Nhĩ Kỳ (cách viết tắt) | Chữ đơn | `shape-image` | derive-from-legacy | Chưa có thành phần đầy đủ với nghĩa Việt; không tự gán nghĩa cho nhóm nét. Không có thành phần cấu tạo độc lập. |
 | 8 | 0 | 人 | Nhân | Người; con người | Chữ đơn | `shape-image` | reuse-pilot-verbatim · **Batch 1** · Kai#20 | Chưa có thành phần đầy đủ với nghĩa Việt; không tự gán nghĩa cho nhóm nét. |
 | 9 | 0 | 大 | Đại | To; lớn | Chữ đơn | `shape-image` | derive-from-legacy · Kai#75 | Chưa có thành phần đầy đủ với nghĩa Việt; không tự gán nghĩa cho nhóm nét. KanjiVG xếp nguyên khối 3 nét. |
-| 10 | 0 | 月 | Nguyệt | Tháng; mặt trăng | Chữ đơn | `shape-image` | reuse-pilot-verbatim · **Batch 1** · Kai#109 | Chưa có thành phần đầy đủ với nghĩa Việt; không tự gán nghĩa cho nhóm nét. |
+| 10 | 0 | 月 | Nguyệt | Tháng; mặt trăng | Chữ đơn | `shape-image` | derive-from-pilot · **Batch 1** · Kai#109 | Chưa có thành phần đầy đủ với nghĩa Việt; không tự gán nghĩa cho nhóm nét. |
 | 11 | 0 | 山 | Sơn | Núi | Chữ đơn | `shape-image` | reuse-pilot-verbatim · **Batch 1** · Kai#435 | Chưa có thành phần đầy đủ với nghĩa Việt; không tự gán nghĩa cho nhóm nét. |
 | 12 | 0 | 子 | Tử | Con; Trẻ em; Chi Tý | Chữ đơn | `shape-image` | derive-from-legacy · Kai#83 | Chưa có thành phần đầy đủ với nghĩa Việt; không tự gán nghĩa cho nhóm nét. Không có thành phần cấu tạo độc lập. |
 | 13 | 0 | 雨 | Vũ | Mưa | Chữ đơn | `shape-image` | derive-from-legacy · Kai#177 | Chưa có thành phần đầy đủ với nghĩa Việt; không tự gán nghĩa cho nhóm nét. Không có thành phần con trong KanjiVG; giữ ranh giới liên tưởng học tập. |

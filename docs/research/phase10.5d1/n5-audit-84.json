@@ -115,10 +115,10 @@
       "frequency": 1,
       "alreadyApprovedPrimary": false,
       "classification": "shape-image",
-      "reuseKind": "reuse-pilot-verbatim",
-      "reasonVi": "Chữ đơn 4 nét, không phân rã thêm; tái sử dụng nguyên văn câu shape-image đã có từ pilot Phase 10.5A/B.",
+      "reuseKind": "derive-from-pilot",
+      "reasonVi": "Chữ đơn 4 nét; biên tập gọn từ bản pilot Phase 10.5A/B, giữ target anchor ngày (日) và bảo toàn revision cũ.",
       "inBatch1": true,
-      "batch1CandidateId": "kanji-65E5:mnemonic:10.5b:f0c9af1d9140a5f1",
+      "batch1CandidateId": "kanji-65E5:mnemonic:10.5b:f75201d351fd469f",
       "directComponents": [],
       "nestedComponents": [],
       "learnableBeforehandComponents": [],
@@ -984,10 +984,10 @@
       "frequency": 23,
       "alreadyApprovedPrimary": false,
       "classification": "shape-image",
-      "reuseKind": "reuse-pilot-verbatim",
-      "reasonVi": "Chữ đơn 4 nét, không phân rã thêm; tái sử dụng nguyên văn câu shape-image từ pilot Phase 10.5A/B.",
+      "reuseKind": "derive-from-pilot",
+      "reasonVi": "Chữ đơn 4 nét; biên tập mới từ bản pilot Phase 10.5A/B theo dáng thuôn dài, cong nhẹ ở chân và hai vạch ngang trong 月, bảo toàn revision cũ.",
       "inBatch1": true,
-      "batch1CandidateId": "kanji-6708:mnemonic:10.5b:e526756e5a898db5",
+      "batch1CandidateId": "kanji-6708:mnemonic:10.5b:4b88c33fec764ed6",
       "directComponents": [],
       "nestedComponents": [],
       "learnableBeforehandComponents": [],
@@ -3570,7 +3570,7 @@
       "reuseKind": "derive-from-licensed-kai",
       "reasonVi": "Kai (CC-BY-4.0) gắn đúng hai thành phần đầy đủ 田 + 力 trong KanjiVG; biên tập dẫn xuất tránh suy diễn vai trò xã hội thành từ nguyên.",
       "inBatch1": true,
-      "batch1CandidateId": "kanji-7537:mnemonic:10.5b:66809ef745091d8c",
+      "batch1CandidateId": "kanji-7537:mnemonic:10.5b:3d6ad8683078902d",
       "directComponents": [
         {
           "occurrenceId": "glyph-07537:o1",
@@ -4916,7 +4916,7 @@
       "reuseKind": "derive-from-licensed-kai",
       "reasonVi": "Kai (CC-BY-4.0) khớp chính xác hai thành phần đầy đủ 囗 + 玉 trong KanjiVG; biên tập dẫn xuất kèm target anchor đất nước (国).",
       "inBatch1": true,
-      "batch1CandidateId": "kanji-56FD:mnemonic:10.5b:d242631db857bf73",
+      "batch1CandidateId": "kanji-56FD:mnemonic:10.5b:2c016fe986cd53a6",
       "directComponents": [
         {
           "occurrenceId": "glyph-056fd:o1",
@@ -6416,7 +6416,7 @@
       "reuseKind": "derive-from-licensed-kai",
       "reasonVi": "Kai (CC-BY-4.0) liên kết sát hai thành phần đầy đủ 八 + 刀 trong KanjiVG; chuyển thành dẫn xuất có ghi rõ giới hạn nghĩa 八.",
       "inBatch1": true,
-      "batch1CandidateId": "kanji-5206:mnemonic:10.5b:acdab3ea3c70a7b5",
+      "batch1CandidateId": "kanji-5206:mnemonic:10.5b:2fabb5f63fa6bd32",
       "directComponents": [
         {
           "occurrenceId": "glyph-05206:o1",
@@ -8567,7 +8567,7 @@
       "reuseKind": "derive-from-legacy",
       "reasonVi": "Legacy L0 khớp trực tiếp 門 + 日 (không có trong Kai); câu ngắn kèm anchor khoảng không gian (間); không nhận phonetic claim vì 門 (モン) không trùng カン/ケン.",
       "inBatch1": true,
-      "batch1CandidateId": "kanji-9593:mnemonic:10.5b:a5675275638c3cbc",
+      "batch1CandidateId": "kanji-9593:mnemonic:10.5b:1f4dd2441d89323a",
       "directComponents": [
         {
           "occurrenceId": "glyph-09593:o1",

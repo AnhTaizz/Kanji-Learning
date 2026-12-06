@@ -1,17 +1,25 @@
 {
   "checkedOn": "2026-12-06",
-  "phase": "10.5D.1",
+  "phase": "10.5D.1-finalization",
   "baselineOriginMain": "6be4d979c7cd31fb794e6427f468f29d1bcbf2a6",
+  "batch1Summary": {
+    "retained": 14,
+    "editedNewRevisions": 6,
+    "preservedPriorRevisions": 6,
+    "officialCatalogPublishedLeakage": 0,
+    "syntheticPublicationTotalPrimaries": 26
+  },
   "gates": [
     { "suite": "scripts/mnemonic_n5_audit.py --check", "status": "PASS" },
-    { "suite": "tests/phase10-5d1-n5-audit.py", "status": "PASS", "tests": 5 },
     { "suite": "scripts/mnemonic_catalog.py --check", "status": "PASS", "legacyIds": 7149, "queue": 253, "pilot": 29, "publishedPrimary": 6 },
+    { "suite": "scripts/mnemonic_catalog.py --check --enrichment docs/research/phase10.5d1/n5-batch1-enrichment-manifest.json", "status": "PASS", "enrichmentManifest": "10.5d1-n5-batch1", "enrichmentNodes": 20, "enrichmentItems": 20, "enrichmentPublishedPrimary": 0 },
+    { "suite": "tests/phase10-5d1-n5-audit.py", "status": "PASS", "tests": 8, "includesSynthetic20ItemPublication": true },
     { "suite": "tests/mnemonic-catalog.py", "status": "PASS", "tests": 26 },
     { "suite": "tests/dictionary-integration.py", "status": "PASS", "tests": 6 },
     { "suite": "tests/mnemonic-engine.cjs", "status": "PASS", "checks": 8 },
     { "suite": "tests/mnemonic-browser.cjs", "status": "PASS", "checks": 8 },
     { "suite": "tests/mnemonic-approved-pack-browser.cjs", "status": "PASS", "checks": 16 },
-    { "suite": "tests/phase10-5c-mnemonic-ui-browser.cjs", "status": "PASS", "checks": 16 },
+    { "suite": "tests/phase10-5c-mnemonic-ui-browser.cjs", "status": "PASS", "checks": 16, "consoleErrors": 0, "networkRequests": 0 },
     { "suite": "tests/rebuild.py", "status": "PASS" }
   ],
   "preservation": {
@@ -21,10 +29,11 @@
     "approvedSixUnchanged": true,
     "legacyIdsPreserved": 7149,
     "frozenScriptsAndFsrsUnchanged": true,
-    "canonicalGraphAndJlptUnchanged": true
+    "canonicalGraphAndJlptUnchanged": true,
+    "stableHtmlSha256": "086f620d0a38c56f472d0cde9a845b080020a8d852faf724fabcf526527809c6"
   },
   "notRun": [
-    "Owner content approval / publication",
+    "Owner approval / real publication of Batch 1",
     "Remaining 60 unbatched N5 Kanji and N4-N1 expansion",
     "Human learner retention evaluation",
     "Independent linguistic review",

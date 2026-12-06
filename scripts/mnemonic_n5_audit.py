@@ -1,4 +1,4 @@
-"""Deterministic Phase 10.5D.1 N5 mnemonic audit, dependency order, and Batch-1 review generator."""
+"""Deterministic Phase 10.5D.1 N5 mnemonic audit, dependency order, and Batch-1 enrichment generator."""
 import argparse
 import collections
 import copy
@@ -22,7 +22,10 @@ AUDIT_CLASSIFICATIONS = (
     'shape-image',
     'needs-evidence',
 )
-OUT_DIR = ROOT / 'docs/research/phase10.5d1'
+SOURCE_REMAP = {
+    'legacy-curated': 'project-legacy-n5-batch1',
+    'licensed-kai': 'licensed-kai-n5-batch1',
+}
 
 
 def write_lf(path, text):
@@ -39,33 +42,69 @@ def escape_md(text):
 
 def load_inputs(root=ROOT):
     root = Path(root)
-    bundle = mc.read(root / 'data/kanji.json')
-    legacy = load_mnemonic_variants(root, bundle)
-    curated = mc.read(root / 'data/mnemonic-engine-curated.json')
-    queue = mc.read(root / 'data/mnemonic-review-queue.json')
-    catalog = mc.read(root / 'data/mnemonic-catalog.json')
-    published = mc.read(root / 'data/mnemonic-published.json')
-    extracts = mc.read(root / 'docs/research/phase10.5d1/n5-source-extracts.json')
-    editorial = mc.read(root / 'docs/research/phase10.5d1/n5-editorial-batch1.json')
     return {
-        'bundle': bundle,
-        'legacy': legacy,
-        'curated': curated,
-        'queue': queue,
-        'catalog': catalog,
-        'published': published,
-        'extracts': extracts,
-        'editorial': editorial,
+        'bundle': mc.read(root / 'data/kanji.json'),
+        'legacy': load_mnemonic_variants(root, mc.read(root / 'data/kanji.json')),
+        'lock': mc.read(root / 'data/mnemonic-legacy-lock.json'),
+        'curated': mc.read(root / 'data/mnemonic-engine-curated.json'),
+        'queue': mc.read(root / 'data/mnemonic-review-queue.json'),
+        'catalog': mc.read(root / 'data/mnemonic-catalog.json'),
+        'published': mc.read(root / 'data/mnemonic-published.json'),
+        'extracts': mc.read(root / 'docs/research/phase10.5d1/n5-source-extracts.json'),
+        'editorial': mc.read(root / 'docs/research/phase10.5d1/n5-editorial-batch1.json'),
+    }
+
+
+def build_enrichment_sources(root, inputs):
+    """Build versioned, checksum-pinned enrichment sources separated from historical pack sources."""
+    root = Path(root)
+    bundle = inputs['bundle']
+    curated = inputs['curated']
+    catalog = inputs['catalog']
+    extracts = inputs['extracts']
+    editorial = inputs['editorial']
+
+    legacy_exact = {}
+    kai_exact = {}
+    by_nid = {r['id']: r for r in bundle['records']}
+    for spec in editorial['batchCandidates'] + editorial.get('priorBatchSpecs', []):
+        dsrc = spec.get('derivationSource')
+        if not dsrc:
+            continue
+        nid = spec['nodeId']
+        ch = by_nid[nid]['character']
+        if dsrc['sourceId'] == 'legacy-curated':
+            leg0_id = catalog['nodes'][nid]['legacyOrder'][0]
+            leg0_item = catalog['items'][leg0_id][0]
+            legacy_exact[dsrc['locator']] = {'character': ch, 'textVi': leg0_item['textVi']}
+        elif dsrc['sourceId'] == 'licensed-kai':
+            kai_row = extracts['licensedKai'][ch]
+            mc.require(kai_row['locator'] == dsrc['locator'], f'Kai locator mismatch for {ch}')
+            kai_exact[dsrc['locator']] = {'character': ch, 'textVi': kai_row['textVi']}
+
+    mnemonics_sha = mc.file_hash(root / 'data/mnemonics-curated.json')
+    kai_meta = copy.deepcopy(curated['sources']['licensed-kai'])
+    kai_meta['exactTexts'] = kai_exact
+    return {
+        'project-legacy-n5-batch1': {
+            'url': 'data/mnemonics-curated.json',
+            'revision': mnemonics_sha,
+            'license': 'CC-BY-SA-4.0',
+            'attribution': bundle['sources']['phase10.4-editorial']['attribution'] + ' Scoped N5 Batch-1 legacy excerpts pinned in docs/research/phase10.5d1/.',
+            'scope': 'project-association',
+            'permittedRoles': ['mnemonic-association', 'hanviet-association'],
+            'redistributable': True,
+            'exactTexts': legacy_exact,
+            'files': {'data/mnemonics-curated.json': mnemonics_sha},
+        },
+        'licensed-kai-n5-batch1': kai_meta,
     }
 
 
 def build_validation_sources(root, inputs):
-    root = Path(root)
+    """Build combined source registry (canonical + pilot + separated enrichment sources) for standalone checks."""
     bundle = inputs['bundle']
     curated = inputs['curated']
-    extracts = inputs['extracts']
-    catalog = inputs['catalog']
-
     sources = {}
     for sid, source in bundle['sources'].items():
         sources[sid] = {
@@ -78,34 +117,18 @@ def build_validation_sources(root, inputs):
             'redistributable': True,
             'exactTexts': {},
         }
-    legacy_texts = {}
-    for nid, node in catalog['nodes'].items():
-        if not node['legacyOrder']:
-            continue
-        first_id = node['legacyOrder'][0]
-        first_item = catalog['items'][first_id][0]
-        rec_char = next(r['character'] for r in bundle['records'] if r['id'] == nid)
-        for ref in first_item['sourceRefs']:
-            if ref['sourceId'] == 'legacy-curated':
-                legacy_texts[ref['locator']] = {'character': rec_char, 'textVi': first_item['textVi']}
-    sources['legacy-curated'] = {
-        'url': 'data/mnemonics-curated.json',
-        'revision': mc.file_hash(root / 'data/mnemonics-curated.json'),
+    sources['project-legacy'] = {
+        'url': 'data/enrichment-manifest.json',
+        'revision': mc.file_hash(Path(root) / 'data/enrichment-manifest.json'),
         'license': 'CC-BY-SA-4.0',
         'attribution': bundle['sources']['phase10.4-editorial']['attribution'],
         'scope': 'project-association',
         'permittedRoles': ['mnemonic-association', 'hanviet-association'],
         'redistributable': True,
-        'exactTexts': legacy_texts,
+        'exactTexts': {},
     }
-    for sid, source in curated['sources'].items():
-        copied = copy.deepcopy(source)
-        if sid == 'licensed-kai':
-            kai_exact = dict(copied.get('exactTexts', {}))
-            for ch, row in extracts['licensedKai'].items():
-                kai_exact[row['locator']] = {'character': ch, 'textVi': row['textVi']}
-            copied['exactTexts'] = kai_exact
-        sources[sid] = copied
+    mc.register_source_map(curated['sources'], sources)
+    mc.register_source_map(build_enrichment_sources(root, inputs), sources)
     return sources
 
 
@@ -121,8 +144,7 @@ def build_dependency_order(bundle, resolver):
         d = resolver.dossier(rec['id'])
         if rec['id'] in n5_ids:
             dossiers[rec['id']] = d
-        seen = {c['character'] for c in d['components'] if not c['partial'] and c['character']}
-        for ch in seen:
+        for ch in {c['character'] for c in d['components'] if not c['partial'] and c['character']}:
             all_usage[ch] += 1
             if rec['id'] in n5_ids:
                 n5_usage[ch] += 1
@@ -136,11 +158,7 @@ def build_dependency_order(bundle, resolver):
         full = [c for c in d['components'] if not c['partial'] and c['character']]
         all_full_comps[ch] = sorted({c['character'] for c in full if c['character'] != ch})
         prereqs[ch] = sorted({c['character'] for c in full if c['character'] in n5_by_char and c['character'] != ch})
-        vnotes = []
-        for c in d['components']:
-            if c['variant']:
-                vnotes.append(f"{c['character']} ({c['occurrenceId']}, biến thể nguồn)")
-        variant_notes[ch] = sorted(set(vnotes))
+        variant_notes[ch] = sorted({f"{c['character']} ({c['occurrenceId']}, biến thể nguồn)" for c in d['components'] if c['variant']})
 
     layers = {}
     ordered_chars = []
@@ -269,26 +287,137 @@ def build_phonetic_relationships(rec, dossier, extracts):
     return claims
 
 
-def build_batch1(inputs, resolver, validation_sources, dep_order):
+def compile_editorial_item(spec, inputs, resolver, sources):
     bundle = inputs['bundle']
     curated = inputs['curated']
     catalog = inputs['catalog']
     extracts = inputs['extracts']
+    by_nid = {r['id']: r for r in bundle['records']}
+    curated_items_by_nid = {item['nodeId']: item for item in curated['items']}
+
+    nid = spec['nodeId']
+    rec = by_nid[nid]
+    ch = rec['character']
+    if spec.get('reusePilotVerbatim'):
+        pilot_item = copy.deepcopy(curated_items_by_nid[nid])
+        mc.require(pilot_item['review']['status'] == 'candidate', f'Expected unapproved pilot item for {ch}')
+        return pilot_item, 'reuse-pilot-verbatim', False
+
+    dossier = resolver.dossier(nid)
+    occ_map = {c['occurrenceId']: c for c in dossier['components']}
+    glyph = resolver.glyphs[nid]
+    leg0_id = catalog['nodes'][nid]['legacyOrder'][0]
+
+    dsrc = spec['derivationSource']
+    mapped_sid = SOURCE_REMAP.get(dsrc['sourceId'], dsrc['sourceId'])
+    loc = dsrc['locator']
+    src_excerpt = sources[mapped_sid]['exactTexts'].get(loc)
+    mc.require(src_excerpt is not None, f'Missing exact excerpt for {ch}: {mapped_sid}#{loc}')
+    source_ref = {'sourceId': mapped_sid, 'locator': loc}
+
+    anchors = [make_codepoint_anchor(spec['textVi'], a, occ_map, ch) for a in spec['anchors']]
+    spans = sorted((a['startCodepoint'], a['endCodepoint']) for a in anchors)
+    for idx in range(len(spans) - 1):
+        mc.require(spans[idx][1] <= spans[idx + 1][0], f'Overlapping anchor spans in {ch}')
+
+    relationships = build_phonetic_relationships(rec, dossier, extracts) if spec['classification'] == 'component-association' else []
+    comp_occ_ids = [oid for a in anchors if a['referenceKind'] != 'target' for oid in a['occurrenceIds']]
+    item_date = spec.get('date', GENERATED_DATE)
+
+    if spec['classification'] == 'shape-image':
+        shape_review = {
+            'status': 'candidate',
+            'authority': 'assistant-screening',
+            'reviewer': 'coding-assistant; owner shape review pending',
+            'date': item_date,
+            'decisionRef': '',
+            'coverage': 'sufficient',
+            'reconstructionVi': spec['shapeLinkVi'],
+            'usefulAnchorOccurrenceIds': [],
+            'featureStrokeIds': [s['id'] for s in glyph['strokes']],
+            'imageBasis': spec['imageBasis'],
+        }
+        image_exc = spec['shapeLinkVi']
+    else:
+        shape_review = {
+            'status': 'candidate',
+            'authority': 'assistant-screening',
+            'reviewer': 'coding-assistant; owner shape review pending',
+            'date': item_date,
+            'decisionRef': '',
+            'coverage': 'sufficient',
+            'reconstructionVi': spec['shapeLinkVi'],
+            'usefulAnchorOccurrenceIds': comp_occ_ids,
+            'featureStrokeIds': [],
+            'imageBasis': '',
+        }
+        image_exc = ''
+
+    supersedes = spec.get('supersedesSpec') or {'id': leg0_id, 'revision': 1}
+    item = {
+        'id': mc.candidate_id(nid, spec['textVi']),
+        'revision': 1,
+        'nodeId': nid,
+        'textVi': spec['textVi'],
+        'kind': spec['kind'],
+        'labelVi': spec['labelVi'],
+        'origin': 'assistant-editorial',
+        'transformation': None,
+        'sourceRefs': [source_ref],
+        'sourceChangeVi': dsrc['modificationsVi'],
+        'anchorSpans': anchors,
+        'relationships': relationships,
+        'review': {
+            'status': 'candidate',
+            'authority': 'assistant-screening',
+            'reviewer': 'coding-assistant; owner approval pending',
+            'date': item_date,
+            'decisionRef': '',
+            'rationaleVi': spec['rationaleVi'],
+        },
+        'classification': spec['classification'],
+        'shapeLinkVi': spec['shapeLinkVi'],
+        'shapeReview': shape_review,
+        'imageExceptionVi': image_exc,
+        'limitationsVi': spec['limitationsVi'],
+        'japaneseCompatibility': None,
+        'supersedes': supersedes,
+        'derivation': {
+            'sourceRef': source_ref,
+            'originalTextSha256': mc.digest(src_excerpt['textVi'].encode('utf8')),
+            'modificationsVi': dsrc['modificationsVi'],
+        },
+    }
+    if dsrc['sourceId'] == 'phase105a-pilot':
+        reuse_kind = 'derive-from-pilot'
+    elif dsrc['sourceId'] == 'licensed-kai':
+        reuse_kind = 'derive-from-licensed-kai'
+    else:
+        reuse_kind = 'derive-from-legacy'
+    return item, reuse_kind, True
+
+
+def build_batch1_and_manifest(root, inputs, resolver, sources, dep_order):
+    bundle = inputs['bundle']
+    curated = inputs['curated']
+    catalog = inputs['catalog']
     editorial = inputs['editorial']
 
     by_nid = {r['id']: r for r in bundle['records']}
-    curated_items_by_nid = {item['nodeId']: item for item in curated['items']}
-    approved_nids = {nid for nid, item in curated_items_by_nid.items() if item['review']['status'] == 'approved'}
+    approved_nids = {item['nodeId'] for item in curated['items'] if item['review']['status'] == 'approved'}
     rank_by_nid = {row['nodeId']: row for row in dep_order['order']}
 
-    originals = {
-        iid: rs[0]
-        for iid, rs in catalog['items'].items()
-        if rs[0].get('origin') == 'retained-project' and 'legacyIndex' in rs[0]
-    }
+    prior_items = []
+    for pspec in editorial.get('priorBatchSpecs', []):
+        pitem, _, _ = compile_editorial_item(pspec, inputs, resolver, sources)
+        prior_items.append(pitem)
 
+    prior_by_nid = {it['nodeId']: it for it in prior_items}
     batch_items = []
+    enrichment_only_items = []
+    enrichment_relationships = []
     review_rows = []
+
     specs = editorial['batchCandidates']
     mc.require(1 <= len(specs) <= 20, f'Batch 1 must have 1..20 items, got {len(specs)}')
 
@@ -298,108 +427,26 @@ def build_batch1(inputs, resolver, validation_sources, dep_order):
         ch = rec['character']
         mc.require(rec['jlptLevel'] == 'N5', f'Batch 1 must be N5 only: {ch}')
         mc.require(nid not in approved_nids, f'Batch 1 must not overlap approved primaries: {ch}')
-        dossier = resolver.dossier(nid)
-        occ_map = {c['occurrenceId']: c for c in dossier['components']}
-        glyph = resolver.glyphs[nid]
-        leg0_id = catalog['nodes'][nid]['legacyOrder'][0]
-        leg0_text = catalog['items'][leg0_id][0]['textVi']
 
-        if spec.get('reusePilotVerbatim'):
-            pilot_item = copy.deepcopy(curated_items_by_nid[nid])
-            mc.require(pilot_item['review']['status'] == 'candidate', f'Expected unapproved pilot item for {ch}')
-            item = pilot_item
-            reuse_kind = 'reuse-pilot-verbatim'
-        else:
-            dsrc = spec['derivationSource']
-            src_id = dsrc['sourceId']
-            loc = dsrc['locator']
-            src_excerpt = validation_sources[src_id]['exactTexts'].get(loc)
-            mc.require(src_excerpt is not None, f'Missing exact excerpt for {ch}: {src_id}#{loc}')
-            source_ref = {'sourceId': src_id, 'locator': loc}
-            anchors = [make_codepoint_anchor(spec['textVi'], a, occ_map, ch) for a in spec['anchors']]
-            # Verify anchors do not overlap
-            spans = sorted((a['startCodepoint'], a['endCodepoint']) for a in anchors)
-            for idx in range(len(spans) - 1):
-                mc.require(spans[idx][1] <= spans[idx + 1][0], f'Overlapping anchor spans in {ch}')
-
-            relationships = build_phonetic_relationships(rec, dossier, extracts) if spec['classification'] == 'component-association' else []
-            comp_occ_ids = [oid for a in anchors if a['referenceKind'] != 'target' for oid in a['occurrenceIds']]
-            if spec['classification'] == 'shape-image':
-                shape_review = {
-                    'status': 'candidate',
-                    'authority': 'assistant-screening',
-                    'reviewer': 'coding-assistant; owner shape review pending',
-                    'date': GENERATED_DATE,
-                    'decisionRef': '',
-                    'coverage': 'sufficient',
-                    'reconstructionVi': spec['shapeLinkVi'],
-                    'usefulAnchorOccurrenceIds': [],
-                    'featureStrokeIds': [s['id'] for s in glyph['strokes']],
-                    'imageBasis': spec['imageBasis'],
-                }
-                image_exc = spec['shapeLinkVi']
-            else:
-                shape_review = {
-                    'status': 'candidate',
-                    'authority': 'assistant-screening',
-                    'reviewer': 'coding-assistant; owner shape review pending',
-                    'date': GENERATED_DATE,
-                    'decisionRef': '',
-                    'coverage': 'sufficient',
-                    'reconstructionVi': spec['shapeLinkVi'],
-                    'usefulAnchorOccurrenceIds': comp_occ_ids,
-                    'featureStrokeIds': [],
-                    'imageBasis': '',
-                }
-                image_exc = ''
-
-            item = {
-                'id': mc.candidate_id(nid, spec['textVi']),
-                'revision': 1,
-                'nodeId': nid,
-                'textVi': spec['textVi'],
-                'kind': spec['kind'],
-                'labelVi': spec['labelVi'],
-                'origin': 'assistant-editorial',
-                'transformation': None,
-                'sourceRefs': [source_ref],
-                'sourceChangeVi': dsrc['modificationsVi'],
-                'anchorSpans': anchors,
-                'relationships': relationships,
-                'review': {
-                    'status': 'candidate',
-                    'authority': 'assistant-screening',
-                    'reviewer': 'coding-assistant; owner approval pending',
-                    'date': GENERATED_DATE,
-                    'decisionRef': '',
-                    'rationaleVi': spec['rationaleVi'],
-                },
-                'classification': spec['classification'],
-                'shapeLinkVi': spec['shapeLinkVi'],
-                'shapeReview': shape_review,
-                'imageExceptionVi': image_exc,
-                'limitationsVi': spec['limitationsVi'],
-                'japaneseCompatibility': None,
-                'supersedes': {'id': leg0_id, 'revision': 1},
-                'derivation': {
-                    'sourceRef': source_ref,
-                    'originalTextSha256': mc.digest(src_excerpt['textVi'].encode('utf8')),
-                    'modificationsVi': dsrc['modificationsVi'],
-                },
-            }
-            reuse_kind = 'derive-from-licensed-kai' if src_id == 'licensed-kai' else 'derive-from-legacy'
-
-        mc.validate_item(item, resolver, validation_sources, originals)
-        mc.require(mc.primary_eligible(item, ch, resolver, publishing=False), f'Batch 1 item failed primary_eligible: {ch}')
+        item, reuse_kind, add_to_manifest = compile_editorial_item(spec, inputs, resolver, sources)
         mc.require(item['review']['status'] == 'candidate' and item['review']['decisionRef'] == '', f'Auto-approval forbidden: {ch}')
         mc.require(item['shapeReview']['status'] == 'candidate' and item['shapeReview']['decisionRef'] == '', f'Auto shape-approval forbidden: {ch}')
+        if add_to_manifest:
+            enrichment_only_items.append(item)
+            enrichment_relationships.extend(item['relationships'])
 
+        dossier = resolver.dossier(nid)
         dep_info = rank_by_nid[nid]
         direct_desc = [
             f"{c['character']}{'(V)' if c['variant'] else '(P)' if c['partial'] else ''}"
             for c in dossier['components'] if c['direct'] and c['character']
         ]
         struct_label = 'Chữ đơn ' + str(rec['strokeCount']) + ' nét' if not direct_desc else ' + '.join(direct_desc)
+        leg0_id = catalog['nodes'][nid]['legacyOrder'][0]
+        leg0_text = catalog['items'][leg0_id][0]['textVi']
+
+        edited = spec.get('reviewStage') == 'edited-finalization'
+        sup_id = item['supersedes']['id'] if edited and item.get('supersedes') else None
         batch_items.append(item)
         review_rows.append({
             'dependencyRank': dep_info['rank'],
@@ -412,6 +459,8 @@ def build_batch1(inputs, resolver, validation_sources, dep_order):
             'classification': spec['category'],
             'itemClassification': item['classification'],
             'reuseKind': reuse_kind,
+            'editorialStatus': 'edited-finalization' if edited else 'retained-from-batch1-v1',
+            'supersededCandidateId': sup_id,
             'legacyTextVi': leg0_text,
             'proposedCandidateId': item['id'],
             'proposedTextVi': item['textVi'],
@@ -422,24 +471,58 @@ def build_batch1(inputs, resolver, validation_sources, dep_order):
             'limitationsVi': item['limitationsVi'],
         })
 
-    # Order batch items and owner review rows by dependency rank (Layer 0 primitives -> compounds)
     review_rows.sort(key=lambda r: r['dependencyRank'])
     order_map = {r['nodeId']: idx for idx, r in enumerate(review_rows)}
     batch_items.sort(key=lambda it: order_map[it['nodeId']])
     for idx, row in enumerate(review_rows, 1):
         row['batchOrder'] = idx
 
-    return {
+    enrichment_sources = build_enrichment_sources(root, inputs)
+    manifest = {
+        'schemaVersion': 1,
+        'manifestVersion': '10.5d1-n5-batch1',
+        'releaseCatalogVersion': None,
+        'baselineCommit': mc.BASELINE,
+        'legacySha256': inputs['lock']['legacySha256'],
+        'sourceRegistrySha256': mc.digest(mc.encoded(enrichment_sources)),
+        'scopeLevels': ['N5'],
+        'batchNodeIds': [r['nodeId'] for r in review_rows],
+        'sources': enrichment_sources,
+        'items': prior_items + enrichment_only_items,
+        'preferences': {},
+        'relationshipAssertions': enrichment_relationships,
+    }
+
+    # Validate via the OFFICIAL catalog pipeline (never just standalone checks)
+    official_result = mc.build_catalog(root, bundle, inputs['legacy'], write=False, enrichment=manifest)
+    mc.require(len(official_result['published']['items']) == 6, 'Approved publication count must remain 6')
+    mc.require(official_result['pilot']['pilotKanji'] == 29, 'Historical pilot must remain untouched')
+    for row in review_rows:
+        cid = row['proposedCandidateId']
+        ch = row['character']
+        mc.require(cid in official_result['catalog']['items'], f'Candidate missing from official catalog: {cid}')
+        cat_item = official_result['catalog']['items'][cid][-1]
+        mc.require(mc.primary_eligible(cat_item, ch, resolver, publishing=False), f'Official catalog rejected primary_eligible: {ch}')
+        if row['supersededCandidateId']:
+            mc.require(row['supersededCandidateId'] in official_result['catalog']['items'], f'Old revision missing from catalog: {row["supersededCandidateId"]}')
+    for pid, pitem in prior_by_nid.items():
+        mc.require(pitem['id'] in official_result['catalog']['items'], f'Preserved prior revision missing from catalog: {pid}')
+
+    batch1_doc = {
         'schemaVersion': 1,
         'phase': '10.5D.1',
         'generatedOn': GENERATED_DATE,
         'publishedPrimaryChanges': 0,
         'automaticApprovals': 0,
         'externalLlmApiCalls': 0,
+        'officialCatalogValidated': True,
         'candidateCount': len(batch_items),
+        'preservedPriorRevisionsCount': len(prior_items) + 2,
         'items': batch_items,
+        'priorRevisions': prior_items,
         'reviewTable': review_rows,
     }
+    return batch1_doc, manifest
 
 
 def build_audit_84(inputs, resolver, dep_order, batch1):
@@ -597,6 +680,7 @@ def build_workload_stats(audit_84, dep_order, batch1):
     by_reuse = collections.Counter(d['reuseKind'] for d in dossiers)
     batch_by_class = collections.Counter(r['classification'] for r in batch1['reviewTable'])
     batch_by_reuse = collections.Counter(r['reuseKind'] for r in batch1['reviewTable'])
+    batch_by_status = collections.Counter(r['editorialStatus'] for r in batch1['reviewTable'])
 
     return {
         'schemaVersion': 1,
@@ -618,9 +702,14 @@ def build_workload_stats(audit_84, dep_order, batch1):
             'candidateCount': batch1['candidateCount'],
             'classificationCounts': dict(sorted(batch_by_class.items())),
             'reuseKindCounts': dict(sorted(batch_by_reuse.items())),
+            'editorialStatusCounts': dict(sorted(batch_by_status.items())),
             'verbatimPilotReusedCount': batch_by_reuse.get('reuse-pilot-verbatim', 0),
+            'derivedFromPilotCount': batch_by_reuse.get('derive-from-pilot', 0),
             'derivedFromKaiCount': batch_by_reuse.get('derive-from-licensed-kai', 0),
             'derivedFromLegacyCount': batch_by_reuse.get('derive-from-legacy', 0),
+            'editedInFinalizationCount': batch_by_status.get('edited-finalization', 0),
+            'retainedFromInitialBatch1Count': batch_by_status.get('retained-from-batch1-v1', 0),
+            'preservedPriorRevisionsCount': batch1['preservedPriorRevisionsCount'],
             'withSourcedPhoneticClaims': [r['character'] for r in batch1['reviewTable'] if r['phoneticClaimsCount'] > 0],
         },
         'remainingUnbatchedN5': {
@@ -630,6 +719,7 @@ def build_workload_stats(audit_84, dep_order, batch1):
                 for k in AUDIT_CLASSIFICATIONS if k != 'retain'
             },
         },
+        'officialCatalogValidated': True,
         'externalLlmApiCalls': 0,
         'autoApprovedCount': 0,
         'publishedChangesCount': 0,
@@ -711,20 +801,24 @@ def render_dependency_md(dep_order):
 
 def render_batch1_md(batch1):
     lines = [
-        '# Bảng Owner Content Review — Batch 1 (20 chữ N5 đề xuất)',
+        '# Bảng Owner Content Review Cuối Cùng — Batch 1 (20 chữ N5 đề xuất)',
         '',
-        '- **Nguyên tắc:** Không tự phê duyệt, không tự xuất bản (`review.status = "candidate"`, `authority = "assistant-screening"`). Không trùng lặp với 6 chữ đã duyệt (`休・聞・読・明・問・本`).',
-        '- **Đọc bảng:** Cột **Mẹo đề xuất** là ứng viên rút gọn/chuẩn hóa anchor `khái niệm (Kanji)`; cột **Nguồn evidence & giới hạn** nêu rõ nguồn trích dẫn, bản quyền và ranh giới học tập.',
+        '- **Tổng hợp Batch 1:** **14 chữ giữ nguyên** (`木・人・山・火・川・水・中・見・名・天・東・時・校・話`) + **6 bản biên tập mới** (`日・月・男・国・分・間`) với content-derived ID mới, provenance, modification notice và bảo toàn nguyên vẹn 6 revision cũ.',
+        '- **Tình trạng:** Tất cả 20 candidate đều ở trạng thái `review.status = "candidate"`, `authority = "assistant-screening"`, `decisionRef = ""`; đã kiểm định trực tiếp qua pipeline chính thức `mnemonic_catalog.py --check --enrichment`. Không trùng 6 chữ đã duyệt (`休・聞・読・明・問・本`).',
         '',
-        '| # | Chữ | D2 (Tầng) | Cấu tạo nguồn | Mẹo cũ (legacy #1) | Mẹo đề xuất (candidate) | Phân loại & Lý do | Nguồn evidence & giới hạn |',
+        '| # | Chữ | D2 | Trạng thái & ID đề xuất | Cấu tạo nguồn | Mẹo cũ (legacy #1) | Mẹo đề xuất cuối (candidate) | Lý do & Nguồn evidence / Giới hạn |',
         '| ---: | :---: | --- | --- | --- | --- | --- | --- |',
     ]
     for r in batch1['reviewTable']:
         src_refs = ', '.join(f"`{s['sourceId']}` ({s['locator']})" for s in r['sourceRefs'])
         if r['phoneticClaimsCount']:
             src_refs += f" + {r['phoneticClaimsCount']} phonetic source-claim"
+        if r['editorialStatus'] == 'edited-finalization':
+            status_cell = f"**Biên tập mới** · ID `{r['proposedCandidateId']}` (thay cho rev cũ `{r['supersededCandidateId']}`)"
+        else:
+            status_cell = f"Giữ nguyên · ID `{r['proposedCandidateId']}`"
         lines.append(
-            f"| {r['batchOrder']} | **{r['character']}** ({r['hanViet']}) | #{r['dependencyRank']} (T{r['dependencyLayer']}) | {escape_md(r['structureLabel'])} | {escape_md(r['legacyTextVi'])} | {escape_md(r['proposedTextVi'])} | `{r['classification']}` ({r['reuseKind']}) — {escape_md(r['reasonVi'])} | {escape_md(src_refs)} · {escape_md(r['limitationsVi'])} |"
+            f"| {r['batchOrder']} | **{r['character']}** ({r['hanViet']}) | #{r['dependencyRank']} (T{r['dependencyLayer']}) | {escape_md(status_cell)} | {escape_md(r['structureLabel'])} | {escape_md(r['legacyTextVi'])} | {escape_md(r['proposedTextVi'])} | `{r['classification']}` ({r['reuseKind']}) — {escape_md(r['reasonVi'])} · {escape_md(src_refs)} · {escape_md(r['limitationsVi'])} |"
         )
     lines.append('')
     return '\n'.join(lines)
@@ -735,12 +829,13 @@ def generate_outputs(root=ROOT):
     resolver = mc.Resolver(inputs['bundle'])
     validation_sources = build_validation_sources(root, inputs)
     dep_order = build_dependency_order(inputs['bundle'], resolver)
-    batch1 = build_batch1(inputs, resolver, validation_sources, dep_order)
+    batch1, manifest = build_batch1_and_manifest(root, inputs, resolver, validation_sources, dep_order)
     audit_84 = build_audit_84(inputs, resolver, dep_order, batch1)
     stats = build_workload_stats(audit_84, dep_order, batch1)
     return {
         'n5-dependency-order.json': encode_json(dep_order),
         'N5_DEPENDENCY_ORDER.md': render_dependency_md(dep_order),
+        'n5-batch1-enrichment-manifest.json': encode_json(manifest),
         'n5-batch1-candidates.json': encode_json(batch1),
         'OWNER_REVIEW_BATCH1_20.md': render_batch1_md(batch1),
         'n5-audit-84.json': encode_json(audit_84),
@@ -752,7 +847,7 @@ def generate_outputs(root=ROOT):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     group = parser.add_mutually_exclusive_group(required=True)
-    group.add_argument('--build', action='store_true', help='Generate all 10.5D.1 audit/review outputs deterministically')
+    group.add_argument('--build', action='store_true', help='Generate all 10.5D.1 audit/review outputs and manifest deterministically')
     group.add_argument('--check', action='store_true', help='Verify generated outputs match disk byte-for-byte')
     args = parser.parse_args()
 
@@ -776,6 +871,10 @@ def main():
         'n5Total': stats['n5Total'],
         'classificationCountsN5': stats['classificationCountsN5'],
         'batch1Count': stats['batch1']['candidateCount'],
+        'editedInFinalization': stats['batch1']['editedInFinalizationCount'],
+        'retainedFromInitialBatch1': stats['batch1']['retainedFromInitialBatch1Count'],
+        'preservedPriorRevisions': stats['batch1']['preservedPriorRevisionsCount'],
+        'officialCatalogValidated': stats['officialCatalogValidated'],
         'externalLlmApiCalls': stats['externalLlmApiCalls'],
         'autoApprovedCount': stats['autoApprovedCount'],
         'publishedChangesCount': stats['publishedChangesCount'],

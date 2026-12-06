@@ -15,8 +15,9 @@
     "already-approved": 4,
     "derive-from-legacy": 40,
     "derive-from-licensed-kai": 20,
+    "derive-from-pilot": 2,
     "needs-evidence": 14,
-    "reuse-pilot-verbatim": 6
+    "reuse-pilot-verbatim": 4
   },
   "alreadyApprovedN5Count": 4,
   "kaiReferenceCoverageN5": 57,
@@ -44,11 +45,20 @@
     "reuseKindCounts": {
       "derive-from-legacy": 9,
       "derive-from-licensed-kai": 5,
-      "reuse-pilot-verbatim": 6
+      "derive-from-pilot": 2,
+      "reuse-pilot-verbatim": 4
     },
-    "verbatimPilotReusedCount": 6,
+    "editorialStatusCounts": {
+      "edited-finalization": 6,
+      "retained-from-batch1-v1": 14
+    },
+    "verbatimPilotReusedCount": 4,
+    "derivedFromPilotCount": 2,
     "derivedFromKaiCount": 5,
     "derivedFromLegacyCount": 9,
+    "editedInFinalizationCount": 6,
+    "retainedFromInitialBatch1Count": 14,
+    "preservedPriorRevisionsCount": 6,
     "withSourcedPhoneticClaims": [
       "時",
       "校"
@@ -64,6 +74,7 @@
       "needs-evidence": 14
     }
   },
+  "officialCatalogValidated": true,
   "externalLlmApiCalls": 0,
   "autoApprovedCount": 0,
   "publishedChangesCount": 0,
