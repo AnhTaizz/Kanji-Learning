@@ -1,0 +1,82 @@
+{
+  "results": [
+    {
+      "name": "C1/C2/C3: 休 renders exact anchor spans, syncs SVG strokes, and opens inline inspector",
+      "status": "PASS"
+    },
+    {
+      "name": "C1/C2/C3: 聞 renders exact anchor spans, syncs SVG strokes, and opens inline inspector",
+      "status": "PASS"
+    },
+    {
+      "name": "C1/C2/C3: 読 renders exact anchor spans, syncs SVG strokes, and opens inline inspector",
+      "status": "PASS"
+    },
+    {
+      "name": "C1/C2/C3: 明 renders exact anchor spans, syncs SVG strokes, and opens inline inspector",
+      "status": "PASS"
+    },
+    {
+      "name": "C1/C2/C3: 問 renders exact anchor spans, syncs SVG strokes, and opens inline inspector",
+      "status": "PASS"
+    },
+    {
+      "name": "C1/C2/C3: 本 renders exact anchor spans, syncs SVG strokes, and opens inline inspector",
+      "status": "PASS"
+    },
+    {
+      "name": "Viewing and interacting with mnemonics/inspector leaves localStorage and FSRS untouched",
+      "status": "PASS"
+    },
+    {
+      "name": "C2 repeated (森), nested (読), variant (休 亻) and partial occurrences stay exact",
+      "status": "PASS"
+    },
+    {
+      "name": "C3 Graph button opens exact contextual occurrence & C4 related Kanji navigation returns cleanly",
+      "status": "PASS"
+    },
+    {
+      "name": "C5 UX simplification hides technical IDs behind collapsible details and supports Overview/Focus anchors",
+      "status": "PASS"
+    },
+    {
+      "name": "Mobile 390x844 light & dark mode + desktop dark mode fit with zero overflow",
+      "status": "PASS"
+    },
+    {
+      "name": "Fix #1: Related Kanji expands past 24 (8 -> 24 -> 40 -> 56 -> 72) and collapses back cleanly",
+      "status": "PASS"
+    },
+    {
+      "name": "Fix #3: Keyboard focusin/focusout preview, Enter/Space activation, focus preservation, and Escape close",
+      "status": "PASS"
+    },
+    {
+      "name": "Fix #2 & #4: Multi-occurrence group/single highlighting + exact sourced relationships schema (synthetic fixture)",
+      "status": "PASS"
+    },
+    {
+      "name": "Archived publication A->B, personal mnemonic precedence, FSRS and export/import survive unchanged",
+      "status": "PASS"
+    },
+    {
+      "name": "Zero runtime HTTP requests and zero console/page errors",
+      "status": "PASS"
+    }
+  ],
+  "screenshots": [
+    "1366-inspector-4F11.png",
+    "1366-inspector-8AAD.png",
+    "1366-inspector-672C.png",
+    "1366-inspector-dark.png",
+    "390-inspector-8AAD.png",
+    "390-inspector-dark.png"
+  ],
+  "summary": {
+    "pass": 16,
+    "fail": 0
+  },
+  "errors": [],
+  "http": []
+}

@@ -1,4 +1,4 @@
-﻿"""Deterministically assemble source templates, styles, engines and lossless data offline."""
+"""Deterministically assemble source templates, styles, engines and lossless data offline."""
 import json
 import hashlib
 from pathlib import Path
@@ -13,7 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 RUNTIME_FILES = ['bundle-codec.js','graph-engine.js','mnemonic-engine.js','classification.js','explorer-engine.js',
                  'recognition-engine.js','learning-engine.js','lexical-engine.js','vendor/ts-fsrs-5.2.3.js','practice-engine.js','personal-integrity.js','practice-store.js','personal-files.js','history-archive.js','learner-engine.js','workspace.js','personal-learning.js',
                  'graph-ui.js','explorer-ui.js','recognition-source.js','handwriting-ui.js',
-                 'comparison-ui.js','workspace-shell.js','lexical-ui.js','practice-writing.js','practice-ui.js','learner-ui.js','learner-polish.js']
+                 'comparison-ui.js','mnemonic-ui.js','workspace-shell.js','lexical-ui.js','practice-writing.js','practice-ui.js','learner-ui.js','learner-polish.js']
 
 def runtime_source(root=ROOT):
     manifest=json.loads((root/'data/upstream/fsrs-manifest.json').read_text(encoding='utf8'))
@@ -39,7 +39,7 @@ def main():
     write_coverage(ROOT,bundle,mnemonic_variants)
     def source(name):return (ROOT/'scripts'/name).read_text(encoding='utf-8').rstrip()
     slots={
-        'STYLES':'\n'.join(source(name) for name in ['base.css','explorer.css','handwriting.css','comparison.css','workspace-shell.css','lexical.css','practice.css','learner.css','polish.css','ux-redesign.css','knowledge-visual.css']),
+        'STYLES':'\n'.join(source(name) for name in ['base.css','explorer.css','handwriting.css','comparison.css','workspace-shell.css','lexical.css','practice.css','learner.css','polish.css','ux-redesign.css','knowledge-visual.css','mnemonic-ui.css']),
         'PRACTICE':source('practice-panel.html'),
         'PRACTICEDATA':data_script('practiceDataset',load_practice(ROOT,bundle)),
         'MNEMONICVARIANTS':data_script('mnemonicVariantsDataset',mnemonic_variants),
