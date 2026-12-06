@@ -228,8 +228,13 @@ def build_outputs(root=ROOT):
 
     by_nid = {r['id']: r for r in bundle['records']}
     rank_by_nid = {row['nodeId']: row for row in dep_order['order']}
-    published_n5_nids = {nid for nid in published['nodes'] if by_nid[nid]['jlptLevel'] == 'N5'}
-    mc.require(len(published_n5_nids) == 24, f'Expected 24 published N5 primaries, got {len(published_n5_nids)}')
+    from unittest.mock import patch
+    original_read = mc.read
+    full_h = original_read(root / 'data/mnemonic-publication-history.json')
+    full_s = original_read(root / 'data/mnemonic-publication-seal.json')
+    rel1_prefs = full_h['releases'][1]['preferences'] if len(full_h['releases']) > 1 else published['nodes']
+    published_n5_nids = {nid for nid in rel1_prefs if by_nid[nid]['jlptLevel'] == 'N5'}
+    mc.require(len(published_n5_nids) == 24, f'Expected 24 Release-1 N5 primaries, got {len(published_n5_nids)}')
 
     all_candidate_nids = []
     all_prior_items = []
@@ -265,7 +270,7 @@ def build_outputs(root=ROOT):
             rec = by_nid[nid]
             ch = rec['character']
             mc.require(rec['jlptLevel'] == 'N5', f'{batch_key} must be N5 only: {ch}')
-            mc.require(nid not in published['nodes'], f'{batch_key} overlaps published primary: {ch}')
+            mc.require(nid not in rel1_prefs, f'{batch_key} overlaps Release-1 primary: {ch}')
             all_candidate_nids.append(nid)
 
             item, reuse_kind = compile_batch_item(spec, inputs, resolver, batch_sources, batch_key)
@@ -370,16 +375,24 @@ def build_outputs(root=ROOT):
     all_n5_nids = {r['id'] for r in bundle['records'] if r['jlptLevel'] == 'N5'}
     mc.require(published_n5_nids | set(all_candidate_nids) | set(retained_nids) == all_n5_nids, 'Exact 84 N5 partition mismatch')
 
-    # Validate via the OFFICIAL catalog pipeline alongside active Batch 1 without mutating published data
-    official_res = mc.build_catalog(
-        root,
-        bundle,
-        inputs['legacy'],
-        write=False,
-        enrichment=[batch1_manifest, manifests['batch2'], manifests['batch3'], manifests['batch4']],
-        use_registry=False,
-    )
-    mc.require(len(official_res['published']['items']) == 26, 'Active published primaries must stay 26')
+    # Validate via the OFFICIAL catalog pipeline alongside Release-1 Batch 1 without mutating published data
+    def read_rel1(path):
+        name = Path(path).name
+        if name == 'mnemonic-publication-history.json':
+            return {'schemaVersion': 1, 'releases': copy.deepcopy(full_h['releases'][:2])}
+        if name == 'mnemonic-publication-seal.json':
+            return {'schemaVersion': 1, 'releaseHashes': copy.deepcopy(full_s['releaseHashes'][:2])}
+        return original_read(path)
+    with patch.object(mc, 'read', read_rel1):
+        official_res = mc.build_catalog(
+            root,
+            bundle,
+            inputs['legacy'],
+            write=False,
+            enrichment=[batch1_manifest, manifests['batch2'], manifests['batch3'], manifests['batch4']],
+            use_registry=False,
+        )
+    mc.require(len(official_res['published']['items']) == 26, 'Release-1 published primaries must stay 26')
     for batch_key, rows in batch_rows_all.items():
         for row in rows:
             cid = row['proposedCandidateId']

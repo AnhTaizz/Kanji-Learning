@@ -152,18 +152,24 @@ class Phase105D1Tests(unittest.TestCase):
                 self.assertIn(old_id, prior_by_id)
                 self.assertEqual(prior_by_id[old_id]['nodeId'], by_nid[item['nodeId']]['id'])
 
-    def _release0_reader(self):
+    def _release_reader(self, count):
         original_read = mc.read
         full_h = original_read(ROOT / 'data/mnemonic-publication-history.json')
         full_s = original_read(ROOT / 'data/mnemonic-publication-seal.json')
         def _reader(path):
             name = Path(path).name
             if name == 'mnemonic-publication-history.json':
-                return {'schemaVersion': 1, 'releases': copy.deepcopy(full_h['releases'][:1])}
+                return {'schemaVersion': 1, 'releases': copy.deepcopy(full_h['releases'][:count])}
             if name == 'mnemonic-publication-seal.json':
-                return {'schemaVersion': 1, 'releaseHashes': copy.deepcopy(full_s['releaseHashes'][:1])}
+                return {'schemaVersion': 1, 'releaseHashes': copy.deepcopy(full_s['releaseHashes'][:count])}
             return original_read(path)
-        return _reader, {'schemaVersion': 1, 'releases': copy.deepcopy(full_h['releases'][:1])}, {'schemaVersion': 1, 'releaseHashes': copy.deepcopy(full_s['releaseHashes'][:1])}
+        return _reader, {'schemaVersion': 1, 'releases': copy.deepcopy(full_h['releases'][:count])}, {'schemaVersion': 1, 'releaseHashes': copy.deepcopy(full_s['releaseHashes'][:count])}
+
+    def _release0_reader(self):
+        return self._release_reader(1)
+
+    def _release1_reader(self):
+        return self._release_reader(2)
 
     def test_official_catalog_pipeline_validates_all_20_without_leaking_to_published(self):
         reader0, _, _ = self._release0_reader()
@@ -186,7 +192,15 @@ class Phase105D1Tests(unittest.TestCase):
                 self.assertIn(row['supersededCandidateId'], res['catalog']['items'])
 
         cli = subprocess.run(
-            [sys.executable, str(ROOT / 'scripts/mnemonic_catalog.py'), '--check', '--enrichment', 'data/mnemonic-enrichment-batches/10.5d1-n5-batch1.json'],
+            [
+                sys.executable,
+                str(ROOT / 'scripts/mnemonic_catalog.py'),
+                '--check',
+                '--enrichment', 'data/mnemonic-enrichment-batches/10.5d1-n5-batch1.json',
+                '--enrichment', 'data/mnemonic-enrichment-batches/10.5d1-n5-batch2.json',
+                '--enrichment', 'data/mnemonic-enrichment-batches/10.5d1-n5-batch3.json',
+                '--enrichment', 'data/mnemonic-enrichment-batches/10.5d1-n5-batch4.json',
+            ],
             cwd=ROOT,
             capture_output=True,
             text=True,
@@ -194,34 +208,39 @@ class Phase105D1Tests(unittest.TestCase):
         self.assertEqual(cli.returncode, 0, cli.stderr)
         payload = json.loads(cli.stdout)
         self.assertEqual(payload['status'], 'PASS')
-        self.assertEqual(payload['publishedPrimary'], 26)
-        self.assertEqual(payload['enrichmentNodes'], 20)
-        self.assertEqual(payload['enrichmentPublishedPrimary'], 20)
-        self.assertEqual(payload['publishedByLevel'], {'N4': 2, 'N5': 24})
+        self.assertEqual(payload['publishedPrimary'], 85)
+        self.assertEqual(payload['enrichmentNodes'], 79)
+        self.assertEqual(payload['enrichmentPublishedPrimary'], 79)
+        self.assertEqual(payload['publishedByLevel'], {'N4': 2, 'N5': 83})
 
     def test_live_registry_publishes_exact_26_primaries_24_n5_and_2_n4(self):
+        # Preserve historical Release-1 check (26 = 24 N5 + 2 N4) AND verify live Release-4 (85 = 83 N5 + 2 N4)
+        reader1, _, _ = self._release1_reader()
+        b1_only = mc.read(ROOT / 'data/mnemonic-enrichment-batches/10.5d1-n5-batch1.json')
+        with patch.object(mc, 'read', reader1):
+            r1 = mc.build_catalog(ROOT, self.inputs['bundle'], self.inputs['legacy'], write=False, enrichment=b1_only, use_registry=False)
+        self.assertEqual(r1['published']['catalogVersion'], '10.5d1-n5-batch1-approved')
+        self.assertEqual(len(r1['published']['items']), 26)
+        self.assertEqual({self.resolver.nodes[n]['character'] for n in r1['published']['nodes']}, EXPECTED_26)
+
         res = mc.build_catalog(ROOT, self.inputs['bundle'], self.inputs['legacy'], write=False)
         pub_doc = res['published']
-        self.assertEqual(pub_doc['catalogVersion'], '10.5d1-n5-batch1-approved')
-        self.assertEqual(len(pub_doc['items']), 26)
-        self.assertEqual(len(pub_doc['nodes']), 26)
+        self.assertEqual(pub_doc['catalogVersion'], '10.5d1-n5-batch4-approved')
+        self.assertEqual(len(pub_doc['items']), 85)
+        self.assertEqual(len(pub_doc['nodes']), 85)
         self.assertEqual(pub_doc['archive'], {})
         self.assertEqual(res['pilot']['publishedPrimaryCount'], 6)
-        self.assertEqual(res['enrichment']['publishedPrimaryCount'], 20)
-        self.assertEqual(res['enrichment']['publishedByLevel'], {'N4': 2, 'N5': 24})
-        self.assertEqual({self.resolver.nodes[n]['character'] for n in pub_doc['nodes']}, EXPECTED_26)
+        self.assertEqual(res['enrichment']['publishedPrimaryCount'], 79)
+        self.assertEqual(res['enrichment']['publishedByLevel'], {'N4': 2, 'N5': 83})
+        self.assertTrue(EXPECTED_26 <= {self.resolver.nodes[n]['character'] for n in pub_doc['nodes']})
+        self.assertNotIn('kanji-7121', pub_doc['nodes'])  # 無 remains needs-evidence
 
-        # Superseded v1 revisions & 60 unbatched N5 remain strictly unapproved / unpublished
+        # Superseded v1 revisions & 無 remain strictly unapproved / unpublished
         for row in self.batch1['reviewTable']:
             old_id = row['supersededCandidateId']
             if old_id:
                 self.assertNotIn(old_id, pub_doc['items'])
                 self.assertEqual(res['catalog']['items'][old_id][-1]['review']['status'], 'candidate')
-        unapproved_n5 = {d['character'] for d in self.audit_84['dossiers'] if not d['alreadyApprovedPrimary'] and not d['inBatch1']}
-        self.assertEqual(len(unapproved_n5), 60)
-        for ch in unapproved_n5:
-            nid = next(r['id'] for r in self.inputs['bundle']['records'] if r['character'] == ch)
-            self.assertNotIn(nid, pub_doc['nodes'])
 
     def test_isolated_synthetic_publication_of_all_20_batch1_candidates(self):
         original_read = mc.read
@@ -280,6 +299,7 @@ class Phase105D1Tests(unittest.TestCase):
 
     def test_multi_batch_forward_compatibility_preserves_prior_batches(self):
         original_read = mc.read
+        reader1, h1, s1 = self._release1_reader()
         batch1_real = mc.read(ROOT / 'data/mnemonic-enrichment-batches/10.5d1-n5-batch1.json')
         text = 'Chữ học (学) vẽ hình đứa trẻ (子) dưới mái trường.'
         cid = mc.candidate_id('kanji-5B66', text)
@@ -322,10 +342,11 @@ class Phase105D1Tests(unittest.TestCase):
             'preferences': {'kanji-5B66': {'preferredPrimaryId': cid, 'optionalHintIds': []}},
             'relationshipAssertions': [],
         }
-        prep = mc.build_catalog(ROOT, self.inputs['bundle'], self.inputs['legacy'], write=False, publication_decision='SYNTHETIC BATCH 2', enrichment=[batch1_real, batch2])
+        with patch.object(mc, 'read', reader1):
+            prep = mc.build_catalog(ROOT, self.inputs['bundle'], self.inputs['legacy'], write=False, publication_decision='SYNTHETIC BATCH 2', enrichment=[batch1_real, batch2])
         prep_h = prep['publicationPreparation']['history']
         prep_s = prep['publicationPreparation']['seal']
-        pub.verify_append_only(original_read(ROOT / 'data/mnemonic-publication-history.json'), original_read(ROOT / 'data/mnemonic-publication-seal.json'), prep_h, prep_s)
+        pub.verify_append_only(h1, s1, prep_h, prep_s)
         def read_b2(path):
             if Path(path).name == 'mnemonic-publication-history.json':
                 return copy.deepcopy(prep_h)
@@ -411,7 +432,7 @@ class Phase105D1Tests(unittest.TestCase):
         allowed_data = {
             f'data/mnemonic-{name}.json'
             for name in ['catalog', 'published', 'review-queue', 'pilot', 'publication-history', 'publication-seal', 'enrichment-registry']
-        } | {'data/mnemonic-enrichment-batches/10.5d1-n5-batch1.json'}
+        } | {f'data/mnemonic-enrichment-batches/10.5d1-n5-batch{i}.json' for i in (1, 2, 3, 4)}
         changed_data = set(subprocess.check_output(
             ['git', 'diff', '--name-only', 'origin/main', '--', 'data/'],
             cwd=ROOT,

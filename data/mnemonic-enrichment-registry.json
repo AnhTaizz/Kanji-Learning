@@ -1,12 +1,1 @@
-{
-  "schemaVersion": 1,
-  "baselineCommit": "791d3eec339726b7773190df06a68d4efd7295ce",
-  "activeCatalogVersion": "10.5d1-n5-batch1-approved",
-  "manifests": [
-    {
-      "manifestVersion": "10.5d1-n5-batch1",
-      "path": "data/mnemonic-enrichment-batches/10.5d1-n5-batch1.json",
-      "sha256": "13a6e77086aa269679cec503bffcd52c34f1014df743d573caf313d9d6285209"
-    }
-  ]
-}
+{"schemaVersion":1,"baselineCommit":"791d3eec339726b7773190df06a68d4efd7295ce","activeCatalogVersion":"10.5d1-n5-batch4-approved","manifests":[{"manifestVersion":"10.5d1-n5-batch1","path":"data/mnemonic-enrichment-batches/10.5d1-n5-batch1.json","sha256":"13a6e77086aa269679cec503bffcd52c34f1014df743d573caf313d9d6285209"},{"manifestVersion":"10.5d1-n5-batch2","path":"data/mnemonic-enrichment-batches/10.5d1-n5-batch2.json","sha256":"82fea330393db6875738aa63f2cdc29d1f8f04d81a5d1577f9fa19150681d6c6"},{"manifestVersion":"10.5d1-n5-batch3","path":"data/mnemonic-enrichment-batches/10.5d1-n5-batch3.json","sha256":"a70c89b4692fd98b29239dbc897ee1498deeabccf57c5fc4782d89b5ef0746d6"},{"manifestVersion":"10.5d1-n5-batch4","path":"data/mnemonic-enrichment-batches/10.5d1-n5-batch4.json","sha256":"c51fb4bf251c055662e3aab48b4589193bc3229f5dd715e1021cecbf7102c1f9"}]}

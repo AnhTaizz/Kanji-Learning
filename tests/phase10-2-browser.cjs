@@ -114,11 +114,14 @@ async function measurePage(browser, targetUrl, label) {
     assert.ok(hits >= 1, 'Expected highlighted occurrences of 前');
     const overviewCount = await page.locator('#kanjiOverviewWords .lexical-word').count();
     assert.ok(overviewCount >= 3, 'Expected at least 3 words for 前');
-    // Cycle 3 mnemonics and verify persistence across reload
+    // Cycle approved + 3 legacy mnemonics and verify persistence across reload
     const firstText = await page.locator('.mnemonic-compact blockquote').textContent();
     await page.click('[data-mnemonic-cycle]');
+    const cycledToLegacy0 = await page.locator('.mnemonic-compact blockquote').textContent();
+    assert.notEqual(cycledToLegacy0, firstText, 'Mnemonic variant should change on cycle');
+    await page.click('[data-mnemonic-cycle]');
     const secondText = await page.locator('.mnemonic-compact blockquote').textContent();
-    assert.notEqual(secondText, firstText, 'Mnemonic variant should change on cycle');
+    assert.notEqual(secondText, cycledToLegacy0, 'Second cycle moves to legacy index 1');
     assert.equal(await page.evaluate(() => progress['前']?.selectedMnemonicIndex), 1);
     await page.reload();
     await page.locator('.tile').first().waitFor();
