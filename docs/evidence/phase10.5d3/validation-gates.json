@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "phase": "10.5D.3",
+  "baselineCommit": "98c5d954b99a562e82bf561045f6a8cfb6330b56",
+  "activePublishedRelease": "10.5d2-n4-batch5-approved",
+  "publishedPrimaryCount": 249,
+  "publishedByLevel": {
+    "N5": 83,
+    "N4": 166
+  },
+  "legacyIdsPreserved": 7149,
+  "automaticApprovals": 0,
+  "publishedPrimaryChanges": 0,
+  "externalLlmApiCalls": 0,
+  "n3Summary": {
+    "total": 387,
+    "candidates": 374,
+    "needsEvidence": 13,
+    "classificationCounts": {
+      "retain": 0,
+      "format": 0,
+      "licensed-reuse": 117,
+      "editorial-rework": 235,
+      "shape-image": 22,
+      "needs-evidence": 13
+    },
+    "sourceReuse": {
+      "derive-from-legacy": 245,
+      "derive-from-licensed-kai": 129
+    },
+    "dependencyLayers": {
+      "layer0": 319,
+      "layer1": 64,
+      "layer2": 4
+    },
+    "n3WithApprovedN5N4Links": 313,
+    "mnemonicAssociationAnchors": 519,
+    "eligiblePhoneticClaimsTotal": 132,
+    "eligiblePhoneticUniqueCharsTotal": 73,
+    "eligiblePhoneticClaimsInCandidates": 128,
+    "eligiblePhoneticUniqueCharsInCandidates": 70,
+    "eligiblePhoneticClaimsInNeedsEvidence": 4,
+    "curatedConfusionGroupsTouchingN3": 9,
+    "algorithmicSimilarCharsInN3": 119,
+    "algorithmicSimilarPairsInN3": 205
+  },
+  "artifactHashes": {
+    "Kanji_N5-N1_Workspace.html": "e90be599f5e99ad41d4e3c22b41c8168b0bd4f291e21b5775f72d7e20fd8b52a",
+    "stableHtml": "086f620d0a38c56f472d0cde9a845b080020a8d852faf724fabcf526527809c6",
+    "scripts/mnemonic_n3_enrichment.py": "c858be4352a89e8bdeb3e62fce785286666b1fac44d7f9f4d15963093e7d7177",
+    "docs/research/phase10.5d3/n3-source-extracts.json": "bfecc4b7c1eda47e0bf8b4e1090e2c9cf4462fa75cb942fd8de8577c1973af1b",
+    "docs/research/phase10.5d3/n3-audit-387.json": "de13841b7cf7ff79c9616bd875b5f98a112eb7e7f047cebe7354656c0dfd9900",
+    "docs/research/phase10.5d3/n3-dependency-order.json": "0513b32cef83dff41329c2c56e911541d83e97e9879ebf3e8fbfafa54250bd1d",
+    "docs/research/phase10.5d3/n3-phonetic-families.json": "5d12e34556b2d3b97d3955113a988542f4dd5acb6efe06e20a4cc9eabdbba6ee",
+    "docs/research/phase10.5d3/n3-structural-confusable-groups.json": "855d2933a2a3a4faa0303e80c8677b56bcec3cdeaa0b0d7928373c993d83a749",
+    "docs/research/phase10.5d3/n3-enrichment-summary.json": "38dd0048b2afe357f8e19e7badeb6a5ded1118ed540ed322d69ff2728770d5bf",
+    "docs/research/phase10.5d3/n3-batch1-enrichment-manifest.json": "c36ace2751d653d95e51243fe6af679c7a7b6b879c65f8f49921c7e180647f1c",
+    "docs/research/phase10.5d3/n3-batch2-enrichment-manifest.json": "908e8c37b1eaf5031babeb098a9e6d06bb45c9f73d3cc60ce1769660261da3c4",
+    "docs/research/phase10.5d3/n3-batch3-enrichment-manifest.json": "abdf27a7a4b1045914dd38c513bbad0ce883156b026e1353cab7e82ad93f92d7",
+    "docs/research/phase10.5d3/n3-batch4-enrichment-manifest.json": "f3cde8221ed74e4849a54524eb6129ef2810add931db7b78f9462ceba7591000",
+    "docs/research/phase10.5d3/n3-batch5-enrichment-manifest.json": "b7c5c1a2de0945a90de0a59263e2d3b5cb230e1ddcafce8fef74ec99d50a6f83",
+    "docs/research/phase10.5d3/n3-batch6-enrichment-manifest.json": "bf6ff59ae20b06c35ba44b65e66135ee134fb59a546a6dd504dad4751ca88630",
+    "docs/research/phase10.5d3/n3-batch7-enrichment-manifest.json": "81722b57388c8b27641e4954c48c025e1d88e0be6efed64bef7e783fc5fcdbbe",
+    "docs/research/phase10.5d3/n3-batch8-enrichment-manifest.json": "14b1f7191c32141334b30ab91fa2afcef08fa0532a5d3a27c1db97b0d0dc8183",
+    "docs/research/phase10.5d3/OWNER_REVIEW_N3_BATCH1.md": "1b798bc92a2bc3ee178626d36ca4a035af3bcdc947394dc588a68cc8c4c611dc",
+    "docs/research/phase10.5d3/OWNER_REVIEW_N3_BATCH2.md": "d02ebd10df15179073e22f6914b858964caef789dae4617204ed6c1e030c143c",
+    "docs/research/phase10.5d3/OWNER_REVIEW_N3_BATCH3.md": "2ffcc559c7313431530858919cc00da6e15e6b07b69227074d4b4cd072452d6c",
+    "docs/research/phase10.5d3/OWNER_REVIEW_N3_BATCH4.md": "331fea78f11d562d7260145b8f688b3d07a626a8591fd9d81bb8b6620abea580",
+    "docs/research/phase10.5d3/OWNER_REVIEW_N3_BATCH5.md": "8ec68af703a271235de36d502464f46d7fb5475c71d5519feda4c8b327aad302",
+    "docs/research/phase10.5d3/OWNER_REVIEW_N3_BATCH6.md": "046dd28fd301c65d7731a86d796f252db8f234403f024fc5434127119b1ad19f",
+    "docs/research/phase10.5d3/OWNER_REVIEW_N3_BATCH7.md": "f913ac23170a9d4253daaec14e8750dfb7e77f462559d5ee99a4d62ba0e3e664",
+    "docs/research/phase10.5d3/OWNER_REVIEW_N3_BATCH8.md": "004240ccf5098b230608b936c9fdfd6dcd672a60e6b59e80ca6073aeccfbfed4"
+  },
+  "checks": [
+    {"command": "python tests/phase10-5d3-n3-enrichment.py", "status": "PASS", "summary": "Ran 7 tests OK (disjoint 387 partition, cross-batch DAG, 132 phonetic claims + confusable separation, 374 schema/zero auto-approval, CLI stacked 9+8 manifests -> 249 primaries, synthetic sequential publication B1..B8 249->623, 7 negative fail-closed gates, deterministic check + HTML preservation)"},
+    {"command": "python scripts/mnemonic_n3_enrichment.py --check", "status": "PASS", "summary": "27/27 deterministic N3 deliverables verified"},
+    {"command": "python scripts/mnemonic_catalog.py --check", "status": "PASS", "summary": "Live Release #9 verified (249 primaries: 83 N5 + 166 N4, 7149 legacy IDs)"},
+    {"command": "python scripts/mnemonic_catalog.py --check --enrichment [9 published + 8 draft N3]", "status": "PASS", "summary": "617 enrichmentNodes, 905 enrichmentItems, publishedPrimary remains 249"},
+    {"command": "python scripts/mnemonic_n5_audit.py --check", "status": "PASS", "summary": "N5 Batch 1 deterministic check"},
+    {"command": "python scripts/mnemonic_n5_batches24.py --check", "status": "PASS", "summary": "N5 Batches 2-4 deterministic check"},
+    {"command": "python scripts/mnemonic_n4_enrichment.py --check", "status": "PASS", "summary": "N4 Batches 1-5 deterministic check"},
+    {"command": "python tests/mnemonic-catalog.py", "status": "PASS", "summary": "Ran 26 tests OK"},
+    {"command": "python tests/dictionary-integration.py", "status": "PASS", "summary": "Ran 6 tests OK"},
+    {"command": "python tests/phase10-5d1-n5-audit.py", "status": "PASS", "summary": "Ran 10 tests OK"},
+    {"command": "python tests/phase10-5d1-n5-batches24.py", "status": "PASS", "summary": "Ran 7 tests OK"},
+    {"command": "python tests/phase10-5d2-n4-enrichment.py", "status": "PASS", "summary": "Ran 7 tests OK"},
+    {"command": "node tests/mnemonic-engine.cjs", "status": "PASS", "summary": "All offline engine checks PASS"},
+    {"command": "node tests/mnemonic-browser.cjs", "status": "PASS", "summary": "All browser checks PASS"},
+    {"command": "node tests/mnemonic-approved-pack-browser.cjs", "status": "PASS", "summary": "All approved-pack browser checks PASS"},
+    {"command": "node tests/phase10-5c-mnemonic-ui-browser.cjs", "status": "PASS", "summary": "16/16 PASS"},
+    {"command": "node tests/phase10-5d1-batch1-browser.cjs", "status": "PASS", "summary": "All Batch 1 browser checks PASS"},
+    {"command": "node tests/phase10-5d1-batches24-browser.cjs", "status": "PASS", "summary": "All Batches 2-4 browser checks PASS"},
+    {"command": "node tests/phase10-5d2-n4-batches15-browser.cjs", "status": "PASS", "summary": "All N4 Batches 1-5 browser checks PASS"},
+    {"command": "python tests/rebuild.py", "status": "PASS", "summary": "Deterministic HTML rebuild & canonical data preservation PASS"}
+  ],
+  "notRun": [
+    "Owner content & shape approval of the 374 N3 candidates (stopped cleanly at Owner Content Review)",
+    "Actual N3 batch publication into data/ or Kanji_N5-N1_Workspace.html",
+    "Independent human linguistic review",
+    "Longitudinal learner retention study",
+    "N2-N1 mnemonic enrichment expansion, PR merge, deploy, or release tagging"
+  ]
+}

@@ -262,7 +262,7 @@ class CatalogTests(unittest.TestCase):
   with self.assertRaisesRegex(ValueError,'exceeds 30'):self.build(p)
  def test_stable_canonical_data_research_goldens_progress_and_fsrs_sources_are_unchanged(self):
   changed=subprocess.check_output(['git','diff','--name-only',m.BASELINE,'--','data'],cwd=ROOT,text=True).splitlines()
-  allowed={'data/mnemonic-'+n+'.json' for n in ['engine-curated','legacy-lock','catalog','published','review-queue','pilot','publication-history','publication-seal','enrichment-registry']} | {f'data/mnemonic-enrichment-batches/10.5d1-n5-batch{i}.json' for i in (1,2,3,4)}
+  allowed={'data/mnemonic-'+n+'.json' for n in ['engine-curated','legacy-lock','catalog','published','review-queue','pilot','publication-history','publication-seal','enrichment-registry']} | {f'data/mnemonic-enrichment-batches/10.5d1-n5-batch{i}.json' for i in (1,2,3,4)} | {f'data/mnemonic-enrichment-batches/10.5d2-n4-batch{i}.json' for i in (1,2,3,4,5)}
   self.assertFalse(set(changed)-allowed)
   self.assertFalse(subprocess.check_output(['git','diff','--name-only',m.BASELINE,'--','scripts/research','docs/research/phase10.5a','docs/research/post105a'],cwd=ROOT).strip())
   for name in ['practice-engine.js','practice-store.js','personal-learning.js','personal-integrity.js','personal-files.js','history-archive.js','graph-engine.js','graph-ui.js','workspace-shell.js']:

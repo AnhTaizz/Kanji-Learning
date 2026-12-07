@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "phase": "10.5D.3-n3-mnemonic-enrichment",
+  "totalN3": 387,
+  "candidateCount": 374,
+  "needsEvidenceCount": 13,
+  "classificationCounts387": {
+    "retain": 0,
+    "format": 0,
+    "licensed-reuse": 117,
+    "editorial-rework": 235,
+    "shape-image": 22,
+    "needs-evidence": 13
+  },
+  "candidateCategoryCounts": {
+    "shape-image": 22,
+    "component-association": 352
+  },
+  "sourceReuse": {
+    "derive-from-legacy": 245,
+    "derive-from-licensed-kai": 129
+  },
+  "n3WithApprovedN5N4LinksCount": 313,
+  "mnemonicAssociationAnchorCount": 519,
+  "eligiblePhoneticClaimsInCandidates": 128,
+  "eligiblePhoneticUniqueCharsInCandidates": 70,
+  "curatedConfusionGroupsTouchingN3": 9,
+  "algorithmicSimilarCharsInN3": 119,
+  "batchCounts": {
+    "batch1": {
+      "manifestVersion": "10.5d3-n3-batch1",
+      "titleVi": "N3 Batch 1 — Nền tảng Tầng 0, Gợi hình & Cặp dễ nhầm cơ bản (47 chữ)",
+      "count": 47
+    },
+    "batch2": {
+      "manifestVersion": "10.5d3-n3-batch2",
+      "titleVi": "N3 Batch 2 — Họ biểu âm N5–N4–N3 có nguồn kiểm chứng (48 chữ)",
+      "count": 48
+    },
+    "batch3": {
+      "manifestVersion": "10.5d3-n3-batch3",
+      "titleVi": "N3 Batch 3 — Nhóm Nhân, Ngôn, Tâm & Thủ (45 chữ)",
+      "count": 45
+    },
+    "batch4": {
+      "manifestVersion": "10.5d3-n3-batch4",
+      "titleVi": "N3 Batch 4 — Nhóm Thiên nhiên, Thủy, Mộc, Thổ, Hỏa & Nhật Nguyệt (45 chữ)",
+      "count": 45
+    },
+    "batch5": {
+      "manifestVersion": "10.5d3-n3-batch5",
+      "titleVi": "N3 Batch 5 — Nhóm Di chuyển, Địa lý, Kiến trúc & Không gian (47 chữ)",
+      "count": 47
+    },
+    "batch6": {
+      "manifestVersion": "10.5d3-n3-batch6",
+      "titleVi": "N3 Batch 6 — Nhóm Vật thể, Kinh tế, Công cụ & Thân thể (46 chữ)",
+      "count": 46
+    },
+    "batch7": {
+      "manifestVersion": "10.5d3-n3-batch7",
+      "titleVi": "N3 Batch 7 — Nhóm Cấu tạo mở rộng, Họ chữ & Cặp dễ nhầm nâng cao (48 chữ)",
+      "count": 48
+    },
+    "batch8": {
+      "manifestVersion": "10.5d3-n3-batch8",
+      "titleVi": "N3 Batch 8 — Nhóm Tầng 1–2 phụ thuộc sâu & Tổng hợp nâng cao (48 chữ)",
+      "count": 48
+    }
+  },
+  "automaticApprovals": 0,
+  "publishedPrimaryChanges": 0,
+  "externalLlmApiCalls": 0
+}
