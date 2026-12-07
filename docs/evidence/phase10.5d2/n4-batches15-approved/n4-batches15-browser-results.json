@@ -1,0 +1,66 @@
+{
+  "catalogVersion": "10.5d2-n4-batch5-approved",
+  "shapeImagesChecked": 17,
+  "componentAssociationsChecked": 147,
+  "mnemonicAssociationAnchorsChecked": 105,
+  "phoneticCharsChecked": 19,
+  "phoneticClaimsChecked": 31,
+  "totalNewN4PrimariesChecked": 164,
+  "results": [
+    {
+      "name": "Actual HTML contains release 10.5d2-n4-batch5-approved with exact 249 primaries (83 N5 + 166 N4), preserves 85 prior primaries, excludes 33 v1 IDs and 無・飲・飯・鳥",
+      "status": "PASS"
+    },
+    {
+      "name": "All 17 new N4 shape-image primaries render exact text, target anchor, SVG strokes and owner metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "All 147 new N4 component-association primaries sync strokes, all 105 mnemonic-association anchors, variants and Quick Inspector",
+      "status": "PASS"
+    },
+    {
+      "name": "Multi-occurrence (朝・品・質・歌) & distinct repeated occurrences (多・験) + full non-partial 痩(12/12) & 験(18/18)",
+      "status": "PASS"
+    },
+    {
+      "name": "All 31 sourced phonetic claims across 19 new N4 primaries + N5-N4 寺 family (時 + 持 / ジ) render cleanly and rejected claims stay absent",
+      "status": "PASS"
+    },
+    {
+      "name": "Desktop dark mode checks on 験 and 少 fit cleanly with zero horizontal overflow",
+      "status": "PASS"
+    },
+    {
+      "name": "Viewing all 164 new N4 primaries leaves localStorage and FSRS uninitialized",
+      "status": "PASS"
+    },
+    {
+      "name": "Legacy ID/index, personal mnemonic, FSRS/archive and export/import survive across N4 + N5 + original 6",
+      "status": "PASS"
+    },
+    {
+      "name": "Mobile 390x844 light (旅) & dark (持 + 寺/ジ) fit with zero horizontal overflow",
+      "status": "PASS"
+    },
+    {
+      "name": "Zero runtime HTTP requests and zero console/page errors across all 164 new N4 production primaries",
+      "status": "PASS"
+    }
+  ],
+  "screenshots": [
+    "1366-light-54C1-hin.png",
+    "1366-light-671D-asa.png",
+    "1366-light-6301-mochi.png",
+    "1366-dark-9A13-ken.png",
+    "1366-dark-5C11-shou.png",
+    "390-light-65C5-tabi.png",
+    "390-dark-6301-mochi.png"
+  ],
+  "errors": [],
+  "http": [],
+  "summary": {
+    "pass": 10,
+    "fail": 0
+  }
+}

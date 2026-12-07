@@ -104,35 +104,66 @@ class CatalogTests(unittest.TestCase):
    item=published_r1['items'][row['id']]
    self.assertEqual(item['revision'],2);self.assertEqual(item['textVi'],row['textVi']);self.assertEqual(item['sourceRefs'],row['sourceRefs'])
    self.assertEqual(item['review']['authority'],'owner');self.assertEqual(item['review']['status'],'approved');self.assertEqual(item['shapeReview']['status'],'accepted')
-  # 3) Verify live release (10.5d1-n5-batch4-approved) preserves Releases #0-#1 + adds 59 Batches 2-4 = 85 (83 N5 + 2 N4)
-  r=m.build_catalog(ROOT,self.bundle,self.legacy,write=False)
-  published=r['published'];self.assertEqual(published['catalogVersion'],'10.5d1-n5-batch4-approved')
-  self.assertEqual(len(published['items']),85);self.assertEqual(len(published['nodes']),85);self.assertEqual(published['archive'],{})
-  for iid,item in published_r1['items'].items():self.assertEqual(published['items'][iid],item)
+  # 3) Verify Release #4 (10.5d1-n5-batch4-approved) preserves Releases #0-#1 + adds 59 Batches 2-4 = 85 (83 N5 + 2 N4)
+  def read_through_rel4(path):
+   if Path(path).name=='mnemonic-publication-history.json':return {'schemaVersion':1,'releases':copy.deepcopy(full_h['releases'][:5])}
+   if Path(path).name=='mnemonic-publication-seal.json':return {'schemaVersion':1,'releaseHashes':copy.deepcopy(full_s['releaseHashes'][:5])}
+   return original_read(path)
+  n5_b14=[m.read(ROOT/f'data/mnemonic-enrichment-batches/10.5d1-n5-batch{i}.json') for i in (1,2,3,4)]
+  with patch.object(m,'read',read_through_rel4):
+   r4=m.build_catalog(ROOT,self.bundle,self.legacy,write=False,enrichment=n5_b14,use_registry=False)
+  published_r4=r4['published'];self.assertEqual(published_r4['catalogVersion'],'10.5d1-n5-batch4-approved')
+  self.assertEqual(len(published_r4['items']),85);self.assertEqual(len(published_r4['nodes']),85);self.assertEqual(published_r4['archive'],{})
+  for iid,item in published_r1['items'].items():self.assertEqual(published_r4['items'][iid],item)
   b24_approval=m.read(ROOT/'docs/evidence/phase10.5d1/n5-batches24-approved/approval-record.json')
   for rel_name,exp_sha in b24_approval['reviewTablesSha256'].items():
    tbl=subprocess.check_output(['git','show',b24_approval['reviewedCommit']+':docs/research/phase10.5d1/'+rel_name],cwd=ROOT)
    self.assertEqual(hashlib.sha256(tbl).hexdigest(),exp_sha)
   b24_chars={row['character'] for row in b24_approval['approved']}
   self.assertEqual(len(b24_chars),59);self.assertFalse((expected | b1_chars) & b24_chars)
-  self.assertEqual({self.resolver.nodes[n]['character'] for n in published['nodes']},expected | b1_chars | b24_chars)
-  self.assertEqual(collections.Counter(self.resolver.nodes[n]['jlptLevel'] for n in published['nodes']),{'N5':83,'N4':2})
-  self.assertNotIn('kanji-7121',published['nodes'])
-  for old_id in b24_approval['excludedSupersededCandidateIds']:self.assertNotIn(old_id,published['items'])
+  self.assertEqual({self.resolver.nodes[n]['character'] for n in published_r4['nodes']},expected | b1_chars | b24_chars)
+  self.assertEqual(collections.Counter(self.resolver.nodes[n]['jlptLevel'] for n in published_r4['nodes']),{'N5':83,'N4':2})
+  self.assertNotIn('kanji-7121',published_r4['nodes'])
+  for old_id in b24_approval['excludedSupersededCandidateIds']:self.assertNotIn(old_id,published_r4['items'])
   for row in b24_approval['approved']:
-   item=published['items'][row['id']]
+   item=published_r4['items'][row['id']]
    self.assertEqual(item['revision'],2);self.assertEqual(item['textVi'],row['textVi']);self.assertEqual(item['sourceRefs'],row['sourceRefs'])
    self.assertEqual(item['review']['authority'],'owner');self.assertEqual(item['review']['status'],'approved');self.assertEqual(item['shapeReview']['status'],'accepted')
    self.assertIn('n5-batches24-approved/OWNER_APPROVAL.md',item['review']['decisionRef'])
    self.assertNotIn('chưa được owner phê duyệt',item['limitationsVi']);self.assertNotIn('owner chưa duyệt',item['limitationsVi'])
    self.assertTrue(m.primary_eligible(item,row['character'],self.resolver,True))
+
+  # 4) Verify live release #9 (10.5d2-n4-batch5-approved) preserves Releases #0-#4 + adds 164 N4 Batches 1-5 = 249 (83 N5 + 166 N4)
+  r=m.build_catalog(ROOT,self.bundle,self.legacy,write=False)
+  published=r['published'];self.assertEqual(published['catalogVersion'],'10.5d2-n4-batch5-approved')
+  self.assertEqual(len(published['items']),249);self.assertEqual(len(published['nodes']),249);self.assertEqual(published['archive'],{})
+  for iid,item in published_r4['items'].items():self.assertEqual(published['items'][iid],item)
+  n4_approval=m.read(ROOT/'docs/evidence/phase10.5d2/n4-batches15-approved/approval-record.json')
+  for rel_name,exp_sha in n4_approval['reviewTablesSha256'].items():
+   tbl=subprocess.check_output(['git','show',n4_approval['reviewedCommit']+':docs/research/phase10.5d2/'+rel_name],cwd=ROOT)
+   self.assertEqual(hashlib.sha256(tbl).hexdigest(),exp_sha)
+  n4_chars={row['character'] for row in n4_approval['approved']}
+  self.assertEqual(len(n4_chars),164);self.assertFalse((expected | b1_chars | b24_chars) & n4_chars)
+  self.assertEqual({self.resolver.nodes[n]['character'] for n in published['nodes']},expected | b1_chars | b24_chars | n4_chars)
+  self.assertEqual(collections.Counter(self.resolver.nodes[n]['jlptLevel'] for n in published['nodes']),{'N5':83,'N4':166})
+  for ch in ('飲','飯','鳥','無'):self.assertNotIn(f'kanji-{ord(ch):X}',published['nodes'])
+  for old_id in n4_approval['excludedSupersededCandidateIds']:self.assertNotIn(old_id,published['items'])
+  for row in n4_approval['approved']:
+   item=published['items'][row['id']]
+   self.assertEqual(item['revision'],2);self.assertEqual(item['textVi'],row['textVi']);self.assertEqual(item['sourceRefs'],row['sourceRefs'])
+   self.assertEqual(item['review']['authority'],'owner');self.assertEqual(item['review']['status'],'approved');self.assertEqual(item['shapeReview']['status'],'accepted')
+   self.assertIn('n4-batches15-approved/OWNER_APPROVAL.md',item['review']['decisionRef'])
+   self.assertNotIn('chưa được owner phê duyệt',item['limitationsVi']);self.assertNotIn('owner chưa duyệt',item['limitationsVi'])
+   self.assertTrue(m.primary_eligible(item,row['character'],self.resolver,True))
   history=m.read(ROOT/'data/mnemonic-publication-history.json');seal=m.read(ROOT/'data/mnemonic-publication-seal.json')
-  self.assertEqual(len(history['releases']),5);self.assertEqual(set(pub.validate(history,seal)),set(published['items']))
+  self.assertEqual(len(history['releases']),10);self.assertEqual(set(pub.validate(history,seal)),set(published['items']))
   self.assertEqual(approval['publicationReleaseHash'],seal['releaseHashes'][0])
   self.assertEqual(b1_approval['publicationReleaseHash'],seal['releaseHashes'][1])
   self.assertEqual(b24_approval['releaseHashes']['release2_10_5d1_n5_batch2_approved'],seal['releaseHashes'][2])
   self.assertEqual(b24_approval['releaseHashes']['release3_10_5d1_n5_batch3_approved'],seal['releaseHashes'][3])
   self.assertEqual(b24_approval['releaseHashes']['release4_10_5d1_n5_batch4_approved'],seal['releaseHashes'][4])
+  for idx in range(1,6):
+   self.assertEqual(n4_approval['releaseHashes'][f'release{4+idx}_10_5d2_n4_batch{idx}_approved'],seal['releaseHashes'][4+idx])
  def test_publication_a_to_b_preserves_exact_x_snapshot_and_attribution(self):
   f=publication_fixture.fixtures();x=f['x'];y=f['y'];a=f['a'];b=f['b']
   self.assertEqual(a['nodes'][x['nodeId']]['preferredPrimaryId'],x['id']);self.assertEqual(b['nodes'][x['nodeId']]['preferredPrimaryId'],y['id'])

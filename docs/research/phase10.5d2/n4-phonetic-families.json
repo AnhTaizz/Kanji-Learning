@@ -1,0 +1,1069 @@
+{
+  "schemaVersion": 1,
+  "phase": "10.5D.2",
+  "taxonomyDistinction": {
+    "physical-component": "Thành phần vật lý có nodeId & strokeIds xác định trực tiếp trong KanjiVG (không partial).",
+    "mnemonic-association": "Nhãn hình ảnh học tập để ghi nhớ nét/bộ, không mặc định là nghĩa từ điển hay từ nguyên.",
+    "semantic-relationship": "Quan hệ gợi nghĩa khi và chỉ khi có nguồn Nhật kiểm định cho phép vai trò semantic-relationship.",
+    "phonetic-relationship": "Quan hệ biểu âm có nguồn (kanji-db-data / kanjium CC BY-SA 4.0) kèm trùng âm On hiện đại KANJIDIC2 và 1 full KanjiVG occurrence.",
+    "historical-etymology": "Lịch sử cấu tạo chữ Hán cổ — ngoài phạm vi suy diễn nếu thiếu nguồn Nhật chuẩn."
+  },
+  "rawClaimCount": 54,
+  "eligibleClaimCount": 34,
+  "eligibleUniqueN4Chars": [
+    "仕",
+    "借",
+    "凄",
+    "味",
+    "問",
+    "姉",
+    "持",
+    "教",
+    "洋",
+    "理",
+    "町",
+    "界",
+    "病",
+    "究",
+    "紙",
+    "花",
+    "貸",
+    "起",
+    "週",
+    "飯",
+    "館"
+  ],
+  "ineligibleClaimCount": 20,
+  "families": [
+    {
+      "phoneticComponent": "丁",
+      "componentNodeId": "kanji-4E01",
+      "componentLevel": "N1",
+      "componentOn": [
+        "チョウ",
+        "テイ",
+        "チン",
+        "トウ",
+        "チ"
+      ],
+      "n4Members": [
+        {
+          "character": "町",
+          "nodeId": "kanji-753A",
+          "hanViet": "Đinh",
+          "targetOn": [
+            "チョウ"
+          ],
+          "sharedOn": [
+            "チョウ"
+          ],
+          "occurrenceId": "glyph-0753a:o2",
+          "sources": [
+            "kanji-db-data (data/phonetic-series.tsv#line=2)",
+            "kanjium (data/source_files/kanjidict.txt#line=1894)"
+          ]
+        }
+      ],
+      "n5Members": []
+    },
+    {
+      "phoneticComponent": "丙",
+      "componentNodeId": "kanji-4E19",
+      "componentLevel": "N1",
+      "componentOn": [
+        "ヘイ"
+      ],
+      "n4Members": [
+        {
+          "character": "病",
+          "nodeId": "kanji-75C5",
+          "hanViet": "Bệnh",
+          "targetOn": [
+            "ビョウ",
+            "ヘイ"
+          ],
+          "sharedOn": [
+            "ヘイ"
+          ],
+          "occurrenceId": "glyph-075c5:o2",
+          "sources": [
+            "kanji-db-data (data/phonetic-series.tsv#line=104)",
+            "kanjium (data/source_files/kanjidict.txt#line=2384)"
+          ]
+        }
+      ],
+      "n5Members": []
+    },
+    {
+      "phoneticComponent": "九",
+      "componentNodeId": "kanji-4E5D",
+      "componentLevel": "N5",
+      "componentOn": [
+        "キュウ",
+        "ク"
+      ],
+      "n4Members": [
+        {
+          "character": "究",
+          "nodeId": "kanji-7A76",
+          "hanViet": "Cứu",
+          "targetOn": [
+            "キュウ",
+            "ク"
+          ],
+          "sharedOn": [
+            "キュウ",
+            "ク"
+          ],
+          "occurrenceId": "glyph-07a76:o5",
+          "sources": [
+            "kanji-db-data (data/phonetic-series.tsv#line=171)",
+            "kanjium (data/source_files/kanjidict.txt#line=540)"
+          ]
+        }
+      ],
+      "n5Members": []
+    },
+    {
+      "phoneticComponent": "介",
+      "componentNodeId": "kanji-4ECB",
+      "componentLevel": "N2",
+      "componentOn": [
+        "カイ"
+      ],
+      "n4Members": [
+        {
+          "character": "界",
+          "nodeId": "kanji-754C",
+          "hanViet": "Giới",
+          "targetOn": [
+            "カイ"
+          ],
+          "sharedOn": [
+            "カイ"
+          ],
+          "occurrenceId": "glyph-0754c:o2",
+          "sources": [
+            "kanji-db-data (data/phonetic-series.tsv#line=389)",
+            "kanjium (data/source_files/kanjidict.txt#line=288)"
+          ]
+        }
+      ],
+      "n5Members": []
+    },
+    {
+      "phoneticComponent": "代",
+      "componentNodeId": "kanji-4EE3",
+      "componentLevel": "N4",
+      "componentOn": [
+        "ダイ",
+        "タイ"
+      ],
+      "n4Members": [
+        {
+          "character": "貸",
+          "nodeId": "kanji-8CB8",
+          "hanViet": "Thải",
+          "targetOn": [
+            "タイ"
+          ],
+          "sharedOn": [
+            "タイ"
+          ],
+          "occurrenceId": "glyph-08cb8:o1",
+          "sources": [
+            "kanji-db-data (data/phonetic-series.tsv#line=421)",
+            "kanjium (data/source_files/kanjidict.txt#line=1755)"
+          ]
+        }
+      ],
+      "n5Members": []
+    },
+    {
+      "phoneticComponent": "化",
+      "componentNodeId": "kanji-5316",
+      "componentLevel": "N3",
+      "componentOn": [
+        "カ",
+        "ケ"
+      ],
+      "n4Members": [
+        {
+          "character": "花",
+          "nodeId": "kanji-82B1",
+          "hanViet": "Hoa",
+          "targetOn": [
+            "カ",
+            "ケ"
+          ],
+          "sharedOn": [
+            "カ",
+            "ケ"
+          ],
+          "occurrenceId": "glyph-082b1:o2",
+          "sources": [
+            "kanji-db-data (data/phonetic-series.tsv#line=930)",
+            "kanjium (data/source_files/kanjidict.txt#line=242)"
+          ]
+        }
+      ],
+      "n5Members": []
+    },
+    {
+      "phoneticComponent": "反",
+      "componentNodeId": "kanji-53CD",
+      "componentLevel": "N3",
+      "componentOn": [
+        "ハン",
+        "ホン",
+        "タン",
+        "ホ"
+      ],
+      "n4Members": [
+        {
+          "character": "飯",
+          "nodeId": "kanji-98EF",
+          "hanViet": "Phạn",
+          "targetOn": [
+            "ハン"
+          ],
+          "sharedOn": [
+            "ハン"
+          ],
+          "occurrenceId": "glyph-098ef:o2",
+          "sources": [
+            "kanji-db-data (data/phonetic-series.tsv#line=1184)",
+            "kanjium (data/source_files/kanjidict.txt#line=2307)"
+          ]
+        }
+      ],
+      "n5Members": []
+    },
+    {
+      "phoneticComponent": "周",
+      "componentNodeId": "kanji-5468",
+      "componentLevel": "N2",
+      "componentOn": [
+        "シュウ"
+      ],
+      "n4Members": [
+        {
+          "character": "週",
+          "nodeId": "kanji-9031",
+          "hanViet": "Chu",
+          "targetOn": [
+            "シュウ"
+          ],
+          "sharedOn": [
+            "シュウ"
+          ],
+          "occurrenceId": "glyph-09031:o1",
+          "sources": [
+            "kanjium (data/source_files/kanjidict.txt#line=1243)"
+          ]
+        }
+      ],
+      "n5Members": []
+    },
+    {
+      "phoneticComponent": "士",
+      "componentNodeId": "kanji-58EB",
+      "componentLevel": "N1",
+      "componentOn": [
+        "シ"
+      ],
+      "n4Members": [
+        {
+          "character": "仕",
+          "nodeId": "kanji-4ED5",
+          "hanViet": "Sĩ",
+          "targetOn": [
+            "シ",
+            "ジ"
+          ],
+          "sharedOn": [
+            "シ"
+          ],
+          "occurrenceId": "glyph-04ed5:o2",
+          "sources": [
+            "kanjium (data/source_files/kanjidict.txt#line=1071)"
+          ]
+        }
+      ],
+      "n5Members": []
+    },
+    {
+      "phoneticComponent": "妻",
+      "componentNodeId": "kanji-59BB",
+      "componentLevel": "N3",
+      "componentOn": [
+        "サイ"
+      ],
+      "n4Members": [
+        {
+          "character": "凄",
+          "nodeId": "kanji-51C4",
+          "hanViet": "Thê",
+          "targetOn": [
+            "セイ",
+            "サイ"
+          ],
+          "sharedOn": [
+            "サイ"
+          ],
+          "occurrenceId": "glyph-051c4:o4",
+          "sources": [
+            "kanji-db-data (data/phonetic-series.tsv#line=1991)",
+            "kanjium (data/source_files/kanjidict.txt#line=1512)"
+          ]
+        }
+      ],
+      "n5Members": []
+    },
+    {
+      "phoneticComponent": "孝",
+      "componentNodeId": "kanji-5B5D",
+      "componentLevel": "N2",
+      "componentOn": [
+        "コウ",
+        "キョウ"
+      ],
+      "n4Members": [
+        {
+          "character": "教",
+          "nodeId": "kanji-6559",
+          "hanViet": "Giáo",
+          "targetOn": [
+            "キョウ"
+          ],
+          "sharedOn": [
+            "キョウ"
+          ],
+          "occurrenceId": "glyph-06559:o1",
+          "sources": [
+            "kanji-db-data (data/phonetic-series.tsv#line=2079)"
+          ]
+        }
+      ],
+      "n5Members": []
+    },
+    {
+      "phoneticComponent": "官",
+      "componentNodeId": "kanji-5B98",
+      "componentLevel": "N3",
+      "componentOn": [
+        "カン"
+      ],
+      "n4Members": [
+        {
+          "character": "館",
+          "nodeId": "kanji-9928",
+          "hanViet": "Quán",
+          "targetOn": [
+            "カン"
+          ],
+          "sharedOn": [
+            "カン"
+          ],
+          "occurrenceId": "glyph-09928:o2",
+          "sources": [
+            "kanji-db-data (data/phonetic-series.tsv#line=2173)",
+            "kanjium (data/source_files/kanjidict.txt#line=435)"
+          ]
+        }
+      ],
+      "n5Members": []
+    },
+    {
+      "phoneticComponent": "寺",
+      "componentNodeId": "kanji-5BFA",
+      "componentLevel": "N2",
+      "componentOn": [
+        "ジ"
+      ],
+      "n4Members": [
+        {
+          "character": "持",
+          "nodeId": "kanji-6301",
+          "hanViet": "Trì",
+          "targetOn": [
+            "ジ"
+          ],
+          "sharedOn": [
+            "ジ"
+          ],
+          "occurrenceId": "glyph-06301:o2",
+          "sources": [
+            "kanji-db-data (data/phonetic-series.tsv#line=2231)",
+            "kanjium (data/source_files/kanjidict.txt#line=1127)"
+          ]
+        }
+      ],
+      "n5Members": [
+        {
+          "character": "時",
+          "nodeId": "kanji-6642",
+          "hanViet": "Thời",
+          "sharedOn": [
+            "ジ"
+          ],
+          "publishedN5": true
+        }
+      ]
+    },
+    {
+      "phoneticComponent": "己",
+      "componentNodeId": "kanji-5DF1",
+      "componentLevel": "N1",
+      "componentOn": [
+        "コ",
+        "キ"
+      ],
+      "n4Members": [
+        {
+          "character": "起",
+          "nodeId": "kanji-8D77",
+          "hanViet": "Khởi",
+          "targetOn": [
+            "キ"
+          ],
+          "sharedOn": [
+            "キ"
+          ],
+          "occurrenceId": "glyph-08d77:o4",
+          "sources": [
+            "kanji-db-data (data/phonetic-series.tsv#line=2516)",
+            "kanjium (data/source_files/kanjidict.txt#line=485)"
+          ]
+        }
+      ],
+      "n5Members": []
+    },
+    {
+      "phoneticComponent": "市",
+      "componentNodeId": "kanji-5E02",
+      "componentLevel": "N3",
+      "componentOn": [
+        "シ"
+      ],
+      "n4Members": [
+        {
+          "character": "姉",
+          "nodeId": "kanji-59C9",
+          "hanViet": "Tỉ",
+          "targetOn": [
+            "シ"
+          ],
+          "sharedOn": [
+            "シ"
+          ],
+          "occurrenceId": "glyph-059c9:o2",
+          "sources": [
+            "kanjium (data/source_files/kanjidict.txt#line=1082)"
+          ]
+        }
+      ],
+      "n5Members": []
+    },
+    {
+      "phoneticComponent": "昔",
+      "componentNodeId": "kanji-6614",
+      "componentLevel": "N3",
+      "componentOn": [
+        "セキ",
+        "シャク"
+      ],
+      "n4Members": [
+        {
+          "character": "借",
+          "nodeId": "kanji-501F",
+          "hanViet": "Tá",
+          "targetOn": [
+            "シャク"
+          ],
+          "sharedOn": [
+            "シャク"
+          ],
+          "occurrenceId": "glyph-0501f:o2",
+          "sources": [
+            "kanji-db-data (data/phonetic-series.tsv#line=3290)",
+            "kanjium (data/source_files/kanjidict.txt#line=1186)"
+          ]
+        }
+      ],
+      "n5Members": []
+    },
+    {
+      "phoneticComponent": "未",
+      "componentNodeId": "kanji-672A",
+      "componentLevel": "N3",
+      "componentOn": [
+        "ミ",
+        "ビ"
+      ],
+      "n4Members": [
+        {
+          "character": "味",
+          "nodeId": "kanji-5473",
+          "hanViet": "Vị",
+          "targetOn": [
+            "ミ"
+          ],
+          "sharedOn": [
+            "ミ"
+          ],
+          "occurrenceId": "glyph-05473:o2",
+          "sources": [
+            "kanjium (data/source_files/kanjidict.txt#line=2635)"
+          ]
+        }
+      ],
+      "n5Members": []
+    },
+    {
+      "phoneticComponent": "氏",
+      "componentNodeId": "kanji-6C0F",
+      "componentLevel": "N1",
+      "componentOn": [
+        "シ"
+      ],
+      "n4Members": [
+        {
+          "character": "紙",
+          "nodeId": "kanji-7D19",
+          "hanViet": "Chỉ",
+          "targetOn": [
+            "シ"
+          ],
+          "sharedOn": [
+            "シ"
+          ],
+          "occurrenceId": "glyph-07d19:o2",
+          "sources": [
+            "kanji-db-data (data/phonetic-series.tsv#line=3713)",
+            "kanjium (data/source_files/kanjidict.txt#line=1104)"
+          ]
+        }
+      ],
+      "n5Members": []
+    },
+    {
+      "phoneticComponent": "羊",
+      "componentNodeId": "kanji-7F8A",
+      "componentLevel": "N1",
+      "componentOn": [
+        "ヨウ"
+      ],
+      "n4Members": [
+        {
+          "character": "洋",
+          "nodeId": "kanji-6D0B",
+          "hanViet": "Dương",
+          "targetOn": [
+            "ヨウ"
+          ],
+          "sharedOn": [
+            "ヨウ"
+          ],
+          "occurrenceId": "glyph-06d0b:o2",
+          "sources": [
+            "kanjium (data/source_files/kanjidict.txt#line=2772)"
+          ]
+        }
+      ],
+      "n5Members": []
+    },
+    {
+      "phoneticComponent": "里",
+      "componentNodeId": "kanji-91CC",
+      "componentLevel": "N1",
+      "componentOn": [
+        "リ"
+      ],
+      "n4Members": [
+        {
+          "character": "理",
+          "nodeId": "kanji-7406",
+          "hanViet": "Lý",
+          "targetOn": [
+            "リ"
+          ],
+          "sharedOn": [
+            "リ"
+          ],
+          "occurrenceId": "glyph-07406:o2",
+          "sources": [
+            "kanji-db-data (data/phonetic-series.tsv#line=5366)"
+          ]
+        }
+      ],
+      "n5Members": []
+    },
+    {
+      "phoneticComponent": "門",
+      "componentNodeId": "kanji-9580",
+      "componentLevel": "N2",
+      "componentOn": [
+        "モン"
+      ],
+      "n4Members": [
+        {
+          "character": "問",
+          "nodeId": "kanji-554F",
+          "hanViet": "Vấn",
+          "targetOn": [
+            "モン"
+          ],
+          "sharedOn": [
+            "モン"
+          ],
+          "occurrenceId": "glyph-0554f:o1",
+          "sources": [
+            "kanjium (data/source_files/kanjidict.txt#line=2700)"
+          ]
+        }
+      ],
+      "n5Members": [
+        {
+          "character": "聞",
+          "nodeId": "kanji-805E",
+          "hanViet": "Văn",
+          "sharedOn": [
+            "モン"
+          ],
+          "publishedN5": true
+        }
+      ]
+    }
+  ],
+  "ineligibleClaims": [
+    {
+      "sourceId": "kanji-db-data",
+      "locator": "data/phonetic-series.tsv#line=154",
+      "subjectNodeId": "kanji-4F5C",
+      "subject": "作",
+      "component": "乍",
+      "sourceReadingKana": "さく",
+      "targetReadings": [
+        "サク",
+        "サ"
+      ],
+      "componentReadings": [],
+      "literalOnOverlap": [],
+      "hasFullOccurrence": true,
+      "occurrenceId": "glyph-04f5c:o2",
+      "sourceGroupIds": [
+        "kvg:04f5c-g2"
+      ],
+      "eligibleForPhoneticRelationship": false,
+      "rejectionReasonVi": "Không trùng âm On KANJIDIC2 hiện đại"
+    },
+    {
+      "sourceId": "kanji-db-data",
+      "locator": "data/phonetic-series.tsv#line=1519",
+      "subjectNodeId": "kanji-6B4C",
+      "subject": "歌",
+      "component": "哥",
+      "sourceReadingKana": "か",
+      "targetReadings": [
+        "カ"
+      ],
+      "componentReadings": [],
+      "literalOnOverlap": [],
+      "hasFullOccurrence": true,
+      "occurrenceId": "glyph-06b4c:o2",
+      "sourceGroupIds": [
+        "kvg:06b4c-g2"
+      ],
+      "eligibleForPhoneticRelationship": false,
+      "rejectionReasonVi": "Không trùng âm On KANJIDIC2 hiện đại"
+    },
+    {
+      "sourceId": "kanjium",
+      "locator": "data/source_files/kanjidict.txt#line=133",
+      "subjectNodeId": "kanji-6620",
+      "subject": "映",
+      "component": "央",
+      "kanjiumClass": "Phono-semantic compound",
+      "targetReadings": [
+        "エイ"
+      ],
+      "componentReadings": [
+        "オウ"
+      ],
+      "literalOnOverlap": [],
+      "hasFullOccurrence": true,
+      "occurrenceId": "glyph-06620:o2",
+      "sourceGroupIds": [
+        "kvg:06620-g2"
+      ],
+      "eligibleForPhoneticRelationship": false,
+      "rejectionReasonVi": "Không trùng âm On KANJIDIC2 hiện đại"
+    },
+    {
+      "sourceId": "kanjium",
+      "locator": "data/source_files/kanjidict.txt#line=143",
+      "subjectNodeId": "kanji-82F1",
+      "subject": "英",
+      "component": "央",
+      "kanjiumClass": "Phono-semantic compound",
+      "targetReadings": [
+        "エイ"
+      ],
+      "componentReadings": [
+        "オウ"
+      ],
+      "literalOnOverlap": [],
+      "hasFullOccurrence": true,
+      "occurrenceId": "glyph-082f1:o2",
+      "sourceGroupIds": [
+        "kvg:082f1-g2"
+      ],
+      "eligibleForPhoneticRelationship": false,
+      "rejectionReasonVi": "Không trùng âm On KANJIDIC2 hiện đại"
+    },
+    {
+      "sourceId": "kanjium",
+      "locator": "data/source_files/kanjidict.txt#line=234",
+      "subjectNodeId": "kanji-6B4C",
+      "subject": "歌",
+      "component": "可",
+      "kanjiumClass": "Phono-semantic compound",
+      "targetReadings": [
+        "カ"
+      ],
+      "componentReadings": [
+        "カ",
+        "コク"
+      ],
+      "literalOnOverlap": [
+        "カ"
+      ],
+      "hasFullOccurrence": false,
+      "occurrenceId": null,
+      "sourceGroupIds": [],
+      "eligibleForPhoneticRelationship": false,
+      "rejectionReasonVi": "Có 2 vị trí lặp (không phải 1 occurrence đơn)"
+    },
+    {
+      "sourceId": "kanjium",
+      "locator": "data/source_files/kanjidict.txt#line=286",
+      "subjectNodeId": "kanji-6D77",
+      "subject": "海",
+      "component": "毎",
+      "kanjiumClass": "Phono-semantic compound",
+      "targetReadings": [
+        "カイ"
+      ],
+      "componentReadings": [
+        "マイ"
+      ],
+      "literalOnOverlap": [],
+      "hasFullOccurrence": true,
+      "occurrenceId": "glyph-06d77:o2",
+      "sourceGroupIds": [
+        "kvg:06d77-g2"
+      ],
+      "eligibleForPhoneticRelationship": false,
+      "rejectionReasonVi": "Không trùng âm On KANJIDIC2 hiện đại"
+    },
+    {
+      "sourceId": "kanjium",
+      "locator": "data/source_files/kanjidict.txt#line=771",
+      "subjectNodeId": "kanji-9A13",
+      "subject": "験",
+      "component": "㑒",
+      "kanjiumClass": "Phono-semantic compound",
+      "targetReadings": [
+        "ケン",
+        "ゲン"
+      ],
+      "componentReadings": [],
+      "literalOnOverlap": [],
+      "hasFullOccurrence": false,
+      "occurrenceId": null,
+      "sourceGroupIds": [],
+      "eligibleForPhoneticRelationship": false,
+      "rejectionReasonVi": "Thiếu full occurrence đơn"
+    },
+    {
+      "sourceId": "kanjium",
+      "locator": "data/source_files/kanjidict.txt#line=1018",
+      "subjectNodeId": "kanji-4F5C",
+      "subject": "作",
+      "component": "乍",
+      "kanjiumClass": "Phono-semantic compound",
+      "targetReadings": [
+        "サク",
+        "サ"
+      ],
+      "componentReadings": [],
+      "literalOnOverlap": [],
+      "hasFullOccurrence": true,
+      "occurrenceId": "glyph-04f5c:o2",
+      "sourceGroupIds": [
+        "kvg:04f5c-g2"
+      ],
+      "eligibleForPhoneticRelationship": false,
+      "rejectionReasonVi": "Không trùng âm On KANJIDIC2 hiện đại"
+    },
+    {
+      "sourceId": "kanjium",
+      "locator": "data/source_files/kanjidict.txt#line=1074",
+      "subjectNodeId": "kanji-4F7F",
+      "subject": "使",
+      "component": "史",
+      "kanjiumClass": "Phono-semantic compound",
+      "targetReadings": [
+        "シ"
+      ],
+      "componentReadings": [
+        "シ"
+      ],
+      "literalOnOverlap": [
+        "シ"
+      ],
+      "hasFullOccurrence": false,
+      "occurrenceId": null,
+      "sourceGroupIds": [],
+      "eligibleForPhoneticRelationship": false,
+      "rejectionReasonVi": "Thiếu full occurrence đơn"
+    },
+    {
+      "sourceId": "kanjium",
+      "locator": "data/source_files/kanjidict.txt#line=1433",
+      "subjectNodeId": "kanji-65B0",
+      "subject": "新",
+      "component": "亲",
+      "kanjiumClass": "Phono-semantic compound",
+      "targetReadings": [
+        "シン"
+      ],
+      "componentReadings": [],
+      "literalOnOverlap": [],
+      "hasFullOccurrence": false,
+      "occurrenceId": null,
+      "sourceGroupIds": [],
+      "eligibleForPhoneticRelationship": false,
+      "rejectionReasonVi": "Thiếu full occurrence đơn"
+    },
+    {
+      "sourceId": "kanjium",
+      "locator": "data/source_files/kanjidict.txt#line=1448",
+      "subjectNodeId": "kanji-89AA",
+      "subject": "親",
+      "component": "亲",
+      "kanjiumClass": "Phono-semantic compound",
+      "targetReadings": [
+        "シン"
+      ],
+      "componentReadings": [],
+      "literalOnOverlap": [],
+      "hasFullOccurrence": false,
+      "occurrenceId": null,
+      "sourceGroupIds": [],
+      "eligibleForPhoneticRelationship": false,
+      "rejectionReasonVi": "Thiếu full occurrence đơn"
+    },
+    {
+      "sourceId": "kanjium",
+      "locator": "data/source_files/kanjidict.txt#line=1671",
+      "subjectNodeId": "kanji-75E9",
+      "subject": "痩",
+      "component": "叟",
+      "kanjiumClass": "Phono-semantic compound",
+      "targetReadings": [
+        "ソウ",
+        "チュウ",
+        "シュウ",
+        "シュ"
+      ],
+      "componentReadings": [],
+      "literalOnOverlap": [],
+      "hasFullOccurrence": false,
+      "occurrenceId": null,
+      "sourceGroupIds": [],
+      "eligibleForPhoneticRelationship": false,
+      "rejectionReasonVi": "Thiếu full occurrence đơn"
+    },
+    {
+      "sourceId": "kanjium",
+      "locator": "data/source_files/kanjidict.txt#line=1833",
+      "subjectNodeId": "kanji-5730",
+      "subject": "地",
+      "component": "也",
+      "kanjiumClass": "Phono-semantic compound",
+      "targetReadings": [
+        "チ",
+        "ジ"
+      ],
+      "componentReadings": [
+        "ヤ",
+        "エ"
+      ],
+      "literalOnOverlap": [],
+      "hasFullOccurrence": true,
+      "occurrenceId": "glyph-05730:o2",
+      "sourceGroupIds": [
+        "kvg:05730-g2"
+      ],
+      "eligibleForPhoneticRelationship": false,
+      "rejectionReasonVi": "Không trùng âm On KANJIDIC2 hiện đại"
+    },
+    {
+      "sourceId": "kanjium",
+      "locator": "data/source_files/kanjidict.txt#line=1863",
+      "subjectNodeId": "kanji-6CE8",
+      "subject": "注",
+      "component": "主",
+      "kanjiumClass": "Phono-semantic compound",
+      "targetReadings": [
+        "チュウ"
+      ],
+      "componentReadings": [
+        "シュ",
+        "ス",
+        "シュウ"
+      ],
+      "literalOnOverlap": [],
+      "hasFullOccurrence": true,
+      "occurrenceId": "glyph-06ce8:o2",
+      "sourceGroupIds": [
+        "kvg:06ce8-g2"
+      ],
+      "eligibleForPhoneticRelationship": false,
+      "rejectionReasonVi": "Không trùng âm On KANJIDIC2 hiện đại"
+    },
+    {
+      "sourceId": "kanjium",
+      "locator": "data/source_files/kanjidict.txt#line=1924",
+      "subjectNodeId": "kanji-901A",
+      "subject": "通",
+      "component": "甬",
+      "kanjiumClass": "Phono-semantic compound",
+      "targetReadings": [
+        "ツウ",
+        "ツ"
+      ],
+      "componentReadings": [],
+      "literalOnOverlap": [],
+      "hasFullOccurrence": true,
+      "occurrenceId": "glyph-0901a:o1",
+      "sourceGroupIds": [
+        "kvg:0901a-g1"
+      ],
+      "eligibleForPhoneticRelationship": false,
+      "rejectionReasonVi": "Không trùng âm On KANJIDIC2 hiện đại"
+    },
+    {
+      "sourceId": "kanjium",
+      "locator": "data/source_files/kanjidict.txt#line=1999",
+      "subjectNodeId": "kanji-5E97",
+      "subject": "店",
+      "component": "占",
+      "kanjiumClass": "Phono-semantic compound",
+      "targetReadings": [
+        "テン"
+      ],
+      "componentReadings": [
+        "セン"
+      ],
+      "literalOnOverlap": [],
+      "hasFullOccurrence": true,
+      "occurrenceId": "glyph-05e97:o3",
+      "sourceGroupIds": [
+        "kvg:05e97-g3"
+      ],
+      "eligibleForPhoneticRelationship": false,
+      "rejectionReasonVi": "Không trùng âm On KANJIDIC2 hiện đại"
+    },
+    {
+      "sourceId": "kanjium",
+      "locator": "data/source_files/kanjidict.txt#line=2501",
+      "subjectNodeId": "kanji-52C9",
+      "subject": "勉",
+      "component": "免",
+      "kanjiumClass": "Phono-semantic compound",
+      "targetReadings": [
+        "ベン"
+      ],
+      "componentReadings": [
+        "メン"
+      ],
+      "literalOnOverlap": [],
+      "hasFullOccurrence": true,
+      "occurrenceId": "glyph-052c9:o1",
+      "sourceGroupIds": [
+        "kvg:052c9-g1"
+      ],
+      "eligibleForPhoneticRelationship": false,
+      "rejectionReasonVi": "Không trùng âm On KANJIDIC2 hiện đại"
+    },
+    {
+      "sourceId": "kanjium",
+      "locator": "data/source_files/kanjidict.txt#line=2561",
+      "subjectNodeId": "kanji-574A",
+      "subject": "坊",
+      "component": "方",
+      "kanjiumClass": "Phono-semantic compound",
+      "targetReadings": [
+        "ボウ",
+        "ボッ"
+      ],
+      "componentReadings": [
+        "ホウ"
+      ],
+      "literalOnOverlap": [],
+      "hasFullOccurrence": true,
+      "occurrenceId": "glyph-0574a:o2",
+      "sourceGroupIds": [
+        "kvg:0574a-g2"
+      ],
+      "eligibleForPhoneticRelationship": false,
+      "rejectionReasonVi": "Không trùng âm On KANJIDIC2 hiện đại"
+    },
+    {
+      "sourceId": "kanjium",
+      "locator": "data/source_files/kanjidict.txt#line=2607",
+      "subjectNodeId": "kanji-59B9",
+      "subject": "妹",
+      "component": "未",
+      "kanjiumClass": "Phono-semantic compound",
+      "targetReadings": [
+        "マイ"
+      ],
+      "componentReadings": [
+        "ミ",
+        "ビ"
+      ],
+      "literalOnOverlap": [],
+      "hasFullOccurrence": true,
+      "occurrenceId": "glyph-059b9:o2",
+      "sourceGroupIds": [
+        "kvg:059b9-g2"
+      ],
+      "eligibleForPhoneticRelationship": false,
+      "rejectionReasonVi": "Không trùng âm On KANJIDIC2 hiện đại"
+    },
+    {
+      "sourceId": "kanjium",
+      "locator": "data/source_files/kanjidict.txt#line=2769",
+      "subjectNodeId": "kanji-66DC",
+      "subject": "曜",
+      "component": "翟",
+      "kanjiumClass": "Phono-semantic compound",
+      "targetReadings": [
+        "ヨウ"
+      ],
+      "componentReadings": [],
+      "literalOnOverlap": [],
+      "hasFullOccurrence": true,
+      "occurrenceId": "glyph-066dc:o2",
+      "sourceGroupIds": [
+        "kvg:066dc-g2"
+      ],
+      "eligibleForPhoneticRelationship": false,
+      "rejectionReasonVi": "Không trùng âm On KANJIDIC2 hiện đại"
+    }
+  ]
+}

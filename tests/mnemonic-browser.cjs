@@ -58,16 +58,17 @@ const folder=path.resolve(process.env.KANJI_EVIDENCE||'.work/mnemonic-browser'),
   const after=await page.evaluate(()=>({envelope:JSON.parse(localStorage.getItem(STORE)),state:KanjiPracticeUI.store.state()}));assert.deepEqual(after.envelope.progress,exported.progress);assert.deepEqual(after.envelope.futureMetadata,seed.futureMetadata);assert.deepEqual(after.envelope.personalConfusions,seed.personalConfusions);assert.deepEqual(after.state,practiceBefore);
   const before=await page.evaluate(()=>localStorage.getItem(STORE));await page.locator('#importFile').setInputFiles({name:'invalid.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify({version:1,progress:{'休':{selectedMnemonicId:[]}}}))});await page.waitForFunction(()=>document.getElementById('toast').textContent.startsWith('Không nhập'));assert.equal(await page.evaluate(()=>localStorage.getItem(STORE)),before);
  });
- await check('Production HTML contains only the 85 owner-approved primaries (6 first-pack + 20 N5 Batch 1 + 59 Batches 2-4) and no unapproved candidates',async()=>{
+ await check('Production HTML contains only the 249 owner-approved primaries (83 N5 + 166 N4) and no unapproved candidates',async()=>{
   const projection=await page.evaluate(()=>JSON.parse(document.getElementById('mnemonicCatalogDataset').textContent));
   const firstSix=new Set(['休','聞','読','明','問','本']);
   const batchOne=new Set(['日','木','人','月','山','火','川','水','中','見','男','名','国','天','分','東','時','間','校','話']);
   const b24=require('../docs/evidence/phase10.5d1/n5-batches24-approved/approval-record.json').approved.map(r=>r.character);
-  const expected=new Set([...firstSix,...batchOne,...b24]);assert.equal(Object.keys(projection.items).length,85);
-  assert(!('kanji-7121' in projection.nodes));
+  const n4b15=require('../docs/evidence/phase10.5d2/n4-batches15-approved/approval-record.json').approved.map(r=>r.character);
+  const expected=new Set([...firstSix,...batchOne,...b24,...n4b15]);assert.equal(Object.keys(projection.items).length,249);
+  for(const nid of ['kanji-98F2','kanji-98EF','kanji-9CE5','kanji-7121'])assert(!(nid in projection.nodes));
   const seen=new Set();
   for(const item of Object.values(projection.items)){const ch=await page.evaluate(id=>KanjiLearning.graph.findNode(id).character,item.nodeId);assert(expected.has(ch));seen.add(ch);assert.equal(item.review.status,'approved');assert.equal(item.review.authority,'owner');assert.equal(item.shapeReview.status,'accepted')}
-  assert.equal(seen.size,85);
+  assert.equal(seen.size,249);
   assert.equal(await page.evaluate(()=>KanjiLearningUI.mnemonicCatalog.project('kanji-20B9F',record('𠮟')).current.id),null);
   assert((await page.evaluate(()=>KanjiLearningUI.mnemonicCatalog.project('kanji-20B9F',record('𠮟')).current.textVi)).includes('vẫn được giữ'));
  });

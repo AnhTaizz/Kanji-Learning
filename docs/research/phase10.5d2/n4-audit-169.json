@@ -1,0 +1,6778 @@
+{
+  "schemaVersion": 1,
+  "phase": "10.5D.2",
+  "scope": "169-n4-kanji",
+  "n4Total": 169,
+  "classificationCounts": {
+    "retain": 2,
+    "format": 0,
+    "licensed-reuse": 74,
+    "editorial-rework": 73,
+    "shape-image": 17,
+    "needs-evidence": 3
+  },
+  "dossiers": [
+    {
+      "dependencyRank": 1,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-53E3",
+      "character": "口",
+      "hanViet": "Khẩu",
+      "meaningVi": [
+        "Miệng"
+      ],
+      "onyomi": [
+        "コウ",
+        "ク"
+      ],
+      "kunyomi": [
+        "くち"
+      ],
+      "strokeCount": 3,
+      "directComponents": [],
+      "nestedComponents": [],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-53E3:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/50",
+      "classification": "shape-image",
+      "evidenceGapVi": "Liên tưởng hình dạng học tập (simple-glyph, 3 nét), không gán thành phần ngoài KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 2,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-76EE",
+      "character": "目",
+      "hanViet": "Mục",
+      "meaningVi": [
+        "Mắt",
+        "Nhìn",
+        "Phân loại, mục"
+      ],
+      "onyomi": [
+        "モク",
+        "ボク"
+      ],
+      "kunyomi": [
+        "め",
+        "-め",
+        "ま-"
+      ],
+      "strokeCount": 5,
+      "directComponents": [],
+      "nestedComponents": [],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-76EE:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/525",
+      "classification": "shape-image",
+      "evidenceGapVi": "Liên tưởng hình dạng học tập (simple-glyph, 5 nét), không gán thành phần ngoài KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 3,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-7530",
+      "character": "田",
+      "hanViet": "Điền",
+      "meaningVi": [
+        "Ruộng lúa"
+      ],
+      "onyomi": [
+        "デン"
+      ],
+      "kunyomi": [
+        "た"
+      ],
+      "strokeCount": 5,
+      "directComponents": [],
+      "nestedComponents": [],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-7530:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "shape-image",
+      "evidenceGapVi": "Liên tưởng hình dạng học tập (simple-glyph, 5 nét), không gán thành phần ngoài KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 4,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-5FC3",
+      "character": "心",
+      "hanViet": "Tâm",
+      "meaningVi": [
+        "Tim",
+        "Lòng",
+        "Tâm trí"
+      ],
+      "onyomi": [
+        "シン"
+      ],
+      "kunyomi": [
+        "こころ",
+        "-ごころ"
+      ],
+      "strokeCount": 4,
+      "directComponents": [],
+      "nestedComponents": [],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-5FC3:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/447",
+      "classification": "shape-image",
+      "evidenceGapVi": "Liên tưởng hình dạng học tập (simple-glyph, 4 nét), không gán thành phần ngoài KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 5,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-5915",
+      "character": "夕",
+      "hanViet": "Tịch",
+      "meaningVi": [
+        "Buổi chiều tối"
+      ],
+      "onyomi": [
+        "セキ"
+      ],
+      "kunyomi": [
+        "ゆう"
+      ],
+      "strokeCount": 3,
+      "directComponents": [],
+      "nestedComponents": [],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-5915:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "shape-image",
+      "evidenceGapVi": "Liên tưởng hình dạng học tập (simple-glyph, 3 nét), không gán thành phần ngoài KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 6,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-529B",
+      "character": "力",
+      "hanViet": "Lực",
+      "meaningVi": [
+        "Sức",
+        "Sức mạnh",
+        "Gắng sức"
+      ],
+      "onyomi": [
+        "リョク",
+        "リキ",
+        "リイ"
+      ],
+      "kunyomi": [
+        "ちから"
+      ],
+      "strokeCount": 2,
+      "directComponents": [],
+      "nestedComponents": [],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-529B:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/385",
+      "classification": "shape-image",
+      "evidenceGapVi": "Liên tưởng hình dạng học tập (simple-glyph, 2 nét), không gán thành phần ngoài KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 7,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-5DE5",
+      "character": "工",
+      "hanViet": "Công",
+      "meaningVi": [
+        "Chế tác",
+        "Xây dựng"
+      ],
+      "onyomi": [
+        "コウ",
+        "ク",
+        "グ"
+      ],
+      "kunyomi": [],
+      "strokeCount": 3,
+      "directComponents": [],
+      "nestedComponents": [],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-5DE5:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/92",
+      "classification": "shape-image",
+      "evidenceGapVi": "Liên tưởng hình dạng học tập (simple-glyph, 3 nét), không gán thành phần ngoài KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 8,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-725B",
+      "character": "牛",
+      "hanViet": "Ngưu",
+      "meaningVi": [
+        "Bò"
+      ],
+      "onyomi": [
+        "ギュウ"
+      ],
+      "kunyomi": [
+        "うし"
+      ],
+      "strokeCount": 4,
+      "directComponents": [],
+      "nestedComponents": [],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-725B:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/279",
+      "classification": "shape-image",
+      "evidenceGapVi": "Liên tưởng hình dạng học tập (simple-glyph, 4 nét), không gán thành phần ngoài KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 9,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-7528",
+      "character": "用",
+      "hanViet": "Dụng",
+      "meaningVi": [
+        "Dùng",
+        "Sử dụng",
+        "Công việc"
+      ],
+      "onyomi": [
+        "ヨウ"
+      ],
+      "kunyomi": [
+        "もち.いる"
+      ],
+      "strokeCount": 5,
+      "directComponents": [],
+      "nestedComponents": [],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-7528:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/517",
+      "classification": "shape-image",
+      "evidenceGapVi": "Liên tưởng hình dạng học tập (simple-glyph, 5 nét), không gán thành phần ngoài KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 10,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-624B",
+      "character": "手",
+      "hanViet": "Thủ",
+      "meaningVi": [
+        "Tay"
+      ],
+      "onyomi": [
+        "シュ",
+        "ズ"
+      ],
+      "kunyomi": [
+        "て",
+        "て-",
+        "-て",
+        "た-"
+      ],
+      "strokeCount": 4,
+      "directComponents": [],
+      "nestedComponents": [],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-624B:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/250",
+      "classification": "shape-image",
+      "evidenceGapVi": "Liên tưởng hình dạng học tập (simple-glyph, 4 nét), không gán thành phần ngoài KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 11,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-8089",
+      "character": "肉",
+      "hanViet": "Nhục",
+      "meaningVi": [
+        "Thịt"
+      ],
+      "onyomi": [
+        "ニク"
+      ],
+      "kunyomi": [
+        "しし"
+      ],
+      "strokeCount": 6,
+      "directComponents": [],
+      "nestedComponents": [],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-8089:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/310",
+      "classification": "shape-image",
+      "evidenceGapVi": "Liên tưởng hình dạng học tập (simple-glyph, 6 nét), không gán thành phần ngoài KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 12,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-4ED5",
+      "character": "仕",
+      "hanViet": "Sĩ",
+      "meaningVi": [
+        "Phục vụ",
+        "Làm việc"
+      ],
+      "onyomi": [
+        "シ",
+        "ジ"
+      ],
+      "kunyomi": [
+        "つか.える"
+      ],
+      "strokeCount": 5,
+      "directComponents": [
+        "亻 (glyph-04ed5:o1)",
+        "士 (glyph-04ed5:o2)"
+      ],
+      "nestedComponents": [],
+      "variantFlags": [
+        "亻 (glyph-04ed5:o1, variant)"
+      ],
+      "partialFlags": [],
+      "n5ApprovedLinks": [],
+      "n4Prereqs": [],
+      "phoneticClaims": [
+        "士 (シ)"
+      ],
+      "legacyPrimaryId": "kanji-4ED5:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Diễn giải cấu tạo & liên tưởng học tập từ legacy project, không phải từ nguyên lịch sử; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 13,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-7A76",
+      "character": "究",
+      "hanViet": "Cứu",
+      "meaningVi": [
+        "Nghiên cứu",
+        "Tìm hiểu"
+      ],
+      "onyomi": [
+        "キュウ",
+        "ク"
+      ],
+      "kunyomi": [
+        "きわ.める"
+      ],
+      "strokeCount": 7,
+      "directComponents": [
+        "九 (glyph-07a76:o5)",
+        "穴 (glyph-07a76:o1)"
+      ],
+      "nestedComponents": [
+        "乙 (glyph-07a76:o6)",
+        "八 (glyph-07a76:o4)",
+        "冖 (glyph-07a76:o3)",
+        "宀 (glyph-07a76:o2)"
+      ],
+      "variantFlags": [
+        "八 (glyph-07a76:o4, variant)",
+        "穴 (glyph-07a76:o1, variant)"
+      ],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "九",
+        "八"
+      ],
+      "n4Prereqs": [],
+      "phoneticClaims": [
+        "九 (キュウ/ク)"
+      ],
+      "legacyPrimaryId": "kanji-7A76:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Diễn giải cấu tạo & liên tưởng học tập từ legacy project, không phải từ nguyên lịch sử; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 14,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-82B1",
+      "character": "花",
+      "hanViet": "Hoa",
+      "meaningVi": [
+        "Hoa"
+      ],
+      "onyomi": [
+        "カ",
+        "ケ"
+      ],
+      "kunyomi": [
+        "はな"
+      ],
+      "strokeCount": 7,
+      "directComponents": [
+        "化 (glyph-082b1:o2)",
+        "艹 (glyph-082b1:o1)"
+      ],
+      "nestedComponents": [
+        "亻 (glyph-082b1:o3)",
+        "匕 (glyph-082b1:o4)"
+      ],
+      "variantFlags": [
+        "亻 (glyph-082b1:o3, variant)",
+        "艹 (glyph-082b1:o1, variant)"
+      ],
+      "partialFlags": [],
+      "n5ApprovedLinks": [],
+      "n4Prereqs": [],
+      "phoneticClaims": [
+        "化 (カ/ケ)"
+      ],
+      "legacyPrimaryId": "kanji-82B1:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/563",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 15,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-59C9",
+      "character": "姉",
+      "hanViet": "Tỉ",
+      "meaningVi": [
+        "Chị gái"
+      ],
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": [
+        "あね",
+        "はは"
+      ],
+      "strokeCount": 8,
+      "directComponents": [
+        "女 (glyph-059c9:o1)",
+        "市 (glyph-059c9:o2)"
+      ],
+      "nestedComponents": [
+        "亠 (glyph-059c9:o3)",
+        "巾 (glyph-059c9:o4)"
+      ],
+      "variantFlags": [
+        "女 (glyph-059c9:o1, variant)"
+      ],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "女"
+      ],
+      "n4Prereqs": [],
+      "phoneticClaims": [
+        "市 (シ)"
+      ],
+      "legacyPrimaryId": "kanji-59C9:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Diễn giải cấu tạo & liên tưởng học tập từ legacy project, không phải từ nguyên lịch sử; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 16,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-6301",
+      "character": "持",
+      "hanViet": "Trì",
+      "meaningVi": [
+        "Cầm",
+        "Giữ",
+        "Có"
+      ],
+      "onyomi": [
+        "ジ"
+      ],
+      "kunyomi": [
+        "も.つ",
+        "-も.ち",
+        "も.てる"
+      ],
+      "strokeCount": 9,
+      "directComponents": [
+        "寺 (glyph-06301:o2)",
+        "扌 (glyph-06301:o1)"
+      ],
+      "nestedComponents": [
+        "土 (glyph-06301:o3)",
+        "寸 (glyph-06301:o4)"
+      ],
+      "variantFlags": [
+        "扌 (glyph-06301:o1, variant)"
+      ],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "土"
+      ],
+      "n4Prereqs": [],
+      "phoneticClaims": [
+        "寺 (ジ)"
+      ],
+      "legacyPrimaryId": "kanji-6301:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/676",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 17,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-6D0B",
+      "character": "洋",
+      "hanViet": "Dương",
+      "meaningVi": [
+        "Đại dương",
+        "Phương Tây"
+      ],
+      "onyomi": [
+        "ヨウ"
+      ],
+      "kunyomi": [],
+      "strokeCount": 9,
+      "directComponents": [
+        "氵 (glyph-06d0b:o1)",
+        "羊 (glyph-06d0b:o2)"
+      ],
+      "nestedComponents": [
+        "䒑 (glyph-06d0b:o3)"
+      ],
+      "variantFlags": [
+        "氵 (glyph-06d0b:o1, variant)"
+      ],
+      "partialFlags": [],
+      "n5ApprovedLinks": [],
+      "n4Prereqs": [],
+      "phoneticClaims": [
+        "羊 (ヨウ)"
+      ],
+      "legacyPrimaryId": "kanji-6D0B:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Diễn giải cấu tạo & liên tưởng học tập từ legacy project, không phải từ nguyên lịch sử; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 18,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-75C5",
+      "character": "病",
+      "hanViet": "Bệnh",
+      "meaningVi": [
+        "Bệnh",
+        "Ốm"
+      ],
+      "onyomi": [
+        "ビョウ",
+        "ヘイ"
+      ],
+      "kunyomi": [
+        "や.む",
+        "-や.み",
+        "やまい"
+      ],
+      "strokeCount": 10,
+      "directComponents": [
+        "丙 (glyph-075c5:o2)",
+        "疒 (glyph-075c5:o1)"
+      ],
+      "nestedComponents": [
+        "一 (glyph-075c5:o3)",
+        "人 (glyph-075c5:o6)",
+        "冂 (glyph-075c5:o5)",
+        "内 (glyph-075c5:o4)"
+      ],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "一",
+        "人"
+      ],
+      "n4Prereqs": [],
+      "phoneticClaims": [
+        "丙 (ヘイ)"
+      ],
+      "legacyPrimaryId": "kanji-75C5:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/285",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 19,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-7D19",
+      "character": "紙",
+      "hanViet": "Chỉ",
+      "meaningVi": [
+        "Giấy"
+      ],
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": [
+        "かみ"
+      ],
+      "strokeCount": 10,
+      "directComponents": [
+        "氏 (glyph-07d19:o2)",
+        "糸 (glyph-07d19:o1)"
+      ],
+      "nestedComponents": [],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [],
+      "n4Prereqs": [],
+      "phoneticClaims": [
+        "氏 (シ)"
+      ],
+      "legacyPrimaryId": "kanji-7D19:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Diễn giải cấu tạo & liên tưởng học tập từ legacy project, không phải từ nguyên lịch sử; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 20,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-501F",
+      "character": "借",
+      "hanViet": "Tá",
+      "meaningVi": [
+        "Mượn",
+        "Thuê"
+      ],
+      "onyomi": [
+        "シャク"
+      ],
+      "kunyomi": [
+        "か.りる"
+      ],
+      "strokeCount": 10,
+      "directComponents": [
+        "亻 (glyph-0501f:o1)",
+        "昔 (glyph-0501f:o2)"
+      ],
+      "nestedComponents": [
+        "丿 (glyph-0501f:o6)",
+        "十 (glyph-0501f:o5)",
+        "廾 (glyph-0501f:o4)",
+        "日 (glyph-0501f:o8)"
+      ],
+      "variantFlags": [
+        "丿 (glyph-0501f:o6, variant)",
+        "亻 (glyph-0501f:o1, variant)",
+        "廾 (glyph-0501f:o4, variant)"
+      ],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "十",
+        "日"
+      ],
+      "n4Prereqs": [],
+      "phoneticClaims": [
+        "昔 (シャク)"
+      ],
+      "legacyPrimaryId": "kanji-501F:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/368",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 21,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-51C4",
+      "character": "凄",
+      "hanViet": "Thê",
+      "meaningVi": [
+        "Ghê gớm",
+        "Đáng sợ",
+        "Dữ dội"
+      ],
+      "onyomi": [
+        "セイ",
+        "サイ"
+      ],
+      "kunyomi": [
+        "さむ.い",
+        "すご.い",
+        "すさ.まじい"
+      ],
+      "strokeCount": 10,
+      "directComponents": [
+        "冫 (glyph-051c4:o1)",
+        "妻 (glyph-051c4:o4)"
+      ],
+      "nestedComponents": [
+        "⺕ (glyph-051c4:o6)",
+        "女 (glyph-051c4:o7)"
+      ],
+      "variantFlags": [
+        "⺕ (glyph-051c4:o6, variant)"
+      ],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "女"
+      ],
+      "n4Prereqs": [],
+      "phoneticClaims": [
+        "妻 (サイ)"
+      ],
+      "legacyPrimaryId": "kanji-51C4:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Diễn giải cấu tạo & liên tưởng học tập từ legacy project, không phải từ nguyên lịch sử; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 22,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-7406",
+      "character": "理",
+      "hanViet": "Lý",
+      "meaningVi": [
+        "Lý lẽ",
+        "Lẽ phải",
+        "Sắp xếp"
+      ],
+      "onyomi": [
+        "リ"
+      ],
+      "kunyomi": [
+        "ことわり"
+      ],
+      "strokeCount": 11,
+      "directComponents": [
+        "里 (glyph-07406:o2)"
+      ],
+      "nestedComponents": [
+        "日 (glyph-07406:o3)"
+      ],
+      "variantFlags": [
+        "王 (glyph-07406:o1, variant)"
+      ],
+      "partialFlags": [
+        "王 (glyph-07406:o1, partial)"
+      ],
+      "n5ApprovedLinks": [
+        "日"
+      ],
+      "n4Prereqs": [],
+      "phoneticClaims": [
+        "里 (リ)"
+      ],
+      "legacyPrimaryId": "kanji-7406:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/514",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 23,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-6559",
+      "character": "教",
+      "hanViet": "Giáo",
+      "meaningVi": [
+        "Dạy",
+        "Lời dạy",
+        "Giáo lý, đức tin"
+      ],
+      "onyomi": [
+        "キョウ"
+      ],
+      "kunyomi": [
+        "おし.える",
+        "おそ.わる"
+      ],
+      "strokeCount": 11,
+      "directComponents": [
+        "孝 (glyph-06559:o1)",
+        "攵 (glyph-06559:o5)"
+      ],
+      "nestedComponents": [
+        "丿 (glyph-06559:o8)",
+        "乂 (glyph-06559:o7)",
+        "土 (glyph-06559:o3)",
+        "子 (glyph-06559:o4)",
+        "𠂉 (glyph-06559:o6)"
+      ],
+      "variantFlags": [
+        "子 (glyph-06559:o4, variant)",
+        "孝 (glyph-06559:o1, variant)",
+        "攵 (glyph-06559:o5, variant)"
+      ],
+      "partialFlags": [
+        "耂 (glyph-06559:o2, partial)"
+      ],
+      "n5ApprovedLinks": [
+        "土",
+        "子"
+      ],
+      "n4Prereqs": [],
+      "phoneticClaims": [
+        "孝 (キョウ)"
+      ],
+      "legacyPrimaryId": "kanji-6559:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/255",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 24,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-98EF",
+      "character": "飯",
+      "hanViet": "Phạn",
+      "meaningVi": [
+        "Cơm",
+        "Bữa ăn"
+      ],
+      "onyomi": [
+        "ハン"
+      ],
+      "kunyomi": [
+        "めし"
+      ],
+      "strokeCount": 12,
+      "directComponents": [
+        "反 (glyph-098ef:o2)"
+      ],
+      "nestedComponents": [
+        "厂 (glyph-098ef:o3)",
+        "又 (glyph-098ef:o4)"
+      ],
+      "variantFlags": [],
+      "partialFlags": [
+        "飠 (glyph-098ef:o1, partial)"
+      ],
+      "n5ApprovedLinks": [],
+      "n4Prereqs": [],
+      "phoneticClaims": [
+        "反 (ハン)"
+      ],
+      "legacyPrimaryId": "kanji-98EF:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "needs-evidence",
+      "evidenceGapVi": "Tương tự 飲, bộ thực 飠 bên trái (kvg:098ef-g1, 8/12 nét = 67%) mang cờ kvg:partial=\"true\" (khác với 館 có kvg:09928-g1 không partial). Không giả lập full component; giữ needs-evidence dù 反 (o2) có nguồn biểu âm."
+    },
+    {
+      "dependencyRank": 25,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-7ACB",
+      "character": "立",
+      "hanViet": "Lập",
+      "meaningVi": [
+        "Đứng",
+        "Dựng lên",
+        "Thành lập"
+      ],
+      "onyomi": [
+        "リツ",
+        "リュウ",
+        "リットル"
+      ],
+      "kunyomi": [
+        "た.つ",
+        "-た.つ",
+        "た.ち-",
+        "た.てる",
+        "-た.てる",
+        "た.て-",
+        "たて-",
+        "-た.て",
+        "-だ.て",
+        "-だ.てる"
+      ],
+      "strokeCount": 5,
+      "directComponents": [
+        "亠 (glyph-07acb:o1)"
+      ],
+      "nestedComponents": [],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-7ACB:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/755",
+      "classification": "shape-image",
+      "evidenceGapVi": "Liên tưởng hình dạng học tập (simple-glyph, 5 nét), không gán thành phần ngoài KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 26,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-65B9",
+      "character": "方",
+      "hanViet": "Phương",
+      "meaningVi": [
+        "Phương hướng",
+        "Người",
+        "Cách, phương án"
+      ],
+      "onyomi": [
+        "ホウ"
+      ],
+      "kunyomi": [
+        "かた",
+        "-かた",
+        "-がた"
+      ],
+      "strokeCount": 4,
+      "directComponents": [
+        "亠 (glyph-065b9:o1)"
+      ],
+      "nestedComponents": [],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-65B9:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/475",
+      "classification": "shape-image",
+      "evidenceGapVi": "Liên tưởng hình dạng học tập (simple-glyph, 4 nét), không gán thành phần ngoài KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 27,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-6B62",
+      "character": "止",
+      "hanViet": "Chỉ",
+      "meaningVi": [
+        "Dừng",
+        "Ngừng"
+      ],
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": [
+        "と.まる",
+        "-ど.まり",
+        "と.める",
+        "-と.める",
+        "-ど.め",
+        "とど.める",
+        "とど.め",
+        "とど.まる",
+        "や.める",
+        "や.む",
+        "-や.む",
+        "よ.す",
+        "-さ.す",
+        "-さ.し"
+      ],
+      "strokeCount": 4,
+      "directComponents": [
+        "卜 (glyph-06b62:o1)"
+      ],
+      "nestedComponents": [],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-6B62:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/689",
+      "classification": "shape-image",
+      "evidenceGapVi": "Liên tưởng hình dạng học tập (simple-glyph, 4 nét), không gán thành phần ngoài KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 28,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-4E3B",
+      "character": "主",
+      "hanViet": "Chủ",
+      "meaningVi": [
+        "Chủ",
+        "Người đứng đầu",
+        "Chính"
+      ],
+      "onyomi": [
+        "シュ",
+        "ス",
+        "シュウ"
+      ],
+      "kunyomi": [
+        "ぬし",
+        "おも",
+        "あるじ"
+      ],
+      "strokeCount": 5,
+      "directComponents": [
+        "亠 (glyph-04e3b:o1)"
+      ],
+      "nestedComponents": [
+        "丶 (glyph-04e3b:o2)"
+      ],
+      "variantFlags": [
+        "亠 (glyph-04e3b:o1, variant)"
+      ],
+      "partialFlags": [
+        "王 (glyph-04e3b:o3, partial)"
+      ],
+      "n5ApprovedLinks": [],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-4E3B:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/360",
+      "classification": "shape-image",
+      "evidenceGapVi": "Liên tưởng hình dạng học tập (simple-glyph, 5 nét), không gán thành phần ngoài KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 29,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-5C11",
+      "character": "少",
+      "hanViet": "Thiểu",
+      "meaningVi": [
+        "Ít",
+        "Một ít"
+      ],
+      "onyomi": [
+        "ショウ"
+      ],
+      "kunyomi": [
+        "すく.ない",
+        "すこ.し"
+      ],
+      "strokeCount": 4,
+      "directComponents": [
+        "丿 (glyph-05c11:o2)",
+        "小 (glyph-05c11:o1)"
+      ],
+      "nestedComponents": [],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "小"
+      ],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-5C11:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/90",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 30,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-65E9",
+      "character": "早",
+      "hanViet": "Tảo",
+      "meaningVi": [
+        "Sớm",
+        "Nhanh"
+      ],
+      "onyomi": [
+        "ソウ",
+        "サッ"
+      ],
+      "kunyomi": [
+        "はや.い",
+        "はや",
+        "はや-",
+        "はや.まる",
+        "はや.める",
+        "さ-"
+      ],
+      "strokeCount": 6,
+      "directComponents": [
+        "十 (glyph-065e9:o2)",
+        "日 (glyph-065e9:o1)"
+      ],
+      "nestedComponents": [],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "十",
+        "日"
+      ],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-65E9:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/261",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 31,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-8D70",
+      "character": "走",
+      "hanViet": "Tẩu",
+      "meaningVi": [
+        "Chạy"
+      ],
+      "onyomi": [
+        "ソウ"
+      ],
+      "kunyomi": [
+        "はし.る"
+      ],
+      "strokeCount": 7,
+      "directComponents": [
+        "土 (glyph-08d70:o1)",
+        "龰 (glyph-08d70:o2)"
+      ],
+      "nestedComponents": [],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "土"
+      ],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-8D70:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/325",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 32,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-91CD",
+      "character": "重",
+      "hanViet": "Trọng",
+      "meaningVi": [
+        "Nặng",
+        "Quan trọng",
+        "Chồng lên",
+        "Kính trọng"
+      ],
+      "onyomi": [
+        "ジュウ",
+        "チョウ"
+      ],
+      "kunyomi": [
+        "え",
+        "おも.い",
+        "おも.り",
+        "おも.なう",
+        "かさ.ねる",
+        "かさ.なる",
+        "おも"
+      ],
+      "strokeCount": 9,
+      "directComponents": [
+        "十 (glyph-091cd:o3)",
+        "千 (glyph-091cd:o1)",
+        "里 (glyph-091cd:o4)"
+      ],
+      "nestedComponents": [
+        "丿 (glyph-091cd:o2)"
+      ],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "十",
+        "千"
+      ],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-91CD:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/594",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 33,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-5143",
+      "character": "元",
+      "hanViet": "Nguyên",
+      "meaningVi": [
+        "Gốc",
+        "Ban đầu",
+        "Trước đây"
+      ],
+      "onyomi": [
+        "ゲン",
+        "ガン"
+      ],
+      "kunyomi": [
+        "もと"
+      ],
+      "strokeCount": 4,
+      "directComponents": [
+        "二 (glyph-05143:o1)",
+        "儿 (glyph-05143:o2)"
+      ],
+      "nestedComponents": [
+        "丿 (glyph-05143:o3)"
+      ],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "二"
+      ],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-5143:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/372",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 34,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-4EE3",
+      "character": "代",
+      "hanViet": "Đại",
+      "meaningVi": [
+        "Thay thế",
+        "Thời đại",
+        "Thế hệ",
+        "Tiền, chi phí"
+      ],
+      "onyomi": [
+        "ダイ",
+        "タイ"
+      ],
+      "kunyomi": [
+        "か.わる",
+        "かわ.る",
+        "かわ.り",
+        "か.わり",
+        "-がわ.り",
+        "-が.わり",
+        "か.える",
+        "よ",
+        "しろ"
+      ],
+      "strokeCount": 5,
+      "directComponents": [
+        "亻 (glyph-04ee3:o1)",
+        "弋 (glyph-04ee3:o2)"
+      ],
+      "nestedComponents": [
+        "丶 (glyph-04ee3:o3)"
+      ],
+      "variantFlags": [
+        "亻 (glyph-04ee3:o1, variant)"
+      ],
+      "partialFlags": [],
+      "n5ApprovedLinks": [],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-4EE3:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Diễn giải cấu tạo & liên tưởng học tập từ legacy project, không phải từ nguyên lịch sử; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 35,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-51AC",
+      "character": "冬",
+      "hanViet": "Đông",
+      "meaningVi": [
+        "Mùa đông"
+      ],
+      "onyomi": [
+        "トウ"
+      ],
+      "kunyomi": [
+        "ふゆ"
+      ],
+      "strokeCount": 5,
+      "directComponents": [
+        "冫 (glyph-051ac:o2)",
+        "夂 (glyph-051ac:o1)"
+      ],
+      "nestedComponents": [],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-51AC:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/376",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 36,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-8005",
+      "character": "者",
+      "hanViet": "Giả",
+      "meaningVi": [
+        "Người",
+        "Người làm một việc"
+      ],
+      "onyomi": [
+        "シャ"
+      ],
+      "kunyomi": [
+        "もの"
+      ],
+      "strokeCount": 8,
+      "directComponents": [
+        "日 (glyph-08005:o3)"
+      ],
+      "nestedComponents": [
+        "土 (glyph-08005:o2)"
+      ],
+      "variantFlags": [],
+      "partialFlags": [
+        "耂 (glyph-08005:o1, partial)"
+      ],
+      "n5ApprovedLinks": [
+        "土",
+        "日"
+      ],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-8005:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/549",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 37,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-6587",
+      "character": "文",
+      "hanViet": "Văn",
+      "meaningVi": [
+        "Câu",
+        "Văn chương",
+        "Phong cách, trang trí"
+      ],
+      "onyomi": [
+        "ブン",
+        "モン"
+      ],
+      "kunyomi": [
+        "ふみ",
+        "あや"
+      ],
+      "strokeCount": 4,
+      "directComponents": [
+        "乂 (glyph-06587:o2)",
+        "亠 (glyph-06587:o1)"
+      ],
+      "nestedComponents": [],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-6587:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/473",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 38,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-72AC",
+      "character": "犬",
+      "hanViet": "Khuyển",
+      "meaningVi": [
+        "Chó"
+      ],
+      "onyomi": [
+        "ケン"
+      ],
+      "kunyomi": [
+        "いぬ",
+        "いぬ-"
+      ],
+      "strokeCount": 4,
+      "directComponents": [
+        "丶 (glyph-072ac:o2)",
+        "大 (glyph-072ac:o1)"
+      ],
+      "nestedComponents": [],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "大"
+      ],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-72AC:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Diễn giải cấu tạo & liên tưởng học tập từ legacy project, không phải từ nguyên lịch sử; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 39,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-9CE5",
+      "character": "鳥",
+      "hanViet": "Điểu",
+      "meaningVi": [
+        "Chim",
+        "Gà"
+      ],
+      "onyomi": [
+        "チョウ"
+      ],
+      "kunyomi": [
+        "とり"
+      ],
+      "strokeCount": 11,
+      "directComponents": [
+        "灬 (glyph-09ce5:o1)"
+      ],
+      "nestedComponents": [],
+      "variantFlags": [
+        "灬 (glyph-09ce5:o1, variant)"
+      ],
+      "partialFlags": [],
+      "n5ApprovedLinks": [],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-9CE5:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "needs-evidence",
+      "evidenceGapVi": "7 nét thân chim phía trên (s1..s7 trong kvg:09ce5) không có node thành phần KanjiVG; chỉ có 灬 (kvg:09ce5-g1, 4s, var=True, nghĩa \"Lửa, bộ lửa\") ở dưới. Tổng 11 nét (>6) không đạt simple-glyph lẫn no-useful-decomposition."
+    },
+    {
+      "dependencyRank": 40,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-6709",
+      "character": "有",
+      "hanViet": "Hữu",
+      "meaningVi": [
+        "Có",
+        "Tồn tại"
+      ],
+      "onyomi": [
+        "ユウ",
+        "ウ"
+      ],
+      "kunyomi": [
+        "あ.る"
+      ],
+      "strokeCount": 6,
+      "directComponents": [
+        "月 (glyph-06709:o1)"
+      ],
+      "nestedComponents": [],
+      "variantFlags": [
+        "月 (glyph-06709:o1, variant)"
+      ],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "月"
+      ],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-6709:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/110",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 41,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-9752",
+      "character": "青",
+      "hanViet": "Thanh",
+      "meaningVi": [
+        "Xanh lam",
+        "Xanh lục"
+      ],
+      "onyomi": [
+        "セイ",
+        "ショウ"
+      ],
+      "kunyomi": [
+        "あお",
+        "あお-",
+        "あお.い"
+      ],
+      "strokeCount": 8,
+      "directComponents": [
+        "月 (glyph-09752:o2)",
+        "龶 (glyph-09752:o1)"
+      ],
+      "nestedComponents": [],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "月"
+      ],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-9752:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Diễn giải cấu tạo & liên tưởng học tập từ legacy project, không phải từ nguyên lịch sử; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 42,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-516C",
+      "character": "公",
+      "hanViet": "Công",
+      "meaningVi": [
+        "Công cộng",
+        "Chính thức",
+        "Tước công, công tước"
+      ],
+      "onyomi": [
+        "コウ",
+        "ク"
+      ],
+      "kunyomi": [
+        "おおやけ"
+      ],
+      "strokeCount": 4,
+      "directComponents": [
+        "八 (glyph-0516c:o1)",
+        "厶 (glyph-0516c:o2)"
+      ],
+      "nestedComponents": [],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "八"
+      ],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-516C:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/194",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 43,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-53BB",
+      "character": "去",
+      "hanViet": "Khứ",
+      "meaningVi": [
+        "Rời đi",
+        "Đã qua",
+        "Loại bỏ"
+      ],
+      "onyomi": [
+        "キョ",
+        "コ"
+      ],
+      "kunyomi": [
+        "さ.る",
+        "-さ.る"
+      ],
+      "strokeCount": 5,
+      "directComponents": [
+        "厶 (glyph-053bb:o2)",
+        "土 (glyph-053bb:o1)"
+      ],
+      "nestedComponents": [],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "土"
+      ],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-53BB:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/48",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 44,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-4E16",
+      "character": "世",
+      "hanViet": "Thế",
+      "meaningVi": [
+        "Thế giới",
+        "Xã hội",
+        "Thế hệ"
+      ],
+      "onyomi": [
+        "セイ",
+        "セ",
+        "ソウ"
+      ],
+      "kunyomi": [
+        "よ"
+      ],
+      "strokeCount": 5,
+      "directComponents": [
+        "廿 (glyph-04e16:o1)"
+      ],
+      "nestedComponents": [
+        "一 (glyph-04e16:o3)",
+        "丨 (glyph-04e16:o4)",
+        "十 (glyph-04e16:o2)"
+      ],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "一",
+        "十"
+      ],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-4E16:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/358",
+      "classification": "shape-image",
+      "evidenceGapVi": "Liên tưởng hình dạng học tập (simple-glyph, 5 nét), không gán thành phần ngoài KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 45,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-9ED2",
+      "character": "黒",
+      "hanViet": "Hắc",
+      "meaningVi": [
+        "Đen"
+      ],
+      "onyomi": [
+        "コク"
+      ],
+      "kunyomi": [
+        "くろ",
+        "くろ.ずむ",
+        "くろ.い"
+      ],
+      "strokeCount": 11,
+      "directComponents": [
+        "灬 (glyph-09ed2:o3)",
+        "里 (glyph-09ed2:o1)"
+      ],
+      "nestedComponents": [
+        "日 (glyph-09ed2:o2)"
+      ],
+      "variantFlags": [
+        "灬 (glyph-09ed2:o3, variant)"
+      ],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "日"
+      ],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-9ED2:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Diễn giải cấu tạo & liên tưởng học tập từ legacy project, không phải từ nguyên lịch sử; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 46,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-4E0D",
+      "character": "不",
+      "hanViet": "Bất",
+      "meaningVi": [
+        "Không",
+        "Phủ định",
+        "Không tốt"
+      ],
+      "onyomi": [
+        "フ",
+        "ブ"
+      ],
+      "kunyomi": [],
+      "strokeCount": 4,
+      "directComponents": [
+        "一 (glyph-04e0d:o1)",
+        "丨 (glyph-04e0d:o3)",
+        "丿 (glyph-04e0d:o2)"
+      ],
+      "nestedComponents": [],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "一"
+      ],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-4E0D:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/5",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 47,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-5E83",
+      "character": "広",
+      "hanViet": "Quảng",
+      "meaningVi": [
+        "Rộng",
+        "Rộng rãi"
+      ],
+      "onyomi": [
+        "コウ"
+      ],
+      "kunyomi": [
+        "ひろ.い",
+        "ひろ.まる",
+        "ひろ.める",
+        "ひろ.がる",
+        "ひろ.げる"
+      ],
+      "strokeCount": 5,
+      "directComponents": [
+        "厶 (glyph-05e83:o3)",
+        "广 (glyph-05e83:o1)"
+      ],
+      "nestedComponents": [
+        "厂 (glyph-05e83:o2)"
+      ],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-5E83:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Diễn giải cấu tạo & liên tưởng học tập từ legacy project, không phải từ nguyên lịch sử; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 48,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-5B89",
+      "character": "安",
+      "hanViet": "An",
+      "meaningVi": [
+        "Yên ổn",
+        "Thư thái",
+        "Rẻ"
+      ],
+      "onyomi": [
+        "アン"
+      ],
+      "kunyomi": [
+        "やす.い",
+        "やす.まる",
+        "やす",
+        "やす.らか"
+      ],
+      "strokeCount": 6,
+      "directComponents": [
+        "女 (glyph-05b89:o3)",
+        "宀 (glyph-05b89:o1)"
+      ],
+      "nestedComponents": [
+        "冖 (glyph-05b89:o2)"
+      ],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "女"
+      ],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-5B89:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/428",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 49,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-8272",
+      "character": "色",
+      "hanViet": "Sắc",
+      "meaningVi": [
+        "Màu sắc"
+      ],
+      "onyomi": [
+        "ショク",
+        "シキ"
+      ],
+      "kunyomi": [
+        "いろ"
+      ],
+      "strokeCount": 6,
+      "directComponents": [
+        "巴 (glyph-08272:o2)",
+        "𠂊 (glyph-08272:o1)"
+      ],
+      "nestedComponents": [
+        "己 (glyph-08272:o3)"
+      ],
+      "variantFlags": [
+        "𠂊 (glyph-08272:o1, variant)"
+      ],
+      "partialFlags": [],
+      "n5ApprovedLinks": [],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-8272:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/313",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 50,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-58F2",
+      "character": "売",
+      "hanViet": "Mại",
+      "meaningVi": [
+        "Bán"
+      ],
+      "onyomi": [
+        "バイ"
+      ],
+      "kunyomi": [
+        "う.る",
+        "う.れる"
+      ],
+      "strokeCount": 7,
+      "directComponents": [
+        "士 (glyph-058f2:o1)"
+      ],
+      "nestedComponents": [
+        "丿 (glyph-058f2:o5)",
+        "儿 (glyph-058f2:o4)",
+        "冖 (glyph-058f2:o3)"
+      ],
+      "variantFlags": [
+        "士 (glyph-058f2:o1, variant)"
+      ],
+      "partialFlags": [],
+      "n5ApprovedLinks": [],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-58F2:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Diễn giải cấu tạo & liên tưởng học tập từ legacy project, không phải từ nguyên lịch sử; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 51,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-8D64",
+      "character": "赤",
+      "hanViet": "Xích",
+      "meaningVi": [
+        "Đỏ"
+      ],
+      "onyomi": [
+        "セキ",
+        "シャク"
+      ],
+      "kunyomi": [
+        "あか",
+        "あか-",
+        "あか.い",
+        "あか.らむ",
+        "あか.らめる"
+      ],
+      "strokeCount": 7,
+      "directComponents": [
+        "土 (glyph-08d64:o1)"
+      ],
+      "nestedComponents": [],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "土"
+      ],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-8D64:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Diễn giải cấu tạo & liên tưởng học tập từ legacy project, không phải từ nguyên lịch sử; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 52,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-660E",
+      "character": "明",
+      "hanViet": "Minh",
+      "meaningVi": [
+        "Sáng",
+        "Sáng sủa"
+      ],
+      "onyomi": [
+        "メイ",
+        "ミョウ",
+        "ミン"
+      ],
+      "kunyomi": [
+        "あ.かり",
+        "あか.るい",
+        "あか.るむ",
+        "あか.らむ",
+        "あき.らか",
+        "あ.ける",
+        "-あ.け",
+        "あ.く",
+        "あ.くる",
+        "あ.かす"
+      ],
+      "strokeCount": 8,
+      "directComponents": [
+        "日 (glyph-0660e:o1)",
+        "月 (glyph-0660e:o2)"
+      ],
+      "nestedComponents": [],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "日",
+        "月"
+      ],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-660E:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/105",
+      "classification": "retain",
+      "evidenceGapVi": "Đã được owner phê duyệt và xuất bản ở 10.5b-approved-1 (kanji-660E:mnemonic:10.5b:9fd51ca3ed956d60)."
+    },
+    {
+      "dependencyRank": 53,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-5EFA",
+      "character": "建",
+      "hanViet": "Kiến",
+      "meaningVi": [
+        "Xây dựng"
+      ],
+      "onyomi": [
+        "ケン",
+        "コン"
+      ],
+      "kunyomi": [
+        "た.てる",
+        "た.て",
+        "-だ.て",
+        "た.つ"
+      ],
+      "strokeCount": 9,
+      "directComponents": [
+        "廴 (glyph-05efa:o4)",
+        "聿 (glyph-05efa:o1)"
+      ],
+      "nestedComponents": [
+        "⺕ (glyph-05efa:o2)",
+        "丨 (glyph-05efa:o3)"
+      ],
+      "variantFlags": [
+        "⺕ (glyph-05efa:o2, variant)"
+      ],
+      "partialFlags": [],
+      "n5ApprovedLinks": [],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-5EFA:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/666",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 54,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-5C4B",
+      "character": "屋",
+      "hanViet": "Ốc",
+      "meaningVi": [
+        "Nhà",
+        "Cửa hàng",
+        "Người bán"
+      ],
+      "onyomi": [
+        "オク"
+      ],
+      "kunyomi": [
+        "や"
+      ],
+      "strokeCount": 9,
+      "directComponents": [
+        "尸 (glyph-05c4b:o1)",
+        "至 (glyph-05c4b:o2)"
+      ],
+      "nestedComponents": [
+        "厶 (glyph-05c4b:o3)",
+        "土 (glyph-05c4b:o4)"
+      ],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "土"
+      ],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-5C4B:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/744",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 55,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-79CB",
+      "character": "秋",
+      "hanViet": "Thu",
+      "meaningVi": [
+        "Mùa thu"
+      ],
+      "onyomi": [
+        "シュウ"
+      ],
+      "kunyomi": [
+        "あき",
+        "とき"
+      ],
+      "strokeCount": 9,
+      "directComponents": [
+        "火 (glyph-079cb:o4)",
+        "禾 (glyph-079cb:o1)"
+      ],
+      "nestedComponents": [
+        "丿 (glyph-079cb:o2)",
+        "木 (glyph-079cb:o3)"
+      ],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "木",
+        "火"
+      ],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-79CB:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/531",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 56,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-5BB6",
+      "character": "家",
+      "hanViet": "Gia",
+      "meaningVi": [
+        "Nhà",
+        "Gia đình",
+        "Người chuyên một nghề"
+      ],
+      "onyomi": [
+        "カ",
+        "ケ"
+      ],
+      "kunyomi": [
+        "いえ",
+        "や",
+        "うち"
+      ],
+      "strokeCount": 10,
+      "directComponents": [
+        "宀 (glyph-05bb6:o1)",
+        "豕 (glyph-05bb6:o3)"
+      ],
+      "nestedComponents": [
+        "冖 (glyph-05bb6:o2)"
+      ],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-5BB6:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/87",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 57,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-5207",
+      "character": "切",
+      "hanViet": "Thiết",
+      "meaningVi": [
+        "Cắt",
+        "Cắt đứt",
+        "Sắc"
+      ],
+      "onyomi": [
+        "セツ",
+        "サイ"
+      ],
+      "kunyomi": [
+        "き.る",
+        "-き.る",
+        "き.り",
+        "-き.り",
+        "-ぎ.り",
+        "き.れる",
+        "-き.れる",
+        "き.れ",
+        "-き.れ",
+        "-ぎ.れ"
+      ],
+      "strokeCount": 4,
+      "directComponents": [
+        "七 (glyph-05207:o1)",
+        "刀 (glyph-05207:o3)"
+      ],
+      "nestedComponents": [
+        "一 (glyph-05207:o2)"
+      ],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "一",
+        "七"
+      ],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-5207:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/636",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 58,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-4EE5",
+      "character": "以",
+      "hanViet": "Dĩ",
+      "meaningVi": [
+        "Bằng, dùng làm",
+        "Do, bởi vì",
+        "So với"
+      ],
+      "onyomi": [
+        "イ"
+      ],
+      "kunyomi": [
+        "もっ.て"
+      ],
+      "strokeCount": 5,
+      "directComponents": [
+        "人 (glyph-04ee5:o3)"
+      ],
+      "nestedComponents": [
+        "丶 (glyph-04ee5:o2)"
+      ],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "人"
+      ],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-4EE5:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/189",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 59,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-4F1A",
+      "character": "会",
+      "hanViet": "Hội",
+      "meaningVi": [
+        "Gặp",
+        "Họp",
+        "Hội, tổ chức"
+      ],
+      "onyomi": [
+        "カイ",
+        "エ"
+      ],
+      "kunyomi": [
+        "あ.う",
+        "あ.わせる",
+        "あつ.まる"
+      ],
+      "strokeCount": 6,
+      "directComponents": [
+        "云 (glyph-04f1a:o2)",
+        "人 (glyph-04f1a:o1)"
+      ],
+      "nestedComponents": [
+        "二 (glyph-04f1a:o3)",
+        "厶 (glyph-04f1a:o4)"
+      ],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "二",
+        "人"
+      ],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-4F1A:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/25",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 60,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-8003",
+      "character": "考",
+      "hanViet": "Khảo",
+      "meaningVi": [
+        "Suy nghĩ",
+        "Xem xét"
+      ],
+      "onyomi": [
+        "コウ"
+      ],
+      "kunyomi": [
+        "かんが.える",
+        "かんが.え"
+      ],
+      "strokeCount": 6,
+      "directComponents": [
+        "丂 (glyph-08003:o3)"
+      ],
+      "nestedComponents": [
+        "丿 (glyph-08003:o4)",
+        "土 (glyph-08003:o2)"
+      ],
+      "variantFlags": [],
+      "partialFlags": [
+        "耂 (glyph-08003:o1, partial)"
+      ],
+      "n5ApprovedLinks": [
+        "土"
+      ],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-8003:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/309",
+      "classification": "shape-image",
+      "evidenceGapVi": "Liên tưởng hình dạng học tập (simple-glyph, 6 nét), không gán thành phần ngoài KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 61,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-5F1F",
+      "character": "弟",
+      "hanViet": "Đệ",
+      "meaningVi": [
+        "Em trai"
+      ],
+      "onyomi": [
+        "テイ",
+        "ダイ",
+        "デ"
+      ],
+      "kunyomi": [
+        "おとうと"
+      ],
+      "strokeCount": 7,
+      "directComponents": [
+        "八 (glyph-05f1f:o1)"
+      ],
+      "nestedComponents": [
+        "丨 (glyph-05f1f:o5)",
+        "丿 (glyph-05f1f:o6)",
+        "弓 (glyph-05f1f:o4)",
+        "弔 (glyph-05f1f:o3)"
+      ],
+      "variantFlags": [
+        "八 (glyph-05f1f:o1, variant)"
+      ],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "八"
+      ],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-5F1F:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/237",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 62,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-82F1",
+      "character": "英",
+      "hanViet": "Anh",
+      "meaningVi": [
+        "Nước Anh",
+        "Tiếng Anh",
+        "Xuất sắc",
+        "Anh hùng",
+        "Đài hoa"
+      ],
+      "onyomi": [
+        "エイ"
+      ],
+      "kunyomi": [
+        "はなぶさ"
+      ],
+      "strokeCount": 8,
+      "directComponents": [
+        "央 (glyph-082f1:o2)",
+        "艹 (glyph-082f1:o1)"
+      ],
+      "nestedComponents": [
+        "大 (glyph-082f1:o3)"
+      ],
+      "variantFlags": [
+        "艹 (glyph-082f1:o1, variant)"
+      ],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "大"
+      ],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-82F1:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Diễn giải cấu tạo & liên tưởng học tập từ legacy project, không phải từ nguyên lịch sử; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 63,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-767A",
+      "character": "発",
+      "hanViet": "Phát",
+      "meaningVi": [
+        "Khởi hành",
+        "Phát ra",
+        "Công bố"
+      ],
+      "onyomi": [
+        "ハツ",
+        "ホツ"
+      ],
+      "kunyomi": [
+        "た.つ",
+        "あば.く",
+        "おこ.る",
+        "つか.わす",
+        "はな.つ"
+      ],
+      "strokeCount": 9,
+      "directComponents": [
+        "癶 (glyph-0767a:o1)"
+      ],
+      "nestedComponents": [
+        "丿 (glyph-0767a:o9)",
+        "二 (glyph-0767a:o5)",
+        "儿 (glyph-0767a:o8)"
+      ],
+      "variantFlags": [
+        "儿 (glyph-0767a:o8, variant)"
+      ],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "二"
+      ],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-767A:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Diễn giải cấu tạo & liên tưởng học tập từ legacy project, không phải từ nguyên lịch sử; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 64,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-5EA6",
+      "character": "度",
+      "hanViet": "Độ",
+      "meaningVi": [
+        "Mức độ",
+        "Lần",
+        "Thái độ"
+      ],
+      "onyomi": [
+        "ド",
+        "ト",
+        "タク"
+      ],
+      "kunyomi": [
+        "たび",
+        "-た.い"
+      ],
+      "strokeCount": 9,
+      "directComponents": [
+        "广 (glyph-05ea6:o1)"
+      ],
+      "nestedComponents": [
+        "十 (glyph-05ea6:o5)",
+        "厂 (glyph-05ea6:o2)",
+        "又 (glyph-05ea6:o6)",
+        "廿 (glyph-05ea6:o4)"
+      ],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "十"
+      ],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-5EA6:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/236",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 65,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-6625",
+      "character": "春",
+      "hanViet": "Xuân",
+      "meaningVi": [
+        "Mùa xuân"
+      ],
+      "onyomi": [
+        "シュン"
+      ],
+      "kunyomi": [
+        "はる"
+      ],
+      "strokeCount": 9,
+      "directComponents": [
+        "日 (glyph-06625:o10)",
+        "𡗗 (glyph-06625:o1)"
+      ],
+      "nestedComponents": [
+        "一 (glyph-06625:o3)",
+        "一 (glyph-06625:o5)",
+        "一 (glyph-06625:o7)",
+        "三 (glyph-06625:o2)",
+        "人 (glyph-06625:o9)",
+        "大 (glyph-06625:o6)"
+      ],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "一",
+        "三",
+        "人",
+        "大",
+        "日"
+      ],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-6625:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/478",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 66,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-697D",
+      "character": "楽",
+      "hanViet": "Lạc",
+      "meaningVi": [
+        "Vui",
+        "Thoải mái",
+        "Âm nhạc"
+      ],
+      "onyomi": [
+        "ガク",
+        "ラク",
+        "ゴウ"
+      ],
+      "kunyomi": [
+        "たの.しい",
+        "たの.しむ",
+        "この.む"
+      ],
+      "strokeCount": 13,
+      "directComponents": [
+        "木 (glyph-0697d:o6)"
+      ],
+      "nestedComponents": [
+        "冫 (glyph-0697d:o5)",
+        "日 (glyph-0697d:o4)",
+        "白 (glyph-0697d:o2)"
+      ],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "日",
+        "木",
+        "白"
+      ],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-697D:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Diễn giải cấu tạo & liên tưởng học tập từ legacy project, không phải từ nguyên lịch sử; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 67,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-5199",
+      "character": "写",
+      "hanViet": "Tả",
+      "meaningVi": [
+        "Chép",
+        "Chụp ảnh",
+        "Miêu tả"
+      ],
+      "onyomi": [
+        "シャ",
+        "ジャ"
+      ],
+      "kunyomi": [
+        "うつ.す",
+        "うつ.る",
+        "うつ-",
+        "うつ.し"
+      ],
+      "strokeCount": 5,
+      "directComponents": [
+        "与 (glyph-05199:o2)",
+        "冖 (glyph-05199:o1)"
+      ],
+      "nestedComponents": [
+        "一 (glyph-05199:o3)"
+      ],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "一"
+      ],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-5199:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/39",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 68,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-5730",
+      "character": "地",
+      "hanViet": "Địa",
+      "meaningVi": [
+        "Đất",
+        "Mặt đất"
+      ],
+      "onyomi": [
+        "チ",
+        "ジ"
+      ],
+      "kunyomi": [],
+      "strokeCount": 6,
+      "directComponents": [
+        "也 (glyph-05730:o2)",
+        "土 (glyph-05730:o1)"
+      ],
+      "nestedComponents": [
+        "乙 (glyph-05730:o3)"
+      ],
+      "variantFlags": [
+        "土 (glyph-05730:o1, variant)"
+      ],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "土"
+      ],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-5730:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/415",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 69,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-5B57",
+      "character": "字",
+      "hanViet": "Tự",
+      "meaningVi": [
+        "Chữ",
+        "Ký tự"
+      ],
+      "onyomi": [
+        "ジ"
+      ],
+      "kunyomi": [
+        "あざ",
+        "あざな",
+        "-な"
+      ],
+      "strokeCount": 6,
+      "directComponents": [
+        "子 (glyph-05b57:o3)",
+        "宀 (glyph-05b57:o1)"
+      ],
+      "nestedComponents": [
+        "冖 (glyph-05b57:o2)"
+      ],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "子"
+      ],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-5B57:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/84",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 70,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-793E",
+      "character": "社",
+      "hanViet": "Xã",
+      "meaningVi": [
+        "Công ty",
+        "Tổ chức",
+        "Đền Thần đạo"
+      ],
+      "onyomi": [
+        "シャ"
+      ],
+      "kunyomi": [
+        "やしろ"
+      ],
+      "strokeCount": 7,
+      "directComponents": [
+        "土 (glyph-0793e:o2)",
+        "礻 (glyph-0793e:o1)"
+      ],
+      "nestedComponents": [],
+      "variantFlags": [
+        "礻 (glyph-0793e:o1, variant)"
+      ],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "土"
+      ],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-793E:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Diễn giải cấu tạo & liên tưởng học tập từ legacy project, không phải từ nguyên lịch sử; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 71,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-4F53",
+      "character": "体",
+      "hanViet": "Thể",
+      "meaningVi": [
+        "Cơ thể",
+        "Vật thể",
+        "Bản chất"
+      ],
+      "onyomi": [
+        "タイ",
+        "テイ"
+      ],
+      "kunyomi": [
+        "からだ",
+        "かたち"
+      ],
+      "strokeCount": 7,
+      "directComponents": [
+        "亻 (glyph-04f53:o1)",
+        "本 (glyph-04f53:o2)"
+      ],
+      "nestedComponents": [
+        "木 (glyph-04f53:o3)"
+      ],
+      "variantFlags": [
+        "亻 (glyph-04f53:o1, variant)"
+      ],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "木",
+        "本"
+      ],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-4F53:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/27",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 72,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-4F5C",
+      "character": "作",
+      "hanViet": "Tác",
+      "meaningVi": [
+        "Làm",
+        "Tạo ra",
+        "Sản xuất"
+      ],
+      "onyomi": [
+        "サク",
+        "サ"
+      ],
+      "kunyomi": [
+        "つく.る",
+        "つく.り",
+        "-づく.り"
+      ],
+      "strokeCount": 7,
+      "directComponents": [
+        "乍 (glyph-04f5c:o2)",
+        "亻 (glyph-04f5c:o1)"
+      ],
+      "nestedComponents": [
+        "丿 (glyph-04f5c:o3)"
+      ],
+      "variantFlags": [
+        "亻 (glyph-04f5c:o1, variant)"
+      ],
+      "partialFlags": [],
+      "n5ApprovedLinks": [],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-4F5C:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/28",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 73,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-8FD1",
+      "character": "近",
+      "hanViet": "Cận",
+      "meaningVi": [
+        "Gần",
+        "Tương tự"
+      ],
+      "onyomi": [
+        "キン",
+        "コン"
+      ],
+      "kunyomi": [
+        "ちか.い"
+      ],
+      "strokeCount": 7,
+      "directComponents": [
+        "⻌ (glyph-08fd1:o2)",
+        "斤 (glyph-08fd1:o1)"
+      ],
+      "nestedComponents": [],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-8FD1:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/335",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 74,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-79C1",
+      "character": "私",
+      "hanViet": "Tư",
+      "meaningVi": [
+        "Tôi",
+        "Riêng tư"
+      ],
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": [
+        "わたくし",
+        "わたし"
+      ],
+      "strokeCount": 7,
+      "directComponents": [
+        "厶 (glyph-079c1:o4)",
+        "禾 (glyph-079c1:o1)"
+      ],
+      "nestedComponents": [
+        "丿 (glyph-079c1:o2)",
+        "木 (glyph-079c1:o3)"
+      ],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "木"
+      ],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-79C1:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Diễn giải cấu tạo & liên tưởng học tập từ legacy project, không phải từ nguyên lịch sử; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 75,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-533B",
+      "character": "医",
+      "hanViet": "Y",
+      "meaningVi": [
+        "Y học",
+        "Thầy thuốc"
+      ],
+      "onyomi": [
+        "イ"
+      ],
+      "kunyomi": [
+        "い.やす",
+        "い.する",
+        "くすし"
+      ],
+      "strokeCount": 7,
+      "directComponents": [
+        "匸 (glyph-0533b:o1)",
+        "矢 (glyph-0533b:o2)"
+      ],
+      "nestedComponents": [
+        "大 (glyph-0533b:o4)",
+        "天 (glyph-0533b:o3)"
+      ],
+      "variantFlags": [
+        "大 (glyph-0533b:o4, variant)",
+        "天 (glyph-0533b:o3, variant)",
+        "矢 (glyph-0533b:o2, variant)"
+      ],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "大",
+        "天"
+      ],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-533B:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/45",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 76,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-56F3",
+      "character": "図",
+      "hanViet": "Đồ",
+      "meaningVi": [
+        "Bản đồ",
+        "Hình vẽ",
+        "Kế hoạch"
+      ],
+      "onyomi": [
+        "ズ",
+        "ト"
+      ],
+      "kunyomi": [
+        "え",
+        "はか.る"
+      ],
+      "strokeCount": 7,
+      "directComponents": [
+        "⺍ (glyph-056f3:o2)",
+        "乂 (glyph-056f3:o3)",
+        "囗 (glyph-056f3:o1)"
+      ],
+      "nestedComponents": [
+        "丿 (glyph-056f3:o5)"
+      ],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-56F3:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Diễn giải cấu tạo & liên tưởng học tập từ legacy project, không phải từ nguyên lịch sử; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 77,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-670D",
+      "character": "服",
+      "hanViet": "Phục",
+      "meaningVi": [
+        "Quần áo",
+        "Vâng theo",
+        "Chấp nhận"
+      ],
+      "onyomi": [
+        "フク"
+      ],
+      "kunyomi": [],
+      "strokeCount": 8,
+      "directComponents": [
+        "月 (glyph-0670d:o1)"
+      ],
+      "nestedComponents": [
+        "卩 (glyph-0670d:o3)",
+        "又 (glyph-0670d:o4)"
+      ],
+      "variantFlags": [
+        "月 (glyph-0670d:o1, variant)"
+      ],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "月"
+      ],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-670D:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/112",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 78,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-59B9",
+      "character": "妹",
+      "hanViet": "Muội",
+      "meaningVi": [
+        "Em gái"
+      ],
+      "onyomi": [
+        "マイ"
+      ],
+      "kunyomi": [
+        "いもうと"
+      ],
+      "strokeCount": 8,
+      "directComponents": [
+        "女 (glyph-059b9:o1)",
+        "未 (glyph-059b9:o2)"
+      ],
+      "nestedComponents": [
+        "木 (glyph-059b9:o3)"
+      ],
+      "variantFlags": [
+        "女 (glyph-059b9:o1, variant)"
+      ],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "女",
+        "木"
+      ],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-59B9:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/219",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 79,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-6D77",
+      "character": "海",
+      "hanViet": "Hải",
+      "meaningVi": [
+        "Biển",
+        "Đại dương"
+      ],
+      "onyomi": [
+        "カイ"
+      ],
+      "kunyomi": [
+        "うみ"
+      ],
+      "strokeCount": 9,
+      "directComponents": [
+        "毎 (glyph-06d77:o2)",
+        "氵 (glyph-06d77:o1)"
+      ],
+      "nestedComponents": [
+        "丿 (glyph-06d77:o4)"
+      ],
+      "variantFlags": [
+        "氵 (glyph-06d77:o1, variant)"
+      ],
+      "partialFlags": [
+        "毋 (glyph-06d77:o5, partial)"
+      ],
+      "n5ApprovedLinks": [
+        "毎"
+      ],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-6D77:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Diễn giải cấu tạo & liên tưởng học tập từ legacy project, không phải từ nguyên lịch sử; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 80,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-9001",
+      "character": "送",
+      "hanViet": "Tống",
+      "meaningVi": [
+        "Gửi",
+        "Đưa đi",
+        "Tiễn"
+      ],
+      "onyomi": [
+        "ソウ"
+      ],
+      "kunyomi": [
+        "おく.る"
+      ],
+      "strokeCount": 9,
+      "directComponents": [
+        "⻌ (glyph-09001:o4)",
+        "关 (glyph-09001:o1)"
+      ],
+      "nestedComponents": [
+        "大 (glyph-09001:o3)",
+        "天 (glyph-09001:o2)"
+      ],
+      "variantFlags": [
+        "大 (glyph-09001:o3, variant)",
+        "天 (glyph-09001:o2, variant)"
+      ],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "大",
+        "天"
+      ],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-9001:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/339",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 81,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-5F85",
+      "character": "待",
+      "hanViet": "Đãi",
+      "meaningVi": [
+        "Chờ",
+        "Trông cậy"
+      ],
+      "onyomi": [
+        "タイ"
+      ],
+      "kunyomi": [
+        "ま.つ",
+        "-ま.ち"
+      ],
+      "strokeCount": 9,
+      "directComponents": [
+        "寺 (glyph-05f85:o3)",
+        "彳 (glyph-05f85:o1)"
+      ],
+      "nestedComponents": [
+        "亻 (glyph-05f85:o2)",
+        "土 (glyph-05f85:o4)",
+        "寸 (glyph-05f85:o5)"
+      ],
+      "variantFlags": [
+        "亻 (glyph-05f85:o2, variant)"
+      ],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "土"
+      ],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-5F85:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Diễn giải cấu tạo & liên tưởng học tập từ legacy project, không phải từ nguyên lịch sử; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 82,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-6620",
+      "character": "映",
+      "hanViet": "Ánh",
+      "meaningVi": [
+        "Phản chiếu",
+        "Chiếu hình"
+      ],
+      "onyomi": [
+        "エイ"
+      ],
+      "kunyomi": [
+        "うつ.る",
+        "うつ.す",
+        "は.える",
+        "-ば.え"
+      ],
+      "strokeCount": 9,
+      "directComponents": [
+        "央 (glyph-06620:o2)",
+        "日 (glyph-06620:o1)"
+      ],
+      "nestedComponents": [
+        "大 (glyph-06620:o3)"
+      ],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "大",
+        "日"
+      ],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-6620:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Diễn giải cấu tạo & liên tưởng học tập từ legacy project, không phải từ nguyên lịch sử; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 83,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-5BA4",
+      "character": "室",
+      "hanViet": "Thất",
+      "meaningVi": [
+        "Phòng",
+        "Nhà kính",
+        "Hầm chứa"
+      ],
+      "onyomi": [
+        "シツ"
+      ],
+      "kunyomi": [
+        "むろ"
+      ],
+      "strokeCount": 9,
+      "directComponents": [
+        "宀 (glyph-05ba4:o1)",
+        "至 (glyph-05ba4:o3)"
+      ],
+      "nestedComponents": [
+        "冖 (glyph-05ba4:o2)",
+        "厶 (glyph-05ba4:o4)",
+        "土 (glyph-05ba4:o5)"
+      ],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "土"
+      ],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-5BA4:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/227",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 84,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-663C",
+      "character": "昼",
+      "hanViet": "Trú",
+      "meaningVi": [
+        "Ban ngày",
+        "Buổi trưa"
+      ],
+      "onyomi": [
+        "チュウ"
+      ],
+      "kunyomi": [
+        "ひる"
+      ],
+      "strokeCount": 9,
+      "directComponents": [
+        "尺 (glyph-0663c:o1)",
+        "旦 (glyph-0663c:o5)"
+      ],
+      "nestedComponents": [
+        "一 (glyph-0663c:o7)",
+        "八 (glyph-0663c:o3)",
+        "尸 (glyph-0663c:o2)",
+        "日 (glyph-0663c:o6)"
+      ],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "一",
+        "八",
+        "日"
+      ],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-663C:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Diễn giải cấu tạo & liên tưởng học tập từ legacy project, không phải từ nguyên lịch sử; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 85,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-8336",
+      "character": "茶",
+      "hanViet": "Trà",
+      "meaningVi": [
+        "Trà"
+      ],
+      "onyomi": [
+        "チャ",
+        "サ"
+      ],
+      "kunyomi": [],
+      "strokeCount": 9,
+      "directComponents": [
+        "艹 (glyph-08336:o1)"
+      ],
+      "nestedComponents": [
+        "人 (glyph-08336:o3)",
+        "木 (glyph-08336:o4)"
+      ],
+      "variantFlags": [
+        "木 (glyph-08336:o4, variant)",
+        "艹 (glyph-08336:o1, variant)"
+      ],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "人",
+        "木"
+      ],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-8336:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/151",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 86,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-6599",
+      "character": "料",
+      "hanViet": "Liệu",
+      "meaningVi": [
+        "Nguyên liệu",
+        "Phí"
+      ],
+      "onyomi": [
+        "リョウ"
+      ],
+      "kunyomi": [],
+      "strokeCount": 10,
+      "directComponents": [
+        "斗 (glyph-06599:o2)",
+        "米 (glyph-06599:o1)"
+      ],
+      "nestedComponents": [
+        "丶 (glyph-06599:o3)",
+        "丶 (glyph-06599:o4)"
+      ],
+      "variantFlags": [
+        "米 (glyph-06599:o1, variant)"
+      ],
+      "partialFlags": [],
+      "n5ApprovedLinks": [],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-6599:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/474",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 87,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-5E30",
+      "character": "帰",
+      "hanViet": "Quy",
+      "meaningVi": [
+        "Trở về",
+        "Dẫn đến, quy về"
+      ],
+      "onyomi": [
+        "キ"
+      ],
+      "kunyomi": [
+        "かえ.る",
+        "かえ.す",
+        "おく.る",
+        "とつ.ぐ"
+      ],
+      "strokeCount": 10,
+      "directComponents": [
+        "刂 (glyph-05e30:o1)",
+        "帚 (glyph-05e30:o2)"
+      ],
+      "nestedComponents": [
+        "⺕ (glyph-05e30:o3)",
+        "冖 (glyph-05e30:o4)",
+        "巾 (glyph-05e30:o5)"
+      ],
+      "variantFlags": [
+        "⺕ (glyph-05e30:o3, variant)",
+        "刂 (glyph-05e30:o1, variant)"
+      ],
+      "partialFlags": [],
+      "n5ApprovedLinks": [],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-5E30:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Diễn giải cấu tạo & liên tưởng học tập từ legacy project, không phải từ nguyên lịch sử; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 88,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-91CE",
+      "character": "野",
+      "hanViet": "Dã",
+      "meaningVi": [
+        "Đồng",
+        "Vùng hoang dã",
+        "Dân dã"
+      ],
+      "onyomi": [
+        "ヤ",
+        "ショ"
+      ],
+      "kunyomi": [
+        "の",
+        "の-"
+      ],
+      "strokeCount": 11,
+      "directComponents": [
+        "予 (glyph-091ce:o3)",
+        "里 (glyph-091ce:o1)"
+      ],
+      "nestedComponents": [
+        "亅 (glyph-091ce:o5)",
+        "了 (glyph-091ce:o4)",
+        "日 (glyph-091ce:o2)"
+      ],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "日"
+      ],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-91CE:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Diễn giải cấu tạo & liên tưởng học tập từ legacy project, không phải từ nguyên lịch sử; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 89,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-8EE2",
+      "character": "転",
+      "hanViet": "Chuyển",
+      "meaningVi": [
+        "Quay",
+        "Chuyển",
+        "Thay đổi"
+      ],
+      "onyomi": [
+        "テン"
+      ],
+      "kunyomi": [
+        "ころ.がる",
+        "ころ.げる",
+        "ころ.がす",
+        "ころ.ぶ",
+        "まろ.ぶ",
+        "うたた",
+        "うつ.る",
+        "くる.めく"
+      ],
+      "strokeCount": 11,
+      "directComponents": [
+        "云 (glyph-08ee2:o2)",
+        "車 (glyph-08ee2:o1)"
+      ],
+      "nestedComponents": [
+        "二 (glyph-08ee2:o3)",
+        "厶 (glyph-08ee2:o4)"
+      ],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "二",
+        "車"
+      ],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-8EE2:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Diễn giải cấu tạo & liên tưởng học tập từ legacy project, không phải từ nguyên lịch sử; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 90,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-7FD2",
+      "character": "習",
+      "hanViet": "Tập",
+      "meaningVi": [
+        "Học",
+        "Luyện tập"
+      ],
+      "onyomi": [
+        "シュウ",
+        "ジュ"
+      ],
+      "kunyomi": [
+        "なら.う",
+        "なら.い"
+      ],
+      "strokeCount": 11,
+      "directComponents": [
+        "白 (glyph-07fd2:o2)",
+        "羽 (glyph-07fd2:o1)"
+      ],
+      "nestedComponents": [
+        "日 (glyph-07fd2:o4)"
+      ],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "日",
+        "白"
+      ],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-7FD2:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Diễn giải cấu tạo & liên tưởng học tập từ legacy project, không phải từ nguyên lịch sử; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 91,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-5834",
+      "character": "場",
+      "hanViet": "Trường",
+      "meaningVi": [
+        "Nơi",
+        "Địa điểm"
+      ],
+      "onyomi": [
+        "ジョウ",
+        "チョウ"
+      ],
+      "kunyomi": [
+        "ば"
+      ],
+      "strokeCount": 12,
+      "directComponents": [
+        "土 (glyph-05834:o1)",
+        "昜 (glyph-05834:o2)"
+      ],
+      "nestedComponents": [
+        "一 (glyph-05834:o5)",
+        "勹 (glyph-05834:o7)",
+        "勿 (glyph-05834:o6)",
+        "日 (glyph-05834:o4)",
+        "旦 (glyph-05834:o3)"
+      ],
+      "variantFlags": [
+        "土 (glyph-05834:o1, variant)"
+      ],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "一",
+        "土",
+        "日"
+      ],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-5834:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Diễn giải cấu tạo & liên tưởng học tập từ legacy project, không phải từ nguyên lịch sử; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 92,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-958B",
+      "character": "開",
+      "hanViet": "Khai",
+      "meaningVi": [
+        "Mở",
+        "Mở ra"
+      ],
+      "onyomi": [
+        "カイ"
+      ],
+      "kunyomi": [
+        "ひら.く",
+        "ひら.き",
+        "-びら.き",
+        "ひら.ける",
+        "あ.く",
+        "あ.ける"
+      ],
+      "strokeCount": 12,
+      "directComponents": [
+        "門 (glyph-0958b:o1)"
+      ],
+      "nestedComponents": [
+        "十 (glyph-0958b:o6)",
+        "干 (glyph-0958b:o5)"
+      ],
+      "variantFlags": [],
+      "partialFlags": [
+        "十 (glyph-0958b:o8, partial)",
+        "干 (glyph-0958b:o7, partial)",
+        "开 (glyph-0958b:o4, partial)"
+      ],
+      "n5ApprovedLinks": [
+        "十"
+      ],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-958B:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Diễn giải cấu tạo & liên tưởng học tập từ legacy project, không phải từ nguyên lịch sử; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 93,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-96C6",
+      "character": "集",
+      "hanViet": "Tập",
+      "meaningVi": [
+        "Tập hợp",
+        "Tụ họp"
+      ],
+      "onyomi": [
+        "シュウ"
+      ],
+      "kunyomi": [
+        "あつ.まる",
+        "あつ.める",
+        "つど.う"
+      ],
+      "strokeCount": 12,
+      "directComponents": [
+        "木 (glyph-096c6:o3)",
+        "隹 (glyph-096c6:o1)"
+      ],
+      "nestedComponents": [
+        "亻 (glyph-096c6:o2)"
+      ],
+      "variantFlags": [
+        "亻 (glyph-096c6:o2, variant)"
+      ],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "木"
+      ],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-96C6:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Diễn giải cấu tạo & liên tưởng học tập từ legacy project, không phải từ nguyên lịch sử; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 94,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-904B",
+      "character": "運",
+      "hanViet": "Vận",
+      "meaningVi": [
+        "Vận chuyển",
+        "Mang đi",
+        "Vận may",
+        "Tiến triển"
+      ],
+      "onyomi": [
+        "ウン"
+      ],
+      "kunyomi": [
+        "はこ.ぶ"
+      ],
+      "strokeCount": 12,
+      "directComponents": [
+        "⻌ (glyph-0904b:o4)",
+        "軍 (glyph-0904b:o1)"
+      ],
+      "nestedComponents": [
+        "冖 (glyph-0904b:o2)",
+        "車 (glyph-0904b:o3)"
+      ],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "車"
+      ],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-904B:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Diễn giải cấu tạo & liên tưởng học tập từ legacy project, không phải từ nguyên lịch sử; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 95,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-98F2",
+      "character": "飲",
+      "hanViet": "Ẩm",
+      "meaningVi": [
+        "Uống"
+      ],
+      "onyomi": [
+        "イン",
+        "オン"
+      ],
+      "kunyomi": [
+        "の.む",
+        "-の.み"
+      ],
+      "strokeCount": 12,
+      "directComponents": [
+        "欠 (glyph-098f2:o2)"
+      ],
+      "nestedComponents": [],
+      "variantFlags": [],
+      "partialFlags": [
+        "飠 (glyph-098f2:o1, partial)"
+      ],
+      "n5ApprovedLinks": [],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-98F2:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "needs-evidence",
+      "evidenceGapVi": "KanjiVG đánh dấu bộ thực 飠 bên trái (kvg:098f2-g1, 8/12 nét = 67%, kvg:partial=\"true\") nên không đủ full component; chỉ có 欠 (o2, 4s) ở phải là full occurrence và tổng 12 nét (>6) không đạt simple-glyph."
+    },
+    {
+      "dependencyRank": 96,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-75E9",
+      "character": "痩",
+      "hanViet": "Sấu",
+      "meaningVi": [
+        "Gầy đi"
+      ],
+      "onyomi": [
+        "ソウ",
+        "チュウ",
+        "シュウ",
+        "シュ"
+      ],
+      "kunyomi": [
+        "や.せる"
+      ],
+      "strokeCount": 12,
+      "directComponents": [
+        "疒 (glyph-075e9:o1)"
+      ],
+      "nestedComponents": [
+        "丨 (glyph-075e9:o5)",
+        "又 (glyph-075e9:o6)",
+        "申 (glyph-075e9:o3)"
+      ],
+      "variantFlags": [],
+      "partialFlags": [
+        "叟 (glyph-075e9:o2, partial)",
+        "日 (glyph-075e9:o4, partial)"
+      ],
+      "n5ApprovedLinks": [],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-75E9:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Liên tưởng cấu tạo dùng 3 full occurrence (疒, 申, 又) tránh partial 叟/日 trong KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 97,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-696D",
+      "character": "業",
+      "hanViet": "Nghiệp",
+      "meaningVi": [
+        "Công việc",
+        "Nghề nghiệp",
+        "Nghệ thuật, tài nghệ"
+      ],
+      "onyomi": [
+        "ギョウ",
+        "ゴウ"
+      ],
+      "kunyomi": [
+        "わざ"
+      ],
+      "strokeCount": 13,
+      "directComponents": [
+        "业 (glyph-0696d:o1)"
+      ],
+      "nestedComponents": [
+        "丶 (glyph-0696d:o2)",
+        "木 (glyph-0696d:o5)",
+        "羊 (glyph-0696d:o4)"
+      ],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "木"
+      ],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-696D:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Diễn giải cấu tạo & liên tưởng học tập từ legacy project, không phải từ nguyên lịch sử; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 98,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-9280",
+      "character": "銀",
+      "hanViet": "Ngân",
+      "meaningVi": [
+        "Bạc"
+      ],
+      "onyomi": [
+        "ギン"
+      ],
+      "kunyomi": [
+        "しろがね"
+      ],
+      "strokeCount": 14,
+      "directComponents": [
+        "艮 (glyph-09280:o2)",
+        "金 (glyph-09280:o1)"
+      ],
+      "nestedComponents": [],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "金"
+      ],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-9280:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Diễn giải cấu tạo & liên tưởng học tập từ legacy project, không phải từ nguyên lịch sử; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 99,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-99C5",
+      "character": "駅",
+      "hanViet": "Dịch",
+      "meaningVi": [
+        "Nhà ga"
+      ],
+      "onyomi": [
+        "エキ"
+      ],
+      "kunyomi": [],
+      "strokeCount": 14,
+      "directComponents": [
+        "尺 (glyph-099c5:o3)",
+        "馬 (glyph-099c5:o1)"
+      ],
+      "nestedComponents": [
+        "八 (glyph-099c5:o5)",
+        "尸 (glyph-099c5:o4)",
+        "灬 (glyph-099c5:o2)"
+      ],
+      "variantFlags": [
+        "灬 (glyph-099c5:o2, variant)"
+      ],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "八"
+      ],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-99C5:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Diễn giải cấu tạo & liên tưởng học tập từ legacy project, không phải từ nguyên lịch sử; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 100,
+      "dependencyLayer": 0,
+      "nodeId": "kanji-66DC",
+      "character": "曜",
+      "hanViet": "Diệu",
+      "meaningVi": [
+        "Ngày trong tuần"
+      ],
+      "onyomi": [
+        "ヨウ"
+      ],
+      "kunyomi": [],
+      "strokeCount": 18,
+      "directComponents": [
+        "日 (glyph-066dc:o1)",
+        "翟 (glyph-066dc:o2)"
+      ],
+      "nestedComponents": [
+        "亻 (glyph-066dc:o7)",
+        "羽 (glyph-066dc:o3)",
+        "隹 (glyph-066dc:o6)"
+      ],
+      "variantFlags": [
+        "亻 (glyph-066dc:o7, variant)"
+      ],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "日"
+      ],
+      "n4Prereqs": [],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-66DC:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Diễn giải cấu tạo & liên tưởng học tập từ legacy project, không phải từ nguyên lịch sử; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 101,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-753A",
+      "character": "町",
+      "hanViet": "Đinh",
+      "meaningVi": [
+        "Thị trấn",
+        "Khu phố"
+      ],
+      "onyomi": [
+        "チョウ"
+      ],
+      "kunyomi": [
+        "まち"
+      ],
+      "strokeCount": 7,
+      "directComponents": [
+        "丁 (glyph-0753a:o2)",
+        "田 (glyph-0753a:o1)"
+      ],
+      "nestedComponents": [
+        "一 (glyph-0753a:o3)",
+        "亅 (glyph-0753a:o4)"
+      ],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "一"
+      ],
+      "n4Prereqs": [
+        "田"
+      ],
+      "phoneticClaims": [
+        "丁 (チョウ)"
+      ],
+      "legacyPrimaryId": "kanji-753A:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Diễn giải cấu tạo & liên tưởng học tập từ legacy project, không phải từ nguyên lịch sử; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 102,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-5473",
+      "character": "味",
+      "hanViet": "Vị",
+      "meaningVi": [
+        "Vị",
+        "Hương vị"
+      ],
+      "onyomi": [
+        "ミ"
+      ],
+      "kunyomi": [
+        "あじ",
+        "あじ.わう"
+      ],
+      "strokeCount": 8,
+      "directComponents": [
+        "口 (glyph-05473:o1)",
+        "未 (glyph-05473:o2)"
+      ],
+      "nestedComponents": [
+        "木 (glyph-05473:o3)"
+      ],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "木"
+      ],
+      "n4Prereqs": [
+        "口"
+      ],
+      "phoneticClaims": [
+        "未 (ミ)"
+      ],
+      "legacyPrimaryId": "kanji-5473:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Diễn giải cấu tạo & liên tưởng học tập từ legacy project, không phải từ nguyên lịch sử; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 103,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-754C",
+      "character": "界",
+      "hanViet": "Giới",
+      "meaningVi": [
+        "Thế giới",
+        "Ranh giới"
+      ],
+      "onyomi": [
+        "カイ"
+      ],
+      "kunyomi": [],
+      "strokeCount": 9,
+      "directComponents": [
+        "介 (glyph-0754c:o2)",
+        "田 (glyph-0754c:o1)"
+      ],
+      "nestedComponents": [
+        "丨 (glyph-0754c:o6)",
+        "丿 (glyph-0754c:o5)",
+        "人 (glyph-0754c:o3)"
+      ],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "人"
+      ],
+      "n4Prereqs": [
+        "田"
+      ],
+      "phoneticClaims": [
+        "介 (カイ)"
+      ],
+      "legacyPrimaryId": "kanji-754C:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/519",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 104,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-8D77",
+      "character": "起",
+      "hanViet": "Khởi",
+      "meaningVi": [
+        "Thức dậy",
+        "Đứng dậy",
+        "Khơi dậy"
+      ],
+      "onyomi": [
+        "キ"
+      ],
+      "kunyomi": [
+        "お.きる",
+        "お.こる",
+        "お.こす",
+        "おこ.す",
+        "た.つ"
+      ],
+      "strokeCount": 10,
+      "directComponents": [
+        "己 (glyph-08d77:o4)",
+        "走 (glyph-08d77:o1)"
+      ],
+      "nestedComponents": [
+        "土 (glyph-08d77:o2)",
+        "龰 (glyph-08d77:o3)"
+      ],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "土"
+      ],
+      "n4Prereqs": [
+        "走"
+      ],
+      "phoneticClaims": [
+        "己 (キ)"
+      ],
+      "legacyPrimaryId": "kanji-8D77:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/166",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 105,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-554F",
+      "character": "問",
+      "hanViet": "Vấn",
+      "meaningVi": [
+        "Hỏi",
+        "Câu hỏi",
+        "Vấn đề"
+      ],
+      "onyomi": [
+        "モン"
+      ],
+      "kunyomi": [
+        "と.う",
+        "と.い",
+        "とん"
+      ],
+      "strokeCount": 11,
+      "directComponents": [
+        "口 (glyph-0554f:o4)",
+        "門 (glyph-0554f:o1)"
+      ],
+      "nestedComponents": [],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [],
+      "n4Prereqs": [
+        "口"
+      ],
+      "phoneticClaims": [
+        "門 (モン)"
+      ],
+      "legacyPrimaryId": "kanji-554F:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "retain",
+      "evidenceGapVi": "Đã được owner phê duyệt và xuất bản ở 10.5b-approved-1 (kanji-554F:mnemonic:10.5b:fab70df5b1cdf03c)."
+    },
+    {
+      "dependencyRank": 106,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-9031",
+      "character": "週",
+      "hanViet": "Chu",
+      "meaningVi": [
+        "Tuần"
+      ],
+      "onyomi": [
+        "シュウ"
+      ],
+      "kunyomi": [],
+      "strokeCount": 11,
+      "directComponents": [
+        "⻌ (glyph-09031:o6)",
+        "周 (glyph-09031:o1)"
+      ],
+      "nestedComponents": [
+        "冂 (glyph-09031:o2)",
+        "口 (glyph-09031:o5)",
+        "吉 (glyph-09031:o3)",
+        "士 (glyph-09031:o4)"
+      ],
+      "variantFlags": [
+        "冂 (glyph-09031:o2, variant)"
+      ],
+      "partialFlags": [],
+      "n5ApprovedLinks": [],
+      "n4Prereqs": [
+        "口"
+      ],
+      "phoneticClaims": [
+        "周 (シュウ)"
+      ],
+      "legacyPrimaryId": "kanji-9031:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Diễn giải cấu tạo & liên tưởng học tập từ legacy project, không phải từ nguyên lịch sử; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 107,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-8CB8",
+      "character": "貸",
+      "hanViet": "Thải",
+      "meaningVi": [
+        "Cho mượn"
+      ],
+      "onyomi": [
+        "タイ"
+      ],
+      "kunyomi": [
+        "か.す",
+        "か.し-",
+        "かし-"
+      ],
+      "strokeCount": 12,
+      "directComponents": [
+        "代 (glyph-08cb8:o1)",
+        "貝 (glyph-08cb8:o5)"
+      ],
+      "nestedComponents": [
+        "丶 (glyph-08cb8:o4)",
+        "亻 (glyph-08cb8:o2)",
+        "八 (glyph-08cb8:o7)",
+        "弋 (glyph-08cb8:o3)",
+        "目 (glyph-08cb8:o6)"
+      ],
+      "variantFlags": [
+        "亻 (glyph-08cb8:o2, variant)"
+      ],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "八"
+      ],
+      "n4Prereqs": [
+        "代",
+        "目"
+      ],
+      "phoneticClaims": [
+        "代 (タイ)"
+      ],
+      "legacyPrimaryId": "kanji-8CB8:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Diễn giải cấu tạo & liên tưởng học tập từ legacy project, không phải từ nguyên lịch sử; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 108,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-9928",
+      "character": "館",
+      "hanViet": "Quán",
+      "meaningVi": [
+        "Tòa nhà lớn",
+        "Dinh thự, cung điện"
+      ],
+      "onyomi": [
+        "カン"
+      ],
+      "kunyomi": [
+        "やかた",
+        "たて"
+      ],
+      "strokeCount": 16,
+      "directComponents": [
+        "官 (glyph-09928:o2)",
+        "飠 (glyph-09928:o1)"
+      ],
+      "nestedComponents": [
+        "冖 (glyph-09928:o4)",
+        "口 (glyph-09928:o6)",
+        "宀 (glyph-09928:o3)"
+      ],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [],
+      "n4Prereqs": [
+        "口"
+      ],
+      "phoneticClaims": [
+        "官 (カン)"
+      ],
+      "legacyPrimaryId": "kanji-9928:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Diễn giải cấu tạo & liên tưởng học tập từ legacy project, không phải từ nguyên lịch sử; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 109,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-8A00",
+      "character": "言",
+      "hanViet": "Ngôn",
+      "meaningVi": [
+        "Nói",
+        "Lời nói"
+      ],
+      "onyomi": [
+        "ゲン",
+        "ゴン"
+      ],
+      "kunyomi": [
+        "い.う",
+        "こと"
+      ],
+      "strokeCount": 7,
+      "directComponents": [
+        "口 (glyph-08a00:o1)"
+      ],
+      "nestedComponents": [],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [],
+      "n4Prereqs": [
+        "口"
+      ],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-8A00:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Diễn giải cấu tạo & liên tưởng học tập từ legacy project, không phải từ nguyên lịch sử; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 110,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-81EA",
+      "character": "自",
+      "hanViet": "Tự",
+      "meaningVi": [
+        "Bản thân",
+        "Tự mình"
+      ],
+      "onyomi": [
+        "ジ",
+        "シ"
+      ],
+      "kunyomi": [
+        "みずか.ら",
+        "おの.ずから",
+        "おの.ずと"
+      ],
+      "strokeCount": 6,
+      "directComponents": [
+        "目 (glyph-081ea:o1)"
+      ],
+      "nestedComponents": [],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [],
+      "n4Prereqs": [
+        "目"
+      ],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-81EA:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/311",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 111,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-97F3",
+      "character": "音",
+      "hanViet": "Âm",
+      "meaningVi": [
+        "Âm thanh",
+        "Tiếng động"
+      ],
+      "onyomi": [
+        "オン",
+        "イン",
+        "-ノン"
+      ],
+      "kunyomi": [
+        "おと",
+        "ね"
+      ],
+      "strokeCount": 9,
+      "directComponents": [
+        "日 (glyph-097f3:o4)",
+        "立 (glyph-097f3:o1)"
+      ],
+      "nestedComponents": [
+        "亠 (glyph-097f3:o2)"
+      ],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "日"
+      ],
+      "n4Prereqs": [
+        "立"
+      ],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-97F3:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/608",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 112,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-53F0",
+      "character": "台",
+      "hanViet": "Đài",
+      "meaningVi": [
+        "Bệ",
+        "Giá đỡ",
+        "Lượng từ đếm máy móc, xe cộ"
+      ],
+      "onyomi": [
+        "ダイ",
+        "タイ"
+      ],
+      "kunyomi": [
+        "うてな",
+        "われ",
+        "つかさ"
+      ],
+      "strokeCount": 5,
+      "directComponents": [
+        "厶 (glyph-053f0:o1)",
+        "口 (glyph-053f0:o2)"
+      ],
+      "nestedComponents": [],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [],
+      "n4Prereqs": [
+        "口"
+      ],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-53F0:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Diễn giải cấu tạo & liên tưởng học tập từ legacy project, không phải từ nguyên lịch sử; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 113,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-53E4",
+      "character": "古",
+      "hanViet": "Cổ",
+      "meaningVi": [
+        "Cũ",
+        "Xưa"
+      ],
+      "onyomi": [
+        "コ"
+      ],
+      "kunyomi": [
+        "ふる.い",
+        "ふる-",
+        "-ふる.す"
+      ],
+      "strokeCount": 5,
+      "directComponents": [
+        "十 (glyph-053e4:o1)",
+        "口 (glyph-053e4:o2)"
+      ],
+      "nestedComponents": [],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "十"
+      ],
+      "n4Prereqs": [
+        "口"
+      ],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-53E4:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Diễn giải cấu tạo & liên tưởng học tập từ legacy project, không phải từ nguyên lịch sử; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 114,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-8DB3",
+      "character": "足",
+      "hanViet": "Túc",
+      "meaningVi": [
+        "Chân",
+        "Bàn chân",
+        "Đủ",
+        "Lượng từ đếm đôi giày dép"
+      ],
+      "onyomi": [
+        "ソク"
+      ],
+      "kunyomi": [
+        "あし",
+        "た.りる",
+        "た.る",
+        "た.す"
+      ],
+      "strokeCount": 7,
+      "directComponents": [
+        "口 (glyph-08db3:o1)",
+        "龰 (glyph-08db3:o2)"
+      ],
+      "nestedComponents": [],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [],
+      "n4Prereqs": [
+        "口"
+      ],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-8DB3:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/326",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 115,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-5144",
+      "character": "兄",
+      "hanViet": "Huynh",
+      "meaningVi": [
+        "Anh trai"
+      ],
+      "onyomi": [
+        "ケイ",
+        "キョウ"
+      ],
+      "kunyomi": [
+        "あに"
+      ],
+      "strokeCount": 5,
+      "directComponents": [
+        "儿 (glyph-05144:o2)",
+        "口 (glyph-05144:o1)"
+      ],
+      "nestedComponents": [
+        "丿 (glyph-05144:o3)"
+      ],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [],
+      "n4Prereqs": [
+        "口"
+      ],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-5144:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Diễn giải cấu tạo & liên tưởng học tập từ legacy project, không phải từ nguyên lịch sử; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 116,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-6B63",
+      "character": "正",
+      "hanViet": "Chính",
+      "meaningVi": [
+        "Đúng",
+        "Ngay thẳng",
+        "Công bằng"
+      ],
+      "onyomi": [
+        "セイ",
+        "ショウ"
+      ],
+      "kunyomi": [
+        "ただ.しい",
+        "ただ.す",
+        "まさ",
+        "まさ.に"
+      ],
+      "strokeCount": 5,
+      "directComponents": [
+        "一 (glyph-06b63:o1)",
+        "止 (glyph-06b63:o2)"
+      ],
+      "nestedComponents": [
+        "卜 (glyph-06b63:o3)"
+      ],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "一"
+      ],
+      "n4Prereqs": [
+        "止"
+      ],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-6B63:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/269",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 117,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-4EAC",
+      "character": "京",
+      "hanViet": "Kinh",
+      "meaningVi": [
+        "Kinh đô",
+        "Đơn vị số 10 mũ 16"
+      ],
+      "onyomi": [
+        "キョウ",
+        "ケイ",
+        "キン"
+      ],
+      "kunyomi": [
+        "みやこ"
+      ],
+      "strokeCount": 8,
+      "directComponents": [
+        "亠 (glyph-04eac:o1)"
+      ],
+      "nestedComponents": [
+        "口 (glyph-04eac:o3)",
+        "小 (glyph-04eac:o4)"
+      ],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "小"
+      ],
+      "n4Prereqs": [
+        "口"
+      ],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-4EAC:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Diễn giải cấu tạo & liên tưởng học tập từ legacy project, không phải từ nguyên lịch sử; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 118,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-540C",
+      "character": "同",
+      "hanViet": "Đồng",
+      "meaningVi": [
+        "Giống nhau",
+        "Cùng",
+        "Đồng ý"
+      ],
+      "onyomi": [
+        "ドウ"
+      ],
+      "kunyomi": [
+        "おな.じ"
+      ],
+      "strokeCount": 6,
+      "directComponents": [
+        "一 (glyph-0540c:o2)",
+        "冂 (glyph-0540c:o1)",
+        "口 (glyph-0540c:o3)"
+      ],
+      "nestedComponents": [],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "一"
+      ],
+      "n4Prereqs": [
+        "口"
+      ],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-540C:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/54",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 119,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-9B5A",
+      "character": "魚",
+      "hanViet": "Ngư",
+      "meaningVi": [
+        "Cá"
+      ],
+      "onyomi": [
+        "ギョ"
+      ],
+      "kunyomi": [
+        "うお",
+        "さかな",
+        "-ざかな"
+      ],
+      "strokeCount": 11,
+      "directComponents": [
+        "𠂊 (glyph-09b5a:o1)"
+      ],
+      "nestedComponents": [
+        "灬 (glyph-09b5a:o4)",
+        "田 (glyph-09b5a:o3)"
+      ],
+      "variantFlags": [
+        "灬 (glyph-09b5a:o4, variant)",
+        "𠂊 (glyph-09b5a:o1, variant)"
+      ],
+      "partialFlags": [],
+      "n5ApprovedLinks": [],
+      "n4Prereqs": [
+        "田"
+      ],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-9B5A:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Diễn giải cấu tạo & liên tưởng học tập từ legacy project, không phải từ nguyên lịch sử; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 120,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-54C1",
+      "character": "品",
+      "hanViet": "Phẩm",
+      "meaningVi": [
+        "Hàng hóa",
+        "Vật phẩm",
+        "Phẩm giá, sự tao nhã"
+      ],
+      "onyomi": [
+        "ヒン",
+        "ホン"
+      ],
+      "kunyomi": [
+        "しな"
+      ],
+      "strokeCount": 9,
+      "directComponents": [
+        "口 (glyph-054c1:o1)"
+      ],
+      "nestedComponents": [
+        "口 (glyph-054c1:o3)",
+        "口 (glyph-054c1:o4)"
+      ],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [],
+      "n4Prereqs": [
+        "口"
+      ],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-54C1:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Diễn giải cấu tạo & liên tưởng học tập từ legacy project, không phải từ nguyên lịch sử; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 121,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-6B69",
+      "character": "歩",
+      "hanViet": "Bộ",
+      "meaningVi": [
+        "Đi bộ",
+        "Bước"
+      ],
+      "onyomi": [
+        "ホ",
+        "ブ",
+        "フ"
+      ],
+      "kunyomi": [
+        "ある.く",
+        "あゆ.む"
+      ],
+      "strokeCount": 8,
+      "directComponents": [
+        "少 (glyph-06b69:o3)",
+        "止 (glyph-06b69:o1)"
+      ],
+      "nestedComponents": [
+        "丿 (glyph-06b69:o5)",
+        "卜 (glyph-06b69:o2)",
+        "小 (glyph-06b69:o4)"
+      ],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "小"
+      ],
+      "n4Prereqs": [
+        "少",
+        "止"
+      ],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-6B69:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Diễn giải cấu tạo & liên tưởng học tập từ legacy project, không phải từ nguyên lịch sử; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 122,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-98A8",
+      "character": "風",
+      "hanViet": "Phong",
+      "meaningVi": [
+        "Gió",
+        "Phong cách, dáng vẻ"
+      ],
+      "onyomi": [
+        "フウ",
+        "フ"
+      ],
+      "kunyomi": [
+        "かぜ",
+        "かざ-"
+      ],
+      "strokeCount": 9,
+      "directComponents": [
+        "几 (glyph-098a8:o1)"
+      ],
+      "nestedComponents": [
+        "丨 (glyph-098a8:o7)",
+        "中 (glyph-098a8:o5)",
+        "丿 (glyph-098a8:o2)",
+        "口 (glyph-098a8:o6)",
+        "虫 (glyph-098a8:o4)"
+      ],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "中"
+      ],
+      "n4Prereqs": [
+        "口"
+      ],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-98A8:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Diễn giải cấu tạo & liên tưởng học tập từ legacy project, không phải từ nguyên lịch sử; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 123,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-771F",
+      "character": "真",
+      "hanViet": "Chân",
+      "meaningVi": [
+        "Thật",
+        "Sự thật"
+      ],
+      "onyomi": [
+        "シン"
+      ],
+      "kunyomi": [
+        "ま",
+        "ま-",
+        "まこと"
+      ],
+      "strokeCount": 10,
+      "directComponents": [
+        "具 (glyph-0771f:o2)",
+        "十 (glyph-0771f:o1)"
+      ],
+      "nestedComponents": [
+        "八 (glyph-0771f:o5)",
+        "目 (glyph-0771f:o3)"
+      ],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "八",
+        "十"
+      ],
+      "n4Prereqs": [
+        "目"
+      ],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-771F:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/289",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 124,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-77E5",
+      "character": "知",
+      "hanViet": "Tri",
+      "meaningVi": [
+        "Biết",
+        "Hiểu biết",
+        "Trí tuệ"
+      ],
+      "onyomi": [
+        "チ"
+      ],
+      "kunyomi": [
+        "し.る",
+        "し.らせる"
+      ],
+      "strokeCount": 8,
+      "directComponents": [
+        "口 (glyph-077e5:o4)",
+        "矢 (glyph-077e5:o1)"
+      ],
+      "nestedComponents": [
+        "大 (glyph-077e5:o3)",
+        "天 (glyph-077e5:o2)"
+      ],
+      "variantFlags": [
+        "大 (glyph-077e5:o3, variant)",
+        "天 (glyph-077e5:o2, variant)",
+        "矢 (glyph-077e5:o1, variant)"
+      ],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "大",
+        "天"
+      ],
+      "n4Prereqs": [
+        "口"
+      ],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-77E5:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/293",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 125,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-601D",
+      "character": "思",
+      "hanViet": "Tư",
+      "meaningVi": [
+        "Nghĩ"
+      ],
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": [
+        "おも.う",
+        "おもえら.く",
+        "おぼ.す"
+      ],
+      "strokeCount": 9,
+      "directComponents": [
+        "心 (glyph-0601d:o2)",
+        "田 (glyph-0601d:o1)"
+      ],
+      "nestedComponents": [],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [],
+      "n4Prereqs": [
+        "心",
+        "田"
+      ],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-601D:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/242",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 126,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-54E1",
+      "character": "員",
+      "hanViet": "Viên",
+      "meaningVi": [
+        "Thành viên",
+        "Nhân viên",
+        "Số người"
+      ],
+      "onyomi": [
+        "イン"
+      ],
+      "kunyomi": [],
+      "strokeCount": 10,
+      "directComponents": [
+        "口 (glyph-054e1:o1)",
+        "貝 (glyph-054e1:o2)"
+      ],
+      "nestedComponents": [
+        "八 (glyph-054e1:o4)",
+        "目 (glyph-054e1:o3)"
+      ],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "八"
+      ],
+      "n4Prereqs": [
+        "口",
+        "目"
+      ],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-54E1:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Diễn giải cấu tạo & liên tưởng học tập từ legacy project, không phải từ nguyên lịch sử; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 127,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-52D5",
+      "character": "動",
+      "hanViet": "Động",
+      "meaningVi": [
+        "Di chuyển",
+        "Chuyển động",
+        "Thay đổi"
+      ],
+      "onyomi": [
+        "ドウ"
+      ],
+      "kunyomi": [
+        "うご.く",
+        "うご.かす"
+      ],
+      "strokeCount": 11,
+      "directComponents": [
+        "力 (glyph-052d5:o8)",
+        "重 (glyph-052d5:o1)"
+      ],
+      "nestedComponents": [
+        "丿 (glyph-052d5:o3)",
+        "十 (glyph-052d5:o4)",
+        "千 (glyph-052d5:o2)",
+        "里 (glyph-052d5:o5)"
+      ],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "十",
+        "千"
+      ],
+      "n4Prereqs": [
+        "力",
+        "重"
+      ],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-52D5:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Diễn giải cấu tạo & liên tưởng học tập từ legacy project, không phải từ nguyên lịch sử; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 128,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-671D",
+      "character": "朝",
+      "hanViet": "Triêu",
+      "meaningVi": [
+        "Buổi sáng",
+        "Triều đại"
+      ],
+      "onyomi": [
+        "チョウ"
+      ],
+      "kunyomi": [
+        "あさ"
+      ],
+      "strokeCount": 12,
+      "directComponents": [
+        "月 (glyph-0671d:o6)",
+        "𠦝 (glyph-0671d:o1)"
+      ],
+      "nestedComponents": [
+        "十 (glyph-0671d:o2)",
+        "十 (glyph-0671d:o5)",
+        "日 (glyph-0671d:o4)",
+        "早 (glyph-0671d:o3)"
+      ],
+      "variantFlags": [
+        "月 (glyph-0671d:o6, variant)"
+      ],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "十",
+        "日",
+        "月"
+      ],
+      "n4Prereqs": [
+        "早"
+      ],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-671D:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Diễn giải cấu tạo & liên tưởng học tập từ legacy project, không phải từ nguyên lịch sử; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 129,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-591A",
+      "character": "多",
+      "hanViet": "Đa",
+      "meaningVi": [
+        "Nhiều",
+        "Thường xuyên"
+      ],
+      "onyomi": [
+        "タ"
+      ],
+      "kunyomi": [
+        "おお.い",
+        "まさ.に",
+        "まさ.る"
+      ],
+      "strokeCount": 6,
+      "directComponents": [
+        "夕 (glyph-0591a:o1)",
+        "夕 (glyph-0591a:o2)"
+      ],
+      "nestedComponents": [],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [],
+      "n4Prereqs": [
+        "夕"
+      ],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-591A:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/74",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 130,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-6B7B",
+      "character": "死",
+      "hanViet": "Tử",
+      "meaningVi": [
+        "Chết",
+        "Cái chết"
+      ],
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": [
+        "し.ぬ",
+        "し.に-"
+      ],
+      "strokeCount": 6,
+      "directComponents": [
+        "匕 (glyph-06b7b:o4)",
+        "歹 (glyph-06b7b:o1)"
+      ],
+      "nestedComponents": [
+        "一 (glyph-06b7b:o2)",
+        "夕 (glyph-06b7b:o3)"
+      ],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "一"
+      ],
+      "n4Prereqs": [
+        "夕"
+      ],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-6B7B:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Diễn giải cấu tạo & liên tưởng học tập từ legacy project, không phải từ nguyên lịch sử; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 131,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-7269",
+      "character": "物",
+      "hanViet": "Vật",
+      "meaningVi": [
+        "Vật",
+        "Đồ vật",
+        "Sự vật"
+      ],
+      "onyomi": [
+        "ブツ",
+        "モツ"
+      ],
+      "kunyomi": [
+        "もの",
+        "もの-"
+      ],
+      "strokeCount": 8,
+      "directComponents": [
+        "勿 (glyph-07269:o2)",
+        "牛 (glyph-07269:o1)"
+      ],
+      "nestedComponents": [
+        "勹 (glyph-07269:o3)"
+      ],
+      "variantFlags": [
+        "牛 (glyph-07269:o1, variant)"
+      ],
+      "partialFlags": [],
+      "n5ApprovedLinks": [],
+      "n4Prereqs": [
+        "牛"
+      ],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-7269:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/511",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 132,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-7A7A",
+      "character": "空",
+      "hanViet": "Không",
+      "meaningVi": [
+        "Bầu trời",
+        "Trống rỗng",
+        "Chân không"
+      ],
+      "onyomi": [
+        "クウ"
+      ],
+      "kunyomi": [
+        "そら",
+        "あ.く",
+        "あ.き",
+        "あ.ける",
+        "から",
+        "す.く",
+        "す.かす",
+        "むな.しい"
+      ],
+      "strokeCount": 8,
+      "directComponents": [
+        "工 (glyph-07a7a:o5)",
+        "穴 (glyph-07a7a:o1)"
+      ],
+      "nestedComponents": [
+        "八 (glyph-07a7a:o4)",
+        "冖 (glyph-07a7a:o3)",
+        "宀 (glyph-07a7a:o2)"
+      ],
+      "variantFlags": [
+        "八 (glyph-07a7a:o4, variant)",
+        "穴 (glyph-07a7a:o1, variant)"
+      ],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "八"
+      ],
+      "n4Prereqs": [
+        "工"
+      ],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-7A7A:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/534",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 133,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-591C",
+      "character": "夜",
+      "hanViet": "Dạ",
+      "meaningVi": [
+        "Đêm",
+        "Buổi tối"
+      ],
+      "onyomi": [
+        "ヤ"
+      ],
+      "kunyomi": [
+        "よ",
+        "よる"
+      ],
+      "strokeCount": 8,
+      "directComponents": [
+        "亠 (glyph-0591c:o1)"
+      ],
+      "nestedComponents": [
+        "亻 (glyph-0591c:o3)",
+        "夕 (glyph-0591c:o4)"
+      ],
+      "variantFlags": [
+        "亻 (glyph-0591c:o3, variant)"
+      ],
+      "partialFlags": [],
+      "n5ApprovedLinks": [],
+      "n4Prereqs": [
+        "夕"
+      ],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-591C:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Diễn giải cấu tạo & liên tưởng học tập từ legacy project, không phải từ nguyên lịch sử; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 134,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-65B0",
+      "character": "新",
+      "hanViet": "Tân",
+      "meaningVi": [
+        "Mới"
+      ],
+      "onyomi": [
+        "シン"
+      ],
+      "kunyomi": [
+        "あたら.しい",
+        "あら.た",
+        "あら-",
+        "にい-"
+      ],
+      "strokeCount": 13,
+      "directComponents": [
+        "斤 (glyph-065b0:o6)"
+      ],
+      "nestedComponents": [
+        "亠 (glyph-065b0:o3)",
+        "木 (glyph-065b0:o5)",
+        "立 (glyph-065b0:o2)"
+      ],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "木"
+      ],
+      "n4Prereqs": [
+        "立"
+      ],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-65B0:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/257",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 135,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-5225",
+      "character": "別",
+      "hanViet": "Biệt",
+      "meaningVi": [
+        "Khác",
+        "Tách ra",
+        "Riêng"
+      ],
+      "onyomi": [
+        "ベツ"
+      ],
+      "kunyomi": [
+        "わか.れる",
+        "わ.ける"
+      ],
+      "strokeCount": 7,
+      "directComponents": [
+        "刂 (glyph-05225:o5)"
+      ],
+      "nestedComponents": [
+        "丿 (glyph-05225:o4)",
+        "勹 (glyph-05225:o3)",
+        "口 (glyph-05225:o2)"
+      ],
+      "variantFlags": [
+        "刂 (glyph-05225:o5, variant)",
+        "勹 (glyph-05225:o3, variant)"
+      ],
+      "partialFlags": [],
+      "n5ApprovedLinks": [],
+      "n4Prereqs": [
+        "口"
+      ],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-5225:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Diễn giải cấu tạo & liên tưởng học tập từ legacy project, không phải từ nguyên lịch sử; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 136,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-4F4F",
+      "character": "住",
+      "hanViet": "Trụ",
+      "meaningVi": [
+        "Sống",
+        "Cư trú"
+      ],
+      "onyomi": [
+        "ジュウ",
+        "ヂュウ",
+        "チュウ"
+      ],
+      "kunyomi": [
+        "す.む",
+        "す.まう",
+        "-ず.まい"
+      ],
+      "strokeCount": 7,
+      "directComponents": [
+        "主 (glyph-04f4f:o2)",
+        "亻 (glyph-04f4f:o1)"
+      ],
+      "nestedComponents": [
+        "丶 (glyph-04f4f:o3)"
+      ],
+      "variantFlags": [
+        "亻 (glyph-04f4f:o1, variant)"
+      ],
+      "partialFlags": [
+        "王 (glyph-04f4f:o4, partial)"
+      ],
+      "n5ApprovedLinks": [],
+      "n4Prereqs": [
+        "主"
+      ],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-4F4F:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/26",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 137,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-574A",
+      "character": "坊",
+      "hanViet": "Phường",
+      "meaningVi": [
+        "Chú bé",
+        "Nhà sư",
+        "Nơi ở của nhà sư"
+      ],
+      "onyomi": [
+        "ボウ",
+        "ボッ"
+      ],
+      "kunyomi": [],
+      "strokeCount": 7,
+      "directComponents": [
+        "土 (glyph-0574a:o1)",
+        "方 (glyph-0574a:o2)"
+      ],
+      "nestedComponents": [
+        "亠 (glyph-0574a:o3)"
+      ],
+      "variantFlags": [
+        "土 (glyph-0574a:o1, variant)"
+      ],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "土"
+      ],
+      "n4Prereqs": [
+        "方"
+      ],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-574A:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Diễn giải cấu tạo & liên tưởng học tập từ legacy project, không phải từ nguyên lịch sử; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 138,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-4E8B",
+      "character": "事",
+      "hanViet": "Sự",
+      "meaningVi": [
+        "Sự việc",
+        "Công việc",
+        "Lý do"
+      ],
+      "onyomi": [
+        "ジ",
+        "ズ"
+      ],
+      "kunyomi": [
+        "こと",
+        "つか.う",
+        "つか.える"
+      ],
+      "strokeCount": 8,
+      "directComponents": [
+        "⺕ (glyph-04e8b:o2)",
+        "亅 (glyph-04e8b:o3)",
+        "口 (glyph-04e8b:o1)"
+      ],
+      "nestedComponents": [],
+      "variantFlags": [
+        "⺕ (glyph-04e8b:o2, variant)"
+      ],
+      "partialFlags": [],
+      "n5ApprovedLinks": [],
+      "n4Prereqs": [
+        "口"
+      ],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-4E8B:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/186",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 139,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-753B",
+      "character": "画",
+      "hanViet": "Hoạch",
+      "meaningVi": [
+        "Tranh",
+        "Nét vẽ"
+      ],
+      "onyomi": [
+        "ガ",
+        "カク",
+        "エ",
+        "カイ"
+      ],
+      "kunyomi": [
+        "えが.く",
+        "かく.する",
+        "かぎ.る",
+        "はかりごと",
+        "はか.る"
+      ],
+      "strokeCount": 8,
+      "directComponents": [
+        "一 (glyph-0753b:o1)",
+        "凵 (glyph-0753b:o5)",
+        "由 (glyph-0753b:o2)"
+      ],
+      "nestedComponents": [
+        "丨 (glyph-0753b:o4)",
+        "田 (glyph-0753b:o3)"
+      ],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "一"
+      ],
+      "n4Prereqs": [
+        "田"
+      ],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-753B:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/518",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 140,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-4F7F",
+      "character": "使",
+      "hanViet": "Sử",
+      "meaningVi": [
+        "Dùng",
+        "Sai khiến",
+        "Sứ giả"
+      ],
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": [
+        "つか.う",
+        "つか.い",
+        "-つか.い",
+        "-づか.い"
+      ],
+      "strokeCount": 8,
+      "directComponents": [
+        "亻 (glyph-04f7f:o1)",
+        "吏 (glyph-04f7f:o2)"
+      ],
+      "nestedComponents": [
+        "一 (glyph-04f7f:o4)",
+        "丈 (glyph-04f7f:o3)",
+        "丿 (glyph-04f7f:o8)",
+        "乂 (glyph-04f7f:o7)",
+        "口 (glyph-04f7f:o5)"
+      ],
+      "variantFlags": [
+        "亻 (glyph-04f7f:o1, variant)"
+      ],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "一",
+        "丈"
+      ],
+      "n4Prereqs": [
+        "口"
+      ],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-4F7F:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/630",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 141,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-5E97",
+      "character": "店",
+      "hanViet": "Điếm",
+      "meaningVi": [
+        "Cửa hàng"
+      ],
+      "onyomi": [
+        "テン"
+      ],
+      "kunyomi": [
+        "みせ",
+        "たな"
+      ],
+      "strokeCount": 8,
+      "directComponents": [
+        "占 (glyph-05e97:o3)",
+        "广 (glyph-05e97:o1)"
+      ],
+      "nestedComponents": [
+        "卜 (glyph-05e97:o4)",
+        "厂 (glyph-05e97:o2)",
+        "口 (glyph-05e97:o5)"
+      ],
+      "variantFlags": [
+        "卜 (glyph-05e97:o4, variant)"
+      ],
+      "partialFlags": [],
+      "n5ApprovedLinks": [],
+      "n4Prereqs": [
+        "口"
+      ],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-5E97:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/95",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 142,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-6CE8",
+      "character": "注",
+      "hanViet": "Chú",
+      "meaningVi": [
+        "Rót",
+        "Chảy vào",
+        "Chú ý",
+        "Chú thích"
+      ],
+      "onyomi": [
+        "チュウ"
+      ],
+      "kunyomi": [
+        "そそ.ぐ",
+        "さ.す",
+        "つ.ぐ"
+      ],
+      "strokeCount": 8,
+      "directComponents": [
+        "主 (glyph-06ce8:o2)",
+        "氵 (glyph-06ce8:o1)"
+      ],
+      "nestedComponents": [
+        "丶 (glyph-06ce8:o3)"
+      ],
+      "variantFlags": [
+        "氵 (glyph-06ce8:o1, variant)"
+      ],
+      "partialFlags": [
+        "王 (glyph-06ce8:o4, partial)"
+      ],
+      "n5ApprovedLinks": [],
+      "n4Prereqs": [
+        "主"
+      ],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-6CE8:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/496",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 143,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-6025",
+      "character": "急",
+      "hanViet": "Cấp",
+      "meaningVi": [
+        "Gấp",
+        "Khẩn cấp",
+        "Đột ngột",
+        "Dốc"
+      ],
+      "onyomi": [
+        "キュウ"
+      ],
+      "kunyomi": [
+        "いそ.ぐ",
+        "いそ.ぎ",
+        "せ.く"
+      ],
+      "strokeCount": 9,
+      "directComponents": [
+        "心 (glyph-06025:o4)"
+      ],
+      "nestedComponents": [
+        "⺕ (glyph-06025:o3)",
+        "𠂊 (glyph-06025:o2)"
+      ],
+      "variantFlags": [
+        "⺕ (glyph-06025:o3, variant)",
+        "𠂊 (glyph-06025:o2, variant)"
+      ],
+      "partialFlags": [],
+      "n5ApprovedLinks": [],
+      "n4Prereqs": [
+        "心"
+      ],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-6025:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/451",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 144,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-7814",
+      "character": "研",
+      "hanViet": "Nghiên",
+      "meaningVi": [
+        "Mài",
+        "Nghiên cứu"
+      ],
+      "onyomi": [
+        "ケン"
+      ],
+      "kunyomi": [
+        "と.ぐ"
+      ],
+      "strokeCount": 9,
+      "directComponents": [
+        "石 (glyph-07814:o1)"
+      ],
+      "nestedComponents": [
+        "十 (glyph-07814:o5)",
+        "口 (glyph-07814:o2)",
+        "干 (glyph-07814:o4)"
+      ],
+      "variantFlags": [],
+      "partialFlags": [
+        "十 (glyph-07814:o7, partial)",
+        "干 (glyph-07814:o6, partial)",
+        "开 (glyph-07814:o3, partial)"
+      ],
+      "n5ApprovedLinks": [
+        "十"
+      ],
+      "n4Prereqs": [
+        "口"
+      ],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-7814:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Diễn giải cấu tạo & liên tưởng học tập từ legacy project, không phải từ nguyên lịch sử; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 145,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-901A",
+      "character": "通",
+      "hanViet": "Thông",
+      "meaningVi": [
+        "Đi qua",
+        "Lưu thông",
+        "Đi lại",
+        "Lượng từ đếm thư, văn bản"
+      ],
+      "onyomi": [
+        "ツウ",
+        "ツ"
+      ],
+      "kunyomi": [
+        "とお.る",
+        "とお.り",
+        "-とお.り",
+        "-どお.り",
+        "とお.す",
+        "とお.し",
+        "-どお.し",
+        "かよ.う"
+      ],
+      "strokeCount": 10,
+      "directComponents": [
+        "⻌ (glyph-0901a:o4)",
+        "甬 (glyph-0901a:o1)"
+      ],
+      "nestedComponents": [
+        "マ (glyph-0901a:o2)",
+        "用 (glyph-0901a:o3)"
+      ],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [],
+      "n4Prereqs": [
+        "用"
+      ],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-901A:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/725",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 146,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-9662",
+      "character": "院",
+      "hanViet": "Viện",
+      "meaningVi": [
+        "Viện",
+        "Cơ sở",
+        "Chùa"
+      ],
+      "onyomi": [
+        "イン"
+      ],
+      "kunyomi": [],
+      "strokeCount": 10,
+      "directComponents": [
+        "⻖ (glyph-09662:o1)",
+        "完 (glyph-09662:o2)"
+      ],
+      "nestedComponents": [
+        "丿 (glyph-09662:o8)",
+        "二 (glyph-09662:o6)",
+        "儿 (glyph-09662:o7)",
+        "元 (glyph-09662:o5)",
+        "冖 (glyph-09662:o4)",
+        "宀 (glyph-09662:o3)"
+      ],
+      "variantFlags": [
+        "⻖ (glyph-09662:o1, variant)"
+      ],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "二"
+      ],
+      "n4Prereqs": [
+        "元"
+      ],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-9662:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/176",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 147,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-7279",
+      "character": "特",
+      "hanViet": "Đặc",
+      "meaningVi": [
+        "Đặc biệt"
+      ],
+      "onyomi": [
+        "トク"
+      ],
+      "kunyomi": [],
+      "strokeCount": 10,
+      "directComponents": [
+        "寺 (glyph-07279:o2)",
+        "牛 (glyph-07279:o1)"
+      ],
+      "nestedComponents": [
+        "土 (glyph-07279:o3)",
+        "寸 (glyph-07279:o4)"
+      ],
+      "variantFlags": [
+        "牛 (glyph-07279:o1, variant)"
+      ],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "土"
+      ],
+      "n4Prereqs": [
+        "牛"
+      ],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-7279:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/512",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 148,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-65C5",
+      "character": "旅",
+      "hanViet": "Lữ",
+      "meaningVi": [
+        "Du lịch",
+        "Chuyến đi"
+      ],
+      "onyomi": [
+        "リョ"
+      ],
+      "kunyomi": [
+        "たび"
+      ],
+      "strokeCount": 10,
+      "directComponents": [
+        "方 (glyph-065c5:o1)"
+      ],
+      "nestedComponents": [
+        "亠 (glyph-065c5:o2)",
+        "亻 (glyph-065c5:o6)",
+        "𠂉 (glyph-065c5:o5)"
+      ],
+      "variantFlags": [
+        "亻 (glyph-065c5:o6, variant)"
+      ],
+      "partialFlags": [],
+      "n5ApprovedLinks": [],
+      "n4Prereqs": [
+        "方"
+      ],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-65C5:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/259",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 149,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-52C9",
+      "character": "勉",
+      "hanViet": "Miễn",
+      "meaningVi": [
+        "Gắng sức",
+        "Nỗ lực",
+        "Khuyến khích"
+      ],
+      "onyomi": [
+        "ベン"
+      ],
+      "kunyomi": [
+        "つと.める"
+      ],
+      "strokeCount": 10,
+      "directComponents": [
+        "免 (glyph-052c9:o1)",
+        "力 (glyph-052c9:o7)"
+      ],
+      "nestedComponents": [
+        "丿 (glyph-052c9:o5)",
+        "儿 (glyph-052c9:o4)",
+        "𠂊 (glyph-052c9:o3)"
+      ],
+      "variantFlags": [
+        "𠂊 (glyph-052c9:o3, variant)"
+      ],
+      "partialFlags": [],
+      "n5ApprovedLinks": [],
+      "n4Prereqs": [
+        "力"
+      ],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-52C9:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Diễn giải cấu tạo & liên tưởng học tập từ legacy project, không phải từ nguyên lịch sử; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 150,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-5F37",
+      "character": "強",
+      "hanViet": "Cường",
+      "meaningVi": [
+        "Mạnh"
+      ],
+      "onyomi": [
+        "キョウ",
+        "ゴウ"
+      ],
+      "kunyomi": [
+        "つよ.い",
+        "つよ.まる",
+        "つよ.める",
+        "し.いる",
+        "こわ.い"
+      ],
+      "strokeCount": 11,
+      "directComponents": [
+        "弓 (glyph-05f37:o1)"
+      ],
+      "nestedComponents": [
+        "丨 (glyph-05f37:o7)",
+        "中 (glyph-05f37:o5)",
+        "厶 (glyph-05f37:o3)",
+        "口 (glyph-05f37:o6)",
+        "虫 (glyph-05f37:o4)"
+      ],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "中"
+      ],
+      "n4Prereqs": [
+        "口"
+      ],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-5F37:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Diễn giải cấu tạo & liên tưởng học tập từ legacy project, không phải từ nguyên lịch sử; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 151,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-7D42",
+      "character": "終",
+      "hanViet": "Chung",
+      "meaningVi": [
+        "Kết thúc",
+        "Hoàn thành"
+      ],
+      "onyomi": [
+        "シュウ"
+      ],
+      "kunyomi": [
+        "お.わる",
+        "-お.わる",
+        "おわ.る",
+        "お.える",
+        "つい",
+        "つい.に"
+      ],
+      "strokeCount": 11,
+      "directComponents": [
+        "冬 (glyph-07d42:o2)",
+        "糸 (glyph-07d42:o1)"
+      ],
+      "nestedComponents": [
+        "冫 (glyph-07d42:o4)",
+        "夂 (glyph-07d42:o3)"
+      ],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [],
+      "n4Prereqs": [
+        "冬"
+      ],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-7D42:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Diễn giải cấu tạo & liên tưởng học tập từ legacy project, không phải từ nguyên lịch sử; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 152,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-65CF",
+      "character": "族",
+      "hanViet": "Tộc",
+      "meaningVi": [
+        "Gia đình",
+        "Tộc, bộ tộc"
+      ],
+      "onyomi": [
+        "ゾク"
+      ],
+      "kunyomi": [],
+      "strokeCount": 11,
+      "directComponents": [
+        "方 (glyph-065cf:o1)"
+      ],
+      "nestedComponents": [
+        "亠 (glyph-065cf:o2)",
+        "大 (glyph-065cf:o8)",
+        "天 (glyph-065cf:o7)",
+        "矢 (glyph-065cf:o6)",
+        "𠂉 (glyph-065cf:o5)"
+      ],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "大",
+        "天"
+      ],
+      "n4Prereqs": [
+        "方"
+      ],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-65CF:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Diễn giải cấu tạo & liên tưởng học tập từ legacy project, không phải từ nguyên lịch sử; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 153,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-60AA",
+      "character": "悪",
+      "hanViet": "Ác",
+      "meaningVi": [
+        "Xấu",
+        "Ác",
+        "Sai trái"
+      ],
+      "onyomi": [
+        "アク",
+        "オ"
+      ],
+      "kunyomi": [
+        "わる.い",
+        "わる-",
+        "あ.し",
+        "にく.い",
+        "-にく.い",
+        "ああ",
+        "いずくに",
+        "いずくんぞ",
+        "にく.む"
+      ],
+      "strokeCount": 11,
+      "directComponents": [
+        "亜 (glyph-060aa:o1)",
+        "心 (glyph-060aa:o6)"
+      ],
+      "nestedComponents": [
+        "一 (glyph-060aa:o3)",
+        "二 (glyph-060aa:o2)",
+        "口 (glyph-060aa:o4)"
+      ],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "一",
+        "二"
+      ],
+      "n4Prereqs": [
+        "口",
+        "心"
+      ],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-60AA:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Diễn giải cấu tạo & liên tưởng học tập từ legacy project, không phải từ nguyên lịch sử; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 154,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-5802",
+      "character": "堂",
+      "hanViet": "Đường",
+      "meaningVi": [
+        "Gian nhà",
+        "Hội trường"
+      ],
+      "onyomi": [
+        "ドウ"
+      ],
+      "kunyomi": [],
+      "strokeCount": 11,
+      "directComponents": [
+        "土 (glyph-05802:o6)",
+        "尚 (glyph-05802:o1)"
+      ],
+      "nestedComponents": [
+        "⺌ (glyph-05802:o2)",
+        "冂 (glyph-05802:o4)",
+        "口 (glyph-05802:o5)"
+      ],
+      "variantFlags": [
+        "⺌ (glyph-05802:o2, variant)",
+        "冂 (glyph-05802:o4, variant)",
+        "尚 (glyph-05802:o1, variant)"
+      ],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "土"
+      ],
+      "n4Prereqs": [
+        "口"
+      ],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-5802:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Diễn giải cấu tạo & liên tưởng học tập từ legacy project, không phải từ nguyên lịch sử; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 155,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-7740",
+      "character": "着",
+      "hanViet": "Trước",
+      "meaningVi": [
+        "Mặc",
+        "Đến nơi",
+        "Lượng từ đếm bộ quần áo"
+      ],
+      "onyomi": [
+        "チャク",
+        "ジャク"
+      ],
+      "kunyomi": [
+        "き.る",
+        "き.せる",
+        "つ.く",
+        "つ.ける"
+      ],
+      "strokeCount": 12,
+      "directComponents": [
+        "目 (glyph-07740:o5)"
+      ],
+      "nestedComponents": [
+        "丿 (glyph-07740:o4)",
+        "羊 (glyph-07740:o2)"
+      ],
+      "variantFlags": [
+        "羊 (glyph-07740:o2, variant)"
+      ],
+      "partialFlags": [],
+      "n5ApprovedLinks": [],
+      "n4Prereqs": [
+        "目"
+      ],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-7740:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/291",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 156,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-7B54",
+      "character": "答",
+      "hanViet": "Đáp",
+      "meaningVi": [
+        "Trả lời",
+        "Đáp án"
+      ],
+      "onyomi": [
+        "トウ"
+      ],
+      "kunyomi": [
+        "こた.える",
+        "こた.え"
+      ],
+      "strokeCount": 12,
+      "directComponents": [
+        "合 (glyph-07b54:o4)",
+        "竹 (glyph-07b54:o1)"
+      ],
+      "nestedComponents": [
+        "一 (glyph-07b54:o6)",
+        "人 (glyph-07b54:o5)",
+        "口 (glyph-07b54:o7)"
+      ],
+      "variantFlags": [
+        "竹 (glyph-07b54:o1, variant)"
+      ],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "一",
+        "人"
+      ],
+      "n4Prereqs": [
+        "口"
+      ],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-7B54:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/536",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 157,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-8CB7",
+      "character": "買",
+      "hanViet": "Mãi",
+      "meaningVi": [
+        "Mua"
+      ],
+      "onyomi": [
+        "バイ"
+      ],
+      "kunyomi": [
+        "か.う"
+      ],
+      "strokeCount": 12,
+      "directComponents": [
+        "罒 (glyph-08cb7:o1)",
+        "貝 (glyph-08cb7:o2)"
+      ],
+      "nestedComponents": [
+        "八 (glyph-08cb7:o4)",
+        "目 (glyph-08cb7:o3)"
+      ],
+      "variantFlags": [
+        "罒 (glyph-08cb7:o1, variant)"
+      ],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "八"
+      ],
+      "n4Prereqs": [
+        "目"
+      ],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-8CB7:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Diễn giải cấu tạo & liên tưởng học tập từ legacy project, không phải từ nguyên lịch sử; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 158,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-6F22",
+      "character": "漢",
+      "hanViet": "Hán",
+      "meaningVi": [
+        "Hán",
+        "Trung Quốc"
+      ],
+      "onyomi": [
+        "カン"
+      ],
+      "kunyomi": [],
+      "strokeCount": 13,
+      "directComponents": [
+        "氵 (glyph-06f22:o1)"
+      ],
+      "nestedComponents": [
+        "口 (glyph-06f22:o5)",
+        "大 (glyph-06f22:o7)",
+        "夫 (glyph-06f22:o6)",
+        "艹 (glyph-06f22:o3)"
+      ],
+      "variantFlags": [
+        "氵 (glyph-06f22:o1, variant)",
+        "艹 (glyph-06f22:o3, variant)"
+      ],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "大"
+      ],
+      "n4Prereqs": [
+        "口"
+      ],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-6F22:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Diễn giải cấu tạo & liên tưởng học tập từ legacy project, không phải từ nguyên lịch sử; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 159,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-6B4C",
+      "character": "歌",
+      "hanViet": "Ca",
+      "meaningVi": [
+        "Bài hát",
+        "Hát"
+      ],
+      "onyomi": [
+        "カ"
+      ],
+      "kunyomi": [
+        "うた",
+        "うた.う"
+      ],
+      "strokeCount": 14,
+      "directComponents": [
+        "欠 (glyph-06b4c:o15)"
+      ],
+      "nestedComponents": [
+        "一 (glyph-06b4c:o11)",
+        "一 (glyph-06b4c:o5)",
+        "丁 (glyph-06b4c:o10)",
+        "丁 (glyph-06b4c:o4)",
+        "亅 (glyph-06b4c:o14)",
+        "亅 (glyph-06b4c:o8)",
+        "口 (glyph-06b4c:o12)",
+        "口 (glyph-06b4c:o6)",
+        "可 (glyph-06b4c:o3)",
+        "可 (glyph-06b4c:o9)",
+        "哥 (glyph-06b4c:o2)"
+      ],
+      "variantFlags": [
+        "亅 (glyph-06b4c:o8, variant)"
+      ],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "一"
+      ],
+      "n4Prereqs": [
+        "口"
+      ],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-6B4C:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/268",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 160,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-8CEA",
+      "character": "質",
+      "hanViet": "Chất",
+      "meaningVi": [
+        "Chất",
+        "Chất lượng",
+        "Tính khí"
+      ],
+      "onyomi": [
+        "シツ",
+        "シチ",
+        "チ"
+      ],
+      "kunyomi": [
+        "たち",
+        "ただ.す",
+        "もと",
+        "わりふ"
+      ],
+      "strokeCount": 15,
+      "directComponents": [
+        "貝 (glyph-08cea:o4)"
+      ],
+      "nestedComponents": [
+        "八 (glyph-08cea:o6)",
+        "斤 (glyph-08cea:o2)",
+        "斤 (glyph-08cea:o3)",
+        "目 (glyph-08cea:o5)"
+      ],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "八"
+      ],
+      "n4Prereqs": [
+        "目"
+      ],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-8CEA:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Diễn giải cấu tạo & liên tưởng học tập từ legacy project, không phải từ nguyên lịch sử; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 161,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-89AA",
+      "character": "親",
+      "hanViet": "Thân",
+      "meaningVi": [
+        "Cha mẹ",
+        "Người thân",
+        "Thân thiết"
+      ],
+      "onyomi": [
+        "シン"
+      ],
+      "kunyomi": [
+        "おや",
+        "おや-",
+        "した.しい",
+        "した.しむ"
+      ],
+      "strokeCount": 16,
+      "directComponents": [
+        "見 (glyph-089aa:o6)"
+      ],
+      "nestedComponents": [
+        "亠 (glyph-089aa:o3)",
+        "儿 (glyph-089aa:o8)",
+        "木 (glyph-089aa:o5)",
+        "目 (glyph-089aa:o7)",
+        "立 (glyph-089aa:o2)"
+      ],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "木",
+        "見"
+      ],
+      "n4Prereqs": [
+        "目",
+        "立"
+      ],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-89AA:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Diễn giải cấu tạo & liên tưởng học tập từ legacy project, không phải từ nguyên lịch sử; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 162,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-984C",
+      "character": "題",
+      "hanViet": "Đề",
+      "meaningVi": [
+        "Đề tài",
+        "Chủ đề"
+      ],
+      "onyomi": [
+        "ダイ"
+      ],
+      "kunyomi": [],
+      "strokeCount": 18,
+      "directComponents": [
+        "是 (glyph-0984c:o1)",
+        "頁 (glyph-0984c:o7)"
+      ],
+      "nestedComponents": [
+        "人 (glyph-0984c:o6)",
+        "八 (glyph-0984c:o10)",
+        "卜 (glyph-0984c:o5)",
+        "日 (glyph-0984c:o2)",
+        "疋 (glyph-0984c:o3)",
+        "目 (glyph-0984c:o9)",
+        "貝 (glyph-0984c:o8)",
+        "龰 (glyph-0984c:o4)"
+      ],
+      "variantFlags": [
+        "疋 (glyph-0984c:o3, variant)"
+      ],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "人",
+        "八",
+        "日"
+      ],
+      "n4Prereqs": [
+        "目"
+      ],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-984C:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Diễn giải cấu tạo & liên tưởng học tập từ legacy project, không phải từ nguyên lịch sử; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 163,
+      "dependencyLayer": 1,
+      "nodeId": "kanji-9A13",
+      "character": "験",
+      "hanViet": "Nghiệm",
+      "meaningVi": [
+        "Kiểm chứng",
+        "Thử nghiệm",
+        "Hiệu nghiệm"
+      ],
+      "onyomi": [
+        "ケン",
+        "ゲン"
+      ],
+      "kunyomi": [
+        "あかし",
+        "しるし",
+        "ため.す",
+        "ためし"
+      ],
+      "strokeCount": 18,
+      "directComponents": [
+        "馬 (glyph-09a13:o1)"
+      ],
+      "nestedComponents": [
+        "一 (glyph-09a13:o6)",
+        "人 (glyph-09a13:o4)",
+        "人 (glyph-09a13:o8)",
+        "口 (glyph-09a13:o7)",
+        "灬 (glyph-09a13:o2)"
+      ],
+      "variantFlags": [
+        "灬 (glyph-09a13:o2, variant)"
+      ],
+      "partialFlags": [
+        "㑒 (glyph-09a13:o3, partial)"
+      ],
+      "n5ApprovedLinks": [
+        "一",
+        "人"
+      ],
+      "n4Prereqs": [
+        "口"
+      ],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-9A13:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Tách vế phải thành 4 full component hợp lệ tránh partial 㑒 trong KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 164,
+      "dependencyLayer": 2,
+      "nodeId": "kanji-610F",
+      "character": "意",
+      "hanViet": "Ý",
+      "meaningVi": [
+        "Ý nghĩ",
+        "Ý muốn",
+        "Tâm ý"
+      ],
+      "onyomi": [
+        "イ"
+      ],
+      "kunyomi": [],
+      "strokeCount": 13,
+      "directComponents": [
+        "心 (glyph-0610f:o6)",
+        "音 (glyph-0610f:o1)"
+      ],
+      "nestedComponents": [
+        "亠 (glyph-0610f:o3)",
+        "日 (glyph-0610f:o5)",
+        "立 (glyph-0610f:o2)"
+      ],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "日"
+      ],
+      "n4Prereqs": [
+        "心",
+        "立",
+        "音"
+      ],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-610F:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/245",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 165,
+      "dependencyLayer": 2,
+      "nodeId": "kanji-9053",
+      "character": "道",
+      "hanViet": "Đạo",
+      "meaningVi": [
+        "Đường",
+        "Con đường",
+        "Đạo lý, lời dạy"
+      ],
+      "onyomi": [
+        "ドウ",
+        "トウ"
+      ],
+      "kunyomi": [
+        "みち",
+        "いう"
+      ],
+      "strokeCount": 12,
+      "directComponents": [
+        "⻌ (glyph-09053:o4)",
+        "首 (glyph-09053:o1)"
+      ],
+      "nestedComponents": [
+        "目 (glyph-09053:o3)",
+        "自 (glyph-09053:o2)"
+      ],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [],
+      "n4Prereqs": [
+        "目",
+        "自"
+      ],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-9053:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/340",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 166,
+      "dependencyLayer": 2,
+      "nodeId": "kanji-59CB",
+      "character": "始",
+      "hanViet": "Thủy",
+      "meaningVi": [
+        "Bắt đầu"
+      ],
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": [
+        "はじ.める",
+        "-はじ.める",
+        "はじ.まる"
+      ],
+      "strokeCount": 8,
+      "directComponents": [
+        "台 (glyph-059cb:o2)",
+        "女 (glyph-059cb:o1)"
+      ],
+      "nestedComponents": [
+        "厶 (glyph-059cb:o3)",
+        "口 (glyph-059cb:o4)"
+      ],
+      "variantFlags": [
+        "女 (glyph-059cb:o1, variant)"
+      ],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "女"
+      ],
+      "n4Prereqs": [
+        "口",
+        "台"
+      ],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-59CB:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/221",
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Diễn giải cấu tạo & liên tưởng học tập từ legacy project, không phải từ nguyên lịch sử; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 167,
+      "dependencyLayer": 2,
+      "nodeId": "kanji-8A08",
+      "character": "計",
+      "hanViet": "Kế",
+      "meaningVi": [
+        "Đo",
+        "Tính",
+        "Kế hoạch"
+      ],
+      "onyomi": [
+        "ケイ"
+      ],
+      "kunyomi": [
+        "はか.る",
+        "はか.らう"
+      ],
+      "strokeCount": 9,
+      "directComponents": [
+        "十 (glyph-08a08:o3)",
+        "言 (glyph-08a08:o1)"
+      ],
+      "nestedComponents": [
+        "口 (glyph-08a08:o2)"
+      ],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "十"
+      ],
+      "n4Prereqs": [
+        "口",
+        "言"
+      ],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-8A08:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Diễn giải cấu tạo & liên tưởng học tập từ legacy project, không phải từ nguyên lịch sử; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 168,
+      "dependencyLayer": 2,
+      "nodeId": "kanji-590F",
+      "character": "夏",
+      "hanViet": "Hạ",
+      "meaningVi": [
+        "Mùa hè"
+      ],
+      "onyomi": [
+        "カ",
+        "ガ",
+        "ゲ"
+      ],
+      "kunyomi": [
+        "なつ"
+      ],
+      "strokeCount": 10,
+      "directComponents": [
+        "夂 (glyph-0590f:o5)"
+      ],
+      "nestedComponents": [
+        "一 (glyph-0590f:o2)",
+        "目 (glyph-0590f:o4)",
+        "自 (glyph-0590f:o3)"
+      ],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [
+        "一"
+      ],
+      "n4Prereqs": [
+        "目",
+        "自"
+      ],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-590F:mnemonic:component-story",
+      "licensedKaiLocator": "data/characters.json#/421",
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Biên tập tiếng Việt từ licensed-kai và kiểm tra đối chiếu KANJIDIC2/KanjiVG; chưa được owner phê duyệt."
+    },
+    {
+      "dependencyRank": 169,
+      "dependencyLayer": 2,
+      "nodeId": "kanji-8A66",
+      "character": "試",
+      "hanViet": "Thí",
+      "meaningVi": [
+        "Thử",
+        "Kiểm tra",
+        "Thí nghiệm"
+      ],
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": [
+        "こころ.みる",
+        "ため.す"
+      ],
+      "strokeCount": 13,
+      "directComponents": [
+        "式 (glyph-08a66:o3)",
+        "言 (glyph-08a66:o1)"
+      ],
+      "nestedComponents": [
+        "丶 (glyph-08a66:o7)",
+        "口 (glyph-08a66:o2)",
+        "工 (glyph-08a66:o5)",
+        "弋 (glyph-08a66:o4)"
+      ],
+      "variantFlags": [],
+      "partialFlags": [],
+      "n5ApprovedLinks": [],
+      "n4Prereqs": [
+        "口",
+        "工",
+        "言"
+      ],
+      "phoneticClaims": [],
+      "legacyPrimaryId": "kanji-8A66:mnemonic:component-story",
+      "licensedKaiLocator": null,
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Diễn giải cấu tạo & liên tưởng học tập từ legacy project, không phải từ nguyên lịch sử; chưa được owner phê duyệt."
+    }
+  ]
+}
