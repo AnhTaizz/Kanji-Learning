@@ -5,7 +5,7 @@
 
 ## 1. 7 chữ N3 vừa được giải quyết (`resolved-needs-evidence`, `0` partial anchor)
 
-- **Đối chiếu tiền lệ đã xuất bản `理` (`kanji-7406`, `10.5b-approved-1`):** `理` đạt `7/11` nét full (`里`, `63.6%`) + mô tả trực quan 4 nét ngọc bên trái (`partial 王` không gắn anchor) và giữ biểu âm nguồn `里 (リ)`.
+- **Đối chiếu tiền lệ đã xuất bản `理` (`kanji-7406`, `10.5d2-n4-batch2-approved`, Release #6):** `理` đạt `7/11` nét full (`里`, `63.6%`) + mô tả trực quan 4 nét ngọc bên trái (`partial 王` không gắn anchor) và giữ biểu âm nguồn `里 (リ)`.
 - Trên cùng nguyên tắc không gắn partial anchor:
   - **現** (`11s`): `見` full `7/11` nét (`63.6%`) + mô tả 4 nét ngọc bên trái (đối xứng trực tiếp `理`).
   - **球** (`11s`): `求` full `7/11` nét (`63.6%`) + mô tả 4 nét ngọc bên trái + giữ 2 biểu âm nguồn `求 [キュウ]`.

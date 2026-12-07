@@ -1,8 +1,8 @@
-# Phase 10.5D.3 — N3 Mnemonic Content Enrichment (Final N3 Editorial Review)
+# Phase 10.5D.3 — N3 Mnemonic Content Enrichment & Publication (Batches 1–8)
 
-- **Baseline:** `origin/main` `98c5d954b99a562e82bf561045f6a8cfb6330b56` (`2.546` tracked files khớp `ab50eb8`), active catalog **`10.5d2-n4-batch5-approved`** (`249` primary: `83 N5 + 166 N4`, `7.149` legacy IDs, `9` enrichment manifests, `10` publication releases `#0..#9`).
-- **Worktree & Nhánh:** `.work/phase105d3-n3`, nhánh `feat/phase-10.5d3-n3-mnemonic-enrichment` (**Draft PR #27** target `main`, tiếp tục từ `6965b4ea1e09cbfe2ce2c8f57033505ac7bb7054` — giữ nguyên trạng thái Draft, **dừng tại Owner Content Review**).
-- **Thay đổi bản đã xuất bản:** `0` (`249` primary, `data/*`, `Kanji_N5-N1_Workspace.html`, stable HTML và 13 script đóng băng giữ nguyên vẹn; `0` tự phê duyệt; `0` external LLM API calls).
+- **Baseline:** `origin/main` `98c5d954b99a562e82bf561045f6a8cfb6330b56` (`2.546` tracked files khớp `ab50eb8`), xuất phát từ Release `#9` (`10.5d2-n4-batch5-approved`, `249` primary: `83 N5 + 166 N4`, `9` manifests, `10` releases `#0..#9`), tiếp tục trên `4711e43fb8426a143001c5491f0288f8c62ce453` sau khi Owner phê duyệt nguyên văn toàn bộ **`381` candidate cuối cùng** trong `OWNER_REVIEW_N3_BATCH1..8.md`.
+- **Worktree & Nhánh:** `.work/phase105d3-n3`, nhánh `feat/phase-10.5d3-n3-mnemonic-enrichment` (**PR #27** target `main`).
+- **Kết quả xuất bản hiện hành:** Release `#17` **`10.5d3-n3-batch8-approved`** — tổng **`630` primary (`83 N5 + 166 N4 + 381 N3`)**, `17` enrichment manifests, `18` publication releases `#0..#17`, [Kanji_N5-N1_Workspace.html](../Kanji_N5-N1_Workspace.html) **`30.297.033` bytes** (`SHA-256: 54b6a83fea7476e238abab585c79c44c02579f75b46b77179daff50ba4a66ecc`). Bảo toàn tuyệt đối Releases `#0..#9`, `7.149` legacy IDs, `26` bản v1 bị thay thế (`0` xuất bản), FSRS/personal mnemonics/archive, stable HTML và `13` script đóng băng.
 
 ## 1. Tổng hợp Audit 387 Kanji N3 & Kết quả Final Editorial Review
 
@@ -50,12 +50,41 @@
 
 | Hạng mục | Trạng thái | Chi tiết xác nhận |
 | --- | :---: | --- |
-| `python tests/phase10-5d3-n3-enrichment.py` | **PASS** | `7/7 OK`: phân hoạch `381 + 6 = 387` (+ `26` v1 bảo toàn), DAG liên batch, `132/132` biểu âm / `73` chữ + tách nhóm dễ nhầm, phủ nét hợp nhất, CLI 9+8 manifests → `249` primary & `624` enrichmentNodes, synthetic sequential N3 `B1→B8` (`249 → 630`, bảo toàn Releases `#0..#9`, `7.149` legacy IDs & giữ `26` v1 chưa xuất bản), 8 negative fail-closed gates (bao gồm pilot N5–N4 & N2/N1 fail-closed), determinism & bảo toàn HTML |
-| `python scripts/mnemonic_n3_enrichment.py --check` | **PASS** | Xác nhận `28/28` tệp xác định, `0` sai lệch |
-| `python scripts/mnemonic_catalog.py --check` (mặc định & 9+8 manifests) | **PASS** | Release `#9` giữ nguyên `249` primary (`83 N5 + 166 N4`), stacked 9+8 đạt `624` enrichmentNodes / `938` items |
-| CLI & Python hồi quy N5/N4 (`mnemonic_n5_audit.py --check`, `mnemonic_n5_batches24.py --check`, `mnemonic_n4_enrichment.py --check`, `mnemonic-catalog.py` `26/26`, `dictionary-integration.py` `6/6`, `phase10-5d1-n5-audit.py` `10/10`, `phase10-5d1-n5-batches24.py` `7/7`, `phase10-5d2-n4-enrichment.py` `7/7`) | **PASS** | Toàn bộ CLI & Python suites đều chạy và PASS sau lần chỉnh sửa code/dữ liệu cuối cùng |
-| 7 bộ Node & Playwright trình duyệt (`mnemonic-engine.cjs`, `mnemonic-browser.cjs`, `mnemonic-approved-pack-browser.cjs`, `phase10-5c-mnemonic-ui-browser.cjs` `16/16`, `phase10-5d1-batch1-browser.cjs`, `phase10-5d1-batches24-browser.cjs`, `phase10-5d2-n4-batches15-browser.cjs`) | **PASS** | Toàn bộ 7 bộ PASS sau lần chỉnh sửa cuối (redirect `KANJI_EVIDENCE` ra ngoài cây theo dõi), bảo toàn FSRS, export/import, desktop/mobile |
-| `python tests/rebuild.py` & toàn vẹn HTML | **PASS** | `PASS` sau lần chỉnh sửa cuối; [Kanji_N5-N1_Workspace.html](../Kanji_N5-N1_Workspace.html) giữ nguyên `SHA-256: e90be599f5e99ad41d4e3c22b41c8168b0bd4f291e21b5775f72d7e20fd8b52a`, stable HTML `086f620d0a38c56f472d0cde9a845b080020a8d852faf724fabcf526527809c6` |
-| Owner Content & Shape Approval + Xuất bản N3 vào `data/` / HTML | **NOT RUN** | Đã dừng đúng quy trình tại **Owner Content Review** (`releaseCatalogVersion: null`) |
+| `python tests/run-dictionary-integration.py --with-mnemonic-engine --out .work/n3-release-gates` | **PASS** | **`59/59 PASS` (`fail: 0`, `pending: 0`)** bao gồm `validate_data.py`, `classification_data.py`, `graph_data.py`, `recognition_data.py`, `learning_data.py`, `knowledge_data.py`, `dictionary-integration.py`, `mnemonic-catalog.py`, `mnemonic-engine.cjs`, `mnemonic-browser.cjs`, `mnemonic-approved-pack-browser.cjs`, `rebuild.py` — lưu tại [release-quality-gates.json](evidence/phase10.5d3/n3-batches18-approved/release-quality-gates.json) |
+| `node tests/phase10-5d3-n3-batches18-browser.cjs` | **PASS** | **`11/11 PASS` (`errors: 0`, `http: 0`)** trên HTML thực tế (`30.297.033` bytes): Release `#17` (`630 = 83 N5 + 166 N4 + 381 N3`), bảo toàn `249` prior ở Releases `#0..#9`, loại `26` ID v1 & `10` chữ `needs-evidence`, toàn bộ `22` `shape-image`, `359` `component-association` + `524` anchor `mnemonic-association` + `9` điểm giao 1 nét, đa lần xuất hiện `幾`/`選` & lặp `険`, `7` chữ giải quyết (`0` partial anchor), `132/132` họ biểu âm / `73` chữ + chuỗi liên cấp `丁/化/己/羊`, Comparison UI, Graph contextual, Dictionary integration, desktop/mobile light/dark (kiểm tra trực quan đủ 7 ảnh PNG), cold-read/FSRS/export-import |
+| `python tests/phase10-5d3-n3-enrichment.py` | **PASS** | **`7/7 OK`**: phân hoạch `381 + 6 = 387` (+ `26` v1 bảo toàn), DAG liên batch, `132/132` biểu âm / `73` chữ + tách nhóm dễ nhầm, phủ nét hợp nhất sống `3.567/3.634` (`67` nét text cue / `31` chữ, `9` điểm giao 1 nét), CLI live `18` releases / `17` manifests → `630` primary (`N3: 381, N4: 166, N5: 83`), reject draft trên Release `#17`, synthetic sequential N3 `B1→B8`, 8 negative fail-closed gates, HTML SHA-256 & determinism |
+| 3 suite Python độc lập N5/N4 (`phase10-5d1-n5-audit.py` `10/10`, `phase10-5d1-n5-batches24.py` `7/7`, `phase10-5d2-n4-enrichment.py` `7/7`) | **PASS** | Toàn bộ chạy và PASS sau lần chỉnh sửa cuối (`0` fail, `0` error) |
+| 4 suite Playwright độc lập trước đó (`phase10-5c-mnemonic-ui-browser.cjs` `16/16`, `phase10-5d1-batch1-browser.cjs` `8/8`, `phase10-5d1-batches24-browser.cjs` `10/10`, `phase10-5d2-n4-batches15-browser.cjs` `10/10`) | **PASS** | Toàn bộ chạy và PASS (`0` errors, `0` HTTP, redirect `KANJI_EVIDENCE` để giữ nguyên evidence cũ) |
+| 5 lệnh kiểm định CLI (`mnemonic_catalog.py`, `mnemonic_n5_audit.py`, `mnemonic_n5_batches24.py`, `mnemonic_n4_enrichment.py`, `mnemonic_n3_enrichment.py` với `--check`) | **PASS** | Toàn bộ `PASS`; `publishedPrimary: 630` (`N3: 381, N4: 166, N5: 83`), `enrichmentNodes: 624`, `enrichmentItems: 1319`, `legacyIds: 7149`, `automaticApprovals: 0` |
+| `python tests/rebuild.py` & toàn vẹn HTML | **PASS** | Build lặp lại xác định tuyệt đối (`30.297.033` bytes, `SHA-256: 54b6a83fea7476e238abab585c79c44c02579f75b46b77179daff50ba4a66ecc`), stable HTML `086f620d0a38c56f472d0cde9a845b080020a8d852faf724fabcf526527809c6` |
+| `10` chữ `needs-evidence` thống nhất (`無・飲・飯・鳥・表・飛・馬・師・舞・僅`) | **NOT RUN** | Giữ nguyên trạng thái chưa xuất bản do thiếu chứng cứ KanjiVG non-partial / sai lệch nét |
 | Thẩm định ngôn ngữ độc lập bởi con người & Nghiên cứu ghi nhớ dài hạn | **NOT RUN** | Ngoài phạm vi Phase 10.5D.3 |
 | Mở rộng N2–N1, merge PR, deploy hoặc gắn tag | **NOT RUN** | Ngoài phạm vi Phase 10.5D.3 |
+
+## 5. Báo cáo Hoàn tất Xuất bản N3 Batches 1–8 (`10.5d3-n3-batch8-approved`)
+
+- **Quyết định phê duyệt của Owner:** [OWNER_APPROVAL.md](evidence/phase10.5d3/n3-batches18-approved/OWNER_APPROVAL.md) · [approval-record.json](evidence/phase10.5d3/n3-batches18-approved/approval-record.json) · [artifact.json](evidence/phase10.5d3/n3-batches18-approved/artifact.json).
+  - Phê duyệt nguyên văn **`381`** candidate active cuối cùng từ `OWNER_REVIEW_N3_BATCH1.md`..`OWNER_REVIEW_N3_BATCH8.md` tại commit `4711e43fb8426a143001c5491f0288f8c62ce453` (`review: approved`, `shapeReview: accepted`, `authority: owner`).
+  - **Phân biệt trạng thái N3 (`387` chữ):** **`381` active đã xuất bản** (`22` `shape-image` + `359` `component-association`) · **`26` bản v1 bị thay thế bị loại khỏi xuất bản** (`supersededV1ApprovedCount: 0`, giữ nguyên ID rev1 trong `data/mnemonic-catalog.json` & batch manifests) · **`6` chữ N3 ở `needs-evidence`** (`表・飛・馬・師・舞・僅`).
+- **Chuỗi Append-Only Releases `#10..#17` (`249 → 630` primary):**
+
+| Release | Catalog Version | Batch File (`SHA-256`) | Release Hash (`SHA-256`) | +Active | Tổng Primary |
+| :---: | --- | --- | --- | ---: | ---: |
+| `#10` | `10.5d3-n3-batch1-approved` | `data/mnemonic-enrichment-batches/10.5d3-n3-batch1.json` (`1af8784af388...`) | `b3d89a7a86a9...` | +47 | **296** |
+| `#11` | `10.5d3-n3-batch2-approved` | `data/mnemonic-enrichment-batches/10.5d3-n3-batch2.json` (`b58b8fb2c4c6...`) | `1aa7ec78808e...` | +50 | **346** |
+| `#12` | `10.5d3-n3-batch3-approved` | `data/mnemonic-enrichment-batches/10.5d3-n3-batch3.json` (`4d5a4f8e1139...`) | `499911e2fb01...` | +46 | **392** |
+| `#13` | `10.5d3-n3-batch4-approved` | `data/mnemonic-enrichment-batches/10.5d3-n3-batch4.json` (`eb801bf10e6b...`) | `5e543ea46f11...` | +46 | **438** |
+| `#14` | `10.5d3-n3-batch5-approved` | `data/mnemonic-enrichment-batches/10.5d3-n3-batch5.json` (`af65a27a4eb7...`) | `4e01ca255875...` | +47 | **485** |
+| `#15` | `10.5d3-n3-batch6-approved` | `data/mnemonic-enrichment-batches/10.5d3-n3-batch6.json` (`8540c3839375...`) | `d27411d55065...` | +47 | **532** |
+| `#16` | `10.5d3-n3-batch7-approved` | `data/mnemonic-enrichment-batches/10.5d3-n3-batch7.json` (`fe878eee5377...`) | `fd9cb0c5dcd5...` | +49 | **581** |
+| `#17` | `10.5d3-n3-batch8-approved` | `data/mnemonic-enrichment-batches/10.5d3-n3-batch8.json` (`bb0032b73e45...`) | `5947f29af397...` | +49 | **630** |
+
+- **Độ phủ toàn bộ N5–N3 sau xuất bản:** **`630/640`** primary hoạt động (`83/84` N5 · `166/169` N4 · `381/387` N3).
+- **Danh sách `10` chữ `needs-evidence` thống nhất còn giữ lại chưa xuất bản:**
+  - **N5 (1):** `無`
+  - **N4 (3):** `飲・飯・鳥`
+  - **N3 (6):** `表・飛・馬・師・舞・僅` (`僅`: `data/kanji.json` ghi `12` nét theo KANJIDIC2 trong khi `kanjivg.zip#kanji/050c5.svg` có `13` nét, `8/13 = 61.5%` full).
+- **Đối chiếu tiền lệ `理` & chỉ số phủ nét thực tế sau xuất bản:**
+  - Tiền lệ `理` (`kanji-7406`) được xác nhận chính xác thuộc **`10.5d2-n4-batch2-approved`** (Release `#6`, manifest `licensed-kai-n4-batch2`).
+  - `7` chữ giải quyết (`現・球・望・様・声・段・散`) đạt đúng phủ nét thành phần non-partial (`7/11`, `7/11`, `7/11`, `10/14`, `3/7`, `4/9`, `8/12`) với **`0` partial anchor** và cues mô tả nét còn lại rõ ràng.
+  - Toàn bộ `359` mục `component-association` N3 đạt `3.567/3.634` nét (`67` nét dùng text cue trên `31` chữ; đúng `9` chữ có `1` nét giao ranh giới `亡・識・曲・乗・制・職・互・局・産`; `0` đếm trùng tập con); `132/132` họ biểu âm có nguồn trên `73` chữ N3 hiển thị chính xác.

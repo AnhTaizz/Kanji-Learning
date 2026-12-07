@@ -5,6 +5,7 @@ import copy
 import json
 import sys
 from pathlib import Path
+from unittest.mock import patch
 
 SCRIPTS_DIR = Path(__file__).resolve().parent
 ROOT = SCRIPTS_DIR.parent
@@ -34,23 +35,49 @@ TAXONOMY_DISTINCTION = {
 }
 
 
+def _release9_reader(root):
+    root = Path(root)
+    orig_read = mc.read
+    full_h = orig_read(root / 'data/mnemonic-publication-history.json')
+    full_s = orig_read(root / 'data/mnemonic-publication-seal.json')
+
+    def _read(path):
+        name = Path(path).name
+        if name == 'mnemonic-publication-history.json':
+            return {'schemaVersion': 1, 'releases': copy.deepcopy(full_h['releases'][:10])}
+        if name == 'mnemonic-publication-seal.json':
+            return {'schemaVersion': 1, 'releaseHashes': copy.deepcopy(full_s['releaseHashes'][:10])}
+        return orig_read(path)
+
+    return _read
+
+
+def _release9_baseline(root, bundle, legacy):
+    root = Path(root)
+    prior_manifests = (
+        [mc.read(root / f'data/mnemonic-enrichment-batches/10.5d1-n5-batch{i}.json') for i in (1, 2, 3, 4)]
+        + [mc.read(root / f'data/mnemonic-enrichment-batches/10.5d2-n4-batch{i}.json') for i in (1, 2, 3, 4, 5)]
+    )
+    with patch.object(mc, 'read', _release9_reader(root)):
+        return mc.build_catalog(root, bundle, legacy, write=False, enrichment=prior_manifests, use_registry=False)
+
+
 def load_n3_inputs(root=ROOT):
     root = Path(root)
     bundle = mc.read(root / 'data/kanji.json')
     legacy = nb.load_mnemonic_variants(root, bundle)
-    base = mc.build_catalog(root, bundle, legacy, write=False)
-    reg = mc.read(root / 'data/mnemonic-enrichment-registry.json')
+    rel9 = _release9_baseline(root, bundle, legacy)
     return {
         'bundle': bundle,
         'legacy': legacy,
         'lock': mc.read(root / 'data/mnemonic-legacy-lock.json'),
         'curated': mc.read(root / 'data/mnemonic-engine-curated.json'),
         'learningCurated': mc.read(root / 'data/learning-curated.json'),
-        'registry': reg,
-        'queue': base['queue'],
-        'catalog': base['catalog'],
-        'published': base['published'],
-        'enrichmentMeta': base['enrichment'],
+        'registry': mc.read(root / 'data/mnemonic-enrichment-registry.json'),
+        'queue': rel9['queue'],
+        'catalog': rel9['catalog'],
+        'published': rel9['published'],
+        'enrichmentMeta': rel9['enrichment'],
         'extracts': mc.read(root / 'docs/research/phase10.5d3/n3-source-extracts.json'),
         'editorial': mc.read(root / 'docs/research/phase10.5d3/n3-editorial-batches.json'),
     }
@@ -880,7 +907,7 @@ def render_needs_evidence_markdown(editorial_doc, audit_doc, extracts, resolver)
         '',
         '## 1. 7 chữ N3 vừa được giải quyết (`resolved-needs-evidence`, `0` partial anchor)',
         '',
-        '- **Đối chiếu tiền lệ đã xuất bản `理` (`kanji-7406`, `10.5b-approved-1`):** `理` đạt `7/11` nét full (`里`, `63.6%`) + mô tả trực quan 4 nét ngọc bên trái (`partial 王` không gắn anchor) và giữ biểu âm nguồn `里 (リ)`.',
+        "- **Đối chiếu tiền lệ đã xuất bản `理` (`kanji-7406`, `10.5d2-n4-batch2-approved`, Release #6):** `理` đạt `7/11` nét full (`里`, `63.6%`) + mô tả trực quan 4 nét ngọc bên trái (`partial 王` không gắn anchor) và giữ biểu âm nguồn `里 (リ)`.",
         '- Trên cùng nguyên tắc không gắn partial anchor:',
         '  - **現** (`11s`): `見` full `7/11` nét (`63.6%`) + mô tả 4 nét ngọc bên trái (đối xứng trực tiếp `理`).',
         '  - **球** (`11s`): `求` full `7/11` nét (`63.6%`) + mô tả 4 nét ngọc bên trái + giữ 2 biểu âm nguồn `求 [キュウ]`.',
@@ -1203,11 +1230,14 @@ def build_outputs(root=ROOT):
     mc.require(sum(audit_doc['classificationCounts'].values()) == 387, 'Audit must cover exact 387 N3')
     mc.require(len(cand_by_nid) == 381 and len(ne_map) == 6, 'Expected 381 active candidates + 6 needs-evidence')
 
-    # Verify official multi-batch catalog pipeline compatibility against live Release #9 baseline (9 published + 8 draft N3)
-    published_manifests = [mc.read(root / m['path']) for m in inputs['registry']['manifests']]
-    mc.require(len(published_manifests) == 9, f'Expected 9 published manifests in registry, got {len(published_manifests)}')
+    # Verify official multi-batch catalog pipeline compatibility against Release #9 historical baseline (9 N5/N4 + 8 draft N3)
+    published_manifests = (
+        [mc.read(root / f'data/mnemonic-enrichment-batches/10.5d1-n5-batch{i}.json') for i in (1, 2, 3, 4)]
+        + [mc.read(root / f'data/mnemonic-enrichment-batches/10.5d2-n4-batch{i}.json') for i in (1, 2, 3, 4, 5)]
+    )
     all_manifests = published_manifests + [manifests[bk] for bk in BATCH_KEYS]
-    res = mc.build_catalog(root, bundle, inputs['legacy'], write=False, enrichment=all_manifests, use_registry=False)
+    with patch.object(mc, 'read', _release9_reader(root)):
+        res = mc.build_catalog(root, bundle, inputs['legacy'], write=False, enrichment=all_manifests, use_registry=False)
     catalog_out = res['catalog']
     mc.require(len(res['published']['items']) == 249, 'Official published count drifted from 249')
     mc.require(res['enrichment']['publishedByLevel'] == {'N4': 166, 'N5': 83}, 'Published level distribution drifted')

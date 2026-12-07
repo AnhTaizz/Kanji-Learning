@@ -1,0 +1,70 @@
+{
+  "catalogVersion": "10.5d3-n3-batch8-approved",
+  "shapeImagesChecked": 22,
+  "componentAssociationsChecked": 359,
+  "mnemonicAssociationAnchorsChecked": 524,
+  "phoneticCharsChecked": 73,
+  "phoneticClaimsChecked": 132,
+  "totalNewN3PrimariesChecked": 381,
+  "results": [
+    {
+      "name": "1. Actual HTML contains release 10.5d3-n3-batch8-approved with 630 primaries (83 N5 + 166 N4 + 381 N3), preserves 249 priors, excludes 26 v1 IDs and 10 needs-evidence",
+      "status": "PASS"
+    },
+    {
+      "name": "2. All 22 new N3 shape-image primaries render exact text, target anchor, SVG strokes and owner metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "3. All 359 N3 component-association primaries, 524 mnemonic-association anchors, union stroke highlights on 9 junctions, multi-occurrence 幾/選 and Quick Inspector",
+      "status": "PASS"
+    },
+    {
+      "name": "4. All 7 newly resolved chars (現・球・望・様・声・段・散) achieve exact non-partial component coverage with zero partial anchors",
+      "status": "PASS"
+    },
+    {
+      "name": "5. All 132 sourced phonetic claims across 73 N3 chars + N4/N3 families (丁/化/己/羊) render cleanly with attribution",
+      "status": "PASS"
+    },
+    {
+      "name": "6. Curated Comparison UI (未・末, 右・石, 金・全, 大・太・犬), Graph contextual navigation & Dictionary integration work cleanly",
+      "status": "PASS"
+    },
+    {
+      "name": "7. Desktop 1366x768 dark mode (識 junction + 身 shape-image) fit cleanly with zero horizontal overflow",
+      "status": "PASS"
+    },
+    {
+      "name": "8. Cold reads across all 381 new N3 primaries leave localStorage and FSRS uninitialized",
+      "status": "PASS"
+    },
+    {
+      "name": "9. Legacy ID/index, personal mnemonic, FSRS/archive and export/import survive across N3 + N4 + N5 + original 6",
+      "status": "PASS"
+    },
+    {
+      "name": "Mobile 390x844 light (未) & dark (様 + 羊/ヨウ) fit cleanly with zero horizontal overflow",
+      "status": "PASS"
+    },
+    {
+      "name": "10. Zero runtime HTTP requests and zero console/page errors across all 381 new N3 production primaries",
+      "status": "PASS"
+    }
+  ],
+  "screenshots": [
+    "1366-light-5E7E-kiku.png",
+    "1366-light-73FE-gen.png",
+    "1366-light-69D8-sama.png",
+    "1366-dark-8B58-shiki.png",
+    "1366-dark-8EAB-mi.png",
+    "390-light-672A-mi.png",
+    "390-dark-69D8-sama.png"
+  ],
+  "errors": [],
+  "http": [],
+  "summary": {
+    "pass": 11,
+    "fail": 0
+  }
+}

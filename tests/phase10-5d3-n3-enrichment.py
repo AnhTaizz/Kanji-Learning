@@ -55,7 +55,11 @@ class Phase105D3N3Tests(unittest.TestCase):
         cls.d_dir = ROOT / 'docs/research/phase10.5d3'
         cls.published_manifests = [
             mc.read(ROOT / m['path'])
-            for m in cls.inputs['registry']['manifests']
+            for m in cls.inputs['registry']['manifests'][:9]
+        ]
+        cls.published_n3_manifests = [
+            mc.read(ROOT / m['path'])
+            for m in cls.inputs['registry']['manifests'][9:]
         ]
         cls.n3_manifests = [
             mc.read(cls.d_dir / f'n3-batch{i}-enrichment-manifest.json')
@@ -158,14 +162,15 @@ class Phase105D3N3Tests(unittest.TestCase):
         self.assertIn('tách hoàn toàn độc lập', self.struct_conf['separationNotice'])
 
     def test_all_381_candidates_and_26_priors_pass_schema_union_coverage_and_zero_auto_approval(self):
-        res = mc.build_catalog(
-            ROOT,
-            self.inputs['bundle'],
-            self.inputs['legacy'],
-            write=False,
-            enrichment=self.published_manifests + self.n3_manifests,
-            use_registry=False,
-        )
+        with patch.object(mc, 'read', n3._release9_reader(ROOT)):
+            res = mc.build_catalog(
+                ROOT,
+                self.inputs['bundle'],
+                self.inputs['legacy'],
+                write=False,
+                enrichment=self.published_manifests + self.n3_manifests,
+                use_registry=False,
+            )
         self.assertEqual(len(res['published']['items']), 249)
         self.assertEqual(res['published']['catalogVersion'], '10.5d2-n4-batch5-approved')
 
@@ -226,25 +231,86 @@ class Phase105D3N3Tests(unittest.TestCase):
         proc_live = subprocess.run([sys.executable, 'scripts/mnemonic_catalog.py', '--check'], cwd=ROOT, capture_output=True, text=True, check=True)
         out_live = json.loads(proc_live.stdout)
         self.assertEqual(out_live['status'], 'PASS')
-        self.assertEqual(out_live['catalogVersion'], '10.5d2-n4-batch5-approved')
-        self.assertEqual(out_live['publishedPrimary'], 249)
-        self.assertEqual(out_live['publishedByLevel'], {'N4': 166, 'N5': 83})
+        self.assertEqual(out_live['catalogVersion'], '10.5d3-n3-batch8-approved')
+        self.assertEqual(out_live['publishedPrimary'], 630)
+        self.assertEqual(out_live['publishedByLevel'], {'N3': 381, 'N4': 166, 'N5': 83})
+        self.assertEqual(out_live['enrichmentNodes'], 624)
+        self.assertEqual(out_live['enrichmentItems'], 1319)
+        self.assertEqual(out_live['enrichmentPublishedPrimary'], 624)
 
+        hist = mc.read(ROOT / 'data/mnemonic-publication-history.json')
+        seal = mc.read(ROOT / 'data/mnemonic-publication-seal.json')
+        reg = mc.read(ROOT / 'data/mnemonic-enrichment-registry.json')
+        self.assertEqual(len(hist['releases']), 18)
+        self.assertEqual(len(seal['releaseHashes']), 18)
+        self.assertEqual(len(reg['manifests']), 17)
+        self.assertEqual([len(r['records']) for r in hist['releases'][9:]], [32, 47, 50, 46, 46, 47, 47, 49, 49])
+        self.assertEqual(sum(len(r['records']) for r in hist['releases'][:10]), 249)
+        self.assertEqual(sum(len(r['records']) for r in hist['releases']), 630)
+
+        published = mc.read(ROOT / 'data/mnemonic-published.json')
+        self.assertEqual(published['archive'], {})
+        prior_ids = {e['beforeId'] for e in self.summary['beforeAfterEdits']}
+        for pid in prior_ids:
+            self.assertNotIn(pid, published['items'])
+        for ch in NEEDS_EVIDENCE_6 | PRIOR_NEEDS_EVIDENCE_4:
+            nid = next(r['id'] for r in self.inputs['bundle']['records'] if r['character'] == ch)
+            self.assertNotIn(nid, published['nodes'])
+
+        # Independent live stroke-coverage & junction check on all 359 published N3 component-association primaries
+        by_nid = {r['id']: r for r in self.inputs['bundle']['records']}
+        n3_comp_items = [
+            it for it in published['items'].values()
+            if by_nid[it['nodeId']]['jlptLevel'] == 'N3' and it['classification'] == 'component-association'
+        ]
+        self.assertEqual(len(n3_comp_items), 359)
+        tot_union = 0
+        tot_strokes = 0
+        uncov_chars = set()
+        junctions = set()
+        for it in n3_comp_items:
+            ch = by_nid[it['nodeId']]['character']
+            cov = n3.compute_union_stroke_coverage(it, by_nid[it['nodeId']], self.resolver)
+            tot_union += cov['unionStrokeCount']
+            tot_strokes += cov['glyphStrokeCount']
+            if cov['uncoveredStrokeCount'] > 0:
+                uncov_chars.add(ch)
+            if cov['overlapStrokeCount'] == 1:
+                junctions.add(ch)
+            self.assertLessEqual(cov['overlapStrokeCount'], 1)
+            for a in it['anchorSpans']:
+                if a['referenceKind'] != 'target':
+                    for oid in a['occurrenceIds']:
+                        occ = next(o for o in self.resolver.dossier(it['nodeId'])['components'] if o['occurrenceId'] == oid)
+                        self.assertFalse(occ['partial'])
+        self.assertEqual(tot_union, 3567)
+        self.assertEqual(tot_strokes, 3634)
+        self.assertEqual(len(uncov_chars), 31)
+        self.assertEqual(tot_strokes - tot_union, 67)
+        self.assertEqual(junctions, {'亡', '識', '曲', '乗', '制', '職', '互', '局', '産'})
+        expected_resolved_cov = {'現': (7, 11), '球': (7, 11), '望': (7, 11), '様': (10, 14), '声': (3, 7), '段': (4, 9), '散': (8, 12)}
+        for ch, (exp_union, exp_total) in expected_resolved_cov.items():
+            nid = next(r['id'] for r in self.inputs['bundle']['records'] if r['character'] == ch)
+            it = published['items'][published['nodes'][nid]['preferredPrimaryId']]
+            cov = n3.compute_union_stroke_coverage(it, by_nid[nid], self.resolver)
+            self.assertEqual((cov['unionStrokeCount'], cov['glyphStrokeCount']), (exp_union, exp_total))
+            self.assertEqual(cov['overlapStrokeCount'], 0)
+
+        # Stacking unapproved draft N3 manifests on top of live Release #17 fails closed
         cmd = [sys.executable, 'scripts/mnemonic_catalog.py', '--check']
         for m in self.inputs['registry']['manifests']:
             cmd += ['--enrichment', m['path']]
-        for i in range(1, 9):
-            cmd += ['--enrichment', f'docs/research/phase10.5d3/n3-batch{i}-enrichment-manifest.json']
-        proc_stacked = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True, check=True)
-        out_stacked = json.loads(proc_stacked.stdout)
-        self.assertEqual(out_stacked['status'], 'PASS')
-        self.assertEqual(out_stacked['publishedPrimary'], 249)
-        self.assertEqual(out_stacked['publishedByLevel'], {'N4': 166, 'N5': 83})
-        self.assertEqual(out_stacked['enrichmentNodes'], 243 + 381)
+        cmd += ['--enrichment', 'docs/research/phase10.5d3/n3-batch1-enrichment-manifest.json']
+        proc_stacked = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True)
+        self.assertNotEqual(proc_stacked.returncode, 0)
 
     def test_isolated_synthetic_sequential_n3_publication_b1_to_b8_preserves_releases_and_legacy(self):
-        prev_hist = mc.read(ROOT / 'data/mnemonic-publication-history.json')
-        prev_seal = mc.read(ROOT / 'data/mnemonic-publication-seal.json')
+        prev_hist_full = mc.read(ROOT / 'data/mnemonic-publication-history.json')
+        prev_seal_full = mc.read(ROOT / 'data/mnemonic-publication-seal.json')
+        prev_hist = copy.deepcopy(prev_hist_full)
+        prev_seal = copy.deepcopy(prev_seal_full)
+        prev_hist['releases'] = prev_hist['releases'][:10]
+        prev_seal['releaseHashes'] = prev_seal['releaseHashes'][:10]
         self.assertEqual(len(prev_hist['releases']), 10)
         hist = copy.deepcopy(prev_hist)
         seal = copy.deepcopy(prev_seal)
@@ -314,46 +380,47 @@ class Phase105D3N3Tests(unittest.TestCase):
     def test_negative_gates_fail_closed(self):
         resolver = self.resolver
 
-        # 1. N2 / N1 scopeLevels fail closed
-        for bad_level in ('N2', 'N1'):
-            m_bad = copy.deepcopy(self.n3_manifests[0])
-            m_bad['scopeLevels'] = [bad_level]
+        with patch.object(mc, 'read', n3._release9_reader(ROOT)):
+            # 1. N2 / N1 scopeLevels fail closed
+            for bad_level in ('N2', 'N1'):
+                m_bad = copy.deepcopy(self.n3_manifests[0])
+                m_bad['scopeLevels'] = [bad_level]
+                with self.assertRaises((ValueError, SystemExit)):
+                    mc.build_catalog(ROOT, self.inputs['bundle'], self.inputs['legacy'], write=False, enrichment=self.published_manifests + [m_bad], use_registry=False)
+
+            # 2. N3 item placed inside N5/N4-only scopeLevels fails closed
+            m_wrong_scope = copy.deepcopy(self.n3_manifests[0])
+            m_wrong_scope['scopeLevels'] = ['N4']
             with self.assertRaises((ValueError, SystemExit)):
-                mc.build_catalog(ROOT, self.inputs['bundle'], self.inputs['legacy'], write=False, enrichment=self.published_manifests + [m_bad], use_registry=False)
+                mc.build_catalog(ROOT, self.inputs['bundle'], self.inputs['legacy'], write=False, enrichment=self.published_manifests + [m_wrong_scope], use_registry=False)
 
-        # 2. N3 item placed inside N5/N4-only scopeLevels fails closed
-        m_wrong_scope = copy.deepcopy(self.n3_manifests[0])
-        m_wrong_scope['scopeLevels'] = ['N4']
-        with self.assertRaises((ValueError, SystemExit)):
-            mc.build_catalog(ROOT, self.inputs['bundle'], self.inputs['legacy'], write=False, enrichment=self.published_manifests + [m_wrong_scope], use_registry=False)
+            # 3. Unowned approval fails closed
+            m_unowned = copy.deepcopy(self.n3_manifests[0])
+            m_unowned['items'][0]['review']['status'] = 'approved'
+            m_unowned['items'][0]['review']['authority'] = 'assistant-screening'
+            m_unowned['items'][0]['review']['decisionRef'] = ''
+            with self.assertRaises((ValueError, SystemExit)):
+                mc.build_catalog(ROOT, self.inputs['bundle'], self.inputs['legacy'], write=False, enrichment=self.published_manifests + [m_unowned], use_registry=False)
 
-        # 3. Unowned approval fails closed
-        m_unowned = copy.deepcopy(self.n3_manifests[0])
-        m_unowned['items'][0]['review']['status'] = 'approved'
-        m_unowned['items'][0]['review']['authority'] = 'assistant-screening'
-        m_unowned['items'][0]['review']['decisionRef'] = ''
-        with self.assertRaises((ValueError, SystemExit)):
-            mc.build_catalog(ROOT, self.inputs['bundle'], self.inputs['legacy'], write=False, enrichment=self.published_manifests + [m_unowned], use_registry=False)
+            # 4. Tampered derivation sha256 fails closed
+            m_hash = copy.deepcopy(self.n3_manifests[0])
+            m_hash['items'][0]['derivation']['originalTextSha256'] = '0' * 64
+            with self.assertRaises((ValueError, SystemExit)):
+                mc.build_catalog(ROOT, self.inputs['bundle'], self.inputs['legacy'], write=False, enrichment=self.published_manifests + [m_hash], use_registry=False)
 
-        # 4. Tampered derivation sha256 fails closed
-        m_hash = copy.deepcopy(self.n3_manifests[0])
-        m_hash['items'][0]['derivation']['originalTextSha256'] = '0' * 64
-        with self.assertRaises((ValueError, SystemExit)):
-            mc.build_catalog(ROOT, self.inputs['bundle'], self.inputs['legacy'], write=False, enrichment=self.published_manifests + [m_hash], use_registry=False)
+            # 5. Tampered sourceRegistrySha256 fails closed
+            m_reg_hash = copy.deepcopy(self.n3_manifests[0])
+            m_reg_hash['sourceRegistrySha256'] = '0' * 64
+            with self.assertRaises((ValueError, SystemExit)):
+                mc.build_catalog(ROOT, self.inputs['bundle'], self.inputs['legacy'], write=False, enrichment=self.published_manifests + [m_reg_hash], use_registry=False)
 
-        # 5. Tampered sourceRegistrySha256 fails closed
-        m_reg_hash = copy.deepcopy(self.n3_manifests[0])
-        m_reg_hash['sourceRegistrySha256'] = '0' * 64
-        with self.assertRaises((ValueError, SystemExit)):
-            mc.build_catalog(ROOT, self.inputs['bundle'], self.inputs['legacy'], write=False, enrichment=self.published_manifests + [m_reg_hash], use_registry=False)
-
-        # 6. Partial component anchor fails closed (e.g. 現 partial 王 = glyph-073fe:o1)
-        m_partial = copy.deepcopy(self.n3_manifests[6])
-        gen_it = next(x for x in m_partial['items'] if x['nodeId'] == 'kanji-73FE')
-        comp_span = next(a for a in gen_it['anchorSpans'] if a['referenceKind'] != 'target')
-        comp_span['occurrenceIds'] = ['glyph-073fe:o1']
-        with self.assertRaises((ValueError, SystemExit)):
-            mc.build_catalog(ROOT, self.inputs['bundle'], self.inputs['legacy'], write=False, enrichment=self.published_manifests + [m_partial], use_registry=False)
+            # 6. Partial component anchor fails closed (e.g. 現 partial 王 = glyph-073fe:o1)
+            m_partial = copy.deepcopy(self.n3_manifests[6])
+            gen_it = next(x for x in m_partial['items'] if x['nodeId'] == 'kanji-73FE')
+            comp_span = next(a for a in gen_it['anchorSpans'] if a['referenceKind'] != 'target')
+            comp_span['occurrenceIds'] = ['glyph-073fe:o1']
+            with self.assertRaises((ValueError, SystemExit)):
+                mc.build_catalog(ROOT, self.inputs['bundle'], self.inputs['legacy'], write=False, enrichment=self.published_manifests + [m_partial], use_registry=False)
 
         # 7. Pilot / default validate_item still rejects N3 outside N5-N4 scope
         with self.assertRaises((ValueError, SystemExit)):
@@ -369,7 +436,7 @@ class Phase105D3N3Tests(unittest.TestCase):
         self.assertEqual(json.loads(proc.stdout)['status'], 'PASS')
         self.assertEqual(
             mc.file_hash(ROOT / 'Kanji_N5-N1_Workspace.html'),
-            'e90be599f5e99ad41d4e3c22b41c8168b0bd4f291e21b5775f72d7e20fd8b52a',
+            '54b6a83fea7476e238abab585c79c44c02579f75b46b77179daff50ba4a66ecc',
         )
         stable_html = ROOT.parents[1] / '.work/stable-v0.10.4.1/Kanji_N5-N1_Workspace.html'
         if stable_html.exists():

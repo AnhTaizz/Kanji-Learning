@@ -209,12 +209,12 @@ class Phase105D2N4Tests(unittest.TestCase):
         proc_live = subprocess.run([sys.executable, 'scripts/mnemonic_catalog.py', '--check'], cwd=ROOT, capture_output=True, text=True, check=True)
         out_live = json.loads(proc_live.stdout)
         self.assertEqual(out_live['status'], 'PASS')
-        self.assertEqual(out_live['catalogVersion'], '10.5d2-n4-batch5-approved')
-        self.assertEqual(out_live['publishedPrimary'], 249)
-        self.assertEqual(out_live['publishedByLevel'], {'N4': 166, 'N5': 83})
-        self.assertEqual(out_live['enrichmentNodes'], 79 + 164)
-        self.assertEqual(out_live['enrichmentItems'], 170 + 164 + 197)
-        self.assertEqual(out_live['enrichmentPublishedPrimary'], 79 + 164)
+        self.assertEqual(out_live['catalogVersion'], '10.5d3-n3-batch8-approved')
+        self.assertEqual(out_live['publishedPrimary'], 630)
+        self.assertEqual(out_live['publishedByLevel'], {'N3': 381, 'N4': 166, 'N5': 83})
+        self.assertEqual(out_live['enrichmentNodes'], 79 + 164 + 381)
+        self.assertEqual(out_live['enrichmentItems'], 170 + 164 + 197 + 407 + 381)
+        self.assertEqual(out_live['enrichmentPublishedPrimary'], 79 + 164 + 381)
 
         cmd = [sys.executable, 'scripts/mnemonic_catalog.py', '--check']
         for i in (1, 2, 3, 4):
@@ -335,7 +335,7 @@ class Phase105D2N4Tests(unittest.TestCase):
         self.assertEqual(json.loads(proc.stdout)['status'], 'PASS')
         self.assertEqual(
             mc.file_hash(ROOT / 'Kanji_N5-N1_Workspace.html'),
-            'e90be599f5e99ad41d4e3c22b41c8168b0bd4f291e21b5775f72d7e20fd8b52a',
+            '54b6a83fea7476e238abab585c79c44c02579f75b46b77179daff50ba4a66ecc',
         )
         stable_html = ROOT.parents[1] / '.work/stable-v0.10.4.1/Kanji_N5-N1_Workspace.html'
         if stable_html.exists():

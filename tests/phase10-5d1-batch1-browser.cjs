@@ -76,7 +76,7 @@ async function check(name, run) {
       await page.locator('.tile').first().waitFor();
       const rawStore = await page.evaluate(() => localStorage.getItem(STORE));
 
-      await check('Actual HTML contains release 10.5d2-n4-batch5-approved preserving all 6 originals and 20 Batch-1 primaries', async () => {
+      await check('Actual HTML contains release 10.5d3-n3-batch8-approved preserving all 6 originals and 20 Batch-1 primaries', async () => {
         const info = await page.evaluate(() => {
           const data = JSON.parse(document.getElementById('mnemonicCatalogDataset').textContent);
           const levels = {};
@@ -88,11 +88,11 @@ async function check(name, run) {
           }
           return { version: data.catalogVersion, itemCount: Object.keys(data.items).length, nodeCount: Object.keys(data.nodes).length, archive: data.archive, levels, chars };
         });
-        assert.equal(info.version, '10.5d2-n4-batch5-approved');
-        assert.equal(info.itemCount, 249);
-        assert.equal(info.nodeCount, 249);
+        assert.equal(info.version, '10.5d3-n3-batch8-approved');
+        assert.equal(info.itemCount, 630);
+        assert.equal(info.nodeCount, 630);
         assert.deepEqual(info.archive, {});
-        assert.deepEqual(info.levels, { N4: 166, N5: 83 });
+        assert.deepEqual(info.levels, { N3: 381, N4: 166, N5: 83 });
         for (const [ch, txt] of Object.entries(FIRST_SIX)) {
           assert.equal(info.chars[ch], txt);
         }

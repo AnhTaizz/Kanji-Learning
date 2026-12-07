@@ -1,1 +1,92 @@
-{"schemaVersion":1,"baselineCommit":"791d3eec339726b7773190df06a68d4efd7295ce","activeCatalogVersion":"10.5d2-n4-batch5-approved","manifests":[{"manifestVersion":"10.5d1-n5-batch1","path":"data/mnemonic-enrichment-batches/10.5d1-n5-batch1.json","sha256":"13a6e77086aa269679cec503bffcd52c34f1014df743d573caf313d9d6285209"},{"manifestVersion":"10.5d1-n5-batch2","path":"data/mnemonic-enrichment-batches/10.5d1-n5-batch2.json","sha256":"82fea330393db6875738aa63f2cdc29d1f8f04d81a5d1577f9fa19150681d6c6"},{"manifestVersion":"10.5d1-n5-batch3","path":"data/mnemonic-enrichment-batches/10.5d1-n5-batch3.json","sha256":"a70c89b4692fd98b29239dbc897ee1498deeabccf57c5fc4782d89b5ef0746d6"},{"manifestVersion":"10.5d1-n5-batch4","path":"data/mnemonic-enrichment-batches/10.5d1-n5-batch4.json","sha256":"c51fb4bf251c055662e3aab48b4589193bc3229f5dd715e1021cecbf7102c1f9"},{"manifestVersion":"10.5d2-n4-batch1","path":"data/mnemonic-enrichment-batches/10.5d2-n4-batch1.json","sha256":"b4320eb932a2624b2d112c0466ff1017e57a27975af8465e0b0e01da07bee74c"},{"manifestVersion":"10.5d2-n4-batch2","path":"data/mnemonic-enrichment-batches/10.5d2-n4-batch2.json","sha256":"e8b8e244aa73df4bc9d250685cc6e525cfdfbd73ed6912996d11a07af550673f"},{"manifestVersion":"10.5d2-n4-batch3","path":"data/mnemonic-enrichment-batches/10.5d2-n4-batch3.json","sha256":"5cc562a27306648ae623f7d33c9618d08bee907dc837eebde0f53d1969125083"},{"manifestVersion":"10.5d2-n4-batch4","path":"data/mnemonic-enrichment-batches/10.5d2-n4-batch4.json","sha256":"ab91071906516cb63f1ef089c22e6c3240aa4b64178a7b5dc4d23668e357b00e"},{"manifestVersion":"10.5d2-n4-batch5","path":"data/mnemonic-enrichment-batches/10.5d2-n4-batch5.json","sha256":"2dd9deedf67fbc03a17e811cba7f5217b47acc627b7e5c77b96944a74dc6981e"}]}
+{
+  "schemaVersion": 1,
+  "baselineCommit": "791d3eec339726b7773190df06a68d4efd7295ce",
+  "activeCatalogVersion": "10.5d3-n3-batch8-approved",
+  "manifests": [
+    {
+      "manifestVersion": "10.5d1-n5-batch1",
+      "path": "data/mnemonic-enrichment-batches/10.5d1-n5-batch1.json",
+      "sha256": "13a6e77086aa269679cec503bffcd52c34f1014df743d573caf313d9d6285209"
+    },
+    {
+      "manifestVersion": "10.5d1-n5-batch2",
+      "path": "data/mnemonic-enrichment-batches/10.5d1-n5-batch2.json",
+      "sha256": "82fea330393db6875738aa63f2cdc29d1f8f04d81a5d1577f9fa19150681d6c6"
+    },
+    {
+      "manifestVersion": "10.5d1-n5-batch3",
+      "path": "data/mnemonic-enrichment-batches/10.5d1-n5-batch3.json",
+      "sha256": "a70c89b4692fd98b29239dbc897ee1498deeabccf57c5fc4782d89b5ef0746d6"
+    },
+    {
+      "manifestVersion": "10.5d1-n5-batch4",
+      "path": "data/mnemonic-enrichment-batches/10.5d1-n5-batch4.json",
+      "sha256": "c51fb4bf251c055662e3aab48b4589193bc3229f5dd715e1021cecbf7102c1f9"
+    },
+    {
+      "manifestVersion": "10.5d2-n4-batch1",
+      "path": "data/mnemonic-enrichment-batches/10.5d2-n4-batch1.json",
+      "sha256": "b4320eb932a2624b2d112c0466ff1017e57a27975af8465e0b0e01da07bee74c"
+    },
+    {
+      "manifestVersion": "10.5d2-n4-batch2",
+      "path": "data/mnemonic-enrichment-batches/10.5d2-n4-batch2.json",
+      "sha256": "e8b8e244aa73df4bc9d250685cc6e525cfdfbd73ed6912996d11a07af550673f"
+    },
+    {
+      "manifestVersion": "10.5d2-n4-batch3",
+      "path": "data/mnemonic-enrichment-batches/10.5d2-n4-batch3.json",
+      "sha256": "5cc562a27306648ae623f7d33c9618d08bee907dc837eebde0f53d1969125083"
+    },
+    {
+      "manifestVersion": "10.5d2-n4-batch4",
+      "path": "data/mnemonic-enrichment-batches/10.5d2-n4-batch4.json",
+      "sha256": "ab91071906516cb63f1ef089c22e6c3240aa4b64178a7b5dc4d23668e357b00e"
+    },
+    {
+      "manifestVersion": "10.5d2-n4-batch5",
+      "path": "data/mnemonic-enrichment-batches/10.5d2-n4-batch5.json",
+      "sha256": "2dd9deedf67fbc03a17e811cba7f5217b47acc627b7e5c77b96944a74dc6981e"
+    },
+    {
+      "manifestVersion": "10.5d3-n3-batch1",
+      "path": "data/mnemonic-enrichment-batches/10.5d3-n3-batch1.json",
+      "sha256": "1af8784af38848b52dbdf506ad53dce9b039540d15d1fe4b2b06563003c6f59d"
+    },
+    {
+      "manifestVersion": "10.5d3-n3-batch2",
+      "path": "data/mnemonic-enrichment-batches/10.5d3-n3-batch2.json",
+      "sha256": "b58b8fb2c4c6a47fef2ee9e96d6d3909aa455b1d5f50b616f20f0b0d5614095f"
+    },
+    {
+      "manifestVersion": "10.5d3-n3-batch3",
+      "path": "data/mnemonic-enrichment-batches/10.5d3-n3-batch3.json",
+      "sha256": "4d5a4f8e11397a8e1574912bc0d687f430be88e623e8c134c566c0a7e71919c7"
+    },
+    {
+      "manifestVersion": "10.5d3-n3-batch4",
+      "path": "data/mnemonic-enrichment-batches/10.5d3-n3-batch4.json",
+      "sha256": "eb801bf10e6b0662af80f50a26c0c5d7b60ab760a7630d7a209bda3342f7c140"
+    },
+    {
+      "manifestVersion": "10.5d3-n3-batch5",
+      "path": "data/mnemonic-enrichment-batches/10.5d3-n3-batch5.json",
+      "sha256": "af65a27a4eb7f9a51fec63c7c352b149d05177878acdf54f2e50efffeafb6a9b"
+    },
+    {
+      "manifestVersion": "10.5d3-n3-batch6",
+      "path": "data/mnemonic-enrichment-batches/10.5d3-n3-batch6.json",
+      "sha256": "8540c3839375be6451fd6c248a9e8c1eeb8d44e6cc5d7e0d9a766d42bd67a588"
+    },
+    {
+      "manifestVersion": "10.5d3-n3-batch7",
+      "path": "data/mnemonic-enrichment-batches/10.5d3-n3-batch7.json",
+      "sha256": "fe878eee537763c7f19797b7e170e8babf812010de896d4df994ce01dde0e249"
+    },
+    {
+      "manifestVersion": "10.5d3-n3-batch8",
+      "path": "data/mnemonic-enrichment-batches/10.5d3-n3-batch8.json",
+      "sha256": "bb0032b73e45a9d4bce64d0178b9c6db9a36139b12003ed304675e648b401e16"
+    }
+  ]
+}

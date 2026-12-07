@@ -1,21 +1,23 @@
 {
   "schemaVersion": 1,
-  "phase": "10.5D.3-final-n3-editorial-review",
+  "phase": "10.5D.3-publish-n3-batches18",
   "baselineCommit": "98c5d954b99a562e82bf561045f6a8cfb6330b56",
-  "reviewBaselineCommit": "6965b4ea1e09cbfe2ce2c8f57033505ac7bb7054",
-  "activePublishedRelease": "10.5d2-n4-batch5-approved",
-  "publishedPrimaryCount": 249,
+  "reviewBaselineCommit": "4711e43fb8426a143001c5491f0288f8c62ce453",
+  "activePublishedRelease": "10.5d3-n3-batch8-approved",
+  "publishedPrimaryCount": 630,
   "publishedByLevel": {
     "N5": 83,
-    "N4": 166
+    "N4": 166,
+    "N3": 381
   },
+  "releaseCount": 18,
+  "manifestCount": 17,
   "legacyIdsPreserved": 7149,
   "automaticApprovals": 0,
-  "publishedPrimaryChanges": 0,
   "externalLlmApiCalls": 0,
   "n3Summary": {
     "total": 387,
-    "candidatesActive": 381,
+    "publishedActive": 381,
     "retainedUnchanged": 348,
     "editedReview": 26,
     "preservedPriorV1": 26,
@@ -42,8 +44,8 @@
     "mnemonicAssociationAnchors": 524,
     "eligiblePhoneticClaimsTotal": 132,
     "eligiblePhoneticUniqueCharsTotal": 73,
-    "eligiblePhoneticClaimsInCandidates": 132,
-    "eligiblePhoneticUniqueCharsInCandidates": 73,
+    "eligiblePhoneticClaimsPublished": 132,
+    "eligiblePhoneticUniqueCharsPublished": 73,
     "eligiblePhoneticClaimsInNeedsEvidence": 0,
     "curatedConfusionGroupsTouchingN3": 9,
     "algorithmicSimilarCharsInN3": 119,
@@ -53,28 +55,51 @@
       "totalUnionStrokes": 3567,
       "totalSumOccurrenceStrokes": 3576,
       "totalGlyphStrokes": 3634,
-      "overlappingCandidatesCount": 9
+      "uncoveredStrokesWithTextCues": 67,
+      "uncoveredCharsCount": 31,
+      "singleStrokeBoundaryJunctionsCount": 9,
+      "singleStrokeBoundaryJunctionChars": [
+        "亡",
+        "識",
+        "曲",
+        "乗",
+        "制",
+        "職",
+        "互",
+        "局",
+        "産"
+      ],
+      "nestedSubsetDoubleCounts": 0,
+      "resolvedNeedsEvidenceCount": 7,
+      "resolvedNeedsEvidenceChars": [
+        "現",
+        "球",
+        "望",
+        "様",
+        "声",
+        "段",
+        "散"
+      ],
+      "resolvedPartialAnchorsCount": 0
     }
   },
   "artifactHashes": {
-    "Kanji_N5-N1_Workspace.html": "e90be599f5e99ad41d4e3c22b41c8168b0bd4f291e21b5775f72d7e20fd8b52a",
+    "Kanji_N5-N1_Workspace.html": "54b6a83fea7476e238abab585c79c44c02579f75b46b77179daff50ba4a66ecc",
     "stableHtml": "086f620d0a38c56f472d0cde9a845b080020a8d852faf724fabcf526527809c6",
-    "scripts/mnemonic_n3_enrichment.py": "0499d28ef2e1bc5b17be34172aafb3ae309669b8aa2393f0d208073eee243411",
-    "docs/research/phase10.5d3/n3-editorial-batches.json": "9c0159de4a2785c33aa9a936707acc02b548a054ee3e9cb08b4757378fd46199",
-    "docs/research/phase10.5d3/n3-source-extracts.json": "bfecc4b7c1eda47e0bf8b4e1090e2c9cf4462fa75cb942fd8de8577c1973af1b",
-    "docs/research/phase10.5d3/n3-audit-387.json": "1c93cf8da7f1a626804f73f6a33c52de164a41a8597d821e783942a3b2922237",
-    "docs/research/phase10.5d3/n3-dependency-order.json": "51d2d7cf3a907b4fb0343b35962d0682d7d8e944d9079695d813fdeead96c151",
-    "docs/research/phase10.5d3/n3-phonetic-families.json": "88234288845bd15d4646b3afe46f590332610689ad1c33015aad1a88d842fc13",
-    "docs/research/phase10.5d3/n3-structural-confusable-groups.json": "855d2933a2a3a4faa0303e80c8677b56bcec3cdeaa0b0d7928373c993d83a749",
-    "docs/research/phase10.5d3/n3-enrichment-summary.json": "bd7dfe03abdb38f39284e9d04141ea282c243da035a6ae3dd62ab82491e8c11b",
-    "docs/research/phase10.5d3/n3-batch1-enrichment-manifest.json": "9703da5ae42d9d564b91958bee332a717e3b33845f8c1c457f27dd79f5b59993",
-    "docs/research/phase10.5d3/n3-batch2-enrichment-manifest.json": "0d603d3bb2de0016ab677fa034c1a218af5258ccb02b7ecf671fb78197f5d8ec",
-    "docs/research/phase10.5d3/n3-batch3-enrichment-manifest.json": "4f05b391198ef39e7b222a1cbd1fe3a568fff1169bd7ce6ba5b31abf6e557867",
-    "docs/research/phase10.5d3/n3-batch4-enrichment-manifest.json": "e75b28c9b6244c75acb2f92c365878cb0d06ad0e0ab6f48adc9b5d4eb3c612d2",
-    "docs/research/phase10.5d3/n3-batch5-enrichment-manifest.json": "e0dd0a337e75894684bbc2963cff4649d5b78c42b4f5237294379c0c1260c65e",
-    "docs/research/phase10.5d3/n3-batch6-enrichment-manifest.json": "feb4b4768376a3dfbbe941e0fc1e3011da1b4583194dd7331c4203029850763c",
-    "docs/research/phase10.5d3/n3-batch7-enrichment-manifest.json": "6f84f6f4785c892afffe63f3ae7282b553c253a47d6dd52c2475367796673e04",
-    "docs/research/phase10.5d3/n3-batch8-enrichment-manifest.json": "72ac90bc0188e72683003c98a66d25f5d4d729fb8f414b7aa25d33bab8bdfa53",
+    "scripts/mnemonic_n3_enrichment.py": "e92b4b04b20d0b2bea7ee36541456044999ff7d99f07085b64866107e7ceedeb",
+    "data/mnemonic-enrichment-registry.json": "d135556522be2612c5b22d004eff8cec44da55d07971d196855761445db4cbc0",
+    "data/mnemonic-publication-history.json": "447f7c5654cb7f3a5bb49db01fcf882dfc0a0f652100511545bee723eb0c80c0",
+    "data/mnemonic-publication-seal.json": "c042768d8c2d083e6974ec0736e7a549e2c1b20a5e0209ec0901643cbe7bee0f",
+    "data/mnemonic-catalog.json": "a82a9b58089fef888437ce2c1076cd42fa9eac5e34b2a48e85b874d11984f31d",
+    "data/mnemonic-published.json": "630bb08c350bde8d3585ff47c432ff87d88d913774732e483cc31d081e8c18ab",
+    "data/mnemonic-enrichment-batches/10.5d3-n3-batch1.json": "1af8784af38848b52dbdf506ad53dce9b039540d15d1fe4b2b06563003c6f59d",
+    "data/mnemonic-enrichment-batches/10.5d3-n3-batch2.json": "b58b8fb2c4c6a47fef2ee9e96d6d3909aa455b1d5f50b616f20f0b0d5614095f",
+    "data/mnemonic-enrichment-batches/10.5d3-n3-batch3.json": "4d5a4f8e11397a8e1574912bc0d687f430be88e623e8c134c566c0a7e71919c7",
+    "data/mnemonic-enrichment-batches/10.5d3-n3-batch4.json": "eb801bf10e6b0662af80f50a26c0c5d7b60ab760a7630d7a209bda3342f7c140",
+    "data/mnemonic-enrichment-batches/10.5d3-n3-batch5.json": "af65a27a4eb7f9a51fec63c7c352b149d05177878acdf54f2e50efffeafb6a9b",
+    "data/mnemonic-enrichment-batches/10.5d3-n3-batch6.json": "8540c3839375be6451fd6c248a9e8c1eeb8d44e6cc5d7e0d9a766d42bd67a588",
+    "data/mnemonic-enrichment-batches/10.5d3-n3-batch7.json": "fe878eee537763c7f19797b7e170e8babf812010de896d4df994ce01dde0e249",
+    "data/mnemonic-enrichment-batches/10.5d3-n3-batch8.json": "bb0032b73e45a9d4bce64d0178b9c6db9a36139b12003ed304675e648b401e16",
     "docs/research/phase10.5d3/OWNER_REVIEW_N3_BATCH1.md": "e09b692217995b48b7b925c56b2f569af7883e8feb5238116fc25bb9f3fd2e90",
     "docs/research/phase10.5d3/OWNER_REVIEW_N3_BATCH2.md": "afc9e89ce030a02ce678f2ae3b0f5565aab9fed0d4cd102d8837438886e69988",
     "docs/research/phase10.5d3/OWNER_REVIEW_N3_BATCH3.md": "796ff9d07c6bdbcac16391db18ae9dddd8929aa869149a764c294e49e04509cb",
@@ -85,32 +110,92 @@
     "docs/research/phase10.5d3/OWNER_REVIEW_N3_BATCH8.md": "6534b6290f4c883cd107715b7888f82d5c27b37966d50239cdc0b46c653048be"
   },
   "checks": [
-    {"command": "python tests/phase10-5d3-n3-enrichment.py", "status": "PASS", "summary": "Ran 7 tests OK (381 active + 26 v1 priors + 6 needs-evidence = 387, cross-batch DAG, 132/132 phonetic claims / 73 chars, exact union stroke coverage, 9+8 CLI check -> 249 primaries / 624 enrichmentNodes, synthetic sequential N3 B1..B8 249->630 preserving Releases #0..#9 & 7149 legacy IDs, 8 negative fail-closed gates, deterministic check + HTML preservation)"},
-    {"command": "python scripts/mnemonic_n3_enrichment.py --check", "status": "PASS", "summary": "28/28 deterministic N3 deliverables verified"},
-    {"command": "python scripts/mnemonic_catalog.py --check", "status": "PASS", "summary": "Live Release #9 verified (249 primaries: 83 N5 + 166 N4, 7149 legacy IDs)"},
-    {"command": "python scripts/mnemonic_catalog.py --check --enrichment [9 published + 8 draft N3]", "status": "PASS", "summary": "624 enrichmentNodes, 938 enrichmentItems, publishedPrimary remains 249"},
-    {"command": "python scripts/mnemonic_n5_audit.py --check", "status": "PASS", "summary": "N5 Batch 1 deterministic check"},
-    {"command": "python scripts/mnemonic_n5_batches24.py --check", "status": "PASS", "summary": "N5 Batches 2-4 deterministic check"},
-    {"command": "python scripts/mnemonic_n4_enrichment.py --check", "status": "PASS", "summary": "N4 Batches 1-5 deterministic check"},
-    {"command": "python tests/mnemonic-catalog.py", "status": "PASS", "summary": "Ran 26 tests OK"},
-    {"command": "python tests/dictionary-integration.py", "status": "PASS", "summary": "Ran 6 tests OK"},
-    {"command": "python tests/phase10-5d1-n5-audit.py", "status": "PASS", "summary": "Ran 10 tests OK"},
-    {"command": "python tests/phase10-5d1-n5-batches24.py", "status": "PASS", "summary": "Ran 7 tests OK"},
-    {"command": "python tests/phase10-5d2-n4-enrichment.py", "status": "PASS", "summary": "Ran 7 tests OK"},
-    {"command": "node tests/mnemonic-engine.cjs", "status": "PASS", "summary": "All offline engine checks PASS"},
-    {"command": "node tests/mnemonic-browser.cjs", "status": "PASS", "summary": "All browser checks PASS"},
-    {"command": "node tests/mnemonic-approved-pack-browser.cjs", "status": "PASS", "summary": "All approved-pack browser checks PASS"},
-    {"command": "node tests/phase10-5c-mnemonic-ui-browser.cjs", "status": "PASS", "summary": "16/16 PASS"},
-    {"command": "node tests/phase10-5d1-batch1-browser.cjs", "status": "PASS", "summary": "All Batch 1 browser checks PASS"},
-    {"command": "node tests/phase10-5d1-batches24-browser.cjs", "status": "PASS", "summary": "All Batches 2-4 browser checks PASS"},
-    {"command": "node tests/phase10-5d2-n4-batches15-browser.cjs", "status": "PASS", "summary": "All N4 Batches 1-5 browser checks PASS"},
-    {"command": "python tests/rebuild.py", "status": "PASS", "summary": "Deterministic HTML rebuild & canonical data preservation PASS"}
+    {
+      "command": "python tests/run-dictionary-integration.py --with-mnemonic-engine --out .work/n3-release-gates",
+      "status": "PASS",
+      "summary": "59/59 PASS (0 fail, 0 pending, includes rebuild.py + dictionary-integration + mnemonic suites)"
+    },
+    {
+      "command": "node tests/phase10-5d3-n3-batches18-browser.cjs",
+      "status": "PASS",
+      "summary": "11/11 PASS (all 381 N3 active primaries, 249 priors across Releases #0-#9, 26 v1 IDs & 10 needs-evidence excluded, 22 shape-image, 359 component-association, 524 mnemonic-association anchors, 9 junctions, 7 resolved chars, 132/73 phonetic claims, Comparison/Graph/Dictionary UI, desktop/mobile light/dark, 0 errors, 0 HTTP)"
+    },
+    {
+      "command": "python tests/phase10-5d3-n3-enrichment.py",
+      "status": "PASS",
+      "summary": "Ran 7 tests OK"
+    },
+    {
+      "command": "python tests/phase10-5d1-n5-audit.py",
+      "status": "PASS",
+      "summary": "Ran 10 tests OK"
+    },
+    {
+      "command": "python tests/phase10-5d1-n5-batches24.py",
+      "status": "PASS",
+      "summary": "Ran 7 tests OK"
+    },
+    {
+      "command": "python tests/phase10-5d2-n4-enrichment.py",
+      "status": "PASS",
+      "summary": "Ran 7 tests OK"
+    },
+    {
+      "command": "node tests/phase10-5c-mnemonic-ui-browser.cjs",
+      "status": "PASS",
+      "summary": "16/16 PASS (0 errors, 0 HTTP, redirected KANJI_EVIDENCE)"
+    },
+    {
+      "command": "node tests/phase10-5d1-batch1-browser.cjs",
+      "status": "PASS",
+      "summary": "8/8 PASS (0 errors, 0 HTTP, redirected KANJI_EVIDENCE)"
+    },
+    {
+      "command": "node tests/phase10-5d1-batches24-browser.cjs",
+      "status": "PASS",
+      "summary": "10/10 PASS (0 errors, 0 HTTP, redirected KANJI_EVIDENCE)"
+    },
+    {
+      "command": "node tests/phase10-5d2-n4-batches15-browser.cjs",
+      "status": "PASS",
+      "summary": "10/10 PASS (0 errors, 0 HTTP, redirected KANJI_EVIDENCE)"
+    },
+    {
+      "command": "python scripts/mnemonic_catalog.py --check",
+      "status": "PASS",
+      "summary": "Live Release #17 verified (630 primaries: 83 N5 + 166 N4 + 381 N3, 7149 legacy IDs)"
+    },
+    {
+      "command": "python scripts/mnemonic_n5_audit.py --check",
+      "status": "PASS",
+      "summary": "N5 Batch 1 deterministic check PASS"
+    },
+    {
+      "command": "python scripts/mnemonic_n5_batches24.py --check",
+      "status": "PASS",
+      "summary": "N5 Batches 2-4 deterministic check PASS"
+    },
+    {
+      "command": "python scripts/mnemonic_n4_enrichment.py --check",
+      "status": "PASS",
+      "summary": "N4 Batches 1-5 deterministic check PASS"
+    },
+    {
+      "command": "python scripts/mnemonic_n3_enrichment.py --check",
+      "status": "PASS",
+      "summary": "28/28 deterministic N3 deliverables verified PASS"
+    },
+    {
+      "command": "python tests/rebuild.py",
+      "status": "PASS",
+      "summary": "Deterministic HTML rebuild & canonical data preservation PASS (30297033 bytes, sha256 54b6a83fea7476e238abab585c79c44c02579f75b46b77179daff50ba4a66ecc)"
+    }
   ],
   "notRun": [
-    "Owner content & shape approval of the 381 active N3 candidates (stopped cleanly at Owner Content Review)",
-    "Actual N3 batch publication into data/ or Kanji_N5-N1_Workspace.html",
-    "Independent human linguistic review",
-    "Longitudinal learner retention study",
-    "N2-N1 mnemonic enrichment expansion, PR merge, deploy, or release tagging"
+    "Unified N5-N3 needs-evidence backlog (10 Kanji: N5 無; N4 飲, 飯, 鳥; N3 表, 飛, 馬, 師, 舞, 僅) retained unpublished pending non-partial component / source concordance evidence",
+    "N2-N1 mnemonic content expansion",
+    "Independent human linguistic accreditation outside source-grounded checks",
+    "Longitudinal human learner retention study",
+    "PR #27 merge, production deployment, release tagging, or branch deletion"
   ]
 }

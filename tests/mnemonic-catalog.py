@@ -133,30 +133,59 @@ class CatalogTests(unittest.TestCase):
    self.assertNotIn('chưa được owner phê duyệt',item['limitationsVi']);self.assertNotIn('owner chưa duyệt',item['limitationsVi'])
    self.assertTrue(m.primary_eligible(item,row['character'],self.resolver,True))
 
-  # 4) Verify live release #9 (10.5d2-n4-batch5-approved) preserves Releases #0-#4 + adds 164 N4 Batches 1-5 = 249 (83 N5 + 166 N4)
-  r=m.build_catalog(ROOT,self.bundle,self.legacy,write=False)
-  published=r['published'];self.assertEqual(published['catalogVersion'],'10.5d2-n4-batch5-approved')
-  self.assertEqual(len(published['items']),249);self.assertEqual(len(published['nodes']),249);self.assertEqual(published['archive'],{})
-  for iid,item in published_r4['items'].items():self.assertEqual(published['items'][iid],item)
+  # 4) Verify Release #9 (10.5d2-n4-batch5-approved) preserves Releases #0-#4 + adds 164 N4 Batches 1-5 = 249 (83 N5 + 166 N4)
+  def read_through_rel9(path):
+   if Path(path).name=='mnemonic-publication-history.json':return {'schemaVersion':1,'releases':copy.deepcopy(full_h['releases'][:10])}
+   if Path(path).name=='mnemonic-publication-seal.json':return {'schemaVersion':1,'releaseHashes':copy.deepcopy(full_s['releaseHashes'][:10])}
+   return original_read(path)
+  n4_b15=n5_b14+[m.read(ROOT/f'data/mnemonic-enrichment-batches/10.5d2-n4-batch{i}.json') for i in (1,2,3,4,5)]
+  with patch.object(m,'read',read_through_rel9):
+   r=m.build_catalog(ROOT,self.bundle,self.legacy,write=False,enrichment=n4_b15,use_registry=False)
+  published_r9=r['published'];self.assertEqual(published_r9['catalogVersion'],'10.5d2-n4-batch5-approved')
+  self.assertEqual(len(published_r9['items']),249);self.assertEqual(len(published_r9['nodes']),249);self.assertEqual(published_r9['archive'],{})
+  for iid,item in published_r4['items'].items():self.assertEqual(published_r9['items'][iid],item)
   n4_approval=m.read(ROOT/'docs/evidence/phase10.5d2/n4-batches15-approved/approval-record.json')
   for rel_name,exp_sha in n4_approval['reviewTablesSha256'].items():
    tbl=subprocess.check_output(['git','show',n4_approval['reviewedCommit']+':docs/research/phase10.5d2/'+rel_name],cwd=ROOT)
    self.assertEqual(hashlib.sha256(tbl).hexdigest(),exp_sha)
   n4_chars={row['character'] for row in n4_approval['approved']}
   self.assertEqual(len(n4_chars),164);self.assertFalse((expected | b1_chars | b24_chars) & n4_chars)
-  self.assertEqual({self.resolver.nodes[n]['character'] for n in published['nodes']},expected | b1_chars | b24_chars | n4_chars)
-  self.assertEqual(collections.Counter(self.resolver.nodes[n]['jlptLevel'] for n in published['nodes']),{'N5':83,'N4':166})
-  for ch in ('飲','飯','鳥','無'):self.assertNotIn(f'kanji-{ord(ch):X}',published['nodes'])
-  for old_id in n4_approval['excludedSupersededCandidateIds']:self.assertNotIn(old_id,published['items'])
+  self.assertEqual({self.resolver.nodes[n]['character'] for n in published_r9['nodes']},expected | b1_chars | b24_chars | n4_chars)
+  self.assertEqual(collections.Counter(self.resolver.nodes[n]['jlptLevel'] for n in published_r9['nodes']),{'N5':83,'N4':166})
+  for ch in ('飲','飯','鳥','無'):self.assertNotIn(f'kanji-{ord(ch):X}',published_r9['nodes'])
+  for old_id in n4_approval['excludedSupersededCandidateIds']:self.assertNotIn(old_id,published_r9['items'])
   for row in n4_approval['approved']:
-   item=published['items'][row['id']]
+   item=published_r9['items'][row['id']]
    self.assertEqual(item['revision'],2);self.assertEqual(item['textVi'],row['textVi']);self.assertEqual(item['sourceRefs'],row['sourceRefs'])
    self.assertEqual(item['review']['authority'],'owner');self.assertEqual(item['review']['status'],'approved');self.assertEqual(item['shapeReview']['status'],'accepted')
    self.assertIn('n4-batches15-approved/OWNER_APPROVAL.md',item['review']['decisionRef'])
    self.assertNotIn('chưa được owner phê duyệt',item['limitationsVi']);self.assertNotIn('owner chưa duyệt',item['limitationsVi'])
    self.assertTrue(m.primary_eligible(item,row['character'],self.resolver,True))
+
+  # 5) Verify live release #17 (10.5d3-n3-batch8-approved) preserves Releases #0-#9 + adds 381 N3 Batches 1-8 = 630 (83 N5 + 166 N4 + 381 N3)
+  r_live=m.build_catalog(ROOT,self.bundle,self.legacy,write=False)
+  published=r_live['published'];self.assertEqual(published['catalogVersion'],'10.5d3-n3-batch8-approved')
+  self.assertEqual(len(published['items']),630);self.assertEqual(len(published['nodes']),630);self.assertEqual(published['archive'],{})
+  for iid,item in published_r9['items'].items():self.assertEqual(published['items'][iid],item)
+  n3_approval=m.read(ROOT/'docs/evidence/phase10.5d3/n3-batches18-approved/approval-record.json')
+  for rel_name,exp_sha in n3_approval['reviewTablesSha256'].items():
+   tbl=subprocess.check_output(['git','show',n3_approval['reviewedCommit']+':'+rel_name],cwd=ROOT)
+   self.assertEqual(hashlib.sha256(tbl).hexdigest(),exp_sha)
+  n3_chars={row['character'] for row in n3_approval['approved']}
+  self.assertEqual(len(n3_chars),381);self.assertFalse((expected | b1_chars | b24_chars | n4_chars) & n3_chars)
+  self.assertEqual({self.resolver.nodes[n]['character'] for n in published['nodes']},expected | b1_chars | b24_chars | n4_chars | n3_chars)
+  self.assertEqual(collections.Counter(self.resolver.nodes[n]['jlptLevel'] for n in published['nodes']),{'N5':83,'N4':166,'N3':381})
+  for ch in ('飲','飯','鳥','無','表','飛','馬','師','舞','僅'):self.assertNotIn(f'kanji-{ord(ch):X}',published['nodes'])
+  for old_id in n3_approval['excludedSupersededCandidateIds']:self.assertNotIn(old_id,published['items'])
+  for row in n3_approval['approved']:
+   item=published['items'][row['id']]
+   self.assertEqual(item['revision'],2);self.assertEqual(item['textVi'],row['textVi']);self.assertEqual(item['sourceRefs'],row['sourceRefs'])
+   self.assertEqual(item['review']['authority'],'owner');self.assertEqual(item['review']['status'],'approved');self.assertEqual(item['shapeReview']['status'],'accepted')
+   self.assertIn('n3-batches18-approved/OWNER_APPROVAL.md',item['review']['decisionRef'])
+   self.assertNotIn('chưa được owner phê duyệt',item['limitationsVi']);self.assertNotIn('owner chưa duyệt',item['limitationsVi'])
+   self.assertTrue(m.primary_eligible(item,row['character'],self.resolver,True))
   history=m.read(ROOT/'data/mnemonic-publication-history.json');seal=m.read(ROOT/'data/mnemonic-publication-seal.json')
-  self.assertEqual(len(history['releases']),10);self.assertEqual(set(pub.validate(history,seal)),set(published['items']))
+  self.assertEqual(len(history['releases']),18);self.assertEqual(set(pub.validate(history,seal)),set(published['items']))
   self.assertEqual(approval['publicationReleaseHash'],seal['releaseHashes'][0])
   self.assertEqual(b1_approval['publicationReleaseHash'],seal['releaseHashes'][1])
   self.assertEqual(b24_approval['releaseHashes']['release2_10_5d1_n5_batch2_approved'],seal['releaseHashes'][2])
@@ -164,6 +193,8 @@ class CatalogTests(unittest.TestCase):
   self.assertEqual(b24_approval['releaseHashes']['release4_10_5d1_n5_batch4_approved'],seal['releaseHashes'][4])
   for idx in range(1,6):
    self.assertEqual(n4_approval['releaseHashes'][f'release{4+idx}_10_5d2_n4_batch{idx}_approved'],seal['releaseHashes'][4+idx])
+  for idx in range(1,9):
+   self.assertEqual(n3_approval['releaseHashes'][f'release{9+idx}']['releaseHash'],seal['releaseHashes'][9+idx])
  def test_publication_a_to_b_preserves_exact_x_snapshot_and_attribution(self):
   f=publication_fixture.fixtures();x=f['x'];y=f['y'];a=f['a'];b=f['b']
   self.assertEqual(a['nodes'][x['nodeId']]['preferredPrimaryId'],x['id']);self.assertEqual(b['nodes'][x['nodeId']]['preferredPrimaryId'],y['id'])
@@ -262,7 +293,7 @@ class CatalogTests(unittest.TestCase):
   with self.assertRaisesRegex(ValueError,'exceeds 30'):self.build(p)
  def test_stable_canonical_data_research_goldens_progress_and_fsrs_sources_are_unchanged(self):
   changed=subprocess.check_output(['git','diff','--name-only',m.BASELINE,'--','data'],cwd=ROOT,text=True).splitlines()
-  allowed={'data/mnemonic-'+n+'.json' for n in ['engine-curated','legacy-lock','catalog','published','review-queue','pilot','publication-history','publication-seal','enrichment-registry']} | {f'data/mnemonic-enrichment-batches/10.5d1-n5-batch{i}.json' for i in (1,2,3,4)} | {f'data/mnemonic-enrichment-batches/10.5d2-n4-batch{i}.json' for i in (1,2,3,4,5)}
+  allowed={'data/mnemonic-'+n+'.json' for n in ['engine-curated','legacy-lock','catalog','published','review-queue','pilot','publication-history','publication-seal','enrichment-registry']} | {f'data/mnemonic-enrichment-batches/10.5d1-n5-batch{i}.json' for i in (1,2,3,4)} | {f'data/mnemonic-enrichment-batches/10.5d2-n4-batch{i}.json' for i in (1,2,3,4,5)} | {f'data/mnemonic-enrichment-batches/10.5d3-n3-batch{i}.json' for i in range(1,9)}
   self.assertFalse(set(changed)-allowed)
   self.assertFalse(subprocess.check_output(['git','diff','--name-only',m.BASELINE,'--','scripts/research','docs/research/phase10.5a','docs/research/post105a'],cwd=ROOT).strip())
   for name in ['practice-engine.js','practice-store.js','personal-learning.js','personal-integrity.js','personal-files.js','history-archive.js','graph-engine.js','graph-ui.js','workspace-shell.js']:

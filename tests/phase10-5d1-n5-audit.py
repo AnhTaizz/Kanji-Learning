@@ -174,6 +174,9 @@ class Phase105D1Tests(unittest.TestCase):
     def _release4_reader(self):
         return self._release_reader(5)
 
+    def _release9_reader(self):
+        return self._release_reader(10)
+
     def test_official_catalog_pipeline_validates_all_20_without_leaking_to_published(self):
         reader0, _, _ = self._release0_reader()
         with patch.object(mc, 'read', reader0):
@@ -208,6 +211,14 @@ class Phase105D1Tests(unittest.TestCase):
                 '--enrichment', 'data/mnemonic-enrichment-batches/10.5d2-n4-batch3.json',
                 '--enrichment', 'data/mnemonic-enrichment-batches/10.5d2-n4-batch4.json',
                 '--enrichment', 'data/mnemonic-enrichment-batches/10.5d2-n4-batch5.json',
+                '--enrichment', 'data/mnemonic-enrichment-batches/10.5d3-n3-batch1.json',
+                '--enrichment', 'data/mnemonic-enrichment-batches/10.5d3-n3-batch2.json',
+                '--enrichment', 'data/mnemonic-enrichment-batches/10.5d3-n3-batch3.json',
+                '--enrichment', 'data/mnemonic-enrichment-batches/10.5d3-n3-batch4.json',
+                '--enrichment', 'data/mnemonic-enrichment-batches/10.5d3-n3-batch5.json',
+                '--enrichment', 'data/mnemonic-enrichment-batches/10.5d3-n3-batch6.json',
+                '--enrichment', 'data/mnemonic-enrichment-batches/10.5d3-n3-batch7.json',
+                '--enrichment', 'data/mnemonic-enrichment-batches/10.5d3-n3-batch8.json',
             ],
             cwd=ROOT,
             capture_output=True,
@@ -216,13 +227,13 @@ class Phase105D1Tests(unittest.TestCase):
         self.assertEqual(cli.returncode, 0, cli.stderr)
         payload = json.loads(cli.stdout)
         self.assertEqual(payload['status'], 'PASS')
-        self.assertEqual(payload['publishedPrimary'], 249)
-        self.assertEqual(payload['enrichmentNodes'], 79 + 164)
-        self.assertEqual(payload['enrichmentPublishedPrimary'], 79 + 164)
-        self.assertEqual(payload['publishedByLevel'], {'N4': 166, 'N5': 83})
+        self.assertEqual(payload['publishedPrimary'], 630)
+        self.assertEqual(payload['enrichmentNodes'], 79 + 164 + 381)
+        self.assertEqual(payload['enrichmentPublishedPrimary'], 79 + 164 + 381)
+        self.assertEqual(payload['publishedByLevel'], {'N3': 381, 'N4': 166, 'N5': 83})
 
     def test_live_registry_publishes_exact_26_primaries_24_n5_and_2_n4(self):
-        # Preserve historical Release-1 (26) & Release-4 (85) AND verify live Release-9 (249 = 83 N5 + 166 N4)
+        # Preserve historical Release-1 (26), Release-4 (85) & Release-9 (249) AND verify live Release-17 (630 = 83 N5 + 166 N4 + 381 N3)
         reader1, _, _ = self._release1_reader()
         b1_only = mc.read(ROOT / 'data/mnemonic-enrichment-batches/10.5d1-n5-batch1.json')
         with patch.object(mc, 'read', reader1):
@@ -239,18 +250,26 @@ class Phase105D1Tests(unittest.TestCase):
         self.assertEqual(len(r4['published']['items']), 85)
         self.assertEqual(r4['enrichment']['publishedByLevel'], {'N4': 2, 'N5': 83})
 
+        reader9, _, _ = self._release9_reader()
+        n4_b15 = n5_b14 + [mc.read(ROOT / f'data/mnemonic-enrichment-batches/10.5d2-n4-batch{i}.json') for i in (1, 2, 3, 4, 5)]
+        with patch.object(mc, 'read', reader9):
+            r9 = mc.build_catalog(ROOT, self.inputs['bundle'], self.inputs['legacy'], write=False, enrichment=n4_b15, use_registry=False)
+        self.assertEqual(r9['published']['catalogVersion'], '10.5d2-n4-batch5-approved')
+        self.assertEqual(len(r9['published']['items']), 249)
+        self.assertEqual(r9['enrichment']['publishedByLevel'], {'N4': 166, 'N5': 83})
+
         res = mc.build_catalog(ROOT, self.inputs['bundle'], self.inputs['legacy'], write=False)
         pub_doc = res['published']
-        self.assertEqual(pub_doc['catalogVersion'], '10.5d2-n4-batch5-approved')
-        self.assertEqual(len(pub_doc['items']), 249)
-        self.assertEqual(len(pub_doc['nodes']), 249)
+        self.assertEqual(pub_doc['catalogVersion'], '10.5d3-n3-batch8-approved')
+        self.assertEqual(len(pub_doc['items']), 630)
+        self.assertEqual(len(pub_doc['nodes']), 630)
         self.assertEqual(pub_doc['archive'], {})
         self.assertEqual(res['pilot']['publishedPrimaryCount'], 6)
-        self.assertEqual(res['enrichment']['publishedPrimaryCount'], 79 + 164)
-        self.assertEqual(res['enrichment']['publishedByLevel'], {'N4': 166, 'N5': 83})
+        self.assertEqual(res['enrichment']['publishedPrimaryCount'], 79 + 164 + 381)
+        self.assertEqual(res['enrichment']['publishedByLevel'], {'N3': 381, 'N4': 166, 'N5': 83})
         self.assertTrue(EXPECTED_26 <= {self.resolver.nodes[n]['character'] for n in pub_doc['nodes']})
-        for nid in ('kanji-98F2', 'kanji-98EF', 'kanji-9CE5', 'kanji-7121'):
-            self.assertNotIn(nid, pub_doc['nodes'])  # 飲・飯・鳥・無 remain needs-evidence
+        for nid in ('kanji-98F2', 'kanji-98EF', 'kanji-9CE5', 'kanji-7121', 'kanji-8868', 'kanji-98DB', 'kanji-99AC', 'kanji-5E2B', 'kanji-821E', 'kanji-50C5'):
+            self.assertNotIn(nid, pub_doc['nodes'])  # 10 needs-evidence chars remain unpublished
 
         # Superseded v1 revisions & 無 remain strictly unapproved / unpublished
         for row in self.batch1['reviewTable']:
@@ -451,6 +470,8 @@ class Phase105D1Tests(unittest.TestCase):
             for name in ['catalog', 'published', 'review-queue', 'pilot', 'publication-history', 'publication-seal', 'enrichment-registry']
         } | {f'data/mnemonic-enrichment-batches/10.5d1-n5-batch{i}.json' for i in (1, 2, 3, 4)} | {
             f'data/mnemonic-enrichment-batches/10.5d2-n4-batch{i}.json' for i in (1, 2, 3, 4, 5)
+        } | {
+            f'data/mnemonic-enrichment-batches/10.5d3-n3-batch{i}.json' for i in range(1, 9)
         }
         changed_data = set(subprocess.check_output(
             ['git', 'diff', '--name-only', 'origin/main', '--', 'data/'],
