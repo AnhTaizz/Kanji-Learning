@@ -36,7 +36,11 @@
       "status": "PASS"
     },
     {
-      "name": "8. Cold reads across all 381 new N3 primaries leave localStorage and FSRS uninitialized",
+      "name": "8. Cold reads across all 381 new N3 primaries preserve non-empty real localStorage entry (across reload) and keep FSRS uninitialized",
+      "status": "PASS"
+    },
+    {
+      "name": "8b. Isolated negative control detects unexpected mutation to real localStorage entry and rejects null-null",
       "status": "PASS"
     },
     {
@@ -64,7 +68,7 @@
   "errors": [],
   "http": [],
   "summary": {
-    "pass": 11,
+    "pass": 12,
     "fail": 0
   }
 }

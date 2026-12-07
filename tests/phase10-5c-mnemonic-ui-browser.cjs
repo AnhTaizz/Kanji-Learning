@@ -6,6 +6,13 @@ const path = require('node:path');
 const cp = require('node:child_process');
 const { pathToFileURL } = require('node:url');
 const { menuAction } = require('./ui.cjs');
+const {
+  RUNTIME_STORE_KEY,
+  assertStoreIntact,
+  seedAndCaptureStore,
+  verifyReloadPersistence,
+  runIsolatedNegativeControl,
+} = require('./storage-assertion.cjs');
 
 const PRIMARIES = {
   '休': {
@@ -85,7 +92,7 @@ async function check(name, fn) {
     attach(page);
     await page.goto(pathToFileURL(file).href);
     await page.locator('.tile').first().waitFor();
-    const initialRawStore = await page.evaluate(() => localStorage.getItem(STORE));
+    const { seed, baselineRaw } = await seedAndCaptureStore(page, '10.5c');
 
     // C1 + C2 across all 6 approved primaries + C3 inline quick inspector
     for (const [ch, spec] of Object.entries(PRIMARIES)) {
@@ -136,9 +143,15 @@ async function check(name, fn) {
       });
     }
 
-    await check('Viewing and interacting with mnemonics/inspector leaves localStorage and FSRS untouched', async () => {
-      assert.equal(await page.evaluate(() => localStorage.getItem(STORE)), initialRawStore);
+    await check('Viewing and interacting with mnemonics/inspector preserves seeded real localStorage entry (including reload) and leaves FSRS untouched', async () => {
+      const afterRaw = await page.evaluate(k => localStorage.getItem(k), RUNTIME_STORE_KEY);
+      assertStoreIntact(afterRaw, baselineRaw, seed);
       assert.equal(await page.evaluate(() => KanjiPracticeUI.initialized), false);
+      await verifyReloadPersistence(page, baselineRaw, seed);
+    });
+
+    await check('Isolated negative control detects unexpected mutation to real localStorage entry and rejects null-null', async () => {
+      await runIsolatedNegativeControl(browser, pathToFileURL(file).href, '10.5c', attach);
     });
 
     await check('C2 repeated (森), nested (読), variant (休 亻) and partial occurrences stay exact', async () => {

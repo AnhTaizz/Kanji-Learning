@@ -7,8 +7,13 @@ const path = require('node:path');
 const { pathToFileURL } = require('node:url');
 const { menuAction } = require('./ui.cjs');
 const { chromium } = require(require.resolve('playwright', { paths: [path.resolve('.work/node_modules'), path.resolve('..'), process.cwd()] }));
-
-const STORE = 'kanji_learning_vn_progress_v1';
+const {
+  RUNTIME_STORE_KEY,
+  assertStoreIntact,
+  seedAndCaptureStore,
+  verifyReloadPersistence,
+  runIsolatedNegativeControl,
+} = require('./storage-assertion.cjs');
 const approvalRecord = JSON.parse(fsSync.readFileSync(path.resolve('docs/evidence/phase10.5d1/n5-batches24-approved/approval-record.json'), 'utf8'));
 const bundle = JSON.parse(fsSync.readFileSync(path.resolve('data/kanji.json'), 'utf8'));
 const batchItems = {};
@@ -78,7 +83,7 @@ async function check(name, run) {
     try {
       await page.goto(url);
       await page.locator('.tile').first().waitFor();
-      const rawStore = await page.evaluate(() => localStorage.getItem(STORE));
+      const { seed, baselineRaw } = await seedAndCaptureStore(page, '10.5d1-b24');
 
       await check('Actual HTML contains release 10.5d3-n3-batch8-approved preserving exact 59 Batches 2-4 N5 primaries, 無 excluded, and 0 superseded v1 published', async () => {
         const info = await page.evaluate((excludedOldIds) => {
@@ -222,51 +227,66 @@ async function check(name, run) {
         await page.evaluate(() => { document.documentElement.dataset.theme = 'light'; });
       });
 
-      await check('Viewing all 59 new primaries leaves localStorage and FSRS uninitialized', async () => {
-        assert.equal(await page.evaluate(() => localStorage.getItem(STORE)), rawStore);
+      await check('Viewing all 59 new primaries preserves non-empty real localStorage entry (across reload) and keeps FSRS uninitialized', async () => {
+        const afterRaw = await page.evaluate(k => localStorage.getItem(k), RUNTIME_STORE_KEY);
+        assertStoreIntact(afterRaw, baselineRaw, seed);
         assert.equal(await page.evaluate(() => KanjiPracticeUI.initialized), false);
+        await verifyReloadPersistence(page, baselineRaw, seed);
+      });
+
+      await check('Isolated negative control detects unexpected mutation to real localStorage entry and rejects null-null', async () => {
+        await runIsolatedNegativeControl(browser, url, '10.5d1-b24', attach);
       });
 
       await check('Legacy ID/index, personal mnemonic, FSRS/archive and export/import survive across Batches 2-4 + Batch 1 + original 6', async () => {
-        const fixture = await page.evaluate(() => {
-          KanjiWorkspace.go('practice');
-          const u = KanjiPracticeUI, s = u.store, card = u.engine.list({ types: ['kanji-meaning'] }).find(c => c.kanjiIds.includes('kanji-4F55'));
-          s.start({ cardIds: new Set([card.id]) }, true); s.draft({ revealed: true }); s.rate(3, s.token());
-          const archive = KanjiHistoryArchive.prepare(s.state()); s.replace(KanjiHistoryArchive.compact(s.state(), archive, { confirmed: true }));
-          const legacy = JSON.parse(document.getElementById('mnemonicVariantsDataset').textContent);
-          return {
-            state: s.state(),
-            legacyNani: legacy.records['kanji-4F55'].variants[1],
-            legacyHan: legacy.records['kanji-534A'].variants[2],
-            legacyKyu: legacy.records['kanji-4F11'].variants[0],
+        const impCtx = await browser.newContext({ offline: true, viewport: { width: 1366, height: 768 } });
+        const impPage = await impCtx.newPage();
+        attach(impPage);
+        try {
+          await impPage.goto(url);
+          await impPage.locator('.tile').first().waitFor();
+          const fixture = await impPage.evaluate(() => {
+            KanjiWorkspace.go('practice');
+            const u = KanjiPracticeUI, s = u.store, card = u.engine.list({ types: ['kanji-meaning'] }).find(c => c.kanjiIds.includes('kanji-4F55'));
+            s.start({ cardIds: new Set([card.id]) }, true); s.draft({ revealed: true }); s.rate(3, s.token());
+            const archive = KanjiHistoryArchive.prepare(s.state()); s.replace(KanjiHistoryArchive.compact(s.state(), archive, { confirmed: true }));
+            const legacy = JSON.parse(document.getElementById('mnemonicVariantsDataset').textContent);
+            return {
+              state: s.state(),
+              legacyNani: legacy.records['kanji-4F55'].variants[1],
+              legacyHan: legacy.records['kanji-534A'].variants[2],
+              legacyKyu: legacy.records['kanji-4F11'].variants[0],
+            };
+          });
+          const input = {
+            version: 1,
+            futureMetadata: { b24PublishCheck: true },
+            progress: {
+              '何': { status: 'learning', selectedMnemonicId: fixture.legacyNani.id, selectedMnemonicIndex: 2, personalMnemonicVi: '', note: 'b24-legacy-id' },
+              '半': { status: 'new', selectedMnemonicIndex: 2, personalMnemonicVi: '', note: 'b24-legacy-idx' },
+              '前': { status: 'learning', selectedMnemonicIndex: 0, personalMnemonicVi: 'Mẹo cá nhân của Tiền', note: 'b24-personal' },
+              '休': { status: 'learning', selectedMnemonicId: fixture.legacyKyu.id, note: 'keep-first-six' },
+            },
+            practice: fixture.state,
           };
-        });
-        const input = {
-          version: 1,
-          futureMetadata: { b24PublishCheck: true },
-          progress: {
-            '何': { status: 'learning', selectedMnemonicId: fixture.legacyNani.id, selectedMnemonicIndex: 2, personalMnemonicVi: '', note: 'b24-legacy-id' },
-            '半': { status: 'new', selectedMnemonicIndex: 2, personalMnemonicVi: '', note: 'b24-legacy-idx' },
-            '前': { status: 'learning', selectedMnemonicIndex: 0, personalMnemonicVi: 'Mẹo cá nhân của Tiền', note: 'b24-personal' },
-            '休': { status: 'learning', selectedMnemonicId: fixture.legacyKyu.id, note: 'keep-first-six' },
-          },
-          practice: fixture.state,
-        };
-        await pSetImport(page, input);
-        await page.evaluate(() => { KanjiWorkspace.openKanji('何'); KanjiWorkspace.tab('mnemonic'); });
-        assert.equal(await page.locator('#detailScroll .learning-mnemonic > blockquote').innerText(), fixture.legacyNani.textVi);
-        await page.evaluate(() => { KanjiWorkspace.openKanji('半'); KanjiWorkspace.tab('mnemonic'); });
-        assert.equal(await page.locator('#detailScroll .learning-mnemonic > blockquote').innerText(), fixture.legacyHan.textVi);
-        await page.evaluate(() => { KanjiWorkspace.openKanji('前'); KanjiWorkspace.tab('mnemonic'); });
-        assert.equal(await page.locator('#detailScroll .mnemonic-personal-main').inputValue(), 'Mẹo cá nhân của Tiền');
-        assert((await page.evaluate(() => KanjiLearningUI.compactMnemonicHtml('kanji-524D'))).includes('Mẹo cá nhân của Tiền'));
+          await pSetImport(impPage, input);
+          await impPage.evaluate(() => { KanjiWorkspace.openKanji('何'); KanjiWorkspace.tab('mnemonic'); });
+          assert.equal(await impPage.locator('#detailScroll .learning-mnemonic > blockquote').innerText(), fixture.legacyNani.textVi);
+          await impPage.evaluate(() => { KanjiWorkspace.openKanji('半'); KanjiWorkspace.tab('mnemonic'); });
+          assert.equal(await impPage.locator('#detailScroll .learning-mnemonic > blockquote').innerText(), fixture.legacyHan.textVi);
+          await impPage.evaluate(() => { KanjiWorkspace.openKanji('前'); KanjiWorkspace.tab('mnemonic'); });
+          assert.equal(await impPage.locator('#detailScroll .mnemonic-personal-main').inputValue(), 'Mẹo cá nhân của Tiền');
+          assert((await impPage.evaluate(() => KanjiLearningUI.compactMnemonicHtml('kanji-524D'))).includes('Mẹo cá nhân của Tiền'));
 
-        const download = page.waitForEvent('download');
-        await menuAction(page, '#exportBtn');
-        const exported = JSON.parse(await fs.readFile(await (await download).path(), 'utf8'));
-        assert.deepEqual(exported.progress, input.progress);
-        assert.deepEqual(exported.futureMetadata, input.futureMetadata);
-        assert.deepEqual(await page.evaluate(v => KanjiPracticeStore.validate(v), exported.practice), fixture.state);
+          const download = impPage.waitForEvent('download');
+          await menuAction(impPage, '#exportBtn');
+          const exported = JSON.parse(await fs.readFile(await (await download).path(), 'utf8'));
+          assert.deepEqual(exported.progress, input.progress);
+          assert.deepEqual(exported.futureMetadata, input.futureMetadata);
+          assert.deepEqual(await impPage.evaluate(v => KanjiPracticeStore.validate(v), exported.practice), fixture.state);
+        } finally {
+          await impCtx.close();
+        }
       });
     } finally {
       await context.close();
