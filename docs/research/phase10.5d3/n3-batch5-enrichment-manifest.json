@@ -400,6 +400,218 @@
       }
     },
     {
+      "id": "kanji-7A81:mnemonic:10.5b:9268d0a250b1d7fe",
+      "revision": 1,
+      "nodeId": "kanji-7A81",
+      "textVi": "Chú chó lớn (大) bất ngờ lao vọt ra từ cửa hang (穴) gây cú va chạm đột ngột (突).",
+      "kind": "mnemonic-association",
+      "labelVi": "Cấu tạo & gợi hình",
+      "origin": "assistant-editorial",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n3-batch5",
+          "locator": "data/characters.json#/535"
+        }
+      ],
+      "sourceChangeVi": "Biên tập tiếng Việt có kiểm chứng KanjiVG và nghĩa tiếng Nhật KANJIDIC2 từ bản gốc Kai (CC BY 4.0); Cải biến ý Kai phù hợp component thực tế 大 (không dùng 犬 để tránh lệch KanjiVG).",
+      "anchorSpans": [
+        {
+          "startCodepoint": 8,
+          "endCodepoint": 15,
+          "conceptVi": "lớn",
+          "character": "大",
+          "referenceKind": "mnemonic-association",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "07a81.svg#kvg:07a81-g5"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-07a81:o5"
+          ]
+        },
+        {
+          "startCodepoint": 42,
+          "endCodepoint": 50,
+          "conceptVi": "hang",
+          "character": "穴",
+          "referenceKind": "physical-component",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "07a81.svg#kvg:07a81-g1"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-07a81:o1"
+          ]
+        },
+        {
+          "startCodepoint": 66,
+          "endCodepoint": 78,
+          "conceptVi": "đột ngột",
+          "character": "突",
+          "referenceKind": "target",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjidic2",
+              "locator": "突"
+            }
+          ],
+          "occurrenceIds": []
+        }
+      ],
+      "relationships": [],
+      "review": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner approval pending",
+        "date": "2026-12-07",
+        "decisionRef": "",
+        "rationaleVi": "Cải biến ý Kai phù hợp component thực tế 大 (không dùng 犬 để tránh lệch KanjiVG)."
+      },
+      "classification": "component-association",
+      "shapeLinkVi": "Kết nối thành phần trực quan KanjiVG (8/8 nét) tạo hình ảnh gắn trực tiếp với nghĩa.",
+      "shapeReview": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner shape review pending",
+        "date": "2026-12-07",
+        "decisionRef": "",
+        "coverage": "sufficient",
+        "reconstructionVi": "Tái tạo 8/8 nét qua 大 (3 nét), 穴 (5 nét).",
+        "usefulAnchorOccurrenceIds": [
+          "glyph-07a81:o5",
+          "glyph-07a81:o1"
+        ],
+        "featureStrokeIds": [],
+        "imageBasis": ""
+      },
+      "imageExceptionVi": "",
+      "limitationsVi": "Khẳng định liên kết học tập và phân biệt thành phần dựa trên KanjiVG; chưa được owner phê duyệt.",
+      "japaneseCompatibility": null,
+      "supersedes": {
+        "id": "kanji-7A81:mnemonic:component-story",
+        "revision": 1
+      },
+      "derivation": {
+        "sourceRef": {
+          "sourceId": "licensed-kai-n3-batch5",
+          "locator": "data/characters.json#/535"
+        },
+        "originalTextSha256": "da60d1c0ee98e7ff876353125a4f66faca8176ce7313eec3000c447bd6d26d6b",
+        "modificationsVi": "Biên tập tiếng Việt có kiểm chứng KanjiVG và nghĩa tiếng Nhật KANJIDIC2 từ bản gốc Kai (CC BY 4.0); Cải biến ý Kai phù hợp component thực tế 大 (không dùng 犬 để tránh lệch KanjiVG)."
+      }
+    },
+    {
+      "id": "kanji-5B98:mnemonic:10.5b:33822890d43852ab",
+      "revision": 1,
+      "nodeId": "kanji-5B98",
+      "textVi": "Dưới mái nhà (宀), ô phòng trên (口) nối tiếp thêm khung hai nét thành ô phòng dưới như trụ sở cơ quan (官).",
+      "kind": "mnemonic-association",
+      "labelVi": "Cấu tạo & gợi hình",
+      "origin": "assistant-editorial",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n3-batch5",
+          "locator": "line 4 / 官 / componentStory"
+        }
+      ],
+      "sourceChangeVi": "Biên tập lại câu mẹo tiếng Việt từ bản ghi dự án (CC BY-SA 4.0), đối chiếu cấu trúc KanjiVG và nghĩa KANJIDIC2; Mô tả đúng cấu trúc 2 nét khung ô dưới (`s7..s8`) ngoài `宀 + 口`.",
+      "anchorSpans": [
+        {
+          "startCodepoint": 5,
+          "endCodepoint": 16,
+          "conceptVi": "mái nhà",
+          "character": "宀",
+          "referenceKind": "mnemonic-association",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "05b98.svg#kvg:05b98-g1"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-05b98:o1"
+          ]
+        },
+        {
+          "startCodepoint": 18,
+          "endCodepoint": 34,
+          "conceptVi": "ô phòng trên",
+          "character": "口",
+          "referenceKind": "mnemonic-association",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "05b98.svg#kvg:05b98-g4"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-05b98:o4"
+          ]
+        },
+        {
+          "startCodepoint": 93,
+          "endCodepoint": 104,
+          "conceptVi": "cơ quan",
+          "character": "官",
+          "referenceKind": "target",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjidic2",
+              "locator": "官"
+            }
+          ],
+          "occurrenceIds": []
+        }
+      ],
+      "relationships": [],
+      "review": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner approval pending",
+        "date": "2026-12-07",
+        "decisionRef": "",
+        "rationaleVi": "Mô tả đúng cấu trúc 2 nét khung ô dưới (`s7..s8`) ngoài `宀 + 口`."
+      },
+      "classification": "component-association",
+      "shapeLinkVi": "Gắn full 宀 (3s) + 口 (3s) = 6/8 nét kết hợp mô tả rõ khung 2 nét ô dưới (`s7-s8`).",
+      "shapeReview": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner shape review pending",
+        "date": "2026-12-07",
+        "decisionRef": "",
+        "coverage": "sufficient",
+        "reconstructionVi": "Phủ 6/8 nét và giải thích rõ hai nét ô dưới thay vì nói mơ hồ hai ô cùng là 口.",
+        "usefulAnchorOccurrenceIds": [
+          "glyph-05b98:o1",
+          "glyph-05b98:o4"
+        ],
+        "featureStrokeIds": [],
+        "imageBasis": ""
+      },
+      "imageExceptionVi": "",
+      "limitationsVi": "Thành phần KanjiVG không-partial phủ 6/8 nét; phần nét còn lại được mô tả theo hình dạng thực tế; chưa được owner phê duyệt.",
+      "japaneseCompatibility": null,
+      "supersedes": {
+        "id": "kanji-5B98:mnemonic:10.5b:c2abc931dc08da25",
+        "revision": 1
+      },
+      "derivation": {
+        "sourceRef": {
+          "sourceId": "project-legacy-n3-batch5",
+          "locator": "line 4 / 官 / componentStory"
+        },
+        "originalTextSha256": "b22a1a83742d68696fc0f607997eff7248f4ea34f0624cca1e57f9d1d17fd648",
+        "modificationsVi": "Biên tập lại câu mẹo tiếng Việt từ bản ghi dự án (CC BY-SA 4.0), đối chiếu cấu trúc KanjiVG và nghĩa KANJIDIC2; Mô tả đúng cấu trúc 2 nét khung ô dưới (`s7..s8`) ngoài `宀 + 口`."
+      }
+    },
+    {
       "id": "kanji-5B8C:mnemonic:10.5b:8a778f78a566b5ca",
       "revision": 1,
       "nodeId": "kanji-5B8C",
@@ -1795,10 +2007,10 @@
       }
     },
     {
-      "id": "kanji-7A81:mnemonic:10.5b:9268d0a250b1d7fe",
+      "id": "kanji-7A81:mnemonic:10.5b:5d01acff07a49544",
       "revision": 1,
       "nodeId": "kanji-7A81",
-      "textVi": "Chú chó lớn (大) bất ngờ lao vọt ra từ cửa hang (穴) gây cú va chạm đột ngột (突).",
+      "textVi": "Người dang tay lớn (大) bất ngờ lao vọt khỏi cửa hang (穴) tạo cú đâm va đột ngột (突).",
       "kind": "mnemonic-association",
       "labelVi": "Cấu tạo & gợi hình",
       "origin": "assistant-editorial",
@@ -1809,14 +2021,14 @@
           "locator": "data/characters.json#/535"
         }
       ],
-      "sourceChangeVi": "Biên tập tiếng Việt có kiểm chứng KanjiVG và nghĩa tiếng Nhật KANJIDIC2 từ bản gốc Kai (CC BY 4.0); Cải biến ý Kai phù hợp component thực tế 大 (không dùng 犬 để tránh lệch KanjiVG).",
+      "sourceChangeVi": "Biên tập tiếng Việt có kiểm chứng KanjiVG và nghĩa tiếng Nhật KANJIDIC2 từ bản gốc Kai (CC BY 4.0); Sửa lỗi nhầm `大` (3 nét) thành `\"chó\"` (`犬` 4 nét).",
       "anchorSpans": [
         {
-          "startCodepoint": 8,
-          "endCodepoint": 15,
+          "startCodepoint": 15,
+          "endCodepoint": 22,
           "conceptVi": "lớn",
           "character": "大",
-          "referenceKind": "mnemonic-association",
+          "referenceKind": "physical-component",
           "evidenceRefs": [
             {
               "sourceId": "kanjivg",
@@ -1828,8 +2040,8 @@
           ]
         },
         {
-          "startCodepoint": 42,
-          "endCodepoint": 50,
+          "startCodepoint": 48,
+          "endCodepoint": 56,
           "conceptVi": "hang",
           "character": "穴",
           "referenceKind": "physical-component",
@@ -1844,8 +2056,8 @@
           ]
         },
         {
-          "startCodepoint": 66,
-          "endCodepoint": 78,
+          "startCodepoint": 71,
+          "endCodepoint": 83,
           "conceptVi": "đột ngột",
           "character": "突",
           "referenceKind": "target",
@@ -1865,10 +2077,10 @@
         "reviewer": "coding-assistant; owner approval pending",
         "date": "2026-12-07",
         "decisionRef": "",
-        "rationaleVi": "Cải biến ý Kai phù hợp component thực tế 大 (không dùng 犬 để tránh lệch KanjiVG)."
+        "rationaleVi": "Sửa lỗi nhầm `大` (3 nét) thành `\"chó\"` (`犬` 4 nét)."
       },
       "classification": "component-association",
-      "shapeLinkVi": "Kết nối thành phần trực quan KanjiVG (8/8 nét) tạo hình ảnh gắn trực tiếp với nghĩa.",
+      "shapeLinkVi": "Gắn full 穴 (5s) + 大 (3s) = 8/8 nét (100% không chồng lấn).",
       "shapeReview": {
         "status": "candidate",
         "authority": "assistant-screening",
@@ -1876,7 +2088,7 @@
         "date": "2026-12-07",
         "decisionRef": "",
         "coverage": "sufficient",
-        "reconstructionVi": "Tái tạo 8/8 nét qua 大 (3 nét), 穴 (5 nét).",
+        "reconstructionVi": "Phủ trọn 8/8 nét đúng thực tế KanjiVG (大 3 nét, không phải 犬 4 nét).",
         "usefulAnchorOccurrenceIds": [
           "glyph-07a81:o5",
           "glyph-07a81:o1"
@@ -1888,7 +2100,7 @@
       "limitationsVi": "Khẳng định liên kết học tập và phân biệt thành phần dựa trên KanjiVG; chưa được owner phê duyệt.",
       "japaneseCompatibility": null,
       "supersedes": {
-        "id": "kanji-7A81:mnemonic:component-story",
+        "id": "kanji-7A81:mnemonic:10.5b:9268d0a250b1d7fe",
         "revision": 1
       },
       "derivation": {
@@ -1897,7 +2109,7 @@
           "locator": "data/characters.json#/535"
         },
         "originalTextSha256": "da60d1c0ee98e7ff876353125a4f66faca8176ce7313eec3000c447bd6d26d6b",
-        "modificationsVi": "Biên tập tiếng Việt có kiểm chứng KanjiVG và nghĩa tiếng Nhật KANJIDIC2 từ bản gốc Kai (CC BY 4.0); Cải biến ý Kai phù hợp component thực tế 大 (không dùng 犬 để tránh lệch KanjiVG)."
+        "modificationsVi": "Biên tập tiếng Việt có kiểm chứng KanjiVG và nghĩa tiếng Nhật KANJIDIC2 từ bản gốc Kai (CC BY 4.0); Sửa lỗi nhầm `大` (3 nét) thành `\"chó\"` (`犬` 4 nét)."
       }
     },
     {

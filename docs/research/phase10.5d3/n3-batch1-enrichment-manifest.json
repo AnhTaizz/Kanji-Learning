@@ -449,6 +449,683 @@
       }
     },
     {
+      "id": "kanji-793A:mnemonic:10.5b:8cf84ee8c3dac46b",
+      "revision": 1,
+      "nodeId": "kanji-793A",
+      "textVi": "Hai nét ngang trên bàn thờ có trụ móc đứng giữa hai chấm cân xứng để chỉ rõ (示) dấu hiệu.",
+      "kind": "visual-association",
+      "labelVi": "Gợi hình",
+      "origin": "assistant-editorial",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n3-batch1",
+          "locator": "line 10 / 示 / componentStory"
+        }
+      ],
+      "sourceChangeVi": "Biên tập lại câu mẹo tiếng Việt từ bản ghi dự án (CC BY-SA 4.0), đối chiếu cấu trúc KanjiVG và nghĩa KANJIDIC2; Gợi hình 5 nét tách rõ hai nét ngang và ba nét dưới.",
+      "anchorSpans": [
+        {
+          "startCodepoint": 69,
+          "endCodepoint": 79,
+          "conceptVi": "chỉ rõ",
+          "character": "示",
+          "referenceKind": "target",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjidic2",
+              "locator": "示"
+            }
+          ],
+          "occurrenceIds": []
+        }
+      ],
+      "relationships": [],
+      "review": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner approval pending",
+        "date": "2026-12-07",
+        "decisionRef": "",
+        "rationaleVi": "Gợi hình 5 nét tách rõ hai nét ngang và ba nét dưới."
+      },
+      "classification": "shape-image",
+      "shapeLinkVi": "Gợi hình simple-glyph (5 nét), mô tả hình dạng tổng thể gắn với nghĩa.",
+      "shapeReview": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner shape review pending",
+        "date": "2026-12-07",
+        "decisionRef": "",
+        "coverage": "sufficient",
+        "reconstructionVi": "Tái tạo đủ 5/5 nét theo mô tả hình khối trực quan (simple-glyph).",
+        "usefulAnchorOccurrenceIds": [],
+        "featureStrokeIds": [
+          "kvg:0793a-s1",
+          "kvg:0793a-s2",
+          "kvg:0793a-s3",
+          "kvg:0793a-s4",
+          "kvg:0793a-s5"
+        ],
+        "imageBasis": "simple-glyph"
+      },
+      "imageExceptionVi": "Gợi hình simple-glyph (5 nét), mô tả hình dạng tổng thể gắn với nghĩa.",
+      "limitationsVi": "Liên tưởng hình ảnh học tập (simple-glyph, 5 nét), không gán thành phần ngoài KanjiVG; chưa được owner phê duyệt.",
+      "japaneseCompatibility": null,
+      "supersedes": {
+        "id": "kanji-793A:mnemonic:component-story",
+        "revision": 1
+      },
+      "derivation": {
+        "sourceRef": {
+          "sourceId": "project-legacy-n3-batch1",
+          "locator": "line 10 / 示 / componentStory"
+        },
+        "originalTextSha256": "bf8fcf4d938477343419aa23522e7506ccb65f74e1203f8fb84f3d422e088a9b",
+        "modificationsVi": "Biên tập lại câu mẹo tiếng Việt từ bản ghi dự án (CC BY-SA 4.0), đối chiếu cấu trúc KanjiVG và nghĩa KANJIDIC2; Gợi hình 5 nét tách rõ hai nét ngang và ba nét dưới."
+      }
+    },
+    {
+      "id": "kanji-8EAB:mnemonic:10.5b:b9ced55066d2878c",
+      "revision": 1,
+      "nodeId": "kanji-8EAB",
+      "textVi": "Một chấm nhỏ trên khung thân dọc có hai vạch ngang và đường phẩy dài vắt chéo qua dáng tấm thân (身) nghiêng.",
+      "kind": "visual-association",
+      "labelVi": "Gợi hình",
+      "origin": "assistant-editorial",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n3-batch1",
+          "locator": "data/characters.json#/167"
+        }
+      ],
+      "sourceChangeVi": "Biên tập tiếng Việt có kiểm chứng KanjiVG và nghĩa tiếng Nhật KANJIDIC2 từ bản gốc Kai (CC BY 4.0); Chữ 7 nét có 0 thành phần đầy đủ, hợp lệ no-useful-decomposition.",
+      "anchorSpans": [
+        {
+          "startCodepoint": 87,
+          "endCodepoint": 99,
+          "conceptVi": "tấm thân",
+          "character": "身",
+          "referenceKind": "target",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjidic2",
+              "locator": "身"
+            }
+          ],
+          "occurrenceIds": []
+        }
+      ],
+      "relationships": [],
+      "review": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner approval pending",
+        "date": "2026-12-07",
+        "decisionRef": "",
+        "rationaleVi": "Chữ 7 nét có 0 thành phần đầy đủ, hợp lệ no-useful-decomposition."
+      },
+      "classification": "shape-image",
+      "shapeLinkVi": "Gợi hình no-useful-decomposition (7 nét), mô tả hình dạng tổng thể gắn với nghĩa.",
+      "shapeReview": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner shape review pending",
+        "date": "2026-12-07",
+        "decisionRef": "",
+        "coverage": "sufficient",
+        "reconstructionVi": "Tái tạo đủ 7/7 nét theo mô tả hình khối trực quan (no-useful-decomposition).",
+        "usefulAnchorOccurrenceIds": [],
+        "featureStrokeIds": [
+          "kvg:08eab-s1",
+          "kvg:08eab-s2",
+          "kvg:08eab-s3",
+          "kvg:08eab-s4",
+          "kvg:08eab-s5",
+          "kvg:08eab-s6",
+          "kvg:08eab-s7"
+        ],
+        "imageBasis": "no-useful-decomposition"
+      },
+      "imageExceptionVi": "Gợi hình no-useful-decomposition (7 nét), mô tả hình dạng tổng thể gắn với nghĩa.",
+      "limitationsVi": "Liên tưởng hình ảnh học tập (no-useful-decomposition, 7 nét), không gán thành phần ngoài KanjiVG; chưa được owner phê duyệt.",
+      "japaneseCompatibility": null,
+      "supersedes": {
+        "id": "kanji-8EAB:mnemonic:component-story",
+        "revision": 1
+      },
+      "derivation": {
+        "sourceRef": {
+          "sourceId": "licensed-kai-n3-batch1",
+          "locator": "data/characters.json#/167"
+        },
+        "originalTextSha256": "e9717cb35040b7d536ed5f2335ca97a5d8a93a6bc4a7424a842eb36e59846a9e",
+        "modificationsVi": "Biên tập tiếng Việt có kiểm chứng KanjiVG và nghĩa tiếng Nhật KANJIDIC2 từ bản gốc Kai (CC BY 4.0); Chữ 7 nét có 0 thành phần đầy đủ, hợp lệ no-useful-decomposition."
+      }
+    },
+    {
+      "id": "kanji-77F3:mnemonic:10.5b:f38662ba8676f1fa",
+      "revision": 1,
+      "nodeId": "kanji-77F3",
+      "textVi": "Nét ngang dài và nét phẩy nghiêng như vách núi đổ che khối vuông ở dưới tạo hình tảng đá (石).",
+      "kind": "visual-association",
+      "labelVi": "Gợi hình",
+      "origin": "assistant-editorial",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n3-batch1",
+          "locator": "line 3 / 石 / componentStory"
+        }
+      ],
+      "sourceChangeVi": "Biên tập lại câu mẹo tiếng Việt từ bản ghi dự án (CC BY-SA 4.0), đối chiếu cấu trúc KanjiVG và nghĩa KANJIDIC2; Gợi hình 5 nét rõ vách nghiêng và khối đá vuông.",
+      "anchorSpans": [
+        {
+          "startCodepoint": 81,
+          "endCodepoint": 92,
+          "conceptVi": "tảng đá",
+          "character": "石",
+          "referenceKind": "target",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjidic2",
+              "locator": "石"
+            }
+          ],
+          "occurrenceIds": []
+        }
+      ],
+      "relationships": [],
+      "review": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner approval pending",
+        "date": "2026-12-07",
+        "decisionRef": "",
+        "rationaleVi": "Gợi hình 5 nét rõ vách nghiêng và khối đá vuông."
+      },
+      "classification": "shape-image",
+      "shapeLinkVi": "Gợi hình simple-glyph (5 nét), mô tả hình dạng tổng thể gắn với nghĩa.",
+      "shapeReview": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner shape review pending",
+        "date": "2026-12-07",
+        "decisionRef": "",
+        "coverage": "sufficient",
+        "reconstructionVi": "Tái tạo đủ 5/5 nét theo mô tả hình khối trực quan (simple-glyph).",
+        "usefulAnchorOccurrenceIds": [],
+        "featureStrokeIds": [
+          "kvg:077f3-s1",
+          "kvg:077f3-s2",
+          "kvg:077f3-s3",
+          "kvg:077f3-s4",
+          "kvg:077f3-s5"
+        ],
+        "imageBasis": "simple-glyph"
+      },
+      "imageExceptionVi": "Gợi hình simple-glyph (5 nét), mô tả hình dạng tổng thể gắn với nghĩa.",
+      "limitationsVi": "Liên tưởng hình ảnh học tập (simple-glyph, 5 nét), không gán thành phần ngoài KanjiVG; chưa được owner phê duyệt.",
+      "japaneseCompatibility": null,
+      "supersedes": {
+        "id": "kanji-77F3:mnemonic:component-story",
+        "revision": 1
+      },
+      "derivation": {
+        "sourceRef": {
+          "sourceId": "project-legacy-n3-batch1",
+          "locator": "line 3 / 石 / componentStory"
+        },
+        "originalTextSha256": "b7f2d1f2488cf17ee2ecce49e2fcb72a881496f76b44c15f17bd2a0402f51a99",
+        "modificationsVi": "Biên tập lại câu mẹo tiếng Việt từ bản ghi dự án (CC BY-SA 4.0), đối chiếu cấu trúc KanjiVG và nghĩa KANJIDIC2; Gợi hình 5 nét rõ vách nghiêng và khối đá vuông."
+      }
+    },
+    {
+      "id": "kanji-5E78:mnemonic:10.5b:f90049e29bcf2319",
+      "revision": 1,
+      "nodeId": "kanji-5E78",
+      "textVi": "Trên là nền đất (土), dưới là khung gọng chữ thập cân (𢆉) nâng đỡ điều may mắn hạnh phúc (幸).",
+      "kind": "mnemonic-association",
+      "labelVi": "Cấu tạo & gợi hình",
+      "origin": "assistant-editorial",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n3-batch1",
+          "locator": "line 41 / 幸 / componentStory"
+        }
+      ],
+      "sourceChangeVi": "Biên tập lại câu mẹo tiếng Việt từ bản ghi dự án (CC BY-SA 4.0), đối chiếu cấu trúc KanjiVG và nghĩa KANJIDIC2; Phủ trọn vẹn 8/8 nét mà không gán từ điển cứng cho 𢆉.",
+      "anchorSpans": [
+        {
+          "startCodepoint": 12,
+          "endCodepoint": 19,
+          "conceptVi": "đất",
+          "character": "土",
+          "referenceKind": "physical-component",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "05e78.svg#kvg:05e78-g1"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-05e78:o1"
+          ]
+        },
+        {
+          "startCodepoint": 29,
+          "endCodepoint": 56,
+          "conceptVi": "khung gọng chữ thập cân",
+          "character": "𢆉",
+          "referenceKind": "mnemonic-association",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "05e78.svg#kvg:05e78-g2"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-05e78:o2"
+          ]
+        },
+        {
+          "startCodepoint": 78,
+          "endCodepoint": 91,
+          "conceptVi": "hạnh phúc",
+          "character": "幸",
+          "referenceKind": "target",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjidic2",
+              "locator": "幸"
+            }
+          ],
+          "occurrenceIds": []
+        }
+      ],
+      "relationships": [],
+      "review": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner approval pending",
+        "date": "2026-12-07",
+        "decisionRef": "",
+        "rationaleVi": "Phủ trọn vẹn 8/8 nét mà không gán từ điển cứng cho 𢆉."
+      },
+      "classification": "component-association",
+      "shapeLinkVi": "Kết nối thành phần trực quan KanjiVG (8/8 nét) tạo hình ảnh gắn trực tiếp với nghĩa.",
+      "shapeReview": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner shape review pending",
+        "date": "2026-12-07",
+        "decisionRef": "",
+        "coverage": "sufficient",
+        "reconstructionVi": "Tái tạo 8/8 nét qua 土 (3 nét), 𢆉 (5 nét).",
+        "usefulAnchorOccurrenceIds": [
+          "glyph-05e78:o1",
+          "glyph-05e78:o2"
+        ],
+        "featureStrokeIds": [],
+        "imageBasis": ""
+      },
+      "imageExceptionVi": "",
+      "limitationsVi": "Khẳng định liên kết học tập và phân biệt thành phần dựa trên KanjiVG; chưa được owner phê duyệt.",
+      "japaneseCompatibility": null,
+      "supersedes": {
+        "id": "kanji-5E78:mnemonic:component-story",
+        "revision": 1
+      },
+      "derivation": {
+        "sourceRef": {
+          "sourceId": "project-legacy-n3-batch1",
+          "locator": "line 41 / 幸 / componentStory"
+        },
+        "originalTextSha256": "c93364fbaae0f842826a0eff2446a6213fc7e821ec48931a0df1e146da5a033a",
+        "modificationsVi": "Biên tập lại câu mẹo tiếng Việt từ bản ghi dự án (CC BY-SA 4.0), đối chiếu cấu trúc KanjiVG và nghĩa KANJIDIC2; Phủ trọn vẹn 8/8 nét mà không gán từ điển cứng cho 𢆉."
+      }
+    },
+    {
+      "id": "kanji-8CAC:mnemonic:10.5b:9a273ebd3315bce9",
+      "revision": 1,
+      "nodeId": "kanji-8CAC",
+      "textVi": "Chồng giấy sổ sách ba gạch (龶) đè nặng lên vỏ tiền (貝) đòi hỏi phải gánh trách nhiệm (責).",
+      "kind": "mnemonic-association",
+      "labelVi": "Cấu tạo & gợi hình",
+      "origin": "assistant-editorial",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n3-batch1",
+          "locator": "line 43 / 責 / componentStory"
+        }
+      ],
+      "sourceChangeVi": "Biên tập lại câu mẹo tiếng Việt từ bản ghi dự án (CC BY-SA 4.0), đối chiếu cấu trúc KanjiVG và nghĩa KANJIDIC2; Phủ đủ 11/11 nét bằng 龶 + 貝.",
+      "anchorSpans": [
+        {
+          "startCodepoint": 19,
+          "endCodepoint": 30,
+          "conceptVi": "ba gạch",
+          "character": "龶",
+          "referenceKind": "mnemonic-association",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "08cac.svg#kvg:08cac-g1"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-08cac:o1"
+          ]
+        },
+        {
+          "startCodepoint": 43,
+          "endCodepoint": 54,
+          "conceptVi": "vỏ tiền",
+          "character": "貝",
+          "referenceKind": "mnemonic-association",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "08cac.svg#kvg:08cac-g2"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-08cac:o2"
+          ]
+        },
+        {
+          "startCodepoint": 73,
+          "endCodepoint": 88,
+          "conceptVi": "trách nhiệm",
+          "character": "責",
+          "referenceKind": "target",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjidic2",
+              "locator": "責"
+            }
+          ],
+          "occurrenceIds": []
+        }
+      ],
+      "relationships": [],
+      "review": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner approval pending",
+        "date": "2026-12-07",
+        "decisionRef": "",
+        "rationaleVi": "Phủ đủ 11/11 nét bằng 龶 + 貝."
+      },
+      "classification": "component-association",
+      "shapeLinkVi": "Kết nối thành phần trực quan KanjiVG (11/11 nét) tạo hình ảnh gắn trực tiếp với nghĩa.",
+      "shapeReview": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner shape review pending",
+        "date": "2026-12-07",
+        "decisionRef": "",
+        "coverage": "sufficient",
+        "reconstructionVi": "Tái tạo 11/11 nét qua 龶 (4 nét), 貝 (7 nét).",
+        "usefulAnchorOccurrenceIds": [
+          "glyph-08cac:o1",
+          "glyph-08cac:o2"
+        ],
+        "featureStrokeIds": [],
+        "imageBasis": ""
+      },
+      "imageExceptionVi": "",
+      "limitationsVi": "Khẳng định liên kết học tập và phân biệt thành phần dựa trên KanjiVG; chưa được owner phê duyệt.",
+      "japaneseCompatibility": null,
+      "supersedes": {
+        "id": "kanji-8CAC:mnemonic:component-story",
+        "revision": 1
+      },
+      "derivation": {
+        "sourceRef": {
+          "sourceId": "project-legacy-n3-batch1",
+          "locator": "line 43 / 責 / componentStory"
+        },
+        "originalTextSha256": "2207fe9b859871aa2f657b157a5c7d222855826fc97f62b6a8f300d0f8214f23",
+        "modificationsVi": "Biên tập lại câu mẹo tiếng Việt từ bản ghi dự án (CC BY-SA 4.0), đối chiếu cấu trúc KanjiVG và nghĩa KANJIDIC2; Phủ đủ 11/11 nét bằng 龶 + 貝."
+      }
+    },
+    {
+      "id": "kanji-5168:mnemonic:10.5b:d545bc4547860d1f",
+      "revision": 1,
+      "nodeId": "kanji-5168",
+      "textVi": "Mái nhọn chữ nhân phủ kín lên ba vạch ngang nối trục đứng ở dưới tượng trưng sự trọn vẹn toàn bộ (全).",
+      "kind": "visual-association",
+      "labelVi": "Gợi hình",
+      "origin": "assistant-editorial",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n3-batch1",
+          "locator": "data/characters.json#/634"
+        }
+      ],
+      "sourceChangeVi": "Biên tập tiếng Việt có kiểm chứng KanjiVG và nghĩa tiếng Nhật KANJIDIC2 từ bản gốc Kai (CC BY 4.0); Tránh partial 王 bằng mô tả trực quan 6 nét toàn khối.",
+      "anchorSpans": [
+        {
+          "startCodepoint": 89,
+          "endCodepoint": 100,
+          "conceptVi": "toàn bộ",
+          "character": "全",
+          "referenceKind": "target",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjidic2",
+              "locator": "全"
+            }
+          ],
+          "occurrenceIds": []
+        }
+      ],
+      "relationships": [],
+      "review": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner approval pending",
+        "date": "2026-12-07",
+        "decisionRef": "",
+        "rationaleVi": "Tránh partial 王 bằng mô tả trực quan 6 nét toàn khối."
+      },
+      "classification": "shape-image",
+      "shapeLinkVi": "Gợi hình simple-glyph (6 nét), mô tả hình dạng tổng thể gắn với nghĩa.",
+      "shapeReview": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner shape review pending",
+        "date": "2026-12-07",
+        "decisionRef": "",
+        "coverage": "sufficient",
+        "reconstructionVi": "Tái tạo đủ 6/6 nét theo mô tả hình khối trực quan (simple-glyph).",
+        "usefulAnchorOccurrenceIds": [],
+        "featureStrokeIds": [
+          "kvg:05168-s1",
+          "kvg:05168-s2",
+          "kvg:05168-s3",
+          "kvg:05168-s4",
+          "kvg:05168-s5",
+          "kvg:05168-s6"
+        ],
+        "imageBasis": "simple-glyph"
+      },
+      "imageExceptionVi": "Gợi hình simple-glyph (6 nét), mô tả hình dạng tổng thể gắn với nghĩa.",
+      "limitationsVi": "Liên tưởng hình ảnh học tập (simple-glyph, 6 nét), không gán thành phần ngoài KanjiVG; chưa được owner phê duyệt.",
+      "japaneseCompatibility": null,
+      "supersedes": {
+        "id": "kanji-5168:mnemonic:component-story",
+        "revision": 1
+      },
+      "derivation": {
+        "sourceRef": {
+          "sourceId": "licensed-kai-n3-batch1",
+          "locator": "data/characters.json#/634"
+        },
+        "originalTextSha256": "04f44fdfd69e235e4a777aa80a0002685d9baf44b9de0accf16293ff28e8fb76",
+        "modificationsVi": "Biên tập tiếng Việt có kiểm chứng KanjiVG và nghĩa tiếng Nhật KANJIDIC2 từ bản gốc Kai (CC BY 4.0); Tránh partial 王 bằng mô tả trực quan 6 nét toàn khối."
+      }
+    },
+    {
+      "id": "kanji-7C73:mnemonic:10.5b:a78da66f3301b10b",
+      "revision": 1,
+      "nodeId": "kanji-7C73",
+      "textVi": "Nét chấm trái và phẩy phải phía trên trục chữ thập cùng hai chân xòe dưới như những hạt gạo (米) văng quanh bốn góc.",
+      "kind": "visual-association",
+      "labelVi": "Gợi hình",
+      "origin": "assistant-editorial",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n3-batch1",
+          "locator": "data/characters.json#/143"
+        }
+      ],
+      "sourceChangeVi": "Biên tập tiếng Việt có kiểm chứng KanjiVG và nghĩa tiếng Nhật KANJIDIC2 từ bản gốc Kai (CC BY 4.0); Sửa đúng `s1` chấm trái + `s2` phẩy phải và bố cục 6 nét.",
+      "anchorSpans": [
+        {
+          "startCodepoint": 84,
+          "endCodepoint": 95,
+          "conceptVi": "hạt gạo",
+          "character": "米",
+          "referenceKind": "target",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjidic2",
+              "locator": "米"
+            }
+          ],
+          "occurrenceIds": []
+        }
+      ],
+      "relationships": [],
+      "review": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner approval pending",
+        "date": "2026-12-07",
+        "decisionRef": "",
+        "rationaleVi": "Sửa đúng `s1` chấm trái + `s2` phẩy phải và bố cục 6 nét."
+      },
+      "classification": "shape-image",
+      "shapeLinkVi": "Gợi hình simple-glyph (6 nét), mô tả hình dạng tổng thể gắn với nghĩa.",
+      "shapeReview": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner shape review pending",
+        "date": "2026-12-07",
+        "decisionRef": "",
+        "coverage": "sufficient",
+        "reconstructionVi": "Tái tạo đủ 6/6 nét (`s1` chấm, `s2` phẩy, trục thập + hai chân xòe); 0 partial.",
+        "usefulAnchorOccurrenceIds": [],
+        "featureStrokeIds": [
+          "kvg:07c73-s1",
+          "kvg:07c73-s2",
+          "kvg:07c73-s3",
+          "kvg:07c73-s4",
+          "kvg:07c73-s5",
+          "kvg:07c73-s6"
+        ],
+        "imageBasis": "simple-glyph"
+      },
+      "imageExceptionVi": "Gợi hình simple-glyph (6 nét), mô tả hình dạng tổng thể gắn với nghĩa.",
+      "limitationsVi": "Liên tưởng hình ảnh học tập (simple-glyph, 6 nét), không gán thành phần ngoài KanjiVG; chưa được owner phê duyệt.",
+      "japaneseCompatibility": null,
+      "supersedes": {
+        "id": "kanji-7C73:mnemonic:10.5b:eb65ddb726eb4348",
+        "revision": 1
+      },
+      "derivation": {
+        "sourceRef": {
+          "sourceId": "licensed-kai-n3-batch1",
+          "locator": "data/characters.json#/143"
+        },
+        "originalTextSha256": "6ddccd5179679938dc75251fec7e94d35cc8a351f68a7a90c632d98fed6fdc32",
+        "modificationsVi": "Biên tập tiếng Việt có kiểm chứng KanjiVG và nghĩa tiếng Nhật KANJIDIC2 từ bản gốc Kai (CC BY 4.0); Sửa đúng `s1` chấm trái + `s2` phẩy phải và bố cục 6 nét."
+      }
+    },
+    {
+      "id": "kanji-6B20:mnemonic:10.5b:906b320cf74fc6a5",
+      "revision": 1,
+      "nodeId": "kanji-6B20",
+      "textVi": "Nét phẩy và ngang móc ở trên như cái miệng há rộng bên trên hai chân xòe vì cảm giác thiếu thốn (欠).",
+      "kind": "visual-association",
+      "labelVi": "Gợi hình",
+      "origin": "assistant-editorial",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n3-batch1",
+          "locator": "line 6 / 欠 / componentStory"
+        }
+      ],
+      "sourceChangeVi": "Biên tập lại câu mẹo tiếng Việt từ bản ghi dự án (CC BY-SA 4.0), đối chiếu cấu trúc KanjiVG và nghĩa KANJIDIC2; Tách rõ `s1` phẩy và `s2` ngang móc đúng 4 nét.",
+      "anchorSpans": [
+        {
+          "startCodepoint": 85,
+          "endCodepoint": 99,
+          "conceptVi": "thiếu thốn",
+          "character": "欠",
+          "referenceKind": "target",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjidic2",
+              "locator": "欠"
+            }
+          ],
+          "occurrenceIds": []
+        }
+      ],
+      "relationships": [],
+      "review": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner approval pending",
+        "date": "2026-12-07",
+        "decisionRef": "",
+        "rationaleVi": "Tách rõ `s1` phẩy và `s2` ngang móc đúng 4 nét."
+      },
+      "classification": "shape-image",
+      "shapeLinkVi": "Gợi hình simple-glyph (4 nét), mô tả hình dạng tổng thể gắn với nghĩa.",
+      "shapeReview": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner shape review pending",
+        "date": "2026-12-07",
+        "decisionRef": "",
+        "coverage": "sufficient",
+        "reconstructionVi": "Tái tạo đủ 4/4 nét (`s1` phẩy, `s2` ngang móc, `s3-s4` hai chân xòe); 0 partial.",
+        "usefulAnchorOccurrenceIds": [],
+        "featureStrokeIds": [
+          "kvg:06b20-s1",
+          "kvg:06b20-s2",
+          "kvg:06b20-s3",
+          "kvg:06b20-s4"
+        ],
+        "imageBasis": "simple-glyph"
+      },
+      "imageExceptionVi": "Gợi hình simple-glyph (4 nét), mô tả hình dạng tổng thể gắn với nghĩa.",
+      "limitationsVi": "Liên tưởng hình ảnh học tập (simple-glyph, 4 nét), không gán thành phần ngoài KanjiVG; chưa được owner phê duyệt.",
+      "japaneseCompatibility": null,
+      "supersedes": {
+        "id": "kanji-6B20:mnemonic:10.5b:b2ed1cd73f4ea17b",
+        "revision": 1
+      },
+      "derivation": {
+        "sourceRef": {
+          "sourceId": "project-legacy-n3-batch1",
+          "locator": "line 6 / 欠 / componentStory"
+        },
+        "originalTextSha256": "db74c0ce090763678b98623d4e79ece112da9b867f205a1ab3e3e638ba566a6f",
+        "modificationsVi": "Biên tập lại câu mẹo tiếng Việt từ bản ghi dự án (CC BY-SA 4.0), đối chiếu cấu trúc KanjiVG và nghĩa KANJIDIC2; Tách rõ `s1` phẩy và `s2` ngang móc đúng 4 nét."
+      }
+    },
+    {
       "id": "kanji-8033:mnemonic:10.5b:0139bd90ee35144c",
       "revision": 1,
       "nodeId": "kanji-8033",
@@ -527,10 +1204,10 @@
       }
     },
     {
-      "id": "kanji-793A:mnemonic:10.5b:8cf84ee8c3dac46b",
+      "id": "kanji-793A:mnemonic:10.5b:e0fcceb5d4a56021",
       "revision": 1,
       "nodeId": "kanji-793A",
-      "textVi": "Hai nét ngang trên bàn thờ có trụ móc đứng giữa hai chấm cân xứng để chỉ rõ (示) dấu hiệu.",
+      "textVi": "Hai nét ngang trên cùng đặt trên trục sổ móc kẹp giữa nét phẩy trái và chấm phải như bảng dấu chỉ rõ (示).",
       "kind": "visual-association",
       "labelVi": "Gợi hình",
       "origin": "assistant-editorial",
@@ -541,11 +1218,11 @@
           "locator": "line 10 / 示 / componentStory"
         }
       ],
-      "sourceChangeVi": "Biên tập lại câu mẹo tiếng Việt từ bản ghi dự án (CC BY-SA 4.0), đối chiếu cấu trúc KanjiVG và nghĩa KANJIDIC2; Gợi hình 5 nét tách rõ hai nét ngang và ba nét dưới.",
+      "sourceChangeVi": "Biên tập lại câu mẹo tiếng Việt từ bản ghi dự án (CC BY-SA 4.0), đối chiếu cấu trúc KanjiVG và nghĩa KANJIDIC2; Sửa đúng `s4` phẩy trái + `s5` chấm phải, bỏ hình ảnh bàn thờ thừa.",
       "anchorSpans": [
         {
-          "startCodepoint": 69,
-          "endCodepoint": 79,
+          "startCodepoint": 94,
+          "endCodepoint": 104,
           "conceptVi": "chỉ rõ",
           "character": "示",
           "referenceKind": "target",
@@ -565,7 +1242,7 @@
         "reviewer": "coding-assistant; owner approval pending",
         "date": "2026-12-07",
         "decisionRef": "",
-        "rationaleVi": "Gợi hình 5 nét tách rõ hai nét ngang và ba nét dưới."
+        "rationaleVi": "Sửa đúng `s4` phẩy trái + `s5` chấm phải, bỏ hình ảnh bàn thờ thừa."
       },
       "classification": "shape-image",
       "shapeLinkVi": "Gợi hình simple-glyph (5 nét), mô tả hình dạng tổng thể gắn với nghĩa.",
@@ -576,7 +1253,7 @@
         "date": "2026-12-07",
         "decisionRef": "",
         "coverage": "sufficient",
-        "reconstructionVi": "Tái tạo đủ 5/5 nét theo mô tả hình khối trực quan (simple-glyph).",
+        "reconstructionVi": "Tái tạo đủ 5/5 nét: 2 ngang trên + sổ móc + phẩy trái + chấm phải; 0 partial.",
         "usefulAnchorOccurrenceIds": [],
         "featureStrokeIds": [
           "kvg:0793a-s1",
@@ -591,7 +1268,7 @@
       "limitationsVi": "Liên tưởng hình ảnh học tập (simple-glyph, 5 nét), không gán thành phần ngoài KanjiVG; chưa được owner phê duyệt.",
       "japaneseCompatibility": null,
       "supersedes": {
-        "id": "kanji-793A:mnemonic:component-story",
+        "id": "kanji-793A:mnemonic:10.5b:8cf84ee8c3dac46b",
         "revision": 1
       },
       "derivation": {
@@ -600,7 +1277,7 @@
           "locator": "line 10 / 示 / componentStory"
         },
         "originalTextSha256": "bf8fcf4d938477343419aa23522e7506ccb65f74e1203f8fb84f3d422e088a9b",
-        "modificationsVi": "Biên tập lại câu mẹo tiếng Việt từ bản ghi dự án (CC BY-SA 4.0), đối chiếu cấu trúc KanjiVG và nghĩa KANJIDIC2; Gợi hình 5 nét tách rõ hai nét ngang và ba nét dưới."
+        "modificationsVi": "Biên tập lại câu mẹo tiếng Việt từ bản ghi dự án (CC BY-SA 4.0), đối chiếu cấu trúc KanjiVG và nghĩa KANJIDIC2; Sửa đúng `s4` phẩy trái + `s5` chấm phải, bỏ hình ảnh bàn thờ thừa."
       }
     },
     {
@@ -684,10 +1361,10 @@
       }
     },
     {
-      "id": "kanji-8EAB:mnemonic:10.5b:b9ced55066d2878c",
+      "id": "kanji-8EAB:mnemonic:10.5b:dc1cca663e42c330",
       "revision": 1,
       "nodeId": "kanji-8EAB",
-      "textVi": "Một chấm nhỏ trên khung thân dọc có hai vạch ngang và đường phẩy dài vắt chéo qua dáng tấm thân (身) nghiêng.",
+      "textVi": "Nét phẩy ngắn đỉnh khung thân dọc có hai vạch ngang trong, nét hất đáy và đường phẩy dài vắt chéo qua dáng tấm thân (身) nghiêng.",
       "kind": "visual-association",
       "labelVi": "Gợi hình",
       "origin": "assistant-editorial",
@@ -698,11 +1375,11 @@
           "locator": "data/characters.json#/167"
         }
       ],
-      "sourceChangeVi": "Biên tập tiếng Việt có kiểm chứng KanjiVG và nghĩa tiếng Nhật KANJIDIC2 từ bản gốc Kai (CC BY 4.0); Chữ 7 nét có 0 thành phần đầy đủ, hợp lệ no-useful-decomposition.",
+      "sourceChangeVi": "Biên tập tiếng Việt có kiểm chứng KanjiVG và nghĩa tiếng Nhật KANJIDIC2 từ bản gốc Kai (CC BY 4.0); Sửa đúng loại nét KanjiVG (`s1` phẩy ngắn, đủ 2 ngang trong + `s6` hất đáy).",
       "anchorSpans": [
         {
-          "startCodepoint": 87,
-          "endCodepoint": 99,
+          "startCodepoint": 107,
+          "endCodepoint": 119,
           "conceptVi": "tấm thân",
           "character": "身",
           "referenceKind": "target",
@@ -722,10 +1399,10 @@
         "reviewer": "coding-assistant; owner approval pending",
         "date": "2026-12-07",
         "decisionRef": "",
-        "rationaleVi": "Chữ 7 nét có 0 thành phần đầy đủ, hợp lệ no-useful-decomposition."
+        "rationaleVi": "Sửa đúng loại nét KanjiVG (`s1` phẩy ngắn, đủ 2 ngang trong + `s6` hất đáy)."
       },
       "classification": "shape-image",
-      "shapeLinkVi": "Gợi hình no-useful-decomposition (7 nét), mô tả hình dạng tổng thể gắn với nghĩa.",
+      "shapeLinkVi": "Gợi hình no-useful-decomposition (7 nét, 0 thành phần đầy đủ), mô tả chính xác loại nét KanjiVG.",
       "shapeReview": {
         "status": "candidate",
         "authority": "assistant-screening",
@@ -733,7 +1410,7 @@
         "date": "2026-12-07",
         "decisionRef": "",
         "coverage": "sufficient",
-        "reconstructionVi": "Tái tạo đủ 7/7 nét theo mô tả hình khối trực quan (no-useful-decomposition).",
+        "reconstructionVi": "Khớp đủ 7 nét KanjiVG (`s1` phẩy đỉnh, khung thân hai ngang, `s6` hất đáy, `s7` phẩy dài); 0 partial.",
         "usefulAnchorOccurrenceIds": [],
         "featureStrokeIds": [
           "kvg:08eab-s1",
@@ -746,11 +1423,11 @@
         ],
         "imageBasis": "no-useful-decomposition"
       },
-      "imageExceptionVi": "Gợi hình no-useful-decomposition (7 nét), mô tả hình dạng tổng thể gắn với nghĩa.",
+      "imageExceptionVi": "Gợi hình no-useful-decomposition (7 nét, 0 thành phần đầy đủ), mô tả chính xác loại nét KanjiVG.",
       "limitationsVi": "Liên tưởng hình ảnh học tập (no-useful-decomposition, 7 nét), không gán thành phần ngoài KanjiVG; chưa được owner phê duyệt.",
       "japaneseCompatibility": null,
       "supersedes": {
-        "id": "kanji-8EAB:mnemonic:component-story",
+        "id": "kanji-8EAB:mnemonic:10.5b:b9ced55066d2878c",
         "revision": 1
       },
       "derivation": {
@@ -759,7 +1436,7 @@
           "locator": "data/characters.json#/167"
         },
         "originalTextSha256": "e9717cb35040b7d536ed5f2335ca97a5d8a93a6bc4a7424a842eb36e59846a9e",
-        "modificationsVi": "Biên tập tiếng Việt có kiểm chứng KanjiVG và nghĩa tiếng Nhật KANJIDIC2 từ bản gốc Kai (CC BY 4.0); Chữ 7 nét có 0 thành phần đầy đủ, hợp lệ no-useful-decomposition."
+        "modificationsVi": "Biên tập tiếng Việt có kiểm chứng KanjiVG và nghĩa tiếng Nhật KANJIDIC2 từ bản gốc Kai (CC BY 4.0); Sửa đúng loại nét KanjiVG (`s1` phẩy ngắn, đủ 2 ngang trong + `s6` hất đáy)."
       }
     },
     {
@@ -1257,10 +1934,10 @@
       }
     },
     {
-      "id": "kanji-77F3:mnemonic:10.5b:f38662ba8676f1fa",
+      "id": "kanji-77F3:mnemonic:10.5b:b455a31277ce7b1b",
       "revision": 1,
       "nodeId": "kanji-77F3",
-      "textVi": "Nét ngang dài và nét phẩy nghiêng như vách núi đổ che khối vuông ở dưới tạo hình tảng đá (石).",
+      "textVi": "Nét ngang đỉnh đặt ngay trên đầu nét phẩy nghiêng (không cắt xuyên qua như chữ phải), che lấy khung vuông dưới tạo hình tảng đá (石).",
       "kind": "visual-association",
       "labelVi": "Gợi hình",
       "origin": "assistant-editorial",
@@ -1271,11 +1948,11 @@
           "locator": "line 3 / 石 / componentStory"
         }
       ],
-      "sourceChangeVi": "Biên tập lại câu mẹo tiếng Việt từ bản ghi dự án (CC BY-SA 4.0), đối chiếu cấu trúc KanjiVG và nghĩa KANJIDIC2; Gợi hình 5 nét rõ vách nghiêng và khối đá vuông.",
+      "sourceChangeVi": "Biên tập lại câu mẹo tiếng Việt từ bản ghi dự án (CC BY-SA 4.0), đối chiếu cấu trúc KanjiVG và nghĩa KANJIDIC2; Tăng khả năng phân biệt nhóm dễ nhầm `右/石` trong Comparison.",
       "anchorSpans": [
         {
-          "startCodepoint": 81,
-          "endCodepoint": 92,
+          "startCodepoint": 120,
+          "endCodepoint": 131,
           "conceptVi": "tảng đá",
           "character": "石",
           "referenceKind": "target",
@@ -1295,10 +1972,10 @@
         "reviewer": "coding-assistant; owner approval pending",
         "date": "2026-12-07",
         "decisionRef": "",
-        "rationaleVi": "Gợi hình 5 nét rõ vách nghiêng và khối đá vuông."
+        "rationaleVi": "Tăng khả năng phân biệt nhóm dễ nhầm `右/石` trong Comparison."
       },
       "classification": "shape-image",
-      "shapeLinkVi": "Gợi hình simple-glyph (5 nét), mô tả hình dạng tổng thể gắn với nghĩa.",
+      "shapeLinkVi": "Gợi hình simple-glyph (5 nét), mô tả hình dạng tổng thể gắn với đối chiếu dễ nhầm 右/石.",
       "shapeReview": {
         "status": "candidate",
         "authority": "assistant-screening",
@@ -1306,7 +1983,7 @@
         "date": "2026-12-07",
         "decisionRef": "",
         "coverage": "sufficient",
-        "reconstructionVi": "Tái tạo đủ 5/5 nét theo mô tả hình khối trực quan (simple-glyph).",
+        "reconstructionVi": "Tái tạo đủ 5/5 nét và làm rõ khác biệt ở 2 nét đầu so với 右.",
         "usefulAnchorOccurrenceIds": [],
         "featureStrokeIds": [
           "kvg:077f3-s1",
@@ -1317,11 +1994,11 @@
         ],
         "imageBasis": "simple-glyph"
       },
-      "imageExceptionVi": "Gợi hình simple-glyph (5 nét), mô tả hình dạng tổng thể gắn với nghĩa.",
+      "imageExceptionVi": "Gợi hình simple-glyph (5 nét), mô tả hình dạng tổng thể gắn với đối chiếu dễ nhầm 右/石.",
       "limitationsVi": "Liên tưởng hình ảnh học tập (simple-glyph, 5 nét), không gán thành phần ngoài KanjiVG; chưa được owner phê duyệt.",
       "japaneseCompatibility": null,
       "supersedes": {
-        "id": "kanji-77F3:mnemonic:component-story",
+        "id": "kanji-77F3:mnemonic:10.5b:f38662ba8676f1fa",
         "revision": 1
       },
       "derivation": {
@@ -1330,7 +2007,7 @@
           "locator": "line 3 / 石 / componentStory"
         },
         "originalTextSha256": "b7f2d1f2488cf17ee2ecce49e2fcb72a881496f76b44c15f17bd2a0402f51a99",
-        "modificationsVi": "Biên tập lại câu mẹo tiếng Việt từ bản ghi dự án (CC BY-SA 4.0), đối chiếu cấu trúc KanjiVG và nghĩa KANJIDIC2; Gợi hình 5 nét rõ vách nghiêng và khối đá vuông."
+        "modificationsVi": "Biên tập lại câu mẹo tiếng Việt từ bản ghi dự án (CC BY-SA 4.0), đối chiếu cấu trúc KanjiVG và nghĩa KANJIDIC2; Tăng khả năng phân biệt nhóm dễ nhầm `右/石` trong Comparison."
       }
     },
     {
@@ -2365,10 +3042,10 @@
       }
     },
     {
-      "id": "kanji-5E78:mnemonic:10.5b:f90049e29bcf2319",
+      "id": "kanji-5E78:mnemonic:10.5b:fbbbd4aa707a6200",
       "revision": 1,
       "nodeId": "kanji-5E78",
-      "textVi": "Trên là nền đất (土), dưới là khung gọng chữ thập cân (𢆉) nâng đỡ điều may mắn hạnh phúc (幸).",
+      "textVi": "Trên là nền đất (土), dưới là giàn hai chấm đặt trên trục chữ thập (𢆉) nâng đỡ điều hạnh phúc (幸).",
       "kind": "mnemonic-association",
       "labelVi": "Cấu tạo & gợi hình",
       "origin": "assistant-editorial",
@@ -2379,7 +3056,7 @@
           "locator": "line 41 / 幸 / componentStory"
         }
       ],
-      "sourceChangeVi": "Biên tập lại câu mẹo tiếng Việt từ bản ghi dự án (CC BY-SA 4.0), đối chiếu cấu trúc KanjiVG và nghĩa KANJIDIC2; Phủ trọn vẹn 8/8 nét mà không gán từ điển cứng cho 𢆉.",
+      "sourceChangeVi": "Biên tập lại câu mẹo tiếng Việt từ bản ghi dự án (CC BY-SA 4.0), đối chiếu cấu trúc KanjiVG và nghĩa KANJIDIC2; Diễn đạt tự nhiên và làm rõ hình nét `𢆉`.",
       "anchorSpans": [
         {
           "startCodepoint": 12,
@@ -2399,8 +3076,8 @@
         },
         {
           "startCodepoint": 29,
-          "endCodepoint": 56,
-          "conceptVi": "khung gọng chữ thập cân",
+          "endCodepoint": 69,
+          "conceptVi": "giàn hai chấm đặt trên trục chữ thập",
           "character": "𢆉",
           "referenceKind": "mnemonic-association",
           "evidenceRefs": [
@@ -2414,8 +3091,8 @@
           ]
         },
         {
-          "startCodepoint": 78,
-          "endCodepoint": 91,
+          "startCodepoint": 83,
+          "endCodepoint": 96,
           "conceptVi": "hạnh phúc",
           "character": "幸",
           "referenceKind": "target",
@@ -2435,10 +3112,10 @@
         "reviewer": "coding-assistant; owner approval pending",
         "date": "2026-12-07",
         "decisionRef": "",
-        "rationaleVi": "Phủ trọn vẹn 8/8 nét mà không gán từ điển cứng cho 𢆉."
+        "rationaleVi": "Diễn đạt tự nhiên và làm rõ hình nét `𢆉`."
       },
       "classification": "component-association",
-      "shapeLinkVi": "Kết nối thành phần trực quan KanjiVG (8/8 nét) tạo hình ảnh gắn trực tiếp với nghĩa.",
+      "shapeLinkVi": "Gắn full 土 (3s) + 𢆉 (5s) = 8/8 nét (100% không chồng lấn).",
       "shapeReview": {
         "status": "candidate",
         "authority": "assistant-screening",
@@ -2446,7 +3123,7 @@
         "date": "2026-12-07",
         "decisionRef": "",
         "coverage": "sufficient",
-        "reconstructionVi": "Tái tạo 8/8 nét qua 土 (3 nét), 𢆉 (5 nét).",
+        "reconstructionVi": "Phủ trọn 8/8 nét qua 土 + 𢆉 với mô tả trực quan tự nhiên.",
         "usefulAnchorOccurrenceIds": [
           "glyph-05e78:o1",
           "glyph-05e78:o2"
@@ -2458,7 +3135,7 @@
       "limitationsVi": "Khẳng định liên kết học tập và phân biệt thành phần dựa trên KanjiVG; chưa được owner phê duyệt.",
       "japaneseCompatibility": null,
       "supersedes": {
-        "id": "kanji-5E78:mnemonic:component-story",
+        "id": "kanji-5E78:mnemonic:10.5b:f90049e29bcf2319",
         "revision": 1
       },
       "derivation": {
@@ -2467,14 +3144,14 @@
           "locator": "line 41 / 幸 / componentStory"
         },
         "originalTextSha256": "c93364fbaae0f842826a0eff2446a6213fc7e821ec48931a0df1e146da5a033a",
-        "modificationsVi": "Biên tập lại câu mẹo tiếng Việt từ bản ghi dự án (CC BY-SA 4.0), đối chiếu cấu trúc KanjiVG và nghĩa KANJIDIC2; Phủ trọn vẹn 8/8 nét mà không gán từ điển cứng cho 𢆉."
+        "modificationsVi": "Biên tập lại câu mẹo tiếng Việt từ bản ghi dự án (CC BY-SA 4.0), đối chiếu cấu trúc KanjiVG và nghĩa KANJIDIC2; Diễn đạt tự nhiên và làm rõ hình nét `𢆉`."
       }
     },
     {
-      "id": "kanji-8CAC:mnemonic:10.5b:9a273ebd3315bce9",
+      "id": "kanji-8CAC:mnemonic:10.5b:88d8f5f75d078c95",
       "revision": 1,
       "nodeId": "kanji-8CAC",
-      "textVi": "Chồng giấy sổ sách ba gạch (龶) đè nặng lên vỏ tiền (貝) đòi hỏi phải gánh trách nhiệm (責).",
+      "textVi": "Tập sổ ba vạch ngang xuyên trục (龶) đè lên tiền bạc (貝) nhắc người giữ phải gánh trách nhiệm (責).",
       "kind": "mnemonic-association",
       "labelVi": "Cấu tạo & gợi hình",
       "origin": "assistant-editorial",
@@ -2485,12 +3162,12 @@
           "locator": "line 43 / 責 / componentStory"
         }
       ],
-      "sourceChangeVi": "Biên tập lại câu mẹo tiếng Việt từ bản ghi dự án (CC BY-SA 4.0), đối chiếu cấu trúc KanjiVG và nghĩa KANJIDIC2; Phủ đủ 11/11 nét bằng 龶 + 貝.",
+      "sourceChangeVi": "Biên tập lại câu mẹo tiếng Việt từ bản ghi dự án (CC BY-SA 4.0), đối chiếu cấu trúc KanjiVG và nghĩa KANJIDIC2; Làm gọn câu tự nhiên và rõ hình khối `龶`.",
       "anchorSpans": [
         {
-          "startCodepoint": 19,
-          "endCodepoint": 30,
-          "conceptVi": "ba gạch",
+          "startCodepoint": 7,
+          "endCodepoint": 35,
+          "conceptVi": "ba vạch ngang xuyên trục",
           "character": "龶",
           "referenceKind": "mnemonic-association",
           "evidenceRefs": [
@@ -2505,8 +3182,8 @@
         },
         {
           "startCodepoint": 43,
-          "endCodepoint": 54,
-          "conceptVi": "vỏ tiền",
+          "endCodepoint": 55,
+          "conceptVi": "tiền bạc",
           "character": "貝",
           "referenceKind": "mnemonic-association",
           "evidenceRefs": [
@@ -2520,8 +3197,8 @@
           ]
         },
         {
-          "startCodepoint": 73,
-          "endCodepoint": 88,
+          "startCodepoint": 81,
+          "endCodepoint": 96,
           "conceptVi": "trách nhiệm",
           "character": "責",
           "referenceKind": "target",
@@ -2541,10 +3218,10 @@
         "reviewer": "coding-assistant; owner approval pending",
         "date": "2026-12-07",
         "decisionRef": "",
-        "rationaleVi": "Phủ đủ 11/11 nét bằng 龶 + 貝."
+        "rationaleVi": "Làm gọn câu tự nhiên và rõ hình khối `龶`."
       },
       "classification": "component-association",
-      "shapeLinkVi": "Kết nối thành phần trực quan KanjiVG (11/11 nét) tạo hình ảnh gắn trực tiếp với nghĩa.",
+      "shapeLinkVi": "Gắn full 龶 (4s) + 貝 (7s) = 11/11 nét (100% không chồng lấn).",
       "shapeReview": {
         "status": "candidate",
         "authority": "assistant-screening",
@@ -2552,7 +3229,7 @@
         "date": "2026-12-07",
         "decisionRef": "",
         "coverage": "sufficient",
-        "reconstructionVi": "Tái tạo 11/11 nét qua 龶 (4 nét), 貝 (7 nét).",
+        "reconstructionVi": "Phủ trọn 11/11 nét bằng 龶 + 貝 tự nhiên.",
         "usefulAnchorOccurrenceIds": [
           "glyph-08cac:o1",
           "glyph-08cac:o2"
@@ -2564,7 +3241,7 @@
       "limitationsVi": "Khẳng định liên kết học tập và phân biệt thành phần dựa trên KanjiVG; chưa được owner phê duyệt.",
       "japaneseCompatibility": null,
       "supersedes": {
-        "id": "kanji-8CAC:mnemonic:component-story",
+        "id": "kanji-8CAC:mnemonic:10.5b:9a273ebd3315bce9",
         "revision": 1
       },
       "derivation": {
@@ -2573,7 +3250,7 @@
           "locator": "line 43 / 責 / componentStory"
         },
         "originalTextSha256": "2207fe9b859871aa2f657b157a5c7d222855826fc97f62b6a8f300d0f8214f23",
-        "modificationsVi": "Biên tập lại câu mẹo tiếng Việt từ bản ghi dự án (CC BY-SA 4.0), đối chiếu cấu trúc KanjiVG và nghĩa KANJIDIC2; Phủ đủ 11/11 nét bằng 龶 + 貝."
+        "modificationsVi": "Biên tập lại câu mẹo tiếng Việt từ bản ghi dự án (CC BY-SA 4.0), đối chiếu cấu trúc KanjiVG và nghĩa KANJIDIC2; Làm gọn câu tự nhiên và rõ hình khối `龶`."
       }
     },
     {
@@ -4108,10 +4785,10 @@
       }
     },
     {
-      "id": "kanji-5168:mnemonic:10.5b:d545bc4547860d1f",
+      "id": "kanji-5168:mnemonic:10.5b:9ac92a3867676d9b",
       "revision": 1,
       "nodeId": "kanji-5168",
-      "textVi": "Mái nhọn chữ nhân phủ kín lên ba vạch ngang nối trục đứng ở dưới tượng trưng sự trọn vẹn toàn bộ (全).",
+      "textVi": "Mái nhọn chữ nhân phủ kín lên ba vạch ngang nối trục đứng ở dưới (không có hai chấm hai bên như chữ vàng) biểu thị toàn bộ (全).",
       "kind": "visual-association",
       "labelVi": "Gợi hình",
       "origin": "assistant-editorial",
@@ -4122,11 +4799,11 @@
           "locator": "data/characters.json#/634"
         }
       ],
-      "sourceChangeVi": "Biên tập tiếng Việt có kiểm chứng KanjiVG và nghĩa tiếng Nhật KANJIDIC2 từ bản gốc Kai (CC BY 4.0); Tránh partial 王 bằng mô tả trực quan 6 nét toàn khối.",
+      "sourceChangeVi": "Biên tập tiếng Việt có kiểm chứng KanjiVG và nghĩa tiếng Nhật KANJIDIC2 từ bản gốc Kai (CC BY 4.0); Tăng khả năng phân biệt nhóm dễ nhầm `金/全` trong Comparison.",
       "anchorSpans": [
         {
-          "startCodepoint": 89,
-          "endCodepoint": 100,
+          "startCodepoint": 115,
+          "endCodepoint": 126,
           "conceptVi": "toàn bộ",
           "character": "全",
           "referenceKind": "target",
@@ -4146,10 +4823,10 @@
         "reviewer": "coding-assistant; owner approval pending",
         "date": "2026-12-07",
         "decisionRef": "",
-        "rationaleVi": "Tránh partial 王 bằng mô tả trực quan 6 nét toàn khối."
+        "rationaleVi": "Tăng khả năng phân biệt nhóm dễ nhầm `金/全` trong Comparison."
       },
       "classification": "shape-image",
-      "shapeLinkVi": "Gợi hình simple-glyph (6 nét), mô tả hình dạng tổng thể gắn với nghĩa.",
+      "shapeLinkVi": "Gợi hình simple-glyph (6 nét), mô tả toàn khối tránh partial 王 và đối chiếu 金/全.",
       "shapeReview": {
         "status": "candidate",
         "authority": "assistant-screening",
@@ -4157,7 +4834,7 @@
         "date": "2026-12-07",
         "decisionRef": "",
         "coverage": "sufficient",
-        "reconstructionVi": "Tái tạo đủ 6/6 nét theo mô tả hình khối trực quan (simple-glyph).",
+        "reconstructionVi": "Tái tạo đủ 6/6 nét và làm rõ điểm phân biệt với 金.",
         "usefulAnchorOccurrenceIds": [],
         "featureStrokeIds": [
           "kvg:05168-s1",
@@ -4169,11 +4846,11 @@
         ],
         "imageBasis": "simple-glyph"
       },
-      "imageExceptionVi": "Gợi hình simple-glyph (6 nét), mô tả hình dạng tổng thể gắn với nghĩa.",
+      "imageExceptionVi": "Gợi hình simple-glyph (6 nét), mô tả toàn khối tránh partial 王 và đối chiếu 金/全.",
       "limitationsVi": "Liên tưởng hình ảnh học tập (simple-glyph, 6 nét), không gán thành phần ngoài KanjiVG; chưa được owner phê duyệt.",
       "japaneseCompatibility": null,
       "supersedes": {
-        "id": "kanji-5168:mnemonic:component-story",
+        "id": "kanji-5168:mnemonic:10.5b:d545bc4547860d1f",
         "revision": 1
       },
       "derivation": {
@@ -4182,7 +4859,7 @@
           "locator": "data/characters.json#/634"
         },
         "originalTextSha256": "04f44fdfd69e235e4a777aa80a0002685d9baf44b9de0accf16293ff28e8fb76",
-        "modificationsVi": "Biên tập tiếng Việt có kiểm chứng KanjiVG và nghĩa tiếng Nhật KANJIDIC2 từ bản gốc Kai (CC BY 4.0); Tránh partial 王 bằng mô tả trực quan 6 nét toàn khối."
+        "modificationsVi": "Biên tập tiếng Việt có kiểm chứng KanjiVG và nghĩa tiếng Nhật KANJIDIC2 từ bản gốc Kai (CC BY 4.0); Tăng khả năng phân biệt nhóm dễ nhầm `金/全` trong Comparison."
       }
     },
     {

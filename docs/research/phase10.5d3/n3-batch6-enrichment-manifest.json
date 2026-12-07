@@ -4,7 +4,7 @@
   "releaseCatalogVersion": null,
   "baselineCommit": "791d3eec339726b7773190df06a68d4efd7295ce",
   "legacySha256": "fee9300e00ccdfb6962dc4b912b29c35e22c25d2643f817aaabf0c2390872753",
-  "sourceRegistrySha256": "6966928832860e656fe37d76abcf7fe12bc0eb36373f739f0be73d97cf67981b",
+  "sourceRegistrySha256": "cbfb36f553ad63a2587353021e77b1ba2d98e66d7de044bd0b907f040d5ae2b5",
   "scopeLevels": [
     "N3"
   ],
@@ -16,6 +16,7 @@
     "kanji-5229",
     "kanji-541B",
     "kanji-5236",
+    "kanji-6BB5",
     "kanji-9803",
     "kanji-5411",
     "kanji-521D",
@@ -276,6 +277,10 @@
         "data/characters.json#/61": {
           "character": "和",
           "textVi": "Lúa (禾) chia đều cho mỗi miệng (口) ăn → mọi người 'hoà thuận', nối 'và' = 和."
+        },
+        "data/characters.json#/492": {
+          "character": "段",
+          "textVi": "Cầm gậy (殳) gõ vào vách đá bậc thang chia nó ra từng 'khúc' → 段."
         }
       },
       "files": {
@@ -1046,6 +1051,95 @@
         },
         "originalTextSha256": "153f71806018c04b8a09c444cd106320e2e37bde216d20f11da479b90490cffc",
         "modificationsVi": "Biên tập lại câu mẹo tiếng Việt từ bản ghi dự án (CC BY-SA 4.0), đối chiếu cấu trúc KanjiVG và nghĩa KANJIDIC2; Phủ trọn vẹn 8/8 nét bằng 牛 + 巾 + 刂."
+      }
+    },
+    {
+      "id": "kanji-6BB5:mnemonic:10.5b:0be7fce2c611ae85",
+      "revision": 1,
+      "nodeId": "kanji-6BB5",
+      "textVi": "Năm nét xếp bậc thang bên trái (phẩy đỉnh, sổ đứng, hai ngang và nét hất) được cây gậy (殳) bên phải gõ đánh dấu từng bậc (段).",
+      "kind": "mnemonic-association",
+      "labelVi": "Cấu tạo & gợi hình",
+      "origin": "assistant-editorial",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n3-batch6",
+          "locator": "data/characters.json#/492"
+        }
+      ],
+      "sourceChangeVi": "Biên tập tiếng Việt có kiểm chứng KanjiVG và nghĩa tiếng Nhật KANJIDIC2 từ bản gốc Kai (CC BY 4.0); Giải quyết bằng component-association + stroke cues mô tả chính xác 5 nét s1..s5 bên trái `殳` (0 partial).",
+      "anchorSpans": [
+        {
+          "startCodepoint": 79,
+          "endCodepoint": 90,
+          "conceptVi": "cây gậy",
+          "character": "殳",
+          "referenceKind": "mnemonic-association",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "06bb5.svg#kvg:06bb5-g2"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-06bb5:o2"
+          ]
+        },
+        {
+          "startCodepoint": 112,
+          "endCodepoint": 124,
+          "conceptVi": "từng bậc",
+          "character": "段",
+          "referenceKind": "target",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjidic2",
+              "locator": "段"
+            }
+          ],
+          "occurrenceIds": []
+        }
+      ],
+      "relationships": [],
+      "review": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner approval pending",
+        "date": "2026-12-07",
+        "decisionRef": "",
+        "rationaleVi": "Giải quyết bằng component-association + stroke cues mô tả chính xác 5 nét s1..s5 bên trái `殳` (0 partial)."
+      },
+      "classification": "component-association",
+      "shapeLinkVi": "Gắn full 殳 (4/9 nét, 44.4%) kết hợp mô tả đủ 5 nét xếp bậc thang bên trái (s1..s5); 0 partial anchor.",
+      "shapeReview": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner shape review pending",
+        "date": "2026-12-07",
+        "decisionRef": "",
+        "coverage": "sufficient",
+        "reconstructionVi": "Phủ full 殳 (4/9 nét) kèm mô tả đủ 5 nét bậc thang s1..s5 bên trái.",
+        "usefulAnchorOccurrenceIds": [
+          "glyph-06bb5:o2"
+        ],
+        "featureStrokeIds": [],
+        "imageBasis": ""
+      },
+      "imageExceptionVi": "",
+      "limitationsVi": "Khẳng định liên kết học tập và phân biệt thành phần dựa trên KanjiVG; chưa được owner phê duyệt.",
+      "japaneseCompatibility": null,
+      "supersedes": {
+        "id": "kanji-6BB5:mnemonic:component-story",
+        "revision": 1
+      },
+      "derivation": {
+        "sourceRef": {
+          "sourceId": "licensed-kai-n3-batch6",
+          "locator": "data/characters.json#/492"
+        },
+        "originalTextSha256": "e7dac561f2a1d5f933e5ea2d0ceba0b7f0d2b2c7e1099d2d5a05300c38d5ccf9",
+        "modificationsVi": "Biên tập tiếng Việt có kiểm chứng KanjiVG và nghĩa tiếng Nhật KANJIDIC2 từ bản gốc Kai (CC BY 4.0); Giải quyết bằng component-association + stroke cues mô tả chính xác 5 nét s1..s5 bên trái `殳` (0 partial)."
       }
     },
     {

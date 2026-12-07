@@ -4,7 +4,7 @@
   "releaseCatalogVersion": null,
   "baselineCommit": "791d3eec339726b7773190df06a68d4efd7295ce",
   "legacySha256": "fee9300e00ccdfb6962dc4b912b29c35e22c25d2643f817aaabf0c2390872753",
-  "sourceRegistrySha256": "d26ddcabaeab1a8a61737dda2452df0e18255c8cfcf7939308fd4a6121ccd6f9",
+  "sourceRegistrySha256": "e70c2f11426e72554122e6b9e0273dd3d0272cfbf420c9197674a0b9ee85c663",
   "scopeLevels": [
     "N3"
   ],
@@ -49,6 +49,7 @@
     "kanji-6B8B",
     "kanji-6BBA",
     "kanji-7B11",
+    "kanji-73FE",
     "kanji-7523",
     "kanji-5E38",
     "kanji-5546",
@@ -166,6 +167,10 @@
         "line 20 / 産 / componentStory": {
           "character": "産",
           "textVi": "生 nằm ở phía dưới những nét phủ phía trên: tưởng tượng một sản phẩm mới vừa ra đời dưới mái xưởng."
+        },
+        "line 40 / 現 / componentStory": {
+          "character": "現",
+          "textVi": "Phần trái như chuỗi nét trên một trục, 見 ở phải: tưởng tượng một vật vừa hiện ra để mắt nhìn thấy."
         }
       },
       "files": {
@@ -437,6 +442,693 @@
         },
         "originalTextSha256": "0cb1d31ac0bb2d0c18dd9e5d563ba9f67ba516078e005e554c5d8cdf25c87642",
         "modificationsVi": "Biên tập lại câu mẹo tiếng Việt từ bản ghi dự án (CC BY-SA 4.0), đối chiếu cấu trúc KanjiVG và nghĩa KANJIDIC2; Phủ 8/8 nét bằng 人 + 一 + 口 + 卩."
+      }
+    },
+    {
+      "id": "kanji-6210:mnemonic:10.5b:f300831f6dfa91ed",
+      "revision": 1,
+      "nodeId": "kanji-6210",
+      "textVi": "Dáng móc vươn (𠂊) kết hợp cây qua (戈) và nét cọc (弋) đan khép lại hoàn thành (成).",
+      "kind": "mnemonic-association",
+      "labelVi": "Cấu tạo & gợi hình",
+      "origin": "assistant-editorial",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n3-batch7",
+          "locator": "data/characters.json#/458"
+        }
+      ],
+      "sourceChangeVi": "Biên tập tiếng Việt có kiểm chứng KanjiVG và nghĩa tiếng Nhật KANJIDIC2 từ bản gốc Kai (CC BY 4.0); Phủ đủ 6/6 nét theo đúng nhóm KanjiVG 𠂊 + 戈 + 弋.",
+      "anchorSpans": [
+        {
+          "startCodepoint": 0,
+          "endCodepoint": 17,
+          "conceptVi": "Dáng móc vươn",
+          "character": "𠂊",
+          "referenceKind": "mnemonic-association",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "06210.svg#kvg:06210-g1,kvg:06210-g5"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-06210:o1"
+          ]
+        },
+        {
+          "startCodepoint": 26,
+          "endCodepoint": 37,
+          "conceptVi": "cây qua",
+          "character": "戈",
+          "referenceKind": "mnemonic-association",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "06210.svg#kvg:06210-g3,kvg:06210-g6"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-06210:o3"
+          ]
+        },
+        {
+          "startCodepoint": 41,
+          "endCodepoint": 52,
+          "conceptVi": "nét cọc",
+          "character": "弋",
+          "referenceKind": "mnemonic-association",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "06210.svg#kvg:06210-g4,kvg:06210-g8"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-06210:o4"
+          ]
+        },
+        {
+          "startCodepoint": 66,
+          "endCodepoint": 80,
+          "conceptVi": "hoàn thành",
+          "character": "成",
+          "referenceKind": "target",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjidic2",
+              "locator": "成"
+            }
+          ],
+          "occurrenceIds": []
+        }
+      ],
+      "relationships": [],
+      "review": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner approval pending",
+        "date": "2026-12-07",
+        "decisionRef": "",
+        "rationaleVi": "Phủ đủ 6/6 nét theo đúng nhóm KanjiVG 𠂊 + 戈 + 弋."
+      },
+      "classification": "component-association",
+      "shapeLinkVi": "Kết nối thành phần trực quan KanjiVG (6/6 nét) tạo hình ảnh gắn trực tiếp với nghĩa.",
+      "shapeReview": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner shape review pending",
+        "date": "2026-12-07",
+        "decisionRef": "",
+        "coverage": "sufficient",
+        "reconstructionVi": "Tái tạo 6/6 nét qua 𠂊 (2 nét, variant), 戈 (4 nét), 弋 (2 nét).",
+        "usefulAnchorOccurrenceIds": [
+          "glyph-06210:o1",
+          "glyph-06210:o3",
+          "glyph-06210:o4"
+        ],
+        "featureStrokeIds": [],
+        "imageBasis": ""
+      },
+      "imageExceptionVi": "",
+      "limitationsVi": "Khẳng định liên kết học tập và phân biệt thành phần dựa trên KanjiVG; chưa được owner phê duyệt.",
+      "japaneseCompatibility": null,
+      "supersedes": {
+        "id": "kanji-6210:mnemonic:component-story",
+        "revision": 1
+      },
+      "derivation": {
+        "sourceRef": {
+          "sourceId": "licensed-kai-n3-batch7",
+          "locator": "data/characters.json#/458"
+        },
+        "originalTextSha256": "f2a5dc343a5a89b722b73e0b3ab217b2fabbf7fa9504d5350abb290e6cb233f5",
+        "modificationsVi": "Biên tập tiếng Việt có kiểm chứng KanjiVG và nghĩa tiếng Nhật KANJIDIC2 từ bản gốc Kai (CC BY 4.0); Phủ đủ 6/6 nét theo đúng nhóm KanjiVG 𠂊 + 戈 + 弋."
+      }
+    },
+    {
+      "id": "kanji-592A:mnemonic:10.5b:d59a2ff3fb2e1354",
+      "revision": 1,
+      "nodeId": "kanji-592A",
+      "textVi": "Dáng chữ lớn (大) nhấn thêm một dấu chấm (丶) ở dưới thành to béo (太).",
+      "kind": "mnemonic-association",
+      "labelVi": "Cấu tạo & gợi hình",
+      "origin": "assistant-editorial",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n3-batch7",
+          "locator": "data/characters.json#/77"
+        }
+      ],
+      "sourceChangeVi": "Biên tập tiếng Việt có kiểm chứng KanjiVG và nghĩa tiếng Nhật KANJIDIC2 từ bản gốc Kai (CC BY 4.0); Đối chiếu trực tiếp với 大 và 犬 (vị trí dấu chấm).",
+      "anchorSpans": [
+        {
+          "startCodepoint": 9,
+          "endCodepoint": 16,
+          "conceptVi": "lớn",
+          "character": "大",
+          "referenceKind": "physical-component",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "0592a.svg#kvg:0592a-g1"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-0592a:o1"
+          ]
+        },
+        {
+          "startCodepoint": 35,
+          "endCodepoint": 43,
+          "conceptVi": "chấm",
+          "character": "丶",
+          "referenceKind": "mnemonic-association",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "0592a.svg#kvg:0592a-g2"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-0592a:o2"
+          ]
+        },
+        {
+          "startCodepoint": 57,
+          "endCodepoint": 67,
+          "conceptVi": "to béo",
+          "character": "太",
+          "referenceKind": "target",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjidic2",
+              "locator": "太"
+            }
+          ],
+          "occurrenceIds": []
+        }
+      ],
+      "relationships": [],
+      "review": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner approval pending",
+        "date": "2026-12-07",
+        "decisionRef": "",
+        "rationaleVi": "Đối chiếu trực tiếp với 大 và 犬 (vị trí dấu chấm)."
+      },
+      "classification": "component-association",
+      "shapeLinkVi": "Kết nối thành phần trực quan KanjiVG (4/4 nét) tạo hình ảnh gắn trực tiếp với nghĩa.",
+      "shapeReview": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner shape review pending",
+        "date": "2026-12-07",
+        "decisionRef": "",
+        "coverage": "sufficient",
+        "reconstructionVi": "Tái tạo 4/4 nét qua 大 (3 nét), 丶 (1 nét).",
+        "usefulAnchorOccurrenceIds": [
+          "glyph-0592a:o1",
+          "glyph-0592a:o2"
+        ],
+        "featureStrokeIds": [],
+        "imageBasis": ""
+      },
+      "imageExceptionVi": "",
+      "limitationsVi": "Khẳng định liên kết học tập và phân biệt thành phần dựa trên KanjiVG; chưa được owner phê duyệt.",
+      "japaneseCompatibility": null,
+      "supersedes": {
+        "id": "kanji-592A:mnemonic:component-story",
+        "revision": 1
+      },
+      "derivation": {
+        "sourceRef": {
+          "sourceId": "licensed-kai-n3-batch7",
+          "locator": "data/characters.json#/77"
+        },
+        "originalTextSha256": "6f74be5116548b828dc257c6f8e0a1864b195a378e84c15b6b1854a58780d76e",
+        "modificationsVi": "Biên tập tiếng Việt có kiểm chứng KanjiVG và nghĩa tiếng Nhật KANJIDIC2 từ bản gốc Kai (CC BY 4.0); Đối chiếu trực tiếp với 大 và 犬 (vị trí dấu chấm)."
+      }
+    },
+    {
+      "id": "kanji-5C40:mnemonic:10.5b:07b81e33beb46b4c",
+      "revision": 1,
+      "nodeId": "kanji-5C40",
+      "textVi": "Mái hiên (尸) che lấy ô câu chữ (句) như phòng tiếp dân tại cơ quan (局).",
+      "kind": "mnemonic-association",
+      "labelVi": "Cấu tạo & gợi hình",
+      "origin": "assistant-editorial",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n3-batch7",
+          "locator": "line 31 / 局 / componentStory"
+        }
+      ],
+      "sourceChangeVi": "Biên tập lại câu mẹo tiếng Việt từ bản ghi dự án (CC BY-SA 4.0), đối chiếu cấu trúc KanjiVG và nghĩa KANJIDIC2; Phủ 7/7 nét bằng 尸 + 句.",
+      "anchorSpans": [
+        {
+          "startCodepoint": 0,
+          "endCodepoint": 12,
+          "conceptVi": "Mái hiên",
+          "character": "尸",
+          "referenceKind": "mnemonic-association",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "05c40.svg#kvg:05c40-g1,kvg:05c40-g4"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-05c40:o1"
+          ]
+        },
+        {
+          "startCodepoint": 21,
+          "endCodepoint": 34,
+          "conceptVi": "ô câu chữ",
+          "character": "句",
+          "referenceKind": "mnemonic-association",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "05c40.svg#kvg:05c40-g2"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-05c40:o2"
+          ]
+        },
+        {
+          "startCodepoint": 58,
+          "endCodepoint": 69,
+          "conceptVi": "cơ quan",
+          "character": "局",
+          "referenceKind": "target",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjidic2",
+              "locator": "局"
+            }
+          ],
+          "occurrenceIds": []
+        }
+      ],
+      "relationships": [],
+      "review": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner approval pending",
+        "date": "2026-12-07",
+        "decisionRef": "",
+        "rationaleVi": "Phủ 7/7 nét bằng 尸 + 句."
+      },
+      "classification": "component-association",
+      "shapeLinkVi": "Kết nối thành phần trực quan KanjiVG (7/7 nét) tạo hình ảnh gắn trực tiếp với nghĩa.",
+      "shapeReview": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner shape review pending",
+        "date": "2026-12-07",
+        "decisionRef": "",
+        "coverage": "sufficient",
+        "reconstructionVi": "Tái tạo 7/7 nét qua 尸 (3 nét), 句 (5 nét).",
+        "usefulAnchorOccurrenceIds": [
+          "glyph-05c40:o1",
+          "glyph-05c40:o2"
+        ],
+        "featureStrokeIds": [],
+        "imageBasis": ""
+      },
+      "imageExceptionVi": "",
+      "limitationsVi": "Khẳng định liên kết học tập và phân biệt thành phần dựa trên KanjiVG; chưa được owner phê duyệt.",
+      "japaneseCompatibility": null,
+      "supersedes": {
+        "id": "kanji-5C40:mnemonic:component-story",
+        "revision": 1
+      },
+      "derivation": {
+        "sourceRef": {
+          "sourceId": "project-legacy-n3-batch7",
+          "locator": "line 31 / 局 / componentStory"
+        },
+        "originalTextSha256": "759e0ea4c25533df8cb3cfe9741cbf3b9578e6aec26c5811364425e7ffcd703a",
+        "modificationsVi": "Biên tập lại câu mẹo tiếng Việt từ bản ghi dự án (CC BY-SA 4.0), đối chiếu cấu trúc KanjiVG và nghĩa KANJIDIC2; Phủ 7/7 nét bằng 尸 + 句."
+      }
+    },
+    {
+      "id": "kanji-5909:mnemonic:10.5b:b52a24816e07055d",
+      "revision": 1,
+      "nodeId": "kanji-5909",
+      "textVi": "Trên khối chữ xích rộng (亦) có bước chân xoay chuyển (夂) khiến dáng vẻ biến đổi (変).",
+      "kind": "mnemonic-association",
+      "labelVi": "Cấu tạo & gợi hình",
+      "origin": "assistant-editorial",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n3-batch7",
+          "locator": "line 11 / 変 / componentStory"
+        }
+      ],
+      "sourceChangeVi": "Biên tập lại câu mẹo tiếng Việt từ bản ghi dự án (CC BY-SA 4.0), đối chiếu cấu trúc KanjiVG và nghĩa KANJIDIC2; Phủ 9/9 nét bằng 亦 + 夂.",
+      "anchorSpans": [
+        {
+          "startCodepoint": 5,
+          "endCodepoint": 27,
+          "conceptVi": "khối chữ xích rộng",
+          "character": "亦",
+          "referenceKind": "mnemonic-association",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "05909.svg#kvg:05909-g1"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-05909:o1"
+          ]
+        },
+        {
+          "startCodepoint": 31,
+          "endCodepoint": 56,
+          "conceptVi": "bước chân xoay chuyển",
+          "character": "夂",
+          "referenceKind": "mnemonic-association",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "05909.svg#kvg:05909-g6"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-05909:o6"
+          ]
+        },
+        {
+          "startCodepoint": 71,
+          "endCodepoint": 83,
+          "conceptVi": "biến đổi",
+          "character": "変",
+          "referenceKind": "target",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjidic2",
+              "locator": "変"
+            }
+          ],
+          "occurrenceIds": []
+        }
+      ],
+      "relationships": [],
+      "review": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner approval pending",
+        "date": "2026-12-07",
+        "decisionRef": "",
+        "rationaleVi": "Phủ 9/9 nét bằng 亦 + 夂."
+      },
+      "classification": "component-association",
+      "shapeLinkVi": "Kết nối thành phần trực quan KanjiVG (9/9 nét) tạo hình ảnh gắn trực tiếp với nghĩa.",
+      "shapeReview": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner shape review pending",
+        "date": "2026-12-07",
+        "decisionRef": "",
+        "coverage": "sufficient",
+        "reconstructionVi": "Tái tạo 9/9 nét qua 亦 (6 nét), 夂 (3 nét).",
+        "usefulAnchorOccurrenceIds": [
+          "glyph-05909:o1",
+          "glyph-05909:o6"
+        ],
+        "featureStrokeIds": [],
+        "imageBasis": ""
+      },
+      "imageExceptionVi": "",
+      "limitationsVi": "Khẳng định liên kết học tập và phân biệt thành phần dựa trên KanjiVG; chưa được owner phê duyệt.",
+      "japaneseCompatibility": null,
+      "supersedes": {
+        "id": "kanji-5909:mnemonic:component-story",
+        "revision": 1
+      },
+      "derivation": {
+        "sourceRef": {
+          "sourceId": "project-legacy-n3-batch7",
+          "locator": "line 11 / 変 / componentStory"
+        },
+        "originalTextSha256": "07ab3128746603ba5494eaf96aed48a4047de14436e8b0dd002e26a284eaf26d",
+        "modificationsVi": "Biên tập lại câu mẹo tiếng Việt từ bản ghi dự án (CC BY-SA 4.0), đối chiếu cấu trúc KanjiVG và nghĩa KANJIDIC2; Phủ 9/9 nét bằng 亦 + 夂."
+      }
+    },
+    {
+      "id": "kanji-5E38:mnemonic:10.5b:2ccca11b88179cfc",
+      "revision": 1,
+      "nodeId": "kanji-5E38",
+      "textVi": "Dưới mái vòm ba nét (尚), chiếc khăn (吊) treo cố định quen thuộc mỗi ngày thông thường (常).",
+      "kind": "mnemonic-association",
+      "labelVi": "Cấu tạo & gợi hình",
+      "origin": "assistant-editorial",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n3-batch7",
+          "locator": "data/characters.json#/234"
+        }
+      ],
+      "sourceChangeVi": "Biên tập tiếng Việt có kiểm chứng KanjiVG và nghĩa tiếng Nhật KANJIDIC2 từ bản gốc Kai (CC BY 4.0); Phủ 11/11 nét bằng 尚 + 吊.",
+      "anchorSpans": [
+        {
+          "startCodepoint": 5,
+          "endCodepoint": 23,
+          "conceptVi": "mái vòm ba nét",
+          "character": "尚",
+          "referenceKind": "mnemonic-association",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "05e38.svg#kvg:05e38-g1"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-05e38:o1"
+          ]
+        },
+        {
+          "startCodepoint": 25,
+          "endCodepoint": 39,
+          "conceptVi": "chiếc khăn",
+          "character": "吊",
+          "referenceKind": "mnemonic-association",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "05e38.svg#kvg:05e38-g5,kvg:05e38-g7"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-05e38:o5"
+          ]
+        },
+        {
+          "startCodepoint": 73,
+          "endCodepoint": 89,
+          "conceptVi": "thông thường",
+          "character": "常",
+          "referenceKind": "target",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjidic2",
+              "locator": "常"
+            }
+          ],
+          "occurrenceIds": []
+        }
+      ],
+      "relationships": [],
+      "review": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner approval pending",
+        "date": "2026-12-07",
+        "decisionRef": "",
+        "rationaleVi": "Phủ 11/11 nét bằng 尚 + 吊."
+      },
+      "classification": "component-association",
+      "shapeLinkVi": "Kết nối thành phần trực quan KanjiVG (11/11 nét) tạo hình ảnh gắn trực tiếp với nghĩa.",
+      "shapeReview": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner shape review pending",
+        "date": "2026-12-07",
+        "decisionRef": "",
+        "coverage": "sufficient",
+        "reconstructionVi": "Tái tạo 11/11 nét qua 尚 (8 nét, variant), 吊 (6 nét).",
+        "usefulAnchorOccurrenceIds": [
+          "glyph-05e38:o1",
+          "glyph-05e38:o5"
+        ],
+        "featureStrokeIds": [],
+        "imageBasis": ""
+      },
+      "imageExceptionVi": "",
+      "limitationsVi": "Khẳng định liên kết học tập và phân biệt thành phần dựa trên KanjiVG; chưa được owner phê duyệt.",
+      "japaneseCompatibility": null,
+      "supersedes": {
+        "id": "kanji-5E38:mnemonic:component-story",
+        "revision": 1
+      },
+      "derivation": {
+        "sourceRef": {
+          "sourceId": "licensed-kai-n3-batch7",
+          "locator": "data/characters.json#/234"
+        },
+        "originalTextSha256": "34001a80d21432c15ec03727ca8ec61bf57fc8a89b0d994c636e699aca52e762",
+        "modificationsVi": "Biên tập tiếng Việt có kiểm chứng KanjiVG và nghĩa tiếng Nhật KANJIDIC2 từ bản gốc Kai (CC BY 4.0); Phủ 11/11 nét bằng 尚 + 吊."
+      }
+    },
+    {
+      "id": "kanji-547D:mnemonic:10.5b:d4d00240bc0f2908",
+      "revision": 1,
+      "nodeId": "kanji-547D",
+      "textVi": "Mái người (人) phía trên một gạch (一), bên dưới cái miệng (口) đóng con dấu (卩) ban mệnh lệnh (命).",
+      "kind": "mnemonic-association",
+      "labelVi": "Cấu tạo & gợi hình",
+      "origin": "assistant-editorial",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n3-batch7",
+          "locator": "line 47 / 命 / componentStory"
+        }
+      ],
+      "sourceChangeVi": "Biên tập lại câu mẹo tiếng Việt từ bản ghi dự án (CC BY-SA 4.0), đối chiếu cấu trúc KanjiVG và nghĩa KANJIDIC2; Sửa lỗi đảo ngược vị trí (`人` ở trên `一`, không phải dưới).",
+      "anchorSpans": [
+        {
+          "startCodepoint": 0,
+          "endCodepoint": 13,
+          "conceptVi": "Mái người",
+          "character": "人",
+          "referenceKind": "mnemonic-association",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "0547d.svg#kvg:0547d-g2"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-0547d:o2"
+          ]
+        },
+        {
+          "startCodepoint": 24,
+          "endCodepoint": 36,
+          "conceptVi": "một gạch",
+          "character": "一",
+          "referenceKind": "mnemonic-association",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "0547d.svg#kvg:0547d-g3"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-0547d:o3"
+          ]
+        },
+        {
+          "startCodepoint": 51,
+          "endCodepoint": 60,
+          "conceptVi": "miệng",
+          "character": "口",
+          "referenceKind": "physical-component",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "0547d.svg#kvg:0547d-g5"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-0547d:o5"
+          ]
+        },
+        {
+          "startCodepoint": 66,
+          "endCodepoint": 77,
+          "conceptVi": "con dấu",
+          "character": "卩",
+          "referenceKind": "mnemonic-association",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "0547d.svg#kvg:0547d-g6"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-0547d:o6"
+          ]
+        },
+        {
+          "startCodepoint": 82,
+          "endCodepoint": 95,
+          "conceptVi": "mệnh lệnh",
+          "character": "命",
+          "referenceKind": "target",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjidic2",
+              "locator": "命"
+            }
+          ],
+          "occurrenceIds": []
+        }
+      ],
+      "relationships": [],
+      "review": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner approval pending",
+        "date": "2026-12-07",
+        "decisionRef": "",
+        "rationaleVi": "Sửa lỗi đảo ngược vị trí (`人` ở trên `一`, không phải dưới)."
+      },
+      "classification": "component-association",
+      "shapeLinkVi": "Gắn full 人 (2s) + 一 (1s) + 口 (3s) + 卩 (2s) = 8/8 nét đúng vị trí.",
+      "shapeReview": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner shape review pending",
+        "date": "2026-12-07",
+        "decisionRef": "",
+        "coverage": "sufficient",
+        "reconstructionVi": "Phủ trọn 8/8 nét theo đúng thứ tự từ trên xuống dưới.",
+        "usefulAnchorOccurrenceIds": [
+          "glyph-0547d:o2",
+          "glyph-0547d:o3",
+          "glyph-0547d:o5",
+          "glyph-0547d:o6"
+        ],
+        "featureStrokeIds": [],
+        "imageBasis": ""
+      },
+      "imageExceptionVi": "",
+      "limitationsVi": "Khẳng định liên kết học tập và phân biệt thành phần dựa trên KanjiVG; chưa được owner phê duyệt.",
+      "japaneseCompatibility": null,
+      "supersedes": {
+        "id": "kanji-547D:mnemonic:10.5b:53c15f5bb876d072",
+        "revision": 1
+      },
+      "derivation": {
+        "sourceRef": {
+          "sourceId": "project-legacy-n3-batch7",
+          "locator": "line 47 / 命 / componentStory"
+        },
+        "originalTextSha256": "0cb1d31ac0bb2d0c18dd9e5d563ba9f67ba516078e005e554c5d8cdf25c87642",
+        "modificationsVi": "Biên tập lại câu mẹo tiếng Việt từ bản ghi dự án (CC BY-SA 4.0), đối chiếu cấu trúc KanjiVG và nghĩa KANJIDIC2; Sửa lỗi đảo ngược vị trí (`人` ở trên `一`, không phải dưới)."
       }
     },
     {
@@ -970,10 +1662,10 @@
       }
     },
     {
-      "id": "kanji-6210:mnemonic:10.5b:f300831f6dfa91ed",
+      "id": "kanji-6210:mnemonic:10.5b:68a428179000d5a7",
       "revision": 1,
       "nodeId": "kanji-6210",
-      "textVi": "Dáng móc vươn (𠂊) kết hợp cây qua (戈) và nét cọc (弋) đan khép lại hoàn thành (成).",
+      "textVi": "Dáng móc vươn gọn (𠂊) khớp cùng cây giáo (戈) khép chặt tạo nên sự hoàn thành (成).",
       "kind": "mnemonic-association",
       "labelVi": "Cấu tạo & gợi hình",
       "origin": "assistant-editorial",
@@ -984,12 +1676,12 @@
           "locator": "data/characters.json#/458"
         }
       ],
-      "sourceChangeVi": "Biên tập tiếng Việt có kiểm chứng KanjiVG và nghĩa tiếng Nhật KANJIDIC2 từ bản gốc Kai (CC BY 4.0); Phủ đủ 6/6 nét theo đúng nhóm KanjiVG 𠂊 + 戈 + 弋.",
+      "sourceChangeVi": "Biên tập tiếng Việt có kiểm chứng KanjiVG và nghĩa tiếng Nhật KANJIDIC2 từ bản gốc Kai (CC BY 4.0); Bỏ anchor lồng thừa `弋` (tập con 2 nét của `戈`), đạt 6/6 nét không chồng lấn.",
       "anchorSpans": [
         {
-          "startCodepoint": 0,
-          "endCodepoint": 17,
-          "conceptVi": "Dáng móc vươn",
+          "startCodepoint": 5,
+          "endCodepoint": 21,
+          "conceptVi": "móc vươn gọn",
           "character": "𠂊",
           "referenceKind": "mnemonic-association",
           "evidenceRefs": [
@@ -1003,9 +1695,9 @@
           ]
         },
         {
-          "startCodepoint": 26,
-          "endCodepoint": 37,
-          "conceptVi": "cây qua",
+          "startCodepoint": 32,
+          "endCodepoint": 44,
+          "conceptVi": "cây giáo",
           "character": "戈",
           "referenceKind": "mnemonic-association",
           "evidenceRefs": [
@@ -1016,22 +1708,6 @@
           ],
           "occurrenceIds": [
             "glyph-06210:o3"
-          ]
-        },
-        {
-          "startCodepoint": 41,
-          "endCodepoint": 52,
-          "conceptVi": "nét cọc",
-          "character": "弋",
-          "referenceKind": "mnemonic-association",
-          "evidenceRefs": [
-            {
-              "sourceId": "kanjivg",
-              "locator": "06210.svg#kvg:06210-g4,kvg:06210-g8"
-            }
-          ],
-          "occurrenceIds": [
-            "glyph-06210:o4"
           ]
         },
         {
@@ -1056,10 +1732,10 @@
         "reviewer": "coding-assistant; owner approval pending",
         "date": "2026-12-07",
         "decisionRef": "",
-        "rationaleVi": "Phủ đủ 6/6 nét theo đúng nhóm KanjiVG 𠂊 + 戈 + 弋."
+        "rationaleVi": "Bỏ anchor lồng thừa `弋` (tập con 2 nét của `戈`), đạt 6/6 nét không chồng lấn."
       },
       "classification": "component-association",
-      "shapeLinkVi": "Kết nối thành phần trực quan KanjiVG (6/6 nét) tạo hình ảnh gắn trực tiếp với nghĩa.",
+      "shapeLinkVi": "Gắn full 𠂊 (2s) + 戈 (4s) = 6/6 nét (0 chồng lấn).",
       "shapeReview": {
         "status": "candidate",
         "authority": "assistant-screening",
@@ -1067,11 +1743,10 @@
         "date": "2026-12-07",
         "decisionRef": "",
         "coverage": "sufficient",
-        "reconstructionVi": "Tái tạo 6/6 nét qua 𠂊 (2 nét, variant), 戈 (4 nét), 弋 (2 nét).",
+        "reconstructionVi": "Phủ trọn 6/6 nét với `𠂊 + 戈` rời nhau.",
         "usefulAnchorOccurrenceIds": [
           "glyph-06210:o1",
-          "glyph-06210:o3",
-          "glyph-06210:o4"
+          "glyph-06210:o3"
         ],
         "featureStrokeIds": [],
         "imageBasis": ""
@@ -1080,7 +1755,7 @@
       "limitationsVi": "Khẳng định liên kết học tập và phân biệt thành phần dựa trên KanjiVG; chưa được owner phê duyệt.",
       "japaneseCompatibility": null,
       "supersedes": {
-        "id": "kanji-6210:mnemonic:component-story",
+        "id": "kanji-6210:mnemonic:10.5b:f300831f6dfa91ed",
         "revision": 1
       },
       "derivation": {
@@ -1089,7 +1764,7 @@
           "locator": "data/characters.json#/458"
         },
         "originalTextSha256": "f2a5dc343a5a89b722b73e0b3ab217b2fabbf7fa9504d5350abb290e6cb233f5",
-        "modificationsVi": "Biên tập tiếng Việt có kiểm chứng KanjiVG và nghĩa tiếng Nhật KANJIDIC2 từ bản gốc Kai (CC BY 4.0); Phủ đủ 6/6 nét theo đúng nhóm KanjiVG 𠂊 + 戈 + 弋."
+        "modificationsVi": "Biên tập tiếng Việt có kiểm chứng KanjiVG và nghĩa tiếng Nhật KANJIDIC2 từ bản gốc Kai (CC BY 4.0); Bỏ anchor lồng thừa `弋` (tập con 2 nét của `戈`), đạt 6/6 nét không chồng lấn."
       }
     },
     {
@@ -1523,10 +2198,10 @@
       }
     },
     {
-      "id": "kanji-592A:mnemonic:10.5b:d59a2ff3fb2e1354",
+      "id": "kanji-592A:mnemonic:10.5b:a859298acf5e46e4",
       "revision": 1,
       "nodeId": "kanji-592A",
-      "textVi": "Dáng chữ lớn (大) nhấn thêm một dấu chấm (丶) ở dưới thành to béo (太).",
+      "textVi": "Dáng chữ lớn (大) thêm một dấu chấm (丶) nằm ngay khoảng giữa phía dưới (khác chấm trên phải của chữ chó) thành to béo (太).",
       "kind": "mnemonic-association",
       "labelVi": "Cấu tạo & gợi hình",
       "origin": "assistant-editorial",
@@ -1537,7 +2212,7 @@
           "locator": "data/characters.json#/77"
         }
       ],
-      "sourceChangeVi": "Biên tập tiếng Việt có kiểm chứng KanjiVG và nghĩa tiếng Nhật KANJIDIC2 từ bản gốc Kai (CC BY 4.0); Đối chiếu trực tiếp với 大 và 犬 (vị trí dấu chấm).",
+      "sourceChangeVi": "Biên tập tiếng Việt có kiểm chứng KanjiVG và nghĩa tiếng Nhật KANJIDIC2 từ bản gốc Kai (CC BY 4.0); Tăng đối chiếu trực tiếp cho 2 nhóm dễ nhầm `大/太` và `太/犬`.",
       "anchorSpans": [
         {
           "startCodepoint": 9,
@@ -1556,9 +2231,9 @@
           ]
         },
         {
-          "startCodepoint": 35,
-          "endCodepoint": 43,
-          "conceptVi": "chấm",
+          "startCodepoint": 26,
+          "endCodepoint": 38,
+          "conceptVi": "dấu chấm",
           "character": "丶",
           "referenceKind": "mnemonic-association",
           "evidenceRefs": [
@@ -1572,8 +2247,8 @@
           ]
         },
         {
-          "startCodepoint": 57,
-          "endCodepoint": 67,
+          "startCodepoint": 110,
+          "endCodepoint": 120,
           "conceptVi": "to béo",
           "character": "太",
           "referenceKind": "target",
@@ -1593,10 +2268,10 @@
         "reviewer": "coding-assistant; owner approval pending",
         "date": "2026-12-07",
         "decisionRef": "",
-        "rationaleVi": "Đối chiếu trực tiếp với 大 và 犬 (vị trí dấu chấm)."
+        "rationaleVi": "Tăng đối chiếu trực tiếp cho 2 nhóm dễ nhầm `大/太` và `太/犬`."
       },
       "classification": "component-association",
-      "shapeLinkVi": "Kết nối thành phần trực quan KanjiVG (4/4 nét) tạo hình ảnh gắn trực tiếp với nghĩa.",
+      "shapeLinkVi": "Gắn full 大 (3s) + 丶 (1s) = 4/4 nét kèm đối chiếu nhóm dễ nhầm `大/太` và `太/犬`.",
       "shapeReview": {
         "status": "candidate",
         "authority": "assistant-screening",
@@ -1604,7 +2279,7 @@
         "date": "2026-12-07",
         "decisionRef": "",
         "coverage": "sufficient",
-        "reconstructionVi": "Tái tạo 4/4 nét qua 大 (3 nét), 丶 (1 nét).",
+        "reconstructionVi": "Phủ trọn 4/4 nét và hỗ trợ phân biệt `大/太/犬` trong Comparison.",
         "usefulAnchorOccurrenceIds": [
           "glyph-0592a:o1",
           "glyph-0592a:o2"
@@ -1616,7 +2291,7 @@
       "limitationsVi": "Khẳng định liên kết học tập và phân biệt thành phần dựa trên KanjiVG; chưa được owner phê duyệt.",
       "japaneseCompatibility": null,
       "supersedes": {
-        "id": "kanji-592A:mnemonic:component-story",
+        "id": "kanji-592A:mnemonic:10.5b:d59a2ff3fb2e1354",
         "revision": 1
       },
       "derivation": {
@@ -1625,7 +2300,7 @@
           "locator": "data/characters.json#/77"
         },
         "originalTextSha256": "6f74be5116548b828dc257c6f8e0a1864b195a378e84c15b6b1854a58780d76e",
-        "modificationsVi": "Biên tập tiếng Việt có kiểm chứng KanjiVG và nghĩa tiếng Nhật KANJIDIC2 từ bản gốc Kai (CC BY 4.0); Đối chiếu trực tiếp với 大 và 犬 (vị trí dấu chấm)."
+        "modificationsVi": "Biên tập tiếng Việt có kiểm chứng KanjiVG và nghĩa tiếng Nhật KANJIDIC2 từ bản gốc Kai (CC BY 4.0); Tăng đối chiếu trực tiếp cho 2 nhóm dễ nhầm `大/太` và `太/犬`."
       }
     },
     {
@@ -3554,10 +4229,10 @@
       }
     },
     {
-      "id": "kanji-5C40:mnemonic:10.5b:07b81e33beb46b4c",
+      "id": "kanji-5C40:mnemonic:10.5b:ba85f25067cd76d2",
       "revision": 1,
       "nodeId": "kanji-5C40",
-      "textVi": "Mái hiên (尸) che lấy ô câu chữ (句) như phòng tiếp dân tại cơ quan (局).",
+      "textVi": "Mái hiên (尸) nối chung nét phẩy trái ôm lấy ô câu chữ (句) như quầy tiếp dân tại cơ quan (局).",
       "kind": "mnemonic-association",
       "labelVi": "Cấu tạo & gợi hình",
       "origin": "assistant-editorial",
@@ -3568,7 +4243,7 @@
           "locator": "line 31 / 局 / componentStory"
         }
       ],
-      "sourceChangeVi": "Biên tập lại câu mẹo tiếng Việt từ bản ghi dự án (CC BY-SA 4.0), đối chiếu cấu trúc KanjiVG và nghĩa KANJIDIC2; Phủ 7/7 nét bằng 尸 + 句.",
+      "sourceChangeVi": "Biên tập lại câu mẹo tiếng Việt từ bản ghi dự án (CC BY-SA 4.0), đối chiếu cấu trúc KanjiVG và nghĩa KANJIDIC2; Nêu rõ `尸` và `句` nối chung 1 nét phẩy trái `s3` (tổng hợp đúng 7 nét, tránh hiểu nhầm thành 8).",
       "anchorSpans": [
         {
           "startCodepoint": 0,
@@ -3587,8 +4262,8 @@
           ]
         },
         {
-          "startCodepoint": 21,
-          "endCodepoint": 34,
+          "startCodepoint": 44,
+          "endCodepoint": 57,
           "conceptVi": "ô câu chữ",
           "character": "句",
           "referenceKind": "mnemonic-association",
@@ -3603,8 +4278,8 @@
           ]
         },
         {
-          "startCodepoint": 58,
-          "endCodepoint": 69,
+          "startCodepoint": 80,
+          "endCodepoint": 91,
           "conceptVi": "cơ quan",
           "character": "局",
           "referenceKind": "target",
@@ -3624,10 +4299,10 @@
         "reviewer": "coding-assistant; owner approval pending",
         "date": "2026-12-07",
         "decisionRef": "",
-        "rationaleVi": "Phủ 7/7 nét bằng 尸 + 句."
+        "rationaleVi": "Nêu rõ `尸` và `句` nối chung 1 nét phẩy trái `s3` (tổng hợp đúng 7 nét, tránh hiểu nhầm thành 8)."
       },
       "classification": "component-association",
-      "shapeLinkVi": "Kết nối thành phần trực quan KanjiVG (7/7 nét) tạo hình ảnh gắn trực tiếp với nghĩa.",
+      "shapeLinkVi": "Gắn full 尸 (3s) + 句 (5s), giao 1 nét `s3` → hợp đúng 7/7 nét.",
       "shapeReview": {
         "status": "candidate",
         "authority": "assistant-screening",
@@ -3635,7 +4310,7 @@
         "date": "2026-12-07",
         "decisionRef": "",
         "coverage": "sufficient",
-        "reconstructionVi": "Tái tạo 7/7 nét qua 尸 (3 nét), 句 (5 nét).",
+        "reconstructionVi": "Phủ trọn 7/7 nét và giải thích rõ 2 bộ nối chung 1 nét phẩy trái `s3`.",
         "usefulAnchorOccurrenceIds": [
           "glyph-05c40:o1",
           "glyph-05c40:o2"
@@ -3647,7 +4322,7 @@
       "limitationsVi": "Khẳng định liên kết học tập và phân biệt thành phần dựa trên KanjiVG; chưa được owner phê duyệt.",
       "japaneseCompatibility": null,
       "supersedes": {
-        "id": "kanji-5C40:mnemonic:component-story",
+        "id": "kanji-5C40:mnemonic:10.5b:07b81e33beb46b4c",
         "revision": 1
       },
       "derivation": {
@@ -3656,7 +4331,7 @@
           "locator": "line 31 / 局 / componentStory"
         },
         "originalTextSha256": "759e0ea4c25533df8cb3cfe9741cbf3b9578e6aec26c5811364425e7ffcd703a",
-        "modificationsVi": "Biên tập lại câu mẹo tiếng Việt từ bản ghi dự án (CC BY-SA 4.0), đối chiếu cấu trúc KanjiVG và nghĩa KANJIDIC2; Phủ 7/7 nét bằng 尸 + 句."
+        "modificationsVi": "Biên tập lại câu mẹo tiếng Việt từ bản ghi dự án (CC BY-SA 4.0), đối chiếu cấu trúc KanjiVG và nghĩa KANJIDIC2; Nêu rõ `尸` và `句` nối chung 1 nét phẩy trái `s3` (tổng hợp đúng 7 nét, tránh hiểu nhầm thành 8)."
       }
     },
     {
@@ -3978,10 +4653,10 @@
       }
     },
     {
-      "id": "kanji-5909:mnemonic:10.5b:b52a24816e07055d",
+      "id": "kanji-5909:mnemonic:10.5b:5f3cf1fc3634a393",
       "revision": 1,
       "nodeId": "kanji-5909",
-      "textVi": "Trên khối chữ xích rộng (亦) có bước chân xoay chuyển (夂) khiến dáng vẻ biến đổi (変).",
+      "textVi": "Dưới khối tán trải rộng (亦), bước chân xoay hướng (夂) làm dáng vẻ biến đổi (変).",
       "kind": "mnemonic-association",
       "labelVi": "Cấu tạo & gợi hình",
       "origin": "assistant-editorial",
@@ -3992,12 +4667,12 @@
           "locator": "line 11 / 変 / componentStory"
         }
       ],
-      "sourceChangeVi": "Biên tập lại câu mẹo tiếng Việt từ bản ghi dự án (CC BY-SA 4.0), đối chiếu cấu trúc KanjiVG và nghĩa KANJIDIC2; Phủ 9/9 nét bằng 亦 + 夂.",
+      "sourceChangeVi": "Biên tập lại câu mẹo tiếng Việt từ bản ghi dự án (CC BY-SA 4.0), đối chiếu cấu trúc KanjiVG và nghĩa KANJIDIC2; Sửa lỗi đảo ngược vị trí (`夂` dưới `亦`) và bỏ từ Hán khó hiểu `\"chữ xích rộng\"`.",
       "anchorSpans": [
         {
           "startCodepoint": 5,
           "endCodepoint": 27,
-          "conceptVi": "khối chữ xích rộng",
+          "conceptVi": "khối tán trải rộng",
           "character": "亦",
           "referenceKind": "mnemonic-association",
           "evidenceRefs": [
@@ -4011,9 +4686,9 @@
           ]
         },
         {
-          "startCodepoint": 31,
-          "endCodepoint": 56,
-          "conceptVi": "bước chân xoay chuyển",
+          "startCodepoint": 29,
+          "endCodepoint": 53,
+          "conceptVi": "bước chân xoay hướng",
           "character": "夂",
           "referenceKind": "mnemonic-association",
           "evidenceRefs": [
@@ -4027,8 +4702,8 @@
           ]
         },
         {
-          "startCodepoint": 71,
-          "endCodepoint": 83,
+          "startCodepoint": 66,
+          "endCodepoint": 78,
           "conceptVi": "biến đổi",
           "character": "変",
           "referenceKind": "target",
@@ -4048,10 +4723,10 @@
         "reviewer": "coding-assistant; owner approval pending",
         "date": "2026-12-07",
         "decisionRef": "",
-        "rationaleVi": "Phủ 9/9 nét bằng 亦 + 夂."
+        "rationaleVi": "Sửa lỗi đảo ngược vị trí (`夂` dưới `亦`) và bỏ từ Hán khó hiểu `\"chữ xích rộng\"`."
       },
       "classification": "component-association",
-      "shapeLinkVi": "Kết nối thành phần trực quan KanjiVG (9/9 nét) tạo hình ảnh gắn trực tiếp với nghĩa.",
+      "shapeLinkVi": "Gắn full 亦 (6s) + 夂 (3s) = 9/9 nét (100% đúng vị trí trên-dưới).",
       "shapeReview": {
         "status": "candidate",
         "authority": "assistant-screening",
@@ -4059,7 +4734,7 @@
         "date": "2026-12-07",
         "decisionRef": "",
         "coverage": "sufficient",
-        "reconstructionVi": "Tái tạo 9/9 nét qua 亦 (6 nét), 夂 (3 nét).",
+        "reconstructionVi": "Phủ trọn 9/9 nét với vị trí `亦` trên `夂` chuẩn xác.",
         "usefulAnchorOccurrenceIds": [
           "glyph-05909:o1",
           "glyph-05909:o6"
@@ -4071,7 +4746,7 @@
       "limitationsVi": "Khẳng định liên kết học tập và phân biệt thành phần dựa trên KanjiVG; chưa được owner phê duyệt.",
       "japaneseCompatibility": null,
       "supersedes": {
-        "id": "kanji-5909:mnemonic:component-story",
+        "id": "kanji-5909:mnemonic:10.5b:b52a24816e07055d",
         "revision": 1
       },
       "derivation": {
@@ -4080,7 +4755,7 @@
           "locator": "line 11 / 変 / componentStory"
         },
         "originalTextSha256": "07ab3128746603ba5494eaf96aed48a4047de14436e8b0dd002e26a284eaf26d",
-        "modificationsVi": "Biên tập lại câu mẹo tiếng Việt từ bản ghi dự án (CC BY-SA 4.0), đối chiếu cấu trúc KanjiVG và nghĩa KANJIDIC2; Phủ 9/9 nét bằng 亦 + 夂."
+        "modificationsVi": "Biên tập lại câu mẹo tiếng Việt từ bản ghi dự án (CC BY-SA 4.0), đối chiếu cấu trúc KanjiVG và nghĩa KANJIDIC2; Sửa lỗi đảo ngược vị trí (`夂` dưới `亦`) và bỏ từ Hán khó hiểu `\"chữ xích rộng\"`."
       }
     },
     {
@@ -4631,6 +5306,95 @@
       }
     },
     {
+      "id": "kanji-73FE:mnemonic:10.5b:01429ee4c2186c02",
+      "revision": 1,
+      "nodeId": "kanji-73FE",
+      "textVi": "Bốn nét ngọc bên trái ánh lên rõ trước tầm mắt nhìn thấy (見), hiện hữu ngay lúc hiện tại (現).",
+      "kind": "mnemonic-association",
+      "labelVi": "Cấu tạo & gợi hình",
+      "origin": "assistant-editorial",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n3-batch7",
+          "locator": "line 40 / 現 / componentStory"
+        }
+      ],
+      "sourceChangeVi": "Biên tập lại câu mẹo tiếng Việt từ bản ghi dự án (CC BY-SA 4.0), đối chiếu cấu trúc KanjiVG và nghĩa KANJIDIC2; Áp dụng tiền lệ đã xuất bản 理 (63.6% full `見` + mô tả 4 nét ngọc bên trái, 0 partial).",
+      "anchorSpans": [
+        {
+          "startCodepoint": 47,
+          "endCodepoint": 60,
+          "conceptVi": "nhìn thấy",
+          "character": "見",
+          "referenceKind": "physical-component",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "073fe.svg#kvg:073fe-g2"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-073fe:o2"
+          ]
+        },
+        {
+          "startCodepoint": 80,
+          "endCodepoint": 92,
+          "conceptVi": "hiện tại",
+          "character": "現",
+          "referenceKind": "target",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjidic2",
+              "locator": "現"
+            }
+          ],
+          "occurrenceIds": []
+        }
+      ],
+      "relationships": [],
+      "review": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner approval pending",
+        "date": "2026-12-07",
+        "decisionRef": "",
+        "rationaleVi": "Áp dụng tiền lệ đã xuất bản 理 (63.6% full `見` + mô tả 4 nét ngọc bên trái, 0 partial)."
+      },
+      "classification": "component-association",
+      "shapeLinkVi": "Gắn full 見 (7/11 nét, 63.6%) kết hợp mô tả bốn nét ngọc bên trái (partial 王 không gắn anchor theo tiền lệ 理).",
+      "shapeReview": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner shape review pending",
+        "date": "2026-12-07",
+        "decisionRef": "",
+        "coverage": "sufficient",
+        "reconstructionVi": "Phủ 7/11 nét qua full 見 (0 partial), đối xứng trực tiếp tiền lệ đã xuất bản 理.",
+        "usefulAnchorOccurrenceIds": [
+          "glyph-073fe:o2"
+        ],
+        "featureStrokeIds": [],
+        "imageBasis": ""
+      },
+      "imageExceptionVi": "",
+      "limitationsVi": "Khẳng định liên kết học tập và phân biệt thành phần dựa trên KanjiVG; chưa được owner phê duyệt.",
+      "japaneseCompatibility": null,
+      "supersedes": {
+        "id": "kanji-73FE:mnemonic:component-story",
+        "revision": 1
+      },
+      "derivation": {
+        "sourceRef": {
+          "sourceId": "project-legacy-n3-batch7",
+          "locator": "line 40 / 現 / componentStory"
+        },
+        "originalTextSha256": "b87325e195cf5713d53dc0103768fa510d3ea11b4c19e67a5a1eed27c5bd49e4",
+        "modificationsVi": "Biên tập lại câu mẹo tiếng Việt từ bản ghi dự án (CC BY-SA 4.0), đối chiếu cấu trúc KanjiVG và nghĩa KANJIDIC2; Áp dụng tiền lệ đã xuất bản 理 (63.6% full `見` + mô tả 4 nét ngọc bên trái, 0 partial)."
+      }
+    },
+    {
       "id": "kanji-7523:mnemonic:10.5b:26010971219e99fe",
       "revision": 1,
       "nodeId": "kanji-7523",
@@ -4754,10 +5518,10 @@
       }
     },
     {
-      "id": "kanji-5E38:mnemonic:10.5b:2ccca11b88179cfc",
+      "id": "kanji-5E38:mnemonic:10.5b:31d11baa4ec3accf",
       "revision": 1,
       "nodeId": "kanji-5E38",
-      "textVi": "Dưới mái vòm ba nét (尚), chiếc khăn (吊) treo cố định quen thuộc mỗi ngày thông thường (常).",
+      "textVi": "Dưới mái cao có ô cửa (尚), tấm khăn (巾) treo cố định quen thuộc mỗi ngày thông thường (常).",
       "kind": "mnemonic-association",
       "labelVi": "Cấu tạo & gợi hình",
       "origin": "assistant-editorial",
@@ -4768,12 +5532,12 @@
           "locator": "data/characters.json#/234"
         }
       ],
-      "sourceChangeVi": "Biên tập tiếng Việt có kiểm chứng KanjiVG và nghĩa tiếng Nhật KANJIDIC2 từ bản gốc Kai (CC BY 4.0); Phủ 11/11 nét bằng 尚 + 吊.",
+      "sourceChangeVi": "Biên tập tiếng Việt có kiểm chứng KanjiVG và nghĩa tiếng Nhật KANJIDIC2 từ bản gốc Kai (CC BY 4.0); Loại bỏ chồng lấn 3 nét `口` giữa `尚` và `吊`, dùng `尚 + 巾` đạt 11/11 nét không trùng.",
       "anchorSpans": [
         {
           "startCodepoint": 5,
-          "endCodepoint": 23,
-          "conceptVi": "mái vòm ba nét",
+          "endCodepoint": 25,
+          "conceptVi": "mái cao có ô cửa",
           "character": "尚",
           "referenceKind": "mnemonic-association",
           "evidenceRefs": [
@@ -4787,19 +5551,19 @@
           ]
         },
         {
-          "startCodepoint": 25,
+          "startCodepoint": 27,
           "endCodepoint": 39,
-          "conceptVi": "chiếc khăn",
-          "character": "吊",
+          "conceptVi": "tấm khăn",
+          "character": "巾",
           "referenceKind": "mnemonic-association",
           "evidenceRefs": [
             {
               "sourceId": "kanjivg",
-              "locator": "05e38.svg#kvg:05e38-g5,kvg:05e38-g7"
+              "locator": "05e38.svg#kvg:05e38-g8"
             }
           ],
           "occurrenceIds": [
-            "glyph-05e38:o5"
+            "glyph-05e38:o8"
           ]
         },
         {
@@ -4824,10 +5588,10 @@
         "reviewer": "coding-assistant; owner approval pending",
         "date": "2026-12-07",
         "decisionRef": "",
-        "rationaleVi": "Phủ 11/11 nét bằng 尚 + 吊."
+        "rationaleVi": "Loại bỏ chồng lấn 3 nét `口` giữa `尚` và `吊`, dùng `尚 + 巾` đạt 11/11 nét không trùng."
       },
       "classification": "component-association",
-      "shapeLinkVi": "Kết nối thành phần trực quan KanjiVG (11/11 nét) tạo hình ảnh gắn trực tiếp với nghĩa.",
+      "shapeLinkVi": "Gắn full 尚 (8s) + 巾 (3s) = 11/11 nét hợp không trùng (0 chồng lấn).",
       "shapeReview": {
         "status": "candidate",
         "authority": "assistant-screening",
@@ -4835,10 +5599,10 @@
         "date": "2026-12-07",
         "decisionRef": "",
         "coverage": "sufficient",
-        "reconstructionVi": "Tái tạo 11/11 nét qua 尚 (8 nét, variant), 吊 (6 nét).",
+        "reconstructionVi": "Phủ trọn 11/11 nét với `尚 + 巾` rời nhau, bỏ chồng lấn 3 nét của `口` trong `吊`.",
         "usefulAnchorOccurrenceIds": [
           "glyph-05e38:o1",
-          "glyph-05e38:o5"
+          "glyph-05e38:o8"
         ],
         "featureStrokeIds": [],
         "imageBasis": ""
@@ -4847,7 +5611,7 @@
       "limitationsVi": "Khẳng định liên kết học tập và phân biệt thành phần dựa trên KanjiVG; chưa được owner phê duyệt.",
       "japaneseCompatibility": null,
       "supersedes": {
-        "id": "kanji-5E38:mnemonic:component-story",
+        "id": "kanji-5E38:mnemonic:10.5b:2ccca11b88179cfc",
         "revision": 1
       },
       "derivation": {
@@ -4856,7 +5620,7 @@
           "locator": "data/characters.json#/234"
         },
         "originalTextSha256": "34001a80d21432c15ec03727ca8ec61bf57fc8a89b0d994c636e699aca52e762",
-        "modificationsVi": "Biên tập tiếng Việt có kiểm chứng KanjiVG và nghĩa tiếng Nhật KANJIDIC2 từ bản gốc Kai (CC BY 4.0); Phủ 11/11 nét bằng 尚 + 吊."
+        "modificationsVi": "Biên tập tiếng Việt có kiểm chứng KanjiVG và nghĩa tiếng Nhật KANJIDIC2 từ bản gốc Kai (CC BY 4.0); Loại bỏ chồng lấn 3 nét `口` giữa `尚` và `吊`, dùng `尚 + 巾` đạt 11/11 nét không trùng."
       }
     },
     {

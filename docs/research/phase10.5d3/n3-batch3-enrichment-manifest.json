@@ -4,7 +4,7 @@
   "releaseCatalogVersion": null,
   "baselineCommit": "791d3eec339726b7773190df06a68d4efd7295ce",
   "legacySha256": "fee9300e00ccdfb6962dc4b912b29c35e22c25d2643f817aaabf0c2390872753",
-  "sourceRegistrySha256": "f73b8060243998e542ad2a439a1ea2ca719899ec73c141a3b779ae53654e5fd3",
+  "sourceRegistrySha256": "9293c2a2d85823a87ac4447cb9a311750989bc82a34ea9947f310cd8f0940097",
   "scopeLevels": [
     "N3"
   ],
@@ -14,6 +14,7 @@
     "kanji-6298",
     "kanji-5FF5",
     "kanji-4EFB",
+    "kanji-58F0",
     "kanji-606F",
     "kanji-611F",
     "kanji-6253",
@@ -269,6 +270,10 @@
         "data/characters.json#/347": {
           "character": "雪",
           "textVi": "Mưa (雨) lạnh đông thành bông, lấy bàn tay (彐) hứng được → 'tuyết' = 雪."
+        },
+        "data/characters.json#/419": {
+          "character": "声",
+          "textVi": "Kẻ sĩ (士) ngả mình (尸) cất lời → phát ra 'tiếng' = 声."
         }
       },
       "files": {
@@ -810,6 +815,95 @@
         },
         "originalTextSha256": "943ee29c8ddfb0e01a2b7c360a786b0bbb0b2725375d8709dd75e39bf0ed30c2",
         "modificationsVi": "Biên tập tiếng Việt có kiểm chứng KanjiVG và nghĩa tiếng Nhật KANJIDIC2 từ bản gốc Kai (CC BY 4.0); Tái sử dụng liên tưởng rõ 壬 6/6 nét."
+      }
+    },
+    {
+      "id": "kanji-58F0:mnemonic:10.5b:a8b98cc13ab3fb0b",
+      "revision": 1,
+      "nodeId": "kanji-58F0",
+      "textVi": "Kẻ sĩ (士) đứng trên khung hộp vách ngăn có nét phẩy rũ bốn nét cất cao giọng nói (声).",
+      "kind": "mnemonic-association",
+      "labelVi": "Cấu tạo & gợi hình",
+      "origin": "assistant-editorial",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n3-batch3",
+          "locator": "data/characters.json#/419"
+        }
+      ],
+      "sourceChangeVi": "Biên tập tiếng Việt có kiểm chứng KanjiVG và nghĩa tiếng Nhật KANJIDIC2 từ bản gốc Kai (CC BY 4.0); Giải quyết bằng component-association + stroke cues mô tả đủ 4 nét s4..s7 phía dưới `士` (0 partial).",
+      "anchorSpans": [
+        {
+          "startCodepoint": 0,
+          "endCodepoint": 9,
+          "conceptVi": "Kẻ sĩ",
+          "character": "士",
+          "referenceKind": "mnemonic-association",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "058f0.svg#kvg:058f0-g1"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-058f0:o1"
+          ]
+        },
+        {
+          "startCodepoint": 71,
+          "endCodepoint": 84,
+          "conceptVi": "giọng nói",
+          "character": "声",
+          "referenceKind": "target",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjidic2",
+              "locator": "声"
+            }
+          ],
+          "occurrenceIds": []
+        }
+      ],
+      "relationships": [],
+      "review": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner approval pending",
+        "date": "2026-12-07",
+        "decisionRef": "",
+        "rationaleVi": "Giải quyết bằng component-association + stroke cues mô tả đủ 4 nét s4..s7 phía dưới `士` (0 partial)."
+      },
+      "classification": "component-association",
+      "shapeLinkVi": "Gắn full 士 (3/7 nét, 42.9%) kết hợp mô tả rõ 4 nét khung hộp phía dưới (ngang gập, sổ ngăn giữa, ngang đáy, phẩy trái); 0 partial anchor.",
+      "shapeReview": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner shape review pending",
+        "date": "2026-12-07",
+        "decisionRef": "",
+        "coverage": "sufficient",
+        "reconstructionVi": "Phủ full 士 (3/7 nét) kèm mô tả chính xác 4 nét s4..s7 phía dưới.",
+        "usefulAnchorOccurrenceIds": [
+          "glyph-058f0:o1"
+        ],
+        "featureStrokeIds": [],
+        "imageBasis": ""
+      },
+      "imageExceptionVi": "",
+      "limitationsVi": "Khẳng định liên kết học tập và phân biệt thành phần dựa trên KanjiVG; chưa được owner phê duyệt.",
+      "japaneseCompatibility": null,
+      "supersedes": {
+        "id": "kanji-58F0:mnemonic:component-story",
+        "revision": 1
+      },
+      "derivation": {
+        "sourceRef": {
+          "sourceId": "licensed-kai-n3-batch3",
+          "locator": "data/characters.json#/419"
+        },
+        "originalTextSha256": "545fdedc1a99580584c9a45480512d109003b490d10794481d47cd54801d0eb0",
+        "modificationsVi": "Biên tập tiếng Việt có kiểm chứng KanjiVG và nghĩa tiếng Nhật KANJIDIC2 từ bản gốc Kai (CC BY 4.0); Giải quyết bằng component-association + stroke cues mô tả đủ 4 nét s4..s7 phía dưới `士` (0 partial)."
       }
     },
     {

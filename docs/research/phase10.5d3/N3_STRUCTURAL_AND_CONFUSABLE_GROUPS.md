@@ -247,4 +247,9 @@
 | 見 | N5 | 4 | 現 規 覚 観 |
 | 青 | N4 | 4 | 情 晴 精 静 |
 
+## 4. Kiểm tra khả năng đối chiếu qua Comparison hiện có (không phát triển UI mới)
+
+- **9 nhóm dễ nhầm biên tập (`data/learning-curated.json`):** Toàn bộ chữ N3 trong các nhóm này (`未・末`, `王`, `石`, `太`, `由・申`, `全`, `晴・情`, `打`) đều mang mẹo gợi nhớ hoặc đối chiếu đặc điểm nét phân biệt rõ ràng khi mở song song trong Comparison (`未` ngang trên ngắn vs `末` ngang trên dài; `石` ngang trên đầu nét phẩy vs `右` ngang cắt nét phẩy; `太` chấm giữa dưới vs `大` không chấm & `犬` chấm trên phải; `全` dưới mái `人` không có 2 chấm như `金`; `由` sổ nhô đỉnh vs `申` sổ xuyên 2 đầu).
+- **205 cặp tương đồng từ `kanji-db-data/data/similar-kanji.tsv`:** Giữ hoàn toàn trong lớp dữ liệu `similar-kanji` (`one-part` / `two-parts`), không tự động biến thành quan hệ `phonetic-relationship` hay `semantic-relationship`.
+
 *Ghi chú:* Dấu `*` biểu thị thành phần xuất hiện ở mức lồng nhau (`direct: false`), giữ nguyên phân biệt với quan hệ biểu âm (`n3-phonetic-families.json`).

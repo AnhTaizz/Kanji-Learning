@@ -1,7 +1,7 @@
 # Báo cáo họ biểu âm có nguồn (N3) — Phase 10.5D.3
 
 - **Tổng trích xuất thô N3 (`kanji-db-data` + `kanjium`):** `220` mục.
-- **Đủ điều kiện `phonetic-relationship`:** `132` claim trên **`73` chữ N3** (`128` claim trên `70` chữ thuộc 8 batch candidate + `4` claim trên `3` chữ giữ ở `needs-evidence`: `望、様、球`).
+- **Đủ điều kiện `phonetic-relationship`:** `132` claim trên **`73` chữ N3** (`132` claim trên `73` chữ thuộc 8 batch candidate (`0` claim bị giữ ở `needs-evidence`)).
 - **Bị loại do không thỏa điều kiện nguồn + KanjiVG + On overlap:** `88` mục.
 
 ## Chuẩn 5 phân biệt quan hệ
@@ -17,7 +17,7 @@
 - `丁 (チョウ)`: **町** (`N4`) ↔ **頂** (`N3`, candidate).
 - `化 (カ)`: **花** (`N4`) ↔ **靴** (`N3`, candidate).
 - `己 (キ)`: **起** (`N4`) ↔ **記** (`N3`, candidate).
-- `羊 (ヨウ)`: **洋** (`N4`) ↔ **様** (`N3`, needs-evidence).
+- `羊 (ヨウ)`: **洋** (`N4`) ↔ **様** (`N3`, candidate).
 
 ### Họ biểu âm có thành phần gốc thuộc N5–N4
 
@@ -40,7 +40,7 @@
 | :---: | :---: | --- | --- | --- |
 | 丁 | N1 | チョウ、テイ、チン、トウ、チ | 頂 (チョウ · kanji-db-data, kanjium, candidate) | 町 (チョウ, N4) |
 | 且 | N1 | ショ、ソ、ショウ | 祖 (ソ · kanji-db-data, kanjium, candidate); 組 (ソ · kanji-db-data, kanjium, candidate) | — |
-| 亡 | N3 | ボウ、モウ | 忘 (ボウ · kanji-db-data, kanjium, candidate); 忙 (ボウ・モウ · kanji-db-data, kanji-db-data, kanjium, candidate); 望 (ボウ・モウ · kanjium, needs-evidence) | — |
+| 亡 | N3 | ボウ、モウ | 忘 (ボウ · kanji-db-data, kanjium, candidate); 忙 (ボウ・モウ · kanji-db-data, kanji-db-data, kanjium, candidate); 望 (ボウ・モウ · kanjium, candidate) | — |
 | 京 | N4 | キョウ、ケイ、キン | 景 (ケイ · kanjium, candidate) | — |
 | 令 | N2 | レイ | 冷 (レイ · kanji-db-data, kanjium, candidate) | — |
 | 会 | N4 | カイ、エ | 絵 (カイ・エ · kanjium, candidate) | — |
@@ -80,7 +80,7 @@
 | 正 | N4 | セイ、ショウ | 政 (セイ・ショウ · kanji-db-data, kanji-db-data, kanjium, candidate) | — |
 | 民 | N3 | ミン | 眠 (ミン · kanji-db-data, kanjium, candidate) | — |
 | 永 | N2 | エイ | 泳 (エイ · kanjium, candidate) | — |
-| 求 | N3 | キュウ、グ | 球 (キュウ · kanji-db-data, kanjium, needs-evidence) | — |
+| 求 | N3 | キュウ、グ | 球 (キュウ · kanji-db-data, kanjium, candidate) | — |
 | 生 | N5 | セイ、ショウ | 性 (セイ・ショウ · kanji-db-data, kanji-db-data, kanjium, candidate) | — |
 | 甫 | N1 | ホ、フ | 捕 (ホ · kanji-db-data, kanjium, candidate) | — |
 | 申 | N3 | シン | 神 (シン · kanji-db-data, kanjium, candidate) | — |
@@ -89,7 +89,7 @@
 | 矛 | N1 | ム、ボウ | 務 (ム · kanjium, candidate) | — |
 | 祭 | N2 | サイ | 際 (サイ · kanji-db-data, kanjium, candidate) | — |
 | 系 | N1 | ケイ | 係 (ケイ · kanjium, candidate) | — |
-| 羊 | N1 | ヨウ | 様 (ヨウ · kanjium, needs-evidence) | 洋 (ヨウ, N4) |
+| 羊 | N1 | ヨウ | 様 (ヨウ · kanjium, candidate) | 洋 (ヨウ, N4) |
 | 義 | N1 | ギ | 議 (ギ · kanji-db-data, kanjium, candidate) | — |
 | 肖 | N1 | ショウ | 消 (ショウ · kanji-db-data, kanjium, candidate) | — |
 | 苗 | N1 | ビョウ、ミョウ | 猫 (ビョウ · kanji-db-data, kanjium, candidate) | — |

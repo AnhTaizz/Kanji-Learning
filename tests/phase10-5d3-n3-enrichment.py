@@ -15,7 +15,16 @@ import mnemonic_catalog as mc
 import mnemonic_publication as pub
 import mnemonic_n3_enrichment as n3
 
-NEEDS_EVIDENCE_13 = {'表', '現', '球', '望', '様', '声', '段', '飛', '馬', '師', '舞', '僅', '散'}
+NEEDS_EVIDENCE_6 = {'表', '飛', '馬', '師', '舞', '僅'}
+RESOLVED_7 = {'望', '様', '声', '散', '段', '現', '球'}
+EDITED_26 = {
+    '身', '幸', '米', '示', '欠', '責', '石', '全',
+    '程', '誤',
+    '膝', '育', '易', '権', '果',
+    '突', '官',
+    '命', '変', '常', '局', '成', '太',
+    '選', '盗', '観',
+}
 PRIOR_NEEDS_EVIDENCE_4 = {'無', '飲', '飯', '鳥'}
 SHAPE_IMAGE_22 = {
     '与', '収', '夫', '欠', '王', '号', '平', '未', '末', '民', '由',
@@ -69,12 +78,12 @@ class Phase105D3N3Tests(unittest.TestCase):
         self.assertEqual(pub_n3_nids, set())
 
         batch_sets = [set(m['batchNodeIds']) for m in self.n3_manifests]
-        self.assertEqual([len(s) for s in batch_sets], [47, 48, 45, 45, 47, 46, 48, 48])
+        self.assertEqual([len(s) for s in batch_sets], [47, 50, 46, 46, 47, 47, 49, 49])
         self.assertTrue(all(len(s) <= 50 for s in batch_sets))
-        self.assertEqual(sum(len(s) for s in batch_sets), 374)
+        self.assertEqual(sum(len(s) for s in batch_sets), 381)
 
         ne_nids = {r['nodeId'] for r in self.inputs['editorial']['retainedNeedsEvidence']}
-        self.assertEqual({self.resolver.nodes[n]['character'] for n in ne_nids}, NEEDS_EVIDENCE_13)
+        self.assertEqual({self.resolver.nodes[n]['character'] for n in ne_nids}, NEEDS_EVIDENCE_6)
 
         groups = [pub_nids, ne_nids] + batch_sets
         for i in range(len(groups)):
@@ -84,8 +93,16 @@ class Phase105D3N3Tests(unittest.TestCase):
         self.assertEqual(ne_nids | set().union(*batch_sets), n3_nids)
         self.assertEqual(self.audit['n3Total'], 387)
         self.assertEqual(sum(self.audit['classificationCounts'].values()), 387)
-        self.assertEqual(self.audit['classificationCounts']['needs-evidence'], 13)
+        self.assertEqual(self.audit['classificationCounts']['needs-evidence'], 6)
         self.assertEqual(self.audit['classificationCounts']['shape-image'], 22)
+        self.assertEqual(self.summary['editedCount'], 26)
+        self.assertEqual(self.summary['preservedPriorCount'], 26)
+        self.assertEqual(self.summary['retainedUnchangedCount'], 348)
+        self.assertEqual({r['character'] for r in self.summary['resolvedFromNeedsEvidence']}, RESOLVED_7)
+
+        kin_dossier = next(r for r in self.audit['dossiers'] if r['character'] == '僅')
+        self.assertEqual(kin_dossier['strokeCount'], 12)
+        self.assertEqual(kin_dossier['glyphStrokeCount'], 13)
 
     def test_dependency_order_acyclic_cross_batch_dag_and_phonetic_and_confusable_separation(self):
         ranks = {r['character']: r['rank'] for r in self.dep['order']}
@@ -104,12 +121,12 @@ class Phase105D3N3Tests(unittest.TestCase):
                         int(batches[row['character']].replace('batch', '')),
                     )
 
-        # Phonetic families: 132 eligible claims across 73 unique N3 chars (128 in 70 candidates + 4 in 3 needs-evidence)
+        # Phonetic families: all 132 eligible claims across all 73 unique N3 chars are now in candidates (0 in needs-evidence)
         self.assertEqual(self.phon['eligibleClaimCount'], 132)
         self.assertEqual(len(self.phon['eligibleUniqueN3Chars']), 73)
-        self.assertEqual(self.phon['eligibleInCandidatesClaimCount'], 128)
-        self.assertEqual(len(self.phon['eligibleInCandidatesUniqueChars']), 70)
-        self.assertEqual(set(self.phon['eligibleInNeedsEvidenceChars']), {'球', '望', '様'})
+        self.assertEqual(self.phon['eligibleInCandidatesClaimCount'], 132)
+        self.assertEqual(len(self.phon['eligibleInCandidatesUniqueChars']), 73)
+        self.assertEqual(self.phon['eligibleInNeedsEvidenceChars'], [])
         self.assertEqual(set(self.phon['taxonomyDistinction'].keys()), {
             'physical-component',
             'mnemonic-association',
@@ -118,15 +135,20 @@ class Phase105D3N3Tests(unittest.TestCase):
             'historical-etymology',
         })
 
+        edits_by_char = {e['character']: e for e in self.summary['beforeAfterEdits']}
+        self.assertEqual(set(edits_by_char.keys()), EDITED_26)
+        prior_ids = {e['beforeId'] for e in self.summary['beforeAfterEdits']}
+        self.assertEqual(len(prior_ids), 26)
         all_items = {
             self.resolver.nodes[it['nodeId']]['character']: it
             for m in self.n3_manifests
             for it in m['items']
+            if it['id'] not in prior_ids
         }
-        self.assertEqual(len(all_items), 374)
+        self.assertEqual(len(all_items), 381)
         phon_items = {ch for ch, it in all_items.items() if any(r['type'] == 'phonetic-relationship' for r in it['relationships'])}
         self.assertEqual(phon_items, set(self.phon['eligibleInCandidatesUniqueChars']))
-        self.assertEqual(sum(len(m['relationshipAssertions']) for m in self.n3_manifests), 128)
+        self.assertEqual(sum(len(m['relationshipAssertions']) for m in self.n3_manifests), 132)
 
         # Strict structural / confusable / algorithmic similarity separation
         self.assertEqual(self.struct_conf['curatedConfusionGroupCount'], 9)
@@ -135,7 +157,7 @@ class Phase105D3N3Tests(unittest.TestCase):
         self.assertGreater(self.struct_conf['majorStructuralFamilyCount'], 0)
         self.assertIn('tách hoàn toàn độc lập', self.struct_conf['separationNotice'])
 
-    def test_all_374_candidates_pass_schema_and_zero_auto_approval(self):
+    def test_all_381_candidates_and_26_priors_pass_schema_union_coverage_and_zero_auto_approval(self):
         res = mc.build_catalog(
             ROOT,
             self.inputs['bundle'],
@@ -147,15 +169,21 @@ class Phase105D3N3Tests(unittest.TestCase):
         self.assertEqual(len(res['published']['items']), 249)
         self.assertEqual(res['published']['catalogVersion'], '10.5d2-n4-batch5-approved')
 
-        all_items = [it for m in self.n3_manifests for it in m['items']]
-        self.assertEqual(len(all_items), 374)
+        all_manifest_items = [it for m in self.n3_manifests for it in m['items']]
+        self.assertEqual(len(all_manifest_items), 381 + 26)
+        prior_ids = {e['beforeId'] for e in self.summary['beforeAfterEdits']}
+        active_items = [it for it in all_manifest_items if it['id'] not in prior_ids]
+        prior_items = [it for it in all_manifest_items if it['id'] in prior_ids]
+        self.assertEqual(len(active_items), 381)
+        self.assertEqual(len(prior_items), 26)
         for m in self.n3_manifests:
             self.assertIsNone(m['releaseCatalogVersion'])
             self.assertEqual(m['preferences'], {})
             self.assertEqual(m['scopeLevels'], ['N3'])
 
         shape_chars = set()
-        for it in all_items:
+        by_nid = {r['id']: r for r in self.inputs['bundle']['records']}
+        for it in active_items + prior_items:
             ch = self.resolver.nodes[it['nodeId']]['character']
             self.assertEqual(it['revision'], 1)
             self.assertEqual(it['id'], mc.candidate_id(it['nodeId'], it['textVi']))
@@ -168,7 +196,7 @@ class Phase105D3N3Tests(unittest.TestCase):
             self.assertIsNotNone(it['supersedes'])
             self.assertIn(it['id'], res['catalog']['items'])
             self.assertTrue(mc.primary_eligible(it, ch, self.resolver, publishing=False), f'primary_eligible failed for {ch}')
-            if it['classification'] == 'shape-image':
+            if it in active_items and it['classification'] == 'shape-image':
                 shape_chars.add(ch)
             anchored_chars = {a['character'] for a in it['anchorSpans']}
             for p in re.findall(r'\(([\u3400-\u9fff\u2e80-\u2eff\uf900-\ufaff]+)\)', it['textVi']):
@@ -180,11 +208,17 @@ class Phase105D3N3Tests(unittest.TestCase):
                         occ = next(o for o in self.resolver.dossier(it['nodeId'])['components'] if o['occurrenceId'] == oid)
                         self.assertFalse(occ['partial'])
                         self.assertEqual(occ['character'], a['character'])
+            if it in active_items:
+                cov = n3.compute_union_stroke_coverage(it, by_nid[it['nodeId']], self.resolver)
+                if it['classification'] == 'component-association':
+                    self.assertLessEqual(cov['overlapStrokeCount'], 1)
+                    if ch in {'果', '常', '成'}:
+                        self.assertEqual(cov['overlapStrokeCount'], 0)
 
         self.assertEqual(shape_chars, SHAPE_IMAGE_22)
 
         # Multi-occurrence check in N3 Batch 1: 幾 (幺 x2)
-        kiku = next(it for it in self.n3_manifests[0]['items'] if self.resolver.nodes[it['nodeId']]['character'] == '幾')
+        kiku = next(it for it in active_items if self.resolver.nodes[it['nodeId']]['character'] == '幾')
         kiku_yo = [a for a in kiku['anchorSpans'] if a['character'] == '幺'][0]
         self.assertEqual(len(kiku_yo['occurrenceIds']), 2)
 
@@ -206,7 +240,7 @@ class Phase105D3N3Tests(unittest.TestCase):
         self.assertEqual(out_stacked['status'], 'PASS')
         self.assertEqual(out_stacked['publishedPrimary'], 249)
         self.assertEqual(out_stacked['publishedByLevel'], {'N4': 166, 'N5': 83})
-        self.assertGreaterEqual(out_stacked['enrichmentNodes'], 243 + 374)
+        self.assertEqual(out_stacked['enrichmentNodes'], 243 + 381)
 
     def test_isolated_synthetic_sequential_n3_publication_b1_to_b8_preserves_releases_and_legacy(self):
         prev_hist = mc.read(ROOT / 'data/mnemonic-publication-history.json')
@@ -215,13 +249,16 @@ class Phase105D3N3Tests(unittest.TestCase):
         hist = copy.deepcopy(prev_hist)
         seal = copy.deepcopy(prev_seal)
         base_enrichment = copy.deepcopy(self.published_manifests)
+        prior_ids = {e['beforeId'] for e in self.summary['beforeAfterEdits']}
 
-        expected_totals = [296, 344, 389, 434, 481, 527, 575, 623]
+        expected_totals = [296, 346, 392, 438, 485, 532, 581, 630]
         for idx, bmanifest in enumerate(self.n3_manifests, 1):
             m = copy.deepcopy(bmanifest)
             rel_ver = f'synthetic-10.5d3-n3-b{idx}'
             m['releaseCatalogVersion'] = rel_ver
             for it in m['items']:
+                if it['id'] in prior_ids:
+                    continue
                 nid = it['nodeId']
                 it['review']['status'] = 'approved'
                 it['review']['authority'] = 'owner'
@@ -263,12 +300,14 @@ class Phase105D3N3Tests(unittest.TestCase):
             self.assertEqual(len(res['published']['items']), expected_totals[idx - 1])
             self.assertEqual(res['published']['archive'], {})
             self.assertGreaterEqual(len(res['catalog']['items']), 7149)
+            for pid in prior_ids:
+                self.assertNotIn(pid, res['published']['items'])
 
         self.assertEqual(len(hist['releases']), 18)
         self.assertEqual(len(seal['releaseHashes']), 18)
         self.assertEqual(hist['releases'][:10], prev_hist['releases'])
         self.assertEqual(seal['releaseHashes'][:10], prev_seal['releaseHashes'])
-        for ch in NEEDS_EVIDENCE_13 | PRIOR_NEEDS_EVIDENCE_4:
+        for ch in NEEDS_EVIDENCE_6 | PRIOR_NEEDS_EVIDENCE_4:
             nid = next(r['id'] for r in self.inputs['bundle']['records'] if r['character'] == ch)
             self.assertNotIn(nid, res['published']['nodes'])
 
@@ -308,27 +347,19 @@ class Phase105D3N3Tests(unittest.TestCase):
         with self.assertRaises((ValueError, SystemExit)):
             mc.build_catalog(ROOT, self.inputs['bundle'], self.inputs['legacy'], write=False, enrichment=self.published_manifests + [m_reg_hash], use_registry=False)
 
-        # 6. Partial component anchor fails closed
-        partial_target = None
-        for m in self.n3_manifests:
-            for it in m['items']:
-                if it['classification'] != 'component-association':
-                    continue
-                partials = [o for o in resolver.dossier(it['nodeId'])['components'] if o['partial'] and o['character']]
-                if partials:
-                    partial_target = (m, it['nodeId'], partials[0]['occurrenceId'])
-                    break
-            if partial_target:
-                break
-        self.assertIsNotNone(partial_target)
-        m_partial = copy.deepcopy(partial_target[0])
-        pit = next(x for x in m_partial['items'] if x['nodeId'] == partial_target[1])
-        comp_span = next(a for a in pit['anchorSpans'] if a['referenceKind'] != 'target')
-        comp_span['occurrenceIds'] = [partial_target[2]]
+        # 6. Partial component anchor fails closed (e.g. 現 partial 王 = glyph-073fe:o1)
+        m_partial = copy.deepcopy(self.n3_manifests[6])
+        gen_it = next(x for x in m_partial['items'] if x['nodeId'] == 'kanji-73FE')
+        comp_span = next(a for a in gen_it['anchorSpans'] if a['referenceKind'] != 'target')
+        comp_span['occurrenceIds'] = ['glyph-073fe:o1']
         with self.assertRaises((ValueError, SystemExit)):
             mc.build_catalog(ROOT, self.inputs['bundle'], self.inputs['legacy'], write=False, enrichment=self.published_manifests + [m_partial], use_registry=False)
 
-        # 7. >6-stroke simple-glyph fails primary_eligible (e.g. 身 = 7 strokes)
+        # 7. Pilot / default validate_item still rejects N3 outside N5-N4 scope
+        with self.assertRaises((ValueError, SystemExit)):
+            mc.validate_item(gen_it, resolver, self.n3_manifests[6]['sources'], {}, allowed_levels=('N5', 'N4'))
+
+        # 8. >6-stroke simple-glyph fails primary_eligible (e.g. 身 = 7 strokes)
         shin_item = copy.deepcopy(next(it for it in self.n3_manifests[0]['items'] if resolver.nodes[it['nodeId']]['character'] == '身'))
         shin_item['shapeReview']['imageBasis'] = 'simple-glyph'
         self.assertFalse(mc.primary_eligible(shin_item, '身', resolver, publishing=False))

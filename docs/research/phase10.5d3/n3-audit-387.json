@@ -6,10 +6,10 @@
   "classificationCounts": {
     "retain": 0,
     "format": 0,
-    "licensed-reuse": 117,
-    "editorial-rework": 235,
+    "licensed-reuse": 122,
+    "editorial-rework": 237,
     "shape-image": 22,
-    "needs-evidence": 13
+    "needs-evidence": 6
   },
   "dossiers": [
     {
@@ -33,6 +33,16 @@
         "よね"
       ],
       "strokeCount": 6,
+      "glyphStrokeCount": 6,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 6,
+        "kanjidicStrokeCount": 6,
+        "unionStrokeCount": 0,
+        "sumOccurrenceStrokeCount": 0,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 6,
+        "overlapPairs": []
+      },
       "directComponents": [],
       "nestedComponents": [],
       "variantFlags": [],
@@ -65,6 +75,16 @@
         "か.く"
       ],
       "strokeCount": 4,
+      "glyphStrokeCount": 4,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 4,
+        "kanjidicStrokeCount": 4,
+        "unionStrokeCount": 0,
+        "sumOccurrenceStrokeCount": 0,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 4,
+        "overlapPairs": []
+      },
       "directComponents": [],
       "nestedComponents": [],
       "variantFlags": [],
@@ -95,6 +115,16 @@
         "みみ"
       ],
       "strokeCount": 6,
+      "glyphStrokeCount": 6,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 6,
+        "kanjidicStrokeCount": 6,
+        "unionStrokeCount": 0,
+        "sumOccurrenceStrokeCount": 0,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 6,
+        "overlapPairs": []
+      },
       "directComponents": [],
       "nestedComponents": [],
       "variantFlags": [],
@@ -127,6 +157,16 @@
         "しめ.す"
       ],
       "strokeCount": 5,
+      "glyphStrokeCount": 5,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 5,
+        "kanjidicStrokeCount": 5,
+        "unionStrokeCount": 0,
+        "sumOccurrenceStrokeCount": 0,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 5,
+        "overlapPairs": []
+      },
       "directComponents": [],
       "nestedComponents": [],
       "variantFlags": [],
@@ -158,6 +198,16 @@
         "あら.ず"
       ],
       "strokeCount": 8,
+      "glyphStrokeCount": 8,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 8,
+        "kanjidicStrokeCount": 8,
+        "unionStrokeCount": 0,
+        "sumOccurrenceStrokeCount": 0,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 8,
+        "overlapPairs": []
+      },
       "directComponents": [],
       "nestedComponents": [],
       "variantFlags": [],
@@ -189,6 +239,16 @@
         "み"
       ],
       "strokeCount": 7,
+      "glyphStrokeCount": 7,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 7,
+        "kanjidicStrokeCount": 7,
+        "unionStrokeCount": 0,
+        "sumOccurrenceStrokeCount": 0,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 7,
+        "overlapPairs": []
+      },
       "directComponents": [],
       "nestedComponents": [],
       "variantFlags": [],
@@ -219,6 +279,16 @@
         "うたが.う"
       ],
       "strokeCount": 14,
+      "glyphStrokeCount": 14,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 14,
+        "kanjidicStrokeCount": 14,
+        "unionStrokeCount": 14,
+        "sumOccurrenceStrokeCount": 14,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [],
       "nestedComponents": [
         "マ (glyph-07591:o7)",
@@ -271,6 +341,8 @@
         "あら.わす"
       ],
       "strokeCount": 8,
+      "glyphStrokeCount": 8,
+      "unionStrokeCoverage": null,
       "directComponents": [],
       "nestedComponents": [
         "丨 (glyph-08868:o3)",
@@ -290,7 +362,7 @@
       "legacyPrimaryId": "kanji-8868:mnemonic:component-story",
       "licensedKaiLocator": "data/characters.json#/318",
       "classification": "needs-evidence",
-      "evidenceGapVi": "Các thành phần cấp độ lớn đều bị tách từng phần trong KanjiVG (`衣` 5/8 nét và `亠` 1/8 nét đều `kvg:partial=\"true\"`), chỉ còn `二 + 丨` phủ `3/8` nét (37.5%), chưa đủ bằng chứng non-partial để gán thành phần."
+      "evidenceGapVi": "Các thành phần cấp độ lớn đều bị gán `kvg:partial=\"true\"` (`衣` 5/8 nét `s4..s8`, `亠` 1/8 nét `s4`), chỉ còn `二 + 丨` phủ `3/8` nét (37.5%) — thiếu căn cứ trực quan để bù 5 nét đan chéo phần dưới như tiền lệ `理`."
     },
     {
       "dependencyRank": 9,
@@ -313,6 +385,16 @@
         "つら"
       ],
       "strokeCount": 9,
+      "glyphStrokeCount": 9,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 9,
+        "kanjidicStrokeCount": 9,
+        "unionStrokeCount": 0,
+        "sumOccurrenceStrokeCount": 0,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 9,
+        "overlapPairs": []
+      },
       "directComponents": [],
       "nestedComponents": [],
       "variantFlags": [],
@@ -342,6 +424,16 @@
       ],
       "kunyomi": [],
       "strokeCount": 4,
+      "glyphStrokeCount": 4,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 4,
+        "kanjidicStrokeCount": 4,
+        "unionStrokeCount": 0,
+        "sumOccurrenceStrokeCount": 0,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 4,
+        "overlapPairs": []
+      },
       "directComponents": [],
       "nestedComponents": [],
       "variantFlags": [],
@@ -374,6 +466,16 @@
         "いのち"
       ],
       "strokeCount": 8,
+      "glyphStrokeCount": 8,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 8,
+        "kanjidicStrokeCount": 8,
+        "unionStrokeCount": 8,
+        "sumOccurrenceStrokeCount": 8,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [],
       "nestedComponents": [
         "一 (glyph-0547d:o3)",
@@ -415,6 +517,8 @@
         "いくさ"
       ],
       "strokeCount": 10,
+      "glyphStrokeCount": 10,
+      "unionStrokeCoverage": null,
       "directComponents": [],
       "nestedComponents": [
         "丨 (glyph-05e2b:o3)",
@@ -430,7 +534,7 @@
       "legacyPrimaryId": "kanji-5E2B:mnemonic:component-story",
       "licensedKaiLocator": null,
       "classification": "needs-evidence",
-      "evidenceGapVi": "Khối 5 nét bên trái cùng thanh trên bên phải (`s3..s7`) là mảnh chưa gán nhãn đầy đủ, chỉ phủ `5/10` nét (50.0%)."
+      "evidenceGapVi": "Khối 5 nét bên trái cùng thanh trên bên phải (`s3..s7`: `5/10` nét) chưa có node thành phần, chỉ tách rời `丿` (`1s`), `丨` (`1s`) và `巾` (`3s`) = `5/10` nét (50.0%)."
     },
     {
       "dependencyRank": 13,
@@ -455,6 +559,16 @@
         "ほう.る"
       ],
       "strokeCount": 8,
+      "glyphStrokeCount": 8,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 8,
+        "kanjidicStrokeCount": 8,
+        "unionStrokeCount": 8,
+        "sumOccurrenceStrokeCount": 8,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "攵 (glyph-0653e:o4)",
         "方 (glyph-0653e:o1)"
@@ -503,6 +617,16 @@
         "お.る"
       ],
       "strokeCount": 8,
+      "glyphStrokeCount": 8,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 8,
+        "kanjidicStrokeCount": 8,
+        "unionStrokeCount": 8,
+        "sumOccurrenceStrokeCount": 8,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "古 (glyph-05c45:o2)",
         "尸 (glyph-05c45:o1)"
@@ -544,6 +668,16 @@
       ],
       "kunyomi": [],
       "strokeCount": 12,
+      "glyphStrokeCount": 12,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 12,
+        "kanjidicStrokeCount": 12,
+        "unionStrokeCount": 12,
+        "sumOccurrenceStrokeCount": 12,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "京 (glyph-0666f:o2)",
         "日 (glyph-0666f:o1)"
@@ -588,6 +722,16 @@
       ],
       "kunyomi": [],
       "strokeCount": 9,
+      "glyphStrokeCount": 9,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 9,
+        "kanjidicStrokeCount": 9,
+        "unionStrokeCount": 9,
+        "sumOccurrenceStrokeCount": 9,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "各 (glyph-05ba2:o3)",
         "宀 (glyph-05ba2:o1)"
@@ -634,6 +778,16 @@
         "あ.がる"
       ],
       "strokeCount": 12,
+      "glyphStrokeCount": 12,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 12,
+        "kanjidicStrokeCount": 12,
+        "unionStrokeCount": 12,
+        "sumOccurrenceStrokeCount": 12,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "癶 (glyph-0767b:o1)",
         "豆 (glyph-0767b:o4)"
@@ -674,6 +828,16 @@
         "す.う"
       ],
       "strokeCount": 6,
+      "glyphStrokeCount": 6,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 6,
+        "kanjidicStrokeCount": 6,
+        "unionStrokeCount": 6,
+        "sumOccurrenceStrokeCount": 6,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "及 (glyph-05438:o2)",
         "口 (glyph-05438:o1)"
@@ -718,6 +882,16 @@
         "わか.る"
       ],
       "strokeCount": 7,
+      "glyphStrokeCount": 7,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 7,
+        "kanjidicStrokeCount": 7,
+        "unionStrokeCount": 7,
+        "sumOccurrenceStrokeCount": 7,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "刂 (glyph-05224:o5)",
         "半 (glyph-05224:o1)"
@@ -769,6 +943,16 @@
         "さ.ます"
       ],
       "strokeCount": 7,
+      "glyphStrokeCount": 7,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 7,
+        "kanjidicStrokeCount": 7,
+        "unionStrokeCount": 7,
+        "sumOccurrenceStrokeCount": 7,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "令 (glyph-051b7:o4)",
         "冫 (glyph-051b7:o1)"
@@ -811,6 +995,16 @@
         "つと.める"
       ],
       "strokeCount": 7,
+      "glyphStrokeCount": 7,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 7,
+        "kanjidicStrokeCount": 7,
+        "unionStrokeCount": 7,
+        "sumOccurrenceStrokeCount": 7,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "力 (glyph-052aa:o4)",
         "奴 (glyph-052aa:o1)"
@@ -855,6 +1049,16 @@
         "さが"
       ],
       "strokeCount": 8,
+      "glyphStrokeCount": 8,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 8,
+        "kanjidicStrokeCount": 8,
+        "unionStrokeCount": 8,
+        "sumOccurrenceStrokeCount": 8,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "忄 (glyph-06027:o1)",
         "生 (glyph-06027:o2)"
@@ -897,6 +1101,16 @@
         "か.の"
       ],
       "strokeCount": 8,
+      "glyphStrokeCount": 8,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 8,
+        "kanjidicStrokeCount": 8,
+        "unionStrokeCount": 8,
+        "sumOccurrenceStrokeCount": 8,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "彳 (glyph-05f7c:o1)",
         "皮 (glyph-05f7c:o3)"
@@ -937,6 +1151,16 @@
         "まね.く"
       ],
       "strokeCount": 8,
+      "glyphStrokeCount": 8,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 8,
+        "kanjidicStrokeCount": 8,
+        "unionStrokeCount": 8,
+        "sumOccurrenceStrokeCount": 8,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "召 (glyph-062db:o2)",
         "扌 (glyph-062db:o1)"
@@ -981,6 +1205,16 @@
         "かか.える"
       ],
       "strokeCount": 8,
+      "glyphStrokeCount": 8,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 8,
+        "kanjidicStrokeCount": 8,
+        "unionStrokeCount": 8,
+        "sumOccurrenceStrokeCount": 8,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "包 (glyph-062b1:o2)",
         "扌 (glyph-062b1:o1)"
@@ -1022,6 +1256,16 @@
         "およ.ぐ"
       ],
       "strokeCount": 8,
+      "glyphStrokeCount": 8,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 8,
+        "kanjidicStrokeCount": 8,
+        "unionStrokeCount": 8,
+        "sumOccurrenceStrokeCount": 8,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "氵 (glyph-06cf3:o1)",
         "永 (glyph-06cf3:o2)"
@@ -1070,6 +1314,16 @@
         "おそ.れる"
       ],
       "strokeCount": 8,
+      "glyphStrokeCount": 8,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 8,
+        "kanjidicStrokeCount": 8,
+        "unionStrokeCount": 8,
+        "sumOccurrenceStrokeCount": 8,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "布 (glyph-06016:o2)",
         "忄 (glyph-06016:o1)"
@@ -1112,6 +1366,16 @@
         "まん"
       ],
       "strokeCount": 9,
+      "glyphStrokeCount": 9,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 9,
+        "kanjidicStrokeCount": 9,
+        "unionStrokeCount": 9,
+        "sumOccurrenceStrokeCount": 9,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "攵 (glyph-0653f:o4)",
         "正 (glyph-0653f:o1)"
@@ -1161,6 +1425,16 @@
         "-さ.し"
       ],
       "strokeCount": 9,
+      "glyphStrokeCount": 9,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 9,
+        "kanjidicStrokeCount": 9,
+        "unionStrokeCount": 9,
+        "sumOccurrenceStrokeCount": 9,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "扌 (glyph-06307:o1)",
         "旨 (glyph-06307:o2)"
@@ -1207,6 +1481,16 @@
         "かか.わる"
       ],
       "strokeCount": 9,
+      "glyphStrokeCount": 9,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 9,
+        "kanjidicStrokeCount": 9,
+        "unionStrokeCount": 9,
+        "sumOccurrenceStrokeCount": 9,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "亻 (glyph-04fc2:o1)",
         "系 (glyph-04fc2:o2)"
@@ -1248,6 +1532,16 @@
         "あら.う"
       ],
       "strokeCount": 9,
+      "glyphStrokeCount": 9,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 9,
+        "kanjidicStrokeCount": 9,
+        "unionStrokeCount": 9,
+        "sumOccurrenceStrokeCount": 9,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "先 (glyph-06d17:o2)",
         "氵 (glyph-06d17:o1)"
@@ -1292,6 +1586,16 @@
         "おこ.る"
       ],
       "strokeCount": 9,
+      "glyphStrokeCount": 9,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 9,
+        "kanjidicStrokeCount": 9,
+        "unionStrokeCount": 9,
+        "sumOccurrenceStrokeCount": 9,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "奴 (glyph-06012:o1)",
         "心 (glyph-06012:o4)"
@@ -1332,6 +1636,16 @@
       ],
       "kunyomi": [],
       "strokeCount": 9,
+      "glyphStrokeCount": 9,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 9,
+        "kanjidicStrokeCount": 9,
+        "unionStrokeCount": 9,
+        "sumOccurrenceStrokeCount": 9,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "且 (glyph-07956:o2)",
         "礻 (glyph-07956:o1)"
@@ -1375,6 +1689,16 @@
         "しる.す"
       ],
       "strokeCount": 10,
+      "glyphStrokeCount": 10,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 10,
+        "kanjidicStrokeCount": 10,
+        "unionStrokeCount": 10,
+        "sumOccurrenceStrokeCount": 10,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "己 (glyph-08a18:o3)",
         "言 (glyph-08a18:o1)"
@@ -1417,6 +1741,16 @@
       ],
       "kunyomi": [],
       "strokeCount": 10,
+      "glyphStrokeCount": 10,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 10,
+        "kanjidicStrokeCount": 10,
+        "unionStrokeCount": 10,
+        "sumOccurrenceStrokeCount": 10,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "各 (glyph-0683c:o2)",
         "木 (glyph-0683c:o1)"
@@ -1462,6 +1796,16 @@
         "け.す"
       ],
       "strokeCount": 10,
+      "glyphStrokeCount": 10,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 10,
+        "kanjidicStrokeCount": 10,
+        "unionStrokeCount": 10,
+        "sumOccurrenceStrokeCount": 10,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "氵 (glyph-06d88:o1)",
         "肖 (glyph-06d88:o2)"
@@ -1512,6 +1856,16 @@
         "つか.まる"
       ],
       "strokeCount": 10,
+      "glyphStrokeCount": 10,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 10,
+        "kanjidicStrokeCount": 10,
+        "unionStrokeCount": 10,
+        "sumOccurrenceStrokeCount": 10,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "扌 (glyph-06355:o1)",
         "甫 (glyph-06355:o2)"
@@ -1556,6 +1910,16 @@
         "にわ"
       ],
       "strokeCount": 10,
+      "glyphStrokeCount": 10,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 10,
+        "kanjidicStrokeCount": 10,
+        "unionStrokeCount": 10,
+        "sumOccurrenceStrokeCount": 10,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "广 (glyph-05ead:o1)",
         "廷 (glyph-05ead:o3)"
@@ -1599,6 +1963,16 @@
         "つか.らす"
       ],
       "strokeCount": 10,
+      "glyphStrokeCount": 10,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 10,
+        "kanjidicStrokeCount": 10,
+        "unionStrokeCount": 10,
+        "sumOccurrenceStrokeCount": 10,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "疒 (glyph-075b2:o1)",
         "皮 (glyph-075b2:o2)"
@@ -1645,6 +2019,16 @@
         "わた.る"
       ],
       "strokeCount": 11,
+      "glyphStrokeCount": 11,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 11,
+        "kanjidicStrokeCount": 11,
+        "unionStrokeCount": 11,
+        "sumOccurrenceStrokeCount": 11,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "斉 (glyph-06e08:o2)",
         "氵 (glyph-06e08:o1)"
@@ -1695,6 +2079,16 @@
         "-ぐみ"
       ],
       "strokeCount": 11,
+      "glyphStrokeCount": 11,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 11,
+        "kanjidicStrokeCount": 11,
+        "unionStrokeCount": 11,
+        "sumOccurrenceStrokeCount": 11,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "且 (glyph-07d44:o2)",
         "糸 (glyph-07d44:o1)"
@@ -1739,6 +2133,16 @@
         "そば"
       ],
       "strokeCount": 11,
+      "glyphStrokeCount": 11,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 11,
+        "kanjidicStrokeCount": 11,
+        "unionStrokeCount": 11,
+        "sumOccurrenceStrokeCount": 11,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "亻 (glyph-05074:o1)",
         "則 (glyph-05074:o2)"
@@ -1788,6 +2192,16 @@
         "なさ.け"
       ],
       "strokeCount": 11,
+      "glyphStrokeCount": 11,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 11,
+        "kanjidicStrokeCount": 11,
+        "unionStrokeCount": 11,
+        "sumOccurrenceStrokeCount": 11,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "忄 (glyph-060c5:o1)",
         "青 (glyph-060c5:o2)"
@@ -1834,6 +2248,16 @@
         "と.う"
       ],
       "strokeCount": 11,
+      "glyphStrokeCount": 11,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 11,
+        "kanjidicStrokeCount": 11,
+        "unionStrokeCount": 11,
+        "sumOccurrenceStrokeCount": 11,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "方 (glyph-08a2a:o3)",
         "言 (glyph-08a2a:o1)"
@@ -1878,6 +2302,16 @@
         "いただき"
       ],
       "strokeCount": 11,
+      "glyphStrokeCount": 11,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 11,
+        "kanjidicStrokeCount": 11,
+        "unionStrokeCount": 11,
+        "sumOccurrenceStrokeCount": 11,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "丁 (glyph-09802:o1)",
         "頁 (glyph-09802:o4)"
@@ -1924,6 +2358,16 @@
         "ねこ"
       ],
       "strokeCount": 11,
+      "glyphStrokeCount": 11,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 11,
+        "kanjidicStrokeCount": 11,
+        "unionStrokeCount": 11,
+        "sumOccurrenceStrokeCount": 11,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "⺨ (glyph-0732b:o1)",
         "苗 (glyph-0732b:o2)"
@@ -1970,6 +2414,16 @@
         "わた.す"
       ],
       "strokeCount": 12,
+      "glyphStrokeCount": 12,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 12,
+        "kanjidicStrokeCount": 12,
+        "unionStrokeCount": 12,
+        "sumOccurrenceStrokeCount": 12,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "度 (glyph-06e21:o2)",
         "氵 (glyph-06e21:o1)"
@@ -2019,6 +2473,16 @@
         "-ほど"
       ],
       "strokeCount": 12,
+      "glyphStrokeCount": 12,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 12,
+        "kanjidicStrokeCount": 12,
+        "unionStrokeCount": 12,
+        "sumOccurrenceStrokeCount": 12,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "呈 (glyph-07a0b:o4)",
         "禾 (glyph-07a0b:o1)"
@@ -2063,6 +2527,16 @@
       ],
       "kunyomi": [],
       "strokeCount": 12,
+      "glyphStrokeCount": 12,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 12,
+        "kanjidicStrokeCount": 12,
+        "unionStrokeCount": 12,
+        "sumOccurrenceStrokeCount": 12,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "会 (glyph-07d75:o2)",
         "糸 (glyph-07d75:o1)"
@@ -2112,6 +2586,16 @@
         "は.らす"
       ],
       "strokeCount": 12,
+      "glyphStrokeCount": 12,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 12,
+        "kanjidicStrokeCount": 12,
+        "unionStrokeCount": 12,
+        "sumOccurrenceStrokeCount": 12,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "日 (glyph-06674:o1)",
         "青 (glyph-06674:o2)"
@@ -2155,6 +2639,16 @@
         "はたら.く"
       ],
       "strokeCount": 13,
+      "glyphStrokeCount": 13,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 13,
+        "kanjidicStrokeCount": 13,
+        "unionStrokeCount": 13,
+        "sumOccurrenceStrokeCount": 13,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "亻 (glyph-050cd:o1)",
         "動 (glyph-050cd:o2)"
@@ -2208,6 +2702,16 @@
         "したた.める"
       ],
       "strokeCount": 14,
+      "glyphStrokeCount": 14,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 14,
+        "kanjidicStrokeCount": 14,
+        "unionStrokeCount": 14,
+        "sumOccurrenceStrokeCount": 14,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "忍 (glyph-08a8d:o3)",
         "言 (glyph-08a8d:o1)"
@@ -2256,6 +2760,16 @@
         "ふ.やす"
       ],
       "strokeCount": 14,
+      "glyphStrokeCount": 14,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 14,
+        "kanjidicStrokeCount": 14,
+        "unionStrokeCount": 14,
+        "sumOccurrenceStrokeCount": 14,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "土 (glyph-05897:o1)",
         "曽 (glyph-05897:o2)"
@@ -2287,7 +2801,7 @@
     {
       "dependencyRank": 54,
       "dependencyLayer": 0,
-      "batchKey": "needs-evidence",
+      "batchKey": "batch2",
       "nodeId": "kanji-69D8",
       "character": "様",
       "hanViet": "Dạng",
@@ -2305,6 +2819,16 @@
         "さん"
       ],
       "strokeCount": 14,
+      "glyphStrokeCount": 14,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 14,
+        "kanjidicStrokeCount": 14,
+        "unionStrokeCount": 10,
+        "sumOccurrenceStrokeCount": 10,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 4,
+        "overlapPairs": []
+      },
       "directComponents": [
         "木 (glyph-069d8:o1)"
       ],
@@ -2328,8 +2852,8 @@
       ],
       "legacyPrimaryId": "kanji-69D8:mnemonic:component-story",
       "licensedKaiLocator": null,
-      "classification": "needs-evidence",
-      "evidenceGapVi": "Thành phần góc dưới phải `氺` (4/14 nét) mang cờ `kvg:partial=\"true\"` trong KanjiVG; `木 + 羊` chỉ phủ `10/14` nét."
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Khẳng định liên kết học tập và phân biệt thành phần dựa trên KanjiVG; chưa được owner phê duyệt."
     },
     {
       "dependencyRank": 55,
@@ -2350,6 +2874,16 @@
         "-あやま.る"
       ],
       "strokeCount": 14,
+      "glyphStrokeCount": 14,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 14,
+        "kanjidicStrokeCount": 14,
+        "unionStrokeCount": 14,
+        "sumOccurrenceStrokeCount": 14,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "呉 (glyph-08aa4:o3)",
         "言 (glyph-08aa4:o1)"
@@ -2395,6 +2929,16 @@
         "な.らす"
       ],
       "strokeCount": 14,
+      "glyphStrokeCount": 14,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 14,
+        "kanjidicStrokeCount": 14,
+        "unionStrokeCount": 14,
+        "sumOccurrenceStrokeCount": 14,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "忄 (glyph-06163:o1)",
         "貫 (glyph-06163:o2)"
@@ -2447,6 +2991,16 @@
         "かぶり"
       ],
       "strokeCount": 16,
+      "glyphStrokeCount": 16,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 16,
+        "kanjidicStrokeCount": 16,
+        "unionStrokeCount": 16,
+        "sumOccurrenceStrokeCount": 16,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "豆 (glyph-0982d:o1)",
         "頁 (glyph-0982d:o5)"
@@ -2496,6 +3050,16 @@
         "まこと"
       ],
       "strokeCount": 16,
+      "glyphStrokeCount": 16,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 16,
+        "kanjidicStrokeCount": 16,
+        "unionStrokeCount": 16,
+        "sumOccurrenceStrokeCount": 16,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "帝 (glyph-08ae6:o3)",
         "言 (glyph-08ae6:o1)"
@@ -2543,6 +3107,16 @@
         "まさ.る"
       ],
       "strokeCount": 17,
+      "glyphStrokeCount": 17,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 17,
+        "kanjidicStrokeCount": 17,
+        "unionStrokeCount": 17,
+        "sumOccurrenceStrokeCount": 17,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "亻 (glyph-0512a:o1)",
         "憂 (glyph-0512a:o2)"
@@ -2592,6 +3166,16 @@
         "いまし.める"
       ],
       "strokeCount": 19,
+      "glyphStrokeCount": 19,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 19,
+        "kanjidicStrokeCount": 19,
+        "unionStrokeCount": 19,
+        "sumOccurrenceStrokeCount": 19,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "敬 (glyph-08b66:o1)",
         "言 (glyph-08b66:o12)"
@@ -2644,6 +3228,16 @@
       ],
       "kunyomi": [],
       "strokeCount": 20,
+      "glyphStrokeCount": 20,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 20,
+        "kanjidicStrokeCount": 20,
+        "unionStrokeCount": 20,
+        "sumOccurrenceStrokeCount": 20,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "義 (glyph-08b70:o3)",
         "言 (glyph-08b70:o1)"
@@ -2699,6 +3293,16 @@
         "それ"
       ],
       "strokeCount": 4,
+      "glyphStrokeCount": 4,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 4,
+        "kanjidicStrokeCount": 4,
+        "unionStrokeCount": 0,
+        "sumOccurrenceStrokeCount": 0,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 4,
+        "overlapPairs": []
+      },
       "directComponents": [
         "大 (glyph-0592b:o1)"
       ],
@@ -2738,6 +3342,16 @@
         "よ.る"
       ],
       "strokeCount": 5,
+      "glyphStrokeCount": 5,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 5,
+        "kanjidicStrokeCount": 5,
+        "unionStrokeCount": 0,
+        "sumOccurrenceStrokeCount": 0,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 5,
+        "overlapPairs": []
+      },
       "directComponents": [
         "丨 (glyph-07531:o2)"
       ],
@@ -2774,6 +3388,16 @@
         "-ども"
       ],
       "strokeCount": 6,
+      "glyphStrokeCount": 6,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 6,
+        "kanjidicStrokeCount": 6,
+        "unionStrokeCount": 0,
+        "sumOccurrenceStrokeCount": 0,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 6,
+        "overlapPairs": []
+      },
       "directComponents": [
         "八 (glyph-05171:o2)"
       ],
@@ -2814,6 +3438,26 @@
         "ほろ.ぼす"
       ],
       "strokeCount": 3,
+      "glyphStrokeCount": 3,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 3,
+        "kanjidicStrokeCount": 3,
+        "unionStrokeCount": 3,
+        "sumOccurrenceStrokeCount": 4,
+        "overlapStrokeCount": 1,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": [
+          {
+            "components": [
+              "亠",
+              "匸"
+            ],
+            "sharedStrokeIds": [
+              "kvg:04ea1-s2"
+            ]
+          }
+        ]
+      },
       "directComponents": [
         "亠 (glyph-04ea1:o1)",
         "匸 (glyph-04ea1:o2)"
@@ -2851,6 +3495,16 @@
         "いし"
       ],
       "strokeCount": 5,
+      "glyphStrokeCount": 5,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 5,
+        "kanjidicStrokeCount": 5,
+        "unionStrokeCount": 0,
+        "sumOccurrenceStrokeCount": 0,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 5,
+        "overlapPairs": []
+      },
       "directComponents": [
         "口 (glyph-077f3:o1)"
       ],
@@ -2889,6 +3543,16 @@
         "つか.ねる"
       ],
       "strokeCount": 7,
+      "glyphStrokeCount": 7,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 7,
+        "kanjidicStrokeCount": 7,
+        "unionStrokeCount": 7,
+        "sumOccurrenceStrokeCount": 7,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "口 (glyph-0675f:o2)",
         "木 (glyph-0675f:o1)"
@@ -2932,6 +3596,16 @@
         "あんま.り"
       ],
       "strokeCount": 7,
+      "glyphStrokeCount": 7,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 7,
+        "kanjidicStrokeCount": 7,
+        "unionStrokeCount": 5,
+        "sumOccurrenceStrokeCount": 5,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 2,
+        "overlapPairs": []
+      },
       "directComponents": [
         "人 (glyph-04f59:o1)"
       ],
@@ -2977,6 +3651,16 @@
         "す.ぐ"
       ],
       "strokeCount": 8,
+      "glyphStrokeCount": 8,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 8,
+        "kanjidicStrokeCount": 8,
+        "unionStrokeCount": 7,
+        "sumOccurrenceStrokeCount": 7,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 1,
+        "overlapPairs": []
+      },
       "directComponents": [
         "十 (glyph-076f4:o1)",
         "目 (glyph-076f4:o2)"
@@ -3013,6 +3697,16 @@
       ],
       "kunyomi": [],
       "strokeCount": 3,
+      "glyphStrokeCount": 3,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 3,
+        "kanjidicStrokeCount": 3,
+        "unionStrokeCount": 3,
+        "sumOccurrenceStrokeCount": 3,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "扌 (glyph-0624d:o1)"
       ],
@@ -3051,6 +3745,16 @@
         "あい-"
       ],
       "strokeCount": 9,
+      "glyphStrokeCount": 9,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 9,
+        "kanjidicStrokeCount": 9,
+        "unionStrokeCount": 9,
+        "sumOccurrenceStrokeCount": 9,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "木 (glyph-076f8:o1)",
         "目 (glyph-076f8:o2)"
@@ -3091,6 +3795,16 @@
         "-べ.し"
       ],
       "strokeCount": 5,
+      "glyphStrokeCount": 5,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 5,
+        "kanjidicStrokeCount": 5,
+        "unionStrokeCount": 5,
+        "sumOccurrenceStrokeCount": 5,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "丁 (glyph-053ef:o1)",
         "口 (glyph-053ef:o3)"
@@ -3133,6 +3847,16 @@
         "あらかじ.め"
       ],
       "strokeCount": 4,
+      "glyphStrokeCount": 4,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 4,
+        "kanjidicStrokeCount": 4,
+        "unionStrokeCount": 4,
+        "sumOccurrenceStrokeCount": 4,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "マ (glyph-04e88:o1)",
         "了 (glyph-04e88:o2)"
@@ -3176,6 +3900,16 @@
         "-かえ.る"
       ],
       "strokeCount": 4,
+      "glyphStrokeCount": 4,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 4,
+        "kanjidicStrokeCount": 4,
+        "unionStrokeCount": 4,
+        "sumOccurrenceStrokeCount": 4,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "厂 (glyph-053cd:o1)",
         "又 (glyph-053cd:o2)"
@@ -3212,6 +3946,16 @@
         "さる"
       ],
       "strokeCount": 5,
+      "glyphStrokeCount": 5,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 5,
+        "kanjidicStrokeCount": 5,
+        "unionStrokeCount": 0,
+        "sumOccurrenceStrokeCount": 0,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 5,
+        "overlapPairs": []
+      },
       "directComponents": [
         "丨 (glyph-07533:o2)"
       ],
@@ -3258,6 +4002,16 @@
         "-あ.わせる"
       ],
       "strokeCount": 6,
+      "glyphStrokeCount": 6,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 6,
+        "kanjidicStrokeCount": 6,
+        "unionStrokeCount": 6,
+        "sumOccurrenceStrokeCount": 6,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "口 (glyph-05408:o4)"
       ],
@@ -3301,6 +4055,16 @@
         "しあわ.せ"
       ],
       "strokeCount": 8,
+      "glyphStrokeCount": 8,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 8,
+        "kanjidicStrokeCount": 8,
+        "unionStrokeCount": 8,
+        "sumOccurrenceStrokeCount": 8,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "土 (glyph-05e78:o1)",
         "𢆉 (glyph-05e78:o2)"
@@ -3342,6 +4106,16 @@
         "せ.める"
       ],
       "strokeCount": 11,
+      "glyphStrokeCount": 11,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 11,
+        "kanjidicStrokeCount": 11,
+        "unionStrokeCount": 11,
+        "sumOccurrenceStrokeCount": 11,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "貝 (glyph-08cac:o2)",
         "龶 (glyph-08cac:o1)"
@@ -3387,6 +4161,16 @@
         "け.する"
       ],
       "strokeCount": 4,
+      "glyphStrokeCount": 4,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 4,
+        "kanjidicStrokeCount": 4,
+        "unionStrokeCount": 4,
+        "sumOccurrenceStrokeCount": 4,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "亻 (glyph-05316:o1)",
         "匕 (glyph-05316:o2)"
@@ -3422,6 +4206,16 @@
       ],
       "kunyomi": [],
       "strokeCount": 6,
+      "glyphStrokeCount": 6,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 6,
+        "kanjidicStrokeCount": 6,
+        "unionStrokeCount": 6,
+        "sumOccurrenceStrokeCount": 6,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "刂 (glyph-05217:o4)",
         "歹 (glyph-05217:o1)"
@@ -3466,6 +4260,16 @@
         "もと.める"
       ],
       "strokeCount": 7,
+      "glyphStrokeCount": 7,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 7,
+        "kanjidicStrokeCount": 7,
+        "unionStrokeCount": 6,
+        "sumOccurrenceStrokeCount": 6,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 1,
+        "overlapPairs": []
+      },
       "directComponents": [
         "丶 (glyph-06c42:o2)",
         "氺 (glyph-06c42:o1)"
@@ -3504,6 +4308,16 @@
         "-い.い"
       ],
       "strokeCount": 7,
+      "glyphStrokeCount": 7,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 7,
+        "kanjidicStrokeCount": 7,
+        "unionStrokeCount": 6,
+        "sumOccurrenceStrokeCount": 6,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 1,
+        "overlapPairs": []
+      },
       "directComponents": [
         "艮 (glyph-0826f:o1)"
       ],
@@ -3540,6 +4354,16 @@
         "ふ.かす"
       ],
       "strokeCount": 7,
+      "glyphStrokeCount": 7,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 7,
+        "kanjidicStrokeCount": 7,
+        "unionStrokeCount": 7,
+        "sumOccurrenceStrokeCount": 7,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "一 (glyph-066f4:o1)",
         "乂 (glyph-066f4:o3)",
@@ -3580,6 +4404,16 @@
         "ひとえ"
       ],
       "strokeCount": 9,
+      "glyphStrokeCount": 9,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 9,
+        "kanjidicStrokeCount": 9,
+        "unionStrokeCount": 9,
+        "sumOccurrenceStrokeCount": 9,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "⺍ (glyph-05358:o1)",
         "甲 (glyph-05358:o3)"
@@ -3625,6 +4459,16 @@
         "いか.でか"
       ],
       "strokeCount": 6,
+      "glyphStrokeCount": 6,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 6,
+        "kanjidicStrokeCount": 6,
+        "unionStrokeCount": 5,
+        "sumOccurrenceStrokeCount": 5,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 1,
+        "overlapPairs": []
+      },
       "directComponents": [
         "𠂊 (glyph-04e89:o1)"
       ],
@@ -3665,6 +4509,16 @@
         "はら"
       ],
       "strokeCount": 10,
+      "glyphStrokeCount": 10,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 10,
+        "kanjidicStrokeCount": 10,
+        "unionStrokeCount": 10,
+        "sumOccurrenceStrokeCount": 10,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "CDP-8BC4 (glyph-0539f:o2)",
         "厂 (glyph-0539f:o1)"
@@ -3704,6 +4558,16 @@
       ],
       "kunyomi": [],
       "strokeCount": 10,
+      "glyphStrokeCount": 10,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 10,
+        "kanjidicStrokeCount": 10,
+        "unionStrokeCount": 10,
+        "sumOccurrenceStrokeCount": 10,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "宀 (glyph-05bb3:o1)"
       ],
@@ -3745,6 +4609,16 @@
         "いく.ら"
       ],
       "strokeCount": 12,
+      "glyphStrokeCount": 12,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 12,
+        "kanjidicStrokeCount": 12,
+        "unionStrokeCount": 12,
+        "sumOccurrenceStrokeCount": 12,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "幺 (glyph-05e7e:o1)",
         "幺 (glyph-05e7e:o2)",
@@ -3795,6 +4669,16 @@
         "たみ"
       ],
       "strokeCount": 5,
+      "glyphStrokeCount": 5,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 5,
+        "kanjidicStrokeCount": 5,
+        "unionStrokeCount": 0,
+        "sumOccurrenceStrokeCount": 0,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 5,
+        "overlapPairs": []
+      },
       "directComponents": [
         "氏 (glyph-06c11:o1)"
       ],
@@ -3834,6 +4718,16 @@
         "ふたつ"
       ],
       "strokeCount": 6,
+      "glyphStrokeCount": 6,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 6,
+        "kanjidicStrokeCount": 6,
+        "unionStrokeCount": 6,
+        "sumOccurrenceStrokeCount": 6,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "一 (glyph-04e21:o1)",
         "冂 (glyph-04e21:o2)",
@@ -3871,6 +4765,16 @@
         "いた.る"
       ],
       "strokeCount": 8,
+      "glyphStrokeCount": 8,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 8,
+        "kanjidicStrokeCount": 8,
+        "unionStrokeCount": 8,
+        "sumOccurrenceStrokeCount": 8,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "刂 (glyph-05230:o4)",
         "至 (glyph-05230:o1)"
@@ -3916,6 +4820,8 @@
         "ま"
       ],
       "strokeCount": 10,
+      "glyphStrokeCount": 10,
+      "unionStrokeCoverage": null,
       "directComponents": [
         "灬 (glyph-099ac:o1)"
       ],
@@ -3931,7 +4837,7 @@
       "legacyPrimaryId": "kanji-99AC:mnemonic:component-story",
       "licensedKaiLocator": null,
       "classification": "needs-evidence",
-      "evidenceGapVi": "Thân ngựa 6 nét phía trên (`s1..s6`) chưa được gán thành phần trong KanjiVG, chỉ còn `灬` phủ `4/10` nét (40.0%)."
+      "evidenceGapVi": "Thân ngựa 6 nét phía trên (`s1..s6`) không mang node thành phần KanjiVG, chỉ có `灬` (`4/10` nét = 40.0%) là full occurrence và tổng 10 nét (>6) không đạt `simple-glyph` hay `no-useful-decomposition`."
     },
     {
       "dependencyRank": 93,
@@ -3953,6 +4859,16 @@
         "ひつじ"
       ],
       "strokeCount": 5,
+      "glyphStrokeCount": 5,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 5,
+        "kanjidicStrokeCount": 5,
+        "unionStrokeCount": 0,
+        "sumOccurrenceStrokeCount": 0,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 5,
+        "overlapPairs": []
+      },
       "directComponents": [
         "木 (glyph-0672a:o1)"
       ],
@@ -3992,6 +4908,26 @@
         "くま"
       ],
       "strokeCount": 6,
+      "glyphStrokeCount": 6,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 6,
+        "kanjidicStrokeCount": 6,
+        "unionStrokeCount": 6,
+        "sumOccurrenceStrokeCount": 7,
+        "overlapStrokeCount": 1,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": [
+          {
+            "components": [
+              "日",
+              "廾"
+            ],
+            "sharedStrokeIds": [
+              "kvg:066f2-s5"
+            ]
+          }
+        ]
+      },
       "directComponents": [
         "廾 (glyph-066f2:o2)",
         "日 (glyph-066f2:o1)"
@@ -4032,6 +4968,16 @@
         "か.う"
       ],
       "strokeCount": 4,
+      "glyphStrokeCount": 4,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 4,
+        "kanjidicStrokeCount": 4,
+        "unionStrokeCount": 4,
+        "sumOccurrenceStrokeCount": 4,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "十 (glyph-0652f:o1)",
         "又 (glyph-0652f:o2)"
@@ -4069,6 +5015,16 @@
         "くわ.わる"
       ],
       "strokeCount": 5,
+      "glyphStrokeCount": 5,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 5,
+        "kanjidicStrokeCount": 5,
+        "unionStrokeCount": 5,
+        "sumOccurrenceStrokeCount": 5,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "力 (glyph-052a0:o1)",
         "口 (glyph-052a0:o2)"
@@ -4107,6 +5063,16 @@
         "つぶさ.に"
       ],
       "strokeCount": 8,
+      "glyphStrokeCount": 8,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 8,
+        "kanjidicStrokeCount": 8,
+        "unionStrokeCount": 7,
+        "sumOccurrenceStrokeCount": 7,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 1,
+        "overlapPairs": []
+      },
       "directComponents": [
         "目 (glyph-05177:o1)"
       ],
@@ -4155,6 +5121,16 @@
         "こもごも"
       ],
       "strokeCount": 6,
+      "glyphStrokeCount": 6,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 6,
+        "kanjidicStrokeCount": 6,
+        "unionStrokeCount": 6,
+        "sumOccurrenceStrokeCount": 6,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "亠 (glyph-04ea4:o1)",
         "父 (glyph-04ea4:o2)"
@@ -4191,6 +5167,16 @@
         "ひかり"
       ],
       "strokeCount": 6,
+      "glyphStrokeCount": 6,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 6,
+        "kanjidicStrokeCount": 6,
+        "unionStrokeCount": 6,
+        "sumOccurrenceStrokeCount": 6,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "⺌ (glyph-05149:o1)",
         "兀 (glyph-05149:o2)"
@@ -4238,6 +5224,16 @@
         "は.て"
       ],
       "strokeCount": 8,
+      "glyphStrokeCount": 8,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 8,
+        "kanjidicStrokeCount": 8,
+        "unionStrokeCount": 8,
+        "sumOccurrenceStrokeCount": 8,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "木 (glyph-0679c:o3)",
         "田 (glyph-0679c:o1)"
@@ -4280,6 +5276,16 @@
         "むかし"
       ],
       "strokeCount": 8,
+      "glyphStrokeCount": 8,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 8,
+        "kanjidicStrokeCount": 8,
+        "unionStrokeCount": 7,
+        "sumOccurrenceStrokeCount": 7,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 1,
+        "overlapPairs": []
+      },
       "directComponents": [
         "日 (glyph-06614:o6)"
       ],
@@ -4323,6 +5329,16 @@
         "うち"
       ],
       "strokeCount": 4,
+      "glyphStrokeCount": 4,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 4,
+        "kanjidicStrokeCount": 4,
+        "unionStrokeCount": 4,
+        "sumOccurrenceStrokeCount": 4,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "人 (glyph-05185:o3)",
         "冂 (glyph-05185:o1)"
@@ -4361,6 +5377,16 @@
         "かなら.ず"
       ],
       "strokeCount": 5,
+      "glyphStrokeCount": 5,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 5,
+        "kanjidicStrokeCount": 5,
+        "unionStrokeCount": 5,
+        "sumOccurrenceStrokeCount": 5,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "丿 (glyph-05fc5:o3)",
         "心 (glyph-05fc5:o1)"
@@ -4415,6 +5441,16 @@
         "-づき"
       ],
       "strokeCount": 5,
+      "glyphStrokeCount": 5,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 5,
+        "kanjidicStrokeCount": 5,
+        "unionStrokeCount": 5,
+        "sumOccurrenceStrokeCount": 5,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "亻 (glyph-04ed8:o1)",
         "寸 (glyph-04ed8:o2)"
@@ -4454,6 +5490,16 @@
         "-な.す"
       ],
       "strokeCount": 6,
+      "glyphStrokeCount": 6,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 6,
+        "kanjidicStrokeCount": 6,
+        "unionStrokeCount": 6,
+        "sumOccurrenceStrokeCount": 6,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "弋 (glyph-06210:o4)",
         "戈 (glyph-06210:o3)",
@@ -4495,6 +5541,16 @@
         "つ.げる"
       ],
       "strokeCount": 7,
+      "glyphStrokeCount": 7,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 7,
+        "kanjidicStrokeCount": 7,
+        "unionStrokeCount": 7,
+        "sumOccurrenceStrokeCount": 7,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "口 (glyph-0544a:o2)",
         "牛 (glyph-0544a:o1)"
@@ -4534,6 +5590,16 @@
         "いち"
       ],
       "strokeCount": 5,
+      "glyphStrokeCount": 5,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 5,
+        "kanjidicStrokeCount": 5,
+        "unionStrokeCount": 5,
+        "sumOccurrenceStrokeCount": 5,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "亠 (glyph-05e02:o1)",
         "巾 (glyph-05e02:o2)"
@@ -4577,6 +5643,16 @@
         "か.える"
       ],
       "strokeCount": 6,
+      "glyphStrokeCount": 6,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 6,
+        "kanjidicStrokeCount": 6,
+        "unionStrokeCount": 6,
+        "sumOccurrenceStrokeCount": 6,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "口 (glyph-056de:o2)",
         "囗 (glyph-056de:o1)"
@@ -4613,6 +5689,16 @@
         "ちな.む"
       ],
       "strokeCount": 6,
+      "glyphStrokeCount": 6,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 6,
+        "kanjidicStrokeCount": 6,
+        "unionStrokeCount": 6,
+        "sumOccurrenceStrokeCount": 6,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "囗 (glyph-056e0:o1)",
         "大 (glyph-056e0:o2)"
@@ -4648,6 +5734,16 @@
         "き.く"
       ],
       "strokeCount": 7,
+      "glyphStrokeCount": 7,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 7,
+        "kanjidicStrokeCount": 7,
+        "unionStrokeCount": 7,
+        "sumOccurrenceStrokeCount": 7,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "刂 (glyph-05229:o4)",
         "禾 (glyph-05229:o1)"
@@ -4694,6 +5790,16 @@
         "お.れる"
       ],
       "strokeCount": 7,
+      "glyphStrokeCount": 7,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 7,
+        "kanjidicStrokeCount": 7,
+        "unionStrokeCount": 7,
+        "sumOccurrenceStrokeCount": 7,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "扌 (glyph-06298:o1)",
         "斤 (glyph-06298:o2)"
@@ -4728,6 +5834,16 @@
       ],
       "kunyomi": [],
       "strokeCount": 8,
+      "glyphStrokeCount": 8,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 8,
+        "kanjidicStrokeCount": 8,
+        "unionStrokeCount": 6,
+        "sumOccurrenceStrokeCount": 6,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 2,
+        "overlapPairs": []
+      },
       "directComponents": [
         "宀 (glyph-05b98:o1)"
       ],
@@ -4766,6 +5882,16 @@
         "みんな"
       ],
       "strokeCount": 9,
+      "glyphStrokeCount": 9,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 9,
+        "kanjidicStrokeCount": 9,
+        "unionStrokeCount": 9,
+        "sumOccurrenceStrokeCount": 9,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "比 (glyph-07686:o1)",
         "白 (glyph-07686:o4)"
@@ -4807,6 +5933,16 @@
         "あた.う"
       ],
       "strokeCount": 10,
+      "glyphStrokeCount": 10,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 10,
+        "kanjidicStrokeCount": 10,
+        "unionStrokeCount": 10,
+        "sumOccurrenceStrokeCount": 10,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "䏍 (glyph-080fd:o1)"
       ],
@@ -4850,6 +5986,16 @@
         "ふと.る"
       ],
       "strokeCount": 4,
+      "glyphStrokeCount": 4,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 4,
+        "kanjidicStrokeCount": 4,
+        "unionStrokeCount": 4,
+        "sumOccurrenceStrokeCount": 4,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "丶 (glyph-0592a:o2)",
         "大 (glyph-0592a:o1)"
@@ -4890,6 +6036,16 @@
         "ひら"
       ],
       "strokeCount": 5,
+      "glyphStrokeCount": 5,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 5,
+        "kanjidicStrokeCount": 5,
+        "unionStrokeCount": 0,
+        "sumOccurrenceStrokeCount": 0,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 5,
+        "overlapPairs": []
+      },
       "directComponents": [
         "干 (glyph-05e73:o1)"
       ],
@@ -4932,6 +6088,16 @@
         "うれ"
       ],
       "strokeCount": 5,
+      "glyphStrokeCount": 5,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 5,
+        "kanjidicStrokeCount": 5,
+        "unionStrokeCount": 0,
+        "sumOccurrenceStrokeCount": 0,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 5,
+        "overlapPairs": []
+      },
       "directComponents": [
         "木 (glyph-0672b:o1)"
       ],
@@ -4970,6 +6136,16 @@
         "すべ.て"
       ],
       "strokeCount": 6,
+      "glyphStrokeCount": 6,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 6,
+        "kanjidicStrokeCount": 6,
+        "unionStrokeCount": 0,
+        "sumOccurrenceStrokeCount": 0,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 6,
+        "overlapPairs": []
+      },
       "directComponents": [
         "人 (glyph-05168:o1)"
       ],
@@ -5005,6 +6181,16 @@
       ],
       "kunyomi": [],
       "strokeCount": 6,
+      "glyphStrokeCount": 6,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 6,
+        "kanjidicStrokeCount": 6,
+        "unionStrokeCount": 6,
+        "sumOccurrenceStrokeCount": 6,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "工 (glyph-05f0f:o2)",
         "弋 (glyph-05f0f:o1)"
@@ -5042,6 +6228,16 @@
       ],
       "kunyomi": [],
       "strokeCount": 7,
+      "glyphStrokeCount": 7,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 7,
+        "kanjidicStrokeCount": 7,
+        "unionStrokeCount": 7,
+        "sumOccurrenceStrokeCount": 7,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "元 (glyph-05b8c:o3)",
         "宀 (glyph-05b8c:o1)"
@@ -5086,6 +6282,16 @@
         "-ぎみ"
       ],
       "strokeCount": 7,
+      "glyphStrokeCount": 7,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 7,
+        "kanjidicStrokeCount": 7,
+        "unionStrokeCount": 7,
+        "sumOccurrenceStrokeCount": 7,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "口 (glyph-0541b:o6)",
         "尹 (glyph-0541b:o1)"
@@ -5131,6 +6337,16 @@
         "さだ.か"
       ],
       "strokeCount": 8,
+      "glyphStrokeCount": 8,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 8,
+        "kanjidicStrokeCount": 8,
+        "unionStrokeCount": 8,
+        "sumOccurrenceStrokeCount": 8,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "宀 (glyph-05b9a:o1)",
         "疋 (glyph-05b9a:o3)"
@@ -5177,6 +6393,16 @@
         "はぐく.む"
       ],
       "strokeCount": 8,
+      "glyphStrokeCount": 8,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 8,
+        "kanjidicStrokeCount": 8,
+        "unionStrokeCount": 8,
+        "sumOccurrenceStrokeCount": 8,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "月 (glyph-080b2:o4)"
       ],
@@ -5213,6 +6439,16 @@
       ],
       "kunyomi": [],
       "strokeCount": 8,
+      "glyphStrokeCount": 8,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 8,
+        "kanjidicStrokeCount": 8,
+        "unionStrokeCount": 8,
+        "sumOccurrenceStrokeCount": 8,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "今 (glyph-05ff5:o1)",
         "心 (glyph-05ff5:o5)"
@@ -5263,6 +6499,16 @@
         "ごと.し"
       ],
       "strokeCount": 8,
+      "glyphStrokeCount": 8,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 8,
+        "kanjidicStrokeCount": 8,
+        "unionStrokeCount": 8,
+        "sumOccurrenceStrokeCount": 8,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "右 (glyph-082e5:o2)",
         "艹 (glyph-082e5:o1)"
@@ -5304,6 +6550,16 @@
         "くび"
       ],
       "strokeCount": 9,
+      "glyphStrokeCount": 9,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 9,
+        "kanjidicStrokeCount": 9,
+        "unionStrokeCount": 6,
+        "sumOccurrenceStrokeCount": 6,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 3,
+        "overlapPairs": []
+      },
       "directComponents": [
         "自 (glyph-09996:o2)"
       ],
@@ -5342,6 +6598,16 @@
         "い.れる"
       ],
       "strokeCount": 10,
+      "glyphStrokeCount": 10,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 10,
+        "kanjidicStrokeCount": 10,
+        "unionStrokeCount": 10,
+        "sumOccurrenceStrokeCount": 10,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "宀 (glyph-05bb9:o1)",
         "谷 (glyph-05bb9:o3)"
@@ -5382,6 +6648,16 @@
         "さ.し"
       ],
       "strokeCount": 10,
+      "glyphStrokeCount": 10,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 10,
+        "kanjidicStrokeCount": 10,
+        "unionStrokeCount": 9,
+        "sumOccurrenceStrokeCount": 9,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 1,
+        "overlapPairs": []
+      },
       "directComponents": [
         "羊 (glyph-05dee:o1)"
       ],
@@ -5425,6 +6701,16 @@
         "みち"
       ],
       "strokeCount": 13,
+      "glyphStrokeCount": 13,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 13,
+        "kanjidicStrokeCount": 13,
+        "unionStrokeCount": 13,
+        "sumOccurrenceStrokeCount": 13,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "各 (glyph-08def:o3)",
         "足 (glyph-08def:o1)"
@@ -5469,6 +6755,16 @@
         "ともに"
       ],
       "strokeCount": 3,
+      "glyphStrokeCount": 3,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 3,
+        "kanjidicStrokeCount": 3,
+        "unionStrokeCount": 0,
+        "sumOccurrenceStrokeCount": 0,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 3,
+        "overlapPairs": []
+      },
       "directComponents": [
         "一 (glyph-04e0e:o1)"
       ],
@@ -5506,6 +6802,16 @@
         "お.る"
       ],
       "strokeCount": 5,
+      "glyphStrokeCount": 5,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 5,
+        "kanjidicStrokeCount": 5,
+        "unionStrokeCount": 5,
+        "sumOccurrenceStrokeCount": 5,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "几 (glyph-051e6:o2)",
         "夂 (glyph-051e6:o1)"
@@ -5543,6 +6849,16 @@
         "まか.す"
       ],
       "strokeCount": 6,
+      "glyphStrokeCount": 6,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 6,
+        "kanjidicStrokeCount": 6,
+        "unionStrokeCount": 6,
+        "sumOccurrenceStrokeCount": 6,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "亻 (glyph-04efb:o1)",
         "壬 (glyph-04efb:o2)"
@@ -5587,6 +6903,16 @@
         "かみ"
       ],
       "strokeCount": 6,
+      "glyphStrokeCount": 6,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 6,
+        "kanjidicStrokeCount": 6,
+        "unionStrokeCount": 6,
+        "sumOccurrenceStrokeCount": 6,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "宀 (glyph-05b88:o1)",
         "寸 (glyph-05b88:o3)"
@@ -5608,7 +6934,7 @@
     {
       "dependencyRank": 134,
       "dependencyLayer": 0,
-      "batchKey": "needs-evidence",
+      "batchKey": "batch3",
       "nodeId": "kanji-58F0",
       "character": "声",
       "hanViet": "Thanh",
@@ -5625,6 +6951,16 @@
         "こわ-"
       ],
       "strokeCount": 7,
+      "glyphStrokeCount": 7,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 7,
+        "kanjidicStrokeCount": 7,
+        "unionStrokeCount": 3,
+        "sumOccurrenceStrokeCount": 3,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 4,
+        "overlapPairs": []
+      },
       "directComponents": [
         "士 (glyph-058f0:o1)"
       ],
@@ -5639,8 +6975,8 @@
       "phoneticClaims": [],
       "legacyPrimaryId": "kanji-58F0:mnemonic:component-story",
       "licensedKaiLocator": "data/characters.json#/419",
-      "classification": "needs-evidence",
-      "evidenceGapVi": "Khối thân dưới `尸`-tương đương (4/7 nét: `s4..s7`) chưa được gán thành phần trong KanjiVG, chỉ còn `士` phủ `3/7` nét (42.9%)."
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Khẳng định liên kết học tập và phân biệt thành phần dựa trên KanjiVG; chưa được owner phê duyệt."
     },
     {
       "dependencyRank": 135,
@@ -5660,6 +6996,16 @@
         "もど.る"
       ],
       "strokeCount": 7,
+      "glyphStrokeCount": 7,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 7,
+        "kanjidicStrokeCount": 7,
+        "unionStrokeCount": 7,
+        "sumOccurrenceStrokeCount": 7,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "大 (glyph-0623b:o2)",
         "戸 (glyph-0623b:o1)"
@@ -5694,6 +7040,26 @@
       ],
       "kunyomi": [],
       "strokeCount": 8,
+      "glyphStrokeCount": 8,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 8,
+        "kanjidicStrokeCount": 8,
+        "unionStrokeCount": 8,
+        "sumOccurrenceStrokeCount": 9,
+        "overlapStrokeCount": 1,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": [
+          {
+            "components": [
+              "巾",
+              "牛"
+            ],
+            "sharedStrokeIds": [
+              "kvg:05236-s6"
+            ]
+          }
+        ]
+      },
       "directComponents": [
         "刂 (glyph-05236:o5)"
       ],
@@ -5736,6 +7102,16 @@
         "う.かる"
       ],
       "strokeCount": 8,
+      "glyphStrokeCount": 8,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 8,
+        "kanjidicStrokeCount": 8,
+        "unionStrokeCount": 8,
+        "sumOccurrenceStrokeCount": 8,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "又 (glyph-053d7:o4)"
       ],
@@ -5778,6 +7154,16 @@
         "みつ"
       ],
       "strokeCount": 8,
+      "glyphStrokeCount": 8,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 8,
+        "kanjidicStrokeCount": 8,
+        "unionStrokeCount": 8,
+        "sumOccurrenceStrokeCount": 8,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "厶 (glyph-053c2:o1)"
       ],
@@ -5817,6 +7203,16 @@
         "やす.い"
       ],
       "strokeCount": 8,
+      "glyphStrokeCount": 8,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 8,
+        "kanjidicStrokeCount": 8,
+        "unionStrokeCount": 8,
+        "sumOccurrenceStrokeCount": 8,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "勿 (glyph-06613:o2)",
         "日 (glyph-06613:o1)"
@@ -5854,6 +7250,16 @@
         "つま"
       ],
       "strokeCount": 8,
+      "glyphStrokeCount": 8,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 8,
+        "kanjidicStrokeCount": 8,
+        "unionStrokeCount": 6,
+        "sumOccurrenceStrokeCount": 6,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 2,
+        "overlapPairs": []
+      },
       "directComponents": [
         "女 (glyph-059bb:o3)"
       ],
@@ -5894,6 +7300,16 @@
         "かなめ"
       ],
       "strokeCount": 9,
+      "glyphStrokeCount": 9,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 9,
+        "kanjidicStrokeCount": 9,
+        "unionStrokeCount": 9,
+        "sumOccurrenceStrokeCount": 9,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "女 (glyph-08981:o2)",
         "覀 (glyph-08981:o1)"
@@ -5935,6 +7351,26 @@
         "の.せる"
       ],
       "strokeCount": 9,
+      "glyphStrokeCount": 9,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 9,
+        "kanjidicStrokeCount": 9,
+        "unionStrokeCount": 6,
+        "sumOccurrenceStrokeCount": 7,
+        "overlapStrokeCount": 1,
+        "uncoveredStrokeCount": 3,
+        "overlapPairs": [
+          {
+            "components": [
+              "千",
+              "木"
+            ],
+            "sharedStrokeIds": [
+              "kvg:04e57-s7"
+            ]
+          }
+        ]
+      },
       "directComponents": [
         "十 (glyph-04e57:o3)",
         "千 (glyph-04e57:o1)",
@@ -5961,7 +7397,7 @@
     {
       "dependencyRank": 143,
       "dependencyLayer": 0,
-      "batchKey": "needs-evidence",
+      "batchKey": "batch6",
       "nodeId": "kanji-6BB5",
       "character": "段",
       "hanViet": "Đoạn",
@@ -5975,6 +7411,16 @@
       ],
       "kunyomi": [],
       "strokeCount": 9,
+      "glyphStrokeCount": 9,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 9,
+        "kanjidicStrokeCount": 9,
+        "unionStrokeCount": 4,
+        "sumOccurrenceStrokeCount": 4,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 5,
+        "overlapPairs": []
+      },
       "directComponents": [
         "殳 (glyph-06bb5:o2)"
       ],
@@ -5991,8 +7437,8 @@
       "phoneticClaims": [],
       "legacyPrimaryId": "kanji-6BB5:mnemonic:component-story",
       "licensedKaiLocator": "data/characters.json#/492",
-      "classification": "needs-evidence",
-      "evidenceGapVi": "Khối bậc thang bên trái (5/9 nét: `s1..s5`) là cụm nét chưa gán nhãn trong KanjiVG, chỉ còn `殳` phủ `4/9` nét (44.4%)."
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Khẳng định liên kết học tập và phân biệt thành phần dựa trên KanjiVG; chưa được owner phê duyệt."
     },
     {
       "dependencyRank": 144,
@@ -6015,6 +7461,16 @@
         "-づ.れ"
       ],
       "strokeCount": 10,
+      "glyphStrokeCount": 10,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 10,
+        "kanjidicStrokeCount": 10,
+        "unionStrokeCount": 10,
+        "sumOccurrenceStrokeCount": 10,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "⻌ (glyph-09023:o2)",
         "車 (glyph-09023:o1)"
@@ -6056,6 +7512,16 @@
         "るうぶる"
       ],
       "strokeCount": 10,
+      "glyphStrokeCount": 10,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 10,
+        "kanjidicStrokeCount": 10,
+        "unionStrokeCount": 10,
+        "sumOccurrenceStrokeCount": 10,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "卯 (glyph-07559:o1)",
         "田 (glyph-07559:o5)"
@@ -6097,6 +7563,16 @@
         "いき"
       ],
       "strokeCount": 10,
+      "glyphStrokeCount": 10,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 10,
+        "kanjidicStrokeCount": 10,
+        "unionStrokeCount": 10,
+        "sumOccurrenceStrokeCount": 10,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "心 (glyph-0606f:o3)",
         "自 (glyph-0606f:o1)"
@@ -6139,6 +7615,16 @@
         "やど.す"
       ],
       "strokeCount": 11,
+      "glyphStrokeCount": 11,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 11,
+        "kanjidicStrokeCount": 11,
+        "unionStrokeCount": 11,
+        "sumOccurrenceStrokeCount": 11,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "佰 (glyph-05bbf:o3)",
         "宀 (glyph-05bbf:o1)"
@@ -6188,6 +7674,16 @@
         "しばら.く"
       ],
       "strokeCount": 11,
+      "glyphStrokeCount": 11,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 11,
+        "kanjidicStrokeCount": 11,
+        "unionStrokeCount": 11,
+        "sumOccurrenceStrokeCount": 11,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "匕 (glyph-09803:o1)",
         "頁 (glyph-09803:o2)"
@@ -6236,6 +7732,16 @@
         "さ"
       ],
       "strokeCount": 12,
+      "glyphStrokeCount": 12,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 12,
+        "kanjidicStrokeCount": 12,
+        "unionStrokeCount": 12,
+        "sumOccurrenceStrokeCount": 12,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "灬 (glyph-07136:o6)"
       ],
@@ -6281,6 +7787,16 @@
         "よろこ.ばす"
       ],
       "strokeCount": 12,
+      "glyphStrokeCount": 12,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 12,
+        "kanjidicStrokeCount": 12,
+        "unionStrokeCount": 9,
+        "sumOccurrenceStrokeCount": 9,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 3,
+        "overlapPairs": []
+      },
       "directComponents": [
         "吉 (glyph-0559c:o1)"
       ],
@@ -6320,6 +7836,16 @@
       ],
       "kunyomi": [],
       "strokeCount": 13,
+      "glyphStrokeCount": 13,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 13,
+        "kanjidicStrokeCount": 13,
+        "unionStrokeCount": 13,
+        "sumOccurrenceStrokeCount": 13,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "咸 (glyph-0611f:o1)",
         "心 (glyph-0611f:o15)"
@@ -6374,6 +7900,16 @@
         "まな"
       ],
       "strokeCount": 13,
+      "glyphStrokeCount": 13,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 13,
+        "kanjidicStrokeCount": 13,
+        "unionStrokeCount": 13,
+        "sumOccurrenceStrokeCount": 13,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "⺤ (glyph-0611b:o1)"
       ],
@@ -6416,6 +7952,16 @@
         "ひ.ける"
       ],
       "strokeCount": 4,
+      "glyphStrokeCount": 4,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 4,
+        "kanjidicStrokeCount": 4,
+        "unionStrokeCount": 4,
+        "sumOccurrenceStrokeCount": 4,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "丨 (glyph-05f15:o2)",
         "弓 (glyph-05f15:o1)"
@@ -6451,6 +7997,16 @@
         "おさ.まる"
       ],
       "strokeCount": 4,
+      "glyphStrokeCount": 4,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 4,
+        "kanjidicStrokeCount": 4,
+        "unionStrokeCount": 0,
+        "sumOccurrenceStrokeCount": 0,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 4,
+        "overlapPairs": []
+      },
       "directComponents": [
         "又 (glyph-053ce:o3)"
       ],
@@ -6486,6 +8042,26 @@
         "かたみ.に"
       ],
       "strokeCount": 4,
+      "glyphStrokeCount": 4,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 4,
+        "kanjidicStrokeCount": 4,
+        "unionStrokeCount": 4,
+        "sumOccurrenceStrokeCount": 5,
+        "overlapStrokeCount": 1,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": [
+          {
+            "components": [
+              "二",
+              "彑"
+            ],
+            "sharedStrokeIds": [
+              "kvg:04e92-s4"
+            ]
+          }
+        ]
+      },
       "directComponents": [
         "二 (glyph-04e92:o1)",
         "彑 (glyph-04e92:o3)"
@@ -6528,6 +8104,16 @@
         "ぶ.つ"
       ],
       "strokeCount": 5,
+      "glyphStrokeCount": 5,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 5,
+        "kanjidicStrokeCount": 5,
+        "unionStrokeCount": 5,
+        "sumOccurrenceStrokeCount": 5,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "丁 (glyph-06253:o2)",
         "扌 (glyph-06253:o1)"
@@ -6568,6 +8154,16 @@
         "ほか"
       ],
       "strokeCount": 5,
+      "glyphStrokeCount": 5,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 5,
+        "kanjidicStrokeCount": 5,
+        "unionStrokeCount": 5,
+        "sumOccurrenceStrokeCount": 5,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "也 (glyph-04ed6:o2)",
         "亻 (glyph-04ed6:o1)"
@@ -6608,6 +8204,16 @@
         "よびな"
       ],
       "strokeCount": 5,
+      "glyphStrokeCount": 5,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 5,
+        "kanjidicStrokeCount": 5,
+        "unionStrokeCount": 0,
+        "sumOccurrenceStrokeCount": 0,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 5,
+        "overlapPairs": []
+      },
       "directComponents": [
         "口 (glyph-053f7:o1)"
       ],
@@ -6649,6 +8255,16 @@
         "こ.める"
       ],
       "strokeCount": 5,
+      "glyphStrokeCount": 5,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 5,
+        "kanjidicStrokeCount": 5,
+        "unionStrokeCount": 5,
+        "sumOccurrenceStrokeCount": 5,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "⻌ (glyph-08fbc:o2)",
         "入 (glyph-08fbc:o1)"
@@ -6689,6 +8305,16 @@
         "-ばら.い"
       ],
       "strokeCount": 5,
+      "glyphStrokeCount": 5,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 5,
+        "kanjidicStrokeCount": 5,
+        "unionStrokeCount": 5,
+        "sumOccurrenceStrokeCount": 5,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "厶 (glyph-06255:o2)",
         "扌 (glyph-06255:o1)"
@@ -6725,6 +8351,16 @@
         "おか.す"
       ],
       "strokeCount": 5,
+      "glyphStrokeCount": 5,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 5,
+        "kanjidicStrokeCount": 5,
+        "unionStrokeCount": 5,
+        "sumOccurrenceStrokeCount": 5,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "⺨ (glyph-072af:o1)",
         "㔾 (glyph-072af:o2)"
@@ -6760,6 +8396,16 @@
       ],
       "kunyomi": [],
       "strokeCount": 5,
+      "glyphStrokeCount": 5,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 5,
+        "kanjidicStrokeCount": 5,
+        "unionStrokeCount": 5,
+        "sumOccurrenceStrokeCount": 5,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "乙 (glyph-0793c:o2)",
         "礻 (glyph-0793c:o1)"
@@ -6797,6 +8443,16 @@
         "しり"
       ],
       "strokeCount": 5,
+      "glyphStrokeCount": 5,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 5,
+        "kanjidicStrokeCount": 5,
+        "unionStrokeCount": 5,
+        "sumOccurrenceStrokeCount": 5,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "九 (glyph-05c3b:o2)",
         "尸 (glyph-05c3b:o1)"
@@ -6840,6 +8496,16 @@
         "まさ.にべし"
       ],
       "strokeCount": 6,
+      "glyphStrokeCount": 6,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 6,
+        "kanjidicStrokeCount": 6,
+        "unionStrokeCount": 6,
+        "sumOccurrenceStrokeCount": 6,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "⺌ (glyph-05f53:o1)",
         "⺕ (glyph-05f53:o2)"
@@ -6887,6 +8553,16 @@
         "むか.い"
       ],
       "strokeCount": 6,
+      "glyphStrokeCount": 6,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 6,
+        "kanjidicStrokeCount": 6,
+        "unionStrokeCount": 6,
+        "sumOccurrenceStrokeCount": 6,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "口 (glyph-05411:o5)"
       ],
@@ -6926,6 +8602,16 @@
         "あ.る"
       ],
       "strokeCount": 6,
+      "glyphStrokeCount": 6,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 6,
+        "kanjidicStrokeCount": 6,
+        "unionStrokeCount": 5,
+        "sumOccurrenceStrokeCount": 5,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 1,
+        "overlapPairs": []
+      },
       "directComponents": [
         "土 (glyph-05728:o3)"
       ],
@@ -6965,6 +8651,16 @@
         "くだん"
       ],
       "strokeCount": 6,
+      "glyphStrokeCount": 6,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 6,
+        "kanjidicStrokeCount": 6,
+        "unionStrokeCount": 6,
+        "sumOccurrenceStrokeCount": 6,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "亻 (glyph-04ef6:o1)",
         "牛 (glyph-04ef6:o2)"
@@ -7000,6 +8696,16 @@
       ],
       "kunyomi": [],
       "strokeCount": 6,
+      "glyphStrokeCount": 6,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 6,
+        "kanjidicStrokeCount": 6,
+        "unionStrokeCount": 6,
+        "sumOccurrenceStrokeCount": 6,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "乇 (glyph-05b85:o3)",
         "宀 (glyph-05b85:o1)"
@@ -7048,6 +8754,16 @@
         "つて"
       ],
       "strokeCount": 6,
+      "glyphStrokeCount": 6,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 6,
+        "kanjidicStrokeCount": 6,
+        "unionStrokeCount": 6,
+        "sumOccurrenceStrokeCount": 6,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "云 (glyph-04f1d:o2)",
         "亻 (glyph-04f1d:o1)"
@@ -7092,6 +8808,16 @@
         "い.い"
       ],
       "strokeCount": 6,
+      "glyphStrokeCount": 6,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 6,
+        "kanjidicStrokeCount": 6,
+        "unionStrokeCount": 6,
+        "sumOccurrenceStrokeCount": 6,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "女 (glyph-0597d:o1)",
         "子 (glyph-0597d:o2)"
@@ -7135,6 +8861,16 @@
         "と.う"
       ],
       "strokeCount": 6,
+      "glyphStrokeCount": 6,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 6,
+        "kanjidicStrokeCount": 6,
+        "unionStrokeCount": 5,
+        "sumOccurrenceStrokeCount": 5,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 1,
+        "overlapPairs": []
+      },
       "directComponents": [
         "子 (glyph-05b58:o3)"
       ],
@@ -7175,6 +8911,16 @@
         "あや.ぶむ"
       ],
       "strokeCount": 6,
+      "glyphStrokeCount": 6,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 6,
+        "kanjidicStrokeCount": 6,
+        "unionStrokeCount": 6,
+        "sumOccurrenceStrokeCount": 6,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "厄 (glyph-05371:o3)",
         "𠂊 (glyph-05371:o1)"
@@ -7215,6 +8961,16 @@
         "ふ.ける"
       ],
       "strokeCount": 6,
+      "glyphStrokeCount": 6,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 6,
+        "kanjidicStrokeCount": 6,
+        "unionStrokeCount": 0,
+        "sumOccurrenceStrokeCount": 0,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 6,
+        "overlapPairs": []
+      },
       "directComponents": [
         "匕 (glyph-08001:o3)"
       ],
@@ -7260,6 +9016,16 @@
         "むか.う"
       ],
       "strokeCount": 7,
+      "glyphStrokeCount": 7,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 7,
+        "kanjidicStrokeCount": 7,
+        "unionStrokeCount": 7,
+        "sumOccurrenceStrokeCount": 7,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "寸 (glyph-05bfe:o4)",
         "文 (glyph-05bfe:o1)"
@@ -7301,6 +9067,16 @@
         "さ.く"
       ],
       "strokeCount": 7,
+      "glyphStrokeCount": 7,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 7,
+        "kanjidicStrokeCount": 7,
+        "unionStrokeCount": 7,
+        "sumOccurrenceStrokeCount": 7,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "夬 (glyph-06c7a:o2)",
         "氵 (glyph-06c7a:o1)"
@@ -7349,6 +9125,16 @@
         "-ぞ.め"
       ],
       "strokeCount": 7,
+      "glyphStrokeCount": 7,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 7,
+        "kanjidicStrokeCount": 7,
+        "unionStrokeCount": 7,
+        "sumOccurrenceStrokeCount": 7,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "刀 (glyph-0521d:o2)",
         "衤 (glyph-0521d:o1)"
@@ -7386,6 +9172,16 @@
         "-な.げ"
       ],
       "strokeCount": 7,
+      "glyphStrokeCount": 7,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 7,
+        "kanjidicStrokeCount": 7,
+        "unionStrokeCount": 7,
+        "sumOccurrenceStrokeCount": 7,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "扌 (glyph-06295:o1)",
         "殳 (glyph-06295:o2)"
@@ -7427,6 +9223,16 @@
         "ぐらい"
       ],
       "strokeCount": 7,
+      "glyphStrokeCount": 7,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 7,
+        "kanjidicStrokeCount": 7,
+        "unionStrokeCount": 7,
+        "sumOccurrenceStrokeCount": 7,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "亻 (glyph-04f4d:o1)",
         "立 (glyph-04f4d:o2)"
@@ -7467,6 +9273,26 @@
         "つぼね"
       ],
       "strokeCount": 7,
+      "glyphStrokeCount": 7,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 7,
+        "kanjidicStrokeCount": 7,
+        "unionStrokeCount": 7,
+        "sumOccurrenceStrokeCount": 8,
+        "overlapStrokeCount": 1,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": [
+          {
+            "components": [
+              "尸",
+              "句"
+            ],
+            "sharedStrokeIds": [
+              "kvg:05c40-s3"
+            ]
+          }
+        ]
+      },
       "directComponents": [
         "句 (glyph-05c40:o2)",
         "尸 (glyph-05c40:o1)"
@@ -7505,6 +9331,16 @@
       ],
       "kunyomi": [],
       "strokeCount": 7,
+      "glyphStrokeCount": 7,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 7,
+        "kanjidicStrokeCount": 7,
+        "unionStrokeCount": 7,
+        "sumOccurrenceStrokeCount": 7,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "⺦ (glyph-072b6:o1)",
         "犬 (glyph-072b6:o2)"
@@ -7547,6 +9383,16 @@
       ],
       "kunyomi": [],
       "strokeCount": 7,
+      "glyphStrokeCount": 7,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 7,
+        "kanjidicStrokeCount": 7,
+        "unionStrokeCount": 7,
+        "sumOccurrenceStrokeCount": 7,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "彳 (glyph-05f79:o1)",
         "殳 (glyph-05f79:o3)"
@@ -7590,6 +9436,16 @@
         "すけ"
       ],
       "strokeCount": 7,
+      "glyphStrokeCount": 7,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 7,
+        "kanjidicStrokeCount": 7,
+        "unionStrokeCount": 7,
+        "sumOccurrenceStrokeCount": 7,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "且 (glyph-052a9:o1)",
         "力 (glyph-052a9:o4)"
@@ -7640,6 +9496,16 @@
         "ねぎら.う"
       ],
       "strokeCount": 7,
+      "glyphStrokeCount": 7,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 7,
+        "kanjidicStrokeCount": 7,
+        "unionStrokeCount": 7,
+        "sumOccurrenceStrokeCount": 7,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "力 (glyph-052b4:o4)"
       ],
@@ -7681,6 +9547,16 @@
         "なり"
       ],
       "strokeCount": 7,
+      "glyphStrokeCount": 7,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 7,
+        "kanjidicStrokeCount": 7,
+        "unionStrokeCount": 6,
+        "sumOccurrenceStrokeCount": 6,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 1,
+        "overlapPairs": []
+      },
       "directComponents": [
         "彡 (glyph-05f62:o6)"
       ],
@@ -7724,6 +9600,16 @@
         "いや"
       ],
       "strokeCount": 7,
+      "glyphStrokeCount": 7,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 7,
+        "kanjidicStrokeCount": 7,
+        "unionStrokeCount": 7,
+        "sumOccurrenceStrokeCount": 7,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "不 (glyph-05426:o1)",
         "口 (glyph-05426:o5)"
@@ -7766,6 +9652,16 @@
         "むか.える"
       ],
       "strokeCount": 7,
+      "glyphStrokeCount": 7,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 7,
+        "kanjidicStrokeCount": 7,
+        "unionStrokeCount": 7,
+        "sumOccurrenceStrokeCount": 7,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "⻌ (glyph-08fce:o4)",
         "卬 (glyph-08fce:o1)"
@@ -7809,6 +9705,16 @@
         "ぬ.かる"
       ],
       "strokeCount": 7,
+      "glyphStrokeCount": 7,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 7,
+        "kanjidicStrokeCount": 7,
+        "unionStrokeCount": 7,
+        "sumOccurrenceStrokeCount": 7,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "友 (glyph-0629c:o2)",
         "扌 (glyph-0629c:o1)"
@@ -7849,6 +9755,16 @@
         "こま.る"
       ],
       "strokeCount": 7,
+      "glyphStrokeCount": 7,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 7,
+        "kanjidicStrokeCount": 7,
+        "unionStrokeCount": 7,
+        "sumOccurrenceStrokeCount": 7,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "囗 (glyph-056f0:o1)",
         "木 (glyph-056f0:o2)"
@@ -7885,6 +9801,16 @@
         "ひ.る"
       ],
       "strokeCount": 7,
+      "glyphStrokeCount": 7,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 7,
+        "kanjidicStrokeCount": 7,
+        "unionStrokeCount": 7,
+        "sumOccurrenceStrokeCount": 7,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "亻 (glyph-04f3c:o1)",
         "以 (glyph-04f3c:o2)"
@@ -7934,6 +9860,16 @@
         "みち.る"
       ],
       "strokeCount": 8,
+      "glyphStrokeCount": 8,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 8,
+        "kanjidicStrokeCount": 8,
+        "unionStrokeCount": 8,
+        "sumOccurrenceStrokeCount": 8,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "宀 (glyph-05b9f:o1)",
         "𡗗 (glyph-05b9f:o3)"
@@ -7982,6 +9918,16 @@
         "のり"
       ],
       "strokeCount": 8,
+      "glyphStrokeCount": 8,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 8,
+        "kanjidicStrokeCount": 8,
+        "unionStrokeCount": 8,
+        "sumOccurrenceStrokeCount": 8,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "去 (glyph-06cd5:o2)",
         "氵 (glyph-06cd5:o1)"
@@ -8025,6 +9971,16 @@
         "まと"
       ],
       "strokeCount": 8,
+      "glyphStrokeCount": 8,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 8,
+        "kanjidicStrokeCount": 8,
+        "unionStrokeCount": 8,
+        "sumOccurrenceStrokeCount": 8,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "勺 (glyph-07684:o4)",
         "白 (glyph-07684:o1)"
@@ -8071,6 +10027,16 @@
         "なお.す"
       ],
       "strokeCount": 8,
+      "glyphStrokeCount": 8,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 8,
+        "kanjidicStrokeCount": 8,
+        "unionStrokeCount": 8,
+        "sumOccurrenceStrokeCount": 8,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "台 (glyph-06cbb:o2)",
         "氵 (glyph-06cbb:o1)"
@@ -8119,6 +10085,16 @@
         "あ.える"
       ],
       "strokeCount": 8,
+      "glyphStrokeCount": 8,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 8,
+        "kanjidicStrokeCount": 8,
+        "unionStrokeCount": 8,
+        "sumOccurrenceStrokeCount": 8,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "口 (glyph-0548c:o4)",
         "禾 (glyph-0548c:o1)"
@@ -8163,6 +10139,16 @@
         "とこ"
       ],
       "strokeCount": 8,
+      "glyphStrokeCount": 8,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 8,
+        "kanjidicStrokeCount": 8,
+        "unionStrokeCount": 8,
+        "sumOccurrenceStrokeCount": 8,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "戸 (glyph-06240:o1)",
         "斤 (glyph-06240:o2)"
@@ -8196,6 +10182,16 @@
         "よ.ぶ"
       ],
       "strokeCount": 8,
+      "glyphStrokeCount": 8,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 8,
+        "kanjidicStrokeCount": 8,
+        "unionStrokeCount": 8,
+        "sumOccurrenceStrokeCount": 8,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "乎 (glyph-0547c:o2)",
         "口 (glyph-0547c:o1)"
@@ -8236,6 +10232,16 @@
         "つ.く"
       ],
       "strokeCount": 8,
+      "glyphStrokeCount": 8,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 8,
+        "kanjidicStrokeCount": 8,
+        "unionStrokeCount": 8,
+        "sumOccurrenceStrokeCount": 8,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "大 (glyph-07a81:o5)",
         "穴 (glyph-07a81:o1)"
@@ -8282,6 +10288,16 @@
         "にが.る"
       ],
       "strokeCount": 8,
+      "glyphStrokeCount": 8,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 8,
+        "kanjidicStrokeCount": 8,
+        "unionStrokeCount": 8,
+        "sumOccurrenceStrokeCount": 8,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "古 (glyph-082e6:o2)",
         "艹 (glyph-082e6:o1)"
@@ -8330,6 +10346,16 @@
         "おさ.える"
       ],
       "strokeCount": 8,
+      "glyphStrokeCount": 8,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 8,
+        "kanjidicStrokeCount": 8,
+        "unionStrokeCount": 8,
+        "sumOccurrenceStrokeCount": 8,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "扌 (glyph-062bc:o1)",
         "甲 (glyph-062bc:o2)"
@@ -8371,6 +10397,16 @@
         "きざ.み"
       ],
       "strokeCount": 8,
+      "glyphStrokeCount": 8,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 8,
+        "kanjidicStrokeCount": 8,
+        "unionStrokeCount": 8,
+        "sumOccurrenceStrokeCount": 8,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "亥 (glyph-0523b:o1)",
         "刂 (glyph-0523b:o4)"
@@ -8412,6 +10448,16 @@
         "さかずき"
       ],
       "strokeCount": 8,
+      "glyphStrokeCount": 8,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 8,
+        "kanjidicStrokeCount": 8,
+        "unionStrokeCount": 8,
+        "sumOccurrenceStrokeCount": 8,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "不 (glyph-0676f:o2)",
         "木 (glyph-0676f:o1)"
@@ -8457,6 +10503,16 @@
         "つづま.やか"
       ],
       "strokeCount": 9,
+      "glyphStrokeCount": 9,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 9,
+        "kanjidicStrokeCount": 9,
+        "unionStrokeCount": 9,
+        "sumOccurrenceStrokeCount": 9,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "勺 (glyph-07d04:o2)",
         "糸 (glyph-07d04:o1)"
@@ -8501,6 +10557,16 @@
         "ぼち"
       ],
       "strokeCount": 9,
+      "glyphStrokeCount": 9,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 9,
+        "kanjidicStrokeCount": 9,
+        "unionStrokeCount": 9,
+        "sumOccurrenceStrokeCount": 9,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "占 (glyph-070b9:o1)",
         "灬 (glyph-070b9:o4)"
@@ -8544,6 +10610,16 @@
         "い.ける"
       ],
       "strokeCount": 9,
+      "glyphStrokeCount": 9,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 9,
+        "kanjidicStrokeCount": 9,
+        "unionStrokeCount": 9,
+        "sumOccurrenceStrokeCount": 9,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "氵 (glyph-06d3b:o1)",
         "舌 (glyph-06d3b:o2)"
@@ -8585,6 +10661,16 @@
       ],
       "kunyomi": [],
       "strokeCount": 9,
+      "glyphStrokeCount": 9,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 9,
+        "kanjidicStrokeCount": 9,
+        "unionStrokeCount": 9,
+        "sumOccurrenceStrokeCount": 9,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "亻 (glyph-04fe1:o1)",
         "言 (glyph-04fe1:o2)"
@@ -8624,6 +10710,16 @@
       ],
       "kunyomi": [],
       "strokeCount": 9,
+      "glyphStrokeCount": 9,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 9,
+        "kanjidicStrokeCount": 9,
+        "unionStrokeCount": 9,
+        "sumOccurrenceStrokeCount": 9,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "乍 (glyph-06628:o2)",
         "日 (glyph-06628:o1)"
@@ -8664,6 +10760,16 @@
         "か.える"
       ],
       "strokeCount": 9,
+      "glyphStrokeCount": 9,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 9,
+        "kanjidicStrokeCount": 9,
+        "unionStrokeCount": 9,
+        "sumOccurrenceStrokeCount": 9,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "亦 (glyph-05909:o1)",
         "夂 (glyph-05909:o6)"
@@ -8703,6 +10809,16 @@
         "-かぎ.り"
       ],
       "strokeCount": 9,
+      "glyphStrokeCount": 9,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 9,
+        "kanjidicStrokeCount": 9,
+        "unionStrokeCount": 9,
+        "sumOccurrenceStrokeCount": 9,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "⻖ (glyph-09650:o1)",
         "艮 (glyph-09650:o2)"
@@ -8739,6 +10855,16 @@
         "お.う"
       ],
       "strokeCount": 9,
+      "glyphStrokeCount": 9,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 9,
+        "kanjidicStrokeCount": 9,
+        "unionStrokeCount": 9,
+        "sumOccurrenceStrokeCount": 9,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "⻌ (glyph-08ffd:o3)",
         "𠂤 (glyph-08ffd:o1)"
@@ -8780,6 +10906,16 @@
         "ど.く"
       ],
       "strokeCount": 9,
+      "glyphStrokeCount": 9,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 9,
+        "kanjidicStrokeCount": 9,
+        "unionStrokeCount": 9,
+        "sumOccurrenceStrokeCount": 9,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "⻌ (glyph-09000:o2)",
         "艮 (glyph-09000:o1)"
@@ -8816,6 +10952,16 @@
         "お.う"
       ],
       "strokeCount": 9,
+      "glyphStrokeCount": 9,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 9,
+        "kanjidicStrokeCount": 9,
+        "unionStrokeCount": 9,
+        "sumOccurrenceStrokeCount": 9,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "貝 (glyph-08ca0:o2)",
         "𠂊 (glyph-08ca0:o1)"
@@ -8860,6 +11006,16 @@
         "うつく.しい"
       ],
       "strokeCount": 9,
+      "glyphStrokeCount": 9,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 9,
+        "kanjidicStrokeCount": 9,
+        "unionStrokeCount": 9,
+        "sumOccurrenceStrokeCount": 9,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "⺷ (glyph-07f8e:o1)",
         "大 (glyph-07f8e:o2)"
@@ -8896,6 +11052,16 @@
       ],
       "kunyomi": [],
       "strokeCount": 9,
+      "glyphStrokeCount": 9,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 9,
+        "kanjidicStrokeCount": 9,
+        "unionStrokeCount": 9,
+        "sumOccurrenceStrokeCount": 9,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "斗 (glyph-079d1:o4)",
         "禾 (glyph-079d1:o1)"
@@ -8938,6 +11104,8 @@
         "-と.ばす"
       ],
       "strokeCount": 9,
+      "glyphStrokeCount": 9,
+      "unionStrokeCoverage": null,
       "directComponents": [
         "升 (glyph-098db:o1)"
       ],
@@ -8960,7 +11128,7 @@
       "legacyPrimaryId": "kanji-98DB:mnemonic:component-story",
       "licensedKaiLocator": null,
       "classification": "needs-evidence",
-      "evidenceGapVi": "Hai thành phần `十` và `廾` vừa mang cờ `kvg:partial=\"true\"`, vừa để trống 5 nét cánh chim uốn cong (chỉ còn `升` 4/9 nét, 44.4%)."
+      "evidenceGapVi": "Hai nhánh cánh uốn và cụm trên dưới (`s1..s3, s8..s9`: 5/9 nét) chỉ có một phần thuộc `十`/`廾` mang cờ `kvg:partial=\"true\"`; phần full chỉ còn `升` (`4/9` nét = 44.4%)."
     },
     {
       "dependencyRank": 215,
@@ -8983,6 +11151,16 @@
         "そむ.ける"
       ],
       "strokeCount": 9,
+      "glyphStrokeCount": 9,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 9,
+        "kanjidicStrokeCount": 9,
+        "unionStrokeCount": 9,
+        "sumOccurrenceStrokeCount": 9,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "北 (glyph-080cc:o1)",
         "月 (glyph-080cc:o4)"
@@ -9027,6 +11205,16 @@
         "のが.れる"
       ],
       "strokeCount": 9,
+      "glyphStrokeCount": 9,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 9,
+        "kanjidicStrokeCount": 9,
+        "unionStrokeCount": 9,
+        "sumOccurrenceStrokeCount": 9,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "⻌ (glyph-09003:o7)",
         "兆 (glyph-09003:o1)"
@@ -9065,6 +11253,16 @@
         "-ぐさ"
       ],
       "strokeCount": 9,
+      "glyphStrokeCount": 9,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 9,
+        "kanjidicStrokeCount": 9,
+        "unionStrokeCount": 9,
+        "sumOccurrenceStrokeCount": 9,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "早 (glyph-08349:o2)",
         "艹 (glyph-08349:o1)"
@@ -9109,6 +11307,16 @@
         "-ばたけ"
       ],
       "strokeCount": 9,
+      "glyphStrokeCount": 9,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 9,
+        "kanjidicStrokeCount": 9,
+        "unionStrokeCount": 9,
+        "sumOccurrenceStrokeCount": 9,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "火 (glyph-07551:o1)",
         "田 (glyph-07551:o2)"
@@ -9146,6 +11354,16 @@
         "せま.る"
       ],
       "strokeCount": 9,
+      "glyphStrokeCount": 9,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 9,
+        "kanjidicStrokeCount": 9,
+        "unionStrokeCount": 9,
+        "sumOccurrenceStrokeCount": 9,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "扌 (glyph-062f6:o1)"
       ],
@@ -9190,6 +11408,16 @@
         "-なが.す"
       ],
       "strokeCount": 10,
+      "glyphStrokeCount": 10,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 10,
+        "kanjidicStrokeCount": 10,
+        "unionStrokeCount": 10,
+        "sumOccurrenceStrokeCount": 10,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "㐬 (glyph-06d41:o2)",
         "氵 (glyph-06d41:o1)"
@@ -9232,6 +11460,16 @@
         "くば.る"
       ],
       "strokeCount": 10,
+      "glyphStrokeCount": 10,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 10,
+        "kanjidicStrokeCount": 10,
+        "unionStrokeCount": 10,
+        "sumOccurrenceStrokeCount": 10,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "己 (glyph-0914d:o5)",
         "酉 (glyph-0914d:o1)"
@@ -9271,6 +11509,16 @@
         "むしろ"
       ],
       "strokeCount": 10,
+      "glyphStrokeCount": 10,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 10,
+        "kanjidicStrokeCount": 10,
+        "unionStrokeCount": 10,
+        "sumOccurrenceStrokeCount": 10,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "广 (glyph-05e2d:o1)"
       ],
@@ -9314,6 +11562,16 @@
         "のこ.り"
       ],
       "strokeCount": 10,
+      "glyphStrokeCount": 10,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 10,
+        "kanjidicStrokeCount": 10,
+        "unionStrokeCount": 10,
+        "sumOccurrenceStrokeCount": 10,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "戋 (glyph-06b8b:o4)",
         "歹 (glyph-06b8b:o1)"
@@ -9366,6 +11624,16 @@
         "そうろう"
       ],
       "strokeCount": 10,
+      "glyphStrokeCount": 10,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 10,
+        "kanjidicStrokeCount": 10,
+        "unionStrokeCount": 8,
+        "sumOccurrenceStrokeCount": 8,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 2,
+        "overlapPairs": []
+      },
       "directComponents": [
         "亻 (glyph-05019:o1)"
       ],
@@ -9413,6 +11681,16 @@
         "あや.める"
       ],
       "strokeCount": 10,
+      "glyphStrokeCount": 10,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 10,
+        "kanjidicStrokeCount": 10,
+        "unionStrokeCount": 10,
+        "sumOccurrenceStrokeCount": 10,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "殳 (glyph-06bba:o5)"
       ],
@@ -9455,6 +11733,16 @@
         "すわ.る"
       ],
       "strokeCount": 10,
+      "glyphStrokeCount": 10,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 10,
+        "kanjidicStrokeCount": 10,
+        "unionStrokeCount": 10,
+        "sumOccurrenceStrokeCount": 10,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "坐 (glyph-05ea7:o3)",
         "广 (glyph-05ea7:o1)"
@@ -9504,6 +11792,16 @@
         "くだ.す"
       ],
       "strokeCount": 10,
+      "glyphStrokeCount": 10,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 10,
+        "kanjidicStrokeCount": 10,
+        "unionStrokeCount": 10,
+        "sumOccurrenceStrokeCount": 10,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "⻖ (glyph-0964d:o1)",
         "夅 (glyph-0964d:o2)"
@@ -9545,6 +11843,16 @@
         "う.かべる"
       ],
       "strokeCount": 10,
+      "glyphStrokeCount": 10,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 10,
+        "kanjidicStrokeCount": 10,
+        "unionStrokeCount": 10,
+        "sumOccurrenceStrokeCount": 10,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "孚 (glyph-06d6e:o2)",
         "氵 (glyph-06d6e:o1)"
@@ -9589,6 +11897,16 @@
         "あだ"
       ],
       "strokeCount": 10,
+      "glyphStrokeCount": 10,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 10,
+        "kanjidicStrokeCount": 10,
+        "unionStrokeCount": 10,
+        "sumOccurrenceStrokeCount": 10,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "彳 (glyph-05f92:o1)",
         "走 (glyph-05f92:o3)"
@@ -9636,6 +11954,16 @@
         "こわ.がる"
       ],
       "strokeCount": 10,
+      "glyphStrokeCount": 10,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 10,
+        "kanjidicStrokeCount": 10,
+        "unionStrokeCount": 10,
+        "sumOccurrenceStrokeCount": 10,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "心 (glyph-06050:o7)"
       ],
@@ -9678,6 +12006,16 @@
         "え.む"
       ],
       "strokeCount": 10,
+      "glyphStrokeCount": 10,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 10,
+        "kanjidicStrokeCount": 10,
+        "unionStrokeCount": 10,
+        "sumOccurrenceStrokeCount": 10,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "夭 (glyph-07b11:o4)",
         "竹 (glyph-07b11:o1)"
@@ -9719,6 +12057,16 @@
         "さか-"
       ],
       "strokeCount": 10,
+      "glyphStrokeCount": 10,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 10,
+        "kanjidicStrokeCount": 10,
+        "unionStrokeCount": 10,
+        "sumOccurrenceStrokeCount": 10,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "氵 (glyph-09152:o1)",
         "酉 (glyph-09152:o2)"
@@ -9762,6 +12110,16 @@
         "わけ"
       ],
       "strokeCount": 10,
+      "glyphStrokeCount": 10,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 10,
+        "kanjidicStrokeCount": 10,
+        "unionStrokeCount": 10,
+        "sumOccurrenceStrokeCount": 10,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "劦 (glyph-08107:o2)",
         "月 (glyph-08107:o1)"
@@ -9805,6 +12163,16 @@
         "ひら.く"
       ],
       "strokeCount": 10,
+      "glyphStrokeCount": 10,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 10,
+        "kanjidicStrokeCount": 10,
+        "unionStrokeCount": 10,
+        "sumOccurrenceStrokeCount": 10,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "扌 (glyph-06328:o1)",
         "矣 (glyph-06328:o2)"
@@ -9849,6 +12217,16 @@
         "-べ"
       ],
       "strokeCount": 11,
+      "glyphStrokeCount": 11,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 11,
+        "kanjidicStrokeCount": 11,
+        "unionStrokeCount": 11,
+        "sumOccurrenceStrokeCount": 11,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "⻏ (glyph-090e8:o6)",
         "咅 (glyph-090e8:o1)"
@@ -9898,6 +12276,16 @@
         "のり"
       ],
       "strokeCount": 11,
+      "glyphStrokeCount": 11,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 11,
+        "kanjidicStrokeCount": 11,
+        "unionStrokeCount": 11,
+        "sumOccurrenceStrokeCount": 11,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "圣 (glyph-07d4c:o2)",
         "糸 (glyph-07d4c:o1)"
@@ -9922,7 +12310,7 @@
     {
       "dependencyRank": 237,
       "dependencyLayer": 0,
-      "batchKey": "needs-evidence",
+      "batchKey": "batch7",
       "nodeId": "kanji-73FE",
       "character": "現",
       "hanViet": "Hiện",
@@ -9940,6 +12328,16 @@
         "うつ.つ"
       ],
       "strokeCount": 11,
+      "glyphStrokeCount": 11,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 11,
+        "kanjidicStrokeCount": 11,
+        "unionStrokeCount": 7,
+        "sumOccurrenceStrokeCount": 7,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 4,
+        "overlapPairs": []
+      },
       "directComponents": [
         "見 (glyph-073fe:o2)"
       ],
@@ -9961,8 +12359,8 @@
       "phoneticClaims": [],
       "legacyPrimaryId": "kanji-73FE:mnemonic:component-story",
       "licensedKaiLocator": null,
-      "classification": "needs-evidence",
-      "evidenceGapVi": "Thành phần bên trái `王` (4/11 nét) mang cờ `kvg:partial=\"true\"` trong KanjiVG (`s4` nét hất nghiêng), nên không thể dùng làm anchor đầy đủ cho 11 nét."
+      "classification": "editorial-rework",
+      "evidenceGapVi": "Khẳng định liên kết học tập và phân biệt thành phần dựa trên KanjiVG; chưa được owner phê duyệt."
     },
     {
       "dependencyRank": 238,
@@ -9983,6 +12381,16 @@
         "みやこ"
       ],
       "strokeCount": 11,
+      "glyphStrokeCount": 11,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 11,
+        "kanjidicStrokeCount": 11,
+        "unionStrokeCount": 11,
+        "sumOccurrenceStrokeCount": 11,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "⻏ (glyph-090fd:o5)",
         "者 (glyph-090fd:o1)"
@@ -10029,6 +12437,16 @@
         "すす.める"
       ],
       "strokeCount": 11,
+      "glyphStrokeCount": 11,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 11,
+        "kanjidicStrokeCount": 11,
+        "unionStrokeCount": 11,
+        "sumOccurrenceStrokeCount": 11,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "⻌ (glyph-09032:o3)",
         "隹 (glyph-09032:o1)"
@@ -10070,6 +12488,26 @@
         "む.す"
       ],
       "strokeCount": 11,
+      "glyphStrokeCount": 11,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 11,
+        "kanjidicStrokeCount": 11,
+        "unionStrokeCount": 11,
+        "sumOccurrenceStrokeCount": 12,
+        "overlapStrokeCount": 1,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": [
+          {
+            "components": [
+              "立",
+              "厂"
+            ],
+            "sharedStrokeIds": [
+              "kvg:07523-s5"
+            ]
+          }
+        ]
+      },
       "directComponents": [
         "生 (glyph-07523:o7)"
       ],
@@ -10112,6 +12550,16 @@
         "う.る"
       ],
       "strokeCount": 11,
+      "glyphStrokeCount": 11,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 11,
+        "kanjidicStrokeCount": 11,
+        "unionStrokeCount": 11,
+        "sumOccurrenceStrokeCount": 11,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "㝵 (glyph-05f97:o3)",
         "彳 (glyph-05f97:o1)"
@@ -10158,6 +12606,16 @@
         "とこ-"
       ],
       "strokeCount": 11,
+      "glyphStrokeCount": 11,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 11,
+        "kanjidicStrokeCount": 11,
+        "unionStrokeCount": 11,
+        "sumOccurrenceStrokeCount": 11,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "吊 (glyph-05e38:o5)",
         "尚 (glyph-05e38:o1)"
@@ -10203,6 +12661,16 @@
         "すべ"
       ],
       "strokeCount": 11,
+      "glyphStrokeCount": 11,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 11,
+        "kanjidicStrokeCount": 11,
+        "unionStrokeCount": 11,
+        "sumOccurrenceStrokeCount": 11,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "朮 (glyph-08853:o4)",
         "行 (glyph-08853:o1)"
@@ -10248,6 +12716,16 @@
         "あきな.う"
       ],
       "strokeCount": 11,
+      "glyphStrokeCount": 11,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 11,
+        "kanjidicStrokeCount": 11,
+        "unionStrokeCount": 9,
+        "sumOccurrenceStrokeCount": 9,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 2,
+        "overlapPairs": []
+      },
       "directComponents": [
         "冏 (glyph-05546:o3)"
       ],
@@ -10296,6 +12774,16 @@
         "み-"
       ],
       "strokeCount": 11,
+      "glyphStrokeCount": 11,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 11,
+        "kanjidicStrokeCount": 11,
+        "unionStrokeCount": 11,
+        "sumOccurrenceStrokeCount": 11,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "氵 (glyph-06df1:o1)"
       ],
@@ -10339,6 +12827,16 @@
         "やぶ.れる"
       ],
       "strokeCount": 11,
+      "glyphStrokeCount": 11,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 11,
+        "kanjidicStrokeCount": 11,
+        "unionStrokeCount": 11,
+        "sumOccurrenceStrokeCount": 11,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "攵 (glyph-06557:o4)",
         "貝 (glyph-06557:o1)"
@@ -10385,6 +12883,16 @@
         "よめ"
       ],
       "strokeCount": 11,
+      "glyphStrokeCount": 11,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 11,
+        "kanjidicStrokeCount": 11,
+        "unionStrokeCount": 11,
+        "sumOccurrenceStrokeCount": 11,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "女 (glyph-05a66:o1)",
         "帚 (glyph-05a66:o2)"
@@ -10428,6 +12936,16 @@
         "けわ.しい"
       ],
       "strokeCount": 11,
+      "glyphStrokeCount": 11,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 11,
+        "kanjidicStrokeCount": 11,
+        "unionStrokeCount": 11,
+        "sumOccurrenceStrokeCount": 11,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "⻖ (glyph-0967a:o1)"
       ],
@@ -10476,6 +12994,16 @@
         "ふな-"
       ],
       "strokeCount": 11,
+      "glyphStrokeCount": 11,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 11,
+        "kanjidicStrokeCount": 11,
+        "unionStrokeCount": 11,
+        "sumOccurrenceStrokeCount": 11,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "㕣 (glyph-08239:o2)",
         "舟 (glyph-08239:o1)"
@@ -10517,6 +13045,16 @@
         "もと"
       ],
       "strokeCount": 11,
+      "glyphStrokeCount": 11,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 11,
+        "kanjidicStrokeCount": 11,
+        "unionStrokeCount": 11,
+        "sumOccurrenceStrokeCount": 11,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "午 (glyph-08a31:o3)",
         "言 (glyph-08a31:o1)"
@@ -10558,6 +13096,16 @@
       ],
       "kunyomi": [],
       "strokeCount": 11,
+      "glyphStrokeCount": 11,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 11,
+        "kanjidicStrokeCount": 11,
+        "unionStrokeCount": 11,
+        "sumOccurrenceStrokeCount": 11,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "女 (glyph-05a5a:o1)",
         "昏 (glyph-05a5a:o2)"
@@ -10600,6 +13148,16 @@
         "さが.す"
       ],
       "strokeCount": 11,
+      "glyphStrokeCount": 11,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 11,
+        "kanjidicStrokeCount": 11,
+        "unionStrokeCount": 11,
+        "sumOccurrenceStrokeCount": 11,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "扌 (glyph-063a2:o1)"
       ],
@@ -10654,6 +13212,16 @@
         "-がかり"
       ],
       "strokeCount": 11,
+      "glyphStrokeCount": 11,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 11,
+        "kanjidicStrokeCount": 11,
+        "unionStrokeCount": 11,
+        "sumOccurrenceStrokeCount": 11,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "卦 (glyph-0639b:o2)",
         "扌 (glyph-0639b:o1)"
@@ -10696,6 +13264,16 @@
         "ゆき"
       ],
       "strokeCount": 11,
+      "glyphStrokeCount": 11,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 11,
+        "kanjidicStrokeCount": 11,
+        "unionStrokeCount": 11,
+        "sumOccurrenceStrokeCount": 11,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "⺕ (glyph-096ea:o2)",
         "雨 (glyph-096ea:o1)"
@@ -10737,6 +13315,16 @@
         "けむだし"
       ],
       "strokeCount": 11,
+      "glyphStrokeCount": 11,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 11,
+        "kanjidicStrokeCount": 11,
+        "unionStrokeCount": 11,
+        "sumOccurrenceStrokeCount": 11,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "穴 (glyph-07a93:o1)"
       ],
@@ -10783,6 +13371,16 @@
         "まず.しい"
       ],
       "strokeCount": 11,
+      "glyphStrokeCount": 11,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 11,
+        "kanjidicStrokeCount": 11,
+        "unionStrokeCount": 11,
+        "sumOccurrenceStrokeCount": 11,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "分 (glyph-08ca7:o1)",
         "貝 (glyph-08ca7:o4)"
@@ -10827,6 +13425,16 @@
         "たま"
       ],
       "strokeCount": 11,
+      "glyphStrokeCount": 11,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 11,
+        "kanjidicStrokeCount": 11,
+        "unionStrokeCount": 11,
+        "sumOccurrenceStrokeCount": 11,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "亻 (glyph-05076:o1)",
         "禺 (glyph-05076:o2)"
@@ -10876,6 +13484,16 @@
         "みうち"
       ],
       "strokeCount": 11,
+      "glyphStrokeCount": 11,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 11,
+        "kanjidicStrokeCount": 11,
+        "unionStrokeCount": 11,
+        "sumOccurrenceStrokeCount": 11,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "尗 (glyph-0621a:o5)",
         "弋 (glyph-0621a:o4)",
@@ -10923,6 +13541,16 @@
       ],
       "kunyomi": [],
       "strokeCount": 12,
+      "glyphStrokeCount": 12,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 12,
+        "kanjidicStrokeCount": 12,
+        "unionStrokeCount": 12,
+        "sumOccurrenceStrokeCount": 12,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "其 (glyph-0671f:o1)",
         "月 (glyph-0671f:o7)"
@@ -10969,6 +13597,16 @@
         "かつ"
       ],
       "strokeCount": 12,
+      "glyphStrokeCount": 12,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 12,
+        "kanjidicStrokeCount": 12,
+        "unionStrokeCount": 10,
+        "sumOccurrenceStrokeCount": 10,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 2,
+        "overlapPairs": []
+      },
       "directComponents": [
         "劵 (glyph-052dd:o2)",
         "月 (glyph-052dd:o1)"
@@ -11021,6 +13659,16 @@
         "よ.ぎる"
       ],
       "strokeCount": 12,
+      "glyphStrokeCount": 12,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 12,
+        "kanjidicStrokeCount": 12,
+        "unionStrokeCount": 12,
+        "sumOccurrenceStrokeCount": 12,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "⻌ (glyph-0904e:o4)",
         "咼 (glyph-0904e:o1)"
@@ -11061,6 +13709,16 @@
         "つい.える"
       ],
       "strokeCount": 12,
+      "glyphStrokeCount": 12,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 12,
+        "kanjidicStrokeCount": 12,
+        "unionStrokeCount": 12,
+        "sumOccurrenceStrokeCount": 12,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "弗 (glyph-08cbb:o1)",
         "貝 (glyph-08cbb:o5)"
@@ -11107,6 +13765,16 @@
         "つぶさ.に"
       ],
       "strokeCount": 12,
+      "glyphStrokeCount": 12,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 12,
+        "kanjidicStrokeCount": 12,
+        "unionStrokeCount": 12,
+        "sumOccurrenceStrokeCount": 12,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "亻 (glyph-05099:o1)"
       ],
@@ -11148,6 +13816,16 @@
         "は"
       ],
       "strokeCount": 12,
+      "glyphStrokeCount": 12,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 12,
+        "kanjidicStrokeCount": 12,
+        "unionStrokeCount": 12,
+        "sumOccurrenceStrokeCount": 12,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "枼 (glyph-08449:o2)",
         "艹 (glyph-08449:o1)"
@@ -11198,6 +13876,16 @@
         "お.とす"
       ],
       "strokeCount": 12,
+      "glyphStrokeCount": 12,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 12,
+        "kanjidicStrokeCount": 12,
+        "unionStrokeCount": 12,
+        "sumOccurrenceStrokeCount": 12,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "洛 (glyph-0843d:o2)",
         "艹 (glyph-0843d:o1)"
@@ -11242,6 +13930,16 @@
         "-たち"
       ],
       "strokeCount": 12,
+      "glyphStrokeCount": 12,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 12,
+        "kanjidicStrokeCount": 12,
+        "unionStrokeCount": 12,
+        "sumOccurrenceStrokeCount": 12,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "⻌ (glyph-09054:o5)"
       ],
@@ -11283,6 +13981,16 @@
         "とみ"
       ],
       "strokeCount": 12,
+      "glyphStrokeCount": 12,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 12,
+        "kanjidicStrokeCount": 12,
+        "unionStrokeCount": 12,
+        "sumOccurrenceStrokeCount": 12,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "宀 (glyph-05bcc:o1)",
         "畐 (glyph-05bcc:o3)"
@@ -11330,6 +14038,16 @@
         "さと.る"
       ],
       "strokeCount": 12,
+      "glyphStrokeCount": 12,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 12,
+        "kanjidicStrokeCount": 12,
+        "unionStrokeCount": 12,
+        "sumOccurrenceStrokeCount": 12,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "見 (glyph-0899a:o4)"
       ],
@@ -11357,7 +14075,7 @@
     {
       "dependencyRank": 269,
       "dependencyLayer": 0,
-      "batchKey": "needs-evidence",
+      "batchKey": "batch4",
       "nodeId": "kanji-6563",
       "character": "散",
       "hanViet": "Tán",
@@ -11379,6 +14097,16 @@
         "ばら.ける"
       ],
       "strokeCount": 12,
+      "glyphStrokeCount": 12,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 12,
+        "kanjidicStrokeCount": 12,
+        "unionStrokeCount": 8,
+        "sumOccurrenceStrokeCount": 8,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 4,
+        "overlapPairs": []
+      },
       "directComponents": [
         "攵 (glyph-06563:o3)"
       ],
@@ -11400,8 +14128,8 @@
       "phoneticClaims": [],
       "legacyPrimaryId": "kanji-6563:mnemonic:component-story",
       "licensedKaiLocator": "data/characters.json#/682",
-      "classification": "needs-evidence",
-      "evidenceGapVi": "Khối 4 nét góc trên trái (`s1..s4`) chưa được gán thành phần hoàn chỉnh trong KanjiVG, mới phủ `8/12` nét (`月 + 攵`)."
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Khẳng định liên kết học tập và phân biệt thành phần dựa trên KanjiVG; chưa được owner phê duyệt."
     },
     {
       "dependencyRank": 270,
@@ -11423,6 +14151,16 @@
         "た.つ"
       ],
       "strokeCount": 12,
+      "glyphStrokeCount": 12,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 12,
+        "kanjidicStrokeCount": 12,
+        "unionStrokeCount": 12,
+        "sumOccurrenceStrokeCount": 12,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "糸 (glyph-07d76:o1)",
         "色 (glyph-07d76:o2)"
@@ -11467,6 +14205,16 @@
         "-ら"
       ],
       "strokeCount": 12,
+      "glyphStrokeCount": 12,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 12,
+        "kanjidicStrokeCount": 12,
+        "unionStrokeCount": 12,
+        "sumOccurrenceStrokeCount": 12,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "寺 (glyph-07b49:o4)",
         "竹 (glyph-07b49:o1)"
@@ -11512,6 +14260,16 @@
         "いそ.しむ"
       ],
       "strokeCount": 12,
+      "glyphStrokeCount": 12,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 12,
+        "kanjidicStrokeCount": 12,
+        "unionStrokeCount": 12,
+        "sumOccurrenceStrokeCount": 12,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "力 (glyph-052e4:o9)",
         "菫 (glyph-052e4:o1)"
@@ -11562,6 +14320,16 @@
         "おそ.い"
       ],
       "strokeCount": 12,
+      "glyphStrokeCount": 12,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 12,
+        "kanjidicStrokeCount": 12,
+        "unionStrokeCount": 12,
+        "sumOccurrenceStrokeCount": 12,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "⻌ (glyph-09045:o5)"
       ],
@@ -11603,6 +14371,16 @@
         "-ご.え"
       ],
       "strokeCount": 12,
+      "glyphStrokeCount": 12,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 12,
+        "kanjidicStrokeCount": 12,
+        "unionStrokeCount": 12,
+        "sumOccurrenceStrokeCount": 12,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "戉 (glyph-08d8a:o4)",
         "走 (glyph-08d8a:o1)"
@@ -11653,6 +14431,16 @@
         "いた.める"
       ],
       "strokeCount": 12,
+      "glyphStrokeCount": 12,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 12,
+        "kanjidicStrokeCount": 12,
+        "unionStrokeCount": 12,
+        "sumOccurrenceStrokeCount": 12,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "甬 (glyph-075db:o2)",
         "疒 (glyph-075db:o1)"
@@ -11693,6 +14481,16 @@
         "あそ.ばす"
       ],
       "strokeCount": 12,
+      "glyphStrokeCount": 12,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 12,
+        "kanjidicStrokeCount": 12,
+        "unionStrokeCount": 12,
+        "sumOccurrenceStrokeCount": 12,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "⻌ (glyph-0904a:o7)",
         "斿 (glyph-0904a:o1)"
@@ -11736,6 +14534,16 @@
         "ひ"
       ],
       "strokeCount": 12,
+      "glyphStrokeCount": 12,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 12,
+        "kanjidicStrokeCount": 12,
+        "unionStrokeCount": 12,
+        "sumOccurrenceStrokeCount": 12,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "⻖ (glyph-0967d:o1)",
         "昜 (glyph-0967d:o2)"
@@ -11784,6 +14592,16 @@
         "み-"
       ],
       "strokeCount": 12,
+      "glyphStrokeCount": 12,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 12,
+        "kanjidicStrokeCount": 12,
+        "unionStrokeCount": 12,
+        "sumOccurrenceStrokeCount": 12,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "卸 (glyph-05fa1:o3)",
         "彳 (glyph-05fa1:o1)"
@@ -11832,6 +14650,16 @@
       ],
       "kunyomi": [],
       "strokeCount": 12,
+      "glyphStrokeCount": 12,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 12,
+        "kanjidicStrokeCount": 12,
+        "unionStrokeCount": 12,
+        "sumOccurrenceStrokeCount": 12,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "免 (glyph-06669:o2)",
         "日 (glyph-06669:o1)"
@@ -11873,6 +14701,16 @@
         "さむ.い"
       ],
       "strokeCount": 12,
+      "glyphStrokeCount": 12,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 12,
+        "kanjidicStrokeCount": 12,
+        "unionStrokeCount": 10,
+        "sumOccurrenceStrokeCount": 10,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 2,
+        "overlapPairs": []
+      },
       "directComponents": [
         "宀 (glyph-05bd2:o1)"
       ],
@@ -11918,6 +14756,16 @@
         "えら.い"
       ],
       "strokeCount": 12,
+      "glyphStrokeCount": 12,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 12,
+        "kanjidicStrokeCount": 12,
+        "unionStrokeCount": 12,
+        "sumOccurrenceStrokeCount": 12,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "亻 (glyph-05049:o1)",
         "韋 (glyph-05049:o2)"
@@ -11958,6 +14806,8 @@
         "わず.か"
       ],
       "strokeCount": 12,
+      "glyphStrokeCount": 13,
+      "unionStrokeCoverage": null,
       "directComponents": [
         "亻 (glyph-050c5:o1)"
       ],
@@ -11983,7 +14833,7 @@
       "legacyPrimaryId": "kanji-50C5:mnemonic:component-story",
       "licensedKaiLocator": null,
       "classification": "needs-evidence",
-      "evidenceGapVi": "Khối 5 nét phần giữa bên phải (`s6..s10`) là mảnh chưa gán nhãn hoàn chỉnh (8/13 nét = 61.5%)."
+      "evidenceGapVi": "Bản `data/kanji.json` ghi nhận `12` nét theo KANJIDIC2 trong khi `data/upstream/kanjivg.zip#kanji/050c5.svg` có `13` nét (`s1..s13`, `8/13` nét full = 61.5%); cụm 5 nét giữa bên phải (`s6..s10`) là mảnh chưa gán nhãn hoàn chỉnh (cần kiểm chứng thêm cả sai lệch 12/13 nét)."
     },
     {
       "dependencyRank": 283,
@@ -12007,6 +14857,16 @@
         "つぐ.ない"
       ],
       "strokeCount": 13,
+      "glyphStrokeCount": 13,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 13,
+        "kanjidicStrokeCount": 13,
+        "unionStrokeCount": 13,
+        "sumOccurrenceStrokeCount": 13,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "売 (glyph-07d9a:o2)",
         "糸 (glyph-07d9a:o1)"
@@ -12055,6 +14915,16 @@
         "さと.る"
       ],
       "strokeCount": 13,
+      "glyphStrokeCount": 13,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 13,
+        "kanjidicStrokeCount": 13,
+        "unionStrokeCount": 13,
+        "sumOccurrenceStrokeCount": 13,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "角 (glyph-089e3:o1)"
       ],
@@ -12098,6 +14968,16 @@
         "よわい"
       ],
       "strokeCount": 13,
+      "glyphStrokeCount": 13,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 13,
+        "kanjidicStrokeCount": 13,
+        "unionStrokeCount": 13,
+        "sumOccurrenceStrokeCount": 13,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "小 (glyph-06b73:o8)",
         "弋 (glyph-06b73:o6)",
@@ -12151,6 +15031,16 @@
         "たが.える"
       ],
       "strokeCount": 13,
+      "glyphStrokeCount": 13,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 13,
+        "kanjidicStrokeCount": 13,
+        "unionStrokeCount": 13,
+        "sumOccurrenceStrokeCount": 13,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "⻌ (glyph-09055:o5)",
         "韋 (glyph-09055:o1)"
@@ -12187,6 +15077,16 @@
       ],
       "kunyomi": [],
       "strokeCount": 13,
+      "glyphStrokeCount": 13,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 13,
+        "kanjidicStrokeCount": 13,
+        "unionStrokeCount": 13,
+        "sumOccurrenceStrokeCount": 13,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "畐 (glyph-0798f:o2)",
         "礻 (glyph-0798f:o1)"
@@ -12232,6 +15132,16 @@
         "その"
       ],
       "strokeCount": 13,
+      "glyphStrokeCount": 13,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 13,
+        "kanjidicStrokeCount": 13,
+        "unionStrokeCount": 13,
+        "sumOccurrenceStrokeCount": 13,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "囗 (glyph-05712:o1)",
         "袁 (glyph-05712:o2)"
@@ -12279,6 +15189,16 @@
         "いな.む"
       ],
       "strokeCount": 13,
+      "glyphStrokeCount": 13,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 13,
+        "kanjidicStrokeCount": 13,
+        "unionStrokeCount": 13,
+        "sumOccurrenceStrokeCount": 13,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "舌 (glyph-08f9e:o1)",
         "辛 (glyph-08f9e:o4)"
@@ -12325,6 +15245,16 @@
         "とお.い"
       ],
       "strokeCount": 13,
+      "glyphStrokeCount": 13,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 13,
+        "kanjidicStrokeCount": 13,
+        "unionStrokeCount": 13,
+        "sumOccurrenceStrokeCount": 13,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "⻌ (glyph-09060:o8)",
         "袁 (glyph-09060:o1)"
@@ -12373,6 +15303,16 @@
         "くら.い"
       ],
       "strokeCount": 13,
+      "glyphStrokeCount": 13,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 13,
+        "kanjidicStrokeCount": 13,
+        "unionStrokeCount": 13,
+        "sumOccurrenceStrokeCount": 13,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "夕 (glyph-05922:o5)"
       ],
@@ -12419,6 +15359,16 @@
         "や.める"
       ],
       "strokeCount": 13,
+      "glyphStrokeCount": 13,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 13,
+        "kanjidicStrokeCount": 13,
+        "unionStrokeCount": 13,
+        "sumOccurrenceStrokeCount": 13,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "宀 (glyph-05bdd:o1)"
       ],
@@ -12462,6 +15412,16 @@
         "くれ.る"
       ],
       "strokeCount": 13,
+      "glyphStrokeCount": 13,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 13,
+        "kanjidicStrokeCount": 13,
+        "unionStrokeCount": 13,
+        "sumOccurrenceStrokeCount": 13,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "日 (glyph-06697:o1)",
         "音 (glyph-06697:o2)"
@@ -12504,6 +15464,16 @@
         "はら"
       ],
       "strokeCount": 13,
+      "glyphStrokeCount": 13,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 13,
+        "kanjidicStrokeCount": 13,
+        "unionStrokeCount": 13,
+        "sumOccurrenceStrokeCount": 13,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "复 (glyph-08179:o2)",
         "月 (glyph-08179:o1)"
@@ -12548,6 +15518,16 @@
         "けむ.い"
       ],
       "strokeCount": 13,
+      "glyphStrokeCount": 13,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 13,
+        "kanjidicStrokeCount": 13,
+        "unionStrokeCount": 13,
+        "sumOccurrenceStrokeCount": 13,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "垔 (glyph-07159:o2)",
         "火 (glyph-07159:o1)"
@@ -12593,6 +15573,16 @@
         "おぼ.れる"
       ],
       "strokeCount": 13,
+      "glyphStrokeCount": 13,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 13,
+        "kanjidicStrokeCount": 13,
+        "unionStrokeCount": 13,
+        "sumOccurrenceStrokeCount": 13,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "弱 (glyph-06eba:o2)",
         "氵 (glyph-06eba:o1)"
@@ -12639,6 +15629,16 @@
         "かんぬき"
       ],
       "strokeCount": 14,
+      "glyphStrokeCount": 14,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 14,
+        "kanjidicStrokeCount": 14,
+        "unionStrokeCount": 14,
+        "sumOccurrenceStrokeCount": 14,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "关 (glyph-095a2:o4)",
         "門 (glyph-095a2:o1)"
@@ -12680,6 +15680,16 @@
         "かま.う"
       ],
       "strokeCount": 14,
+      "glyphStrokeCount": 14,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 14,
+        "kanjidicStrokeCount": 14,
+        "unionStrokeCount": 14,
+        "sumOccurrenceStrokeCount": 14,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "冓 (glyph-069cb:o2)",
         "木 (glyph-069cb:o1)"
@@ -12731,6 +15741,16 @@
         "と.く"
       ],
       "strokeCount": 14,
+      "glyphStrokeCount": 14,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 14,
+        "kanjidicStrokeCount": 14,
+        "unionStrokeCount": 14,
+        "sumOccurrenceStrokeCount": 14,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "兌 (glyph-08aac:o3)",
         "言 (glyph-08aac:o1)"
@@ -12781,6 +15801,16 @@
         "-ぐさ"
       ],
       "strokeCount": 14,
+      "glyphStrokeCount": 14,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 14,
+        "kanjidicStrokeCount": 14,
+        "unionStrokeCount": 14,
+        "sumOccurrenceStrokeCount": 14,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "禾 (glyph-07a2e:o1)",
         "重 (glyph-07a2e:o4)"
@@ -12827,6 +15857,16 @@
         "かな.う"
       ],
       "strokeCount": 14,
+      "glyphStrokeCount": 14,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 14,
+        "kanjidicStrokeCount": 14,
+        "unionStrokeCount": 14,
+        "sumOccurrenceStrokeCount": 14,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "⻌ (glyph-09069:o7)",
         "啇 (glyph-09069:o1)"
@@ -12874,6 +15914,16 @@
         "まじ.る"
       ],
       "strokeCount": 14,
+      "glyphStrokeCount": 14,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 14,
+        "kanjidicStrokeCount": 14,
+        "unionStrokeCount": 14,
+        "sumOccurrenceStrokeCount": 14,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "隹 (glyph-096d1:o5)"
       ],
@@ -12920,6 +15970,16 @@
         "いとぐち"
       ],
       "strokeCount": 14,
+      "glyphStrokeCount": 14,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 14,
+        "kanjidicStrokeCount": 14,
+        "unionStrokeCount": 14,
+        "sumOccurrenceStrokeCount": 14,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "糸 (glyph-07dd2:o1)",
         "者 (glyph-07dd2:o2)"
@@ -12965,6 +16025,16 @@
         "く.らす"
       ],
       "strokeCount": 14,
+      "glyphStrokeCount": 14,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 14,
+        "kanjidicStrokeCount": 14,
+        "unionStrokeCount": 14,
+        "sumOccurrenceStrokeCount": 14,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "日 (glyph-066ae:o6)",
         "莫 (glyph-066ae:o1)"
@@ -13010,6 +16080,16 @@
         "な.らす"
       ],
       "strokeCount": 14,
+      "glyphStrokeCount": 14,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 14,
+        "kanjidicStrokeCount": 14,
+        "unionStrokeCount": 14,
+        "sumOccurrenceStrokeCount": 14,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "口 (glyph-09cf4:o1)",
         "鳥 (glyph-09cf4:o2)"
@@ -13049,6 +16129,16 @@
         "かみ"
       ],
       "strokeCount": 14,
+      "glyphStrokeCount": 14,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 14,
+        "kanjidicStrokeCount": 14,
+        "unionStrokeCount": 14,
+        "sumOccurrenceStrokeCount": 14,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "友 (glyph-09aea:o5)",
         "髟 (glyph-09aea:o1)"
@@ -13096,6 +16186,16 @@
         "ととの.える"
       ],
       "strokeCount": 15,
+      "glyphStrokeCount": 15,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 15,
+        "kanjidicStrokeCount": 15,
+        "unionStrokeCount": 15,
+        "sumOccurrenceStrokeCount": 15,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "周 (glyph-08abf:o3)",
         "言 (glyph-08abf:o1)"
@@ -13144,6 +16244,16 @@
         "はか.る"
       ],
       "strokeCount": 15,
+      "glyphStrokeCount": 15,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 15,
+        "kanjidicStrokeCount": 15,
+        "unionStrokeCount": 14,
+        "sumOccurrenceStrokeCount": 14,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 1,
+        "overlapPairs": []
+      },
       "directComponents": [
         "木 (glyph-06a29:o1)"
       ],
@@ -13185,6 +16295,16 @@
         "あげつら.う"
       ],
       "strokeCount": 15,
+      "glyphStrokeCount": 15,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 15,
+        "kanjidicStrokeCount": 15,
+        "unionStrokeCount": 15,
+        "sumOccurrenceStrokeCount": 15,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "侖 (glyph-08ad6:o3)",
         "言 (glyph-08ad6:o1)"
@@ -13237,6 +16357,16 @@
       ],
       "kunyomi": [],
       "strokeCount": 15,
+      "glyphStrokeCount": 15,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 15,
+        "kanjidicStrokeCount": 15,
+        "unionStrokeCount": 15,
+        "sumOccurrenceStrokeCount": 15,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "炎 (glyph-08ac7:o3)",
         "言 (glyph-08ac7:o1)"
@@ -13281,6 +16411,8 @@
         "まい"
       ],
       "strokeCount": 15,
+      "glyphStrokeCount": 15,
+      "unionStrokeCoverage": null,
       "directComponents": [
         "舛 (glyph-0821e:o4)"
       ],
@@ -13305,7 +16437,7 @@
       "legacyPrimaryId": "kanji-821E:mnemonic:component-story",
       "licensedKaiLocator": "data/characters.json#/312",
       "classification": "needs-evidence",
-      "evidenceGapVi": "Khối 6 nét phía trên (`s2,s4..s8`) chính là cụm chưa gán nhãn đồng dạng phần trên của backlog `無`, chỉ còn `舛` phủ `9/15` nét."
+      "evidenceGapVi": "Cụm 6 nét trên (`s2, s4..s8`) tương tự phần trên của `無` không có node thành phần KanjiVG; giữ cùng nhóm nghiên cứu đối chiếu với `無` (`9/15` nét full = 60.0%)."
     },
     {
       "dependencyRank": 312,
@@ -13326,6 +16458,16 @@
         "あつ.い"
       ],
       "strokeCount": 15,
+      "glyphStrokeCount": 15,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 15,
+        "kanjidicStrokeCount": 15,
+        "unionStrokeCount": 15,
+        "sumOccurrenceStrokeCount": 15,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "埶 (glyph-071b1:o1)",
         "灬 (glyph-071b1:o12)"
@@ -13373,6 +16515,16 @@
         "ひざ"
       ],
       "strokeCount": 15,
+      "glyphStrokeCount": 15,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 15,
+        "kanjidicStrokeCount": 15,
+        "unionStrokeCount": 13,
+        "sumOccurrenceStrokeCount": 13,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 2,
+        "overlapPairs": []
+      },
       "directComponents": [
         "月 (glyph-0819d:o1)"
       ],
@@ -13414,6 +16566,16 @@
         "くすり"
       ],
       "strokeCount": 16,
+      "glyphStrokeCount": 16,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 16,
+        "kanjidicStrokeCount": 16,
+        "unionStrokeCount": 16,
+        "sumOccurrenceStrokeCount": 16,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "楽 (glyph-085ac:o2)",
         "艹 (glyph-085ac:o1)"
@@ -13460,6 +16622,16 @@
         "なべ"
       ],
       "strokeCount": 17,
+      "glyphStrokeCount": 17,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 17,
+        "kanjidicStrokeCount": 17,
+        "unionStrokeCount": 17,
+        "sumOccurrenceStrokeCount": 17,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "咼 (glyph-0934b:o2)",
         "金 (glyph-0934b:o1)"
@@ -13502,6 +16674,16 @@
         "しめ.す"
       ],
       "strokeCount": 18,
+      "glyphStrokeCount": 18,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 18,
+        "kanjidicStrokeCount": 18,
+        "unionStrokeCount": 17,
+        "sumOccurrenceStrokeCount": 17,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 1,
+        "overlapPairs": []
+      },
       "directComponents": [
         "見 (glyph-089b3:o5)"
       ],
@@ -13547,6 +16729,16 @@
         "かお"
       ],
       "strokeCount": 18,
+      "glyphStrokeCount": 18,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 18,
+        "kanjidicStrokeCount": 18,
+        "unionStrokeCount": 18,
+        "sumOccurrenceStrokeCount": 18,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "彦 (glyph-09854:o1)",
         "頁 (glyph-09854:o6)"
@@ -13591,6 +16783,26 @@
         "しる.す"
       ],
       "strokeCount": 19,
+      "glyphStrokeCount": 19,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 19,
+        "kanjidicStrokeCount": 19,
+        "unionStrokeCount": 19,
+        "sumOccurrenceStrokeCount": 20,
+        "overlapStrokeCount": 1,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": [
+          {
+            "components": [
+              "音",
+              "戈"
+            ],
+            "sharedStrokeIds": [
+              "kvg:08b58-s12"
+            ]
+          }
+        ]
+      },
       "directComponents": [
         "戠 (glyph-08b58:o3)",
         "言 (glyph-08b58:o1)"
@@ -13645,6 +16857,16 @@
         "こ.む"
       ],
       "strokeCount": 22,
+      "glyphStrokeCount": 22,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 22,
+        "kanjidicStrokeCount": 22,
+        "unionStrokeCount": 22,
+        "sumOccurrenceStrokeCount": 22,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "竹 (glyph-07c60:o1)",
         "龍 (glyph-07c60:o4)"
@@ -13689,6 +16911,16 @@
         "つと.める"
       ],
       "strokeCount": 11,
+      "glyphStrokeCount": 11,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 11,
+        "kanjidicStrokeCount": 11,
+        "unionStrokeCount": 11,
+        "sumOccurrenceStrokeCount": 11,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "矛 (glyph-052d9:o1)"
       ],
@@ -13744,6 +16976,16 @@
         "うれえるさま"
       ],
       "strokeCount": 6,
+      "glyphStrokeCount": 6,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 6,
+        "kanjidicStrokeCount": 6,
+        "unionStrokeCount": 6,
+        "sumOccurrenceStrokeCount": 6,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "亡 (glyph-05fd9:o2)",
         "忄 (glyph-05fd9:o1)"
@@ -13787,6 +17029,16 @@
         "わす.れる"
       ],
       "strokeCount": 7,
+      "glyphStrokeCount": 7,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 7,
+        "kanjidicStrokeCount": 7,
+        "unionStrokeCount": 7,
+        "sumOccurrenceStrokeCount": 7,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "亡 (glyph-05fd8:o1)",
         "心 (glyph-05fd8:o5)"
@@ -13837,6 +17089,16 @@
         "-ども"
       ],
       "strokeCount": 8,
+      "glyphStrokeCount": 8,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 8,
+        "kanjidicStrokeCount": 8,
+        "unionStrokeCount": 8,
+        "sumOccurrenceStrokeCount": 8,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "亻 (glyph-04f9b:o1)",
         "共 (glyph-04f9b:o2)"
@@ -13884,6 +17146,16 @@
         "こう-"
       ],
       "strokeCount": 9,
+      "glyphStrokeCount": 9,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 9,
+        "kanjidicStrokeCount": 9,
+        "unionStrokeCount": 9,
+        "sumOccurrenceStrokeCount": 9,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "申 (glyph-0795e:o2)",
         "礻 (glyph-0795e:o1)"
@@ -13930,6 +17202,16 @@
         "たから"
       ],
       "strokeCount": 10,
+      "glyphStrokeCount": 10,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 10,
+        "kanjidicStrokeCount": 10,
+        "unionStrokeCount": 10,
+        "sumOccurrenceStrokeCount": 10,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "才 (glyph-08ca1:o4)",
         "貝 (glyph-08ca1:o1)"
@@ -13981,6 +17263,16 @@
         "すみ.やか"
       ],
       "strokeCount": 10,
+      "glyphStrokeCount": 10,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 10,
+        "kanjidicStrokeCount": 10,
+        "unionStrokeCount": 10,
+        "sumOccurrenceStrokeCount": 10,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "⻌ (glyph-0901f:o5)",
         "束 (glyph-0901f:o1)"
@@ -14031,6 +17323,16 @@
         "さかしま"
       ],
       "strokeCount": 10,
+      "glyphStrokeCount": 10,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 10,
+        "kanjidicStrokeCount": 10,
+        "unionStrokeCount": 10,
+        "sumOccurrenceStrokeCount": 10,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "亻 (glyph-05012:o1)",
         "到 (glyph-05012:o2)"
@@ -14080,6 +17382,16 @@
         "ねむ.い"
       ],
       "strokeCount": 10,
+      "glyphStrokeCount": 10,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 10,
+        "kanjidicStrokeCount": 10,
+        "unionStrokeCount": 10,
+        "sumOccurrenceStrokeCount": 10,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "民 (glyph-07720:o2)",
         "目 (glyph-07720:o1)"
@@ -14109,7 +17421,7 @@
     {
       "dependencyRank": 329,
       "dependencyLayer": 1,
-      "batchKey": "needs-evidence",
+      "batchKey": "batch8",
       "nodeId": "kanji-7403",
       "character": "球",
       "hanViet": "Cầu",
@@ -14124,6 +17436,16 @@
         "たま"
       ],
       "strokeCount": 11,
+      "glyphStrokeCount": 11,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 11,
+        "kanjidicStrokeCount": 11,
+        "unionStrokeCount": 7,
+        "sumOccurrenceStrokeCount": 7,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 4,
+        "overlapPairs": []
+      },
       "directComponents": [
         "求 (glyph-07403:o2)"
       ],
@@ -14147,13 +17469,13 @@
       ],
       "legacyPrimaryId": "kanji-7403:mnemonic:component-story",
       "licensedKaiLocator": "data/characters.json#/282",
-      "classification": "needs-evidence",
-      "evidenceGapVi": "Thành phần bên trái `王` (4/11 nét) mang cờ `kvg:partial=\"true\"` trong KanjiVG; phần còn lại `求` mới chỉ phủ `7/11` nét."
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Khẳng định liên kết học tập và phân biệt thành phần dựa trên KanjiVG; chưa được owner phê duyệt."
     },
     {
       "dependencyRank": 330,
       "dependencyLayer": 1,
-      "batchKey": "needs-evidence",
+      "batchKey": "batch2",
       "nodeId": "kanji-671B",
       "character": "望",
       "hanViet": "Vọng",
@@ -14170,6 +17492,16 @@
         "もち"
       ],
       "strokeCount": 11,
+      "glyphStrokeCount": 11,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 11,
+        "kanjidicStrokeCount": 11,
+        "unionStrokeCount": 7,
+        "sumOccurrenceStrokeCount": 7,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 4,
+        "overlapPairs": []
+      },
       "directComponents": [],
       "nestedComponents": [
         "亠 (glyph-0671b:o3)",
@@ -14195,8 +17527,8 @@
       ],
       "legacyPrimaryId": "kanji-671B:mnemonic:component-story",
       "licensedKaiLocator": "data/characters.json#/265",
-      "classification": "needs-evidence",
-      "evidenceGapVi": "Thành phần đáy `王` (4/11 nét) mang cờ `kvg:partial=\"true\"` trong KanjiVG, chỉ còn `亡 + 月` phủ `7/11` nét."
+      "classification": "licensed-reuse",
+      "evidenceGapVi": "Khẳng định liên kết học tập và phân biệt thành phần dựa trên KanjiVG; chưa được owner phê duyệt."
     },
     {
       "dependencyRank": 331,
@@ -14219,6 +17551,16 @@
         "よ.せる"
       ],
       "strokeCount": 11,
+      "glyphStrokeCount": 11,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 11,
+        "kanjidicStrokeCount": 11,
+        "unionStrokeCount": 11,
+        "sumOccurrenceStrokeCount": 11,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "奇 (glyph-05bc4:o3)",
         "宀 (glyph-05bc4:o1)"
@@ -14272,6 +17614,16 @@
         "かな.しむ"
       ],
       "strokeCount": 12,
+      "glyphStrokeCount": 12,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 12,
+        "kanjidicStrokeCount": 12,
+        "unionStrokeCount": 12,
+        "sumOccurrenceStrokeCount": 12,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "心 (glyph-060b2:o4)",
         "非 (glyph-060b2:o1)"
@@ -14313,6 +17665,16 @@
         "おも.う"
       ],
       "strokeCount": 13,
+      "glyphStrokeCount": 13,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 13,
+        "kanjidicStrokeCount": 13,
+        "unionStrokeCount": 13,
+        "sumOccurrenceStrokeCount": 13,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "心 (glyph-060f3:o4)",
         "相 (glyph-060f3:o1)"
@@ -14358,6 +17720,16 @@
         "くつ"
       ],
       "strokeCount": 13,
+      "glyphStrokeCount": 13,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 13,
+        "kanjidicStrokeCount": 13,
+        "unionStrokeCount": 13,
+        "sumOccurrenceStrokeCount": 13,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "化 (glyph-09774:o5)",
         "革 (glyph-09774:o1)"
@@ -14406,6 +17778,16 @@
         "-ぎわ"
       ],
       "strokeCount": 14,
+      "glyphStrokeCount": 14,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 14,
+        "kanjidicStrokeCount": 14,
+        "unionStrokeCount": 14,
+        "sumOccurrenceStrokeCount": 14,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "⻖ (glyph-0969b:o1)",
         "祭 (glyph-0969b:o2)"
@@ -14453,6 +17835,16 @@
         "くわ.しい"
       ],
       "strokeCount": 14,
+      "glyphStrokeCount": 14,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 14,
+        "kanjidicStrokeCount": 14,
+        "unionStrokeCount": 14,
+        "sumOccurrenceStrokeCount": 14,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "米 (glyph-07cbe:o1)",
         "青 (glyph-07cbe:o2)"
@@ -14503,6 +17895,16 @@
         "しず.める"
       ],
       "strokeCount": 14,
+      "glyphStrokeCount": 14,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 14,
+        "kanjidicStrokeCount": 14,
+        "unionStrokeCount": 14,
+        "sumOccurrenceStrokeCount": 14,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "争 (glyph-09759:o4)",
         "青 (glyph-09759:o1)"
@@ -14554,6 +17956,16 @@
         "よこ"
       ],
       "strokeCount": 15,
+      "glyphStrokeCount": 15,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 15,
+        "kanjidicStrokeCount": 15,
+        "unionStrokeCount": 15,
+        "sumOccurrenceStrokeCount": 15,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "木 (glyph-06a2a:o1)",
         "黄 (glyph-06a2a:o2)"
@@ -14598,6 +18010,16 @@
         "はこ"
       ],
       "strokeCount": 15,
+      "glyphStrokeCount": 15,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 15,
+        "kanjidicStrokeCount": 15,
+        "unionStrokeCount": 15,
+        "sumOccurrenceStrokeCount": 15,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "相 (glyph-07bb1:o4)",
         "竹 (glyph-07bb1:o1)"
@@ -14645,6 +18067,16 @@
         "はた"
       ],
       "strokeCount": 16,
+      "glyphStrokeCount": 16,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 16,
+        "kanjidicStrokeCount": 16,
+        "unionStrokeCount": 16,
+        "sumOccurrenceStrokeCount": 16,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "幾 (glyph-06a5f:o2)",
         "木 (glyph-06a5f:o1)"
@@ -14705,6 +18137,16 @@
         "つ.もり"
       ],
       "strokeCount": 16,
+      "glyphStrokeCount": 16,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 16,
+        "kanjidicStrokeCount": 16,
+        "unionStrokeCount": 16,
+        "sumOccurrenceStrokeCount": 16,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "禾 (glyph-07a4d:o1)",
         "責 (glyph-07a4d:o4)"
@@ -14757,6 +18199,16 @@
         "つぎ"
       ],
       "strokeCount": 6,
+      "glyphStrokeCount": 6,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 6,
+        "kanjidicStrokeCount": 6,
+        "unionStrokeCount": 6,
+        "sumOccurrenceStrokeCount": 6,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "冫 (glyph-06b21:o1)",
         "欠 (glyph-06b21:o4)"
@@ -14796,6 +18248,16 @@
         "-ど.り"
       ],
       "strokeCount": 8,
+      "glyphStrokeCount": 8,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 8,
+        "kanjidicStrokeCount": 8,
+        "unionStrokeCount": 8,
+        "sumOccurrenceStrokeCount": 8,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "又 (glyph-053d6:o2)",
         "耳 (glyph-053d6:o1)"
@@ -14832,6 +18294,16 @@
         "まよ.う"
       ],
       "strokeCount": 9,
+      "glyphStrokeCount": 9,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 9,
+        "kanjidicStrokeCount": 9,
+        "unionStrokeCount": 9,
+        "sumOccurrenceStrokeCount": 9,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "⻌ (glyph-08ff7:o2)",
         "米 (glyph-08ff7:o1)"
@@ -14871,6 +18343,16 @@
         "う.せる"
       ],
       "strokeCount": 5,
+      "glyphStrokeCount": 5,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 5,
+        "kanjidicStrokeCount": 5,
+        "unionStrokeCount": 5,
+        "sumOccurrenceStrokeCount": 5,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "丿 (glyph-05931:o1)",
         "夫 (glyph-05931:o2)"
@@ -14911,6 +18393,16 @@
         "つが.い"
       ],
       "strokeCount": 12,
+      "glyphStrokeCount": 12,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 12,
+        "kanjidicStrokeCount": 12,
+        "unionStrokeCount": 12,
+        "sumOccurrenceStrokeCount": 12,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "田 (glyph-0756a:o4)",
         "釆 (glyph-0756a:o1)"
@@ -14950,6 +18442,16 @@
       ],
       "kunyomi": [],
       "strokeCount": 11,
+      "glyphStrokeCount": 11,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 11,
+        "kanjidicStrokeCount": 11,
+        "unionStrokeCount": 11,
+        "sumOccurrenceStrokeCount": 11,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "夫 (glyph-0898f:o1)",
         "見 (glyph-0898f:o3)"
@@ -14997,6 +18499,16 @@
         "よわい.する"
       ],
       "strokeCount": 12,
+      "glyphStrokeCount": 12,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 12,
+        "kanjidicStrokeCount": 12,
+        "unionStrokeCount": 12,
+        "sumOccurrenceStrokeCount": 12,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "止 (glyph-06b6f:o1)"
       ],
@@ -15038,6 +18550,16 @@
       ],
       "kunyomi": [],
       "strokeCount": 14,
+      "glyphStrokeCount": 14,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 14,
+        "kanjidicStrokeCount": 14,
+        "unionStrokeCount": 14,
+        "sumOccurrenceStrokeCount": 14,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "宀 (glyph-05bdf:o1)",
         "祭 (glyph-05bdf:o3)"
@@ -15084,6 +18606,16 @@
         "たよ.る"
       ],
       "strokeCount": 16,
+      "glyphStrokeCount": 16,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 16,
+        "kanjidicStrokeCount": 16,
+        "unionStrokeCount": 16,
+        "sumOccurrenceStrokeCount": 16,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "束 (glyph-0983c:o1)",
         "頁 (glyph-0983c:o5)"
@@ -15135,6 +18667,16 @@
         "-かえ.る"
       ],
       "strokeCount": 7,
+      "glyphStrokeCount": 7,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 7,
+        "kanjidicStrokeCount": 7,
+        "unionStrokeCount": 7,
+        "sumOccurrenceStrokeCount": 7,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "⻌ (glyph-08fd4:o4)",
         "反 (glyph-08fd4:o1)"
@@ -15173,6 +18715,16 @@
         "ふ.く"
       ],
       "strokeCount": 7,
+      "glyphStrokeCount": 7,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 7,
+        "kanjidicStrokeCount": 7,
+        "unionStrokeCount": 7,
+        "sumOccurrenceStrokeCount": 7,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "口 (glyph-05439:o1)",
         "欠 (glyph-05439:o2)"
@@ -15211,6 +18763,16 @@
         "たと.える"
       ],
       "strokeCount": 8,
+      "glyphStrokeCount": 8,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 8,
+        "kanjidicStrokeCount": 8,
+        "unionStrokeCount": 8,
+        "sumOccurrenceStrokeCount": 8,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "亻 (glyph-04f8b:o1)",
         "列 (glyph-04f8b:o2)"
@@ -15260,6 +18822,16 @@
         "たよ.り"
       ],
       "strokeCount": 9,
+      "glyphStrokeCount": 9,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 9,
+        "kanjidicStrokeCount": 9,
+        "unionStrokeCount": 9,
+        "sumOccurrenceStrokeCount": 9,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "亻 (glyph-04fbf:o1)",
         "更 (glyph-04fbf:o2)"
@@ -15305,6 +18877,16 @@
         "あたい"
       ],
       "strokeCount": 10,
+      "glyphStrokeCount": 10,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 10,
+        "kanjidicStrokeCount": 10,
+        "unionStrokeCount": 10,
+        "sumOccurrenceStrokeCount": 10,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "亻 (glyph-05024:o1)",
         "直 (glyph-05024:o2)"
@@ -15352,6 +18934,16 @@
         "わ.れる"
       ],
       "strokeCount": 10,
+      "glyphStrokeCount": 10,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 10,
+        "kanjidicStrokeCount": 10,
+        "unionStrokeCount": 10,
+        "sumOccurrenceStrokeCount": 10,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "皮 (glyph-07834:o3)",
         "石 (glyph-07834:o1)"
@@ -15393,6 +18985,16 @@
         "-よ.け"
       ],
       "strokeCount": 10,
+      "glyphStrokeCount": 10,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 10,
+        "kanjidicStrokeCount": 10,
+        "unionStrokeCount": 10,
+        "sumOccurrenceStrokeCount": 10,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "⻖ (glyph-09664:o1)",
         "余 (glyph-09664:o2)"
@@ -15437,6 +19039,16 @@
         "みち"
       ],
       "strokeCount": 10,
+      "glyphStrokeCount": 10,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 10,
+        "kanjidicStrokeCount": 10,
+        "unionStrokeCount": 10,
+        "sumOccurrenceStrokeCount": 10,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "⻌ (glyph-09014:o5)",
         "余 (glyph-09014:o1)"
@@ -15479,6 +19091,16 @@
         "こ"
       ],
       "strokeCount": 10,
+      "glyphStrokeCount": 10,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 10,
+        "kanjidicStrokeCount": 10,
+        "unionStrokeCount": 10,
+        "sumOccurrenceStrokeCount": 10,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "女 (glyph-05a18:o1)",
         "良 (glyph-05a18:o2)"
@@ -15523,6 +19145,16 @@
         "は.ずかしい"
       ],
       "strokeCount": 10,
+      "glyphStrokeCount": 10,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 10,
+        "kanjidicStrokeCount": 10,
+        "unionStrokeCount": 10,
+        "sumOccurrenceStrokeCount": 10,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "心 (glyph-06065:o2)",
         "耳 (glyph-06065:o1)"
@@ -15560,6 +19192,16 @@
         "そで"
       ],
       "strokeCount": 10,
+      "glyphStrokeCount": 10,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 10,
+        "kanjidicStrokeCount": 10,
+        "unionStrokeCount": 10,
+        "sumOccurrenceStrokeCount": 10,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "由 (glyph-08896:o2)",
         "衤 (glyph-08896:o1)"
@@ -15604,6 +19246,16 @@
         "さだ.める"
       ],
       "strokeCount": 11,
+      "glyphStrokeCount": 11,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 11,
+        "kanjidicStrokeCount": 11,
+        "unionStrokeCount": 10,
+        "sumOccurrenceStrokeCount": 10,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 1,
+        "overlapPairs": []
+      },
       "directComponents": [
         "斤 (glyph-065ad:o3)"
       ],
@@ -15644,6 +19296,16 @@
         "ほ.しい"
       ],
       "strokeCount": 11,
+      "glyphStrokeCount": 11,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 11,
+        "kanjidicStrokeCount": 11,
+        "unionStrokeCount": 11,
+        "sumOccurrenceStrokeCount": 11,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "欠 (glyph-06b32:o5)",
         "谷 (glyph-06b32:o1)"
@@ -15687,6 +19349,16 @@
         "た.てる"
       ],
       "strokeCount": 11,
+      "glyphStrokeCount": 11,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 11,
+        "kanjidicStrokeCount": 11,
+        "unionStrokeCount": 11,
+        "sumOccurrenceStrokeCount": 11,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "才 (glyph-09589:o4)",
         "門 (glyph-09589:o1)"
@@ -15728,6 +19400,16 @@
         "むく.いる"
       ],
       "strokeCount": 12,
+      "glyphStrokeCount": 12,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 12,
+        "kanjidicStrokeCount": 12,
+        "unionStrokeCount": 12,
+        "sumOccurrenceStrokeCount": 12,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "幸 (glyph-05831:o1)"
       ],
@@ -15778,6 +19460,16 @@
         "さ.く"
       ],
       "strokeCount": 12,
+      "glyphStrokeCount": 12,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 12,
+        "kanjidicStrokeCount": 12,
+        "unionStrokeCount": 12,
+        "sumOccurrenceStrokeCount": 12,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "刂 (glyph-05272:o7)",
         "害 (glyph-05272:o1)"
@@ -15822,6 +19514,16 @@
         "みなと"
       ],
       "strokeCount": 12,
+      "glyphStrokeCount": 12,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 12,
+        "kanjidicStrokeCount": 12,
+        "unionStrokeCount": 12,
+        "sumOccurrenceStrokeCount": 12,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "巷 (glyph-06e2f:o2)",
         "氵 (glyph-06e2f:o1)"
@@ -15869,6 +19571,16 @@
         "み.たす"
       ],
       "strokeCount": 12,
+      "glyphStrokeCount": 12,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 12,
+        "kanjidicStrokeCount": 12,
+        "unionStrokeCount": 12,
+        "sumOccurrenceStrokeCount": 12,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "氵 (glyph-06e80:o1)"
       ],
@@ -15917,6 +19629,16 @@
         "-たま.え"
       ],
       "strokeCount": 12,
+      "glyphStrokeCount": 12,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 12,
+        "kanjidicStrokeCount": 12,
+        "unionStrokeCount": 12,
+        "sumOccurrenceStrokeCount": 12,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "合 (glyph-07d66:o2)",
         "糸 (glyph-07d66:o1)"
@@ -15959,6 +19681,16 @@
       ],
       "kunyomi": [],
       "strokeCount": 12,
+      "glyphStrokeCount": 12,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 12,
+        "kanjidicStrokeCount": 12,
+        "unionStrokeCount": 12,
+        "sumOccurrenceStrokeCount": 12,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "庄 (glyph-07ca7:o2)",
         "米 (glyph-07ca7:o1)"
@@ -16007,6 +19739,16 @@
         "わなな.く"
       ],
       "strokeCount": 13,
+      "glyphStrokeCount": 13,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 13,
+        "kanjidicStrokeCount": 13,
+        "unionStrokeCount": 13,
+        "sumOccurrenceStrokeCount": 13,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "単 (glyph-06226:o1)",
         "戈 (glyph-06226:o8)"
@@ -16063,6 +19805,16 @@
         "わずらわ.しい"
       ],
       "strokeCount": 13,
+      "glyphStrokeCount": 13,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 13,
+        "kanjidicStrokeCount": 13,
+        "unionStrokeCount": 13,
+        "sumOccurrenceStrokeCount": 13,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "娄 (glyph-06570:o1)",
         "攵 (glyph-06570:o4)"
@@ -16111,6 +19863,16 @@
         "-お.き"
       ],
       "strokeCount": 13,
+      "glyphStrokeCount": 13,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 13,
+        "kanjidicStrokeCount": 13,
+        "unionStrokeCount": 13,
+        "sumOccurrenceStrokeCount": 13,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "直 (glyph-07f6e:o2)",
         "罒 (glyph-07f6e:o1)"
@@ -16155,6 +19917,16 @@
         "つみ"
       ],
       "strokeCount": 13,
+      "glyphStrokeCount": 13,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 13,
+        "kanjidicStrokeCount": 13,
+        "unionStrokeCount": 13,
+        "sumOccurrenceStrokeCount": 13,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "罒 (glyph-07f6a:o1)",
         "非 (glyph-07f6a:o2)"
@@ -16190,6 +19962,16 @@
       ],
       "kunyomi": [],
       "strokeCount": 14,
+      "glyphStrokeCount": 14,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 14,
+        "kanjidicStrokeCount": 14,
+        "unionStrokeCount": 14,
+        "sumOccurrenceStrokeCount": 14,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "寅 (glyph-06f14:o2)",
         "氵 (glyph-06f14:o1)"
@@ -16243,6 +20025,16 @@
         "もち"
       ],
       "strokeCount": 14,
+      "glyphStrokeCount": 15,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 15,
+        "kanjidicStrokeCount": 14,
+        "unionStrokeCount": 15,
+        "sumOccurrenceStrokeCount": 15,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "⻞ (glyph-0990c:o1)",
         "耳 (glyph-0990c:o2)"
@@ -16281,6 +20073,16 @@
         "よ.る"
       ],
       "strokeCount": 15,
+      "glyphStrokeCount": 15,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 15,
+        "kanjidicStrokeCount": 15,
+        "unionStrokeCount": 15,
+        "sumOccurrenceStrokeCount": 15,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "⻌ (glyph-09078:o8)",
         "巽 (glyph-09078:o1)"
@@ -16326,6 +20128,16 @@
         "たし.かめる"
       ],
       "strokeCount": 15,
+      "glyphStrokeCount": 15,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 15,
+        "kanjidicStrokeCount": 15,
+        "unionStrokeCount": 15,
+        "sumOccurrenceStrokeCount": 15,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "寉 (glyph-078ba:o3)",
         "石 (glyph-078ba:o1)"
@@ -16375,6 +20187,16 @@
         "たた.える"
       ],
       "strokeCount": 15,
+      "glyphStrokeCount": 15,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 15,
+        "kanjidicStrokeCount": 15,
+        "unionStrokeCount": 15,
+        "sumOccurrenceStrokeCount": 15,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "貝 (glyph-08cdb:o6)"
       ],
@@ -16424,6 +20246,26 @@
       ],
       "kunyomi": [],
       "strokeCount": 18,
+      "glyphStrokeCount": 18,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 18,
+        "kanjidicStrokeCount": 18,
+        "unionStrokeCount": 18,
+        "sumOccurrenceStrokeCount": 19,
+        "overlapStrokeCount": 1,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": [
+          {
+            "components": [
+              "音",
+              "戈"
+            ],
+            "sharedStrokeIds": [
+              "kvg:08077-s11"
+            ]
+          }
+        ]
+      },
       "directComponents": [
         "戠 (glyph-08077:o2)",
         "耳 (glyph-08077:o1)"
@@ -16477,6 +20319,16 @@
         "-にく.い"
       ],
       "strokeCount": 18,
+      "glyphStrokeCount": 18,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 18,
+        "kanjidicStrokeCount": 18,
+        "unionStrokeCount": 18,
+        "sumOccurrenceStrokeCount": 18,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "隹 (glyph-096e3:o6)"
       ],
@@ -16525,6 +20377,16 @@
         "たぐ.い"
       ],
       "strokeCount": 18,
+      "glyphStrokeCount": 18,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 18,
+        "kanjidicStrokeCount": 18,
+        "unionStrokeCount": 18,
+        "sumOccurrenceStrokeCount": 18,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "頁 (glyph-0985e:o4)"
       ],
@@ -16575,6 +20437,16 @@
         "-ねがい"
       ],
       "strokeCount": 19,
+      "glyphStrokeCount": 19,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 19,
+        "kanjidicStrokeCount": 19,
+        "unionStrokeCount": 19,
+        "sumOccurrenceStrokeCount": 19,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "原 (glyph-09858:o1)",
         "頁 (glyph-09858:o8)"
@@ -16630,6 +20502,16 @@
         "つま"
       ],
       "strokeCount": 12,
+      "glyphStrokeCount": 12,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 12,
+        "kanjidicStrokeCount": 12,
+        "unionStrokeCount": 12,
+        "sumOccurrenceStrokeCount": 12,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "取 (glyph-06700:o2)",
         "日 (glyph-06700:o1)"
@@ -16672,6 +20554,16 @@
       ],
       "kunyomi": [],
       "strokeCount": 13,
+      "glyphStrokeCount": 13,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 13,
+        "kanjidicStrokeCount": 13,
+        "unionStrokeCount": 13,
+        "sumOccurrenceStrokeCount": 13,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "次 (glyph-08cc7:o1)",
         "貝 (glyph-08cc7:o6)"
@@ -16720,6 +20612,16 @@
         "ぬす.み"
       ],
       "strokeCount": 11,
+      "glyphStrokeCount": 11,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 11,
+        "kanjidicStrokeCount": 11,
+        "unionStrokeCount": 11,
+        "sumOccurrenceStrokeCount": 11,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "次 (glyph-076d7:o1)",
         "皿 (glyph-076d7:o6)"
@@ -16761,6 +20663,16 @@
         "なぞ"
       ],
       "strokeCount": 16,
+      "glyphStrokeCount": 17,
+      "unionStrokeCoverage": {
+        "glyphStrokeCount": 17,
+        "kanjidicStrokeCount": 16,
+        "unionStrokeCount": 17,
+        "sumOccurrenceStrokeCount": 17,
+        "overlapStrokeCount": 0,
+        "uncoveredStrokeCount": 0,
+        "overlapPairs": []
+      },
       "directComponents": [
         "言 (glyph-08b0e:o1)",
         "迷 (glyph-08b0e:o3)"

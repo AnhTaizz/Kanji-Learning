@@ -74,7 +74,7 @@
 | 51 | 0 | `batch2` | 働 | Động | 13 | — | 十、千、力、動、重 | 0 | 動 | 亻 (glyph-050cd:o1, variant) |
 | 52 | 0 | `batch2` | 認 | Nhận | 14 | — | 口、心、言 | 0 | 忍 | — |
 | 53 | 0 | `batch2` | 増 | Tăng | 14 | — | 土、日、田 | 0 | 曽 | 土 (glyph-05897:o1, variant) |
-| 54 | 0 | `needs-evidence` | 様 | Dạng | 14 | — | 木 | 0 | 羊 | 氺 (glyph-069d8:o5, variant), 氺 (glyph-069d8:o5, partial) |
+| 54 | 0 | `batch2` | 様 | Dạng | 14 | — | 木 | 0 | 羊 | 氺 (glyph-069d8:o5, variant), 氺 (glyph-069d8:o5, partial) |
 | 55 | 0 | `batch2` | 誤 | Ngộ | 14 | — | 八、口、言 | 0 | 呉 | — |
 | 56 | 0 | `batch2` | 慣 | Quán | 14 | — | 八、目 | 0 | 貫 | 忄 (glyph-06163:o1, variant), 毋 (glyph-06163:o3, partial) |
 | 57 | 0 | `batch2` | 頭 | Đầu | 16 | — | 八、口、目 | 0 | 豆 | — |
@@ -154,7 +154,7 @@
 | 131 | 0 | `batch7` | 処 | Xử | 5 | — | — | 0 | — | — |
 | 132 | 0 | `batch3` | 任 | Nhậm | 6 | — | — | 0 | — | 亻 (glyph-04efb:o1, variant) |
 | 133 | 0 | `batch5` | 守 | Thủ | 6 | — | — | 0 | — | — |
-| 134 | 0 | `needs-evidence` | 声 | Thanh | 7 | — | — | 0 | — | 士 (glyph-058f0:o1, variant) |
+| 134 | 0 | `batch3` | 声 | Thanh | 7 | — | — | 0 | — | 士 (glyph-058f0:o1, variant) |
 | 135 | 0 | `batch5` | 戻 | Lệ | 7 | — | 大 | 0 | — | — |
 | 136 | 0 | `batch6` | 制 | Chế | 8 | — | 牛 | 0 | — | 刂 (glyph-05236:o5, variant) |
 | 137 | 0 | `batch7` | 受 | Thụ | 8 | — | — | 0 | — | ⺤ (glyph-053d7:o2, variant) |
@@ -163,7 +163,7 @@
 | 140 | 0 | `batch7` | 妻 | Thê | 8 | — | 女 | 0 | — | ⺕ (glyph-059bb:o2, variant) |
 | 141 | 0 | `batch7` | 要 | Yếu | 9 | — | 女 | 0 | — | 覀 (glyph-08981:o1, variant) |
 | 142 | 0 | `batch4` | 乗 | Thừa | 9 | — | 十、千、木 | 0 | — | — |
-| 143 | 0 | `needs-evidence` | 段 | Đoạn | 9 | — | — | 0 | — | — |
+| 143 | 0 | `batch6` | 段 | Đoạn | 9 | — | — | 0 | — | — |
 | 144 | 0 | `batch5` | 連 | Liên | 10 | — | 車 | 0 | — | — |
 | 145 | 0 | `batch7` | 留 | Lưu | 10 | — | 田 | 0 | — | 卯 (glyph-07559:o1, variant) |
 | 146 | 0 | `batch3` | 息 | Tức | 10 | — | 心、目、自 | 0 | — | — |
@@ -257,7 +257,7 @@
 | 234 | 0 | `batch3` | 挨 | Ai | 10 | — | 大、天 | 0 | — | 扌 (glyph-06328:o1, variant) |
 | 235 | 0 | `batch5` | 部 | Bộ | 11 | — | 口、立 | 0 | — | ⻏ (glyph-090e8:o6, variant) |
 | 236 | 0 | `batch6` | 経 | Kinh | 11 | — | 土 | 0 | — | — |
-| 237 | 0 | `needs-evidence` | 現 | Hiện | 11 | — | 見、目 | 0 | — | 王 (glyph-073fe:o1, partial) |
+| 237 | 0 | `batch7` | 現 | Hiện | 11 | — | 見、目 | 0 | — | 王 (glyph-073fe:o1, partial) |
 | 238 | 0 | `batch5` | 都 | Đô | 11 | — | 土、日、者 | 0 | — | ⻏ (glyph-090fd:o5, variant), 耂 (glyph-090fd:o2, partial) |
 | 239 | 0 | `batch5` | 進 | Tiến | 11 | — | — | 0 | — | 亻 (glyph-09032:o2, variant) |
 | 240 | 0 | `batch7` | 産 | Sản | 11 | — | 生、立 | 0 | — | — |
@@ -289,7 +289,7 @@
 | 266 | 0 | `batch5` | 達 | Đạt | 12 | — | 土 | 0 | — | — |
 | 267 | 0 | `batch5` | 富 | Phú | 12 | — | 一、口、田 | 0 | — | — |
 | 268 | 0 | `batch8` | 覚 | Giác | 12 | — | 見、目 | 0 | — | — |
-| 269 | 0 | `needs-evidence` | 散 | Tán | 12 | — | 月 | 0 | — | 攵 (glyph-06563:o3, variant) |
+| 269 | 0 | `batch4` | 散 | Tán | 12 | — | 月 | 0 | — | 攵 (glyph-06563:o3, variant) |
 | 270 | 0 | `batch6` | 絶 | Tuyệt | 12 | — | 色 | 0 | — | 𠂊 (glyph-07d76:o3, variant) |
 | 271 | 0 | `batch8` | 等 | Đẳng | 12 | — | 土 | 0 | — | 竹 (glyph-07b49:o1, variant) |
 | 272 | 0 | `batch6` | 勤 | Cần | 12 | — | 一、三、力 | 0 | — | 艹 (glyph-052e4:o2, variant), 菫 (glyph-052e4:o1, variant) |
@@ -349,8 +349,8 @@
 | 326 | 1 | `batch5` | 速 | Tốc | 10 | 束 | 木、口 | 0 | 束 | — |
 | 327 | 1 | `batch3` | 倒 | Đảo | 10 | 到 | 土 | 0 | 到 | 亻 (glyph-05012:o1, variant), 刂 (glyph-05012:o6, variant) |
 | 328 | 1 | `batch6` | 眠 | Miên | 10 | 民 | 目 | 0 | 民 | 氏 (glyph-07720:o3, variant) |
-| 329 | 1 | `needs-evidence` | 球 | Cầu | 11 | 求 | — | 0 | 求 | 氺 (glyph-07403:o3, variant), 王 (glyph-07403:o1, partial) |
-| 330 | 1 | `needs-evidence` | 望 | Vọng | 11 | 亡 | 月 | 0 | 亡 | 匸 (glyph-0671b:o4, variant), 王 (glyph-0671b:o7, partial) |
+| 329 | 1 | `batch8` | 球 | Cầu | 11 | 求 | — | 0 | 求 | 氺 (glyph-07403:o3, variant), 王 (glyph-07403:o1, partial) |
+| 330 | 1 | `batch2` | 望 | Vọng | 11 | 亡 | 月 | 0 | 亡 | 匸 (glyph-0671b:o4, variant), 王 (glyph-0671b:o7, partial) |
 | 331 | 1 | `batch5` | 寄 | Kí | 11 | 可 | 一、大、口 | 0 | 奇 | 大 (glyph-05bc4:o4, variant) |
 | 332 | 1 | `batch3` | 悲 | Bi | 12 | 非 | 心 | 0 | 非 | — |
 | 333 | 1 | `batch3` | 想 | Tưởng | 13 | 相 | 木、心、目 | 0 | 相 | — |

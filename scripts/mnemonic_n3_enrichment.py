@@ -539,7 +539,7 @@ def compile_n3_item(spec, inputs, resolver, sources, batch_tag):
         'imageExceptionVi': image_exc,
         'limitationsVi': spec['limitationsVi'],
         'japaneseCompatibility': None,
-        'supersedes': {'id': leg0_id, 'revision': 1},
+        'supersedes': spec.get('supersedesSpec') or {'id': leg0_id, 'revision': 1},
         'derivation': {
             'sourceRef': source_ref,
             'originalTextSha256': mc.digest(src_excerpt['textVi'].encode('utf8')),
@@ -635,11 +635,13 @@ def render_dependency_markdown(dep_doc):
 
 
 def render_phonetic_markdown(phon_doc):
+    ne_ph = '、'.join(phon_doc['eligibleInNeedsEvidenceChars'])
+    ne_note = f" + `{phon_doc['eligibleClaimCount'] - phon_doc['eligibleInCandidatesClaimCount']}` claim trên `{len(phon_doc['eligibleInNeedsEvidenceChars'])}` chữ giữ ở `needs-evidence`: `{ne_ph}`" if ne_ph else ' (`0` claim bị giữ ở `needs-evidence`)'
     lines = [
         '# Báo cáo họ biểu âm có nguồn (N3) — Phase 10.5D.3',
         '',
         f"- **Tổng trích xuất thô N3 (`kanji-db-data` + `kanjium`):** `{phon_doc['rawClaimCount']}` mục.",
-        f"- **Đủ điều kiện `phonetic-relationship`:** `{phon_doc['eligibleClaimCount']}` claim trên **`{len(phon_doc['eligibleUniqueN3Chars'])}` chữ N3** (`{phon_doc['eligibleInCandidatesClaimCount']}` claim trên `{len(phon_doc['eligibleInCandidatesUniqueChars'])}` chữ thuộc 8 batch candidate + `{phon_doc['eligibleClaimCount'] - phon_doc['eligibleInCandidatesClaimCount']}` claim trên `{len(phon_doc['eligibleInNeedsEvidenceChars'])}` chữ giữ ở `needs-evidence`: `{'、'.join(phon_doc['eligibleInNeedsEvidenceChars'])}`).",
+        f"- **Đủ điều kiện `phonetic-relationship`:** `{phon_doc['eligibleClaimCount']}` claim trên **`{len(phon_doc['eligibleUniqueN3Chars'])}` chữ N3** (`{phon_doc['eligibleInCandidatesClaimCount']}` claim trên `{len(phon_doc['eligibleInCandidatesUniqueChars'])}` chữ thuộc 8 batch candidate{ne_note}).",
         f"- **Bị loại do không thỏa điều kiện nguồn + KanjiVG + On overlap:** `{phon_doc['ineligibleClaimCount']}` mục.",
         '',
         '## Chuẩn 5 phân biệt quan hệ',
@@ -744,8 +746,51 @@ def render_structural_confusable_markdown(sc_doc):
     for f in sc_doc['majorStructuralFamilies']:
         mems = ' '.join(f"{m['character']}{'' if m['direct'] else '*'}" for m in f['members'])
         lines.append(f"| {f['component']} | {f['componentLevel']} | {f['n3MemberCount']} | {na.escape_md(mems)} |")
-    lines += ['', '*Ghi chú:* Dấu `*` biểu thị thành phần xuất hiện ở mức lồng nhau (`direct: false`), giữ nguyên phân biệt với quan hệ biểu âm (`n3-phonetic-families.json`).', '']
+    lines += [
+        '',
+        '## 4. Kiểm tra khả năng đối chiếu qua Comparison hiện có (không phát triển UI mới)',
+        '',
+        '- **9 nhóm dễ nhầm biên tập (`data/learning-curated.json`):** Toàn bộ chữ N3 trong các nhóm này (`未・末`, `王`, `石`, `太`, `由・申`, `全`, `晴・情`, `打`) đều mang mẹo gợi nhớ hoặc đối chiếu đặc điểm nét phân biệt rõ ràng khi mở song song trong Comparison (`未` ngang trên ngắn vs `末` ngang trên dài; `石` ngang trên đầu nét phẩy vs `右` ngang cắt nét phẩy; `太` chấm giữa dưới vs `大` không chấm & `犬` chấm trên phải; `全` dưới mái `人` không có 2 chấm như `金`; `由` sổ nhô đỉnh vs `申` sổ xuyên 2 đầu).',
+        '- **205 cặp tương đồng từ `kanji-db-data/data/similar-kanji.tsv`:** Giữ hoàn toàn trong lớp dữ liệu `similar-kanji` (`one-part` / `two-parts`), không tự động biến thành quan hệ `phonetic-relationship` hay `semantic-relationship`.',
+        '',
+        '*Ghi chú:* Dấu `*` biểu thị thành phần xuất hiện ở mức lồng nhau (`direct: false`), giữ nguyên phân biệt với quan hệ biểu âm (`n3-phonetic-families.json`).',
+        '',
+    ]
     return '\n'.join(lines)
+
+
+def compute_union_stroke_coverage(item, rec, resolver):
+    """Compute exact union stroke coverage vs occurrence sum so shared-junction strokes are never double-counted."""
+    nid = item['nodeId']
+    dos = resolver.dossier(nid)
+    occ_map = {o['occurrenceId']: o for o in dos['components']}
+    glyph = resolver.glyphs[nid]
+    all_strokes = {s['id'] for s in glyph['strokes']}
+    union_s = set()
+    sum_s = 0
+    comp_sets = []
+    overlap_details = []
+    for a in item['anchorSpans']:
+        if a['referenceKind'] == 'target':
+            continue
+        ss = set().union(*(set(occ_map[oid]['strokeIds']) for oid in a['occurrenceIds']))
+        for prev_ch, prev_ss in comp_sets:
+            inter = ss & prev_ss
+            if inter:
+                mc.require(not (ss <= prev_ss) and not (prev_ss <= ss), f'Nested subset anchor overlap in {rec["character"]}: {prev_ch} vs {a["character"]}')
+                overlap_details.append({'components': [prev_ch, a['character']], 'sharedStrokeIds': sorted(inter)})
+        comp_sets.append((a['character'], ss))
+        sum_s += len(ss)
+        union_s |= ss
+    return {
+        'glyphStrokeCount': len(all_strokes),
+        'kanjidicStrokeCount': rec['strokeCount'],
+        'unionStrokeCount': len(union_s),
+        'sumOccurrenceStrokeCount': sum_s,
+        'overlapStrokeCount': sum_s - len(union_s),
+        'uncoveredStrokeCount': len(all_strokes) - len(union_s),
+        'overlapPairs': overlap_details,
+    }
 
 
 def render_review_markdown(doc):
@@ -777,55 +822,103 @@ def render_review_markdown(doc):
 
     lines += [
         '',
-        f"<details><summary>Chi tiết kỹ thuật ({len(doc['rows'])} candidate — ID, nguồn &amp; giới hạn)</summary>",
+        f"<details><summary>Chi tiết kỹ thuật ({len(doc['rows'])} candidate — ID, bản v1 bảo toàn, nguồn &amp; giới hạn)</summary>",
         '',
-        '| # | Kanji (`nodeId`) | Trạng thái | ID candidate | Nguồn &amp; Giới hạn |',
-        '| --- | --- | --- | --- | --- |',
+        '| # | Kanji (`nodeId`) | Trạng thái | ID candidate | Bản v1 được bảo toàn | Nguồn &amp; Giới hạn |',
+        '| --- | --- | --- | --- | --- | --- |',
     ]
     for idx, r in enumerate(doc['rows'], 1):
         srcs = ', '.join(f"`{s['sourceId']}` (`{s['locator']}`)" for s in r['sourceRefs'])
-        lines.append(f"| {idx} | **{r['character']}** (`{r['nodeId']}`) | `{r['editorialStatus']}` | `{r['proposedCandidateId']}` | {srcs} — {na.escape_md(r['limitationsVi'])} |")
+        prior_id = f"`{r['supersededCandidateId']}`" if r.get('supersededCandidateId') else '—'
+        lines.append(f"| {idx} | **{r['character']}** (`{r['nodeId']}`) | `{r['editorialStatus']}` | `{r['proposedCandidateId']}` | {prior_id} | {srcs} — {na.escape_md(r['limitationsVi'])} |")
     lines += ['', '</details>', '']
+    return '\n'.join(lines)
+
+
+def render_before_after_markdown(summary_doc):
+    edits = summary_doc['beforeAfterEdits']
+    resolved = summary_doc['resolvedFromNeedsEvidence']
+    lines = [
+        '# Bảng Before / After — Final N3 Editorial Review (Phase 10.5D.3)',
+        '',
+        f"- **Tổng candidate chỉnh sửa (`edited-review`):** `{len(edits)}` chữ (toàn bộ `26` bản v1 cũ được bảo toàn nguyên văn với ID bất biến trong `priorCandidates` và nối `supersedes`).",
+        f"- **Giải quyết thêm từ `needs-evidence` (`resolved-needs-evidence`):** `{len(resolved)}` chữ (`望・様・声・散・段・現・球`, `0` partial anchor; trong đó `望・様・球` đối chiếu tiền lệ đã xuất bản `理` còn `現` đối xứng trực tiếp `理`).",
+        f"- **Giữ nguyên không đổi từ v1 (`retained-v1`):** `{summary_doc['retainedUnchangedCount']}` chữ.",
+        f"- **Giữ tại `needs-evidence`:** `{summary_doc['needsEvidenceCount']}` chữ (`表・飛・馬・師・舞・僅`).",
+        '',
+        f'## 1. Bảng Before / After cho {len(edits)} câu đã chỉnh sửa',
+        '',
+        '| # | Batch | Chữ | Before (v1 được bảo toàn + ID) | After (v2 biên tập lại + ID mới) | Lý do chỉnh sửa |',
+        '| ---: | --- | :---: | --- | --- | --- |',
+    ]
+    for i, e in enumerate(edits, 1):
+        lines.append(
+            f"| {i} | `{e['batchKey']}` | **{e['character']}** | {na.escape_md(e['beforeTextVi'])}<br>`{e['beforeId']}` | {na.escape_md(e['afterTextVi'])}<br>`{e['afterId']}` | {na.escape_md(e['reasonVi'])} |"
+        )
+    lines += [
+        '',
+        f'## 2. {len(resolved)} chữ được giải quyết từ `needs-evidence` (`resolved-needs-evidence`)',
+        '',
+        '| # | Batch | Chữ | Node ID | Candidate đề xuất (`resolved-needs-evidence`) | Căn cứ KanjiVG & biểu âm nguồn (0 partial) |',
+        '| ---: | --- | :---: | --- | --- | --- |',
+    ]
+    for i, r in enumerate(resolved, 1):
+        lines.append(f"| {i} | `{r['batchKey']}` | **{r['character']}** | `{r['nodeId']}` | {na.escape_md(r['textVi'])}<br>`{r['id']}` | {na.escape_md(r['reasonVi'])} |")
+    lines.append('')
     return '\n'.join(lines)
 
 
 def render_needs_evidence_markdown(editorial_doc, audit_doc, extracts, resolver):
     ne = editorial_doc['retainedNeedsEvidence']
     by_nid = {r['nodeId']: r for r in audit_doc['dossiers']}
+    resolved_chars = ['望', '様', '声', '散', '段', '現', '球']
     lines = [
         '# Khoảng trống chứng cứ N3 (`needs-evidence`) & Backlog N5–N4 (`無・飲・飯・鳥`) — Phase 10.5D.3',
         '',
-        f"- **Tổng N3 giữ tại `needs-evidence`:** `{len(ne)}/387` chữ (giữ trạng thái trung thực vì thiếu thành phần đầy đủ hoặc cụm nét chính chưa gán nhãn trong KanjiVG; không nới lỏng `primary_eligible`).",
-        '- **Backlog N5–N4 (`無・飲・飯・鳥`):** Giữ nguyên trạng thái `needs-evidence` ở N5/N4; chỉ bổ sung chứng cứ đối chiếu phát hiện được trong tập N3 mà không tự động mở khóa hay nới chuẩn.',
+        f"- **Kết quả rà soát Final Editorial Review:** Đã giải quyết thành công **`7/13`** chữ sang candidate `component-association` hợp lệ không dùng partial anchor (`望・様・声・散・段・現・球`), đưa số chữ N3 giữ lại `needs-evidence` xuống còn **`{len(ne)}/387`** chữ (`表・飛・馬・師・舞・僅`).",
+        '- **Không nới lỏng tiêu chuẩn:** Không giả lập full occurrence từ `kvg:partial="true"`, không nới lỏng `primary_eligible`, và vẫn giữ `無・飲・飯・鳥` ở `needs-evidence`.',
         '',
-        f'## 1. {len(ne)} chữ N3 giữ trạng thái `needs-evidence`',
+        '## 1. 7 chữ N3 vừa được giải quyết (`resolved-needs-evidence`, `0` partial anchor)',
         '',
-        '| Chữ | Node ID | Số nét | Định vị KanjiVG | Phân tích khoảng trống cấu trúc / nguồn | Ghi chú biểu âm nguồn |',
-        '| :---: | --- | ---: | --- | --- | --- |',
+        '- **Đối chiếu tiền lệ đã xuất bản `理` (`kanji-7406`, `10.5b-approved-1`):** `理` đạt `7/11` nét full (`里`, `63.6%`) + mô tả trực quan 4 nét ngọc bên trái (`partial 王` không gắn anchor) và giữ biểu âm nguồn `里 (リ)`.',
+        '- Trên cùng nguyên tắc không gắn partial anchor:',
+        '  - **現** (`11s`): `見` full `7/11` nét (`63.6%`) + mô tả 4 nét ngọc bên trái (đối xứng trực tiếp `理`).',
+        '  - **球** (`11s`): `求` full `7/11` nét (`63.6%`) + mô tả 4 nét ngọc bên trái + giữ 2 biểu âm nguồn `求 [キュウ]`.',
+        '  - **望** (`11s`): `亡 + 月` full `7/11` nét (`63.6%`) + mô tả 4 nét bậc vương bên dưới + giữ biểu âm nguồn `亡 [ボウ・モウ]`.',
+        '  - **様** (`14s`): `木 + 羊` full `10/14` nét (`71.4%`) + mô tả 4 nét nước tỏa góc dưới phải (`partial 氺` không gắn anchor) + giữ biểu âm nguồn `羊 [ヨウ]`.',
+        '  - **散** (`12s`): `月 + 攵` full `8/12` nét (`66.7%`) + mô tả 4 nét giàn cỏ góc trên trái (`s1..s4`).',
+        '  - **声** (`7s`): `士` full `3/7` nét (`42.9%`) + mô tả chính xác 4 nét khung hộp phía dưới (`s4..s7`).',
+        '  - **段** (`9s`): `殳` full `4/9` nét (`44.4%`) + mô tả chính xác 5 nét xếp bậc thang bên trái (`s1..s5`).',
+        '',
+        f'## 2. {len(ne)} chữ N3 giữ trạng thái `needs-evidence`',
+        '',
+        '| Chữ | Node ID | KANJIDIC2 / KanjiVG SVG | Full Union | Định vị KanjiVG | Phân tích khoảng trống cấu trúc & ghi chú |',
+        '| :---: | --- | :---: | :---: | --- | --- |',
     ]
     for item in ne:
         nid = item['nodeId']
         d = by_nid[nid]
         g = resolver.glyphs[nid]
+        dos = resolver.dossier(nid)
+        all_s = {s['id'] for s in g['strokes']}
+        full_s = set().union(*(set(c['strokeIds']) for c in dos['components'] if not c['partial'] and c['character']))
         kvg = f"data/upstream/kanjivg.zip#kanji/{g['filename']}"
-        ph_list = [
-            f"{p['component']} ({'/'.join(p['literalOnOverlap'])}, {p['sourceId']}, elig={p['eligibleForPhoneticRelationship']})"
-            for p in (extracts['kanjiDbData']['phoneticClaims'] + extracts['kanjium']['phoneticClaims'])
-            if p['subjectNodeId'] == nid
-        ]
-        ph_s = '; '.join(ph_list) or '—'
-        lines.append(f"| {item['character']} | `{nid}` | {d['strokeCount']} | `{na.escape_md(kvg)}` | {na.escape_md(item['reasonVi'])} | {na.escape_md(ph_s)} |")
+        stroke_col = f"{d['strokeCount']} / {len(all_s)}"
+        union_col = f"{len(full_s)}/{len(all_s)} ({len(full_s)*100/len(all_s):.1f}%)"
+        lines.append(f"| {item['character']} | `{nid}` | {stroke_col} | {union_col} | `{na.escape_md(kvg)}` | {na.escape_md(item['reasonVi'])} |")
 
     lines += [
         '',
-        '## 2. Kết quả nghiên cứu bổ sung cho Backlog N5–N4 từ tập N3 (không nới lỏng kiểm định)',
+        '- **Lưu ý riêng cho `僅` (`kanji-50C5`):** Tồn tại sai lệch độ đếm nét giữa `data/kanji.json` (`12` nét theo KANJIDIC2) và `kanjivg.zip#kanji/050c5.svg` (`13` nét `s1..s13`, trong đó hợp các thành phần full chỉ phủ `8/13` nét = `61.5%`, bỏ trống cụm 5 nét `s6..s10`). Cần giữ `needs-evidence` để bảo toàn tính trung thực dữ liệu.',
         '',
-        '| Chữ (Cấp) | Node ID | Khoảng trống hiện tại | Bằng chứng đối chiếu mới ghi nhận trong N3 | Kết luận xử lý |',
+        '## 3. Kết quả nghiên cứu bổ sung cho Backlog N5–N4 từ tập N3 (không nới lỏng kiểm định)',
+        '',
+        '| Chữ (Cấp) | Node ID | Khoảng trống hiện tại | Bằng chứng đối chiếu mới ghi nhận trong N3 & tiền lệ `理` | Kết luận xử lý |',
         '| :---: | --- | --- | --- | --- |',
-        '| **無** (N5) | `kanji-7121` | `kvg:07121-g1` (8/12 nét) không mang nhãn thành phần; bên dưới có `灬` (`var=True`, 4s). | Chữ N3 **舞** (`kanji-821E`, 15s) dùng đúng cụm 6 nét trên không nhãn tương tự (`kvg:0821e-g1`); còn **馬・点・然・熱** dùng `灬` full không partial. | Giữ cả `無` và `舞` tại `needs-evidence`; có thể mở khóa sau nếu owner bổ sung chứng cứ SVG/cấp phép `simple-glyph` không ép buộc. |',
-        '| **飲** (N4) | `kanji-98F2` | `飠` bên trái (`kvg:098f2-g1`, 8/12 nét) mang cờ `kvg:partial="true"`, chỉ có `欠` (4s) là full. | Tập N3 cung cấp 5 chữ dùng `欠` (4s) full không partial (`次・欲・資・盗・吹`), khẳng định vướng mắc duy nhất của `飲` nằm ở cờ `partial` của `飠`. | Giữ `飲` ở `needs-evidence` theo quy tắc cấm partial anchor. |',
-        '| **飯** (N4) | `kanji-98EF` | `飠` (`8/12` nét) mang `kvg:partial="true"`, dù `反` mang nguồn biểu âm `[ハン]`. | Chữ N3 **返** (`kanji-8FD4`, 7s) cung cấp `反` (4s) hoàn chỉnh, xác nhận khoảng trống duy nhất của `飯` vẫn là `飠` (`partial`). | Giữ `飯` ở `needs-evidence`. |',
-        '| **鳥** (N4) | `kanji-9CE5` | 7 nét thân chim không có node thành phần KanjiVG; chỉ có `灬` (4s) ở đáy. | Chữ N3 **鳴** (`kanji-9CF4`, 14s) chứa nguyên khối **鳥** full không partial (`glyph-09cf4:o2`, 11/11 nét) cạnh `口` (3s). | Chứng minh `鳥` là khối đơn vị hợp lệ khi làm thành phần trong `鳴`, nhưng bản thân `鳥` (11 nét) vẫn thiếu phân rã KanjiVG nên giữ `needs-evidence`. |',
+        '| **無** (N5) | `kanji-7121` | `kvg:07121-g1` (8/12 nét) không mang nhãn thành phần; bên dưới có `灬` (`var=True`, 4s). | Chữ N3 **舞** (`kanji-821E`, 15s) dùng đúng cụm 6 nét trên không nhãn tương tự (`kvg:0821e-g1`); còn **馬・点・然・熱** dùng `灬` full không partial. | Giữ cả `無` và `舞` tại `needs-evidence`. |',
+        '| **飲** (N4) | `kanji-98F2` | `飠` bên trái (`kvg:098f2-g1`, 8/12 nét = 66.7%) mang cờ `kvg:partial="true"`, phần full chỉ có `欠` (`4/12` = 33.3%). | Tập N3 có 5 chữ dùng `欠` (4s) full (`次・欲・資・盗・吹`). Khác với `理/現/球/望` (chỉ 4/11 nét `王` partial, còn >=63.6% full), ở `飲` có tới 8/12 nét bên trái là partial. | Giữ `飲` ở `needs-evidence` để tránh biến 8 nét phức tạp thành stroke cue phỏng đoán. |',
+        '| **飯** (N4) | `kanji-98EF` | `飠` (`8/12` nét = 66.7%) mang `kvg:partial="true"`, phần full chỉ có `反` (`4/12` = 33.3%) dù `反` có biểu âm `[ハン]`. | Chữ N3 **返** (`kanji-8FD4`, 7s) dùng `反` (4s) hoàn chỉnh, xác nhận vướng mắc duy nhất của `飯` là khối `飠` partial 8 nét chiếm 2/3 chữ. | Giữ `飯` ở `needs-evidence`. |',
+        '| **鳥** (N4) | `kanji-9CE5` | 7 nét thân chim không có node thành phần KanjiVG; chỉ có `灬` (`4/11` = 36.4%) ở đáy. | Chữ N3 **鳴** (`kanji-9CF4`, 14s) chứa nguyên khối **鳥** full không partial (`glyph-09cf4:o2`, 11/11 nét) cạnh `口` (3s). | `鳥` dùng được làm thành phần trong `鳴`, nhưng bản thân `鳥` thiếu phân rã KanjiVG nên giữ `needs-evidence`. |',
         '',
     ]
     return '\n'.join(lines)
@@ -834,29 +927,32 @@ def render_needs_evidence_markdown(editorial_doc, audit_doc, extracts, resolver)
 def render_workload_markdown(summary_doc):
     c = summary_doc['classificationCounts387']
     r = summary_doc['sourceReuse']
+    sc = summary_doc['strokeCoverageStats']
     lines = [
-        '# Thống kê nguồn & Khối lượng biên tập N3 — Phase 10.5D.3',
+        '# Thống kê nguồn & Khối lượng biên tập N3 — Phase 10.5D.3 (Final Editorial Review)',
         '',
-        f"- **Phạm vi N3:** `{summary_doc['totalN3']}` chữ (`{summary_doc['candidateCount']}` candidate mới trong 8 batch DAG + `{summary_doc['needsEvidenceCount']}` giữ `needs-evidence`).",
+        f"- **Phạm vi N3:** `{summary_doc['totalN3']}` chữ (`{summary_doc['candidateCount']}` candidate active trong 8 batch DAG gồm `{summary_doc['retainedUnchangedCount']}` `retained-v1` + `{summary_doc['editedCount']}` `edited-review` + `{len(summary_doc['resolvedFromNeedsEvidence'])}` `resolved-needs-evidence`, cùng `{summary_doc['needsEvidenceCount']}` giữ `needs-evidence`).",
+        f"- **Bản v1 được bảo toàn bất biến trong `priorCandidates`:** `{summary_doc['preservedPriorCount']}` revision.",
         f"- **Thay đổi bản đã xuất bản:** `{summary_doc['publishedPrimaryChanges']}` · **Phê duyệt tự động:** `{summary_doc['automaticApprovals']}` · **External LLM API calls:** `{summary_doc['externalLlmApiCalls']}`.",
         f"- **Liên kết kiến thức N5–N4 đã duyệt:** `{summary_doc['n3WithApprovedN5N4LinksCount']}/387` chữ N3 sử dụng ít nhất 1 thành phần N5-83 hoặc N4-166 đã xuất bản.",
         '',
-        '## Phân bố 8 batch review (`<= 48` chữ / batch)',
+        '## Phân bố 8 batch review (`<= 50` chữ / batch)',
         '',
-        '| Batch | Manifest | Số chữ | Trọng tâm |',
+        '| Batch | Manifest | Candidate active (+ v1 bảo toàn) | Trọng tâm |',
         '| --- | --- | ---: | --- |',
     ]
     for k in BATCH_KEYS:
         b = summary_doc['batchCounts'][k]
-        lines.append(f"| `{k}` | `{b['manifestVersion']}` | {b['count']} | {na.escape_md(b['titleVi'])} |")
+        lines.append(f"| `{k}` | `{b['manifestVersion']}` | {b['count']} (+{b['preservedPriorCount']}) | {na.escape_md(b['titleVi'])} |")
     lines += [
         '',
-        f"## Thống kê tái sử dụng nguồn (`{summary_doc['candidateCount']}` candidate mới)",
+        f"## Thống kê tái sử dụng nguồn & Phủ nét hợp nhất (`{summary_doc['candidateCount']}` candidate active)",
         '',
         f"- Biên tập tái sử dụng từ legacy project (`data/mnemonics-curated.json` & `data/enrichment-batches/10.4-mnemonics-*.tsv`): **`{r['derive-from-legacy']}`** chữ.",
         f"- Biên tập tái sử dụng từ nguồn mở `licensed-kai` (CC BY 4.0, đối chiếu nghĩa Nhật KANJIDIC2 & nét KanjiVG): **`{r['derive-from-licensed-kai']}`** chữ.",
         f"- Tỷ trọng loại candidate: `{summary_doc['candidateCategoryCounts']['component-association']}` `component-association` + `{summary_doc['candidateCategoryCounts']['shape-image']}` `shape-image` (`19` `simple-glyph`, `3` `no-useful-decomposition`).",
-        f"- Anchor `mnemonic-association`: `{summary_doc['mnemonicAssociationAnchorCount']}` · Claim biểu âm nguồn N3 (`kanji-db-data` + `kanjium`): `{summary_doc['eligiblePhoneticClaimsInCandidates']}` claim trên `{summary_doc['eligiblePhoneticUniqueCharsInCandidates']}` chữ candidate (ngoài ra còn `4` claim trên `3` chữ `球・望・様` giữ ở `needs-evidence`).",
+        f"- Anchor `mnemonic-association`: `{summary_doc['mnemonicAssociationAnchorCount']}` · Claim biểu âm nguồn N3 (`kanji-db-data` + `kanjium`): **`{summary_doc['eligiblePhoneticClaimsInCandidates']}/132`** claim trên trọn vẹn **`{summary_doc['eligiblePhoneticUniqueCharsInCandidates']}/73`** chữ N3 (`0` claim bị kẹt ở `needs-evidence`).",
+        f"- **Kiểm soát phủ nét hợp nhất (`component-association`):** `{sc['componentAssociationCount']}` chữ có tổng hợp nét rời `{sc['totalUnionStrokes']}/{sc['totalGlyphStrokes']}` (`overlapPairsCount: {sc['overlappingCandidatesCount']}` chữ giao đúng 1 nét nối khớp tại ranh giới bộ thủ; `0` chữ lồng tập con).",
         f"- Phân loại audit 387 chữ: `retain: {c['retain']}`, `format: {c['format']}`, `licensed-reuse: {c['licensed-reuse']}`, `editorial-rework: {c['editorial-rework']}`, `shape-image: {c['shape-image']}`, `needs-evidence: {c['needs-evidence']}`.",
         '',
     ]
@@ -890,18 +986,36 @@ def build_outputs(root=ROOT):
     phon_doc = build_phonetic_family_report(bundle, resolver, extracts, pub_nids, all_candidate_nids, set(ne_map.keys()))
     sc_doc = build_structural_and_confusable_report(bundle, resolver, extracts, inputs['learningCurated'], phon_doc)
 
+    all_prior_items = []
+    before_after_edits = []
+    resolved_rows = []
     batch_rows_all = {}
     manifests = {}
     review_docs = {}
     reuse_counts = collections.Counter()
     cat_counts = collections.Counter()
     cand_by_nid = {}
+    stroke_cov_by_nid = {}
 
     for batch_key in BATCH_KEYS:
         bcfg = editorial['batches'][batch_key]
         specs = bcfg['candidates']
+        prior_specs = bcfg.get('priorCandidates', [])
         mc.require(1 <= len(specs) <= 50, f'{batch_key} must have 1..50 candidates (got {len(specs)})')
-        batch_sources = build_n3_batch_sources(root, inputs, specs, batch_key)
+        batch_sources = build_n3_batch_sources(root, inputs, specs + prior_specs, batch_key)
+
+        prior_items = []
+        prior_by_nid = {}
+        for pspec in prior_specs:
+            pnid = pspec['nodeId']
+            mc.require(pnid not in prior_by_nid, f'Duplicate prior candidate node {pnid} in {batch_key}')
+            pitem, _ = compile_n3_item(pspec, inputs, resolver, batch_sources, batch_key)
+            if pspec.get('preservedPriorId'):
+                mc.require(pitem['id'] == pspec['preservedPriorId'], f'Prior ID mismatch for {pspec["character"]}')
+            mc.require(pitem['review']['status'] == 'candidate' and pitem['review']['decisionRef'] == '', f'Prior auto-approval forbidden: {pspec["character"]}')
+            prior_items.append(pitem)
+            prior_by_nid[pnid] = pitem
+            all_prior_items.append(pitem)
 
         items = []
         rels = []
@@ -918,6 +1032,35 @@ def build_outputs(root=ROOT):
             mc.require(item['review']['status'] == 'candidate' and item['review']['decisionRef'] == '', f'Auto-approval forbidden: {ch}')
             mc.require(item['shapeReview']['status'] == 'candidate' and item['shapeReview']['decisionRef'] == '', f'Auto shape-approval forbidden: {ch}')
             mc.require(mc.primary_eligible(item, ch, resolver, publishing=False), f'Candidate fails primary_eligible: {ch}')
+
+            cov = compute_union_stroke_coverage(item, rec, resolver)
+            stroke_cov_by_nid[nid] = cov
+
+            ed_status = spec.get('editorialStatus', 'retained-v1')
+            sup_id = None
+            if ed_status == 'edited-review':
+                mc.require(nid in prior_by_nid, f'Missing preserved prior v1 for edited {ch}')
+                sup_id = prior_by_nid[nid]['id']
+                mc.require(item['supersedes'] == {'id': sup_id, 'revision': 1} and item['id'] != sup_id, f'Invalid supersedes on edited {ch}')
+                before_after_edits.append({
+                    'batchKey': batch_key,
+                    'nodeId': nid,
+                    'character': ch,
+                    'beforeId': sup_id,
+                    'beforeTextVi': prior_by_nid[nid]['textVi'],
+                    'afterId': item['id'],
+                    'afterTextVi': item['textVi'],
+                    'reasonVi': spec['reasonVi'],
+                })
+            elif ed_status == 'resolved-needs-evidence':
+                resolved_rows.append({
+                    'batchKey': batch_key,
+                    'nodeId': nid,
+                    'character': ch,
+                    'id': item['id'],
+                    'textVi': item['textVi'],
+                    'reasonVi': spec['reasonVi'],
+                })
 
             cand_by_nid[nid] = (item, reuse_kind, spec)
             reuse_counts[reuse_kind] += 1
@@ -943,7 +1086,9 @@ def build_outputs(root=ROOT):
                 'itemClassification': item['classification'],
                 'imageBasis': spec.get('imageBasis', ''),
                 'reuseKind': reuse_kind,
-                'editorialStatus': 'candidate',
+                'editorialStatus': ed_status,
+                'supersededCandidateId': sup_id,
+                'unionStrokeCoverage': cov,
                 'mnemonicAssociationAnchors': [
                     f"{a['conceptVi']} ({a['character']})"
                     for a in item['anchorSpans']
@@ -967,6 +1112,7 @@ def build_outputs(root=ROOT):
         rows.sort(key=lambda r: r['dependencyRank'])
         order_idx = {r['nodeId']: i for i, r in enumerate(rows)}
         items.sort(key=lambda it: order_idx[it['nodeId']])
+        prior_items.sort(key=lambda it: order_idx[it['nodeId']])
 
         manifest = {
             'schemaVersion': 1,
@@ -978,7 +1124,7 @@ def build_outputs(root=ROOT):
             'scopeLevels': ['N3'],
             'batchNodeIds': [r['nodeId'] for r in rows],
             'sources': batch_sources,
-            'items': items,
+            'items': prior_items + items,
             'preferences': {},
             'relationshipAssertions': rels,
         }
@@ -1030,6 +1176,8 @@ def build_outputs(root=ROOT):
             'onyomi': rec.get('onyomi', []),
             'kunyomi': rec.get('kunyomi', []),
             'strokeCount': rec['strokeCount'],
+            'glyphStrokeCount': len(resolver.glyphs[nid]['strokes']),
+            'unionStrokeCoverage': stroke_cov_by_nid.get(nid),
             'directComponents': dep_row['directFullComps'],
             'nestedComponents': dep_row['nestedFullComps'],
             'variantFlags': dep_row['variantFlags'],
@@ -1053,7 +1201,7 @@ def build_outputs(root=ROOT):
         'dossiers': audit_dossiers,
     }
     mc.require(sum(audit_doc['classificationCounts'].values()) == 387, 'Audit must cover exact 387 N3')
-    mc.require(len(cand_by_nid) == 374 and len(ne_map) == 13, 'Expected 374 candidates + 13 needs-evidence')
+    mc.require(len(cand_by_nid) == 381 and len(ne_map) == 6, 'Expected 381 active candidates + 6 needs-evidence')
 
     # Verify official multi-batch catalog pipeline compatibility against live Release #9 baseline (9 published + 8 draft N3)
     published_manifests = [mc.read(root / m['path']) for m in inputs['registry']['manifests']]
@@ -1065,11 +1213,27 @@ def build_outputs(root=ROOT):
     mc.require(res['enrichment']['publishedByLevel'] == {'N4': 166, 'N5': 83}, 'Published level distribution drifted')
     mc.require(catalog_out['catalogVersion'] == '10.5d2-n4-batch5-approved', 'Catalog version drifted')
 
+    comp_assoc_covs = [
+        stroke_cov_by_nid[nid]
+        for nid, (it, _, _) in cand_by_nid.items()
+        if it['classification'] == 'component-association'
+    ]
+    stroke_cov_stats = {
+        'componentAssociationCount': len(comp_assoc_covs),
+        'totalUnionStrokes': sum(c['unionStrokeCount'] for c in comp_assoc_covs),
+        'totalSumOccurrenceStrokes': sum(c['sumOccurrenceStrokeCount'] for c in comp_assoc_covs),
+        'totalGlyphStrokes': sum(c['glyphStrokeCount'] for c in comp_assoc_covs),
+        'overlappingCandidatesCount': sum(1 for c in comp_assoc_covs if c['overlapStrokeCount'] > 0),
+    }
+
     summary_doc = {
         'schemaVersion': 1,
-        'phase': '10.5D.3-n3-mnemonic-enrichment',
+        'phase': '10.5D.3-final-n3-editorial-review',
         'totalN3': 387,
         'candidateCount': len(cand_by_nid),
+        'preservedPriorCount': len(all_prior_items),
+        'editedCount': len(before_after_edits),
+        'retainedUnchangedCount': len(cand_by_nid) - len(before_after_edits) - len(resolved_rows),
         'needsEvidenceCount': len(ne_map),
         'classificationCounts387': audit_doc['classificationCounts'],
         'candidateCategoryCounts': dict(cat_counts),
@@ -1080,11 +1244,15 @@ def build_outputs(root=ROOT):
         'eligiblePhoneticUniqueCharsInCandidates': sum(1 for rows in batch_rows_all.values() for r in rows if r['phoneticClaimsCount'] > 0),
         'curatedConfusionGroupsTouchingN3': sc_doc['curatedConfusionGroupCount'],
         'algorithmicSimilarCharsInN3': sc_doc['algorithmicSimilarCharCount'],
+        'strokeCoverageStats': stroke_cov_stats,
+        'beforeAfterEdits': before_after_edits,
+        'resolvedFromNeedsEvidence': resolved_rows,
         'batchCounts': {
             k: {
                 'manifestVersion': manifests[k]['manifestVersion'],
                 'titleVi': editorial['batches'][k]['titleVi'],
                 'count': len(manifests[k]['batchNodeIds']),
+                'preservedPriorCount': len(editorial['batches'][k].get('priorCandidates', [])),
             }
             for k in BATCH_KEYS
         },
@@ -1104,6 +1272,7 @@ def build_outputs(root=ROOT):
         'docs/research/phase10.5d3/N3_STRUCTURAL_AND_CONFUSABLE_GROUPS.md': render_structural_confusable_markdown(sc_doc),
         'docs/research/phase10.5d3/n3-enrichment-summary.json': na.encode_json(summary_doc),
         'docs/research/phase10.5d3/WORKLOAD_AND_SOURCES_N3.md': render_workload_markdown(summary_doc),
+        'docs/research/phase10.5d3/N3_BEFORE_AFTER_EDITS.md': render_before_after_markdown(summary_doc),
         'docs/research/phase10.5d3/N3_NEEDS_EVIDENCE_AND_BACKLOG.md': render_needs_evidence_markdown(editorial, audit_doc, extracts, resolver),
     }
     for k in BATCH_KEYS:
@@ -1133,6 +1302,9 @@ def main():
             'filesWritten': len(outputs),
             'totalN3': summary_doc['totalN3'],
             'candidateCount': summary_doc['candidateCount'],
+            'preservedPriorCount': summary_doc['preservedPriorCount'],
+            'editedCount': summary_doc['editedCount'],
+            'resolvedNeedsEvidenceCount': len(summary_doc['resolvedFromNeedsEvidence']),
             'needsEvidenceCount': summary_doc['needsEvidenceCount'],
             'classificationCounts387': summary_doc['classificationCounts387'],
             'sourceReuse': summary_doc['sourceReuse'],
@@ -1154,6 +1326,9 @@ def main():
         'mode': 'check',
         'filesChecked': len(outputs),
         'candidateCount': summary_doc['candidateCount'],
+        'preservedPriorCount': summary_doc['preservedPriorCount'],
+        'editedCount': summary_doc['editedCount'],
+        'resolvedNeedsEvidenceCount': len(summary_doc['resolvedFromNeedsEvidence']),
         'needsEvidenceCount': summary_doc['needsEvidenceCount'],
         'automaticApprovals': 0,
         'publishedPrimaryChanges': 0,

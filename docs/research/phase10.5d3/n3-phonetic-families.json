@@ -85,7 +85,7 @@
     "頂",
     "頭"
   ],
-  "eligibleInCandidatesClaimCount": 128,
+  "eligibleInCandidatesClaimCount": 132,
   "eligibleInCandidatesUniqueChars": [
     "供",
     "係",
@@ -122,7 +122,9 @@
     "景",
     "晴",
     "最",
+    "望",
     "格",
+    "様",
     "横",
     "機",
     "泳",
@@ -131,6 +133,7 @@
     "済",
     "渡",
     "猫",
+    "球",
     "疲",
     "登",
     "眠",
@@ -158,11 +161,7 @@
     "頂",
     "頭"
   ],
-  "eligibleInNeedsEvidenceChars": [
-    "望",
-    "様",
-    "球"
-  ],
+  "eligibleInNeedsEvidenceChars": [],
   "ineligibleClaimCount": 88,
   "families": [
     {
@@ -315,7 +314,7 @@
             "モウ"
           ],
           "occurrenceId": "glyph-0671b:o2",
-          "status": "needs-evidence",
+          "status": "candidate",
           "sources": [
             "kanjium (data/source_files/kanjidict.txt#line=2568)"
           ]
@@ -1572,7 +1571,7 @@
             "キュウ"
           ],
           "occurrenceId": "glyph-07403:o2",
-          "status": "needs-evidence",
+          "status": "candidate",
           "sources": [
             "kanji-db-data (data/phonetic-series.tsv#line=3762)",
             "kanjium (data/source_files/kanjidict.txt#line=539)"
@@ -1874,7 +1873,7 @@
             "ヨウ"
           ],
           "occurrenceId": "glyph-069d8:o3",
-          "status": "needs-evidence",
+          "status": "candidate",
           "sources": [
             "kanjium (data/source_files/kanjidict.txt#line=2771)"
           ]

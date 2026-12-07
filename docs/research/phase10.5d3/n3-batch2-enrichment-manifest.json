@@ -4,7 +4,7 @@
   "releaseCatalogVersion": null,
   "baselineCommit": "791d3eec339726b7773190df06a68d4efd7295ce",
   "legacySha256": "fee9300e00ccdfb6962dc4b912b29c35e22c25d2643f817aaabf0c2390872753",
-  "sourceRegistrySha256": "367a99c175e53638b209f64bcdf2bf420e2e74fb0d24c41624744eeee3fbba56",
+  "sourceRegistrySha256": "ee80109b685b22557a90ee3870a53c779c7fcda03ff3d924184f6579f11856b8",
   "scopeLevels": [
     "N3"
   ],
@@ -50,13 +50,15 @@
     "kanji-50CD",
     "kanji-8A8D",
     "kanji-5897",
+    "kanji-69D8",
     "kanji-8AA4",
     "kanji-6163",
     "kanji-982D",
     "kanji-8AE6",
     "kanji-512A",
     "kanji-8B66",
-    "kanji-8B70"
+    "kanji-8B70",
+    "kanji-671B"
   ],
   "sources": {
     "project-legacy-n3-batch2": {
@@ -214,6 +216,10 @@
         "line 25 / 疲 / componentStory": {
           "character": "疲",
           "textVi": "疒 phủ 皮: tưởng tượng cơ thể chùng xuống dưới một lớp áo nặng."
+        },
+        "line 7 / 様 / componentStory": {
+          "character": "様",
+          "textVi": "木 ở trái, phần phải có 羊 và những nét tỏa xuống: tưởng tượng cùng một thân cây được tạo nhiều dáng khác nhau."
         }
       },
       "files": {
@@ -286,6 +292,10 @@
         "data/characters.json#/674": {
           "character": "抱",
           "textVi": "Bàn tay (扌) bao bọc (包) ấp ủ → 'ôm, ấp ủ' = 抱."
+        },
+        "data/characters.json#/265": {
+          "character": "望",
+          "textVi": "Bậc vương (王) đứng cao, dõi theo vầng trăng (月) nơi xa khuất (亡) → 'ngóng trông' = 望."
         }
       },
       "files": {
@@ -299,6 +309,301 @@
     }
   },
   "items": [
+    {
+      "id": "kanji-7A0B:mnemonic:10.5b:fad79085d4dc59b8",
+      "revision": 1,
+      "nodeId": "kanji-7A0B",
+      "textVi": "Từng bó lúa (禾) được kiểm trình bày (呈) rõ ràng theo từng chặng và mức độ (程).",
+      "kind": "mnemonic-association",
+      "labelVi": "Cấu tạo & gợi hình",
+      "origin": "assistant-editorial",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n3-batch2",
+          "locator": "data/characters.json#/701"
+        }
+      ],
+      "sourceChangeVi": "Biên tập tiếng Việt có kiểm chứng KanjiVG và nghĩa tiếng Nhật KANJIDIC2 từ bản gốc Kai (CC BY 4.0); Giữ anchor biểu âm 呈 (テイ) + 禾 = 12/12 nét.",
+      "anchorSpans": [
+        {
+          "startCodepoint": 8,
+          "endCodepoint": 15,
+          "conceptVi": "lúa",
+          "character": "禾",
+          "referenceKind": "physical-component",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "07a0b.svg#kvg:07a0b-g1"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-07a0b:o1"
+          ]
+        },
+        {
+          "startCodepoint": 26,
+          "endCodepoint": 39,
+          "conceptVi": "trình bày",
+          "character": "呈",
+          "referenceKind": "mnemonic-association",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "07a0b.svg#kvg:07a0b-g4"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-07a0b:o4"
+          ]
+        },
+        {
+          "startCodepoint": 67,
+          "endCodepoint": 77,
+          "conceptVi": "mức độ",
+          "character": "程",
+          "referenceKind": "target",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjidic2",
+              "locator": "程"
+            }
+          ],
+          "occurrenceIds": []
+        }
+      ],
+      "relationships": [
+        {
+          "type": "phonetic-relationship",
+          "subject": "kanji-7A0B",
+          "object": "呈",
+          "glyphId": "glyph-07a0b",
+          "occurrenceId": "glyph-07a0b:o4",
+          "sourceGroupIds": [
+            "kvg:07a0b-g4"
+          ],
+          "partial": false,
+          "variant": false,
+          "evidenceRefs": [
+            {
+              "sourceId": "kanji-db-data",
+              "locator": "data/phonetic-series.tsv#line=1446"
+            }
+          ],
+          "explicitClaim": "Phonetic relationship in the pinned selected Japanese table; literal present-day On overlap checked separately. Not a semantic role or historical etymology.",
+          "locale": "Japanese",
+          "status": "source-claim",
+          "targetReadings": [
+            "テイ"
+          ],
+          "componentReadings": [
+            "テイ"
+          ]
+        },
+        {
+          "type": "phonetic-relationship",
+          "subject": "kanji-7A0B",
+          "object": "呈",
+          "glyphId": "glyph-07a0b",
+          "occurrenceId": "glyph-07a0b:o4",
+          "sourceGroupIds": [
+            "kvg:07a0b-g4"
+          ],
+          "partial": false,
+          "variant": false,
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjium",
+              "locator": "data/source_files/kanjidict.txt#line=1968"
+            }
+          ],
+          "explicitClaim": "Phonetic relationship in the pinned selected Japanese table; literal present-day On overlap checked separately. Not a semantic role or historical etymology.",
+          "locale": "Japanese",
+          "status": "source-claim",
+          "targetReadings": [
+            "テイ"
+          ],
+          "componentReadings": [
+            "テイ"
+          ]
+        }
+      ],
+      "review": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner approval pending",
+        "date": "2026-12-07",
+        "decisionRef": "",
+        "rationaleVi": "Giữ anchor biểu âm 呈 (テイ) + 禾 = 12/12 nét."
+      },
+      "classification": "component-association",
+      "shapeLinkVi": "Kết nối thành phần trực quan KanjiVG (12/12 nét) tạo hình ảnh gắn trực tiếp với nghĩa.",
+      "shapeReview": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner shape review pending",
+        "date": "2026-12-07",
+        "decisionRef": "",
+        "coverage": "sufficient",
+        "reconstructionVi": "Tái tạo 12/12 nét qua 禾 (5 nét), 呈 (7 nét).",
+        "usefulAnchorOccurrenceIds": [
+          "glyph-07a0b:o1",
+          "glyph-07a0b:o4"
+        ],
+        "featureStrokeIds": [],
+        "imageBasis": ""
+      },
+      "imageExceptionVi": "",
+      "limitationsVi": "Khẳng định liên kết học tập và phân biệt thành phần dựa trên KanjiVG; chưa được owner phê duyệt.",
+      "japaneseCompatibility": null,
+      "supersedes": {
+        "id": "kanji-7A0B:mnemonic:component-story",
+        "revision": 1
+      },
+      "derivation": {
+        "sourceRef": {
+          "sourceId": "licensed-kai-n3-batch2",
+          "locator": "data/characters.json#/701"
+        },
+        "originalTextSha256": "d37053b5c855f312b8f0ea5ec0e90f3598168d2fe81353c6d1bc944c52668e8b",
+        "modificationsVi": "Biên tập tiếng Việt có kiểm chứng KanjiVG và nghĩa tiếng Nhật KANJIDIC2 từ bản gốc Kai (CC BY 4.0); Giữ anchor biểu âm 呈 (テイ) + 禾 = 12/12 nét."
+      }
+    },
+    {
+      "id": "kanji-8AA4:mnemonic:10.5b:3437bbcc8774cf33",
+      "revision": 1,
+      "nodeId": "kanji-8AA4",
+      "textVi": "Lời nói (言) buột miệng cất lên (呉) thiếu suy nghĩ rất dễ gây nhầm lẫn sai sót (誤).",
+      "kind": "mnemonic-association",
+      "labelVi": "Cấu tạo & gợi hình",
+      "origin": "assistant-editorial",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n3-batch2",
+          "locator": "line 13 / 誤 / componentStory"
+        }
+      ],
+      "sourceChangeVi": "Biên tập lại câu mẹo tiếng Việt từ bản ghi dự án (CC BY-SA 4.0), đối chiếu cấu trúc KanjiVG và nghĩa KANJIDIC2; Giữ anchor biểu âm 呉 (ゴ) + 言 = 14/14 nét.",
+      "anchorSpans": [
+        {
+          "startCodepoint": 0,
+          "endCodepoint": 11,
+          "conceptVi": "Lời nói",
+          "character": "言",
+          "referenceKind": "physical-component",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "08aa4.svg#kvg:08aa4-g1"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-08aa4:o1"
+          ]
+        },
+        {
+          "startCodepoint": 23,
+          "endCodepoint": 34,
+          "conceptVi": "cất lên",
+          "character": "呉",
+          "referenceKind": "mnemonic-association",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "08aa4.svg#kvg:08aa4-g3"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-08aa4:o3"
+          ]
+        },
+        {
+          "startCodepoint": 70,
+          "endCodepoint": 81,
+          "conceptVi": "sai sót",
+          "character": "誤",
+          "referenceKind": "target",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjidic2",
+              "locator": "誤"
+            }
+          ],
+          "occurrenceIds": []
+        }
+      ],
+      "relationships": [
+        {
+          "type": "phonetic-relationship",
+          "subject": "kanji-8AA4",
+          "object": "呉",
+          "glyphId": "glyph-08aa4",
+          "occurrenceId": "glyph-08aa4:o3",
+          "sourceGroupIds": [
+            "kvg:08aa4-g3"
+          ],
+          "partial": false,
+          "variant": false,
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjium",
+              "locator": "data/source_files/kanjidict.txt#line=829"
+            }
+          ],
+          "explicitClaim": "Phonetic relationship in the pinned selected Japanese table; literal present-day On overlap checked separately. Not a semantic role or historical etymology.",
+          "locale": "Japanese",
+          "status": "source-claim",
+          "targetReadings": [
+            "ゴ"
+          ],
+          "componentReadings": [
+            "ゴ"
+          ]
+        }
+      ],
+      "review": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner approval pending",
+        "date": "2026-12-07",
+        "decisionRef": "",
+        "rationaleVi": "Giữ anchor biểu âm 呉 (ゴ) + 言 = 14/14 nét."
+      },
+      "classification": "component-association",
+      "shapeLinkVi": "Kết nối thành phần trực quan KanjiVG (14/14 nét) tạo hình ảnh gắn trực tiếp với nghĩa.",
+      "shapeReview": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner shape review pending",
+        "date": "2026-12-07",
+        "decisionRef": "",
+        "coverage": "sufficient",
+        "reconstructionVi": "Tái tạo 14/14 nét qua 言 (7 nét), 呉 (7 nét).",
+        "usefulAnchorOccurrenceIds": [
+          "glyph-08aa4:o1",
+          "glyph-08aa4:o3"
+        ],
+        "featureStrokeIds": [],
+        "imageBasis": ""
+      },
+      "imageExceptionVi": "",
+      "limitationsVi": "Khẳng định liên kết học tập và phân biệt thành phần dựa trên KanjiVG; chưa được owner phê duyệt.",
+      "japaneseCompatibility": null,
+      "supersedes": {
+        "id": "kanji-8AA4:mnemonic:component-story",
+        "revision": 1
+      },
+      "derivation": {
+        "sourceRef": {
+          "sourceId": "project-legacy-n3-batch2",
+          "locator": "line 13 / 誤 / componentStory"
+        },
+        "originalTextSha256": "8b4f0a1144294f9d20053a9613ca4a594cb794b31e2e6a87a2e6244d7e20ec97",
+        "modificationsVi": "Biên tập lại câu mẹo tiếng Việt từ bản ghi dự án (CC BY-SA 4.0), đối chiếu cấu trúc KanjiVG và nghĩa KANJIDIC2; Giữ anchor biểu âm 呉 (ゴ) + 言 = 14/14 nét."
+      }
+    },
     {
       "id": "kanji-653E:mnemonic:10.5b:7076e3c28961b453",
       "revision": 1,
@@ -5845,10 +6150,10 @@
       }
     },
     {
-      "id": "kanji-7A0B:mnemonic:10.5b:fad79085d4dc59b8",
+      "id": "kanji-7A0B:mnemonic:10.5b:dbb1616e1193a047",
       "revision": 1,
       "nodeId": "kanji-7A0B",
-      "textVi": "Từng bó lúa (禾) được kiểm trình bày (呈) rõ ràng theo từng chặng và mức độ (程).",
+      "textVi": "Từng bó lúa (禾) đem dâng trình (呈) theo từng chặng rõ ràng cho thấy mức độ (程).",
       "kind": "mnemonic-association",
       "labelVi": "Cấu tạo & gợi hình",
       "origin": "assistant-editorial",
@@ -5859,7 +6164,7 @@
           "locator": "data/characters.json#/701"
         }
       ],
-      "sourceChangeVi": "Biên tập tiếng Việt có kiểm chứng KanjiVG và nghĩa tiếng Nhật KANJIDIC2 từ bản gốc Kai (CC BY 4.0); Giữ anchor biểu âm 呈 (テイ) + 禾 = 12/12 nét.",
+      "sourceChangeVi": "Biên tập tiếng Việt có kiểm chứng KanjiVG và nghĩa tiếng Nhật KANJIDIC2 từ bản gốc Kai (CC BY 4.0); Sửa cụm gượng ép `\"kiểm trình bày\"`, giữ nguyên biểu âm nguồn `呈 (テイ)`.",
       "anchorSpans": [
         {
           "startCodepoint": 8,
@@ -5878,9 +6183,9 @@
           ]
         },
         {
-          "startCodepoint": 26,
-          "endCodepoint": 39,
-          "conceptVi": "trình bày",
+          "startCodepoint": 20,
+          "endCodepoint": 34,
+          "conceptVi": "dâng trình",
           "character": "呈",
           "referenceKind": "mnemonic-association",
           "evidenceRefs": [
@@ -5894,8 +6199,8 @@
           ]
         },
         {
-          "startCodepoint": 67,
-          "endCodepoint": 77,
+          "startCodepoint": 68,
+          "endCodepoint": 78,
           "conceptVi": "mức độ",
           "character": "程",
           "referenceKind": "target",
@@ -5970,10 +6275,10 @@
         "reviewer": "coding-assistant; owner approval pending",
         "date": "2026-12-07",
         "decisionRef": "",
-        "rationaleVi": "Giữ anchor biểu âm 呈 (テイ) + 禾 = 12/12 nét."
+        "rationaleVi": "Sửa cụm gượng ép `\"kiểm trình bày\"`, giữ nguyên biểu âm nguồn `呈 (テイ)`."
       },
       "classification": "component-association",
-      "shapeLinkVi": "Kết nối thành phần trực quan KanjiVG (12/12 nét) tạo hình ảnh gắn trực tiếp với nghĩa.",
+      "shapeLinkVi": "Gắn full 禾 (5s) + 呈 (7s) = 12/12 nét; giữ biểu âm nguồn 呈 (テイ).",
       "shapeReview": {
         "status": "candidate",
         "authority": "assistant-screening",
@@ -5981,7 +6286,7 @@
         "date": "2026-12-07",
         "decisionRef": "",
         "coverage": "sufficient",
-        "reconstructionVi": "Tái tạo 12/12 nét qua 禾 (5 nét), 呈 (7 nét).",
+        "reconstructionVi": "Phủ trọn 12/12 nét với tiếng Việt tự nhiên và liên kết biểu âm 呈.",
         "usefulAnchorOccurrenceIds": [
           "glyph-07a0b:o1",
           "glyph-07a0b:o4"
@@ -5993,7 +6298,7 @@
       "limitationsVi": "Khẳng định liên kết học tập và phân biệt thành phần dựa trên KanjiVG; chưa được owner phê duyệt.",
       "japaneseCompatibility": null,
       "supersedes": {
-        "id": "kanji-7A0B:mnemonic:component-story",
+        "id": "kanji-7A0B:mnemonic:10.5b:fad79085d4dc59b8",
         "revision": 1
       },
       "derivation": {
@@ -6002,7 +6307,7 @@
           "locator": "data/characters.json#/701"
         },
         "originalTextSha256": "d37053b5c855f312b8f0ea5ec0e90f3598168d2fe81353c6d1bc944c52668e8b",
-        "modificationsVi": "Biên tập tiếng Việt có kiểm chứng KanjiVG và nghĩa tiếng Nhật KANJIDIC2 từ bản gốc Kai (CC BY 4.0); Giữ anchor biểu âm 呈 (テイ) + 禾 = 12/12 nét."
+        "modificationsVi": "Biên tập tiếng Việt có kiểm chứng KanjiVG và nghĩa tiếng Nhật KANJIDIC2 từ bản gốc Kai (CC BY 4.0); Sửa cụm gượng ép `\"kiểm trình bày\"`, giữ nguyên biểu âm nguồn `呈 (テイ)`."
       }
     },
     {
@@ -6705,10 +7010,144 @@
       }
     },
     {
-      "id": "kanji-8AA4:mnemonic:10.5b:3437bbcc8774cf33",
+      "id": "kanji-69D8:mnemonic:10.5b:3981a4435d977bf0",
+      "revision": 1,
+      "nodeId": "kanji-69D8",
+      "textVi": "Thân cây gỗ (木) chạm hình chú cừu (羊) trên bốn nét nước tỏa góc dưới phải tạo nên bộ dáng (様) tinh tế.",
+      "kind": "mnemonic-association",
+      "labelVi": "Cấu tạo & gợi hình",
+      "origin": "assistant-editorial",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "project-legacy-n3-batch2",
+          "locator": "line 7 / 様 / componentStory"
+        }
+      ],
+      "sourceChangeVi": "Biên tập lại câu mẹo tiếng Việt từ bản ghi dự án (CC BY-SA 4.0), đối chiếu cấu trúc KanjiVG và nghĩa KANJIDIC2; Áp dụng tiền lệ 理 (71.4% full + stroke cues cho 4 nét nước tỏa góc dưới phải, 0 partial) và kích hoạt 1 biểu âm nguồn 羊 [ヨウ].",
+      "anchorSpans": [
+        {
+          "startCodepoint": 5,
+          "endCodepoint": 15,
+          "conceptVi": "cây gỗ",
+          "character": "木",
+          "referenceKind": "physical-component",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "069d8.svg#kvg:069d8-g1"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-069d8:o1"
+          ]
+        },
+        {
+          "startCodepoint": 26,
+          "endCodepoint": 37,
+          "conceptVi": "chú cừu",
+          "character": "羊",
+          "referenceKind": "mnemonic-association",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "069d8.svg#kvg:069d8-g3"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-069d8:o3"
+          ]
+        },
+        {
+          "startCodepoint": 82,
+          "endCodepoint": 93,
+          "conceptVi": "bộ dáng",
+          "character": "様",
+          "referenceKind": "target",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjidic2",
+              "locator": "様"
+            }
+          ],
+          "occurrenceIds": []
+        }
+      ],
+      "relationships": [
+        {
+          "type": "phonetic-relationship",
+          "subject": "kanji-69D8",
+          "object": "羊",
+          "glyphId": "glyph-069d8",
+          "occurrenceId": "glyph-069d8:o3",
+          "sourceGroupIds": [
+            "kvg:069d8-g3"
+          ],
+          "partial": false,
+          "variant": false,
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjium",
+              "locator": "data/source_files/kanjidict.txt#line=2771"
+            }
+          ],
+          "explicitClaim": "Phonetic relationship in the pinned selected Japanese table; literal present-day On overlap checked separately. Not a semantic role or historical etymology.",
+          "locale": "Japanese",
+          "status": "source-claim",
+          "targetReadings": [
+            "ヨウ"
+          ],
+          "componentReadings": [
+            "ヨウ"
+          ]
+        }
+      ],
+      "review": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner approval pending",
+        "date": "2026-12-07",
+        "decisionRef": "",
+        "rationaleVi": "Áp dụng tiền lệ 理 (71.4% full + stroke cues cho 4 nét nước tỏa góc dưới phải, 0 partial) và kích hoạt 1 biểu âm nguồn 羊 [ヨウ]."
+      },
+      "classification": "component-association",
+      "shapeLinkVi": "Gắn full 木 (4s) + 羊 (6s) = 10/14 nét (71.4%), mô tả bốn nét nước tỏa góc dưới phải (partial 氺 không gắn anchor theo tiền lệ 理); giữ biểu âm nguồn 羊 (ヨウ).",
+      "shapeReview": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner shape review pending",
+        "date": "2026-12-07",
+        "decisionRef": "",
+        "coverage": "sufficient",
+        "reconstructionVi": "Phủ 10/14 nét qua full 木 + 羊 (0 partial) và giữ biểu âm nguồn 羊 (ヨウ).",
+        "usefulAnchorOccurrenceIds": [
+          "glyph-069d8:o1",
+          "glyph-069d8:o3"
+        ],
+        "featureStrokeIds": [],
+        "imageBasis": ""
+      },
+      "imageExceptionVi": "",
+      "limitationsVi": "Khẳng định liên kết học tập và phân biệt thành phần dựa trên KanjiVG; chưa được owner phê duyệt.",
+      "japaneseCompatibility": null,
+      "supersedes": {
+        "id": "kanji-69D8:mnemonic:component-story",
+        "revision": 1
+      },
+      "derivation": {
+        "sourceRef": {
+          "sourceId": "project-legacy-n3-batch2",
+          "locator": "line 7 / 様 / componentStory"
+        },
+        "originalTextSha256": "ceb7c1cfdb81867b8572574d405180bbed3cffe95bdccb18d3f0c33978866256",
+        "modificationsVi": "Biên tập lại câu mẹo tiếng Việt từ bản ghi dự án (CC BY-SA 4.0), đối chiếu cấu trúc KanjiVG và nghĩa KANJIDIC2; Áp dụng tiền lệ 理 (71.4% full + stroke cues cho 4 nét nước tỏa góc dưới phải, 0 partial) và kích hoạt 1 biểu âm nguồn 羊 [ヨウ]."
+      }
+    },
+    {
+      "id": "kanji-8AA4:mnemonic:10.5b:55ccb535596a025e",
       "revision": 1,
       "nodeId": "kanji-8AA4",
-      "textVi": "Lời nói (言) buột miệng cất lên (呉) thiếu suy nghĩ rất dễ gây nhầm lẫn sai sót (誤).",
+      "textVi": "Lời nói (言) rẽ lệch hướng ngang (呉) khiến câu chuyện dễ bị sai nhầm (誤).",
       "kind": "mnemonic-association",
       "labelVi": "Cấu tạo & gợi hình",
       "origin": "assistant-editorial",
@@ -6719,7 +7158,7 @@
           "locator": "line 13 / 誤 / componentStory"
         }
       ],
-      "sourceChangeVi": "Biên tập lại câu mẹo tiếng Việt từ bản ghi dự án (CC BY-SA 4.0), đối chiếu cấu trúc KanjiVG và nghĩa KANJIDIC2; Giữ anchor biểu âm 呉 (ゴ) + 言 = 14/14 nét.",
+      "sourceChangeVi": "Biên tập lại câu mẹo tiếng Việt từ bản ghi dự án (CC BY-SA 4.0), đối chiếu cấu trúc KanjiVG và nghĩa KANJIDIC2; Bỏ nhãn tối nghĩa `\"cất lên (呉)\"`, giữ nguyên biểu âm nguồn `呉 (ゴ)`.",
       "anchorSpans": [
         {
           "startCodepoint": 0,
@@ -6738,9 +7177,9 @@
           ]
         },
         {
-          "startCodepoint": 23,
-          "endCodepoint": 34,
-          "conceptVi": "cất lên",
+          "startCodepoint": 12,
+          "endCodepoint": 35,
+          "conceptVi": "rẽ lệch hướng ngang",
           "character": "呉",
           "referenceKind": "mnemonic-association",
           "evidenceRefs": [
@@ -6754,9 +7193,9 @@
           ]
         },
         {
-          "startCodepoint": 70,
-          "endCodepoint": 81,
-          "conceptVi": "sai sót",
+          "startCodepoint": 59,
+          "endCodepoint": 71,
+          "conceptVi": "sai nhầm",
           "character": "誤",
           "referenceKind": "target",
           "evidenceRefs": [
@@ -6803,10 +7242,10 @@
         "reviewer": "coding-assistant; owner approval pending",
         "date": "2026-12-07",
         "decisionRef": "",
-        "rationaleVi": "Giữ anchor biểu âm 呉 (ゴ) + 言 = 14/14 nét."
+        "rationaleVi": "Bỏ nhãn tối nghĩa `\"cất lên (呉)\"`, giữ nguyên biểu âm nguồn `呉 (ゴ)`."
       },
       "classification": "component-association",
-      "shapeLinkVi": "Kết nối thành phần trực quan KanjiVG (14/14 nét) tạo hình ảnh gắn trực tiếp với nghĩa.",
+      "shapeLinkVi": "Gắn full 言 (7s) + 呉 (7s) = 14/14 nét; giữ biểu âm nguồn 呉 (ゴ).",
       "shapeReview": {
         "status": "candidate",
         "authority": "assistant-screening",
@@ -6814,7 +7253,7 @@
         "date": "2026-12-07",
         "decisionRef": "",
         "coverage": "sufficient",
-        "reconstructionVi": "Tái tạo 14/14 nét qua 言 (7 nét), 呉 (7 nét).",
+        "reconstructionVi": "Phủ trọn 14/14 nét với hình ảnh hướng rẽ gắn nghĩa sai nhầm.",
         "usefulAnchorOccurrenceIds": [
           "glyph-08aa4:o1",
           "glyph-08aa4:o3"
@@ -6826,7 +7265,7 @@
       "limitationsVi": "Khẳng định liên kết học tập và phân biệt thành phần dựa trên KanjiVG; chưa được owner phê duyệt.",
       "japaneseCompatibility": null,
       "supersedes": {
-        "id": "kanji-8AA4:mnemonic:component-story",
+        "id": "kanji-8AA4:mnemonic:10.5b:3437bbcc8774cf33",
         "revision": 1
       },
       "derivation": {
@@ -6835,7 +7274,7 @@
           "locator": "line 13 / 誤 / componentStory"
         },
         "originalTextSha256": "8b4f0a1144294f9d20053a9613ca4a594cb794b31e2e6a87a2e6244d7e20ec97",
-        "modificationsVi": "Biên tập lại câu mẹo tiếng Việt từ bản ghi dự án (CC BY-SA 4.0), đối chiếu cấu trúc KanjiVG và nghĩa KANJIDIC2; Giữ anchor biểu âm 呉 (ゴ) + 言 = 14/14 nét."
+        "modificationsVi": "Biên tập lại câu mẹo tiếng Việt từ bản ghi dự án (CC BY-SA 4.0), đối chiếu cấu trúc KanjiVG và nghĩa KANJIDIC2; Bỏ nhãn tối nghĩa `\"cất lên (呉)\"`, giữ nguyên biểu âm nguồn `呉 (ゴ)`."
       }
     },
     {
@@ -7806,6 +8245,142 @@
         },
         "originalTextSha256": "3c84fa3fe02287a9a54618d36fe12c909d58b3f31c4cd4a1ec5e381abea7e145",
         "modificationsVi": "Biên tập lại câu mẹo tiếng Việt từ bản ghi dự án (CC BY-SA 4.0), đối chiếu cấu trúc KanjiVG và nghĩa KANJIDIC2; Giữ anchor biểu âm 義 (ギ) + 言 = 20/20 nét."
+      }
+    },
+    {
+      "id": "kanji-671B:mnemonic:10.5b:3626dbd120f30fe2",
+      "revision": 1,
+      "nodeId": "kanji-671B",
+      "textVi": "Từ chỗ xa khuất (亡), ngước nhìn vầng trăng (月) phía trên bốn nét bậc vương bên dưới mà hy vọng (望).",
+      "kind": "mnemonic-association",
+      "labelVi": "Cấu tạo & gợi hình",
+      "origin": "assistant-editorial",
+      "transformation": null,
+      "sourceRefs": [
+        {
+          "sourceId": "licensed-kai-n3-batch2",
+          "locator": "data/characters.json#/265"
+        }
+      ],
+      "sourceChangeVi": "Biên tập tiếng Việt có kiểm chứng KanjiVG và nghĩa tiếng Nhật KANJIDIC2 từ bản gốc Kai (CC BY 4.0); Áp dụng tiền lệ 理 (63.6% full + stroke cues cho 4 nét bậc vương, 0 partial) và kích hoạt 1 biểu âm nguồn 亡 [ボウ・モウ].",
+      "anchorSpans": [
+        {
+          "startCodepoint": 7,
+          "endCodepoint": 19,
+          "conceptVi": "xa khuất",
+          "character": "亡",
+          "referenceKind": "mnemonic-association",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "0671b.svg#kvg:0671b-g2"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-0671b:o2"
+          ]
+        },
+        {
+          "startCodepoint": 32,
+          "endCodepoint": 46,
+          "conceptVi": "vầng trăng",
+          "character": "月",
+          "referenceKind": "physical-component",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjivg",
+              "locator": "0671b.svg#kvg:0671b-g6"
+            }
+          ],
+          "occurrenceIds": [
+            "glyph-0671b:o6"
+          ]
+        },
+        {
+          "startCodepoint": 87,
+          "endCodepoint": 98,
+          "conceptVi": "hy vọng",
+          "character": "望",
+          "referenceKind": "target",
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjidic2",
+              "locator": "望"
+            }
+          ],
+          "occurrenceIds": []
+        }
+      ],
+      "relationships": [
+        {
+          "type": "phonetic-relationship",
+          "subject": "kanji-671B",
+          "object": "亡",
+          "glyphId": "glyph-0671b",
+          "occurrenceId": "glyph-0671b:o2",
+          "sourceGroupIds": [
+            "kvg:0671b-g2"
+          ],
+          "partial": false,
+          "variant": false,
+          "evidenceRefs": [
+            {
+              "sourceId": "kanjium",
+              "locator": "data/source_files/kanjidict.txt#line=2568"
+            }
+          ],
+          "explicitClaim": "Phonetic relationship in the pinned selected Japanese table; literal present-day On overlap checked separately. Not a semantic role or historical etymology.",
+          "locale": "Japanese",
+          "status": "source-claim",
+          "targetReadings": [
+            "ボウ",
+            "モウ"
+          ],
+          "componentReadings": [
+            "ボウ",
+            "モウ"
+          ]
+        }
+      ],
+      "review": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner approval pending",
+        "date": "2026-12-07",
+        "decisionRef": "",
+        "rationaleVi": "Áp dụng tiền lệ 理 (63.6% full + stroke cues cho 4 nét bậc vương, 0 partial) và kích hoạt 1 biểu âm nguồn 亡 [ボウ・モウ]."
+      },
+      "classification": "component-association",
+      "shapeLinkVi": "Gắn full 亡 (3s) + 月 (4s) = 7/11 nét (63.6%), mô tả bốn nét bậc vương phía dưới (partial 王 không gắn anchor theo tiền lệ 理); giữ biểu âm nguồn 亡 (ボウ・モウ).",
+      "shapeReview": {
+        "status": "candidate",
+        "authority": "assistant-screening",
+        "reviewer": "coding-assistant; owner shape review pending",
+        "date": "2026-12-07",
+        "decisionRef": "",
+        "coverage": "sufficient",
+        "reconstructionVi": "Phủ 7/11 nét qua full 亡 + 月 (0 partial) và giữ biểu âm nguồn 亡 (ボウ・モウ).",
+        "usefulAnchorOccurrenceIds": [
+          "glyph-0671b:o2",
+          "glyph-0671b:o6"
+        ],
+        "featureStrokeIds": [],
+        "imageBasis": ""
+      },
+      "imageExceptionVi": "",
+      "limitationsVi": "Khẳng định liên kết học tập và phân biệt thành phần dựa trên KanjiVG; chưa được owner phê duyệt.",
+      "japaneseCompatibility": null,
+      "supersedes": {
+        "id": "kanji-671B:mnemonic:component-story",
+        "revision": 1
+      },
+      "derivation": {
+        "sourceRef": {
+          "sourceId": "licensed-kai-n3-batch2",
+          "locator": "data/characters.json#/265"
+        },
+        "originalTextSha256": "558966c1a569e01539db76b7ded2ceef51b80016d5c18d765faad053f0a7e19e",
+        "modificationsVi": "Biên tập tiếng Việt có kiểm chứng KanjiVG và nghĩa tiếng Nhật KANJIDIC2 từ bản gốc Kai (CC BY 4.0); Áp dụng tiền lệ 理 (63.6% full + stroke cues cho 4 nét bậc vương, 0 partial) và kích hoạt 1 biểu âm nguồn 亡 [ボウ・モウ]."
       }
     }
   ],
@@ -10182,6 +10757,62 @@
       ],
       "componentReadings": [
         "ヒ"
+      ]
+    },
+    {
+      "type": "phonetic-relationship",
+      "subject": "kanji-671B",
+      "object": "亡",
+      "glyphId": "glyph-0671b",
+      "occurrenceId": "glyph-0671b:o2",
+      "sourceGroupIds": [
+        "kvg:0671b-g2"
+      ],
+      "partial": false,
+      "variant": false,
+      "evidenceRefs": [
+        {
+          "sourceId": "kanjium",
+          "locator": "data/source_files/kanjidict.txt#line=2568"
+        }
+      ],
+      "explicitClaim": "Phonetic relationship in the pinned selected Japanese table; literal present-day On overlap checked separately. Not a semantic role or historical etymology.",
+      "locale": "Japanese",
+      "status": "source-claim",
+      "targetReadings": [
+        "ボウ",
+        "モウ"
+      ],
+      "componentReadings": [
+        "ボウ",
+        "モウ"
+      ]
+    },
+    {
+      "type": "phonetic-relationship",
+      "subject": "kanji-69D8",
+      "object": "羊",
+      "glyphId": "glyph-069d8",
+      "occurrenceId": "glyph-069d8:o3",
+      "sourceGroupIds": [
+        "kvg:069d8-g3"
+      ],
+      "partial": false,
+      "variant": false,
+      "evidenceRefs": [
+        {
+          "sourceId": "kanjium",
+          "locator": "data/source_files/kanjidict.txt#line=2771"
+        }
+      ],
+      "explicitClaim": "Phonetic relationship in the pinned selected Japanese table; literal present-day On overlap checked separately. Not a semantic role or historical etymology.",
+      "locale": "Japanese",
+      "status": "source-claim",
+      "targetReadings": [
+        "ヨウ"
+      ],
+      "componentReadings": [
+        "ヨウ"
       ]
     }
   ]
