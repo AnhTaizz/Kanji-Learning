@@ -6,6 +6,13 @@ const fs = require('node:fs/promises');
 const path = require('node:path');
 const { pathToFileURL } = require('node:url');
 const { menuAction } = require('./ui.cjs');
+const {
+  RUNTIME_STORE_KEY,
+  assertStoreIntact,
+  seedAndCaptureStore,
+  verifyReloadPersistence,
+  runIsolatedNegativeControl,
+} = require('./storage-assertion.cjs');
 
 const FIRST_SIX = {
   '休': 'Người (亻) tựa vào cây (木) để nghỉ ngơi (休).',
@@ -74,9 +81,9 @@ async function check(name, run) {
     try {
       await page.goto(url);
       await page.locator('.tile').first().waitFor();
-      const rawStore = await page.evaluate(() => localStorage.getItem(STORE));
+      const { seed, baselineRaw } = await seedAndCaptureStore(page, '10.5d1-b1');
 
-      await check('Actual HTML contains release 10.5d2-n4-batch5-approved preserving all 6 originals and 20 Batch-1 primaries', async () => {
+      await check('Actual HTML contains release 10.5d3-n3-batch8-approved preserving all 6 originals and 20 Batch-1 primaries', async () => {
         const info = await page.evaluate(() => {
           const data = JSON.parse(document.getElementById('mnemonicCatalogDataset').textContent);
           const levels = {};
@@ -88,11 +95,11 @@ async function check(name, run) {
           }
           return { version: data.catalogVersion, itemCount: Object.keys(data.items).length, nodeCount: Object.keys(data.nodes).length, archive: data.archive, levels, chars };
         });
-        assert.equal(info.version, '10.5d2-n4-batch5-approved');
-        assert.equal(info.itemCount, 249);
-        assert.equal(info.nodeCount, 249);
+        assert.equal(info.version, '10.5d3-n3-batch8-approved');
+        assert.equal(info.itemCount, 630);
+        assert.equal(info.nodeCount, 630);
         assert.deepEqual(info.archive, {});
-        assert.deepEqual(info.levels, { N4: 166, N5: 83 });
+        assert.deepEqual(info.levels, { N3: 381, N4: 166, N5: 83 });
         for (const [ch, txt] of Object.entries(FIRST_SIX)) {
           assert.equal(info.chars[ch], txt);
         }
@@ -189,58 +196,73 @@ async function check(name, run) {
         assert.equal(await page.locator('#mnemonicQuickInspector .m-sourced-rel').count(), 0);
       });
 
-      await check('Viewing all 20 Batch-1 primaries leaves localStorage and FSRS uninitialized', async () => {
-        assert.equal(await page.evaluate(() => localStorage.getItem(STORE)), rawStore);
+      await check('Viewing all 20 Batch-1 primaries preserves non-empty real localStorage entry (across reload) and keeps FSRS uninitialized', async () => {
+        const afterRaw = await page.evaluate(k => localStorage.getItem(k), RUNTIME_STORE_KEY);
+        assertStoreIntact(afterRaw, baselineRaw, seed);
         assert.equal(await page.evaluate(() => KanjiPracticeUI.initialized), false);
+        await verifyReloadPersistence(page, baselineRaw, seed);
+      });
+
+      await check('Isolated negative control detects unexpected mutation to real localStorage entry and rejects null-null', async () => {
+        await runIsolatedNegativeControl(browser, url, '10.5d1-b1', attach);
       });
 
       await check('Legacy ID/index, personal mnemonic, nonempty FSRS/archive and export/import survive unchanged across Batch 1 + original 6', async () => {
-        const fixture = await page.evaluate(() => {
-          KanjiWorkspace.go('practice');
-          const u = KanjiPracticeUI, s = u.store, card = u.engine.list({ types: ['kanji-meaning'] }).find(c => c.kanjiIds.includes('kanji-6642'));
-          s.start({ cardIds: new Set([card.id]) }, true); s.draft({ revealed: true }); s.rate(3, s.token());
-          const archive = KanjiHistoryArchive.prepare(s.state()); s.replace(KanjiHistoryArchive.compact(s.state(), archive, { confirmed: true }));
-          const legacy = JSON.parse(document.getElementById('mnemonicVariantsDataset').textContent);
-          return {
-            archive,
-            state: s.state(),
-            legacyToki: legacy.records['kanji-6642'].variants[1],
-            legacyKuni: legacy.records['kanji-56FD'].variants[2],
-            legacyKyu: legacy.records['kanji-4F11'].variants[0],
-            card: { key: card.key, contentVersion: card.contentVersion, signature: card.signature },
+        const impCtx = await browser.newContext({ offline: true, viewport: { width: 1366, height: 768 } });
+        const impPage = await impCtx.newPage();
+        attach(impPage);
+        try {
+          await impPage.goto(url);
+          await impPage.locator('.tile').first().waitFor();
+          const fixture = await impPage.evaluate(() => {
+            KanjiWorkspace.go('practice');
+            const u = KanjiPracticeUI, s = u.store, card = u.engine.list({ types: ['kanji-meaning'] }).find(c => c.kanjiIds.includes('kanji-6642'));
+            s.start({ cardIds: new Set([card.id]) }, true); s.draft({ revealed: true }); s.rate(3, s.token());
+            const archive = KanjiHistoryArchive.prepare(s.state()); s.replace(KanjiHistoryArchive.compact(s.state(), archive, { confirmed: true }));
+            const legacy = JSON.parse(document.getElementById('mnemonicVariantsDataset').textContent);
+            return {
+              archive,
+              state: s.state(),
+              legacyToki: legacy.records['kanji-6642'].variants[1],
+              legacyKuni: legacy.records['kanji-56FD'].variants[2],
+              legacyKyu: legacy.records['kanji-4F11'].variants[0],
+              card: { key: card.key, contentVersion: card.contentVersion, signature: card.signature },
+            };
+          });
+          const input = {
+            version: 1,
+            futureMetadata: { batch1Test: true },
+            progress: {
+              '時': { status: 'learning', selectedMnemonicId: fixture.legacyToki.id, selectedMnemonicIndex: 2, personalMnemonicVi: '', note: 'batch1-legacy-id' },
+              '国': { status: 'new', selectedMnemonicIndex: 2, personalMnemonicVi: '', note: 'batch1-note-kuni' },
+              '日': { status: 'learning', selectedMnemonicIndex: 0, personalMnemonicVi: 'Mẹo cá nhân của Nhật', note: 'batch1-note-hi' },
+              '休': { status: 'learning', selectedMnemonicId: fixture.legacyKyu.id, note: 'keep-first-six' },
+            },
+            practice: fixture.state,
           };
-        });
-        const input = {
-          version: 1,
-          futureMetadata: { batch1Test: true },
-          progress: {
-            '時': { status: 'learning', selectedMnemonicId: fixture.legacyToki.id, selectedMnemonicIndex: 2, personalMnemonicVi: '', note: 'batch1-legacy-id' },
-            '国': { status: 'new', selectedMnemonicIndex: 2, personalMnemonicVi: '', note: 'batch1-note-kuni' },
-            '日': { status: 'learning', selectedMnemonicIndex: 0, personalMnemonicVi: 'Mẹo cá nhân của Nhật', note: 'batch1-note-hi' },
-            '休': { status: 'learning', selectedMnemonicId: fixture.legacyKyu.id, note: 'keep-first-six' },
-          },
-          practice: fixture.state,
-        };
-        await pSetImport(page, input);
-        await page.evaluate(() => { KanjiWorkspace.openKanji('時'); KanjiWorkspace.tab('mnemonic'); });
-        assert.equal(await page.locator('#detailScroll .learning-mnemonic > blockquote').innerText(), fixture.legacyToki.textVi);
-        await page.evaluate(() => { KanjiWorkspace.openKanji('国'); KanjiWorkspace.tab('mnemonic'); });
-        assert.equal(await page.locator('#detailScroll .learning-mnemonic > blockquote').innerText(), fixture.legacyKuni.textVi);
-        await page.evaluate(() => { KanjiWorkspace.openKanji('日'); KanjiWorkspace.tab('mnemonic'); });
-        assert.equal(await page.locator('#detailScroll .mnemonic-personal-main').inputValue(), 'Mẹo cá nhân của Nhật');
-        assert((await page.evaluate(() => KanjiLearningUI.compactMnemonicHtml('kanji-65E5'))).includes('Mẹo cá nhân của Nhật'));
-        const hiResolved = await page.evaluate(() => KanjiLearningUI.mnemonicCatalog.resolve('kanji-65E5', record('日')));
-        assert.equal(hiResolved.reason, 'personal');
-        assert.equal(hiResolved.current.textVi, 'Mẹo cá nhân của Nhật');
-        await page.evaluate(() => { KanjiWorkspace.openKanji('休'); KanjiWorkspace.tab('mnemonic'); });
-        assert.equal(await page.locator('#detailScroll .learning-mnemonic > blockquote').innerText(), fixture.legacyKyu.textVi);
+          await pSetImport(impPage, input);
+          await impPage.evaluate(() => { KanjiWorkspace.openKanji('時'); KanjiWorkspace.tab('mnemonic'); });
+          assert.equal(await impPage.locator('#detailScroll .learning-mnemonic > blockquote').innerText(), fixture.legacyToki.textVi);
+          await impPage.evaluate(() => { KanjiWorkspace.openKanji('国'); KanjiWorkspace.tab('mnemonic'); });
+          assert.equal(await impPage.locator('#detailScroll .learning-mnemonic > blockquote').innerText(), fixture.legacyKuni.textVi);
+          await impPage.evaluate(() => { KanjiWorkspace.openKanji('日'); KanjiWorkspace.tab('mnemonic'); });
+          assert.equal(await impPage.locator('#detailScroll .mnemonic-personal-main').inputValue(), 'Mẹo cá nhân của Nhật');
+          assert((await impPage.evaluate(() => KanjiLearningUI.compactMnemonicHtml('kanji-65E5'))).includes('Mẹo cá nhân của Nhật'));
+          const hiResolved = await impPage.evaluate(() => KanjiLearningUI.mnemonicCatalog.resolve('kanji-65E5', record('日')));
+          assert.equal(hiResolved.reason, 'personal');
+          assert.equal(hiResolved.current.textVi, 'Mẹo cá nhân của Nhật');
+          await impPage.evaluate(() => { KanjiWorkspace.openKanji('休'); KanjiWorkspace.tab('mnemonic'); });
+          assert.equal(await impPage.locator('#detailScroll .learning-mnemonic > blockquote').innerText(), fixture.legacyKyu.textVi);
 
-        const download = page.waitForEvent('download');
-        await menuAction(page, '#exportBtn');
-        const exported = JSON.parse(await fs.readFile(await (await download).path(), 'utf8'));
-        assert.deepEqual(exported.progress, input.progress);
-        assert.deepEqual(exported.futureMetadata, input.futureMetadata);
-        assert.deepEqual(await page.evaluate(v => KanjiPracticeStore.validate(v), exported.practice), fixture.state);
+          const download = impPage.waitForEvent('download');
+          await menuAction(impPage, '#exportBtn');
+          const exported = JSON.parse(await fs.readFile(await (await download).path(), 'utf8'));
+          assert.deepEqual(exported.progress, input.progress);
+          assert.deepEqual(exported.futureMetadata, input.futureMetadata);
+          assert.deepEqual(await impPage.evaluate(v => KanjiPracticeStore.validate(v), exported.practice), fixture.state);
+        } finally {
+          await impCtx.close();
+        }
       });
     } finally {
       await context.close();

@@ -115,9 +115,10 @@ def validate_relationship(relation, resolver, sources):
             require(all(relation[k]==matches[0][k] for k in ['glyphId','sourceGroupIds','partial','variant']),'Phonetic context/flags drift')
 
 ITEM_KEYS = 'id revision nodeId textVi kind labelVi origin transformation sourceRefs sourceChangeVi anchorSpans relationships review classification shapeLinkVi shapeReview imageExceptionVi limitationsVi japaneseCompatibility supersedes derivation'
-def validate_item(item, resolver, sources, originals):
+def validate_item(item, resolver, sources, originals, allowed_levels=('N5', 'N4')):
     exact(item, ITEM_KEYS, 'mnemonic revision')
-    require(item['nodeId'] in resolver.nodes and resolver.nodes[item['nodeId']].get('jlptLevel') in {'N5','N4'}, 'Pilot curation is N5/N4 only')
+    allowed_set = set(allowed_levels)
+    require(item['nodeId'] in resolver.nodes and resolver.nodes[item['nodeId']].get('jlptLevel') in allowed_set, 'Pilot curation is N5/N4 only' if allowed_set <= {'N5', 'N4'} else 'Item outside allowed N5/N4/N3 scope')
     require(type(item['revision']) is int and item['revision']>=1, 'Positive integer revision required')
     require(isinstance(item['textVi'],str) and bool(item['textVi'].strip()), 'Empty mnemonic')
     require(all(isinstance(item[k],str) for k in ['labelVi','shapeLinkVi','imageExceptionVi','limitationsVi','sourceChangeVi']) and bool(item['labelVi'].strip()) and bool(item['sourceChangeVi'].strip()),'Invalid editorial text/change notice fields')
@@ -293,7 +294,7 @@ def build_catalog(root, bundle, legacy, write=True, publication_decision=None, e
         require(m['releaseCatalogVersion'] is None or (isinstance(m['releaseCatalogVersion'],str) and bool(re.fullmatch(r'[A-Za-z0-9.-]+',m['releaseCatalogVersion']))),'Invalid enrichment release version')
         require(m['baselineCommit']==BASELINE and m['legacySha256']==lock['legacySha256'],'Unsupported enrichment baseline/legacy')
         require(isinstance(m['sources'],dict) and m['sourceRegistrySha256']==digest(encoded(m['sources'])),'Enrichment source registry drift')
-        require(isinstance(m['scopeLevels'],list) and m['scopeLevels'] and set(m['scopeLevels'])<={'N5','N4'},'Enrichment scope must stay within N5/N4')
+        require(isinstance(m['scopeLevels'],list) and m['scopeLevels'] and set(m['scopeLevels'])<={'N5','N4','N3'},'Enrichment scope must stay within N5/N4/N3')
         require(isinstance(m['batchNodeIds'],list) and len(set(m['batchNodeIds']))==len(m['batchNodeIds']),'Duplicate enrichment node')
         require(all(isinstance(m[k],list) for k in ['items','relationshipAssertions']) and isinstance(m['preferences'],dict),'Invalid enrichment collections')
     resolver=Resolver(bundle);sources={}
@@ -346,13 +347,14 @@ def build_catalog(root, bundle, legacy, write=True, publication_decision=None, e
         revisions.append(item)
     enrichment_batch=set()
     for m in manifests:
-        allowed_m={r['id'] for r in population if r['jlptLevel'] in set(m['scopeLevels'])}
+        m_levels=set(m['scopeLevels'])
+        allowed_m={r['id'] for r in bundle['records'] if r['jlptLevel'] in m_levels}
         mbatch=set(m['batchNodeIds'])
         require(mbatch<=allowed_m,'Enrichment node outside allowed scope')
         enrichment_batch|=mbatch
         for item in m['items']:
             require(item['nodeId'] in mbatch,'Enrichment item outside declared batch')
-            validate_item(item,resolver,sources,originals)
+            validate_item(item,resolver,sources,originals,allowed_levels=m_levels)
             revisions=items.setdefault(item['id'],[])
             require(item['revision']==len(revisions)+1,'Revision must append without gaps/overwriting')
             if revisions:require(item['textVi']==revisions[0]['textVi'] and item['nodeId']==revisions[0]['nodeId'],'ID cannot be reassigned to new prose/node')
@@ -415,7 +417,7 @@ def build_catalog(root, bundle, legacy, write=True, publication_decision=None, e
     if history['releases']:
         require(history['releases'][-1]['catalogVersion']==effective_catalog_version and history['releases'][-1]['preferences']==effective_preferences,'Defaults/hints change requires an explicit new publication release')
     for iid,record in historical.items():
-        archived=record['item'];validate_item(archived,resolver,record['sources'],originals)
+        archived=record['item'];validate_item(archived,resolver,record['sources'],originals,allowed_levels=('N5','N4','N3'))
         require(iid not in originals or archived['textVi']==originals[iid]['textVi'],'Published legacy content changed')
         if iid in items:require(all(r['textVi']==archived['textVi'] and r['nodeId']==archived['nodeId'] for r in items[iid]),'Previously published identity changed')
     for revisions in items.values():

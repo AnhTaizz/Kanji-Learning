@@ -1,0 +1,49 @@
+{
+  "checkedOn": "2026-12-08",
+  "closureScope": "Path A — PR #27 F-22 Test-Only Closure (Phase 10.5D.3)",
+  "baselineHeadBeforeFix": "5ca792110637c09d235dee3a65614f17589fb897",
+  "runtimeStoreKey": "kanji-n5n1-workspace-v1",
+  "defectsFixed": {
+    "wrongKeySuites": [
+      "tests/phase10-5d1-batches24-browser.cjs (const STORE = 'kanji_learning_vn_progress_v1')",
+      "tests/phase10-5d2-n4-batches15-browser.cjs (const STORE = 'kanji_learning_vn_progress_v1')",
+      "tests/phase10-5d3-n3-batches18-browser.cjs (const STORE = 'kanji_learning_vn_progress_v1')"
+    ],
+    "vacuousNullNullSuites": [
+      "tests/phase10-5c-mnemonic-ui-browser.cjs",
+      "tests/phase10-5d1-batch1-browser.cjs",
+      "tests/phase10-5d1-batches24-browser.cjs",
+      "tests/phase10-5d2-n4-batches15-browser.cjs",
+      "tests/phase10-5d3-n3-batches18-browser.cjs"
+    ],
+    "rootCause": "Two compounded flaws: (1) Node-side constant STORE in three 10.5D browser suites pointed at non-existent key 'kanji_learning_vn_progress_v1' instead of runtime 'kanji-n5n1-workspace-v1' (scripts/workspace.js:3), and (2) all five suites compared unseeded empty localStorage (null === null) before and after cold-read walks without reload verification or a negative control."
+  },
+  "remediation": {
+    "helper": "tests/storage-assertion.cjs",
+    "mechanisms": [
+      "Verify runtime STORE === 'kanji-n5n1-workspace-v1'.",
+      "Seed non-empty synthetic v1 envelope via supported #importFile interface with unrelated N1 kanji ('鬱'), unknown character ('龘'), futureMetadata, and personalConfusions.",
+      "Capture exact non-null JSON baseline before read-only mnemonic walks and re-assert byte equality + parsed field preservation afterward.",
+      "Reload page and verify persisted non-empty store and in-memory record('鬱') remain intact while KanjiPracticeUI.initialized remains false.",
+      "Run isolated negative control per suite proving null === null is rejected and unexpected mutations to localStorage.getItem('kanji-n5n1-workspace-v1') throw."
+    ],
+    "productionCodeChanged": false,
+    "publishedMnemonicsChanged": false
+  },
+  "freshVerificationRuns": [
+    {"command": "node tests/phase10-5d3-n3-batches18-browser.cjs", "exitCode": 0, "summary": "12/12 PASS (0 errors, 0 HTTP; includes 8b negative control)"},
+    {"command": "node tests/phase10-5c-mnemonic-ui-browser.cjs", "exitCode": 0, "summary": "17/17 PASS (0 errors, 0 HTTP; redirected KANJI_EVIDENCE)"},
+    {"command": "node tests/phase10-5d1-batch1-browser.cjs", "exitCode": 0, "summary": "9/9 PASS (0 errors, 0 HTTP; redirected KANJI_EVIDENCE)"},
+    {"command": "node tests/phase10-5d1-batches24-browser.cjs", "exitCode": 0, "summary": "11/11 PASS (0 errors, 0 HTTP; redirected KANJI_EVIDENCE)"},
+    {"command": "node tests/phase10-5d2-n4-batches15-browser.cjs", "exitCode": 0, "summary": "11/11 PASS (0 errors, 0 HTTP; redirected KANJI_EVIDENCE)"},
+    {"command": "node tests/mnemonic-browser.cjs", "exitCode": 0, "summary": "8/8 PASS (redirected KANJI_EVIDENCE)"},
+    {"command": "node tests/mnemonic-approved-pack-browser.cjs", "exitCode": 0, "summary": "16/16 PASS (redirected KANJI_EVIDENCE)"},
+    {"command": "python scripts/mnemonic_catalog.py --check", "exitCode": 0, "summary": "PASS (630 primaries: N3=381, N4=166, N5=83)"},
+    {"command": "python scripts/mnemonic_n3_enrichment.py --check", "exitCode": 0, "summary": "PASS (28 files, 381 candidates, 26 priors, 6 needs-evidence)"},
+    {"command": "node tests/mnemonic-engine.cjs", "exitCode": 0, "summary": "8/8 PASS"},
+    {"command": "python tests/mnemonic-catalog.py", "exitCode": 0, "summary": "26/26 OK"},
+    {"command": "python tests/dictionary-integration.py", "exitCode": 0, "summary": "6/6 OK"},
+    {"command": "python tests/phase10-5d3-n3-enrichment.py", "exitCode": 0, "summary": "7/7 OK"},
+    {"command": "python tests/rebuild.py", "exitCode": 0, "summary": "PASS (HTML 30297033 bytes, sha256 54b6a83fea7476e238abab585c79c44c02579f75b46b77179daff50ba4a66ecc)"}
+  ]
+}

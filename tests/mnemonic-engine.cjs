@@ -17,17 +17,18 @@ test('Every one of 7149 legacy IDs and frozen indices resolves its exact origina
   assert.equal(engine.resolve(nid,{selectedMnemonicIndex:index}).current.id,v.id);n++;
  });assert.equal(n,7149);
 });
-test('Actual owner-approved pack defaults all 6 first-pack + 20 N5 B1 + 59 N5 B2-4 + 164 N4 B1-5 primaries (83 N5 + 166 N4) and preserves legacy/unapproved choices',()=>{
+test('Actual owner-approved pack defaults all 6 first-pack + 20 N5 B1 + 59 N5 B2-4 + 164 N4 B1-5 + 381 N3 B1-8 primaries (83 N5 + 166 N4 + 381 N3) and preserves legacy/unapproved choices',()=>{
  const firstSix=new Set(['休','聞','読','明','問','本']);
  const batchOne=new Set(['日','木','人','月','山','火','川','水','中','見','男','名','国','天','分','東','時','間','校','話']);
  const b24=require('../docs/evidence/phase10.5d1/n5-batches24-approved/approval-record.json').approved.map(r=>r.character);
  const n4b15=require('../docs/evidence/phase10.5d2/n4-batches15-approved/approval-record.json').approved.map(r=>r.character);
- const approved=new Set([...firstSix,...batchOne,...b24,...n4b15]);
- assert.equal(approved.size,249);
- assert.equal(publicData.catalogVersion,'10.5d2-n4-batch5-approved');
- assert.equal(Object.keys(publicData.items).length,249);
- assert.equal(Object.keys(publicData.nodes).length,249);
- for(const nid of ['kanji-98F2','kanji-98EF','kanji-9CE5','kanji-7121'])assert(!(nid in publicData.nodes));
+ const n3b18=require('../docs/evidence/phase10.5d3/n3-batches18-approved/approval-record.json').approved.map(r=>r.character);
+ const approved=new Set([...firstSix,...batchOne,...b24,...n4b15,...n3b18]);
+ assert.equal(approved.size,630);
+ assert.equal(publicData.catalogVersion,'10.5d3-n3-batch8-approved');
+ assert.equal(Object.keys(publicData.items).length,630);
+ assert.equal(Object.keys(publicData.nodes).length,630);
+ for(const nid of ['kanji-98F2','kanji-98EF','kanji-9CE5','kanji-7121','kanji-8868','kanji-98DB','kanji-99AC','kanji-5E2B','kanji-821E','kanji-50C5'])assert(!(nid in publicData.nodes));
  const levels={};
  for(const n of b.records){
   const current=engine.project(n.id,{}).current;
@@ -37,7 +38,7 @@ test('Actual owner-approved pack defaults all 6 first-pack + 20 N5 B1 + 59 N5 B2
   }
   else assert.equal(current.id,legacy.records[n.id].variants[0].id);
  }
- assert.deepEqual(levels,{N4:166,N5:83});
+ assert.deepEqual(levels,{N3:381,N4:166,N5:83});
  assert.deepEqual(publicData.archive,{});
 });
 test('Personal and explicit legacy choices outrank a synthetic approved new default without mutation',()=>{
