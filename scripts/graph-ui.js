@@ -22,7 +22,7 @@ window.KanjiGraphUI = (() => {
 
   const name = node => [...(node?.character||'')].length===1 ? node.character : 'Nhóm nét';
   const kind = node => node?.jlptLevel ? 'Kanji' : node?.number ? 'Bộ thủ' : node?.kind === 'variant' ? 'Biến thể' : node?.kind === 'fragment' ? 'Nhóm nét' : 'Thành phần';
-  const hv = node => engine.knowledge(node)?.hanViet || 'Chưa có Hán Việt';
+  const hv = node => (node?.jlptLevel && !node.hanViet && typeof hanVietLabel === 'function') ? hanVietLabel(node) : (engine.knowledge(node)?.hanViet || 'Chưa có Hán Việt');
   const meaning = node => engine.knowledge(node)?.meaningVi || (node?.kind === 'fragment' ? 'Nhóm nét' : 'Chưa có nghĩa Việt');
 
   function svg(tag, attrs = {}, text) {

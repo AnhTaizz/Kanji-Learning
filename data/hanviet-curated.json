@@ -3674,8 +3674,12 @@
       "reviewStatus": "llm-contextual-review-human-review-pending"
     },
     "縦": {
-      "primary": "Túng",
-      "noteVi": "Mục chữ 縦 ghi Túng và dẫn 縱; chọn cho chiều dọc và các nghĩa Nhật đã nhập.",
+      "primary": "Tung",
+      "sourceAlternatives": [
+        "Tung",
+        "Túng"
+      ],
+      "noteVi": "Dạng tân tự thể của 縱. Tung là âm Hán Việt cho chiều dọc/tung hoành (縦横・縦線, nghĩa chính trong tiếng Nhật); giữ Túng làm âm phụ cho nghĩa buông thả/phóng túng (縦容).",
       "evidence": [
         {
           "sourceId": "kanjidic2",
@@ -3695,16 +3699,35 @@
         {
           "sourceId": "han-nom-reference",
           "url": "https://hvdic.thivien.net/whv/%E7%B8%A6",
-          "version": "undated dictionary entry; consulted 2026-12-02",
-          "locator": "縦",
+          "version": "undated entry; consulted 2026-12-08",
+          "locator": "縦 U+7E26 / Âm Hán Việt",
           "checkedReadings": [
+            "Tung",
             "Túng"
           ],
-          "noteVi": "Mục chữ 縦 ghi Túng và dẫn 縱; chọn cho chiều dọc và các nghĩa Nhật đã nhập."
+          "rights": "Reading inventory facts and bibliographic reference only; dictionary definitions not redistributed"
+        },
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E7%B8%B1",
+          "version": "undated entry; consulted 2026-12-08",
+          "locator": "縱 U+7E31 / Âm Hán Việt (dạng phồn thể/cựu tự thể)",
+          "checkedReadings": [
+            "Tung",
+            "Túng",
+            "Tổng"
+          ],
+          "rights": "Reading inventory facts and bibliographic reference only; dictionary definitions not redistributed"
+        },
+        {
+          "sourceId": "kanjipedia-variant-reference",
+          "url": "https://www.kanjipedia.jp/",
+          "version": "undated reference; consulted 2026-12-08",
+          "locator": "縦 / Kyūjitai 縱",
+          "checkedJapaneseOldForm": "縱",
+          "checkedFactVi": "縦 là tân tự thể Nhật Bản của 縱; KANJIDIC2#縱 ghi Túng, Tổng, Tung.",
+          "rights": "Japanese old/new character correspondence only; no dictionary prose copied"
         }
-      ],
-      "sourceAlternatives": [
-        "Túng"
       ],
       "reviewStatus": "llm-contextual-review-human-review-pending"
     },
@@ -31576,6 +31599,407 @@
       "sourceAlternatives": [
         "Chuy",
         "Chùy"
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "両": {
+      "primary": "Lưỡng",
+      "sourceAlternatives": [
+        "Lưỡng",
+        "Lạng"
+      ],
+      "noteVi": "Dạng tân tự thể của 兩. Lưỡng là âm Hán Việt thông dụng cho nghĩa hai/cả hai trong tiếng Nhật (両方・両親); giữ Lạng làm âm phụ theo nghĩa đơn vị lượng/tiền cổ ryō.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#両",
+          "sourceReadings": [
+            "Lạng"
+          ],
+          "sourceMeanings": [
+            "both",
+            "old Japanese coin",
+            "counter for carriages (e.g., in a train)",
+            "two"
+          ]
+        },
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E4%B8%A1",
+          "version": "undated entry; consulted 2026-12-08",
+          "locator": "両 U+4E21 / Âm Hán Việt",
+          "checkedReadings": [
+            "Lưỡng",
+            "Lượng",
+            "Lạng"
+          ],
+          "rights": "Reading inventory facts and bibliographic reference only; dictionary definitions not redistributed"
+        },
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E5%85%A9",
+          "version": "undated entry; consulted 2026-12-08",
+          "locator": "兩 U+5169 / Âm Hán Việt (dạng phồn thể/cựu tự thể)",
+          "checkedReadings": [
+            "Lưỡng",
+            "Lượng",
+            "Lạng"
+          ],
+          "rights": "Reading inventory facts and bibliographic reference only; dictionary definitions not redistributed"
+        },
+        {
+          "sourceId": "kanjipedia-variant-reference",
+          "url": "https://www.kanjipedia.jp/",
+          "version": "undated reference; consulted 2026-12-08",
+          "locator": "両 / Kyūjitai 兩",
+          "checkedJapaneseOldForm": "兩",
+          "checkedFactVi": "両 là tân tự thể Nhật Bản của 兩; KANJIDIC2#兩 ghi đủ Lưỡng, Lạng.",
+          "rights": "Japanese old/new character correspondence only; no dictionary prose copied"
+        }
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "画": {
+      "primary": "Họa",
+      "sourceAlternatives": [
+        "Họa",
+        "Hoạch"
+      ],
+      "noteVi": "Dạng tân tự thể của 畫. Họa dùng cho nghĩa vẽ/tranh (絵画・映画・画家); giữ Hoạch làm âm phụ cho nghĩa vạch/nét/kế hoạch (計画・画数).",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#画",
+          "sourceReadings": [
+            "Hoạch"
+          ],
+          "sourceMeanings": [
+            "brush-stroke",
+            "picture"
+          ]
+        },
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E7%94%BB",
+          "version": "undated entry; consulted 2026-12-08",
+          "locator": "画 U+753B / Âm Hán Việt",
+          "checkedReadings": [
+            "Họa",
+            "Hoạch"
+          ],
+          "rights": "Reading inventory facts and bibliographic reference only; dictionary definitions not redistributed"
+        },
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E7%95%AB",
+          "version": "undated entry; consulted 2026-12-08",
+          "locator": "畫 U+756B / Âm Hán Việt (dạng phồn thể/cựu tự thể)",
+          "checkedReadings": [
+            "Họa",
+            "Hoạch"
+          ],
+          "rights": "Reading inventory facts and bibliographic reference only; dictionary definitions not redistributed"
+        },
+        {
+          "sourceId": "kanjipedia-variant-reference",
+          "url": "https://www.kanjipedia.jp/",
+          "version": "undated reference; consulted 2026-12-08",
+          "locator": "画 / Kyūjitai 畫",
+          "checkedJapaneseOldForm": "畫",
+          "checkedFactVi": "画 là tân tự thể Nhật Bản của 畫; KANJIDIC2#畫 ghi đủ Họa, Hoạch.",
+          "rights": "Japanese old/new character correspondence only; no dictionary prose copied"
+        }
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "県": {
+      "primary": "Huyện",
+      "sourceAlternatives": [
+        "Huyện",
+        "Huyền"
+      ],
+      "noteVi": "Dạng tân tự thể của 縣. Huyện là âm Hán Việt của đơn vị hành chính (tiếng Nhật dùng chỉ cấp tỉnh); giữ Huyền làm âm cổ lịch sử (nghĩa treo, ứng với chữ 懸).",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#県",
+          "sourceReadings": [
+            "Huyền"
+          ],
+          "sourceMeanings": [
+            "prefecture"
+          ]
+        },
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E7%9C%8C",
+          "version": "undated entry; consulted 2026-12-08",
+          "locator": "県 U+770C / Âm Hán Việt",
+          "checkedReadings": [
+            "Huyện"
+          ],
+          "rights": "Reading inventory facts and bibliographic reference only; dictionary definitions not redistributed"
+        },
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E7%B8%A3",
+          "version": "undated entry; consulted 2026-12-08",
+          "locator": "縣 U+7E23 / Âm Hán Việt (dạng phồn thể/cựu tự thể)",
+          "checkedReadings": [
+            "Huyện",
+            "Huyền"
+          ],
+          "rights": "Reading inventory facts and bibliographic reference only; dictionary definitions not redistributed"
+        },
+        {
+          "sourceId": "kanjipedia-variant-reference",
+          "url": "https://www.kanjipedia.jp/",
+          "version": "undated reference; consulted 2026-12-08",
+          "locator": "県 / Kyūjitai 縣",
+          "checkedJapaneseOldForm": "縣",
+          "checkedFactVi": "県 là tân tự thể Nhật Bản của 縣; KANJIDIC2#縣 ghi cả Huyền, Huyện.",
+          "rights": "Japanese old/new character correspondence only; no dictionary prose copied"
+        }
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "舗": {
+      "primary": "Phố",
+      "sourceAlternatives": [
+        "Phố",
+        "Phô"
+      ],
+      "noteVi": "Dạng tân tự thể ứng với 舖/鋪. Phố dùng cho nghĩa cửa hàng (店舗・老舗); giữ Phô làm âm phụ cho nghĩa trải/lát mặt đường (舗装). Âm Phổ trong nguồn KANJIDIC2#舗 chỉ giữ ở previousPrimary/evidence.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#舗",
+          "sourceReadings": [
+            "Phổ"
+          ],
+          "sourceMeanings": [
+            "shop",
+            "store",
+            "pave"
+          ]
+        },
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E8%88%97",
+          "version": "undated entry; consulted 2026-12-08",
+          "locator": "舗 U+8217 / Âm Hán Việt",
+          "checkedReadings": [
+            "Phố"
+          ],
+          "rights": "Reading inventory facts and bibliographic reference only; dictionary definitions not redistributed"
+        },
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E8%88%96",
+          "version": "undated entry; consulted 2026-12-08",
+          "locator": "舖 U+8216 / Âm Hán Việt (biến thể phồn thể)",
+          "checkedReadings": [
+            "Phô",
+            "Phố"
+          ],
+          "rights": "Reading inventory facts and bibliographic reference only; dictionary definitions not redistributed"
+        },
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E9%8B%AA",
+          "version": "undated entry; consulted 2026-12-08",
+          "locator": "鋪 U+92EA / Âm Hán Việt (dạng phồn thể/cựu tự thể trong KANJIDIC2)",
+          "checkedReadings": [
+            "Phô",
+            "Phố"
+          ],
+          "rights": "Reading inventory facts and bibliographic reference only; dictionary definitions not redistributed"
+        },
+        {
+          "sourceId": "kanjipedia-variant-reference",
+          "url": "https://www.kanjipedia.jp/",
+          "version": "undated reference; consulted 2026-12-08",
+          "locator": "舗 / Kyūjitai 舖・鋪",
+          "checkedJapaneseOldForm": "舖・鋪",
+          "checkedFactVi": "舗 là tân tự thể Nhật Bản ứng với 舖/鋪; KANJIDIC2#鋪 ghi Phô, Phố.",
+          "rights": "Japanese old/new character correspondence only; no dictionary prose copied"
+        }
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "塁": {
+      "primary": "Lũy",
+      "sourceAlternatives": [
+        "Lũy"
+      ],
+      "noteVi": "Dạng tân tự thể của 壘. Lũy là âm Hán Việt thông dụng cho thành lũy/gôn bóng chày (本塁打). Lỗi/Luật là âm cổ ít gặp, chỉ giữ ở previousPrimary và ghi chú tham chiếu.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#塁",
+          "sourceReadings": [
+            "Lỗi"
+          ],
+          "sourceMeanings": [
+            "bases",
+            "fort",
+            "rampart",
+            "walls",
+            "base(ball)"
+          ]
+        },
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E5%A1%81",
+          "version": "undated entry; consulted 2026-12-08",
+          "locator": "塁 U+5841 / Âm Hán Việt",
+          "checkedReadings": [
+            "Lũy",
+            "Lỗi",
+            "Luật"
+          ],
+          "rights": "Reading inventory facts and bibliographic reference only; dictionary definitions not redistributed"
+        },
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E5%A3%98",
+          "version": "undated entry; consulted 2026-12-08",
+          "locator": "壘 U+58D8 / Âm Hán Việt (dạng phồn thể/cựu tự thể)",
+          "checkedReadings": [
+            "Lũy",
+            "Luật",
+            "Lỗi"
+          ],
+          "rights": "Reading inventory facts and bibliographic reference only; dictionary definitions not redistributed"
+        },
+        {
+          "sourceId": "kanjipedia-variant-reference",
+          "url": "https://www.kanjipedia.jp/",
+          "version": "undated reference; consulted 2026-12-08",
+          "locator": "塁 / Kyūjitai 壘",
+          "checkedJapaneseOldForm": "壘",
+          "checkedFactVi": "塁 là tân tự thể Nhật Bản của 壘; KANJIDIC2#壘 ghi Lũy, Luật.",
+          "rights": "Japanese old/new character correspondence only; no dictionary prose copied"
+        }
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "剤": {
+      "primary": "Tễ",
+      "sourceAlternatives": [
+        "Tễ"
+      ],
+      "noteVi": "Dạng tân tự thể của 劑. Tễ là âm Hán Việt thông dụng trong Từ điển Hán Nôm cho liều thuốc/pha chế (薬剤・洗剤・調剤). Âm Tề từ nguồn KANJIDIC2 chỉ giữ ở previousPrimary và evidence.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#剤",
+          "sourceReadings": [
+            "Tề"
+          ],
+          "sourceMeanings": [
+            "dose",
+            "medicine",
+            "drug"
+          ]
+        },
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E5%89%A4",
+          "version": "undated entry; consulted 2026-12-08",
+          "locator": "剤 U+5264 / Âm Hán Việt",
+          "checkedReadings": [
+            "Tễ",
+            "Tề"
+          ],
+          "rights": "Reading inventory facts and bibliographic reference only; dictionary definitions not redistributed"
+        },
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E5%8A%91",
+          "version": "undated entry; consulted 2026-12-08",
+          "locator": "劑 U+5291 / Âm Hán Việt (dạng phồn thể/cựu tự thể)",
+          "checkedReadings": [
+            "Tễ",
+            "Tề",
+            "Tệ"
+          ],
+          "rights": "Reading inventory facts and bibliographic reference only; dictionary definitions not redistributed"
+        },
+        {
+          "sourceId": "kanjipedia-variant-reference",
+          "url": "https://www.kanjipedia.jp/",
+          "version": "undated reference; consulted 2026-12-08",
+          "locator": "剤 / Kyūjitai 劑",
+          "checkedJapaneseOldForm": "劑",
+          "checkedFactVi": "剤 là tân tự thể Nhật Bản của 劑.",
+          "rights": "Japanese old/new character correspondence only; no dictionary prose copied"
+        }
+      ],
+      "reviewStatus": "llm-contextual-review-human-review-pending"
+    },
+    "桟": {
+      "primary": "Sạn",
+      "sourceAlternatives": [
+        "Sạn"
+      ],
+      "noteVi": "Dạng tân tự thể của 棧. Sạn là âm Hán Việt thông dụng (sạn đạo, sạn kiều 桟橋). Âm San trong KANJIDIC2#桟 thiếu dấu thanh, chỉ giữ ở previousPrimary và evidence.",
+      "evidence": [
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#桟",
+          "sourceReadings": [
+            "San"
+          ],
+          "sourceMeanings": [
+            "scaffold",
+            "cleat",
+            "frame",
+            "jetty",
+            "bolt (door)"
+          ]
+        },
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E6%A1%9F",
+          "version": "undated entry; consulted 2026-12-08",
+          "locator": "桟 U+685F / Âm Hán Việt",
+          "checkedReadings": [
+            "Sạn",
+            "Chăn",
+            "Trăn"
+          ],
+          "rights": "Reading inventory facts and bibliographic reference only; dictionary definitions not redistributed"
+        },
+        {
+          "sourceId": "han-nom-reference",
+          "url": "https://hvdic.thivien.net/whv/%E6%A3%A7",
+          "version": "undated entry; consulted 2026-12-08",
+          "locator": "棧 U+68E7 / Âm Hán Việt (dạng phồn thể/cựu tự thể)",
+          "checkedReadings": [
+            "Sạn",
+            "Xiễn",
+            "Trăn",
+            "Chăn"
+          ],
+          "rights": "Reading inventory facts and bibliographic reference only; dictionary definitions not redistributed"
+        },
+        {
+          "sourceId": "kanjipedia-variant-reference",
+          "url": "https://www.kanjipedia.jp/",
+          "version": "undated reference; consulted 2026-12-08",
+          "locator": "桟 / Kyūjitai 棧",
+          "checkedJapaneseOldForm": "棧",
+          "checkedFactVi": "桟 là tân tự thể Nhật Bản của 棧; KANJIDIC2#棧 ghi Sạn đầu tiên.",
+          "rights": "Japanese old/new character correspondence only; no dictionary prose copied"
+        }
       ],
       "reviewStatus": "llm-contextual-review-human-review-pending"
     }

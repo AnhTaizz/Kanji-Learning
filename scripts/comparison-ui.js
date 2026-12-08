@@ -28,7 +28,16 @@ window.KanjiLearningUI=(()=>{
   const personal = n?.jlptLevel ? record(n.character) : {};
   const variants=mnemonicCatalog.choices(id,personal),choice=mnemonicCatalog.project(id,personal);
   const idx=variants.findIndex(v=>v.id===choice.current.id);
-  return { entry:{...entry,variants}, idx, current:choice.current, total:variants.length, warningVi:choice.warningVi||'' };
+  let warningVi=choice.warningVi||'';
+  const prevHv=n?.hanVietSelection?.previousPrimary;
+  if(choice.current.kind==='hanviet-vocab'&&prevHv&&n.hanViet&&prevHv!==n.hanViet&&n.character!=='画'){
+   const re=new RegExp('(^|[^\\p{L}])'+prevHv.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'([^\\p{L}]|$)','iu');
+   if(re.test(choice.current.textVi||'')){
+    const note=`Lưu ý: Bản mẹo cũ này dùng âm Hán Việt trước khi hiệu đính (${prevHv}); âm Hán Việt hiện tại đã cập nhật là ${n.hanViet}.`;
+    warningVi=warningVi?`${warningVi} ${note}`:note;
+   }
+  }
+  return { entry:{...entry,variants}, idx, current:choice.current, total:variants.length, warningVi };
  }
  function selectMnemonicVariant(id, nextIdx) {
   const entry = variantData[id];
@@ -44,7 +53,7 @@ window.KanjiLearningUI=(()=>{
   const n = display(id);
   const personal = n?.jlptLevel ? (record(n.character).personalMnemonicVi || '').trim() : '';
   if (personal) return `<div class="mnemonic-compact"><div class="section-head"><h3>Mẹo nhớ (cá nhân)</h3><button class="btn" data-open-mnemonic-tab>Sửa mẹo</button></div><blockquote>${esc(personal)}</blockquote></div>`;
-  if (vs) return `<div class="mnemonic-compact"><div class="section-head"><h3>Mẹo nhớ · ${esc(vs.current.labelVi)}</h3><button class="btn" data-mnemonic-cycle="${esc(id)}" data-mnemonic-next="${(vs.idx + 1) % vs.total}">Đổi mẹo (${vs.idx + 1}/${vs.total})</button></div><blockquote>${esc(vs.current.textVi)}</blockquote></div>`;
+  if (vs) return `<div class="mnemonic-compact"><div class="section-head"><h3>Mẹo nhớ · ${esc(vs.current.labelVi)}</h3><button class="btn" data-mnemonic-cycle="${esc(id)}" data-mnemonic-next="${(vs.idx + 1) % vs.total}">Đổi mẹo (${vs.idx + 1}/${vs.total})</button></div><blockquote>${esc(vs.current.textVi)}</blockquote>${vs.warningVi?`<p class="hint">${esc(vs.warningVi)}</p>`:''}</div>`;
   const m = engine.mnemonic(id);
   return m ? `<div class="mnemonic-compact"><div class="section-head"><h3>Mẹo nhớ</h3></div><blockquote>${esc(m.textVi)}</blockquote></div>` : '';
  }
@@ -71,13 +80,15 @@ window.KanjiLearningUI=(()=>{
  }
  function render(){
   if(dialog.hidden)return;request++;document.querySelectorAll('[data-learning-tab]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.learningTab===tab)));$('comparisonView').hidden=tab!=='compare';$('mnemonicView').hidden=tab!=='mnemonic';$('bridgeView').hidden=tab!=='bridge';$('comparisonColorLabel').hidden=tab!=='compare';
-  $('comparisonCurrent').innerHTML=ids.map(id=>`<option value="${esc(id)}"${id===current?' selected':''}>${esc(name(display(id)))} · ${esc(display(id).hanViet||'Thiếu âm Hán Việt')}</option>`).join('');
+  $('comparisonCurrent').innerHTML=ids.map(id=>{const dNode=display(id),hv=(dNode?.jlptLevel&&!dNode.hanViet&&typeof hanVietLabel==='function')?hanVietLabel(dNode,{compact:true}):dNode.hanViet||'Thiếu âm Hán Việt';return `<option value="${esc(id)}"${id===current?' selected':''}>${esc(name(dNode))} · ${esc(hv)}</option>`}).join('');
   const shared=engine.shared(ids),mode=$('comparisonColor').value;
   $('comparisonBoard').style.setProperty('--compare-count',Math.max(2,ids.length));
   $('comparisonBoard').innerHTML=ids.map(id=>{
    const n=display(id),c=graph.resolve(id),focus=engine.focus(id,groupId),common=shared.get(id)||[];let highlighted=null;
    if(mode==='shared')highlighted=new Set(common.flatMap(o=>o.strokeIds));if(mode==='focus')highlighted=new Set(focus?.strokeIds||[]);
-   return `<article class="comparison-column" data-comparison-node="${esc(id)}"><button class="btn comparison-remove" data-compare-remove="${esc(id)}" aria-label="Bỏ ${esc(name(n))}"${ids.length===1?' disabled':''}>×</button><h3 lang="ja">${esc(name(n))}</h3>${glyphHtml(id,highlighted)}<strong>${esc(n.hanViet||'Thiếu âm Hán Việt')}</strong><p>${esc(meaning(n))}</p><p>${n.jlptLevel||'Thành phần'} · ${n.strokeCount??c?.occurrence?.strokeIds.length??'Chưa rõ'} nét ${n.jlptLevel?'từ điển':'nguồn'}${n.jlptLevel?' · '+STATUS_LABELS[statusOf(n.character)]:''}</p><p class="hint">Ngữ cảnh nét: ${esc(c?.glyph?.character||'chưa có')}${c?.occurrence?.id!==c?.glyph?.rootOccurrenceId?' · thành phần trong chữ này':' · chữ đứng riêng'}</p><p>On: ${n.onyomi?readHtml(n.onyomi):'Chưa nhập cách đọc của thành phần'}<br>Kun: ${n.kunyomi?readHtml(n.kunyomi):'Chưa nhập cách đọc của thành phần'}</p><p>Cấu tạo trực tiếp: ${esc(graph.componentsOf(id).map(o=>name(display(o.nodeId))).join(' + ')||'Nguồn không tách thêm / chưa có dữ liệu')}.</p><p>${mode==='focus'?(focus?esc(focus.noteVi):'Chưa có ánh xạ nét khác biệt được biên soạn cho lựa chọn này.'):mode==='shared'?'Nhóm nét chung có nhãn nguồn: '+esc([...new Set(common.map(o=>o.element||'nhóm nét'))].join(', ')||'không có nhãn chung ở mọi chữ'):'Nét chữ.'}</p><div class="comparison-node-meta"><button class="btn" data-compare-graph="${esc(id)}">Mở đồ thị</button><button class="btn" data-learning-node="${esc(id)}" data-learning-view="mnemonic">Mẹo nhớ</button><button class="btn" data-learning-node="${esc(id)}" data-learning-view="bridge">Hán Việt</button></div></article>`;
+   const hv=(n?.jlptLevel&&!n.hanViet&&typeof hanVietLabel==='function')?hanVietLabel(n):n.hanViet||'Thiếu âm Hán Việt';
+   const gStrokes=c?.glyph?.strokes?.length||null,strokeLabel=n.jlptLevel?(gStrokes&&gStrokes!==n.strokeCount?`${n.strokeCount} nét theo từ điển · ${gStrokes} nét KanjiVG`:`${n.strokeCount} nét từ điển`):`${c?.occurrence?.strokeIds.length??'Chưa rõ'} nét nguồn`;
+   return `<article class="comparison-column" data-comparison-node="${esc(id)}"><button class="btn comparison-remove" data-compare-remove="${esc(id)}" aria-label="Bỏ ${esc(name(n))}"${ids.length===1?' disabled':''}>×</button><h3 lang="ja">${esc(name(n))}</h3>${glyphHtml(id,highlighted)}<strong>${esc(hv)}</strong><p>${esc(meaning(n))}</p><p>${n.jlptLevel||'Thành phần'} · ${esc(strokeLabel)}${n.jlptLevel?' · '+STATUS_LABELS[statusOf(n.character)]:''}</p><p class="hint">Ngữ cảnh nét: ${esc(c?.glyph?.character||'chưa có')}${c?.occurrence?.id!==c?.glyph?.rootOccurrenceId?' · thành phần trong chữ này':' · chữ đứng riêng'}</p><p>On: ${n.onyomi?readHtml(n.onyomi):'Chưa nhập cách đọc của thành phần'}<br>Kun: ${n.kunyomi?readHtml(n.kunyomi):'Chưa nhập cách đọc của thành phần'}</p><p>Cấu tạo trực tiếp: ${esc(graph.componentsOf(id).map(o=>name(display(o.nodeId))).join(' + ')||'Nguồn không tách thêm / chưa có dữ liệu')}.</p><p>${mode==='focus'?(focus?esc(focus.noteVi):'Chưa có ánh xạ nét khác biệt được biên soạn cho lựa chọn này.'):mode==='shared'?'Nhóm nét chung có nhãn nguồn: '+esc([...new Set(common.map(o=>o.element||'nhóm nét'))].join(', ')||'không có nhãn chung ở mọi chữ'):'Nét chữ.'}</p><div class="comparison-node-meta"><button class="btn" data-compare-graph="${esc(id)}">Mở đồ thị</button><button class="btn" data-learning-node="${esc(id)}" data-learning-view="mnemonic">Mẹo nhớ</button><button class="btn" data-learning-node="${esc(id)}" data-learning-view="bridge">Hán Việt</button></div></article>`;
   }).join('');
   const groups=engine.curated(current);$('comparisonGroups').innerHTML=groups.map(g=>`<button class="btn" data-compare-group="${esc(g.id)}">${g.nodeIds.map(id=>esc(name(display(id)))).join(' / ')}</button>`).join('')||'<p class="hint">Chưa có nhóm biên soạn cho chữ đang xem.</p>';
   $('comparisonDifference').textContent=engine.groups.get(groupId)?.explanationVi||'Chọn nhóm biên soạn để xem evidence nét đối chiếu. Gợi ý thuật toán chỉ có khoảng cách tổng.';

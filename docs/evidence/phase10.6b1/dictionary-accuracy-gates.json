@@ -1,0 +1,75 @@
+{
+  "phase": "10.6B1",
+  "title": "Dictionary Accuracy & Knowledge Transparency",
+  "branch": "fix/phase-10.6b1-dictionary-accuracy",
+  "baseCommit": "d811dbdfaaebce381612be4d73daef0d91eac2b0",
+  "findingsAddressed": ["F-03", "F-04", "F-06A", "F-07"],
+  "hanVietEditorialDecisions": {
+    "両": { "old": "Lạng", "new": "Lưỡng", "alternatives": ["Lạng"], "decision": "corrected-with-alternative" },
+    "画": { "old": "Hoạch", "new": "Họa", "alternatives": ["Hoạch"], "decision": "corrected-with-alternative" },
+    "県": { "old": "Huyền", "new": "Huyện", "alternatives": ["Huyền"], "decision": "corrected-with-alternative" },
+    "舗": { "old": "Phổ", "new": "Phố", "alternatives": ["Phô"], "decision": "corrected-with-alternative" },
+    "縦": { "old": "Túng", "new": "Tung", "alternatives": ["Túng"], "decision": "corrected-with-alternative" },
+    "塁": { "old": "Lỗi", "new": "Lũy", "alternatives": [], "decision": "corrected" },
+    "剤": { "old": "Tề", "new": "Tễ", "alternatives": [], "decision": "corrected" },
+    "桟": { "old": "San", "new": "Sạn", "alternatives": [], "decision": "corrected" }
+  },
+  "missingHanVietClassification": {
+    "verifiedKokujiNoConventionalReading": ["込", "畑", "匂", "枠", "栃", "笹", "峠", "凪", "匁", "柾", "麿"],
+    "contestedKokujiReading": ["塀"],
+    "nonKokujiContextualGap": ["丼"]
+  },
+  "recomputedStrokeDiscrepancies": [
+    ["謎", 16, 17],
+    ["餌", 14, 15],
+    ["僅", 12, 13],
+    ["餅", 14, 15],
+    ["遜", 13, 14],
+    ["遡", 13, 14],
+    ["葛", 11, 12],
+    ["賭", 15, 16],
+    ["牙", 5, 4]
+  ],
+  "applesToApplesBaselineReproduction": {
+    "baselineCommit": "d811dbdfaaebce381612be4d73daef0d91eac2b0",
+    "tests/phase10-6b1-dictionary-data.cjs": { "exitCode": 1, "pass": 3, "fail": 3, "total": 6 },
+    "tests/phase10-6b1-dictionary-browser.cjs": { "exitCode": 1, "pass": 1, "fail": 11, "total": 12 }
+  },
+  "productionHtml": {
+    "bytes": 30309212,
+    "sha256": "e9df315d57e65db810d890a3a96a6de0374b5dceb5e1279d32c5f8297cc968eb",
+    "deterministicDoubleBuild": true,
+    "baselineBytes": 30297935,
+    "baselineSha256": "6d80a8bc4bb0ba38c6f47b63c3411a7e89ec8b466711b36bafd80c35f26530d7"
+  },
+  "canonicalInvariants": {
+    "kanjiCount": 2383,
+    "jlptDistribution": { "N5": 84, "N4": 169, "N3": 387, "N2": 398, "N1": 1345 },
+    "changedKanjiRecords": ["両", "画", "県", "舗", "縦", "塁", "剤", "桟"],
+    "publishedPrimary": 630,
+    "publishedByLevel": { "N5": 83, "N4": 166, "N3": 381 },
+    "legacyIds": 7149,
+    "supersededV1Excluded": 26,
+    "needsEvidenceUnpublished": 10
+  },
+  "postFixVerification": [
+    { "command": "node tests/phase10-6b1-dictionary-data.cjs", "exitCode": 0, "result": "PASS (6/6)" },
+    { "command": "node tests/phase10-6b1-dictionary-browser.cjs", "exitCode": 0, "result": "PASS (12/12)" },
+    { "command": "python tests/validate_data.py", "exitCode": 0, "result": "PASS" },
+    { "command": "node tests/phase10-4-data.cjs", "exitCode": 0, "result": "PASS" },
+    { "command": "node tests/phase10-4-quality.cjs", "exitCode": 0, "result": "PASS" },
+    { "command": "python tests/phase10-4-validator.py", "exitCode": 0, "result": "PASS (7/7)" },
+    { "command": "node tests/hanviet-kanji-lookup-browser.cjs", "exitCode": 0, "result": "PASS" },
+    { "command": "node tests/practice.cjs", "exitCode": 0, "result": "PASS" },
+    { "command": "node tests/practice-srs.cjs", "exitCode": 0, "result": "PASS" },
+    { "command": "node tests/phase10-6a-core-reliability.cjs", "exitCode": 0, "result": "PASS (19/19)" },
+    { "command": "node tests/phase10-6a-reliability-browser.cjs", "exitCode": 0, "result": "PASS (23/23)" },
+    { "command": "node tests/browser.cjs", "exitCode": 0, "result": "PASS (31/31)" },
+    { "command": "node tests/comparison-browser.cjs", "exitCode": 0, "result": "PASS" },
+    { "command": "node tests/phase10-5c-mnemonic-ui-browser.cjs", "exitCode": 0, "result": "PASS (17/17)" },
+    { "command": "node tests/phase10-5d3-n3-batches18-browser.cjs", "exitCode": 0, "result": "PASS (F-22 preserved)" },
+    { "command": "python scripts/mnemonic_catalog.py --check", "exitCode": 0, "result": "PASS" },
+    { "command": "python tests/rebuild.py", "exitCode": 0, "result": "PASS" }
+  ],
+  "historicalFrozenResearchNote": "scripts/mnemonic_n4_enrichment.py --check and scripts/mnemonic_n3_enrichment.py --check intentionally fail historical audit snapshots (docs/research/phase10.5d2/n4-audit-169.json and phase10.5d3/n3-audit-387.json) because 画 (N4) and 両 (N3) canonical hanViet updated; historical research files were intentionally left unaltered."
+}
