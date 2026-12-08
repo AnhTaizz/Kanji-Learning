@@ -19,21 +19,24 @@
     "scripts/comparison-ui.js",
     "Kanji_N5-N1_Workspace.html"
   ],
-  "preFixReproduction": {
+  "applesToApplesBaselineReproduction": {
+    "baselineCommit": "c82e71616247ee7a869e0b5a6d1d67e2b055c47d",
     "tests/phase10-6a-core-reliability.cjs": {
       "exitCode": 1,
-      "pass": 5,
-      "fail": 12
+      "pass": 7,
+      "fail": 12,
+      "total": 19
     },
     "tests/phase10-6a-reliability-browser.cjs": {
       "exitCode": 1,
       "pass": 4,
-      "fail": 15
+      "fail": 19,
+      "total": 23
     }
   },
   "productionHtml": {
-    "bytes": 30297875,
-    "sha256": "02863f5d7d78b71dca0531b5eaa8bb5f65c23b74664064d33c463061bbe40da6",
+    "bytes": 30297935,
+    "sha256": "6d80a8bc4bb0ba38c6f47b63c3411a7e89ec8b466711b36bafd80c35f26530d7",
     "deterministicDoubleBuild": true,
     "baselineBytes": 30297033,
     "baselineSha256": "54b6a83fea7476e238abab585c79c44c02579f75b46b77179daff50ba4a66ecc"
@@ -53,18 +56,17 @@
     "localStorageRemoveOrClearCalls": 0
   },
   "postFixVerification": [
-    { "command": "node tests/phase10-6a-core-reliability.cjs", "exitCode": 0, "result": "PASS (17/17)" },
-    { "command": "node tests/phase10-6a-reliability-browser.cjs", "exitCode": 0, "result": "PASS (19/19)" },
+    { "command": "node tests/phase10-6a-core-reliability.cjs", "exitCode": 0, "result": "PASS (19/19)" },
+    { "command": "node tests/phase10-6a-reliability-browser.cjs", "exitCode": 0, "result": "PASS (23/23)" },
     { "command": "node tests/practice.cjs", "exitCode": 0, "result": "PASS" },
     { "command": "node tests/practice-srs.cjs", "exitCode": 0, "result": "PASS" },
     { "command": "node tests/phase9-learner.cjs", "exitCode": 0, "result": "PASS" },
     { "command": "node tests/phase9-hardening.cjs", "exitCode": 0, "result": "PASS" },
     { "command": "node tests/personal-learning.cjs", "exitCode": 0, "result": "PASS" },
-    { "command": "node tests/browser.cjs", "exitCode": 0, "result": "PASS (31/31)" },
+    { "command": "node tests/browser.cjs", "exitCode": 0, "result": "PASS" },
     { "command": "node tests/practice-browser.cjs", "exitCode": 0, "result": "PASS" },
     { "command": "node tests/phase9-browser.cjs", "exitCode": 0, "result": "PASS" },
     { "command": "node tests/comparison-browser.cjs", "exitCode": 0, "result": "PASS" },
-    { "command": "node tests/phase10-5c-mnemonic-ui-browser.cjs", "exitCode": 0, "result": "PASS (17/17)" },
     { "command": "node tests/phase10-5d3-n3-batches18-browser.cjs", "exitCode": 0, "result": "PASS (F-22 preserved)" },
     { "command": "python scripts/mnemonic_catalog.py --check", "exitCode": 0, "result": "PASS" },
     { "command": "python tests/phase10-5d2-n4-enrichment.py", "exitCode": 0, "result": "PASS (7/7)" },

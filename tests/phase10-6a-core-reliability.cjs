@@ -353,6 +353,56 @@ test('F-09.9 Replay invariants hold across interleaved rate/refreshDue/skip/undo
  assertInvariants(h);
 });
 
+test('F-08.9 Resumed planned session after reload preserves scope and contaminated legacy queue keeps existing entry without pulling other outside cards',()=>{
+ const h=createHarnessWithDueCards([cOutside1,cOutside2]);
+ h.s.start({cardIds:new Set([cA.id,cB.id]),orderIds:[cA.id,cB.id],plan:{maxNewKanji:3,maxNewCards:10,knownIds:[]}},true);
+ const reloaded=harness(S.validate(JSON.parse(JSON.stringify(S.pack(h.data)))));
+ reloaded.now=h.now+1000;
+ reloaded.s.refreshDue();
+ assert.deepEqual(reloaded.data.session.queue,[cA.key,cB.key]);
+ assert(!reloaded.data.session.queue.includes(cOutside1.key));
+ // Historically contaminated queue still carrying explicit scope.cardIds keeps cOutside1 in queue without pulling cOutside2
+ h.s.replace({...h.data,session:{...h.data.session,queue:[cA.key,cOutside1.key,cB.key]}});
+ h.s.refreshDue();
+ assert.deepEqual(h.data.session.queue,[cA.key,cOutside1.key,cB.key]);
+ assert(!h.data.session.queue.includes(cOutside2.key));
+ assertInvariants(h);
+});
+
+test('F-09.10 Independent relearning A & B with repeated undo, intervening skip, and reload/replay',()=>{
+ const h=harness();
+ h.s.start({cardIds:new Set([cA.id,cB.id,cC.id]),orderIds:[cA.id,cB.id,cC.id]},true);
+ h.s.draft({revealed:true});h.s.rate(1,h.s.token()); // A@0 -> idx 1
+ h.now=Date.parse(h.data.cards[cA.key].schedule.due)+1000;
+ h.s.refreshDue(); // [A, B, A, C]
+ h.s.draft({revealed:true});h.s.rate(1,h.s.token()); // B@1 -> idx 2 (A)
+ h.now=Date.parse(h.data.cards[cB.key].schedule.due)+1000;
+ h.s.refreshDue(); // [A, B, A, B, C]
+ h.s.undo(); // undoes B -> removes B@3, preserves A@2
+ assert.deepEqual(h.data.session.queue,[cA.key,cB.key,cA.key,cC.key]);
+ assert.equal(h.data.session.index,1);
+ assert.equal(h.data.cards[cB.key],undefined);
+ assert(h.data.cards[cA.key]!==undefined);
+ h.s.undo(); // repeated undo -> undoes A -> removes A@2
+ assert.deepEqual(h.data.session.queue,[cA.key,cB.key,cC.key]);
+ assert.equal(h.data.session.index,0);
+ assert.equal(h.data.cards[cA.key],undefined);
+ // Also verify repeated undo across intervening skip
+ h.s.draft({revealed:true});h.s.rate(3,h.s.token()); // A@0 -> idx 1
+ h.s.skip(); // skip B@1 -> idx 2
+ h.s.draft({revealed:true});h.s.rate(3,h.s.token()); // C@2 -> idx 3
+ h.s.undo(); // undo C -> B stays skipped
+ assert.deepEqual(h.data.session.skippedKeys,[cB.key]);
+ assert.equal(h.data.session.skipped,1);
+ h.s.undo(); // undo A -> rewinds past B, clears B from skippedKeys
+ assert.deepEqual(h.data.session.skippedKeys,[]);
+ assert.equal(h.data.session.skipped,0);
+ assert.equal(h.data.session.index,0);
+ const reloaded=S.validate(JSON.parse(JSON.stringify(S.pack(h.data))));
+ assert.deepEqual(reloaded,h.data);
+ assertInvariants(h);
+});
+
 const fs=require('node:fs');
 const dir=process.env.KANJI_EVIDENCE||'docs/evidence/phase10.6a';
 fs.mkdirSync(dir,{recursive:true});

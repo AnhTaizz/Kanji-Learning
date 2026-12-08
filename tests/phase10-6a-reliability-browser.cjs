@@ -428,6 +428,96 @@ async function run(){
   }finally{await ctx.close()}
  });
 
+ await check('F-11.10 Version semantics: legacy versionless load verifies as v1 export; v2, "1", null, and omitted incoming reject',async()=>{
+  const legacyNoVer=JSON.stringify({progress:{'木':{status:'learning',note:'legacy no version'}},extraLegacy:'ok'});
+  const {ctx,page,errors,http}=await newIsolatedPage(({k,v})=>{
+   if(localStorage.getItem(k)===null)localStorage.setItem(k,v);
+  },{k:'kanji-n5n1-workspace-v1',v:legacyNoVer});
+  try{
+   assert.equal(await page.evaluate(()=>persistenceBlocked),false);
+   assert.equal(await page.evaluate(()=>savedEnvelope.version),undefined);
+   const raw=await exportAndRead(page);
+   const exported=JSON.parse(raw);
+   assert.equal(exported.version,1);
+   const noVer={...exported};delete noVer.version;
+   for(const bad of [{...exported,version:2},{...exported,version:'1'},{...exported,version:null},noVer]){
+    const res=await verifyBackupText(page,JSON.stringify(bad));
+    assert(!res.body.includes('Đã đọc lại file'),'Rejected version unexpectedly verified: '+JSON.stringify(bad.version));
+   }
+   const okRes=await verifyBackupText(page,raw);
+   assert(okRes.body.includes('Đã đọc lại file'),okRes.notice);
+   assert.deepEqual(errors,[]);assert.deepEqual(http,[]);
+  }finally{await ctx.close()}
+ });
+
+ await check('F-11.11 Quota failure on status/note leaves savedEnvelope.progress detached and invalidates verified backup UI; cross-tab conflict blocks write cleanly',async()=>{
+  const {ctx,page,errors,http}=await newIsolatedPage();
+  try{
+   await page.evaluate(()=>setStatus('木','learning'));
+   const raw=await exportAndRead(page);
+   const v1=await verifyBackupText(page,raw);
+   assert(v1.body.includes('Đã đọc lại file'),v1.notice);
+   // Quota failure on setStatus must not mutate savedEnvelope.progress in place and must invalidate visible proof UI
+   const qSnap=await page.evaluate(()=>{
+    const beforeLS=localStorage.getItem(STORE);
+    const beforeEnvProg=JSON.stringify(savedEnvelope.progress);
+    const origSet=Storage.prototype.setItem;
+    Storage.prototype.setItem=function(){throw new DOMException('Quota','QuotaExceededError')};
+    try{setStatus('木','mastered')}finally{Storage.prototype.setItem=origSet}
+    return {
+     lsSame:localStorage.getItem(STORE)===beforeLS,
+     envProgSame:JSON.stringify(savedEnvelope.progress)===beforeEnvProg,
+     storageOK,
+     body:$('learnerBody').textContent
+    };
+   });
+   assert.equal(qSnap.lsSame,true);
+   assert.equal(qSnap.envProgSame,true,'savedEnvelope.progress must stay detached from failed in-memory mutation');
+   assert.equal(qSnap.storageOK,false);
+   assert(!qSnap.body.includes('Đã đọc lại file'),'Failed quota save must invalidate visible verified backup status');
+
+   // Cross-tab conflict rejection on saveProgress
+   const cSnap=await page.evaluate(()=>{
+    storageOK=true;
+    const otherTab=JSON.stringify({version:1,updatedAt:'2026-12-08T10:00:00.000Z',progress:{'日':{status:'mastered',note:'from other tab'}}});
+    const prevEnv=JSON.stringify(savedEnvelope);
+    const prevLast=lastStoredProgress;
+    localStorage.setItem(STORE,otherTab);
+    const ok=saveProgress();
+    return {
+     ok,
+     blocked:persistenceBlocked,
+     lsPreserved:localStorage.getItem(STORE)===otherTab,
+     envUnchanged:JSON.stringify(savedEnvelope)===prevEnv,
+     lastUnchanged:lastStoredProgress===prevLast
+    };
+   });
+   assert.equal(cSnap.ok,false);
+   assert.equal(cSnap.blocked,true);
+   assert.equal(cSnap.lsPreserved,true);
+   assert.equal(cSnap.envUnchanged,true);
+   assert.equal(cSnap.lastUnchanged,true);
+   assert.deepEqual(errors,[]);assert.deepEqual(http,[]);
+  }finally{await ctx.close()}
+ });
+
+ await check('F-12.14 Recovery export preserves originalStoredValue and cannot falsely pass normal backup verify while blocked',async()=>{
+  const bad=JSON.stringify({version:1,progress:{},personalConfusions:'NOT_AN_ARRAY'});
+  const {ctx,page,errors,http}=await newIsolatedPage(({k,v})=>{
+   if(localStorage.getItem(k)===null)localStorage.setItem(k,v);
+  },{k:'kanji-n5n1-workspace-v1',v:bad});
+  try{
+   await navTo(page,'practice');
+   await page.click('[data-learn-view="storage"]');
+   const recRaw=await exportAndRead(page);
+   assert.equal(JSON.parse(recRaw).originalStoredValue,bad);
+   const ver=await verifyBackupText(page,recRaw);
+   assert(!ver.body.includes('Đã đọc lại file'),'Recovery export must not verify as normal backup while persistenceBlocked');
+   assert.equal(await page.evaluate(()=>localStorage.getItem(STORE)),bad);
+   assert.deepEqual(errors,[]);assert.deepEqual(http,[]);
+  }finally{await ctx.close()}
+ });
+
  await fs.writeFile(dir+'/browser-reliability-results.json',JSON.stringify({
   results,
   summary:{pass:results.filter(r=>r.status==='PASS').length,fail:results.filter(r=>r.status==='FAIL').length}
