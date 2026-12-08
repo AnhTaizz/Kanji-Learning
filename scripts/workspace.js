@@ -55,7 +55,7 @@ function progressJSON(value,packedPractice=null){
 function loadProgress(){
  originalStoredValue=getStore(STORE);
  lastStoredProgress=originalStoredValue;
- if(originalStoredValue){try{savedEnvelope=JSON.parse(originalStoredValue);progress=parseProgress(savedEnvelope);if(savedEnvelope.practice!==undefined)savedEnvelope={...savedEnvelope,practice:KanjiPracticeStore.validate(savedEnvelope.practice)}}catch{persistenceBlocked=true}}
+ if(originalStoredValue){try{const candidate=JSON.parse(originalStoredValue),validatedProgress=parseProgress(candidate),validatedEnvelope=candidate.practice!==undefined?{...candidate,practice:KanjiPracticeStore.validate(candidate.practice)}:candidate;savedEnvelope=validatedEnvelope;progress=validatedProgress}catch{savedEnvelope={};progress=Object.create(null);persistenceBlocked=true}}
  if(!persistenceBlocked){
   try{
    const legacy=JSON.parse(getStore('kanji-n5-tai-v1')||'null');
@@ -66,19 +66,24 @@ function loadProgress(){
  applyTheme();storageMessage();
 }
 function saveProgress(){
+ let ok=false;
  if(!persistenceBlocked){
-  const stored=getStore(STORE);if(progressReadFailed){storageMessage();updateProgress();return;}
-  if(stored!==lastStoredProgress){persistenceBlocked=true;originalStoredValue=stored;toast('Tiến độ đã đổi ở cửa sổ khác. Hãy xuất bản trong tab này rồi tải lại để đối chiếu.');}
-  else{const raw=progressJSON({...savedEnvelope,version:1,updatedAt:new Date().toISOString(),progress});if(setStore(STORE,raw)){lastStoredProgress=raw;storageOK=true;}}
+  const stored=getStore(STORE);
+  if(!progressReadFailed){
+   if(stored!==lastStoredProgress){persistenceBlocked=true;originalStoredValue=stored;toast('Tiến độ đã đổi ở cửa sổ khác. Hãy xuất bản trong tab này rồi tải lại để đối chiếu.');}
+   else{const next={...savedEnvelope,version:1,updatedAt:new Date().toISOString(),progress:JSON.parse(JSON.stringify(progress))},raw=progressJSON(next);if(setStore(STORE,raw)){savedEnvelope=next;lastStoredProgress=raw;storageOK=true;ok=true;}}
+  }
  }
  storageMessage();updateProgress();
+ if(window.KanjiLearnerUI?.view==='storage'&&window.KanjiPracticeUI?.initialized&&window.KanjiWorkspace?.mode==='practice')KanjiLearnerUI.render();
+ return ok;
 }
 function savePractice(value,packedPractice=null){
  KanjiPracticeStore.validate(value);
  if(persistenceBlocked)throw Error('Tiến độ đang ở chế độ khôi phục; hãy xuất bản sao và nhập dữ liệu hợp lệ trước.');
  const stored=getStore(STORE);if(progressReadFailed)throw Error('Không đọc được bản lưu hiện tại; chưa ghi lượt ôn để bảo toàn dữ liệu.');
  if(stored!==lastStoredProgress)throw Error('Tiến độ đã đổi ở tab khác; xuất bản trong tab này rồi tải lại.');
- const next={...savedEnvelope,version:1,progress,practice:value,updatedAt:new Date().toISOString()},raw=progressJSON(next,packedPractice);
+ const next={...savedEnvelope,version:1,progress:JSON.parse(JSON.stringify(progress)),practice:value,updatedAt:new Date().toISOString()},raw=progressJSON(next,packedPractice);
  if(!setStore(STORE,raw)){storageMessage();throw Error('Không lưu được dữ liệu (quyền lưu hoặc quota). Lượt ôn chưa được ghi; hãy xuất backup.');}
  savedEnvelope=next;lastStoredProgress=raw;storageOK=true;storageMessage();
 }
@@ -238,13 +243,13 @@ async function importProgress(file){
   for(const [ch,value] of Object.entries(incoming))merged[ch]={...record(ch),...value};
   const base=persistenceBlocked?{}:savedEnvelope,pairs=mergePersonalConfusions(validatePersonalConfusions(base.personalConfusions),validatePersonalConfusions(obj.personalConfusions));
   const practice=(base.practice!==undefined||obj.practice!==undefined)?KanjiPracticeStore.merge(base.practice,obj.practice):undefined;
-  const next={...base,...obj,version:1,...(practice!==undefined?{practice}:{}),...(pairs.length||obj.personalConfusions!==undefined?{personalConfusions:pairs}:{}),progress:merged,updatedAt:new Date().toISOString()};
+  const next={...base,...obj,version:1,...(practice!==undefined?{practice}:{}),...(pairs.length||obj.personalConfusions!==undefined?{personalConfusions:pairs}:{}),progress:JSON.parse(JSON.stringify(merged)),updatedAt:new Date().toISOString()};
   parseProgress(next);if(practice&&KanjiPracticeStore.storageBytes(practice)>KanjiPracticeStore.MAX_BYTES)throw Error('SRS vượt ngưỡng 3 MiB sau mã hóa; chưa nhập.');
   const stored=getStore(STORE);if(progressReadFailed)throw Error('Không đọc được bản lưu hiện tại; chưa nhập để tránh ghi đè dữ liệu chưa sao lưu.');
   if(stored!==lastStoredProgress)throw Error('Tab khác đã đổi tiến độ; hãy tải lại sau khi xuất backup.');
   if(persistenceBlocked&&originalStoredValue!==null&&!setStore(STORE+':recovery:'+Date.now(),originalStoredValue))throw Error('Không thể sao lưu dữ liệu gốc.');
   const raw=progressJSON(next);if(!setStore(STORE,raw))throw Error('Không lưu được file nhập; dữ liệu trước vẫn được giữ.');
-  savedEnvelope=next;progress=merged;lastStoredProgress=raw;storageOK=true;persistenceBlocked=false;storageMessage();refresh();window.KanjiPracticeUI?.refresh();toast('Đã nhập tiến độ; giữ ghi chú, dữ liệu khác và lịch sử ôn không trùng.');
+  savedEnvelope=next;progress=merged;lastStoredProgress=raw;storageOK=true;persistenceBlocked=false;storageMessage();refresh();window.KanjiPracticeUI?.refresh();window.KanjiLearningUI?.render?.();toast('Đã nhập tiến độ; giữ ghi chú, dữ liệu khác và lịch sử ôn không trùng.');
  }catch(error){toast('Không nhập được: '+error.message)}
 }
 function closeFlash(){const wasOpen=$('flashModal').classList.contains('open');$('flashModal').classList.remove('open');document.querySelector('.app').inert=false;if(wasOpen)flashReturnFocus?.focus()}
