@@ -335,7 +335,7 @@ class Phase105D2N4Tests(unittest.TestCase):
         self.assertEqual(json.loads(proc.stdout)['status'], 'PASS')
         self.assertEqual(
             mc.file_hash(ROOT / 'Kanji_N5-N1_Workspace.html'),
-            '54b6a83fea7476e238abab585c79c44c02579f75b46b77179daff50ba4a66ecc',
+            '02863f5d7d78b71dca0531b5eaa8bb5f65c23b74664064d33c463061bbe40da6',
         )
         stable_html = ROOT.parents[1] / '.work/stable-v0.10.4.1/Kanji_N5-N1_Workspace.html'
         if stable_html.exists():

@@ -11,7 +11,7 @@ window.KanjiLearningUI=(()=>{
   window.KanjiWorkspace?.go('compare',{fromEngine:true});dialog.hidden=false;$('comparisonReturnSource').classList.toggle('hidden',!returnSource);$('comparisonSearch').value='';$('comparisonSearchResults').replaceChildren();render();
  }
  function close({navigate=true}={}){request++;dialog.hidden=true;if(navigate)window.KanjiWorkspace?.back();renderDetail();if(returnFocus?.isConnected&&returnFocus.getClientRects().length)returnFocus.focus()}
- function resume(){if(!ids.length){open();return}dialog.hidden=false}
+ function resume(){if(!ids.length){open();return}dialog.hidden=false;render()}
  function add(value){const node=graph.findNode(value);if(!node){setMessage('Chưa có node cho ký tự này; không thay bằng chữ khác.');return}if(ids.includes(node.id)){current=node.id;render();return}if(ids.length>=4){setMessage('Tối đa bốn chữ; hãy bỏ một chữ trước khi thêm.');return}ids.push(node.id);current=node.id;groupId=null;render()}
  function showGroup(id){const group=engine.groups.get(id);if(!group)return;ids=group.nodeIds.slice();current=ids[0];groupId=id;tab='compare';$('comparisonColor').value='focus';render()}
  function glyphHtml(id,highlight){
