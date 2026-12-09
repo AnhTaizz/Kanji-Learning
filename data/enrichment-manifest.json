@@ -39,7 +39,7 @@
       "path": "data/enrichment-batches/10.4-mnemonics-002.tsv",
       "sha256": "4956519e0d7a716e40d84a98e71c5c7e5758587b656d64914ee3b56ed403bfbe",
       "rows": 50,
-      "inputSha256": "2dcd8d67fc6dae7f54df42125cd95d3ccce7d303a36014f1f0dbb1d8ea27dcc1",
+      "inputSha256": "164b22015a37529ea9f134d940637145024d3aa439d1b3b3857de50561d89d05",
       "reviewStatus": "llm-editorial-review-human-review-pending",
       "reviewPass": "separate-llm-self-review-no-independent-human-review"
     },
@@ -239,7 +239,7 @@
       "path": "data/enrichment-batches/10.4-mnemonics-006.tsv",
       "sha256": "d33c0b494b695b01ca15a1834e8688328822dd1080497045623d56ce1100a96d",
       "rows": 50,
-      "inputSha256": "a32e08e372d27a95d4dfb778f2fbed82b04086bb3185b6a5edd4a5e315e01ebb",
+      "inputSha256": "29be2bb5f93fcdd30ae57c16929053b77fb928910b3689ab28ceddc26466a8f2",
       "reviewStatus": "llm-editorial-review-human-review-pending",
       "reviewPass": "separate-llm-self-review-no-independent-human-review"
     },
@@ -429,7 +429,7 @@
       "path": "data/enrichment-batches/10.4-mnemonics-010.tsv",
       "sha256": "70ede4092c322eeb5a046f3b0bd457bb5bf02d9923b33e2dedbb1086b6631c59",
       "rows": 50,
-      "inputSha256": "b69058164a70828d6ff6f21ee8d575f0b7aef96af22bae10a73cdcbbf3f47d70",
+      "inputSha256": "72055bd9ac748bc2b499770b29a3a40f9e6c215c562315c66cc1eaa063928aa6",
       "reviewStatus": "llm-editorial-review-human-review-pending",
       "reviewPass": "separate-llm-self-review-no-independent-human-review"
     },
@@ -1149,7 +1149,7 @@
       "path": "data/enrichment-batches/10.4-mnemonics-024.tsv",
       "sha256": "67d7ee62916ec05288f8b096df1fe0635de52510c4c23ca5b15bdbeff4d800bc",
       "rows": 40,
-      "inputSha256": "636c881c4c728287c47cb40717eac2184e6bd5257d040f1b512463ec928782f0",
+      "inputSha256": "e6c80a39ee9be9bfeabd240792a63d9028d53f034ea2d927c7edd5b4de515160",
       "reviewStatus": "llm-editorial-review-human-review-pending",
       "reviewPass": "separate-llm-self-review-no-independent-human-review"
     },
@@ -1239,7 +1239,7 @@
       "path": "data/enrichment-batches/10.4-mnemonics-030.tsv",
       "sha256": "f3cebaec0451618a939db01e5a91f334f5ec86a0311664a30f00769c73ff0e50",
       "rows": 40,
-      "inputSha256": "e230701d63b714c6dae5ccf9bc167d710dd160789bfc54ce1d4d1ea95f5aacf7",
+      "inputSha256": "ca4710bbaa90aa534401efbf79e209d7fe931b030666e2df3bd1b04c8363f42e",
       "reviewStatus": "llm-editorial-review-human-review-pending",
       "reviewPass": "separate-llm-self-review-no-independent-human-review"
     },
@@ -1249,7 +1249,7 @@
       "path": "data/enrichment-batches/10.4-mnemonics-031.tsv",
       "sha256": "986637f354d0624b082706f96fe12198669c084337239fcd5376d67aeba68888",
       "rows": 40,
-      "inputSha256": "9471d6160b1a39b7c8e0689200d79b8950ea72165926257bf9345c05367a205c",
+      "inputSha256": "771a86a8d98781c65f12203766c12c8061f826eb1114f8b9c977c111bf1d2565",
       "reviewStatus": "llm-editorial-review-human-review-pending",
       "reviewPass": "separate-llm-self-review-no-independent-human-review"
     },
@@ -1279,7 +1279,7 @@
       "path": "data/enrichment-batches/10.4-mnemonics-034.tsv",
       "sha256": "af8d5371c5f6311615c44cbaf4b4a09507c9b0f53097502fcb86b233d7060626",
       "rows": 40,
-      "inputSha256": "78f1360a412ba6105373b5b4cde5e6b600c18b663c05645e4938aa2a7621381c",
+      "inputSha256": "65ce902863a8281265cfc366a0552ea7c57b78930d3452125cef6489d8ba8918",
       "reviewStatus": "llm-editorial-review-human-review-pending",
       "reviewPass": "separate-llm-self-review-no-independent-human-review"
     },
@@ -1409,7 +1409,7 @@
       "path": "data/enrichment-batches/10.4-mnemonics-047.tsv",
       "sha256": "53bb5869624ab531c49fc3112a221eb320ea968b9d778daea554cf05f7b94d2d",
       "rows": 40,
-      "inputSha256": "483d7c432f7bca9d90f3cb38fbf7f606d2f1515150c54b21940c108dbeb75802",
+      "inputSha256": "af298af0c0efb099fe6b2df224965e0afe994bfb83b85a3d9e4530b5f52a9c96",
       "reviewStatus": "llm-editorial-review-human-review-pending",
       "reviewPass": "separate-llm-self-review-no-independent-human-review"
     },

@@ -47,7 +47,7 @@ window.KanjiHandwritingUI=(()=>{
    const kanjis=[...new Set([...query].map(ch=>allKanji.find(k=>k.character===ch)).filter(Boolean))];
    html+=`<p class="hint">Chưa có từ ghép khớp trong kho 3.293 mục từ.${kanjis.length?' Bấm vào từng chữ bên dưới để xem chi tiết:':''}</p>`;
    if(kanjis.length){
-    html+=`<div class="learning-chips">${kanjis.map(k=>`<button type="button" class="btn" data-hw-open-kanji="${esc(k.id)}"><span lang="ja">${esc(k.character)}</span> · ${esc(k.hanViet||'—')}</button>`).join('')}</div>`;
+    html+=`<div class="learning-chips">${kanjis.map(k=>{const hv=!k.hanViet&&typeof hanVietLabel==='function'?hanVietLabel(k,{compact:true}):(k.hanViet||'—');return `<button type="button" class="btn" data-hw-open-kanji="${esc(k.id)}"><span lang="ja">${esc(k.character)}</span> · ${esc(hv)}</button>`}).join('')}</div>`;
    }
   }
   results.innerHTML=html;
@@ -62,7 +62,7 @@ window.KanjiHandwritingUI=(()=>{
  function renderCandidates(result){
   const mode=$('handwritingMode').value;
   const primaryLabel=mode==='component'?'Chọn phần':mode==='word'?'Ghép vào từ':'Chọn chữ';
-  $('handwritingCandidates').innerHTML=result.candidates.map((c,i)=>{const n=KanjiLearning.graph.findNode(c.id);return `<article class="handwriting-candidate"><div class="handwriting-candidate-head"><span lang="ja">${esc(c.character)}</span><strong>${i+1}. ${esc(n.hanViet||'Thiếu âm Hán Việt')}</strong></div><p>${esc(n.shortMeaningVi||'Thiếu nghĩa Việt')}</p><p>${n.jlptLevel||'Ngoài danh sách JLPT học tập'} · ${c.strokeCount} nét</p>${!n.jlptLevel?'<p class="hint">Có glyph tra cứu; metadata học tập còn hạn chế.</p>':''}<div class="handwriting-candidate-actions"><button class="btn" data-handwriting-candidate="${i}">${primaryLabel}</button>${mode==='kanji'?`<button class="btn" data-handwriting-append="${i}" aria-label="Ghép ${esc(c.character)} vào từ">+ Ghép</button>`:''}<button class="btn" data-recognition-compare="${i}" aria-label="So sánh ứng viên">So sánh</button></div></article>`}).join('')||'<p class="hint">Không có mẫu phù hợp trong tập hỗ trợ. Có thể tìm bằng Component Explorer.</p>';
+  $('handwritingCandidates').innerHTML=result.candidates.map((c,i)=>{const n=KanjiLearning.graph.findNode(c.id),hv=n.jlptLevel&&!n.hanViet&&typeof hanVietLabel==='function'?hanVietLabel(n,{compact:true}):(n.hanViet||'Thiếu âm Hán Việt');return `<article class="handwriting-candidate"><div class="handwriting-candidate-head"><span lang="ja">${esc(c.character)}</span><strong>${i+1}. ${esc(hv)}</strong></div><p>${esc(n.shortMeaningVi||'Thiếu nghĩa Việt')}</p><p>${n.jlptLevel||'Ngoài danh sách JLPT học tập'} · ${c.strokeCount} nét</p>${!n.jlptLevel?'<p class="hint">Có glyph tra cứu; metadata học tập còn hạn chế.</p>':''}<div class="handwriting-candidate-actions"><button class="btn" data-handwriting-candidate="${i}">${primaryLabel}</button>${mode==='kanji'?`<button class="btn" data-handwriting-append="${i}" aria-label="Ghép ${esc(c.character)} vào từ">+ Ghép</button>`:''}<button class="btn" data-recognition-compare="${i}" aria-label="So sánh ứng viên">So sánh</button></div></article>`}).join('')||'<p class="hint">Không có mẫu phù hợp trong tập hỗ trợ. Có thể tìm bằng Component Explorer.</p>';
  }
  async function recognize(){
   if(pendingStroke){message('Hoàn tất hoặc hủy nét đang viết trước khi tra.');return}

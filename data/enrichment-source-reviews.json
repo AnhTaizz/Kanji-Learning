@@ -2723,7 +2723,7 @@
       "batchId": "10.4-mnemonics-030",
       "kind": "mnemonics",
       "previousInputSha256": "e407456ef3abc9ccebec8d3648538151fa7db09edffa2987fcc9f1198c2fd1ae",
-      "inputSha256": "e230701d63b714c6dae5ccf9bc167d710dd160789bfc54ce1d4d1ea95f5aacf7",
+      "inputSha256": "ca4710bbaa90aa534401efbf79e209d7fe931b030666e2df3bd1b04c8363f42e",
       "affectedRows": [
         {
           "target": "陥",
@@ -3480,12 +3480,294 @@
           "changedFields": [
             "hanViet"
           ]
+        },
+        {
+          "target": "剤",
+          "before": {
+            "character": "剤",
+            "id": "kanji-5264",
+            "meaningVi": [
+              "Thuốc",
+              "liều thuốc"
+            ],
+            "hanViet": "Tề",
+            "components": [
+              {
+                "nodeId": "variant-glyph-05264:o1",
+                "occurrence": 0,
+                "occurrenceId": "glyph-05264:o1",
+                "contextId": "glyph-05264",
+                "position": "left",
+                "sourceId": "kanjivg",
+                "evidenceLocator": "05264.svg#kvg:05264-g1"
+              },
+              {
+                "nodeId": "variant-glyph-05264:o9",
+                "occurrence": 1,
+                "occurrenceId": "glyph-05264:o9",
+                "contextId": "glyph-05264",
+                "position": "right",
+                "sourceId": "kanjivg",
+                "evidenceLocator": "05264.svg#kvg:05264-g9"
+              }
+            ],
+            "glyph": {
+              "id": "glyph-05264",
+              "occurrences": [
+                {
+                  "element": "剤",
+                  "partial": false,
+                  "variant": false,
+                  "position": null,
+                  "id": "glyph-05264:root"
+                },
+                {
+                  "element": "斉",
+                  "partial": false,
+                  "variant": true,
+                  "position": "left",
+                  "id": "glyph-05264:o1"
+                },
+                {
+                  "element": "文",
+                  "partial": false,
+                  "variant": true,
+                  "position": "top",
+                  "id": "glyph-05264:o2"
+                },
+                {
+                  "element": "亠",
+                  "partial": false,
+                  "variant": false,
+                  "position": "top",
+                  "id": "glyph-05264:o3"
+                },
+                {
+                  "element": null,
+                  "partial": false,
+                  "variant": false,
+                  "position": "bottom",
+                  "id": "glyph-05264:o4"
+                },
+                {
+                  "element": null,
+                  "partial": false,
+                  "variant": false,
+                  "position": "bottom",
+                  "id": "glyph-05264:o5"
+                },
+                {
+                  "element": "二",
+                  "partial": false,
+                  "variant": false,
+                  "position": null,
+                  "id": "glyph-05264:o6"
+                },
+                {
+                  "element": null,
+                  "partial": false,
+                  "variant": false,
+                  "position": "top",
+                  "id": "glyph-05264:o7"
+                },
+                {
+                  "element": null,
+                  "partial": false,
+                  "variant": false,
+                  "position": "bottom",
+                  "id": "glyph-05264:o8"
+                },
+                {
+                  "element": "刂",
+                  "partial": false,
+                  "variant": true,
+                  "position": "right",
+                  "id": "glyph-05264:o9"
+                }
+              ]
+            },
+            "vocabulary": [
+              {
+                "entryId": "lex-jmdict-1390950",
+                "forms": [
+                  {
+                    "spelling": "洗剤",
+                    "reading": "せんざい"
+                  }
+                ],
+                "senses": [
+                  {
+                    "id": "jmdict-1390950:sense:1@b73d8e46647f",
+                    "sourceGlosses": [
+                      {
+                        "text": "detergent",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "cleanser",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "cleaning agent",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "washing material",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "after": {
+            "character": "剤",
+            "id": "kanji-5264",
+            "meaningVi": [
+              "Thuốc",
+              "liều thuốc"
+            ],
+            "hanViet": "Tễ",
+            "components": [
+              {
+                "nodeId": "variant-glyph-05264:o1",
+                "occurrence": 0,
+                "occurrenceId": "glyph-05264:o1",
+                "contextId": "glyph-05264",
+                "position": "left",
+                "sourceId": "kanjivg",
+                "evidenceLocator": "05264.svg#kvg:05264-g1"
+              },
+              {
+                "nodeId": "variant-glyph-05264:o9",
+                "occurrence": 1,
+                "occurrenceId": "glyph-05264:o9",
+                "contextId": "glyph-05264",
+                "position": "right",
+                "sourceId": "kanjivg",
+                "evidenceLocator": "05264.svg#kvg:05264-g9"
+              }
+            ],
+            "glyph": {
+              "id": "glyph-05264",
+              "occurrences": [
+                {
+                  "element": "剤",
+                  "partial": false,
+                  "variant": false,
+                  "position": null,
+                  "id": "glyph-05264:root"
+                },
+                {
+                  "element": "斉",
+                  "partial": false,
+                  "variant": true,
+                  "position": "left",
+                  "id": "glyph-05264:o1"
+                },
+                {
+                  "element": "文",
+                  "partial": false,
+                  "variant": true,
+                  "position": "top",
+                  "id": "glyph-05264:o2"
+                },
+                {
+                  "element": "亠",
+                  "partial": false,
+                  "variant": false,
+                  "position": "top",
+                  "id": "glyph-05264:o3"
+                },
+                {
+                  "element": null,
+                  "partial": false,
+                  "variant": false,
+                  "position": "bottom",
+                  "id": "glyph-05264:o4"
+                },
+                {
+                  "element": null,
+                  "partial": false,
+                  "variant": false,
+                  "position": "bottom",
+                  "id": "glyph-05264:o5"
+                },
+                {
+                  "element": "二",
+                  "partial": false,
+                  "variant": false,
+                  "position": null,
+                  "id": "glyph-05264:o6"
+                },
+                {
+                  "element": null,
+                  "partial": false,
+                  "variant": false,
+                  "position": "top",
+                  "id": "glyph-05264:o7"
+                },
+                {
+                  "element": null,
+                  "partial": false,
+                  "variant": false,
+                  "position": "bottom",
+                  "id": "glyph-05264:o8"
+                },
+                {
+                  "element": "刂",
+                  "partial": false,
+                  "variant": true,
+                  "position": "right",
+                  "id": "glyph-05264:o9"
+                }
+              ]
+            },
+            "vocabulary": [
+              {
+                "entryId": "lex-jmdict-1390950",
+                "forms": [
+                  {
+                    "spelling": "洗剤",
+                    "reading": "せんざい"
+                  }
+                ],
+                "senses": [
+                  {
+                    "id": "jmdict-1390950:sense:1@b73d8e46647f",
+                    "sourceGlosses": [
+                      {
+                        "text": "detergent",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "cleanser",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "cleaning agent",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "washing material",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "changedFields": [
+            "hanViet"
+          ]
         }
       ],
       "reviewStatus": "llm-source-revision-review-human-review-pending",
-      "reviewedOn": "2026-12-03",
+      "reviewedOn": "2026-12-08",
       "independentHumanReview": false,
-      "reasonVi": "Đọc lại các mẹo nhớ/phân loại bị ảnh hưởng khi sửa nghĩa Việt hoặc lựa chọn âm Hán Việt có nguồn. Giữ packet và hash review gốc; không đổi gloss Nhật, cách đọc hay glyph.",
+      "reasonVi": "Đọc lại các mẹo nhớ/phân loại bị ảnh hưởng khi sửa nghĩa Việt hoặc lựa chọn âm Hán Việt có nguồn. Giữ packet và hash review gốc; không đổi gloss Nhật, cách đọc hay glyph. (Phase 10.6B1 bổ sung hiệu đính Hán Việt cho 剤.)",
       "references": [
         "data/editorial-corrections.json",
         "data/hanviet-curated.json"
@@ -3832,7 +4114,7 @@
       "batchId": "10.4-mnemonics-034",
       "kind": "mnemonics",
       "previousInputSha256": "de86c211e20c97db44de554982b568a399587830aceaf1fa9756884c0217cadc",
-      "inputSha256": "78f1360a412ba6105373b5b4cde5e6b600c18b663c05645e4938aa2a7621381c",
+      "inputSha256": "65ce902863a8281265cfc366a0552ea7c57b78930d3452125cef6489d8ba8918",
       "affectedRows": [
         {
           "target": "栃",
@@ -3991,12 +4273,272 @@
           "changedFields": [
             "hanViet"
           ]
+        },
+        {
+          "target": "舗",
+          "before": {
+            "character": "舗",
+            "id": "kanji-8217",
+            "meaningVi": [
+              "Cửa hàng",
+              "lát đường"
+            ],
+            "hanViet": "Phổ",
+            "components": [
+              {
+                "nodeId": "fragment-glyph-08217:o1",
+                "occurrence": 0,
+                "occurrenceId": "glyph-08217:o1",
+                "contextId": "glyph-08217",
+                "position": "left",
+                "sourceId": "kanjivg",
+                "evidenceLocator": "08217.svg#kvg:08217-g1"
+              },
+              {
+                "nodeId": "kanji-752B",
+                "occurrence": 1,
+                "occurrenceId": "glyph-08217:o6",
+                "contextId": "glyph-08217",
+                "position": "right",
+                "sourceId": "kanjivg",
+                "evidenceLocator": "08217.svg#kvg:08217-g6"
+              }
+            ],
+            "glyph": {
+              "id": "glyph-08217",
+              "occurrences": [
+                {
+                  "element": "舗",
+                  "partial": false,
+                  "variant": false,
+                  "position": null,
+                  "id": "glyph-08217:root"
+                },
+                {
+                  "element": null,
+                  "partial": false,
+                  "variant": false,
+                  "position": "left",
+                  "id": "glyph-08217:o1"
+                },
+                {
+                  "element": "人",
+                  "partial": false,
+                  "variant": false,
+                  "position": "top",
+                  "id": "glyph-08217:o2"
+                },
+                {
+                  "element": "吉",
+                  "partial": false,
+                  "variant": false,
+                  "position": "bottom",
+                  "id": "glyph-08217:o3"
+                },
+                {
+                  "element": "士",
+                  "partial": false,
+                  "variant": false,
+                  "position": "top",
+                  "id": "glyph-08217:o4"
+                },
+                {
+                  "element": "口",
+                  "partial": false,
+                  "variant": false,
+                  "position": "bottom",
+                  "id": "glyph-08217:o5"
+                },
+                {
+                  "element": "甫",
+                  "partial": false,
+                  "variant": false,
+                  "position": "right",
+                  "id": "glyph-08217:o6"
+                },
+                {
+                  "element": "用",
+                  "partial": false,
+                  "variant": true,
+                  "position": null,
+                  "id": "glyph-08217:o7"
+                },
+                {
+                  "element": "丶",
+                  "partial": false,
+                  "variant": false,
+                  "position": null,
+                  "id": "glyph-08217:o8"
+                }
+              ]
+            },
+            "vocabulary": [
+              {
+                "entryId": "lex-jmdict-1514070",
+                "forms": [
+                  {
+                    "spelling": "舗装",
+                    "reading": "ほそう"
+                  }
+                ],
+                "senses": [
+                  {
+                    "id": "jmdict-1514070:sense:1@b73d8e46647f",
+                    "sourceGlosses": [
+                      {
+                        "text": "paving (a road)",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "surfacing (with asphalt, concrete, etc.)",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "pavement",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "after": {
+            "character": "舗",
+            "id": "kanji-8217",
+            "meaningVi": [
+              "Cửa hàng",
+              "lát đường"
+            ],
+            "hanViet": "Phố",
+            "components": [
+              {
+                "nodeId": "fragment-glyph-08217:o1",
+                "occurrence": 0,
+                "occurrenceId": "glyph-08217:o1",
+                "contextId": "glyph-08217",
+                "position": "left",
+                "sourceId": "kanjivg",
+                "evidenceLocator": "08217.svg#kvg:08217-g1"
+              },
+              {
+                "nodeId": "kanji-752B",
+                "occurrence": 1,
+                "occurrenceId": "glyph-08217:o6",
+                "contextId": "glyph-08217",
+                "position": "right",
+                "sourceId": "kanjivg",
+                "evidenceLocator": "08217.svg#kvg:08217-g6"
+              }
+            ],
+            "glyph": {
+              "id": "glyph-08217",
+              "occurrences": [
+                {
+                  "element": "舗",
+                  "partial": false,
+                  "variant": false,
+                  "position": null,
+                  "id": "glyph-08217:root"
+                },
+                {
+                  "element": null,
+                  "partial": false,
+                  "variant": false,
+                  "position": "left",
+                  "id": "glyph-08217:o1"
+                },
+                {
+                  "element": "人",
+                  "partial": false,
+                  "variant": false,
+                  "position": "top",
+                  "id": "glyph-08217:o2"
+                },
+                {
+                  "element": "吉",
+                  "partial": false,
+                  "variant": false,
+                  "position": "bottom",
+                  "id": "glyph-08217:o3"
+                },
+                {
+                  "element": "士",
+                  "partial": false,
+                  "variant": false,
+                  "position": "top",
+                  "id": "glyph-08217:o4"
+                },
+                {
+                  "element": "口",
+                  "partial": false,
+                  "variant": false,
+                  "position": "bottom",
+                  "id": "glyph-08217:o5"
+                },
+                {
+                  "element": "甫",
+                  "partial": false,
+                  "variant": false,
+                  "position": "right",
+                  "id": "glyph-08217:o6"
+                },
+                {
+                  "element": "用",
+                  "partial": false,
+                  "variant": true,
+                  "position": null,
+                  "id": "glyph-08217:o7"
+                },
+                {
+                  "element": "丶",
+                  "partial": false,
+                  "variant": false,
+                  "position": null,
+                  "id": "glyph-08217:o8"
+                }
+              ]
+            },
+            "vocabulary": [
+              {
+                "entryId": "lex-jmdict-1514070",
+                "forms": [
+                  {
+                    "spelling": "舗装",
+                    "reading": "ほそう"
+                  }
+                ],
+                "senses": [
+                  {
+                    "id": "jmdict-1514070:sense:1@b73d8e46647f",
+                    "sourceGlosses": [
+                      {
+                        "text": "paving (a road)",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "surfacing (with asphalt, concrete, etc.)",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "pavement",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "changedFields": [
+            "hanViet"
+          ]
         }
       ],
       "reviewStatus": "llm-source-revision-review-human-review-pending",
-      "reviewedOn": "2026-12-03",
+      "reviewedOn": "2026-12-08",
       "independentHumanReview": false,
-      "reasonVi": "Đọc lại các mẹo nhớ/phân loại bị ảnh hưởng khi sửa nghĩa Việt hoặc lựa chọn âm Hán Việt có nguồn. Giữ packet và hash review gốc; không đổi gloss Nhật, cách đọc hay glyph.",
+      "reasonVi": "Đọc lại các mẹo nhớ/phân loại bị ảnh hưởng khi sửa nghĩa Việt hoặc lựa chọn âm Hán Việt có nguồn. Giữ packet và hash review gốc; không đổi gloss Nhật, cách đọc hay glyph. (Phase 10.6B1 bổ sung hiệu đính Hán Việt cho 舗.)",
       "references": [
         "data/editorial-corrections.json",
         "data/hanviet-curated.json"
@@ -8682,6 +9224,2154 @@
       "reasonVi": "Đọc lại các mẹo nhớ/phân loại bị ảnh hưởng khi sửa nghĩa Việt hoặc lựa chọn âm Hán Việt có nguồn. Giữ packet và hash review gốc; không đổi gloss Nhật, cách đọc hay glyph.",
       "references": [
         "data/editorial-corrections.json",
+        "data/hanviet-curated.json"
+      ]
+    },
+    {
+      "batchId": "10.4-mnemonics-002",
+      "kind": "mnemonics",
+      "previousInputSha256": "2dcd8d67fc6dae7f54df42125cd95d3ccce7d303a36014f1f0dbb1d8ea27dcc1",
+      "inputSha256": "164b22015a37529ea9f134d940637145024d3aa439d1b3b3857de50561d89d05",
+      "affectedRows": [
+        {
+          "target": "画",
+          "before": {
+            "character": "画",
+            "id": "kanji-753B",
+            "meaningVi": [
+              "Tranh",
+              "Nét vẽ"
+            ],
+            "hanViet": "Hoạch",
+            "components": [
+              {
+                "nodeId": "kanji-4E00",
+                "occurrence": 0,
+                "occurrenceId": "glyph-0753b:o1",
+                "contextId": "glyph-0753b",
+                "position": "unspecified",
+                "sourceId": "kanjivg",
+                "evidenceLocator": "0753b.svg#kvg:0753b-g1"
+              },
+              {
+                "nodeId": "kanji-7531",
+                "occurrence": 1,
+                "occurrenceId": "glyph-0753b:o2",
+                "contextId": "glyph-0753b",
+                "position": "unspecified",
+                "sourceId": "kanjivg",
+                "evidenceLocator": "0753b.svg#kvg:0753b-g2"
+              },
+              {
+                "nodeId": "component-51F5",
+                "occurrence": 2,
+                "occurrenceId": "glyph-0753b:o5",
+                "contextId": "glyph-0753b",
+                "position": "unspecified",
+                "sourceId": "kanjivg",
+                "evidenceLocator": "0753b.svg#kvg:0753b-g5"
+              }
+            ],
+            "glyph": {
+              "id": "glyph-0753b",
+              "occurrences": [
+                {
+                  "element": "画",
+                  "partial": false,
+                  "variant": false,
+                  "position": null,
+                  "id": "glyph-0753b:root"
+                },
+                {
+                  "element": "一",
+                  "partial": false,
+                  "variant": false,
+                  "position": null,
+                  "id": "glyph-0753b:o1"
+                },
+                {
+                  "element": "由",
+                  "partial": false,
+                  "variant": false,
+                  "position": null,
+                  "id": "glyph-0753b:o2"
+                },
+                {
+                  "element": "田",
+                  "partial": false,
+                  "variant": false,
+                  "position": null,
+                  "id": "glyph-0753b:o3"
+                },
+                {
+                  "element": "丨",
+                  "partial": false,
+                  "variant": false,
+                  "position": null,
+                  "id": "glyph-0753b:o4"
+                },
+                {
+                  "element": "凵",
+                  "partial": false,
+                  "variant": false,
+                  "position": null,
+                  "id": "glyph-0753b:o5"
+                }
+              ]
+            },
+            "vocabulary": [
+              {
+                "entryId": "lex-jmdict-1173720",
+                "forms": [
+                  {
+                    "spelling": "映画",
+                    "reading": "えいが"
+                  }
+                ],
+                "senses": [
+                  {
+                    "id": "jmdict-1173720:sense:1@b73d8e46647f",
+                    "sourceGlosses": [
+                      {
+                        "text": "movie",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "film",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "motion picture",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "entryId": "lex-jmdict-1173750",
+                "forms": [
+                  {
+                    "spelling": "映画館",
+                    "reading": "えいがかん"
+                  }
+                ],
+                "senses": [
+                  {
+                    "id": "jmdict-1173750:sense:1@b73d8e46647f",
+                    "sourceGlosses": [
+                      {
+                        "text": "movie theatre",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "movie theater",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "cinema",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "entryId": "lex-jmdict-1202300",
+                "forms": [
+                  {
+                    "spelling": "絵画",
+                    "reading": "かいが"
+                  }
+                ],
+                "senses": [
+                  {
+                    "id": "jmdict-1202300:sense:1@b73d8e46647f",
+                    "sourceGlosses": [
+                      {
+                        "text": "painting",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "picture",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "entryId": "lex-jmdict-1218150",
+                "forms": [
+                  {
+                    "spelling": "企画",
+                    "reading": "きかく"
+                  }
+                ],
+                "senses": [
+                  {
+                    "id": "jmdict-1218150:sense:1@b73d8e46647f",
+                    "sourceGlosses": [
+                      {
+                        "text": "planning",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "plan",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "project",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "arrangements",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "entryId": "lex-jmdict-1252090",
+                "forms": [
+                  {
+                    "spelling": "計画",
+                    "reading": "けいかく"
+                  }
+                ],
+                "senses": [
+                  {
+                    "id": "jmdict-1252090:sense:1@b73d8e46647f",
+                    "sourceGlosses": [
+                      {
+                        "text": "plan",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "project",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "schedule",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "scheme",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "program",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "programme",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "entryId": "lex-jmdict-1481510",
+                "forms": [
+                  {
+                    "spelling": "版画",
+                    "reading": "はんが"
+                  },
+                  {
+                    "spelling": "板画",
+                    "reading": "はんが"
+                  }
+                ],
+                "senses": [
+                  {
+                    "id": "jmdict-1481510:sense:1@b73d8e46647f",
+                    "sourceGlosses": [
+                      {
+                        "text": "woodcut",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "woodblock print",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "art print",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "entryId": "lex-jmdict-1526920",
+                "forms": [
+                  {
+                    "spelling": "漫画",
+                    "reading": "まんが"
+                  }
+                ],
+                "senses": [
+                  {
+                    "id": "jmdict-1526920:sense:1@b73d8e46647f",
+                    "sourceGlosses": [
+                      {
+                        "text": "cartoon",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "comic",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "comic strip",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "manga",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "entryId": "lex-jmdict-1538630",
+                "forms": [
+                  {
+                    "spelling": "油画",
+                    "reading": "あぶらえ"
+                  }
+                ],
+                "senses": [
+                  {
+                    "id": "jmdict-1538630:sense:1@b73d8e46647f",
+                    "sourceGlosses": [
+                      {
+                        "text": "oil painting",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "after": {
+            "character": "画",
+            "id": "kanji-753B",
+            "meaningVi": [
+              "Tranh",
+              "Nét vẽ"
+            ],
+            "hanViet": "Họa",
+            "components": [
+              {
+                "nodeId": "kanji-4E00",
+                "occurrence": 0,
+                "occurrenceId": "glyph-0753b:o1",
+                "contextId": "glyph-0753b",
+                "position": "unspecified",
+                "sourceId": "kanjivg",
+                "evidenceLocator": "0753b.svg#kvg:0753b-g1"
+              },
+              {
+                "nodeId": "kanji-7531",
+                "occurrence": 1,
+                "occurrenceId": "glyph-0753b:o2",
+                "contextId": "glyph-0753b",
+                "position": "unspecified",
+                "sourceId": "kanjivg",
+                "evidenceLocator": "0753b.svg#kvg:0753b-g2"
+              },
+              {
+                "nodeId": "component-51F5",
+                "occurrence": 2,
+                "occurrenceId": "glyph-0753b:o5",
+                "contextId": "glyph-0753b",
+                "position": "unspecified",
+                "sourceId": "kanjivg",
+                "evidenceLocator": "0753b.svg#kvg:0753b-g5"
+              }
+            ],
+            "glyph": {
+              "id": "glyph-0753b",
+              "occurrences": [
+                {
+                  "element": "画",
+                  "partial": false,
+                  "variant": false,
+                  "position": null,
+                  "id": "glyph-0753b:root"
+                },
+                {
+                  "element": "一",
+                  "partial": false,
+                  "variant": false,
+                  "position": null,
+                  "id": "glyph-0753b:o1"
+                },
+                {
+                  "element": "由",
+                  "partial": false,
+                  "variant": false,
+                  "position": null,
+                  "id": "glyph-0753b:o2"
+                },
+                {
+                  "element": "田",
+                  "partial": false,
+                  "variant": false,
+                  "position": null,
+                  "id": "glyph-0753b:o3"
+                },
+                {
+                  "element": "丨",
+                  "partial": false,
+                  "variant": false,
+                  "position": null,
+                  "id": "glyph-0753b:o4"
+                },
+                {
+                  "element": "凵",
+                  "partial": false,
+                  "variant": false,
+                  "position": null,
+                  "id": "glyph-0753b:o5"
+                }
+              ]
+            },
+            "vocabulary": [
+              {
+                "entryId": "lex-jmdict-1173720",
+                "forms": [
+                  {
+                    "spelling": "映画",
+                    "reading": "えいが"
+                  }
+                ],
+                "senses": [
+                  {
+                    "id": "jmdict-1173720:sense:1@b73d8e46647f",
+                    "sourceGlosses": [
+                      {
+                        "text": "movie",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "film",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "motion picture",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "entryId": "lex-jmdict-1173750",
+                "forms": [
+                  {
+                    "spelling": "映画館",
+                    "reading": "えいがかん"
+                  }
+                ],
+                "senses": [
+                  {
+                    "id": "jmdict-1173750:sense:1@b73d8e46647f",
+                    "sourceGlosses": [
+                      {
+                        "text": "movie theatre",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "movie theater",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "cinema",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "entryId": "lex-jmdict-1202300",
+                "forms": [
+                  {
+                    "spelling": "絵画",
+                    "reading": "かいが"
+                  }
+                ],
+                "senses": [
+                  {
+                    "id": "jmdict-1202300:sense:1@b73d8e46647f",
+                    "sourceGlosses": [
+                      {
+                        "text": "painting",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "picture",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "entryId": "lex-jmdict-1218150",
+                "forms": [
+                  {
+                    "spelling": "企画",
+                    "reading": "きかく"
+                  }
+                ],
+                "senses": [
+                  {
+                    "id": "jmdict-1218150:sense:1@b73d8e46647f",
+                    "sourceGlosses": [
+                      {
+                        "text": "planning",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "plan",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "project",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "arrangements",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "entryId": "lex-jmdict-1252090",
+                "forms": [
+                  {
+                    "spelling": "計画",
+                    "reading": "けいかく"
+                  }
+                ],
+                "senses": [
+                  {
+                    "id": "jmdict-1252090:sense:1@b73d8e46647f",
+                    "sourceGlosses": [
+                      {
+                        "text": "plan",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "project",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "schedule",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "scheme",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "program",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "programme",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "entryId": "lex-jmdict-1481510",
+                "forms": [
+                  {
+                    "spelling": "版画",
+                    "reading": "はんが"
+                  },
+                  {
+                    "spelling": "板画",
+                    "reading": "はんが"
+                  }
+                ],
+                "senses": [
+                  {
+                    "id": "jmdict-1481510:sense:1@b73d8e46647f",
+                    "sourceGlosses": [
+                      {
+                        "text": "woodcut",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "woodblock print",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "art print",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "entryId": "lex-jmdict-1526920",
+                "forms": [
+                  {
+                    "spelling": "漫画",
+                    "reading": "まんが"
+                  }
+                ],
+                "senses": [
+                  {
+                    "id": "jmdict-1526920:sense:1@b73d8e46647f",
+                    "sourceGlosses": [
+                      {
+                        "text": "cartoon",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "comic",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "comic strip",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "manga",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "entryId": "lex-jmdict-1538630",
+                "forms": [
+                  {
+                    "spelling": "油画",
+                    "reading": "あぶらえ"
+                  }
+                ],
+                "senses": [
+                  {
+                    "id": "jmdict-1538630:sense:1@b73d8e46647f",
+                    "sourceGlosses": [
+                      {
+                        "text": "oil painting",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "changedFields": [
+            "hanViet"
+          ]
+        }
+      ],
+      "reviewStatus": "llm-source-revision-review-human-review-pending",
+      "reviewedOn": "2026-12-08",
+      "independentHumanReview": false,
+      "reasonVi": "Hiệu đính âm Hán Việt nguồn cho chữ 画 (Phase 10.6B1) từ tân tự thể về âm thông dụng theo đối chiếu Từ điển Hán Nôm và cựu tự thể; giữ nguyên mẹo nhớ cũ để đối chiếu.",
+      "references": [
+        "data/hanviet-curated.json"
+      ]
+    },
+    {
+      "batchId": "10.4-mnemonics-006",
+      "kind": "mnemonics",
+      "previousInputSha256": "a32e08e372d27a95d4dfb778f2fbed82b04086bb3185b6a5edd4a5e315e01ebb",
+      "inputSha256": "29be2bb5f93fcdd30ae57c16929053b77fb928910b3689ab28ceddc26466a8f2",
+      "affectedRows": [
+        {
+          "target": "両",
+          "before": {
+            "character": "両",
+            "id": "kanji-4E21",
+            "meaningVi": [
+              "Cả hai"
+            ],
+            "hanViet": "Lạng",
+            "components": [
+              {
+                "nodeId": "kanji-4E00",
+                "occurrence": 0,
+                "occurrenceId": "glyph-04e21:o1",
+                "contextId": "glyph-04e21",
+                "position": "unspecified",
+                "sourceId": "kanjivg",
+                "evidenceLocator": "04e21.svg#kvg:04e21-g1"
+              },
+              {
+                "nodeId": "component-5182",
+                "occurrence": 1,
+                "occurrenceId": "glyph-04e21:o2",
+                "contextId": "glyph-04e21",
+                "position": "unspecified",
+                "sourceId": "kanjivg",
+                "evidenceLocator": "04e21.svg#kvg:04e21-g2"
+              },
+              {
+                "nodeId": "kanji-5C71",
+                "occurrence": 2,
+                "occurrenceId": "glyph-04e21:o3",
+                "contextId": "glyph-04e21",
+                "position": "unspecified",
+                "sourceId": "kanjivg",
+                "evidenceLocator": "04e21.svg#kvg:04e21-g3"
+              }
+            ],
+            "glyph": {
+              "id": "glyph-04e21",
+              "occurrences": [
+                {
+                  "element": "両",
+                  "partial": false,
+                  "variant": false,
+                  "position": null,
+                  "id": "glyph-04e21:root"
+                },
+                {
+                  "element": "一",
+                  "partial": false,
+                  "variant": false,
+                  "position": null,
+                  "id": "glyph-04e21:o1"
+                },
+                {
+                  "element": "冂",
+                  "partial": false,
+                  "variant": false,
+                  "position": null,
+                  "id": "glyph-04e21:o2"
+                },
+                {
+                  "element": "山",
+                  "partial": false,
+                  "variant": false,
+                  "position": null,
+                  "id": "glyph-04e21:o3"
+                }
+              ]
+            },
+            "vocabulary": [
+              {
+                "entryId": "lex-jmdict-1554010",
+                "forms": [
+                  {
+                    "spelling": "両方",
+                    "reading": "りょうほう"
+                  }
+                ],
+                "senses": [
+                  {
+                    "id": "jmdict-1554010:sense:1@b73d8e46647f",
+                    "sourceGlosses": [
+                      {
+                        "text": "both",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "both sides",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "both parties",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "entryId": "lex-jmdict-1585140",
+                "forms": [
+                  {
+                    "spelling": "両側",
+                    "reading": "りょうがわ"
+                  },
+                  {
+                    "spelling": "両側",
+                    "reading": "りょうそく"
+                  }
+                ],
+                "senses": [
+                  {
+                    "id": "jmdict-1585140:sense:1@b73d8e46647f",
+                    "sourceGlosses": [
+                      {
+                        "text": "both sides",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "entryId": "lex-jmdict-1602710",
+                "forms": [
+                  {
+                    "spelling": "両親",
+                    "reading": "りょうしん"
+                  },
+                  {
+                    "spelling": "両親",
+                    "reading": "ふたおや"
+                  }
+                ],
+                "senses": [
+                  {
+                    "id": "jmdict-1602710:sense:1@b73d8e46647f",
+                    "sourceGlosses": [
+                      {
+                        "text": "parents",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "both parents",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "after": {
+            "character": "両",
+            "id": "kanji-4E21",
+            "meaningVi": [
+              "Cả hai"
+            ],
+            "hanViet": "Lưỡng",
+            "components": [
+              {
+                "nodeId": "kanji-4E00",
+                "occurrence": 0,
+                "occurrenceId": "glyph-04e21:o1",
+                "contextId": "glyph-04e21",
+                "position": "unspecified",
+                "sourceId": "kanjivg",
+                "evidenceLocator": "04e21.svg#kvg:04e21-g1"
+              },
+              {
+                "nodeId": "component-5182",
+                "occurrence": 1,
+                "occurrenceId": "glyph-04e21:o2",
+                "contextId": "glyph-04e21",
+                "position": "unspecified",
+                "sourceId": "kanjivg",
+                "evidenceLocator": "04e21.svg#kvg:04e21-g2"
+              },
+              {
+                "nodeId": "kanji-5C71",
+                "occurrence": 2,
+                "occurrenceId": "glyph-04e21:o3",
+                "contextId": "glyph-04e21",
+                "position": "unspecified",
+                "sourceId": "kanjivg",
+                "evidenceLocator": "04e21.svg#kvg:04e21-g3"
+              }
+            ],
+            "glyph": {
+              "id": "glyph-04e21",
+              "occurrences": [
+                {
+                  "element": "両",
+                  "partial": false,
+                  "variant": false,
+                  "position": null,
+                  "id": "glyph-04e21:root"
+                },
+                {
+                  "element": "一",
+                  "partial": false,
+                  "variant": false,
+                  "position": null,
+                  "id": "glyph-04e21:o1"
+                },
+                {
+                  "element": "冂",
+                  "partial": false,
+                  "variant": false,
+                  "position": null,
+                  "id": "glyph-04e21:o2"
+                },
+                {
+                  "element": "山",
+                  "partial": false,
+                  "variant": false,
+                  "position": null,
+                  "id": "glyph-04e21:o3"
+                }
+              ]
+            },
+            "vocabulary": [
+              {
+                "entryId": "lex-jmdict-1554010",
+                "forms": [
+                  {
+                    "spelling": "両方",
+                    "reading": "りょうほう"
+                  }
+                ],
+                "senses": [
+                  {
+                    "id": "jmdict-1554010:sense:1@b73d8e46647f",
+                    "sourceGlosses": [
+                      {
+                        "text": "both",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "both sides",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "both parties",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "entryId": "lex-jmdict-1585140",
+                "forms": [
+                  {
+                    "spelling": "両側",
+                    "reading": "りょうがわ"
+                  },
+                  {
+                    "spelling": "両側",
+                    "reading": "りょうそく"
+                  }
+                ],
+                "senses": [
+                  {
+                    "id": "jmdict-1585140:sense:1@b73d8e46647f",
+                    "sourceGlosses": [
+                      {
+                        "text": "both sides",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "entryId": "lex-jmdict-1602710",
+                "forms": [
+                  {
+                    "spelling": "両親",
+                    "reading": "りょうしん"
+                  },
+                  {
+                    "spelling": "両親",
+                    "reading": "ふたおや"
+                  }
+                ],
+                "senses": [
+                  {
+                    "id": "jmdict-1602710:sense:1@b73d8e46647f",
+                    "sourceGlosses": [
+                      {
+                        "text": "parents",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "both parents",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "changedFields": [
+            "hanViet"
+          ]
+        }
+      ],
+      "reviewStatus": "llm-source-revision-review-human-review-pending",
+      "reviewedOn": "2026-12-08",
+      "independentHumanReview": false,
+      "reasonVi": "Hiệu đính âm Hán Việt nguồn cho chữ 両 (Phase 10.6B1) từ tân tự thể về âm thông dụng theo đối chiếu Từ điển Hán Nôm và cựu tự thể; giữ nguyên mẹo nhớ cũ để đối chiếu.",
+      "references": [
+        "data/hanviet-curated.json"
+      ]
+    },
+    {
+      "batchId": "10.4-mnemonics-010",
+      "kind": "mnemonics",
+      "previousInputSha256": "b69058164a70828d6ff6f21ee8d575f0b7aef96af22bae10a73cdcbbf3f47d70",
+      "inputSha256": "72055bd9ac748bc2b499770b29a3a40f9e6c215c562315c66cc1eaa063928aa6",
+      "affectedRows": [
+        {
+          "target": "県",
+          "before": {
+            "character": "県",
+            "id": "kanji-770C",
+            "meaningVi": [
+              "Tỉnh"
+            ],
+            "hanViet": "Huyền",
+            "components": [
+              {
+                "nodeId": "fragment-glyph-0770c:o1",
+                "occurrence": 0,
+                "occurrenceId": "glyph-0770c:o1",
+                "contextId": "glyph-0770c",
+                "position": "top",
+                "sourceId": "kanjivg",
+                "evidenceLocator": "0770c.svg#kvg:0770c-g1"
+              },
+              {
+                "nodeId": "variant-glyph-0770c:o3",
+                "occurrence": 1,
+                "occurrenceId": "glyph-0770c:o3",
+                "contextId": "glyph-0770c",
+                "position": "bottom",
+                "sourceId": "kanjivg",
+                "evidenceLocator": "0770c.svg#kvg:0770c-g3"
+              }
+            ],
+            "glyph": {
+              "id": "glyph-0770c",
+              "occurrences": [
+                {
+                  "element": "県",
+                  "partial": false,
+                  "variant": false,
+                  "position": null,
+                  "id": "glyph-0770c:root"
+                },
+                {
+                  "element": null,
+                  "partial": false,
+                  "variant": false,
+                  "position": "top",
+                  "id": "glyph-0770c:o1"
+                },
+                {
+                  "element": "目",
+                  "partial": false,
+                  "variant": false,
+                  "position": null,
+                  "id": "glyph-0770c:o2"
+                },
+                {
+                  "element": "小",
+                  "partial": false,
+                  "variant": true,
+                  "position": "bottom",
+                  "id": "glyph-0770c:o3"
+                }
+              ]
+            },
+            "vocabulary": [
+              {
+                "entryId": "lex-jmdict-1258810",
+                "forms": [
+                  {
+                    "spelling": "県",
+                    "reading": "けん"
+                  }
+                ],
+                "senses": [
+                  {
+                    "id": "jmdict-1258810:sense:1@b73d8e46647f",
+                    "sourceGlosses": [
+                      {
+                        "text": "prefecture (of Japan)",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "county (of China, Taiwan, Norway, etc.)",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "department (of France)",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "province (of Italy, Spain, etc.)",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "entryId": "lex-jmdict-1258880",
+                "forms": [
+                  {
+                    "spelling": "県庁",
+                    "reading": "けんちょう"
+                  }
+                ],
+                "senses": [
+                  {
+                    "id": "jmdict-1258880:sense:1@b73d8e46647f",
+                    "sourceGlosses": [
+                      {
+                        "text": "prefectural office",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "after": {
+            "character": "県",
+            "id": "kanji-770C",
+            "meaningVi": [
+              "Tỉnh"
+            ],
+            "hanViet": "Huyện",
+            "components": [
+              {
+                "nodeId": "fragment-glyph-0770c:o1",
+                "occurrence": 0,
+                "occurrenceId": "glyph-0770c:o1",
+                "contextId": "glyph-0770c",
+                "position": "top",
+                "sourceId": "kanjivg",
+                "evidenceLocator": "0770c.svg#kvg:0770c-g1"
+              },
+              {
+                "nodeId": "variant-glyph-0770c:o3",
+                "occurrence": 1,
+                "occurrenceId": "glyph-0770c:o3",
+                "contextId": "glyph-0770c",
+                "position": "bottom",
+                "sourceId": "kanjivg",
+                "evidenceLocator": "0770c.svg#kvg:0770c-g3"
+              }
+            ],
+            "glyph": {
+              "id": "glyph-0770c",
+              "occurrences": [
+                {
+                  "element": "県",
+                  "partial": false,
+                  "variant": false,
+                  "position": null,
+                  "id": "glyph-0770c:root"
+                },
+                {
+                  "element": null,
+                  "partial": false,
+                  "variant": false,
+                  "position": "top",
+                  "id": "glyph-0770c:o1"
+                },
+                {
+                  "element": "目",
+                  "partial": false,
+                  "variant": false,
+                  "position": null,
+                  "id": "glyph-0770c:o2"
+                },
+                {
+                  "element": "小",
+                  "partial": false,
+                  "variant": true,
+                  "position": "bottom",
+                  "id": "glyph-0770c:o3"
+                }
+              ]
+            },
+            "vocabulary": [
+              {
+                "entryId": "lex-jmdict-1258810",
+                "forms": [
+                  {
+                    "spelling": "県",
+                    "reading": "けん"
+                  }
+                ],
+                "senses": [
+                  {
+                    "id": "jmdict-1258810:sense:1@b73d8e46647f",
+                    "sourceGlosses": [
+                      {
+                        "text": "prefecture (of Japan)",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "county (of China, Taiwan, Norway, etc.)",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "department (of France)",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "province (of Italy, Spain, etc.)",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "entryId": "lex-jmdict-1258880",
+                "forms": [
+                  {
+                    "spelling": "県庁",
+                    "reading": "けんちょう"
+                  }
+                ],
+                "senses": [
+                  {
+                    "id": "jmdict-1258880:sense:1@b73d8e46647f",
+                    "sourceGlosses": [
+                      {
+                        "text": "prefectural office",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "changedFields": [
+            "hanViet"
+          ]
+        }
+      ],
+      "reviewStatus": "llm-source-revision-review-human-review-pending",
+      "reviewedOn": "2026-12-08",
+      "independentHumanReview": false,
+      "reasonVi": "Hiệu đính âm Hán Việt nguồn cho chữ 県 (Phase 10.6B1) từ tân tự thể về âm thông dụng theo đối chiếu Từ điển Hán Nôm và cựu tự thể; giữ nguyên mẹo nhớ cũ để đối chiếu.",
+      "references": [
+        "data/hanviet-curated.json"
+      ]
+    },
+    {
+      "batchId": "10.4-mnemonics-024",
+      "kind": "mnemonics",
+      "previousInputSha256": "636c881c4c728287c47cb40717eac2184e6bd5257d040f1b512463ec928782f0",
+      "inputSha256": "e6c80a39ee9be9bfeabd240792a63d9028d53f034ea2d927c7edd5b4de515160",
+      "affectedRows": [
+        {
+          "target": "塁",
+          "before": {
+            "character": "塁",
+            "id": "kanji-5841",
+            "meaningVi": [
+              "Thành lũy",
+              "gôn bóng chày"
+            ],
+            "hanViet": "Lỗi",
+            "components": [
+              {
+                "nodeId": "fragment-glyph-05841:o1",
+                "occurrence": 0,
+                "occurrenceId": "glyph-05841:o1",
+                "contextId": "glyph-05841",
+                "position": "top",
+                "sourceId": "kanjivg",
+                "evidenceLocator": "05841.svg#kvg:05841-g1"
+              },
+              {
+                "nodeId": "kanji-571F",
+                "occurrence": 1,
+                "occurrenceId": "glyph-05841:o6",
+                "contextId": "glyph-05841",
+                "position": "bottom",
+                "sourceId": "kanjivg",
+                "evidenceLocator": "05841.svg#kvg:05841-g6"
+              }
+            ],
+            "glyph": {
+              "id": "glyph-05841",
+              "occurrences": [
+                {
+                  "element": "塁",
+                  "partial": false,
+                  "variant": false,
+                  "position": null,
+                  "id": "glyph-05841:root"
+                },
+                {
+                  "element": null,
+                  "partial": false,
+                  "variant": false,
+                  "position": "top",
+                  "id": "glyph-05841:o1"
+                },
+                {
+                  "element": "田",
+                  "partial": false,
+                  "variant": false,
+                  "position": null,
+                  "id": "glyph-05841:o2"
+                },
+                {
+                  "element": "冫",
+                  "partial": false,
+                  "variant": false,
+                  "position": null,
+                  "id": "glyph-05841:o3"
+                },
+                {
+                  "element": null,
+                  "partial": false,
+                  "variant": false,
+                  "position": "top",
+                  "id": "glyph-05841:o4"
+                },
+                {
+                  "element": null,
+                  "partial": false,
+                  "variant": false,
+                  "position": "bottom",
+                  "id": "glyph-05841:o5"
+                },
+                {
+                  "element": "土",
+                  "partial": false,
+                  "variant": false,
+                  "position": "bottom",
+                  "id": "glyph-05841:o6"
+                }
+              ]
+            },
+            "vocabulary": [
+              {
+                "entryId": "lex-jmdict-1523310",
+                "forms": [
+                  {
+                    "spelling": "本塁打",
+                    "reading": "ほんるいだ"
+                  }
+                ],
+                "senses": [
+                  {
+                    "id": "jmdict-1523310:sense:1@b73d8e46647f",
+                    "sourceGlosses": [
+                      {
+                        "text": "home run",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "after": {
+            "character": "塁",
+            "id": "kanji-5841",
+            "meaningVi": [
+              "Thành lũy",
+              "gôn bóng chày"
+            ],
+            "hanViet": "Lũy",
+            "components": [
+              {
+                "nodeId": "fragment-glyph-05841:o1",
+                "occurrence": 0,
+                "occurrenceId": "glyph-05841:o1",
+                "contextId": "glyph-05841",
+                "position": "top",
+                "sourceId": "kanjivg",
+                "evidenceLocator": "05841.svg#kvg:05841-g1"
+              },
+              {
+                "nodeId": "kanji-571F",
+                "occurrence": 1,
+                "occurrenceId": "glyph-05841:o6",
+                "contextId": "glyph-05841",
+                "position": "bottom",
+                "sourceId": "kanjivg",
+                "evidenceLocator": "05841.svg#kvg:05841-g6"
+              }
+            ],
+            "glyph": {
+              "id": "glyph-05841",
+              "occurrences": [
+                {
+                  "element": "塁",
+                  "partial": false,
+                  "variant": false,
+                  "position": null,
+                  "id": "glyph-05841:root"
+                },
+                {
+                  "element": null,
+                  "partial": false,
+                  "variant": false,
+                  "position": "top",
+                  "id": "glyph-05841:o1"
+                },
+                {
+                  "element": "田",
+                  "partial": false,
+                  "variant": false,
+                  "position": null,
+                  "id": "glyph-05841:o2"
+                },
+                {
+                  "element": "冫",
+                  "partial": false,
+                  "variant": false,
+                  "position": null,
+                  "id": "glyph-05841:o3"
+                },
+                {
+                  "element": null,
+                  "partial": false,
+                  "variant": false,
+                  "position": "top",
+                  "id": "glyph-05841:o4"
+                },
+                {
+                  "element": null,
+                  "partial": false,
+                  "variant": false,
+                  "position": "bottom",
+                  "id": "glyph-05841:o5"
+                },
+                {
+                  "element": "土",
+                  "partial": false,
+                  "variant": false,
+                  "position": "bottom",
+                  "id": "glyph-05841:o6"
+                }
+              ]
+            },
+            "vocabulary": [
+              {
+                "entryId": "lex-jmdict-1523310",
+                "forms": [
+                  {
+                    "spelling": "本塁打",
+                    "reading": "ほんるいだ"
+                  }
+                ],
+                "senses": [
+                  {
+                    "id": "jmdict-1523310:sense:1@b73d8e46647f",
+                    "sourceGlosses": [
+                      {
+                        "text": "home run",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "changedFields": [
+            "hanViet"
+          ]
+        }
+      ],
+      "reviewStatus": "llm-source-revision-review-human-review-pending",
+      "reviewedOn": "2026-12-08",
+      "independentHumanReview": false,
+      "reasonVi": "Hiệu đính âm Hán Việt nguồn cho chữ 塁 (Phase 10.6B1) từ tân tự thể về âm thông dụng theo đối chiếu Từ điển Hán Nôm và cựu tự thể; giữ nguyên mẹo nhớ cũ để đối chiếu.",
+      "references": [
+        "data/hanviet-curated.json"
+      ]
+    },
+    {
+      "batchId": "10.4-mnemonics-031",
+      "kind": "mnemonics",
+      "previousInputSha256": "9471d6160b1a39b7c8e0689200d79b8950ea72165926257bf9345c05367a205c",
+      "inputSha256": "771a86a8d98781c65f12203766c12c8061f826eb1114f8b9c977c111bf1d2565",
+      "affectedRows": [
+        {
+          "target": "縦",
+          "before": {
+            "character": "縦",
+            "id": "kanji-7E26",
+            "meaningVi": [
+              "Dọc",
+              "chiều dài"
+            ],
+            "hanViet": "Túng",
+            "components": [
+              {
+                "nodeId": "kanji-7CF8",
+                "occurrence": 0,
+                "occurrenceId": "glyph-07e26:o1",
+                "contextId": "glyph-07e26",
+                "position": "left",
+                "sourceId": "kanjivg",
+                "evidenceLocator": "07e26.svg#kvg:07e26-g1"
+              },
+              {
+                "nodeId": "kanji-5F93",
+                "occurrence": 1,
+                "occurrenceId": "glyph-07e26:o2",
+                "contextId": "glyph-07e26",
+                "position": "right",
+                "sourceId": "kanjivg",
+                "evidenceLocator": "07e26.svg#kvg:07e26-g2"
+              }
+            ],
+            "glyph": {
+              "id": "glyph-07e26",
+              "occurrences": [
+                {
+                  "element": "縦",
+                  "partial": false,
+                  "variant": false,
+                  "position": null,
+                  "id": "glyph-07e26:root"
+                },
+                {
+                  "element": "糸",
+                  "partial": false,
+                  "variant": false,
+                  "position": "left",
+                  "id": "glyph-07e26:o1"
+                },
+                {
+                  "element": "従",
+                  "partial": false,
+                  "variant": false,
+                  "position": "right",
+                  "id": "glyph-07e26:o2"
+                },
+                {
+                  "element": "彳",
+                  "partial": false,
+                  "variant": false,
+                  "position": "left",
+                  "id": "glyph-07e26:o3"
+                },
+                {
+                  "element": "亻",
+                  "partial": false,
+                  "variant": true,
+                  "position": null,
+                  "id": "glyph-07e26:o4"
+                },
+                {
+                  "element": null,
+                  "partial": false,
+                  "variant": false,
+                  "position": "right",
+                  "id": "glyph-07e26:o5"
+                },
+                {
+                  "element": "疋",
+                  "partial": false,
+                  "variant": true,
+                  "position": null,
+                  "id": "glyph-07e26:o6"
+                },
+                {
+                  "element": "龰",
+                  "partial": false,
+                  "variant": false,
+                  "position": null,
+                  "id": "glyph-07e26:o7"
+                },
+                {
+                  "element": "卜",
+                  "partial": false,
+                  "variant": false,
+                  "position": null,
+                  "id": "glyph-07e26:o8"
+                },
+                {
+                  "element": "人",
+                  "partial": false,
+                  "variant": false,
+                  "position": null,
+                  "id": "glyph-07e26:o9"
+                }
+              ]
+            },
+            "vocabulary": [
+              {
+                "entryId": "lex-jmdict-1400080",
+                "forms": [
+                  {
+                    "spelling": "操縦",
+                    "reading": "そうじゅう"
+                  }
+                ],
+                "senses": [
+                  {
+                    "id": "jmdict-1400080:sense:1@b73d8e46647f",
+                    "sourceGlosses": [
+                      {
+                        "text": "steering",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "piloting",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "flying",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "control",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "operation",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "handling",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "jmdict-1400080:sense:2@b73d8e46647f",
+                    "sourceGlosses": [
+                      {
+                        "text": "management (of people)",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "handling",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "manipulation",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "maneuvering",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "after": {
+            "character": "縦",
+            "id": "kanji-7E26",
+            "meaningVi": [
+              "Dọc",
+              "chiều dài"
+            ],
+            "hanViet": "Tung",
+            "components": [
+              {
+                "nodeId": "kanji-7CF8",
+                "occurrence": 0,
+                "occurrenceId": "glyph-07e26:o1",
+                "contextId": "glyph-07e26",
+                "position": "left",
+                "sourceId": "kanjivg",
+                "evidenceLocator": "07e26.svg#kvg:07e26-g1"
+              },
+              {
+                "nodeId": "kanji-5F93",
+                "occurrence": 1,
+                "occurrenceId": "glyph-07e26:o2",
+                "contextId": "glyph-07e26",
+                "position": "right",
+                "sourceId": "kanjivg",
+                "evidenceLocator": "07e26.svg#kvg:07e26-g2"
+              }
+            ],
+            "glyph": {
+              "id": "glyph-07e26",
+              "occurrences": [
+                {
+                  "element": "縦",
+                  "partial": false,
+                  "variant": false,
+                  "position": null,
+                  "id": "glyph-07e26:root"
+                },
+                {
+                  "element": "糸",
+                  "partial": false,
+                  "variant": false,
+                  "position": "left",
+                  "id": "glyph-07e26:o1"
+                },
+                {
+                  "element": "従",
+                  "partial": false,
+                  "variant": false,
+                  "position": "right",
+                  "id": "glyph-07e26:o2"
+                },
+                {
+                  "element": "彳",
+                  "partial": false,
+                  "variant": false,
+                  "position": "left",
+                  "id": "glyph-07e26:o3"
+                },
+                {
+                  "element": "亻",
+                  "partial": false,
+                  "variant": true,
+                  "position": null,
+                  "id": "glyph-07e26:o4"
+                },
+                {
+                  "element": null,
+                  "partial": false,
+                  "variant": false,
+                  "position": "right",
+                  "id": "glyph-07e26:o5"
+                },
+                {
+                  "element": "疋",
+                  "partial": false,
+                  "variant": true,
+                  "position": null,
+                  "id": "glyph-07e26:o6"
+                },
+                {
+                  "element": "龰",
+                  "partial": false,
+                  "variant": false,
+                  "position": null,
+                  "id": "glyph-07e26:o7"
+                },
+                {
+                  "element": "卜",
+                  "partial": false,
+                  "variant": false,
+                  "position": null,
+                  "id": "glyph-07e26:o8"
+                },
+                {
+                  "element": "人",
+                  "partial": false,
+                  "variant": false,
+                  "position": null,
+                  "id": "glyph-07e26:o9"
+                }
+              ]
+            },
+            "vocabulary": [
+              {
+                "entryId": "lex-jmdict-1400080",
+                "forms": [
+                  {
+                    "spelling": "操縦",
+                    "reading": "そうじゅう"
+                  }
+                ],
+                "senses": [
+                  {
+                    "id": "jmdict-1400080:sense:1@b73d8e46647f",
+                    "sourceGlosses": [
+                      {
+                        "text": "steering",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "piloting",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "flying",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "control",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "operation",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "handling",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "jmdict-1400080:sense:2@b73d8e46647f",
+                    "sourceGlosses": [
+                      {
+                        "text": "management (of people)",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "handling",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "manipulation",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "maneuvering",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "changedFields": [
+            "hanViet"
+          ]
+        }
+      ],
+      "reviewStatus": "llm-source-revision-review-human-review-pending",
+      "reviewedOn": "2026-12-08",
+      "independentHumanReview": false,
+      "reasonVi": "Hiệu đính âm Hán Việt nguồn cho chữ 縦 (Phase 10.6B1) từ tân tự thể về âm thông dụng theo đối chiếu Từ điển Hán Nôm và cựu tự thể; giữ nguyên mẹo nhớ cũ để đối chiếu.",
+      "references": [
+        "data/hanviet-curated.json"
+      ]
+    },
+    {
+      "batchId": "10.4-mnemonics-047",
+      "kind": "mnemonics",
+      "previousInputSha256": "483d7c432f7bca9d90f3cb38fbf7f606d2f1515150c54b21940c108dbeb75802",
+      "inputSha256": "af298af0c0efb099fe6b2df224965e0afe994bfb83b85a3d9e4530b5f52a9c96",
+      "affectedRows": [
+        {
+          "target": "桟",
+          "before": {
+            "character": "桟",
+            "id": "kanji-685F",
+            "meaningVi": [
+              "Giàn",
+              "khung"
+            ],
+            "hanViet": "San",
+            "components": [
+              {
+                "nodeId": "kanji-6728",
+                "occurrence": 0,
+                "occurrenceId": "glyph-0685f:o1",
+                "contextId": "glyph-0685f",
+                "position": "left",
+                "sourceId": "kanjivg",
+                "evidenceLocator": "0685f.svg#kvg:0685f-g1"
+              },
+              {
+                "nodeId": "variant-glyph-0685f:o2",
+                "occurrence": 1,
+                "occurrenceId": "glyph-0685f:o2",
+                "contextId": "glyph-0685f",
+                "position": "right",
+                "sourceId": "kanjivg",
+                "evidenceLocator": "0685f.svg#kvg:0685f-g2"
+              }
+            ],
+            "glyph": {
+              "id": "glyph-0685f",
+              "occurrences": [
+                {
+                  "element": "桟",
+                  "partial": false,
+                  "variant": false,
+                  "position": null,
+                  "id": "glyph-0685f:root"
+                },
+                {
+                  "element": "木",
+                  "partial": false,
+                  "variant": false,
+                  "position": "left",
+                  "id": "glyph-0685f:o1"
+                },
+                {
+                  "element": "戋",
+                  "partial": false,
+                  "variant": true,
+                  "position": "right",
+                  "id": "glyph-0685f:o2"
+                },
+                {
+                  "element": "三",
+                  "partial": false,
+                  "variant": false,
+                  "position": null,
+                  "id": "glyph-0685f:o3"
+                },
+                {
+                  "element": "一",
+                  "partial": false,
+                  "variant": false,
+                  "position": "top",
+                  "id": "glyph-0685f:o4"
+                },
+                {
+                  "element": "一",
+                  "partial": false,
+                  "variant": false,
+                  "position": "bottom",
+                  "id": "glyph-0685f:o5"
+                },
+                {
+                  "element": "戈",
+                  "partial": false,
+                  "variant": false,
+                  "position": null,
+                  "id": "glyph-0685f:o6"
+                },
+                {
+                  "element": "弋",
+                  "partial": false,
+                  "variant": false,
+                  "position": null,
+                  "id": "glyph-0685f:o7"
+                },
+                {
+                  "element": "一",
+                  "partial": false,
+                  "variant": false,
+                  "position": null,
+                  "id": "glyph-0685f:o9"
+                },
+                {
+                  "element": "丿",
+                  "partial": false,
+                  "variant": false,
+                  "position": null,
+                  "id": "glyph-0685f:o10"
+                },
+                {
+                  "element": "丶",
+                  "partial": false,
+                  "variant": false,
+                  "position": null,
+                  "id": "glyph-0685f:o12"
+                }
+              ]
+            },
+            "vocabulary": [
+              {
+                "entryId": "lex-jmdict-1303650",
+                "forms": [
+                  {
+                    "spelling": "桟橋",
+                    "reading": "さんばし"
+                  },
+                  {
+                    "spelling": "桟橋",
+                    "reading": "さんきょう"
+                  }
+                ],
+                "senses": [
+                  {
+                    "id": "jmdict-1303650:sense:1@b73d8e46647f",
+                    "sourceGlosses": [
+                      {
+                        "text": "wharf",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "bridge",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "jetty",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "pier",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "after": {
+            "character": "桟",
+            "id": "kanji-685F",
+            "meaningVi": [
+              "Giàn",
+              "khung"
+            ],
+            "hanViet": "Sạn",
+            "components": [
+              {
+                "nodeId": "kanji-6728",
+                "occurrence": 0,
+                "occurrenceId": "glyph-0685f:o1",
+                "contextId": "glyph-0685f",
+                "position": "left",
+                "sourceId": "kanjivg",
+                "evidenceLocator": "0685f.svg#kvg:0685f-g1"
+              },
+              {
+                "nodeId": "variant-glyph-0685f:o2",
+                "occurrence": 1,
+                "occurrenceId": "glyph-0685f:o2",
+                "contextId": "glyph-0685f",
+                "position": "right",
+                "sourceId": "kanjivg",
+                "evidenceLocator": "0685f.svg#kvg:0685f-g2"
+              }
+            ],
+            "glyph": {
+              "id": "glyph-0685f",
+              "occurrences": [
+                {
+                  "element": "桟",
+                  "partial": false,
+                  "variant": false,
+                  "position": null,
+                  "id": "glyph-0685f:root"
+                },
+                {
+                  "element": "木",
+                  "partial": false,
+                  "variant": false,
+                  "position": "left",
+                  "id": "glyph-0685f:o1"
+                },
+                {
+                  "element": "戋",
+                  "partial": false,
+                  "variant": true,
+                  "position": "right",
+                  "id": "glyph-0685f:o2"
+                },
+                {
+                  "element": "三",
+                  "partial": false,
+                  "variant": false,
+                  "position": null,
+                  "id": "glyph-0685f:o3"
+                },
+                {
+                  "element": "一",
+                  "partial": false,
+                  "variant": false,
+                  "position": "top",
+                  "id": "glyph-0685f:o4"
+                },
+                {
+                  "element": "一",
+                  "partial": false,
+                  "variant": false,
+                  "position": "bottom",
+                  "id": "glyph-0685f:o5"
+                },
+                {
+                  "element": "戈",
+                  "partial": false,
+                  "variant": false,
+                  "position": null,
+                  "id": "glyph-0685f:o6"
+                },
+                {
+                  "element": "弋",
+                  "partial": false,
+                  "variant": false,
+                  "position": null,
+                  "id": "glyph-0685f:o7"
+                },
+                {
+                  "element": "一",
+                  "partial": false,
+                  "variant": false,
+                  "position": null,
+                  "id": "glyph-0685f:o9"
+                },
+                {
+                  "element": "丿",
+                  "partial": false,
+                  "variant": false,
+                  "position": null,
+                  "id": "glyph-0685f:o10"
+                },
+                {
+                  "element": "丶",
+                  "partial": false,
+                  "variant": false,
+                  "position": null,
+                  "id": "glyph-0685f:o12"
+                }
+              ]
+            },
+            "vocabulary": [
+              {
+                "entryId": "lex-jmdict-1303650",
+                "forms": [
+                  {
+                    "spelling": "桟橋",
+                    "reading": "さんばし"
+                  },
+                  {
+                    "spelling": "桟橋",
+                    "reading": "さんきょう"
+                  }
+                ],
+                "senses": [
+                  {
+                    "id": "jmdict-1303650:sense:1@b73d8e46647f",
+                    "sourceGlosses": [
+                      {
+                        "text": "wharf",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "bridge",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "jetty",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      },
+                      {
+                        "text": "pier",
+                        "{http://www.w3.org/XML/1998/namespace}lang": "eng"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "changedFields": [
+            "hanViet"
+          ]
+        }
+      ],
+      "reviewStatus": "llm-source-revision-review-human-review-pending",
+      "reviewedOn": "2026-12-08",
+      "independentHumanReview": false,
+      "reasonVi": "Hiệu đính âm Hán Việt nguồn cho chữ 桟 (Phase 10.6B1) từ tân tự thể về âm thông dụng theo đối chiếu Từ điển Hán Nôm và cựu tự thể; giữ nguyên mẹo nhớ cũ để đối chiếu.",
+      "references": [
         "data/hanviet-curated.json"
       ]
     }

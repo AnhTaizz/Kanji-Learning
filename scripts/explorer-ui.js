@@ -8,7 +8,7 @@ window.KanjiExplorerUI = (() => {
   const recentIds = [];
   const positions = { left: 'Trái', right: 'Phải', top: 'Trên', bottom: 'Dưới', middle: 'Giữa', nyo: 'Trái-dưới', tare: 'Trái-trên' };
   const label = node => [...(node?.character||'')].length===1 ? node.character : '◇';
-  const hv = node => engine.metadata(node.id)?.hanViet || '';
+  const hv = node => (node?.jlptLevel && !node.hanViet && typeof hanVietLabel === 'function') ? hanVietLabel(node, { compact: true }) : (engine.metadata(node.id)?.hanViet || '');
   const meaning = node => graph.knowledge(node)?.meaningVi || '';
   let componentReturnFocus=null;
   function closeComponentPicker(){ $('componentPicker').hidden=true;$('componentPickerBackdrop').hidden=true;componentReturnFocus?.focus({preventScroll:true});}

@@ -46,7 +46,7 @@ def validate_mnemonics(curated, bundle):
             raise ValueError(f'Variants for {node_id} must be substantively distinct')
 
 
-def load_mnemonic_variants(root, bundle):
+def load_mnemonic_variants(root, bundle, manifest_data=None, reviews_data=None):
     path = Path(root) / 'data/mnemonics-curated.json'
     if not path.exists():
         return {'version': 1, 'records': {}}
@@ -60,7 +60,7 @@ def load_mnemonic_variants(root, bundle):
         if identities!=review['reviewedVariants'] or review['independentHumanReview'] is not False:
             raise ValueError('Legacy mnemonic review identity drift')
     from enrichment_data import apply_mnemonics
-    curated=apply_mnemonics(root,bundle,curated)
+    curated=apply_mnemonics(root,bundle,curated,manifest_data=manifest_data,reviews_data=reviews_data)
     validate_mnemonics(curated, bundle)
     return curated
 

@@ -1064,6 +1064,9 @@ mark.kanji-hit, mark.kana-hit {
 [data-workspace="library"] .library-panel.hanviet-lookup > #charList { order: 1; }
 [data-workspace="library"] .library-panel.hanviet-lookup > #quickWordResults { order: 2; }
 .lookup-outside { color: var(--muted); font-size: 10px; }
+.jlpt-ref-note { margin: 4px 0 0; font-size: 11px; line-height: 1.35; }
+.hanviet-alt { color: var(--muted); font-weight: 400; font-size: 0.9em; }
+.stroke-diff-note { margin: 4px 0 2px; font-size: 12px; }
 /* Han Viet Kanji lookup layout: end */
 .quick-word-results {
   border-bottom: 1px solid var(--line);

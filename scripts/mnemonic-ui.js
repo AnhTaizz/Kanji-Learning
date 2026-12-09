@@ -314,9 +314,10 @@ window.KanjiMnemonicUI = (() => {
             </div>
             <div class="m-related-grid">${shownRel.map(r => {
               const st = statusOf(r.character);
-              return `<button type="button" class="m-related-chip ${st}" data-quick-open-kanji="${esc(r.character)}" aria-label="Học chữ ${esc(r.character)} — ${esc(r.hanViet || '')} — ${esc(r.shortMeaningVi || '')}">
+              const hv = (r.jlptLevel && !r.hanViet && typeof hanVietLabel === 'function') ? hanVietLabel(r, { compact: true }) : (r.hanViet || '—');
+              return `<button type="button" class="m-related-chip ${st}" data-quick-open-kanji="${esc(r.character)}" aria-label="Học chữ ${esc(r.character)} — ${esc(hv)} — ${esc(r.shortMeaningVi || '')}">
                 <span class="m-rel-glyph" lang="ja">${esc(r.character)}</span>
-                <span class="m-rel-meta"><strong>${esc(r.hanViet || '—')}</strong><small>${esc((r.shortMeaningVi || 'Thiếu nghĩa').slice(0, 26))} · ${esc(r.jlptLevel)}</small></span>
+                <span class="m-rel-meta"><strong>${esc(hv)}</strong><small>${esc((r.shortMeaningVi || 'Thiếu nghĩa').slice(0, 26))} · ${esc(r.jlptLevel)}</small></span>
               </button>`;
             }).join('')}</div>
             ${(canExpand || canCollapse || totalRel > RELATED_MAX) ? `<div class="m-related-controls">

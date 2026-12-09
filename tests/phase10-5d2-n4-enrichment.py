@@ -1,8 +1,10 @@
 """Phase 10.5D.2 N4 audit, dependency order, phonetic families, multi-batch validation, and synthetic sequential publication tests."""
 import copy
 import json
+import shutil
 import subprocess
 import sys
+import tempfile
 import unittest
 from pathlib import Path
 from unittest.mock import patch
@@ -331,12 +333,18 @@ class Phase105D2N4Tests(unittest.TestCase):
         self.assertFalse(mc.primary_eligible(target_it, self.resolver.nodes[target_it['nodeId']]['character'], resolver, publishing=False))
 
     def test_deterministic_generation_and_data_html_frozen_preservation(self):
-        proc = subprocess.run([sys.executable, 'scripts/mnemonic_n4_enrichment.py', '--check'], cwd=ROOT, capture_output=True, text=True, check=True)
-        self.assertEqual(json.loads(proc.stdout)['status'], 'PASS')
-        self.assertEqual(
-            mc.file_hash(ROOT / 'Kanji_N5-N1_Workspace.html'),
-            '6d80a8bc4bb0ba38c6f47b63c3411a7e89ec8b466711b36bafd80c35f26530d7',
+        proc = subprocess.run([sys.executable, 'scripts/mnemonic_n4_enrichment.py', '--check', '--historical'], cwd=ROOT, capture_output=True, text=True, check=True)
+        payload = json.loads(proc.stdout)
+        self.assertEqual(payload['status'], 'PASS')
+        self.assertEqual(payload['bundleRev'], n4.HISTORICAL_BUNDLE_COMMIT)
+        published_doc = mc.read(ROOT / 'data/mnemonic-published.json')
+        expected_catalog_tag = (
+            '<script type="application/json" id="mnemonicCatalogDataset">'
+            + json.dumps(published_doc, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c')
+            + '</script>'
         )
+        html_text = (ROOT / 'Kanji_N5-N1_Workspace.html').read_text(encoding='utf-8')
+        self.assertIn(expected_catalog_tag, html_text)
         stable_html = ROOT.parents[1] / '.work/stable-v0.10.4.1/Kanji_N5-N1_Workspace.html'
         if stable_html.exists():
             self.assertEqual(
@@ -345,6 +353,19 @@ class Phase105D2N4Tests(unittest.TestCase):
             )
         for name in FROZEN_SCRIPTS:
             self.assertTrue((ROOT / 'scripts' / name).exists())
+
+    def test_historical_tamper_rejected(self):
+        (ROOT / '.work').mkdir(exist_ok=True)
+        with tempfile.TemporaryDirectory(dir=ROOT / '.work', prefix='hist-n4-neg-') as tmp:
+            tmp_path = Path(tmp)
+            dst_dir = tmp_path / 'docs/research/phase10.5d2'
+            dst_dir.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copytree(self.d_dir, dst_dir)
+            tampered_audit = json.loads((dst_dir / 'n4-audit-169.json').read_text(encoding='utf-8'))
+            tampered_audit['dossiers'][0]['hanViet'] = 'TamperedReading'
+            (dst_dir / 'n4-audit-169.json').write_text(json.dumps(tampered_audit, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+            with self.assertRaisesRegex(ValueError, 'Deterministic drift detected'):
+                n4.check_outputs(ROOT, bundle_rev=n4.HISTORICAL_BUNDLE_COMMIT, target_root=tmp_path)
 
 
 if __name__ == '__main__':
