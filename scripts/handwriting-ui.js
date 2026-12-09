@@ -47,7 +47,7 @@ window.KanjiHandwritingUI=(()=>{
    const kanjis=[...new Set([...query].map(ch=>allKanji.find(k=>k.character===ch)).filter(Boolean))];
    html+=`<p class="hint">Chưa có từ ghép khớp trong kho 3.293 mục từ.${kanjis.length?' Bấm vào từng chữ bên dưới để xem chi tiết:':''}</p>`;
    if(kanjis.length){
-    html+=`<div class="learning-chips">${kanjis.map(k=>`<button type="button" class="btn" data-hw-open-kanji="${esc(k.id)}"><span lang="ja">${esc(k.character)}</span> · ${esc(k.hanViet||'—')}</button>`).join('')}</div>`;
+    html+=`<div class="learning-chips">${kanjis.map(k=>{const hv=!k.hanViet&&typeof hanVietLabel==='function'?hanVietLabel(k,{compact:true}):(k.hanViet||'—');return `<button type="button" class="btn" data-hw-open-kanji="${esc(k.id)}"><span lang="ja">${esc(k.character)}</span> · ${esc(hv)}</button>`}).join('')}</div>`;
    }
   }
   results.innerHTML=html;

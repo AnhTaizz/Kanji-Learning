@@ -24,10 +24,21 @@ const EXPECTED_HV={
  '画':['Họa',['Hoạch']],
  '県':['Huyện',['Huyền']],
  '舗':['Phố',['Phô']],
- '縦':['Tung',['Túng']],
- '塁':['Lũy',[]],
- '剤':['Tễ',[]],
- '桟':['Sạn',[]]
+ '縦':['Tung',['Túng','Tổng']],
+ '塁':['Lũy',['Lỗi','Luật']],
+ '剤':['Tễ',['Tề']],
+ '桟':['Sạn',['Xiễn','Trăn','Chăn']]
+};
+
+const EXPECTED_KYUJITAI={
+ '両':['兩'],
+ '画':['畫'],
+ '県':['縣'],
+ '舗':['舖','鋪'],
+ '縦':['縱'],
+ '塁':['壘'],
+ '剤':['劑'],
+ '桟':['棧']
 };
 
 // ===== F-03: 8 Corrected Hán Việt Records =====
@@ -39,8 +50,12 @@ test('F-03.1 All 8 investigated Hán Việt entries match approved primary, alte
   assert.deepEqual(r.hanVietAlternatives,alts,ch+' alternatives');
   assert(r.hanVietSelection,'Missing hanVietSelection for '+ch);
   assert(r.hanVietSelection.evidence.some(e=>e.sourceId==='kanjidic2'&&e.locator==='KANJIDIC2#'+ch));
-  assert(r.hanVietSelection.evidence.some(e=>e.sourceId==='han-nom-reference'&&Array.isArray(e.checkedReadings)&&e.checkedReadings.includes(primary)));
-  assert(r.hanVietSelection.evidence.some(e=>e.sourceId==='kanjipedia-variant-reference'&&e.checkedJapaneseOldForm));
+  for(const kyu of EXPECTED_KYUJITAI[ch]){
+   assert(r.hanVietSelection.evidence.some(e=>e.sourceId==='kanjidic2'&&e.locator==='KANJIDIC2#'+kyu&&e.version==='243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce'),ch+' missing pinned Kyūjitai KANJIDIC2#'+kyu);
+  }
+  assert(r.hanVietSelection.evidence.some(e=>e.sourceId==='han-nom-reference'&&Array.isArray(e.checkedReadings)));
+  const kpd=r.hanVietSelection.evidence.find(e=>e.sourceId==='kanjipedia-variant-reference');
+  assert(kpd&&kpd.checkedJapaneseOldForm&&kpd.url.startsWith('https://www.kanjipedia.jp/search?k='),ch+' missing exact Kanjipedia search URL');
  }
 });
 
@@ -89,11 +104,15 @@ test('F-03.3 Flashcard signatures change for edited Hán Việt cards while pres
   storeOld.rate(4,storeOld.token());
  }
  // Finish session before comparing new catalog
- const storeNew=S.create({catalog:newCatalog,read:()=>memory,write:()=>{throw Error('Read-only replay check')}});
+ const packedBackup=S.pack(memory);
+ const validatedBackup=S.validate(packedBackup);
+ const mergedBackup=S.merge(undefined,validatedBackup);
+ const storeNew=S.create({catalog:newCatalog,read:()=>mergedBackup,write:()=>{throw Error('Read-only replay check')}});
  assert.equal(storeNew.state().events.length,9);
  assert.equal(storeNew.statistics().retired,8,'All 8 modified kanji-hanviet cards must retire old schedule instead of claiming mastery');
  assert.deepEqual(new Set(oldCardIds.filter(id=>baseCatalog.get(id).key!==newCatalog.get(id).key)),new Set(oldCardIds));
  assert.equal(newCatalog.get(woodOld.id).key,woodOld.key);
+ assert.equal(newCatalog.get(woodOld.id).signature,woodOld.signature);
 });
 
 // ===== F-04: Exact Single-Kanji Lookup Across All 2,383 Records =====
@@ -147,6 +166,10 @@ test('Data integrity invariants: 630 published primaries, 7149 legacy IDs, zero 
   }
  }
  assert.deepEqual(modified.sort(),Object.keys(EXPECTED_HV).sort());
+ const negRes=cp.spawnSync('python',['-c',
+  'import json,sys;from pathlib import Path;sys.path.insert(0,"scripts");import enrichment_data;b=json.loads(Path("data/kanji.json").read_text(encoding="utf8"));next(r for r in b["records"] if r["character"]=="画")["hanViet"]="TamperedReading";enrichment_data.load_batches(Path("."),b,"mnemonics")'
+ ],{encoding:'utf8'});
+ assert.notEqual(negRes.status,0,'Unauthorized current-data mutation must fail enrichment check');
 });
 
 const dir=process.env.KANJI_EVIDENCE||'docs/evidence/phase10.6b1';

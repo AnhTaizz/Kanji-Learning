@@ -50,11 +50,11 @@ async function run(){
    const before=await page.evaluate(()=>KanjiLearning.getFilters());
    assert.deepEqual(before.levels,['N5']);
    await page.fill('#searchInput','鬱');
-   assert.equal(await page.locator('.tile').first().getAttribute('data-char'),'鬱');
+   await page.locator('.tile[data-char="鬱"] .lookup-outside').waitFor();
    const tileText=await page.locator('.tile[data-char="鬱"]').innerText();
    assert(tileText.includes('N1 · ngoài bộ lọc'),'Expected outside-filter badge on 鬱: '+tileText);
    assert.equal(await page.locator('.detail-title h2').textContent(),'鬱');
-   assert((await page.locator('#resultCount').textContent()).includes('khớp chính xác'));
+   assert((await page.locator('#resultCount').textContent()).includes('khớp chính xác · ngoài bộ lọc hiện tại'));
    assert.deepEqual(await page.evaluate(()=>KanjiLearning.getFilters()),before);
   });
 
@@ -93,7 +93,7 @@ async function run(){
    assert.equal(await page.locator('.tile').count(),84);
   });
 
-  await check('F-04.6 Normal Vietnamese meaning, Hán Việt, Japanese vocabulary, conjugated query and radical filters stay intact',async()=>{
+  await check('F-04.6 Normal Vietnamese meaning, Hán Việt, Japanese vocabulary, conjugated query and combined radical/status + N5 exact lookup stay intact',async()=>{
    await page.fill('#searchInput','mặt trời');
    assert(await page.locator('.tile[data-char="日"]').isVisible());
    await page.fill('#searchInput','lưỡng');
@@ -105,7 +105,15 @@ async function run(){
    await page.click('#sidebarToggle');
    await page.click('[data-dimension="radical"]');
    await page.locator('#groupList [data-group]').first().click();
+   await page.click('#filterClose');
    assert(await page.locator('#activeFilters [data-clear-dimension="radical"]').isVisible());
+   const combinedBefore=await page.evaluate(()=>KanjiLearning.getFilters());
+   await page.fill('#searchInput','鬱');
+   assert.equal(await page.locator('.tile').first().getAttribute('data-char'),'鬱');
+   assert.deepEqual(await page.evaluate(()=>KanjiLearning.getFilters()),combinedBefore,'Radical + JLPT filters must stay intact on exact lookup');
+   await page.click('#clearSearch');
+   assert.deepEqual(await page.evaluate(()=>KanjiLearning.getFilters()),combinedBefore);
+   await page.click('#sidebarToggle');
    await page.click('#resetFilters');
    await page.click('[data-level="N5"]');
    await page.click('#filterClose');
@@ -114,21 +122,21 @@ async function run(){
   // ===== F-03: 8 Corrected Hán Việt + 13 Missing Labels + Mnemonic Conflict Notice =====
   await check('F-03.1 All 8 corrected Hán Việt values render in Library, Detail, Flashcard and Compare',async()=>{
    const expected={
-    '両':['Lưỡng','Lạng'],
-    '画':['Họa','Hoạch'],
-    '県':['Huyện','Huyền'],
-    '舗':['Phố','Phô'],
-    '縦':['Tung','Túng'],
-    '塁':['Lũy',null],
-    '剤':['Tễ',null],
-    '桟':['Sạn',null]
+    '両':['Lưỡng',['Lạng']],
+    '画':['Họa',['Hoạch']],
+    '県':['Huyện',['Huyền']],
+    '舗':['Phố',['Phô']],
+    '縦':['Tung',['Túng','Tổng']],
+    '塁':['Lũy',['Lỗi','Luật']],
+    '剤':['Tễ',['Tề']],
+    '桟':['Sạn',['Xiễn','Trăn','Chăn']]
    };
-   for(const [ch,[prim,alt]] of Object.entries(expected)){
+   for(const [ch,[prim,alts]] of Object.entries(expected)){
     await page.fill('#searchInput',ch);
     assert.equal(await page.locator(`.tile[data-char="${ch}"] .tile-hv`).textContent(),prim);
     const hvText=await page.locator('#detailScroll .hanviet').textContent();
     assert(hvText.includes(prim),ch+' detail missing '+prim+': '+hvText);
-    if(alt)assert(hvText.includes(alt),ch+' detail missing alt '+alt+': '+hvText);
+    for(const alt of alts)assert(hvText.includes(alt),ch+' detail missing alt '+alt+': '+hvText);
    }
   });
 
@@ -136,10 +144,11 @@ async function run(){
    for(const [ch,compactLabel,detailLabel] of [
     ['込','Quốc tự Nhật','Quốc tự Nhật — không có âm Hán Việt thông dụng'],
     ['畑','Quốc tự Nhật','Quốc tự Nhật — không có âm Hán Việt thông dụng'],
+    ['匂','Quốc tự Nhật','Quốc tự Nhật — không có âm Hán Việt thông dụng'],
     ['枠','Quốc tự Nhật','Quốc tự Nhật — không có âm Hán Việt thông dụng'],
     ['峠','Quốc tự Nhật','Quốc tự Nhật — không có âm Hán Việt thông dụng'],
-    ['塀','Quốc tự Nhật','Quốc tự Nhật — âm Hán Việt chưa thống nhất'],
-    ['丼','Chưa chọn Hán Việt','Chưa có âm Hán Việt thông dụng theo nghĩa Nhật']
+    ['塀','Quốc tự · chưa chốt HV','Quốc tự Nhật — âm Hán Việt chưa thống nhất'],
+    ['丼','Chưa chọn Hán Việt','Chưa chọn Hán Việt cho nghĩa Nhật (âm cổ: Đảm, Tỉnh)']
    ]){
     await page.fill('#searchInput',ch);
     assert.equal(await page.locator(`.tile[data-char="${ch}"] .tile-hv`).textContent(),compactLabel);
@@ -147,19 +156,51 @@ async function run(){
    }
   });
 
-  await check('F-03.3 Legacy hanviet-vocab mnemonic conflict warning appears when old Hán Việt is displayed while approved primary 两/画 stay clean',async()=>{
+  await check('F-03.3 Legacy hanviet-vocab mnemonic conflict warning covers all 7 conflicted entries cleanly without false positives on 画/会/処/易',async()=>{
    // 両 and 画 default to approved primary mnemonics (no conflict notice on default)
    for(const ch of ['両','画']){
     await page.fill('#searchInput',ch);
     const om=await page.locator('#detailScroll .overview-mnemonic').innerText();
-    assert(!om.includes('âm Hán Việt trước khi hiệu đính'),ch+' default primary mnemonic should not have conflict notice');
+    assert(!om.includes('âm phụ / âm trước đây')&&!om.includes('nhãn nguồn cũ'),ch+' default primary mnemonic should not have conflict notice');
    }
-   // On 県, cycle to hanviet-vocab (3/3) in mnemonic tab -> shows conflict notice referencing Huyền -> Huyện
-   await page.fill('#searchInput','県');
-   await page.click('[data-detail-tab="mnemonic"]');
-   await page.locator('#detailScroll [data-mnemonic-pick]').nth(2).click();
-   const mText=await page.locator('#detailScroll [data-detail-section="mnemonic"]').innerText();
-   assert(mText.includes('Huyền')&&mText.includes('Huyện')&&mText.includes('trước khi hiệu đính'),'Expected conflict warning on 県 hanviet-vocab: '+mText);
+   // All 5 valid-alt/demoted legacy hanviet-vocab entries (両, 県, 縦, 塁, 剤) and 2 raw-source entries (舗, 桟)
+   for(const [ch,expectedOld,expectedNew,expectedKind] of [
+    ['両','Lạng','Lưỡng','âm phụ / âm trước đây'],
+    ['県','Huyền','Huyện','âm phụ / âm trước đây'],
+    ['縦','Túng','Tung','âm phụ / âm trước đây'],
+    ['塁','Lỗi','Lũy','âm phụ / âm trước đây'],
+    ['剤','Tề','Tễ','âm phụ / âm trước đây'],
+    ['舗','Phổ','Phố','nhãn nguồn cũ'],
+    ['桟','San','Sạn','nhãn nguồn cũ']
+   ]){
+    await page.fill('#searchInput',ch);
+    await page.click('[data-detail-tab="mnemonic"]');
+    await page.locator('#detailScroll [data-mnemonic-pick]',{hasText:'Hán Việt và từ quen'}).click();
+    const mText=await page.locator('#detailScroll [data-detail-section="mnemonic"]').innerText();
+    assert(mText.includes(expectedKind)&&mText.includes(expectedOld)&&mText.includes(expectedNew),`${ch} missing categorized warning: ${mText}`);
+    if(ch==='両'){
+     // Also check Comparison Dialog mnemonic tab renders the exact same notice for 両 hanviet-vocab
+     await page.evaluate(()=>KanjiLearningUI.open(['両'],{tab:'mnemonic'}));
+     const cmpMnem=await page.locator('#mnemonicView').innerText();
+     assert(cmpMnem.includes(expectedOld)&&cmpMnem.includes(expectedNew),cmpMnem);
+     await page.click('#comparisonClose');
+     await page.click('[data-detail-tab="overview"]');
+     const ovText=await page.locator('#detailScroll .overview-mnemonic').innerText();
+     assert(ovText.includes(expectedOld)&&ovText.includes(expectedNew),ovText);
+     // Restore default primary mnemonic on 両
+     await page.click('[data-detail-tab="mnemonic"]');
+     await page.locator('#detailScroll [data-mnemonic-pick]',{hasText:'Cấu tạo & gợi hình'}).click();
+    }
+   }
+   // Negative check: 画, 会, 処, 易 hanviet-vocab must NOT show conflict warning
+   for(const ch of ['画','会','処','易']){
+    await page.fill('#searchInput',ch);
+    await page.click('[data-detail-tab="mnemonic"]');
+    await page.locator('#detailScroll [data-mnemonic-pick]',{hasText:'Hán Việt và từ quen'}).click();
+    const mText=await page.locator('#detailScroll [data-detail-section="mnemonic"]').innerText();
+    assert(!mText.includes('âm phụ / âm trước đây')&&!mText.includes('nhãn nguồn cũ'),`${ch} false conflict notice: ${mText}`);
+    if(ch==='画'||ch==='会')await page.locator('#detailScroll [data-mnemonic-pick]',{hasText:'Cấu tạo & gợi hình'}).click();
+   }
    // Reset search and return to Overview tab
    await page.click('[data-detail-tab="overview"]');
    await page.click('#clearSearch');

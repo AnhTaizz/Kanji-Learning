@@ -2,7 +2,9 @@
 import argparse
 import collections
 import copy
+import hashlib
 import json
+import subprocess
 import sys
 from pathlib import Path
 from unittest.mock import patch
@@ -16,6 +18,8 @@ import mnemonic_n5_audit as na
 import mnemonic_n5_batches24 as nb
 
 GENERATED_DATE = '2026-12-07'
+HISTORICAL_BUNDLE_COMMIT = '4711e43fb8426a143001c5491f0288f8c62ce453'
+HISTORICAL_BUNDLE_SHA256 = '9f880a4bed18b9229e062a88d4e7ccb29946cc2286c9ed9ea546fae80ded5459'
 BATCH_KEYS = tuple(f'batch{i}' for i in range(1, 9))
 AUDIT_CLASSIFICATIONS = (
     'retain',
@@ -62,10 +66,31 @@ def _release9_baseline(root, bundle, legacy):
         return mc.build_catalog(root, bundle, legacy, write=False, enrichment=prior_manifests, use_registry=False)
 
 
-def load_n3_inputs(root=ROOT):
+def _git_json(root, rev, rel):
+    raw = subprocess.check_output(['git', 'show', f'{rev}:{rel}'], cwd=root)
+    return raw, json.loads(raw.decode('utf8'))
+
+
+def _load_bundle_and_legacy(root, bundle_rev=None):
     root = Path(root)
-    bundle = mc.read(root / 'data/kanji.json')
-    legacy = nb.load_mnemonic_variants(root, bundle)
+    if bundle_rev is None:
+        bundle = mc.read(root / 'data/kanji.json')
+        return bundle, nb.load_mnemonic_variants(root, bundle)
+    raw, bundle = _git_json(root, bundle_rev, 'data/kanji.json')
+    if bundle_rev == HISTORICAL_BUNDLE_COMMIT:
+        mc.require(
+            hashlib.sha256(raw).hexdigest() == HISTORICAL_BUNDLE_SHA256,
+            f'Pinned historical data/kanji.json SHA-256 mismatch at {bundle_rev}',
+        )
+    _, manifest_data = _git_json(root, bundle_rev, 'data/enrichment-manifest.json')
+    _, reviews_data = _git_json(root, bundle_rev, 'data/enrichment-source-reviews.json')
+    legacy = nb.load_mnemonic_variants(root, bundle, manifest_data=manifest_data, reviews_data=reviews_data)
+    return bundle, legacy
+
+
+def load_n3_inputs(root=ROOT, bundle_rev=None):
+    root = Path(root)
+    bundle, legacy = _load_bundle_and_legacy(root, bundle_rev=bundle_rev)
     rel9 = _release9_baseline(root, bundle, legacy)
     return {
         'bundle': bundle,
@@ -986,9 +1011,9 @@ def render_workload_markdown(summary_doc):
     return '\n'.join(lines)
 
 
-def build_outputs(root=ROOT):
+def build_outputs(root=ROOT, bundle_rev=None):
     root = Path(root)
-    inputs = load_n3_inputs(root)
+    inputs = load_n3_inputs(root, bundle_rev=bundle_rev)
     bundle = inputs['bundle']
     catalog = inputs['catalog']
     published = inputs['published']
@@ -1313,15 +1338,52 @@ def build_outputs(root=ROOT):
     return outputs, summary_doc, catalog_out
 
 
+def check_outputs(root=ROOT, bundle_rev=None, target_root=None):
+    root = Path(root)
+    out_root = Path(target_root) if target_root is not None else root
+    outputs, summary_doc, _ = build_outputs(root, bundle_rev=bundle_rev)
+    hint = (
+        f' (pass --historical to verify frozen Phase 10.5D.3 artifacts against pinned historical commit {HISTORICAL_BUNDLE_COMMIT})'
+        if bundle_rev is None
+        else ''
+    )
+    for rel, expected in outputs.items():
+        path = out_root / rel
+        mc.require(path.exists(), f'Missing generated N3 file: {rel}')
+        actual = path.read_bytes().decode('utf8')
+        mc.require(actual == expected, f'Deterministic drift detected in {rel}{hint}')
+    return {
+        'status': 'PASS',
+        'mode': 'check',
+        'bundleRev': bundle_rev or 'working-tree',
+        'filesChecked': len(outputs),
+        'candidateCount': summary_doc['candidateCount'],
+        'preservedPriorCount': summary_doc['preservedPriorCount'],
+        'editedCount': summary_doc['editedCount'],
+        'resolvedNeedsEvidenceCount': len(summary_doc['resolvedFromNeedsEvidence']),
+        'needsEvidenceCount': summary_doc['needsEvidenceCount'],
+        'automaticApprovals': 0,
+        'publishedPrimaryChanges': 0,
+        'externalLlmApiCalls': 0,
+    }
+
+
 def main():
     parser = argparse.ArgumentParser(description='Deterministic Phase 10.5D.3 N3 enrichment generator & verifier')
     mode = parser.add_mutually_exclusive_group(required=True)
     mode.add_argument('--write', action='store_true')
     mode.add_argument('--check', action='store_true')
+    rev_group = parser.add_mutually_exclusive_group()
+    rev_group.add_argument('--historical', action='store_true', help=f'Verify frozen historical artifacts against pinned data/kanji.json@{HISTORICAL_BUNDLE_COMMIT[:8]}')
+    rev_group.add_argument('--bundle-rev', default=None, help='Git revision of data/kanji.json to verify against')
     args = parser.parse_args()
 
-    outputs, summary_doc, catalog_out = build_outputs(ROOT)
+    bundle_rev = HISTORICAL_BUNDLE_COMMIT if args.historical else args.bundle_rev
+    if args.write and bundle_rev is not None:
+        parser.error('--write cannot be combined with --historical or --bundle-rev; historical snapshots are read-only')
+
     if args.write:
+        outputs, summary_doc, catalog_out = build_outputs(ROOT)
         for rel, content in outputs.items():
             path = ROOT / rel
             path.parent.mkdir(parents=True, exist_ok=True)
@@ -1345,25 +1407,7 @@ def main():
         }, ensure_ascii=False, indent=2))
         return
 
-    for rel, expected in outputs.items():
-        path = ROOT / rel
-        mc.require(path.exists(), f'Missing generated N3 file: {rel}')
-        actual = path.read_bytes().decode('utf8')
-        mc.require(actual == expected, f'Deterministic drift detected in {rel}')
-
-    print(json.dumps({
-        'status': 'PASS',
-        'mode': 'check',
-        'filesChecked': len(outputs),
-        'candidateCount': summary_doc['candidateCount'],
-        'preservedPriorCount': summary_doc['preservedPriorCount'],
-        'editedCount': summary_doc['editedCount'],
-        'resolvedNeedsEvidenceCount': len(summary_doc['resolvedFromNeedsEvidence']),
-        'needsEvidenceCount': summary_doc['needsEvidenceCount'],
-        'automaticApprovals': 0,
-        'publishedPrimaryChanges': 0,
-        'externalLlmApiCalls': 0,
-    }, ensure_ascii=False, indent=2))
+    print(json.dumps(check_outputs(ROOT, bundle_rev=bundle_rev), ensure_ascii=False, indent=2))
 
 
 if __name__ == '__main__':

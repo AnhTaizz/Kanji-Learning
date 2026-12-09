@@ -28,11 +28,11 @@ def source_input(bundle,kind,target,dictionary=None):
     glyph=next((g for g in bundle['graph']['glyphs'] if g['id']==r.get('glyphId')),None)
     return {'character':target,'id':r['id'],'meaningVi':r['meaningVi'],'hanViet':r['hanViet'],'components':r['components'],'glyph':{'id':glyph['id'],'occurrences':[{'element':o['element'],'partial':o['partial'],'variant':o['variant'],'position':o['position'],'id':o['id']} for o in glyph['occurrences']]} if glyph else None,'vocabulary':[{'entryId':e['id'],'forms':[{'spelling':c['spelling'],'reading':c['reading']} for c in e['combinations'] if target in c['spelling']],'senses':[{'id':s['id'],'sourceGlosses':s['sourceGlosses']} for s in e['senses']]} for e in bundle['lexicon']['entries'] if any(target in c['spelling'] for c in e['combinations'])]}
 
-def load_batches(root,bundle,kind,dictionary=None):
+def load_batches(root,bundle,kind,dictionary=None,manifest_data=None,reviews_data=None):
     root=Path(root)
     path=root/'data/enrichment-manifest.json'
-    if not path.exists():return []
-    m=json.loads(path.read_text(encoding='utf8'))
+    if manifest_data is None and not path.exists():return []
+    m=manifest_data if manifest_data is not None else json.loads(path.read_text(encoding='utf8'))
     if set(m)!={'version','baseline','reviewStatus','batches'} or m['version']!=1:raise ValueError('Unsupported enrichment manifest')
     result=[];seen=set()
     for batch in m['batches']:
@@ -51,8 +51,8 @@ def load_batches(root,bundle,kind,dictionary=None):
         inputs=[source_input(bundle,kind,r[key],dictionary) for r in rows]
         if digest(json.dumps(inputs,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode())!=batch['inputSha256']:raise ValueError('Enrichment input drift: '+batch['id'])
         revision_path=root/'data/enrichment-source-reviews.json'
-        if revision_path.exists():
-            revisions=json.loads(revision_path.read_text(encoding='utf8'))
+        if reviews_data is not None or revision_path.exists():
+            revisions=reviews_data if reviews_data is not None else json.loads(revision_path.read_text(encoding='utf8'))
             if set(revisions)!={'version','independentHumanReview','baseline','reviews'} or revisions['version']!=1 or revisions['independentHumanReview'] is not False:raise ValueError('Invalid source revision ledger')
             matching=[r for r in revisions['reviews'] if r['batchId']==batch['id']]
             if len(matching)>1:raise ValueError('Duplicate source revision review')
@@ -81,8 +81,8 @@ def apply_vocabulary(root,bundle):
     if (root/'data/enrichment-manifest.json').exists():
         bundle['sources']['phase10.4-editorial']={'url':'data/enrichment-manifest.json','version':digest((root/'data/enrichment-manifest.json').read_bytes().replace(b'\r\n',b'\n')),'license':'CC-BY-SA-4.0','attribution':'Kanji-Learning LLM-authored Vietnamese sense paraphrases and learning associations; separate LLM review, no independent human linguistic accreditation'}
 
-def apply_mnemonics(root,bundle,curated):
-    for row,batch in load_batches(root,bundle,'mnemonics'):
+def apply_mnemonics(root,bundle,curated,manifest_data=None,reviews_data=None):
+    for row,batch in load_batches(root,bundle,'mnemonics',manifest_data=manifest_data,reviews_data=reviews_data):
         node_id=next(r['id'] for r in bundle['records'] if r['character']==row['character'])
         if node_id in curated['records']:raise ValueError('Batch cannot overwrite existing mnemonic: '+node_id)
         curated['records'][node_id]={'character':row['character'],'reviewStatus':batch['reviewStatus'],'historicalEtymology':False,'variants':[{'id':node_id+':mnemonic:'+kind,'kind':kind,'labelVi':label,'textVi':row[field]} for field,kind,label in [('componentStory','component-story','Theo nét và thành phần'),('visualImage','visual-image','Liên tưởng hình ảnh'),('hanvietVocab','hanviet-vocab','Hán Việt và từ quen')]]}

@@ -30,11 +30,18 @@ window.KanjiLearningUI=(()=>{
   const idx=variants.findIndex(v=>v.id===choice.current.id);
   let warningVi=choice.warningVi||'';
   const prevHv=n?.hanVietSelection?.previousPrimary;
-  if(choice.current.kind==='hanviet-vocab'&&prevHv&&n.hanViet&&prevHv!==n.hanViet&&n.character!=='画'){
-   const re=new RegExp('(^|[^\\p{L}])'+prevHv.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'([^\\p{L}]|$)','iu');
-   if(re.test(choice.current.textVi||'')){
-    const note=`Lưu ý: Bản mẹo cũ này dùng âm Hán Việt trước khi hiệu đính (${prevHv}); âm Hán Việt hiện tại đã cập nhật là ${n.hanViet}.`;
-    warningVi=warningVi?`${warningVi} ${note}`:note;
+  if(choice.current.kind==='hanviet-vocab'&&n?.hanViet&&n?.hanVietSelection&&n.character!=='画'){
+   const headWord=(choice.current.textVi||'').trim().split(/[\s,;:.()（）：]+/)[0]||'';
+   if(headWord&&headWord.toLowerCase()!==n.hanViet.toLowerCase()){
+    const knownOld=[prevHv,...(n.hanVietAlternatives||[])].filter(Boolean);
+    const oldHv=knownOld.find(v=>v.toLowerCase()===headWord.toLowerCase());
+    if(oldHv){
+     const isValidAlt=(n.hanVietAlternatives||[]).some(a=>a.toLowerCase()===oldHv.toLowerCase());
+     const note=isValidAlt
+      ?`Lưu ý: Bản mẹo cũ này dùng âm phụ / âm trước đây (${oldHv}); âm Hán Việt khuyến nghị hiện tại theo ngữ cảnh tiếng Nhật là ${n.hanViet}.`
+      :`Lưu ý: Bản mẹo cũ này dùng nhãn nguồn cũ (${oldHv}); âm Hán Việt khuyến nghị hiện tại là ${n.hanViet}${n.hanVietAlternatives?.length?` (âm phụ: ${n.hanVietAlternatives.join(', ')})`:''}.`;
+     warningVi=warningVi?`${warningVi} ${note}`:note;
+    }
    }
   }
   return { entry:{...entry,variants}, idx, current:choice.current, total:variants.length, warningVi };
@@ -97,10 +104,10 @@ window.KanjiLearningUI=(()=>{
   $('comparisonSuggestions').innerHTML=cache.get(current)||'<p class="hint">Bấm tính gợi ý để tạo index dùng chung với nhận diện; không tạo mọi cặp chữ.</p>';
   setMessage(ids.length<2?'Thêm một chữ để so sánh song song từ hai đến bốn chữ.':'Đang xem '+ids.map(id=>name(display(id))).join(' / ')+'; bộ lọc và nơi mở vẫn được giữ.');
  }
- async function suggest(){const value=current,token=++request,started=performance.now();setMessage('Đang chuẩn bị gợi ý hình dạng…');try{const recognizer=await KanjiRecognitionSource.ready();if(token!==request||dialog.hidden)return;const rows=engine.suggest(recognizer,value);const html=rows.map(r=>`<button class="btn" data-compare-add="${esc(r.id)}">${esc(r.character)} · ${esc(display(r.id)?.hanViet||'Thiếu âm Hán Việt')}<span class="learning-chip-info">Khoảng cách ${r.distance.toFixed(4)} · lệch ${r.strokeDifference} nét · ${r.sharedComponents.length} occurrence nhãn chung${r.sameStructure?' · cùng cấu trúc':''}${r.sameOn.length?' · có âm On trùng (quan hệ riêng)':''}</span></button>`).join('')||'<p class="hint">Chưa có mẫu glyph độc lập để sinh gợi ý; vẫn có thể tự thêm chữ.</p>';cache.set(value,html);if(cache.size>32)cache.delete(cache.keys().next().value);$('comparisonSuggestions').innerHTML=html;setMessage(`Gợi ý hình dạng ${(performance.now()-started).toFixed(1)} ms, không phải xác suất người học nhầm.`)}catch(e){setMessage('Chưa tạo được gợi ý: '+e.message)}}
+ async function suggest(){const value=current,token=++request,started=performance.now();setMessage('Đang chuẩn bị gợi ý hình dạng…');try{const recognizer=await KanjiRecognitionSource.ready();if(token!==request||dialog.hidden)return;const rows=engine.suggest(recognizer,value);const hvTxt=id=>{const d=display(id);return (d?.jlptLevel&&!d.hanViet&&typeof hanVietLabel==='function')?hanVietLabel(d,{compact:true}):(d?.hanViet||'Thiếu âm Hán Việt')};const html=rows.map(r=>`<button class="btn" data-compare-add="${esc(r.id)}">${esc(r.character)} · ${esc(hvTxt(r.id))}<span class="learning-chip-info">Khoảng cách ${r.distance.toFixed(4)} · lệch ${r.strokeDifference} nét · ${r.sharedComponents.length} occurrence nhãn chung${r.sameStructure?' · cùng cấu trúc':''}${r.sameOn.length?' · có âm On trùng (quan hệ riêng)':''}</span></button>`).join('')||'<p class="hint">Chưa có mẫu glyph độc lập để sinh gợi ý; vẫn có thể tự thêm chữ.</p>';cache.set(value,html);if(cache.size>32)cache.delete(cache.keys().next().value);$('comparisonSuggestions').innerHTML=html;setMessage(`Gợi ý hình dạng ${(performance.now()-started).toFixed(1)} ms, không phải xác suất người học nhầm.`)}catch(e){setMessage('Chưa tạo được gợi ý: '+e.message)}}
  $('comparisonClose').addEventListener('click',close);dialog.addEventListener('cancel',e=>{e.preventDefault();close()});dialog.addEventListener('keydown',e=>{if(e.key==='Escape')e.stopPropagation()});$('comparisonSuggest').addEventListener('click',suggest);
  $('learningTabs').addEventListener('click',e=>{const b=e.target.closest('[data-learning-tab]');if(b){tab=b.dataset.learningTab;render()}});$('comparisonCurrent').addEventListener('change',e=>{current=e.target.value;render()});$('comparisonColor').addEventListener('change',render);$('comparisonReturnSource').addEventListener('click',()=>{const callback=returnSource;close();callback?.()});
- $('comparisonSearch').addEventListener('input',e=>{const query=norm(e.target.value.trim());$('comparisonSearchResults').innerHTML=query?[...graph.nodes.values()].filter(n=>n.jlptLevel||n.kind==='component').filter(n=>norm(name(n)+' '+(n.hanViet||'')).includes(query)).slice(0,20).map(n=>`<button class="btn" data-compare-add="${esc(n.id)}">${esc(name(n))} · ${esc(n.hanViet||'Thiếu âm Hán Việt')}</button>`).join('')||'<span>Không có node khớp; không thay bằng chữ khác.</span>':''});
+ $('comparisonSearch').addEventListener('input',e=>{const query=norm(e.target.value.trim());$('comparisonSearchResults').innerHTML=query?[...graph.nodes.values()].filter(n=>n.jlptLevel||n.kind==='component').filter(n=>norm(name(n)+' '+(n.hanViet||'')).includes(query)).slice(0,20).map(n=>{const hv=(n?.jlptLevel&&!n.hanViet&&typeof hanVietLabel==='function')?hanVietLabel(n,{compact:true}):(n.hanViet||'Thiếu âm Hán Việt');return `<button class="btn" data-compare-add="${esc(n.id)}">${esc(name(n))} · ${esc(hv)}</button>`}).join('')||'<span>Không có node khớp; không thay bằng chữ khác.</span>':''});
  dialog.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.compareAdd)add(b.dataset.compareAdd);if(b.dataset.compareRemove){ids=ids.filter(id=>id!==b.dataset.compareRemove);current=ids[0];groupId=null;render()}if(b.dataset.compareGroup)showGroup(b.dataset.compareGroup);if(b.dataset.learningNode){current=b.dataset.learningNode;tab=b.dataset.learningView;render()}if(b.dataset.compareGraph){const saved=ids.slice(),options={groupId,tab};close({navigate:false});KanjiGraphUI.open(b.dataset.compareGraph);$('comparisonReturn').classList.remove('hidden');$('comparisonReturn').onclick=()=>{open(saved,options);$('comparisonReturn').classList.add('hidden')}}if(b.dataset.personalPair)open(b.dataset.personalPair.split('|'))});
  document.addEventListener('click',e=>{
   const component=e.target.closest('[data-mnemonic-component]');if(component&&dialog.contains(component)){const oid=component.dataset.mnemonicComponent;close({navigate:false});KanjiGraphUI.open(oid);return}

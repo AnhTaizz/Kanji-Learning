@@ -93,8 +93,9 @@ function applyTheme(){document.documentElement.dataset.theme=theme;$('themeBtn')
 function hanVietLabel(k,{compact=false}={}){
  if(k?.hanViet)return k.hanViet;
  if(k?.hanVietSelection){
-  if(k.hanVietSelection.evidence?.some(e=>e.sourceId==='kanjidic2'&&e.sourceMeanings?.includes('(kokuji)')))return compact?'Quốc tự Nhật':k.character==='塀'?'Quốc tự Nhật — âm Hán Việt chưa thống nhất':'Quốc tự Nhật — không có âm Hán Việt thông dụng';
-  return compact?'Chưa chọn Hán Việt':'Chưa có âm Hán Việt thông dụng theo nghĩa Nhật';
+  if(k.hanVietSelection.evidence?.some(e=>e.sourceId==='kanjidic2'&&e.sourceMeanings?.includes('(kokuji)')))return compact?(k.character==='塀'?'Quốc tự · chưa chốt HV':'Quốc tự Nhật'):(k.character==='塀'?'Quốc tự Nhật — âm Hán Việt chưa thống nhất':'Quốc tự Nhật — không có âm Hán Việt thông dụng');
+  const hist=k.hanVietSelection.evidence?.find(e=>e.sourceId==='kanjidic2')?.sourceReadings||[];
+  return compact?'Chưa chọn Hán Việt':(hist.length?`Chưa chọn Hán Việt cho nghĩa Nhật (âm cổ: ${hist.join(', ')})`:'Chưa có âm Hán Việt thông dụng theo nghĩa Nhật');
  }
  return compact?'Thiếu Hán Việt':'Chưa có âm Hán Việt';
 }
@@ -143,7 +144,7 @@ function renderList(){
  const list=currentList();$('resultCount').textContent=`${list.length.toLocaleString('vi')} chữ`;if($('filterApply'))$('filterApply').textContent=`Xem ${list.length.toLocaleString('vi')} kết quả`;if($('clearSearch'))$('clearSearch').hidden=!searchQuery.trim();document.querySelectorAll('[data-quick-level]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.quickLevel==='ALL'?!levelScope.length:levelScope.length===1&&levelScope[0]===b.dataset.quickLevel)));updateProgress();
  const exact=exactKanjiMatch(),hvDirect=hanVietKanjiMatches(),direct=[...(exact?[exact]:[]),...hvDirect.filter(k=>k!==exact)],directIds=new Set(direct.map(k=>k.id)),scopeIds=new Set(classificationIndex.query(classificationFilters()).map(k=>k.id));
  $('charList').parentElement.classList.toggle('hanviet-lookup',direct.length>0);
- if(exact&&!scopeIds.has(exact.id))$('resultCount').textContent='1 Kanji khớp chính xác · tra toàn bộ cấp';
+ if(exact&&!scopeIds.has(exact.id))$('resultCount').textContent='1 Kanji khớp chính xác · ngoài bộ lọc hiện tại';
  else if(hvDirect.length)$('resultCount').textContent=`${hvDirect.length} Kanji khớp Hán Việt · tra toàn bộ cấp`;
  window.KanjiLexiconUI?.renderQuickSearch?.(searchQuery,list.length);
  if(!list.length){$('charList').innerHTML=`<div class="empty-list">${searchQuery.trim()&&!$('quickWordResults')?.hidden?'Không có Kanji đơn khớp; xem kết quả từ điển phía trên.':'Không có chữ phù hợp với bộ lọc.'}</div>`;return}

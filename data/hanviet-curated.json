@@ -3677,14 +3677,20 @@
       "primary": "Tung",
       "sourceAlternatives": [
         "Tung",
-        "Túng"
+        "Túng",
+        "Tổng"
       ],
-      "noteVi": "Dạng tân tự thể của 縱. Tung là âm Hán Việt cho chiều dọc/tung hoành (縦横・縦線, nghĩa chính trong tiếng Nhật); giữ Túng làm âm phụ cho nghĩa buông thả/phóng túng (縦容).",
+      "noteVi": "Dạng tân tự thể của 縱. Tung là âm Hán Việt cho chiều dọc/tung hoành (縦横・縦線, nghĩa chính trong tiếng Nhật); giữ Túng làm âm phụ cho nghĩa buông thả/thao túng (操縦・放縦) và Tổng là âm cổ trong 縱縱 (vội vã). Âm Sỉ trong KANJIDIC2#縦 không có trong Từ điển Hán Nôm và chỉ giữ ở previousPrimary/evidence.",
       "evidence": [
         {
           "sourceId": "kanjidic2",
           "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
           "locator": "KANJIDIC2#縦",
+          "ucs": "7e26",
+          "jis208": "1-29-36",
+          "variants": [
+            ["jis208", "1-69-52"]
+          ],
           "sourceReadings": [
             "Sỉ"
           ],
@@ -3694,6 +3700,26 @@
             "height",
             "self-indulgent",
             "wayward"
+          ]
+        },
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#縱",
+          "ucs": "7e31",
+          "jis208": "1-69-52",
+          "variants": [
+            ["jis208", "1-29-36"],
+            ["nelson_c", "3567"]
+          ],
+          "sourceReadings": [
+            "Túng",
+            "Tổng",
+            "Tung"
+          ],
+          "sourceMeanings": [
+            "indulge in",
+            "give free reign to"
           ]
         },
         {
@@ -3713,17 +3739,17 @@
           "version": "undated entry; consulted 2026-12-08",
           "locator": "縱 U+7E31 / Âm Hán Việt (dạng phồn thể/cựu tự thể)",
           "checkedReadings": [
-            "Tung",
             "Túng",
+            "Tung",
             "Tổng"
           ],
           "rights": "Reading inventory facts and bibliographic reference only; dictionary definitions not redistributed"
         },
         {
           "sourceId": "kanjipedia-variant-reference",
-          "url": "https://www.kanjipedia.jp/",
+          "url": "https://www.kanjipedia.jp/search?k=%E7%B8%A6&kt=1&sk=leftHand",
           "version": "undated reference; consulted 2026-12-08",
-          "locator": "縦 / Kyūjitai 縱",
+          "locator": "漢字ペディア: 縦 / 旧字 縱",
           "checkedJapaneseOldForm": "縱",
           "checkedFactVi": "縦 là tân tự thể Nhật Bản của 縱; KANJIDIC2#縱 ghi Túng, Tổng, Tung.",
           "rights": "Japanese old/new character correspondence only; no dictionary prose copied"
@@ -31614,6 +31640,12 @@
           "sourceId": "kanjidic2",
           "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
           "locator": "KANJIDIC2#両",
+          "ucs": "4e21",
+          "jis208": "1-46-30",
+          "variants": [
+            ["jis208", "1-49-32"],
+            ["jis212", "1-16-08"]
+          ],
           "sourceReadings": [
             "Lạng"
           ],
@@ -31621,6 +31653,28 @@
             "both",
             "old Japanese coin",
             "counter for carriages (e.g., in a train)",
+            "two"
+          ]
+        },
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#兩",
+          "ucs": "5169",
+          "jis208": "1-49-32",
+          "variants": [
+            ["jis208", "1-46-30"],
+            ["jis212", "1-16-08"],
+            ["nelson_c", "34"]
+          ],
+          "sourceReadings": [
+            "Lưỡng",
+            "Lạng"
+          ],
+          "sourceMeanings": [
+            "old Japanese coin",
+            "both",
+            "counter for vehicles",
             "two"
           ]
         },
@@ -31650,9 +31704,9 @@
         },
         {
           "sourceId": "kanjipedia-variant-reference",
-          "url": "https://www.kanjipedia.jp/",
+          "url": "https://www.kanjipedia.jp/search?k=%E4%B8%A1&kt=1&sk=leftHand",
           "version": "undated reference; consulted 2026-12-08",
-          "locator": "両 / Kyūjitai 兩",
+          "locator": "漢字ペディア: 両 / 旧字 兩",
           "checkedJapaneseOldForm": "兩",
           "checkedFactVi": "両 là tân tự thể Nhật Bản của 兩; KANJIDIC2#兩 ghi đủ Lưỡng, Lạng.",
           "rights": "Japanese old/new character correspondence only; no dictionary prose copied"
@@ -31672,12 +31726,41 @@
           "sourceId": "kanjidic2",
           "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
           "locator": "KANJIDIC2#画",
+          "ucs": "753b",
+          "jis208": "1-18-72",
+          "variants": [
+            ["jis208", "1-65-33"],
+            ["deroo", "1275"]
+          ],
           "sourceReadings": [
             "Hoạch"
           ],
           "sourceMeanings": [
             "brush-stroke",
             "picture"
+          ]
+        },
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#畫",
+          "ucs": "756b",
+          "jis208": "1-65-33",
+          "variants": [
+            ["jis208", "1-18-72"],
+            ["nelson_c", "50"]
+          ],
+          "sourceReadings": [
+            "Họa",
+            "Hoạch"
+          ],
+          "sourceMeanings": [
+            "picture",
+            "sketch",
+            "drawing",
+            "stroke",
+            "mark",
+            "divide"
           ]
         },
         {
@@ -31704,9 +31787,9 @@
         },
         {
           "sourceId": "kanjipedia-variant-reference",
-          "url": "https://www.kanjipedia.jp/",
+          "url": "https://www.kanjipedia.jp/search?k=%E7%94%BB&kt=1&sk=leftHand",
           "version": "undated reference; consulted 2026-12-08",
-          "locator": "画 / Kyūjitai 畫",
+          "locator": "漢字ペディア: 画 / 旧字 畫",
           "checkedJapaneseOldForm": "畫",
           "checkedFactVi": "画 là tân tự thể Nhật Bản của 畫; KANJIDIC2#畫 ghi đủ Họa, Hoạch.",
           "rights": "Japanese old/new character correspondence only; no dictionary prose copied"
@@ -31720,17 +31803,43 @@
         "Huyện",
         "Huyền"
       ],
-      "noteVi": "Dạng tân tự thể của 縣. Huyện là âm Hán Việt của đơn vị hành chính (tiếng Nhật dùng chỉ cấp tỉnh); giữ Huyền làm âm cổ lịch sử (nghĩa treo, ứng với chữ 懸).",
+      "noteVi": "Dạng tân tự thể của 縣. Huyện là âm Hán Việt truyền thống cho đơn vị hành chính; lưu ý trong tiếng Nhật hiện đại 県 dịch nghĩa Việt là 'tỉnh' (都道府県). Giữ Huyền làm âm cổ lịch sử (nghĩa treo, ứng với chữ 懸).",
       "evidence": [
         {
           "sourceId": "kanjidic2",
           "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
           "locator": "KANJIDIC2#県",
+          "ucs": "770c",
+          "jis208": "1-24-09",
+          "variants": [
+            ["jis208", "1-69-49"],
+            ["deroo", "3941"]
+          ],
           "sourceReadings": [
             "Huyền"
           ],
           "sourceMeanings": [
             "prefecture"
+          ]
+        },
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#縣",
+          "ucs": "7e23",
+          "jis208": "1-69-49",
+          "variants": [
+            ["jis208", "1-24-09"],
+            ["nelson_c", "1362"]
+          ],
+          "sourceReadings": [
+            "Huyền",
+            "Huyện"
+          ],
+          "sourceMeanings": [
+            "county",
+            "district",
+            "subdivision"
           ]
         },
         {
@@ -31756,9 +31865,9 @@
         },
         {
           "sourceId": "kanjipedia-variant-reference",
-          "url": "https://www.kanjipedia.jp/",
+          "url": "https://www.kanjipedia.jp/search?k=%E7%9C%8C&kt=1&sk=leftHand",
           "version": "undated reference; consulted 2026-12-08",
-          "locator": "県 / Kyūjitai 縣",
+          "locator": "漢字ペディア: 県 / 旧字 縣",
           "checkedJapaneseOldForm": "縣",
           "checkedFactVi": "県 là tân tự thể Nhật Bản của 縣; KANJIDIC2#縣 ghi cả Huyền, Huyện.",
           "rights": "Japanese old/new character correspondence only; no dictionary prose copied"
@@ -31772,12 +31881,17 @@
         "Phố",
         "Phô"
       ],
-      "noteVi": "Dạng tân tự thể ứng với 舖/鋪. Phố dùng cho nghĩa cửa hàng (店舗・老舗); giữ Phô làm âm phụ cho nghĩa trải/lát mặt đường (舗装). Âm Phổ trong nguồn KANJIDIC2#舗 chỉ giữ ở previousPrimary/evidence.",
+      "noteVi": "Dạng tân tự thể ứng với 舖/鋪. Phố dùng cho nghĩa cửa hàng (店舗・老舗); giữ Phô làm âm phụ cho nghĩa trải/lát mặt đường (舗装). Âm Phổ trong nguồn KANJIDIC2#舗 là âm ít gặp hơn (không dùng cho nghĩa cửa hàng/lát đường trong tiếng Nhật) và được giữ trong previousPrimary/evidence.",
       "evidence": [
         {
           "sourceId": "kanjidic2",
           "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
           "locator": "KANJIDIC2#舗",
+          "ucs": "8217",
+          "jis208": "1-42-62",
+          "variants": [
+            ["jis208", "1-71-52"]
+          ],
           "sourceReadings": [
             "Phổ"
           ],
@@ -31788,12 +31902,48 @@
           ]
         },
         {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#舖",
+          "ucs": "8216",
+          "jis208": "1-71-52",
+          "variants": [
+            ["jis208", "1-42-62"],
+            ["nelson_c", "552"]
+          ],
+          "sourceReadings": [
+            "Phô"
+          ],
+          "sourceMeanings": [
+            "shop",
+            "store"
+          ]
+        },
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#鋪",
+          "ucs": "92ea",
+          "jis208": "1-42-63",
+          "variants": [
+            ["nelson_c", "552"]
+          ],
+          "sourceReadings": [
+            "Phô",
+            "Phố"
+          ],
+          "sourceMeanings": [
+            "shop",
+            "store"
+          ]
+        },
+        {
           "sourceId": "han-nom-reference",
           "url": "https://hvdic.thivien.net/whv/%E8%88%97",
           "version": "undated entry; consulted 2026-12-08",
           "locator": "舗 U+8217 / Âm Hán Việt",
           "checkedReadings": [
-            "Phố"
+            "Phô"
           ],
           "rights": "Reading inventory facts and bibliographic reference only; dictionary definitions not redistributed"
         },
@@ -31821,9 +31971,9 @@
         },
         {
           "sourceId": "kanjipedia-variant-reference",
-          "url": "https://www.kanjipedia.jp/",
+          "url": "https://www.kanjipedia.jp/search?k=%E8%88%97&kt=1&sk=leftHand",
           "version": "undated reference; consulted 2026-12-08",
-          "locator": "舗 / Kyūjitai 舖・鋪",
+          "locator": "漢字ペディア: 舗 / 旧字 舖・鋪",
           "checkedJapaneseOldForm": "舖・鋪",
           "checkedFactVi": "舗 là tân tự thể Nhật Bản ứng với 舖/鋪; KANJIDIC2#鋪 ghi Phô, Phố.",
           "rights": "Japanese old/new character correspondence only; no dictionary prose copied"
@@ -31834,19 +31984,49 @@
     "塁": {
       "primary": "Lũy",
       "sourceAlternatives": [
-        "Lũy"
+        "Lũy",
+        "Lỗi",
+        "Luật"
       ],
-      "noteVi": "Dạng tân tự thể của 壘. Lũy là âm Hán Việt thông dụng cho thành lũy/gôn bóng chày (本塁打). Lỗi/Luật là âm cổ ít gặp, chỉ giữ ở previousPrimary và ghi chú tham chiếu.",
+      "noteVi": "Dạng tân tự thể của 壘. Lũy là âm Hán Việt thông dụng cho thành lũy/gôn bóng chày (塁壁・本塁打). Giữ Lỗi (đá chồng chất) và Luật (trong tên cổ Uất Luật 鬱壘) làm âm phụ có nguồn trong Từ điển Hán Nôm và KANJIDIC2#壘.",
       "evidence": [
         {
           "sourceId": "kanjidic2",
           "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
           "locator": "KANJIDIC2#塁",
+          "ucs": "5841",
+          "jis208": "1-46-61",
+          "variants": [
+            ["jis208", "1-52-62"],
+            ["jis212", "1-45-34"]
+          ],
           "sourceReadings": [
             "Lỗi"
           ],
           "sourceMeanings": [
             "bases",
+            "fort",
+            "rampart",
+            "walls",
+            "base(ball)"
+          ]
+        },
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#壘",
+          "ucs": "58d8",
+          "jis208": "1-52-62",
+          "variants": [
+            ["jis208", "1-46-61"],
+            ["jis212", "1-45-34"],
+            ["nelson_c", "3009"]
+          ],
+          "sourceReadings": [
+            "Lũy",
+            "Luật"
+          ],
+          "sourceMeanings": [
             "fort",
             "rampart",
             "walls",
@@ -31879,9 +32059,9 @@
         },
         {
           "sourceId": "kanjipedia-variant-reference",
-          "url": "https://www.kanjipedia.jp/",
+          "url": "https://www.kanjipedia.jp/search?k=%E5%A1%81&kt=1&sk=leftHand",
           "version": "undated reference; consulted 2026-12-08",
-          "locator": "塁 / Kyūjitai 壘",
+          "locator": "漢字ペディア: 塁 / 旧字 壘",
           "checkedJapaneseOldForm": "壘",
           "checkedFactVi": "塁 là tân tự thể Nhật Bản của 壘; KANJIDIC2#壘 ghi Lũy, Luật.",
           "rights": "Japanese old/new character correspondence only; no dictionary prose copied"
@@ -31892,14 +32072,20 @@
     "剤": {
       "primary": "Tễ",
       "sourceAlternatives": [
-        "Tễ"
+        "Tễ",
+        "Tề"
       ],
-      "noteVi": "Dạng tân tự thể của 劑. Tễ là âm Hán Việt thông dụng trong Từ điển Hán Nôm cho liều thuốc/pha chế (薬剤・洗剤・調剤). Âm Tề từ nguồn KANJIDIC2 chỉ giữ ở previousPrimary và evidence.",
+      "noteVi": "Dạng tân tự thể của 劑. Tễ là âm Hán Việt trong Từ điển Hán Nôm cho thuốc pha chế/liều thuốc (dược tễ 薬剤, điều tễ 調剤; trong tiếng Nhật gồm cả chất tẩy 洗剤). Giữ Tề làm âm phụ lịch sử (trong chất tề 質劑 và dữ liệu nguồn KANJIDIC2#剤/#劑).",
       "evidence": [
         {
           "sourceId": "kanjidic2",
           "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
           "locator": "KANJIDIC2#剤",
+          "ucs": "5264",
+          "jis208": "1-26-62",
+          "variants": [
+            ["jis208", "1-49-93"]
+          ],
           "sourceReadings": [
             "Tề"
           ],
@@ -31907,6 +32093,25 @@
             "dose",
             "medicine",
             "drug"
+          ]
+        },
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#劑",
+          "ucs": "5291",
+          "jis208": "1-49-93",
+          "variants": [
+            ["jis208", "1-26-62"],
+            ["nelson_c", "5424"]
+          ],
+          "sourceReadings": [
+            "Tề"
+          ],
+          "sourceMeanings": [
+            "medicine",
+            "drug",
+            "dose"
           ]
         },
         {
@@ -31934,9 +32139,9 @@
         },
         {
           "sourceId": "kanjipedia-variant-reference",
-          "url": "https://www.kanjipedia.jp/",
+          "url": "https://www.kanjipedia.jp/search?k=%E5%89%A4&kt=1&sk=leftHand",
           "version": "undated reference; consulted 2026-12-08",
-          "locator": "剤 / Kyūjitai 劑",
+          "locator": "漢字ペディア: 剤 / 旧字 劑",
           "checkedJapaneseOldForm": "劑",
           "checkedFactVi": "剤 là tân tự thể Nhật Bản của 劑.",
           "rights": "Japanese old/new character correspondence only; no dictionary prose copied"
@@ -31947,14 +32152,22 @@
     "桟": {
       "primary": "Sạn",
       "sourceAlternatives": [
-        "Sạn"
+        "Sạn",
+        "Xiễn",
+        "Trăn",
+        "Chăn"
       ],
-      "noteVi": "Dạng tân tự thể của 棧. Sạn là âm Hán Việt thông dụng (sạn đạo, sạn kiều 桟橋). Âm San trong KANJIDIC2#桟 thiếu dấu thanh, chỉ giữ ở previousPrimary và evidence.",
+      "noteVi": "Dạng tân tự thể của 棧. Sạn là âm Hán Việt thông dụng (sạn đạo 棧道, sạn kiều 桟橋). Giữ các âm phụ cổ có nguồn từ KANJIDIC2#棧 và Từ điển Hán Nôm (Xiễn, Trăn, Chăn); âm không dấu San trong KANJIDIC2#桟 không có trong Từ điển Hán Nôm và chỉ giữ ở previousPrimary/evidence.",
       "evidence": [
         {
           "sourceId": "kanjidic2",
           "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
           "locator": "KANJIDIC2#桟",
+          "ucs": "685f",
+          "jis208": "1-27-23",
+          "variants": [
+            ["jis208", "1-60-02"]
+          ],
           "sourceReadings": [
             "San"
           ],
@@ -31964,6 +32177,26 @@
             "frame",
             "jetty",
             "bolt (door)"
+          ]
+        },
+        {
+          "sourceId": "kanjidic2",
+          "version": "243f3f47b72a33062cf86c176e718907ea0a85b85bc1245f0e22f3ef17956fce",
+          "locator": "KANJIDIC2#棧",
+          "ucs": "68e7",
+          "jis208": "1-60-02",
+          "variants": [
+            ["jis208", "1-27-23"],
+            ["nelson_c", "2252"]
+          ],
+          "sourceReadings": [
+            "Sạn",
+            "Xiễn",
+            "Trăn",
+            "Chăn"
+          ],
+          "sourceMeanings": [
+            "crosspiece"
           ]
         },
         {
@@ -31993,9 +32226,9 @@
         },
         {
           "sourceId": "kanjipedia-variant-reference",
-          "url": "https://www.kanjipedia.jp/",
+          "url": "https://www.kanjipedia.jp/search?k=%E6%A1%9F&kt=1&sk=leftHand",
           "version": "undated reference; consulted 2026-12-08",
-          "locator": "桟 / Kyūjitai 棧",
+          "locator": "漢字ペディア: 桟 / 旧字 棧",
           "checkedJapaneseOldForm": "棧",
           "checkedFactVi": "桟 là tân tự thể Nhật Bản của 棧; KANJIDIC2#棧 ghi Sạn đầu tiên.",
           "rights": "Japanese old/new character correspondence only; no dictionary prose copied"

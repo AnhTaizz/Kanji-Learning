@@ -10610,7 +10610,10 @@
       "character": "塁",
       "kind": "kanji",
       "primary": "Lũy",
-      "alternatives": [],
+      "alternatives": [
+        "Lỗi",
+        "Luật"
+      ],
       "status": "editorial-context-selection-pending-human-review",
       "semanticLabel": null
     },
@@ -12703,7 +12706,9 @@
       "character": "剤",
       "kind": "kanji",
       "primary": "Tễ",
-      "alternatives": [],
+      "alternatives": [
+        "Tề"
+      ],
       "status": "editorial-context-selection-pending-human-review",
       "semanticLabel": null
     },
@@ -13304,7 +13309,8 @@
       "kind": "kanji",
       "primary": "Tung",
       "alternatives": [
-        "Túng"
+        "Túng",
+        "Tổng"
       ],
       "status": "editorial-context-selection-pending-human-review",
       "semanticLabel": null
@@ -18998,7 +19004,11 @@
       "character": "桟",
       "kind": "kanji",
       "primary": "Sạn",
-      "alternatives": [],
+      "alternatives": [
+        "Xiễn",
+        "Trăn",
+        "Chăn"
+      ],
       "status": "editorial-context-selection-pending-human-review",
       "semanticLabel": null
     },
